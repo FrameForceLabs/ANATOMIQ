@@ -18,7 +18,7 @@ Inhaltliche Regel: wissenschaftliche Korrektheit vor Optik; erklären statt anle
 | `.claude/` | Projekt-Einstellungen für Claude Code: Graphify-Skill (`skills/graphify/`), Start-Hook für Cloud-Sitzungen (`hooks/session-start.sh`), `settings.json` |
 | `graphify-out/` | Wissensgraph des Projekts: `graph.json` und `GRAPH_REPORT.md` (siehe unten) |
 | `CLAUDE.md` | Kurze Arbeitsanweisung für Claude-Sitzungen (zuerst den Graphen nutzen) |
-| `werkzeuge/` | Hilfsskripte aus der Entwicklung: Aufträge der geplanten Aufgaben (`auftraege/`), Tests der Redaktionsseite (`redaktion/shot*.js`, Mocks), Stimm-Analyse und Klon-Tests (`stimme_klon/`), VoiceStudio-Testskripte, Builder der Werkstatt-Seite |
+| `werkzeuge/` | Hilfsskripte aus der Entwicklung: `auftraege/` (Aufträge der geplanten Aufgaben und ihr Bauskript), `redaktion/` (Tests der Redaktionsseite `shot*.js`, Mocks, Prüf- und Patch-Skripte, frühere Auftragsfassungen), `stimme_klon/` (Stimm-Analyse, Klon-Tests und Mess-Skripte des Stimmtests), `voicestudio/` (VoiceStudio-Testskripte), `werkstatt_seite/` (Builder der Werkstatt-Seite) |
 
 ## Ablauf der Agenten
 
