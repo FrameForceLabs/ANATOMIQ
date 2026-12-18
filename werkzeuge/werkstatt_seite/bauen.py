@@ -1,7 +1,7 @@
 # Erzeugt werkstatt/index.json (Dateiliste für die Cloud-Läufe) und werkstatt/index.html (Übersicht).
 import os, json, html, datetime, sys
 W = sys.argv[1] if len(sys.argv) > 1 else "/home/user/raas-video/werkstatt"
-skip_dirs = {"__pycache__", "node_modules"}
+skip_dirs = {"__pycache__", "node_modules", "varianten"}   # varianten: alte Stimmen, in der Cloud nicht nötig
 files = []
 for root, ds, fs in os.walk(W):
     ds[:] = sorted(d for d in ds if d not in skip_dirs)
@@ -20,7 +20,8 @@ ZWECK = {
  "PRODUKTION.md": "Auftrag für die Cloud-Sitzung: Warteschlange, Sperre, drei Schritte, Eintragen",
  "einrichten.sh": "richtet VoiceStudio, VoxCPM2 und Parakeet in einer frischen Sitzung ein",
  "stimme/stimme.py": "spricht den Text Zeile für Zeile, prüft jede Zeile per Spracherkennung",
- "stimme/kanalstimme.wav": "Referenz der synthetischen Kanalstimme A-T1",
+ "stimme/kanalstimme.wav": "Referenz der Kanalstimme: freigegebene KI-Stimme des Nutzers, Musik und Effekte entfernt",
+ "stimme/kanalstimme.json": "Einstellungen und Herkunft der Kanalstimme (Modus, Aussprache-Regeln, Klangkette)",
  "stimme/lexikon_tts.json": "Aussprache-Lexikon (Fachwörter, Abkürzungen)",
  "animation/ANIMATION.md": "Arbeitsanleitung des Agenten Animation",
  "animation/STIL.md": "Stilregeln der Folgen 1–6",

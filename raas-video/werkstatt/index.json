@@ -65,9 +65,7 @@
   "stimme/kanalstimme.json",
   "stimme/kanalstimme.wav",
   "stimme/lexikon_tts.json",
-  "stimme/stimme.py",
-  "stimme/varianten/kanalstimme_T0.wav",
-  "stimme/varianten/kanalstimme_T2.wav"
+  "stimme/stimme.py"
  ],
- "bytes": 7741004
+ "bytes": 6585055
 }

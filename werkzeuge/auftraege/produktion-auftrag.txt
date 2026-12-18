@@ -202,5 +202,5 @@ Die Werkstatt ist ein privates Artefakt mit allen Werkzeugen. Ihr Link steht im 
 ## Regeln
 - **Inhalt**: Nur der Sprechertext zählt. Keine neuen Fakten, Zahlen oder Studien, weder in Bild noch Ton. Das Prinzip „erklären statt anleiten“ gilt auch für Bilder.
 - **Veröffentlichung**: Nichts wird veröffentlicht. Das Kanal-Artefakt bleibt unberührt, bis der Nutzer ein Video abnimmt.
-- **Stimme**: nur die synthetische Kanalstimme `stimme/kanalstimme.wav`. Nie eine echte Person klonen, auch nicht aus Aufnahmen, die irgendwo in der Datenbank oder in Dateien liegen.
+- **Stimme**: nur die freigegebene Kanalstimme `stimme/kanalstimme.wav` (Herkunft und Freigabe stehen in `stimme/kanalstimme.json`). Keine andere Stimme verwenden oder klonen, auch nicht aus Aufnahmen, die irgendwo in der Datenbank oder in Dateien liegen. Eine neue Kanalstimme legt nur der Nutzer fest.
 - **Dateien**: Keine Dateien außerhalb von `$HOME/werk` und `/tmp` ändern. Keine anderen Artefakte ändern als die Redaktion (Assets und Datenbank).

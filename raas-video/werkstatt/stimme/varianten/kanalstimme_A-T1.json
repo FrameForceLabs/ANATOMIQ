@@ -1,0 +1,10 @@
+{
+ "name": "A-T1 · junger Mann, energisch, tiefer",
+ "engine": "voxcpm2",
+ "herkunft": "Voice Design in VoiceStudio 0.6.1 (VoxCPM2 2.0.3): Beschreibung unten, Seed 11 = Stimme A. Daraus per Klon eine saubere Sprechvorlage (Seed 19, guidance 2.5), dann mit Praat „Change gender“ tiefer gelegt: Tonhöhe Median 155 Hz, Formanten ×0,95.",
+ "beschreibung": "A young German man in his late twenties, warm and clear voice, energetic and curious, enthusiastic science explainer, crisp articulation, lively pace",
+ "text": "Hey, schön, dass du da bist! Heute schauen wir uns an, wie dein Körper wirklich funktioniert. Klar erklärt, mit Studien belegt, und ganz ohne Mythen.",
+ "guidance": 2.5,
+ "ziel_wpm": 150,
+ "gewaehlt": "2026-12-18: Nutzer wählte Stimme A, „ein bisschen tiefer, maskulin, Tempo gut“; T1 als Standard, T0/T2 als Alternativen in stimme/varianten/"
+}

@@ -35,7 +35,7 @@ ZIEL_WPM = A.ziel_wpm or float(REF.get("ziel_wpm", 150))
 KETTE = REF.get("klangkette", "handy")
 HINTS = [h.get("wort", "") for h in DOC.get("aussprache", []) if h.get("wort")]
 import hashlib
-VOICE_ID = hashlib.sha1(open(A.ref, "rb").read() + json.dumps([REF.get("text"), GUIDE], ensure_ascii=False).encode()).hexdigest()[:12]
+VOICE_ID = hashlib.sha1(open(A.ref, "rb").read() + json.dumps([REF.get("text"), GUIDE] + ([True] if REF.get("z_als_ts") else []), ensure_ascii=False).encode()).hexdigest()[:12]
 LEX = {k: v for k, v in json.load(open(f"{HERE}/lexikon_tts.json")).items() if not k.startswith("_")}
 OUT = A.out.rstrip("/")
 CD = f"{OUT}/tts/cache"
@@ -47,10 +47,15 @@ def cap_words(text):
     return [w.replace("*", "") for w in text.split()]
 
 def tts_text(text):
-    """Sprechfassung: Betonungs-Sternchen weg, Lexikon (ganze Wörter, auch in Bindestrich-Wörtern)."""
+    """Sprechfassung: Betonungs-Sternchen weg, Lexikon (ganze Wörter, auch in Bindestrich-Wörtern).
+    Mit "z_als_ts" in kanalstimme.json wird ein Z am Wortanfang als "Ts" geschrieben: Eine Kanalstimme mit englischer
+    Vorlage spricht das deutsche Z sonst oft wie S ("Sucker" statt "Zucker"); als "Tsucker" kommt es richtig."""
     t = text.replace("*", "")
     for k in sorted(LEX, key=len, reverse=True):
         t = re.sub(rf"(?<![\wÄÖÜäöüß]){re.escape(k)}(?![\wÄÖÜäöüß])", LEX[k], t)
+    if REF.get("z_als_ts"):
+        t = re.sub(r"(?<![\wÄÖÜäöüß])Z(?=[a-zäöüß])", "Ts", t)
+        t = re.sub(r"(?<![\wÄÖÜäöüß])z(?=[a-zäöüß])", "ts", t)
     return re.sub(r"\s+", " ", t).strip()
 
 ZAHL = {0: "null", 1: "eins", 2: "zwei", 3: "drei", 4: "vier", 5: "fünf", 6: "sechs", 7: "sieben", 8: "acht", 9: "neun", 10: "zehn",
@@ -145,7 +150,7 @@ def word_times(words, chars, dur):
 
 # ---------- Synthese ----------
 def synth(text, seed):
-    cmd = ["curl", "-s", "-m", "900", "-X", "POST", f"{A.url}/generate",
+    cmd = ["curl", "-s", "-m", "900", "-H", "Expect:", "-X", "POST", f"{A.url}/generate",
            "--form-string", "engine=voxcpm2", "--form-string", "language=German",
            "-F", f"ref_audio=@{A.ref}", "--form-string", f"ref_text={REF['text']}",
            "--form-string", f"text={text}", "--form-string", f"seed={seed}", "--form-string", f"guidance_scale={GUIDE}",
@@ -153,7 +158,8 @@ def synth(text, seed):
     t0 = time.time()
     r = subprocess.run(cmd, capture_output=True, text=True)
     head = open(f"{CD}/_h.txt").read() if os.path.exists(f"{CD}/_h.txt") else ""
-    if r.returncode or " 200 " not in head.split("\n", 1)[0]:
+    status = [l for l in head.splitlines() if l.startswith("HTTP/")]   # letzte Statuszeile zählt (vorher evtl. "100 Continue")
+    if r.returncode or not status or " 200 " not in status[-1] + " ":
         raise RuntimeError(f"VoiceStudio /generate fehlgeschlagen ({r.returncode}): {head[:200]} {open(f'{CD}/_take.wav', 'rb').read(300)!r}")
     y, sr = sf.read(f"{CD}/_take.wav", dtype="float32")
     if y.ndim > 1: y = y.mean(1)
