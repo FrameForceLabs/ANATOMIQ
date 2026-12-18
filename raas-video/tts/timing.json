@@ -1,0 +1,2700 @@
+{
+ "total": 221.546,
+ "segments": [
+  {
+   "id": "a1",
+   "scene": 0,
+   "cap": "Das Renin-Angiotensin-Aldosteron-System, kurz RAAS, steuert Blutdruck, Salz- und Wasserhaushalt.",
+   "say": "Das [[ reːnˈiːn aŋɡioːtɛnzˈiːn aldɔsteːrˈoːn ]]-System, kurz RAAS, steuert Blutdruck, Salz- und Wasserhaushalt.",
+   "start": 0.8,
+   "end": 6.652,
+   "words": [
+    [
+     "Das",
+     0.8,
+     0.987
+    ],
+    [
+     "Renin-Angiotensin-Aldosteron-System,",
+     0.987,
+     3.601
+    ],
+    [
+     "kurz",
+     3.601,
+     3.913
+    ],
+    [
+     "RAAS,",
+     3.913,
+     4.349
+    ],
+    [
+     "steuert",
+     4.349,
+     4.722
+    ],
+    [
+     "Blutdruck,",
+     4.722,
+     5.407
+    ],
+    [
+     "Salz-",
+     5.407,
+     5.718
+    ],
+    [
+     "und",
+     5.718,
+     5.905
+    ],
+    [
+     "Wasserhaushalt.",
+     5.905,
+     6.652
+    ]
+   ]
+  },
+  {
+   "id": "a2",
+   "scene": 0,
+   "cap": "Genau hier greifen viele der wichtigsten Blutdruckmedikamente an.",
+   "say": "Genau hier greifen viele der wichtigsten Blutdruckmedikamente an.",
+   "start": 7.032,
+   "end": 10.181,
+   "words": [
+    [
+     "Genau",
+     7.032,
+     7.299
+    ],
+    [
+     "hier",
+     7.299,
+     7.512
+    ],
+    [
+     "greifen",
+     7.512,
+     7.886
+    ],
+    [
+     "viele",
+     7.886,
+     8.153
+    ],
+    [
+     "der",
+     8.153,
+     8.313
+    ],
+    [
+     "wichtigsten",
+     8.313,
+     8.953
+    ],
+    [
+     "Blutdruckmedikamente",
+     8.953,
+     10.074
+    ],
+    [
+     "an.",
+     10.074,
+     10.181
+    ]
+   ]
+  },
+  {
+   "id": "b1",
+   "scene": 1,
+   "cap": "Alles beginnt in der Niere.",
+   "say": "Alles beginnt in der Niere.",
+   "start": 11.181,
+   "end": 12.443,
+   "words": [
+    [
+     "Alles",
+     11.181,
+     11.433
+    ],
+    [
+     "beginnt",
+     11.433,
+     11.812
+    ],
+    [
+     "in",
+     11.812,
+     11.938
+    ],
+    [
+     "der",
+     11.938,
+     12.127
+    ],
+    [
+     "Niere.",
+     12.127,
+     12.443
+    ]
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 1,
+   "cap": "Drei Signale lösen die Reninfreisetzung aus:",
+   "say": "Drei Signale lösen die [[ reːnˈiːnfraɪzɛtsʊŋ ]] aus:",
+   "start": 12.823,
+   "end": 15.155,
+   "words": [
+    [
+     "Drei",
+     12.823,
+     13.04
+    ],
+    [
+     "Signale",
+     13.04,
+     13.474
+    ],
+    [
+     "lösen",
+     13.474,
+     13.799
+    ],
+    [
+     "die",
+     13.799,
+     13.962
+    ],
+    [
+     "Reninfreisetzung",
+     13.962,
+     14.83
+    ],
+    [
+     "aus:",
+     14.83,
+     15.155
+    ]
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 1,
+   "cap": "ein sinkender Druck in der zuführenden Arteriole, wenig Kochsalz an der Macula densa und Sympathikus-Impulse über Beta-1-Rezeptoren.",
+   "say": "ein sinkender Druck in der zuführenden [[ aɾteːrjˈoːlə ]], wenig Kochsalz an der Macula densa und [[ zʏmpˈaːtiːkʊs ]]-Impulse über Beta-1-Rezeptoren.",
+   "start": 15.435,
+   "end": 22.663,
+   "words": [
+    [
+     "ein",
+     15.435,
+     15.602
+    ],
+    [
+     "sinkender",
+     15.602,
+     16.047
+    ],
+    [
+     "Druck",
+     16.047,
+     16.269
+    ],
+    [
+     "in",
+     16.269,
+     16.38
+    ],
+    [
+     "der",
+     16.38,
+     16.547
+    ],
+    [
+     "zuführenden",
+     16.547,
+     17.27
+    ],
+    [
+     "Arteriole,",
+     17.27,
+     18.104
+    ],
+    [
+     "wenig",
+     18.104,
+     18.493
+    ],
+    [
+     "Kochsalz",
+     18.493,
+     18.938
+    ],
+    [
+     "an",
+     18.938,
+     19.049
+    ],
+    [
+     "der",
+     19.049,
+     19.216
+    ],
+    [
+     "Macula",
+     19.216,
+     19.661
+    ],
+    [
+     "densa",
+     19.661,
+     19.994
+    ],
+    [
+     "und",
+     19.994,
+     20.161
+    ],
+    [
+     "Sympathikus-Impulse",
+     20.161,
+     21.162
+    ],
+    [
+     "über",
+     21.162,
+     21.384
+    ],
+    [
+     "Beta-1-Rezeptoren.",
+     21.384,
+     22.663
+    ]
+   ]
+  },
+  {
+   "id": "b4",
+   "scene": 1,
+   "cap": "Dann schütten die juxtaglomerulären Zellen das Enzym Renin ins Blut aus.",
+   "say": "Dann schütten die juxtaglomerulären Zellen das Enzym [[ reːnˈiːn ]] ins Blut aus.",
+   "start": 23.043,
+   "end": 26.684,
+   "words": [
+    [
+     "Dann",
+     23.043,
+     23.208
+    ],
+    [
+     "schütten",
+     23.208,
+     23.484
+    ],
+    [
+     "die",
+     23.484,
+     23.65
+    ],
+    [
+     "juxtaglomerulären",
+     23.65,
+     24.863
+    ],
+    [
+     "Zellen",
+     24.863,
+     25.194
+    ],
+    [
+     "das",
+     25.194,
+     25.36
+    ],
+    [
+     "Enzym",
+     25.36,
+     25.746
+    ],
+    [
+     "Renin",
+     25.746,
+     26.077
+    ],
+    [
+     "ins",
+     26.077,
+     26.243
+    ],
+    [
+     "Blut",
+     26.243,
+     26.518
+    ],
+    [
+     "aus.",
+     26.518,
+     26.684
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "scene": 2,
+   "cap": "Renin spaltet Angiotensinogen, ein Eiweiß aus der Leber, zu Angiotensin I – zehn Aminosäuren lang und kaum wirksam.",
+   "say": "[[ reːnˈiːn ]] spaltet [[ aŋɡioːtɛnziːnoːɡˈeːn ]], ein Eiweiß aus der Leber, zu [[ aŋɡioːtɛnzˈiːn ]] eins, zehn Aminosäuren lang und kaum wirksam.",
+   "start": 27.684,
+   "end": 34.782,
+   "words": [
+    [
+     "Renin",
+     27.684,
+     28.045
+    ],
+    [
+     "spaltet",
+     28.045,
+     28.466
+    ],
+    [
+     "Angiotensinogen,",
+     28.466,
+     29.789
+    ],
+    [
+     "ein",
+     29.789,
+     29.97
+    ],
+    [
+     "Eiweiß",
+     29.97,
+     30.331
+    ],
+    [
+     "aus",
+     30.331,
+     30.511
+    ],
+    [
+     "der",
+     30.511,
+     30.692
+    ],
+    [
+     "Leber,",
+     30.692,
+     31.173
+    ],
+    [
+     "zu",
+     31.173,
+     31.413
+    ],
+    [
+     "Angiotensin",
+     31.413,
+     32.256
+    ],
+    [
+     "I",
+     32.256,
+     32.376
+    ],
+    [
+     "–",
+     32.376,
+     32.617
+    ],
+    [
+     "zehn",
+     32.617,
+     32.917
+    ],
+    [
+     "Aminosäuren",
+     32.917,
+     33.699
+    ],
+    [
+     "lang",
+     33.699,
+     33.88
+    ],
+    [
+     "und",
+     33.88,
+     34.06
+    ],
+    [
+     "kaum",
+     34.06,
+     34.301
+    ],
+    [
+     "wirksam.",
+     34.301,
+     34.782
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "scene": 2,
+   "cap": "Das Angiotensin-Konversionsenzym ACE sitzt vor allem auf dem Endothel der Lungenkapillaren.",
+   "say": "Das [[ aŋɡioːtɛnzˈiːn ]]-Konversionsenzym ACE sitzt vor allem auf dem Endotheel der Lungenkapillaren.",
+   "start": 35.162,
+   "end": 40.403,
+   "words": [
+    [
+     "Das",
+     35.162,
+     35.345
+    ],
+    [
+     "Angiotensin-Konversionsenzym",
+     35.345,
+     37.417
+    ],
+    [
+     "ACE",
+     37.417,
+     37.661
+    ],
+    [
+     "sitzt",
+     37.661,
+     37.965
+    ],
+    [
+     "vor",
+     37.965,
+     38.148
+    ],
+    [
+     "allem",
+     38.148,
+     38.392
+    ],
+    [
+     "auf",
+     38.392,
+     38.575
+    ],
+    [
+     "dem",
+     38.575,
+     38.819
+    ],
+    [
+     "Endothel",
+     38.819,
+     39.306
+    ],
+    [
+     "der",
+     39.306,
+     39.489
+    ],
+    [
+     "Lungenkapillaren.",
+     39.489,
+     40.403
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "scene": 2,
+   "cap": "Es trennt zwei Aminosäuren ab – so entsteht Angiotensin II, das eigentliche Wirkhormon.",
+   "say": "Es trennt zwei Aminosäuren ab, so entsteht [[ aŋɡioːtɛnzˈiːn ]] zwei, das eigentliche Wirkhormon.",
+   "start": 40.783,
+   "end": 45.674,
+   "words": [
+    [
+     "Es",
+     40.783,
+     40.886
+    ],
+    [
+     "trennt",
+     40.886,
+     41.143
+    ],
+    [
+     "zwei",
+     41.143,
+     41.401
+    ],
+    [
+     "Aminosäuren",
+     41.401,
+     42.07
+    ],
+    [
+     "ab",
+     42.07,
+     42.173
+    ],
+    [
+     "–",
+     42.173,
+     42.379
+    ],
+    [
+     "so",
+     42.379,
+     42.533
+    ],
+    [
+     "entsteht",
+     42.533,
+     42.945
+    ],
+    [
+     "Angiotensin",
+     42.945,
+     43.666
+    ],
+    [
+     "II,",
+     43.666,
+     44.387
+    ],
+    [
+     "das",
+     44.387,
+     44.541
+    ],
+    [
+     "eigentliche",
+     44.541,
+     45.108
+    ],
+    [
+     "Wirkhormon.",
+     45.108,
+     45.674
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "scene": 2,
+   "cap": "Nebenbei baut ACE auch das gefäßerweiternde Bradykinin ab.",
+   "say": "Nebenbei baut ACE auch das gefäßerweiternde [[ bradyːkiːnˈiːn ]] ab.",
+   "start": 46.054,
+   "end": 49.741,
+   "words": [
+    [
+     "Nebenbei",
+     46.054,
+     46.68
+    ],
+    [
+     "baut",
+     46.68,
+     46.958
+    ],
+    [
+     "ACE",
+     46.958,
+     47.237
+    ],
+    [
+     "auch",
+     47.237,
+     47.445
+    ],
+    [
+     "das",
+     47.445,
+     47.654
+    ],
+    [
+     "gefäßerweiternde",
+     47.654,
+     48.767
+    ],
+    [
+     "Bradykinin",
+     48.767,
+     49.602
+    ],
+    [
+     "ab.",
+     49.602,
+     49.741
+    ]
+   ]
+  },
+  {
+   "id": "d1",
+   "scene": 3,
+   "cap": "Angiotensin II bindet an den AT1-Rezeptor.",
+   "say": "[[ aŋɡioːtɛnzˈiːn ]] zwei bindet an den AT1-Rezeptor.",
+   "start": 50.741,
+   "end": 53.659,
+   "words": [
+    [
+     "Angiotensin",
+     50.741,
+     51.458
+    ],
+    [
+     "II",
+     51.458,
+     52.021
+    ],
+    [
+     "bindet",
+     52.021,
+     52.328
+    ],
+    [
+     "an",
+     52.328,
+     52.43
+    ],
+    [
+     "den",
+     52.43,
+     52.635
+    ],
+    [
+     "AT1-Rezeptor.",
+     52.635,
+     53.659
+    ]
+   ]
+  },
+  {
+   "id": "d2",
+   "scene": 3,
+   "cap": "Die Arteriolen verengen sich, die Nebennierenrinde schüttet Aldosteron aus, Durst und ADH-Ausschüttung steigen.",
+   "say": "Die [[ aɾteːrjˈoːlən ]] verengen sich, die Nebennierenrinde schüttet [[ aldɔsteːrˈoːn ]] aus, Durst und A-D-H-Ausschüttung steigen.",
+   "start": 54.039,
+   "end": 59.888,
+   "words": [
+    [
+     "Die",
+     54.039,
+     54.206
+    ],
+    [
+     "Arteriolen",
+     54.206,
+     54.93
+    ],
+    [
+     "verengen",
+     54.93,
+     55.32
+    ],
+    [
+     "sich,",
+     55.32,
+     55.71
+    ],
+    [
+     "die",
+     55.71,
+     55.877
+    ],
+    [
+     "Nebennierenrinde",
+     55.877,
+     56.824
+    ],
+    [
+     "schüttet",
+     56.824,
+     57.103
+    ],
+    [
+     "Aldosteron",
+     57.103,
+     57.771
+    ],
+    [
+     "aus,",
+     57.771,
+     58.105
+    ],
+    [
+     "Durst",
+     58.105,
+     58.44
+    ],
+    [
+     "und",
+     58.44,
+     58.607
+    ],
+    [
+     "ADH-Ausschüttung",
+     58.607,
+     59.498
+    ],
+    [
+     "steigen.",
+     59.498,
+     59.888
+    ]
+   ]
+  },
+  {
+   "id": "d3",
+   "scene": 3,
+   "cap": "Aldosteron aktiviert im Sammelrohr Natriumkanäle und die Natrium-Kalium-Pumpe.",
+   "say": "[[ aldɔsteːrˈoːn ]] aktiviert im Sammelrohr Natriumkanäle und die Natrium-Kalium-Pumpe.",
+   "start": 60.268,
+   "end": 64.677,
+   "words": [
+    [
+     "Aldosteron",
+     60.268,
+     60.983
+    ],
+    [
+     "aktiviert",
+     60.983,
+     61.579
+    ],
+    [
+     "im",
+     61.579,
+     61.698
+    ],
+    [
+     "Sammelrohr",
+     61.698,
+     62.234
+    ],
+    [
+     "Natriumkanäle",
+     62.234,
+     63.128
+    ],
+    [
+     "und",
+     63.128,
+     63.307
+    ],
+    [
+     "die",
+     63.307,
+     63.485
+    ],
+    [
+     "Natrium-Kalium-Pumpe.",
+     63.485,
+     64.677
+    ]
+   ]
+  },
+  {
+   "id": "d4",
+   "scene": 3,
+   "cap": "Natrium und Wasser bleiben im Körper, Kalium wird ausgeschieden.",
+   "say": "Natrium und Wasser bleiben im Körper, Kalium wird ausgeschieden.",
+   "start": 65.057,
+   "end": 68.383,
+   "words": [
+    [
+     "Natrium",
+     65.057,
+     65.55
+    ],
+    [
+     "und",
+     65.55,
+     65.735
+    ],
+    [
+     "Wasser",
+     65.735,
+     65.981
+    ],
+    [
+     "bleiben",
+     65.981,
+     66.412
+    ],
+    [
+     "im",
+     66.412,
+     66.535
+    ],
+    [
+     "Körper,",
+     66.535,
+     67.028
+    ],
+    [
+     "Kalium",
+     67.028,
+     67.459
+    ],
+    [
+     "wird",
+     67.459,
+     67.705
+    ],
+    [
+     "ausgeschieden.",
+     67.705,
+     68.383
+    ]
+   ]
+  },
+  {
+   "id": "d5",
+   "scene": 3,
+   "cap": "Ergebnis: mehr Volumen, mehr Gefäßwiderstand, höherer Blutdruck.",
+   "say": "Ergebnis: mehr Volumen, mehr Gefäßwiderstand, höherer Blutdruck.",
+   "start": 68.763,
+   "end": 72.57,
+   "words": [
+    [
+     "Ergebnis:",
+     68.763,
+     69.488
+    ],
+    [
+     "mehr",
+     69.488,
+     69.73
+    ],
+    [
+     "Volumen,",
+     69.73,
+     70.395
+    ],
+    [
+     "mehr",
+     70.395,
+     70.636
+    ],
+    [
+     "Gefäßwiderstand,",
+     70.636,
+     71.724
+    ],
+    [
+     "höherer",
+     71.724,
+     72.087
+    ],
+    [
+     "Blutdruck.",
+     72.087,
+     72.57
+    ]
+   ]
+  },
+  {
+   "id": "d6",
+   "scene": 3,
+   "cap": "Langfristig fördert Angiotensin II außerdem Umbau und Fibrose in Herz, Gefäßen und Niere.",
+   "say": "Langfristig fördert [[ aŋɡioːtɛnzˈiːn ]] zwei außerdem Umbau und [[ fiːbrˈoːzə ]] in Herz, Gefäßen und Niere.",
+   "start": 72.95,
+   "end": 78.543,
+   "words": [
+    [
+     "Langfristig",
+     72.95,
+     73.619
+    ],
+    [
+     "fördert",
+     73.619,
+     73.983
+    ],
+    [
+     "Angiotensin",
+     73.983,
+     74.835
+    ],
+    [
+     "II",
+     74.835,
+     75.503
+    ],
+    [
+     "außerdem",
+     75.503,
+     75.99
+    ],
+    [
+     "Umbau",
+     75.99,
+     76.294
+    ],
+    [
+     "und",
+     76.294,
+     76.476
+    ],
+    [
+     "Fibrose",
+     76.476,
+     76.962
+    ],
+    [
+     "in",
+     76.962,
+     77.084
+    ],
+    [
+     "Herz,",
+     77.084,
+     77.57
+    ],
+    [
+     "Gefäßen",
+     77.57,
+     78.057
+    ],
+    [
+     "und",
+     78.057,
+     78.239
+    ],
+    [
+     "Niere.",
+     78.239,
+     78.543
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 4,
+   "cap": "Und hier setzen die Medikamente an.",
+   "say": "Und hier setzen die Medikamente an.",
+   "start": 79.543,
+   "end": 81.458,
+   "words": [
+    [
+     "Und",
+     79.543,
+     79.728
+    ],
+    [
+     "hier",
+     79.728,
+     79.975
+    ],
+    [
+     "setzen",
+     79.975,
+     80.346
+    ],
+    [
+     "die",
+     80.346,
+     80.531
+    ],
+    [
+     "Medikamente",
+     80.531,
+     81.334
+    ],
+    [
+     "an.",
+     81.334,
+     81.458
+    ]
+   ]
+  },
+  {
+   "id": "e2",
+   "scene": 4,
+   "cap": "Betablocker drosseln die Reninfreisetzung.",
+   "say": "[[ bˈeːːtaː ]]-Blocker drosseln die [[ reːnˈiːnfraɪzɛtsʊŋ ]].",
+   "start": 81.838,
+   "end": 84.064,
+   "words": [
+    [
+     "Betablocker",
+     81.838,
+     82.41
+    ],
+    [
+     "drosseln",
+     82.41,
+     82.856
+    ],
+    [
+     "die",
+     82.856,
+     83.046
+    ],
+    [
+     "Reninfreisetzung.",
+     83.046,
+     84.064
+    ]
+   ]
+  },
+  {
+   "id": "e3",
+   "scene": 4,
+   "cap": "Aliskiren hemmt Renin direkt.",
+   "say": "[[ aːlɪskˈiːrən ]] hemmt [[ reːnˈiːn ]] direkt.",
+   "start": 84.444,
+   "end": 86.086,
+   "words": [
+    [
+     "Aliskiren",
+     84.444,
+     85.052
+    ],
+    [
+     "hemmt",
+     85.052,
+     85.295
+    ],
+    [
+     "Renin",
+     85.295,
+     85.66
+    ],
+    [
+     "direkt.",
+     85.66,
+     86.086
+    ]
+   ]
+  },
+  {
+   "id": "e4",
+   "scene": 4,
+   "cap": "ACE-Hemmer wie Ramipril blockieren das Konversionsenzym: weniger Angiotensin II, weniger Aldosteron.",
+   "say": "ACE-Hemmer wie Ramipril blockieren das Konversionsenzym: weniger [[ aŋɡioːtɛnzˈiːn ]] zwei, weniger [[ aldɔsteːrˈoːn ]].",
+   "start": 86.466,
+   "end": 92.303,
+   "words": [
+    [
+     "ACE-Hemmer",
+     86.466,
+     87.086
+    ],
+    [
+     "wie",
+     87.086,
+     87.241
+    ],
+    [
+     "Ramipril",
+     87.241,
+     87.706
+    ],
+    [
+     "blockieren",
+     87.706,
+     88.171
+    ],
+    [
+     "das",
+     88.171,
+     88.326
+    ],
+    [
+     "Konversionsenzym:",
+     88.326,
+     89.514
+    ],
+    [
+     "weniger",
+     89.514,
+     89.875
+    ],
+    [
+     "Angiotensin",
+     89.875,
+     90.598
+    ],
+    [
+     "II,",
+     90.598,
+     91.322
+    ],
+    [
+     "weniger",
+     91.322,
+     91.683
+    ],
+    [
+     "Aldosteron.",
+     91.683,
+     92.303
+    ]
+   ]
+  },
+  {
+   "id": "e5",
+   "scene": 4,
+   "cap": "Weil auch Bradykinin langsamer abgebaut wird, kann ein trockener Reizhusten auftreten, selten ein Angioödem.",
+   "say": "Weil auch [[ bradyːkiːnˈiːn ]] langsamer abgebaut wird, kann ein trockener Reizhusten auftreten, selten ein [[ aŋɡioːøːdˈeːm ]].",
+   "start": 92.683,
+   "end": 98.456,
+   "words": [
+    [
+     "Weil",
+     92.683,
+     92.914
+    ],
+    [
+     "auch",
+     92.914,
+     93.087
+    ],
+    [
+     "Bradykinin",
+     93.087,
+     93.78
+    ],
+    [
+     "langsamer",
+     93.78,
+     94.242
+    ],
+    [
+     "abgebaut",
+     94.242,
+     94.704
+    ],
+    [
+     "wird,",
+     94.704,
+     95.108
+    ],
+    [
+     "kann",
+     95.108,
+     95.281
+    ],
+    [
+     "ein",
+     95.281,
+     95.454
+    ],
+    [
+     "trockener",
+     95.454,
+     95.858
+    ],
+    [
+     "Reizhusten",
+     95.858,
+     96.493
+    ],
+    [
+     "auftreten,",
+     96.493,
+     97.244
+    ],
+    [
+     "selten",
+     97.244,
+     97.59
+    ],
+    [
+     "ein",
+     97.59,
+     97.763
+    ],
+    [
+     "Angioödem.",
+     97.763,
+     98.456
+    ]
+   ]
+  },
+  {
+   "id": "e6",
+   "scene": 4,
+   "cap": "Sartane wie Candesartan blockieren den AT1-Rezeptor.",
+   "say": "[[ zarrtˈaːnə ]] wie [[ kandeːzarrtˈaːn ]] blockieren den AT1-Rezeptor.",
+   "start": 98.836,
+   "end": 102.179,
+   "words": [
+    [
+     "Sartane",
+     98.836,
+     99.305
+    ],
+    [
+     "wie",
+     99.305,
+     99.481
+    ],
+    [
+     "Candesartan",
+     99.481,
+     100.244
+    ],
+    [
+     "blockieren",
+     100.244,
+     100.771
+    ],
+    [
+     "den",
+     100.771,
+     101.006
+    ],
+    [
+     "AT1-Rezeptor.",
+     101.006,
+     102.179
+    ]
+   ]
+  },
+  {
+   "id": "e7",
+   "scene": 4,
+   "cap": "Angiotensin II ist zwar vorhanden, kann aber nicht wirken.",
+   "say": "[[ aŋɡioːtɛnzˈiːn ]] zwei ist zwar vorhanden, kann aber nicht wirken.",
+   "start": 102.559,
+   "end": 105.692,
+   "words": [
+    [
+     "Angiotensin",
+     102.559,
+     103.234
+    ],
+    [
+     "II",
+     103.234,
+     103.764
+    ],
+    [
+     "ist",
+     103.764,
+     103.909
+    ],
+    [
+     "zwar",
+     103.909,
+     104.198
+    ],
+    [
+     "vorhanden,",
+     104.198,
+     104.824
+    ],
+    [
+     "kann",
+     104.824,
+     104.969
+    ],
+    [
+     "aber",
+     104.969,
+     105.162
+    ],
+    [
+     "nicht",
+     105.162,
+     105.403
+    ],
+    [
+     "wirken.",
+     105.403,
+     105.692
+    ]
+   ]
+  },
+  {
+   "id": "e8",
+   "scene": 4,
+   "cap": "Bradykinin bleibt unberührt – Husten ist deshalb selten.",
+   "say": "[[ bradyːkiːnˈiːn ]] bleibt unberührt, Husten ist deshalb selten.",
+   "start": 106.072,
+   "end": 109.159,
+   "words": [
+    [
+     "Bradykinin",
+     106.072,
+     106.758
+    ],
+    [
+     "bleibt",
+     106.758,
+     107.101
+    ],
+    [
+     "unberührt",
+     107.101,
+     107.615
+    ],
+    [
+     "–",
+     107.615,
+     107.844
+    ],
+    [
+     "Husten",
+     107.844,
+     108.244
+    ],
+    [
+     "ist",
+     108.244,
+     108.416
+    ],
+    [
+     "deshalb",
+     108.416,
+     108.816
+    ],
+    [
+     "selten.",
+     108.816,
+     109.159
+    ]
+   ]
+  },
+  {
+   "id": "e9",
+   "scene": 4,
+   "cap": "Mineralokortikoid-Rezeptor-Antagonisten, kurz MRA, wie Spironolacton blockieren die Wirkung von Aldosteron.",
+   "say": "Mineralokortikoid-Rezeptor-[[ antaɡoːnˈɪstən ]], kurz MRA, wie [[ ʃpiːroːnoːlaktˈoːn ]] blockieren die Wirkung von [[ aldɔsteːrˈoːn ]].",
+   "start": 109.539,
+   "end": 115.744,
+   "words": [
+    [
+     "Mineralokortikoid-Rezeptor-Antagonisten,",
+     109.539,
+     112.191
+    ],
+    [
+     "kurz",
+     112.191,
+     112.456
+    ],
+    [
+     "MRA,",
+     112.456,
+     112.933
+    ],
+    [
+     "wie",
+     112.933,
+     113.092
+    ],
+    [
+     "Spironolacton",
+     113.092,
+     113.994
+    ],
+    [
+     "blockieren",
+     113.994,
+     114.471
+    ],
+    [
+     "die",
+     114.471,
+     114.63
+    ],
+    [
+     "Wirkung",
+     114.63,
+     114.948
+    ],
+    [
+     "von",
+     114.948,
+     115.108
+    ],
+    [
+     "Aldosteron.",
+     115.108,
+     115.744
+    ]
+   ]
+  },
+  {
+   "id": "f1",
+   "scene": 5,
+   "cap": "Diuretika greifen direkt im Nephron an – an verschiedenen Abschnitten.",
+   "say": "[[ diːuːrˈeːtiːkaː ]] greifen direkt im Nephron an, an verschiedenen Abschnitten.",
+   "start": 116.744,
+   "end": 120.542,
+   "words": [
+    [
+     "Diuretika",
+     116.744,
+     117.562
+    ],
+    [
+     "greifen",
+     117.562,
+     117.971
+    ],
+    [
+     "direkt",
+     117.971,
+     118.38
+    ],
+    [
+     "im",
+     118.38,
+     118.497
+    ],
+    [
+     "Nephron",
+     118.497,
+     118.964
+    ],
+    [
+     "an",
+     118.964,
+     119.081
+    ],
+    [
+     "–",
+     119.081,
+     119.315
+    ],
+    [
+     "an",
+     119.315,
+     119.432
+    ],
+    [
+     "verschiedenen",
+     119.432,
+     120.075
+    ],
+    [
+     "Abschnitten.",
+     120.075,
+     120.542
+    ]
+   ]
+  },
+  {
+   "id": "f2",
+   "scene": 5,
+   "cap": "Schleifendiuretika wie Furosemid hemmen in der Henle-Schleife den Natrium-Kalium-2-Chlorid-Kotransporter.",
+   "say": "Schleifen[[ diːuːrˈeːtiːkaː ]] wie Furosemid hemmen in der Henle-Schleife den Natrium-Kalium-2-Chlorid-[[ koːtranspˈɔɾtɜ ]].",
+   "start": 120.922,
+   "end": 126.857,
+   "words": [
+    [
+     "Schleifendiuretika",
+     120.922,
+     122.144
+    ],
+    [
+     "wie",
+     122.144,
+     122.318
+    ],
+    [
+     "Furosemid",
+     122.318,
+     123.075
+    ],
+    [
+     "hemmen",
+     123.075,
+     123.366
+    ],
+    [
+     "in",
+     123.366,
+     123.482
+    ],
+    [
+     "der",
+     123.482,
+     123.657
+    ],
+    [
+     "Henle-Schleife",
+     123.657,
+     124.297
+    ],
+    [
+     "den",
+     124.297,
+     124.53
+    ],
+    [
+     "Natrium-Kalium-2-Chlorid-Kotransporter.",
+     124.53,
+     126.857
+    ]
+   ]
+  },
+  {
+   "id": "f3",
+   "scene": 5,
+   "cap": "Sie wirken am stärksten.",
+   "say": "Sie wirken am stärksten.",
+   "start": 127.237,
+   "end": 128.502,
+   "words": [
+    [
+     "Sie",
+     127.237,
+     127.427
+    ],
+    [
+     "wirken",
+     127.427,
+     127.806
+    ],
+    [
+     "am",
+     127.806,
+     127.933
+    ],
+    [
+     "stärksten.",
+     127.933,
+     128.502
+    ]
+   ]
+  },
+  {
+   "id": "f4",
+   "scene": 5,
+   "cap": "Thiazide wie Hydrochlorothiazid hemmen im distalen Tubulus den Natrium-Chlorid-Kotransporter.",
+   "say": "Thiazide wie Hydroklorothiazid hemmen im distalen Tubulus den Natrium-Chlorid-[[ koːtranspˈɔɾtɜ ]].",
+   "start": 128.882,
+   "end": 134.239,
+   "words": [
+    [
+     "Thiazide",
+     128.882,
+     129.477
+    ],
+    [
+     "wie",
+     129.477,
+     129.656
+    ],
+    [
+     "Hydrochlorothiazid",
+     129.656,
+     130.846
+    ],
+    [
+     "hemmen",
+     130.846,
+     131.144
+    ],
+    [
+     "im",
+     131.144,
+     131.263
+    ],
+    [
+     "distalen",
+     131.263,
+     131.799
+    ],
+    [
+     "Tubulus",
+     131.799,
+     132.334
+    ],
+    [
+     "den",
+     132.334,
+     132.572
+    ],
+    [
+     "Natrium-Chlorid-Kotransporter.",
+     132.572,
+     134.239
+    ]
+   ]
+  },
+  {
+   "id": "f5",
+   "scene": 5,
+   "cap": "Kaliumsparende Diuretika wie Amilorid blockieren im Sammelrohr den epithelialen Natriumkanal.",
+   "say": "Kalium-sparende [[ diːuːrˈeːtiːkaː ]] wie Amilorid blockieren im Sammelrohr den epithelialen Natriumkanal.",
+   "start": 134.619,
+   "end": 139.822,
+   "words": [
+    [
+     "Kaliumsparende",
+     134.619,
+     135.477
+    ],
+    [
+     "Diuretika",
+     135.477,
+     136.228
+    ],
+    [
+     "wie",
+     136.228,
+     136.389
+    ],
+    [
+     "Amilorid",
+     136.389,
+     136.979
+    ],
+    [
+     "blockieren",
+     136.979,
+     137.462
+    ],
+    [
+     "im",
+     137.462,
+     137.569
+    ],
+    [
+     "Sammelrohr",
+     137.569,
+     138.052
+    ],
+    [
+     "den",
+     138.052,
+     138.266
+    ],
+    [
+     "epithelialen",
+     138.266,
+     139.071
+    ],
+    [
+     "Natriumkanal.",
+     139.071,
+     139.822
+    ]
+   ]
+  },
+  {
+   "id": "f6",
+   "scene": 5,
+   "cap": "Schleifendiuretika und Thiazide führen zu Kaliumverlust.",
+   "say": "Schleifen[[ diːuːrˈeːtiːkaː ]] und Thiazide führen zu Kaliumverlust.",
+   "start": 140.202,
+   "end": 143.304,
+   "words": [
+    [
+     "Schleifendiuretika",
+     140.202,
+     141.345
+    ],
+    [
+     "und",
+     141.345,
+     141.508
+    ],
+    [
+     "Thiazide",
+     141.508,
+     142.052
+    ],
+    [
+     "führen",
+     142.052,
+     142.379
+    ],
+    [
+     "zu",
+     142.379,
+     142.596
+    ],
+    [
+     "Kaliumverlust.",
+     142.596,
+     143.304
+    ]
+   ]
+  },
+  {
+   "id": "f7",
+   "scene": 5,
+   "cap": "Und: Der Volumenverlust aktiviert reflektorisch das RAAS.",
+   "say": "Und: Der Volumenverlust aktiviert reflektorisch das RAAS.",
+   "start": 143.684,
+   "end": 146.844,
+   "words": [
+    [
+     "Und:",
+     143.684,
+     144.042
+    ],
+    [
+     "Der",
+     144.042,
+     144.221
+    ],
+    [
+     "Volumenverlust",
+     144.221,
+     145.115
+    ],
+    [
+     "aktiviert",
+     145.115,
+     145.711
+    ],
+    [
+     "reflektorisch",
+     145.711,
+     146.427
+    ],
+    [
+     "das",
+     146.427,
+     146.605
+    ],
+    [
+     "RAAS.",
+     146.605,
+     146.844
+    ]
+   ]
+  },
+  {
+   "id": "g1",
+   "scene": 6,
+   "cap": "Deshalb ergänzen sich RAS-Blocker und Diuretika so gut.",
+   "say": "Deshalb ergänzen sich Ras-Blocker und [[ diːuːrˈeːtiːkaː ]] so gut.",
+   "start": 147.844,
+   "end": 150.647,
+   "words": [
+    [
+     "Deshalb",
+     147.844,
+     148.201
+    ],
+    [
+     "ergänzen",
+     148.201,
+     148.659
+    ],
+    [
+     "sich",
+     148.659,
+     148.863
+    ],
+    [
+     "RAS-Blocker",
+     148.863,
+     149.424
+    ],
+    [
+     "und",
+     149.424,
+     149.577
+    ],
+    [
+     "Diuretika",
+     149.577,
+     150.29
+    ],
+    [
+     "so",
+     150.29,
+     150.443
+    ],
+    [
+     "gut.",
+     150.443,
+     150.647
+    ]
+   ]
+  },
+  {
+   "id": "g2",
+   "scene": 6,
+   "cap": "Das Diuretikum aktiviert das RAAS – der ACE-Hemmer oder das Sartan blockiert diese Gegenregulation und gleicht den Kaliumverlust teilweise aus.",
+   "say": "Das [[ diːuːrˈeːtiːkʊm ]] aktiviert das RAAS, der ACE-Hemmer oder das Sartan blockiert diese Gegenregulation und gleicht den Kaliumverlust teilweise aus.",
+   "start": 151.027,
+   "end": 158.723,
+   "words": [
+    [
+     "Das",
+     151.027,
+     151.193
+    ],
+    [
+     "Diuretikum",
+     151.193,
+     151.968
+    ],
+    [
+     "aktiviert",
+     151.968,
+     152.522
+    ],
+    [
+     "das",
+     152.522,
+     152.688
+    ],
+    [
+     "RAAS",
+     152.688,
+     152.909
+    ],
+    [
+     "–",
+     152.909,
+     153.131
+    ],
+    [
+     "der",
+     153.131,
+     153.297
+    ],
+    [
+     "ACE-Hemmer",
+     153.297,
+     153.961
+    ],
+    [
+     "oder",
+     153.961,
+     154.183
+    ],
+    [
+     "das",
+     154.183,
+     154.349
+    ],
+    [
+     "Sartan",
+     154.349,
+     154.737
+    ],
+    [
+     "blockiert",
+     154.737,
+     155.179
+    ],
+    [
+     "diese",
+     155.179,
+     155.456
+    ],
+    [
+     "Gegenregulation",
+     155.456,
+     156.564
+    ],
+    [
+     "und",
+     156.564,
+     156.73
+    ],
+    [
+     "gleicht",
+     156.73,
+     157.117
+    ],
+    [
+     "den",
+     157.117,
+     157.339
+    ],
+    [
+     "Kaliumverlust",
+     157.339,
+     158.059
+    ],
+    [
+     "teilweise",
+     158.059,
+     158.557
+    ],
+    [
+     "aus.",
+     158.557,
+     158.723
+    ]
+   ]
+  },
+  {
+   "id": "g3",
+   "scene": 6,
+   "cap": "Die Kombination gehört zu den bevorzugten Startkombinationen der Leitlinien, am besten in einer einzigen Tablette.",
+   "say": "Die Kombination gehört zu den bevorzugten Startkombinationen der Leitlinien, am besten in einer einzigen Tablette.",
+   "start": 159.103,
+   "end": 165.073,
+   "words": [
+    [
+     "Die",
+     159.103,
+     159.26
+    ],
+    [
+     "Kombination",
+     159.26,
+     159.993
+    ],
+    [
+     "gehört",
+     159.993,
+     160.307
+    ],
+    [
+     "zu",
+     160.307,
+     160.517
+    ],
+    [
+     "den",
+     160.517,
+     160.726
+    ],
+    [
+     "bevorzugten",
+     160.726,
+     161.46
+    ],
+    [
+     "Startkombinationen",
+     161.46,
+     162.559
+    ],
+    [
+     "der",
+     162.559,
+     162.716
+    ],
+    [
+     "Leitlinien,",
+     162.716,
+     163.502
+    ],
+    [
+     "am",
+     163.502,
+     163.607
+    ],
+    [
+     "besten",
+     163.607,
+     163.921
+    ],
+    [
+     "in",
+     163.921,
+     164.026
+    ],
+    [
+     "einer",
+     164.026,
+     164.235
+    ],
+    [
+     "einzigen",
+     164.235,
+     164.706
+    ],
+    [
+     "Tablette.",
+     164.706,
+     165.073
+    ]
+   ]
+  },
+  {
+   "id": "g4",
+   "scene": 6,
+   "cap": "ACE-Hemmer plus Sartan dagegen: In der ONTARGET-Studie mit über 25.000 Patienten brachte die doppelte Blockade keinen Zusatznutzen.",
+   "say": "ACE-Hemmer plus Sartan dagegen: In der Onn-Target-Studie mit über fünfundzwanzigtausend Patienten brachte die doppelte Blockade keinen [[ tsˈuːzatsnʊtsən ]].",
+   "start": 165.453,
+   "end": 172.833,
+   "words": [
+    [
+     "ACE-Hemmer",
+     165.453,
+     166.086
+    ],
+    [
+     "plus",
+     166.086,
+     166.296
+    ],
+    [
+     "Sartan",
+     166.296,
+     166.665
+    ],
+    [
+     "dagegen:",
+     166.665,
+     167.245
+    ],
+    [
+     "In",
+     167.245,
+     167.351
+    ],
+    [
+     "der",
+     167.351,
+     167.509
+    ],
+    [
+     "ONTARGET-Studie",
+     167.509,
+     168.352
+    ],
+    [
+     "mit",
+     168.352,
+     168.511
+    ],
+    [
+     "über",
+     168.511,
+     168.721
+    ],
+    [
+     "25.000",
+     168.721,
+     169.987
+    ],
+    [
+     "Patienten",
+     169.987,
+     170.514
+    ],
+    [
+     "brachte",
+     170.514,
+     170.83
+    ],
+    [
+     "die",
+     170.83,
+     170.988
+    ],
+    [
+     "doppelte",
+     170.988,
+     171.357
+    ],
+    [
+     "Blockade",
+     171.357,
+     171.779
+    ],
+    [
+     "keinen",
+     171.779,
+     172.095
+    ],
+    [
+     "Zusatznutzen.",
+     172.095,
+     172.833
+    ]
+   ]
+  },
+  {
+   "id": "g5",
+   "scene": 6,
+   "cap": "Dafür traten häufiger Hyperkaliämie, Hypotonie und Nierenfunktionsstörungen auf.",
+   "say": "Dafür traten häufiger [[ hyːpɜkaːliːɛːmˈiː ]], Hypotonie und Nierenfunktionsstörungen auf.",
+   "start": 173.213,
+   "end": 177.662,
+   "words": [
+    [
+     "Dafür",
+     173.213,
+     173.589
+    ],
+    [
+     "traten",
+     173.589,
+     173.964
+    ],
+    [
+     "häufiger",
+     173.964,
+     174.339
+    ],
+    [
+     "Hyperkaliämie,",
+     174.339,
+     175.304
+    ],
+    [
+     "Hypotonie",
+     175.304,
+     175.947
+    ],
+    [
+     "und",
+     175.947,
+     176.108
+    ],
+    [
+     "Nierenfunktionsstörungen",
+     176.108,
+     177.502
+    ],
+    [
+     "auf.",
+     177.502,
+     177.662
+    ]
+   ]
+  },
+  {
+   "id": "g6",
+   "scene": 6,
+   "cap": "Sie wird nicht empfohlen – ebenso wenig Aliskiren zusätzlich zu ACE-Hemmer oder Sartan.",
+   "say": "Sie wird nicht empfohlen, ebenso wenig [[ aːlɪskˈiːrən ]] zusätzlich zu ACE-Hemmer oder Sartan.",
+   "start": 178.042,
+   "end": 182.591,
+   "words": [
+    [
+     "Sie",
+     178.042,
+     178.196
+    ],
+    [
+     "wird",
+     178.196,
+     178.4
+    ],
+    [
+     "nicht",
+     178.4,
+     178.656
+    ],
+    [
+     "empfohlen",
+     178.656,
+     179.116
+    ],
+    [
+     "–",
+     179.116,
+     179.32
+    ],
+    [
+     "ebenso",
+     179.32,
+     179.729
+    ],
+    [
+     "wenig",
+     179.729,
+     180.087
+    ],
+    [
+     "Aliskiren",
+     180.087,
+     180.598
+    ],
+    [
+     "zusätzlich",
+     180.598,
+     181.211
+    ],
+    [
+     "zu",
+     181.211,
+     181.416
+    ],
+    [
+     "ACE-Hemmer",
+     181.416,
+     182.029
+    ],
+    [
+     "oder",
+     182.029,
+     182.234
+    ],
+    [
+     "Sartan.",
+     182.234,
+     182.591
+    ]
+   ]
+  },
+  {
+   "id": "h1",
+   "scene": 7,
+   "cap": "Bei Herzinsuffizienz mit reduzierter Pumpfunktion senkt ein MRA zusätzlich zum RAS-Blocker die Sterblichkeit.",
+   "say": "Bei Herzinsuffizienz mit reduzierter Pumpfunktion senkt ein MRA zusätzlich zum Ras-Blocker die Sterblichkeit.",
+   "start": 183.591,
+   "end": 189.26,
+   "words": [
+    [
+     "Bei",
+     183.591,
+     183.746
+    ],
+    [
+     "Herzinsuffizienz",
+     183.746,
+     184.777
+    ],
+    [
+     "mit",
+     184.777,
+     184.931
+    ],
+    [
+     "reduzierter",
+     184.931,
+     185.601
+    ],
+    [
+     "Pumpfunktion",
+     185.601,
+     186.323
+    ],
+    [
+     "senkt",
+     186.323,
+     186.58
+    ],
+    [
+     "ein",
+     186.58,
+     186.735
+    ],
+    [
+     "MRA",
+     186.735,
+     187.044
+    ],
+    [
+     "zusätzlich",
+     187.044,
+     187.663
+    ],
+    [
+     "zum",
+     187.663,
+     187.869
+    ],
+    [
+     "RAS-Blocker",
+     187.869,
+     188.436
+    ],
+    [
+     "die",
+     188.436,
+     188.59
+    ],
+    [
+     "Sterblichkeit.",
+     188.59,
+     189.26
+    ]
+   ]
+  },
+  {
+   "id": "h2",
+   "scene": 7,
+   "cap": "Kalium und Nierenwerte müssen dabei engmaschig kontrolliert werden.",
+   "say": "Kalium und Nierenwerte müssen dabei engmaschig kontrolliert werden.",
+   "start": 189.64,
+   "end": 192.876,
+   "words": [
+    [
+     "Kalium",
+     189.64,
+     190.031
+    ],
+    [
+     "und",
+     190.031,
+     190.198
+    ],
+    [
+     "Nierenwerte",
+     190.198,
+     190.868
+    ],
+    [
+     "müssen",
+     190.868,
+     191.147
+    ],
+    [
+     "dabei",
+     191.147,
+     191.481
+    ],
+    [
+     "engmaschig",
+     191.481,
+     191.928
+    ],
+    [
+     "kontrolliert",
+     191.928,
+     192.542
+    ],
+    [
+     "werden.",
+     192.542,
+     192.876
+    ]
+   ]
+  },
+  {
+   "id": "h3",
+   "scene": 7,
+   "cap": "Vorsicht bei Schmerzmitteln wie Ibuprofen oder Diclofenac.",
+   "say": "Vorsicht bei Schmerzmitteln wie [[ iːbuːproːfˈeːn ]] oder [[ diːkloːfeːnˈak ]].",
+   "start": 193.256,
+   "end": 196.504,
+   "words": [
+    [
+     "Vorsicht",
+     193.256,
+     193.798
+    ],
+    [
+     "bei",
+     193.798,
+     193.978
+    ],
+    [
+     "Schmerzmitteln",
+     193.978,
+     194.7
+    ],
+    [
+     "wie",
+     194.7,
+     194.88
+    ],
+    [
+     "Ibuprofen",
+     194.88,
+     195.542
+    ],
+    [
+     "oder",
+     195.542,
+     195.783
+    ],
+    [
+     "Diclofenac.",
+     195.783,
+     196.504
+    ]
+   ]
+  },
+  {
+   "id": "h4",
+   "scene": 7,
+   "cap": "Sie hemmen gefäßerweiternde Prostaglandine – die zuführende Arteriole verengt sich.",
+   "say": "Sie hemmen gefäßerweiternde Prostaglandine, die zuführende [[ aɾteːrjˈoːlə ]] verengt sich.",
+   "start": 196.884,
+   "end": 201.394,
+   "words": [
+    [
+     "Sie",
+     196.884,
+     197.051
+    ],
+    [
+     "hemmen",
+     197.051,
+     197.33
+    ],
+    [
+     "gefäßerweiternde",
+     197.33,
+     198.221
+    ],
+    [
+     "Prostaglandine",
+     198.221,
+     199.111
+    ],
+    [
+     "–",
+     199.111,
+     199.334
+    ],
+    [
+     "die",
+     199.334,
+     199.501
+    ],
+    [
+     "zuführende",
+     199.501,
+     200.169
+    ],
+    [
+     "Arteriole",
+     200.169,
+     200.838
+    ],
+    [
+     "verengt",
+     200.838,
+     201.172
+    ],
+    [
+     "sich.",
+     201.172,
+     201.394
+    ]
+   ]
+  },
+  {
+   "id": "h5",
+   "scene": 7,
+   "cap": "Der RAS-Blocker weitet die abführende, das Diuretikum senkt das Volumen.",
+   "say": "Der Ras-Blocker weitet die abführende, das [[ diːuːrˈeːtiːkʊm ]] senkt das Volumen.",
+   "start": 201.774,
+   "end": 205.442,
+   "words": [
+    [
+     "Der",
+     201.774,
+     201.934
+    ],
+    [
+     "RAS-Blocker",
+     201.934,
+     202.519
+    ],
+    [
+     "weitet",
+     202.519,
+     202.838
+    ],
+    [
+     "die",
+     202.838,
+     202.997
+    ],
+    [
+     "abführende,",
+     202.997,
+     203.688
+    ],
+    [
+     "das",
+     203.688,
+     203.848
+    ],
+    [
+     "Diuretikum",
+     203.848,
+     204.592
+    ],
+    [
+     "senkt",
+     204.592,
+     204.858
+    ],
+    [
+     "das",
+     204.858,
+     205.017
+    ],
+    [
+     "Volumen.",
+     205.017,
+     205.442
+    ]
+   ]
+  },
+  {
+   "id": "h6",
+   "scene": 7,
+   "cap": "Der Filtrationsdruck im Glomerulus bricht ein.",
+   "say": "Der [[ fɪltratsjˈoːnsdrʊk ]] im [[ ɡloːmˈeːruːlʊs ]] bricht ein.",
+   "start": 205.822,
+   "end": 208.331,
+   "words": [
+    [
+     "Der",
+     205.822,
+     205.993
+    ],
+    [
+     "Filtrationsdruck",
+     205.993,
+     206.963
+    ],
+    [
+     "im",
+     206.963,
+     207.077
+    ],
+    [
+     "Glomerulus",
+     207.077,
+     207.818
+    ],
+    [
+     "bricht",
+     207.818,
+     208.16
+    ],
+    [
+     "ein.",
+     208.16,
+     208.331
+    ]
+   ]
+  },
+  {
+   "id": "h7",
+   "scene": 7,
+   "cap": "Dieses sogenannte „Triple Whammy“ kann ein akutes Nierenversagen auslösen.",
+   "say": "Dieses sogenannte Trippel-Wämmi kann ein akutes Nierenversagen auslösen.",
+   "start": 208.711,
+   "end": 212.432,
+   "words": [
+    [
+     "Dieses",
+     208.711,
+     209.066
+    ],
+    [
+     "sogenannte",
+     209.066,
+     209.656
+    ],
+    [
+     "„Triple",
+     209.656,
+     210.011
+    ],
+    [
+     "Whammy“",
+     210.011,
+     210.306
+    ],
+    [
+     "kann",
+     210.306,
+     210.483
+    ],
+    [
+     "ein",
+     210.483,
+     210.66
+    ],
+    [
+     "akutes",
+     210.66,
+     211.074
+    ],
+    [
+     "Nierenversagen",
+     211.074,
+     211.901
+    ],
+    [
+     "auslösen.",
+     211.901,
+     212.432
+    ]
+   ]
+  },
+  {
+   "id": "i1",
+   "scene": 8,
+   "cap": "Hier alle Angriffspunkte im Überblick.",
+   "say": "Hier alle Angriffspunkte im Überblick.",
+   "start": 213.432,
+   "end": 215.213,
+   "words": [
+    [
+     "Hier",
+     213.432,
+     213.67
+    ],
+    [
+     "alle",
+     213.67,
+     213.848
+    ],
+    [
+     "Angriffspunkte",
+     213.848,
+     214.62
+    ],
+    [
+     "im",
+     214.62,
+     214.738
+    ],
+    [
+     "Überblick.",
+     214.738,
+     215.213
+    ]
+   ]
+  },
+  {
+   "id": "i2",
+   "scene": 8,
+   "cap": "Wichtig: Dieses Video ersetzt keine ärztliche Beratung.",
+   "say": "Wichtig: Dieses Video ersetzt keine ärztliche Beratung.",
+   "start": 215.593,
+   "end": 218.546,
+   "words": [
+    [
+     "Wichtig:",
+     215.593,
+     216.195
+    ],
+    [
+     "Dieses",
+     216.195,
+     216.523
+    ],
+    [
+     "Video",
+     216.523,
+     216.96
+    ],
+    [
+     "ersetzt",
+     216.96,
+     217.343
+    ],
+    [
+     "keine",
+     217.343,
+     217.617
+    ],
+    [
+     "ärztliche",
+     217.617,
+     218.164
+    ],
+    [
+     "Beratung.",
+     218.164,
+     218.546
+    ]
+   ]
+  }
+ ]
+}

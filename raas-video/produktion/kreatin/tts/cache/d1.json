@@ -1,0 +1,21 @@
+{
+ "id": "d1",
+ "say": "Der Mythos „Kreatin macht schlauer“ hält den Daten also nicht stand.",
+ "cap": "Der Mythos „Kreatin macht schlauer“ hält den Daten also nicht stand.",
+ "score": 1.0,
+ "asr": "Der Mythos Kreatin macht schlauer, hält den Daten also nicht stand.",
+ "versuche": [
+  {
+   "seed": 1149,
+   "score": 1.0,
+   "unklar": [],
+   "dauer": 3.81,
+   "rechenzeit": 23.8,
+   "asr": "Der Mythos Kreatin macht schlauer, hält den Daten also nicht stand."
+  }
+ ],
+ "emph": [
+  "schlauer“"
+ ],
+ "stimme": "ca1e84655b30"
+}

@@ -1,0 +1,28 @@
+[
+ {"id": "h1", "scene": 0, "text": "Deine *Leberwerte* sind zu hoch, obwohl du kaum Alkohol trinkst?"},
+ {"id": "h2", "scene": 0, "text": "Das kann am *Training* liegen. Oder an *Tabletten*."},
+
+ {"id": "a1", "scene": 1, "text": "*ALT* sitzt vor allem in Leberzellen. Gehen sie kaputt, landet es im *Blut*."},
+ {"id": "a2", "scene": 1, "text": "*AST* steckt zusätzlich in *Muskeln* und im Herz."},
+ {"id": "a3", "scene": 1, "text": "Deshalb steigen beide nach hartem Training. In einer Studie noch *eine Woche* danach."},
+ {"id": "a4", "scene": 1, "text": "*GGT* sitzt in Leber und Gallenwegen, nicht im Muskel. Es steigt bei *Alkohol* und wenn sich Galle *staut*."},
+ {"id": "a5", "scene": 1, "text": "Deshalb wird oft die *CK* mitgemessen, der Muskelwert."},
+
+ {"id": "b1", "scene": 2, "text": "Warum gerade Tabletten? Wegen des *First Pass*."},
+ {"id": "b2", "scene": 2, "text": "Alles, was du schluckst, fließt vom Darm über die Pfortader *zuerst* durch die Leber."},
+ {"id": "b3", "scene": 2, "text": "Und die baut normales Testosteron fast *komplett* ab, bevor es wirken kann."},
+ {"id": "b4", "scene": 2, "text": "Der Trick: eine *Methylgruppe* an Position 17. Das nennt man *17α-Alkylierung*."},
+ {"id": "b5", "scene": 2, "text": "Sie *blockiert* den Abbau. Der Wirkstoff überlebt die Leber und wirkt als Tablette."},
+ {"id": "b6", "scene": 2, "text": "Der Preis: Die Leber bekommt die *volle Ladung* ab."},
+ {"id": "b7", "scene": 2, "text": "Testosteron-Undecanoat nimmt einen Umweg: in Fetttröpfchen über die *Lymphe*, an der Leber vorbei."},
+
+ {"id": "c1", "scene": 3, "text": "17α-alkylierte Steroide hängen mit *vier* Leberschäden zusammen."},
+ {"id": "c2", "scene": 3, "text": "Leicht erhöhte Werte. Ein *Gallenstau* mit Gelbsucht. Blutgefüllte *Hohlräume*. Und *Tumoren*, meist gutartig, selten Krebs."},
+ {"id": "c3", "scene": 3, "text": "Der Gallenstau ist tückisch: Die GGT bleibt oft fast *normal*. Das *Bilirubin* schießt hoch."},
+ {"id": "c4", "scene": 3, "text": "In Spanien stieg der Anteil von Anabolika an allen Medikamenten-Leberschäden von unter *einem* auf *acht* Prozent."},
+ {"id": "c5", "scene": 3, "text": "Meist junge Männer um die 30. Bei extremem Bilirubin drohte sogar ein *Nierenversagen*."},
+
+ {"id": "d1", "scene": 4, "text": "Spritzen und Gele umgehen den First Pass. Leberschäden sind dort *selten*. Blutwerte und Herz trifft es trotzdem."},
+ {"id": "d2", "scene": 4, "text": "Gelbe Augen, dunkler Urin, starker Juckreiz? Dann sofort zum *Arzt*."},
+ {"id": "d3", "scene": 4, "text": "Teil drei: die *Niere*. Und warum Kreatinin bei Kraftsportlern *lügt*."}
+]

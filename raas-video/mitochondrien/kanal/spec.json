@@ -1,0 +1,116 @@
+{
+ "id": "mitochondrien",
+ "src": "/home/user/raas-video/mitochondrien/out/mitochondrien_tiktok.mp4",
+ "cover_at": 9.8,
+ "title": "Mitochondrien: Alter, Anabolika und NMN",
+ "hook": "Ab 4. Januar ist NMN in der EU erlaubt – macht es deine Zellkraftwerke wirklich wieder jung?",
+ "desc": "Wie Mitochondrien Energie liefern und warum NAD⁺ dabei ein Shuttle ist, kein Treibstoff. Warum die Kraftwerke im Alter nachlassen: Müllabfuhr (Mitophagie), Neubau-Schalter PGC-1α und das Enzym CD38. Was Anabolika in Herz, Leber und Gehirn anrichten – Labor- und Menschendaten klar getrennt. Dazu die drei NAD⁺-Vorstufen Niacinamid (B3), NR und NMN, was Studien am Menschen zeigen, ein Mythos, das 4PY-Risiko und die neue EU-Rechtslage. Nur Aufklärung: keine Einnahmeempfehlung, keine Dosierungen.",
+ "tags": [
+  "mitochondrien",
+  "nad",
+  "nmn",
+  "anabolika",
+  "longevity",
+  "medizinerklärt"
+ ],
+ "chapters": [
+  {
+   "t": 0,
+   "l": "NMN ab Januar erlaubt"
+  },
+  {
+   "t": 10.31,
+   "l": "Kraftwerk & Shuttle"
+  },
+  {
+   "t": 25.7,
+   "l": "Warum sie altern"
+  },
+  {
+   "t": 55.7,
+   "l": "Anabolika"
+  },
+  {
+   "t": 86.04,
+   "l": "NAD⁺ auffüllen?"
+  },
+  {
+   "t": 105.32,
+   "l": "Studien am Menschen"
+  },
+  {
+   "t": 129.12,
+   "l": "Mythos & Risiko"
+  },
+  {
+   "t": 147.96,
+   "l": "Rechtslage & Fazit"
+  }
+ ],
+ "sources": [
+  {
+   "t": "Miwa et al. 2022, J Clin Invest (Review)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/35775483/"
+  },
+  {
+   "t": "Covarrubias et al. 2020, Nat Metab (Maus, CD38)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/33199924/"
+  },
+  {
+   "t": "Chini et al. 2020, Nat Metab (Maus, CD38)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/33199925/"
+  },
+  {
+   "t": "Zaugg et al. 2001, J Cell Physiol (Labor)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/11241353/"
+  },
+  {
+   "t": "Baggish et al. 2017, Circulation",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/28533317/"
+  },
+  {
+   "t": "Agriesti et al. 2020, Sci Rep (Labor, HepG2)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/32041983/"
+  },
+  {
+   "t": "Estrada et al. 2006, J Biol Chem (Labor)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/16803879/"
+  },
+  {
+   "t": "Kanayama et al. 2013, Drug Alcohol Depend",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/23253252/"
+  },
+  {
+   "t": "de Guia et al. 2019, Physiol Rep",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6577427"
+  },
+  {
+   "t": "Martens et al. 2018, Nat Commun",
+   "u": "https://www.nature.com/articles/s41467-018-03421-7"
+  },
+  {
+   "t": "Elhassan et al. 2019, Cell Rep",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6702140"
+  },
+  {
+   "t": "Yoshino et al. 2021, Science",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/33888596/"
+  },
+  {
+   "t": "Hwang & Song 2017, Cell Mol Life Sci",
+   "u": "https://link.springer.com/article/10.1007/s00018-017-2527-8"
+  },
+  {
+   "t": "Ferrell et al. 2024, Nat Med (4PY)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/11841810"
+  },
+  {
+   "t": "Durchführungsverordnung (EU) 2020/16 (NR)",
+   "u": "https://eur-lex.europa.eu/eli/reg_impl/2020/16/oj"
+  },
+  {
+   "t": "Durchführungsverordnung (EU) 2026/2732 (NMN)",
+   "u": "https://eur-lex.europa.eu/legal-content/DE/TXT/PDF/?uri=OJ%3AL_202602732"
+  }
+ ]
+}

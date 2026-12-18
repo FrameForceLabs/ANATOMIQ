@@ -1,0 +1,21 @@
+{
+ "id": "c4",
+ "say": "Die europäische Lebensmittelbehörde Efsa zieht daraus keine Schlüsse. Einen belegten Effekt aufs Denken sieht sie nicht.",
+ "cap": "Die europäische Lebensmittelbehörde EFSA zieht daraus keine Schlüsse. Einen belegten Effekt aufs Denken sieht sie nicht.",
+ "score": 1.0,
+ "asr": "Die europäische Lebensmittelbehörde EFSA zieht daraus keine Schlüsse. Einen belegten Effekt aufs Denken sieht sie nicht.",
+ "versuche": [
+  {
+   "seed": 1151,
+   "score": 1.0,
+   "unklar": [],
+   "dauer": 5.95,
+   "rechenzeit": 39.8,
+   "asr": "Die europäische Lebensmittelbehörde EFSA zieht daraus keine Schlüsse. Einen belegten Effekt aufs Denken sieht sie nicht."
+  }
+ ],
+ "emph": [
+  "keine"
+ ],
+ "stimme": "ca1e84655b30"
+}

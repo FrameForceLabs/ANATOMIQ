@@ -1,0 +1,80 @@
+{
+ "id": "blutwerte",
+ "src": "/home/user/raas-video/blutwerte/out/blutwerte_tiktok.mp4",
+ "cover_at": 2.9,
+ "title": "Blutwerte 1/3: Blut, Fette und Anabolika",
+ "hook": "Anabolika machen dein Blut dicker – und das gute Cholesterin bricht ein.",
+ "desc": "Acht Blutwerte, die jeder Kraftsportler kennen sollte: Erythrozyten, Hämoglobin und Hämatokrit, dazu LDL, HDL, Triglyceride, ApoB und Lp(a). Wie Testosteron über EPO und Hepcidin das Blut eindickt, warum Tabletten HDL viel stärker senken als Spritzen und warum ApoB die gefährlichen Teilchen zählt. Studien am Menschen, Datenbankstudien als Zusammenhang gekennzeichnet. Nur Aufklärung: keine Anleitung, keine Dosierungen, kein Arztersatz.",
+ "tags": [
+  "blutwerte",
+  "hämatokrit",
+  "cholesterin",
+  "apob",
+  "anabolika",
+  "medizinerklärt"
+ ],
+ "chapters": [
+  {
+   "t": 0,
+   "l": "Dickes Blut, wenig HDL"
+  },
+  {
+   "t": 5.93,
+   "l": "Rotes Blutbild"
+  },
+  {
+   "t": 27.71,
+   "l": "Blutfette"
+  },
+  {
+   "t": 39.06,
+   "l": "Anabolika & Blutfette"
+  },
+  {
+   "t": 55.1,
+   "l": "ApoB & Lp(a)"
+  },
+  {
+   "t": 71.75,
+   "l": "Fazit"
+  }
+ ],
+ "sources": [
+  {
+   "t": "Bachman et al. 2014, J Gerontol A (EPO, Hepcidin)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4022090"
+  },
+  {
+   "t": "Coviello et al. 2008, J Clin Endocrinol Metab",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2266950"
+  },
+  {
+   "t": "Bhasin et al. 2018, Endocrine-Society-Leitlinie",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/29562364/"
+  },
+  {
+   "t": "Ory et al. 2022, J Urol (Datenbank, Zusammenhang)",
+   "u": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9881804/"
+  },
+  {
+   "t": "Thompson et al. 1989, JAMA (Stanozolol vs. Testosteron)",
+   "u": "https://doi.org/10.1001/jama.261.8.1165"
+  },
+  {
+   "t": "Hartgens et al. 2004, Br J Sports Med (ApoB, Lp(a))",
+   "u": "https://bjsm.bmj.com/content/38/3/253.full"
+  },
+  {
+   "t": "Smit et al. 2022, Andrologia (HAARLEM, 100 Männer)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/35014715/"
+  },
+  {
+   "t": "Kronenberg et al. 2022, EAS-Konsens Lp(a)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9639807/"
+  },
+  {
+   "t": "ESC/EAS-Leitlinie Dyslipidämie 2019",
+   "u": "https://doi.org/10.1093/eurheartj/ehz455"
+  }
+ ]
+}

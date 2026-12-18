@@ -1,0 +1,27 @@
+[
+ {"id": "h1", "scene": 0, "text": "Anabolika machen dein Blut *dicker*. Und das *gute* Cholesterin bricht ein."},
+ {"id": "h2", "scene": 0, "text": "Acht Blutwerte, die jeder Kraftsportler kennen sollte."},
+
+ {"id": "a1", "scene": 1, "text": "*Erythrozyten* sind deine roten Blutkörperchen. Sie tragen *Hämoglobin*, das den Sauerstoff bindet."},
+ {"id": "a2", "scene": 1, "text": "Der *Hämatokrit* sagt, wie viel Prozent deines Blutes aus diesen Zellen besteht."},
+ {"id": "a3", "scene": 1, "text": "Testosteron pusht das Hormon *EPO* und senkt *Hepcidin*. Mehr Eisen, mehr rote Zellen."},
+ {"id": "a4", "scene": 1, "text": "Je höher die Dosis, desto höher der Hämatokrit. Das Blut wird *zäher*."},
+ {"id": "a5", "scene": 1, "text": "Bei Testosterontherapie wird ab *54 Prozent* pausiert. Denn hohe Werte hängen mit *Thrombosen* und *Herzinfarkten* zusammen."},
+
+ {"id": "b1", "scene": 2, "text": "Jetzt die Blutfette. *LDL* bringt Cholesterin in die Gewebe. Zu viel davon landet in den *Gefäßwänden*."},
+ {"id": "b2", "scene": 2, "text": "*HDL* holt es zurück zur Leber. Darum gilt es als das *gute*."},
+ {"id": "b3", "scene": 2, "text": "*Triglyceride* sind Fette für Energie. Sie steigen vor allem durch *Zucker* und *Alkohol*."},
+ {"id": "b4", "scene": 2, "text": "Und Anabolika? Bei Triglyceriden: *uneinheitlich*. Bei HDL: *eindeutig*."},
+ {"id": "b5", "scene": 2, "text": "Unter oralem Stanozolol fiel HDL in sechs Wochen um ein *Drittel*. LDL stieg um fast *30 Prozent*."},
+ {"id": "b6", "scene": 2, "text": "Mit Testosteron-Spritzen: deutlich *weniger*."},
+ {"id": "b7", "scene": 2, "text": "Denn Tabletten gehen zuerst durch die *Leber* und treiben dort ein Enzym hoch, das HDL *abbaut*."},
+
+ {"id": "c1", "scene": 3, "text": "Noch genauer: *ApoB*. Jedes Teilchen, das sich in der Gefäßwand festsetzen kann, trägt *genau ein* ApoB."},
+ {"id": "c2", "scene": 3, "text": "ApoB *zählt* also die gefährlichen Teilchen. Und unter Anabolika *steigt* es."},
+ {"id": "c3", "scene": 3, "text": "*Lp(a)* ist zu über *90 Prozent* Genetik. Einmal im Leben messen reicht meist."},
+ {"id": "c4", "scene": 3, "text": "Anabolika *senken* es sogar. Das Gesamtprofil gilt trotzdem als *gefäßschädlich*."},
+
+ {"id": "d1", "scene": 4, "text": "Die gute Nachricht: Nach dem Absetzen erholen sich die Werte meist."},
+ {"id": "d2", "scene": 4, "text": "Aber hohes LDL und dickes Blut tun *nicht weh*. Du siehst sie nur im *Labor*."},
+ {"id": "d3", "scene": 4, "text": "In Teil zwei: die *Leber*."}
+]

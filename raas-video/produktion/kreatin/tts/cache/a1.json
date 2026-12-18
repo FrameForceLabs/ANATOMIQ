@@ -1,0 +1,21 @@
+{
+ "id": "a1",
+ "say": "Nervenzellen verbrauchen ständig A-T-P, die Energiewährung der Zelle.",
+ "cap": "Nervenzellen verbrauchen ständig ATP, die Energiewährung der Zelle.",
+ "score": 1.0,
+ "asr": "Nervenzellen verbrauchen ständig ATP, die Energiewährung der Zelle.",
+ "versuche": [
+  {
+   "seed": 1146,
+   "score": 1.0,
+   "unklar": [],
+   "dauer": 3.89,
+   "rechenzeit": 25.8,
+   "asr": "Nervenzellen verbrauchen ständig ATP, die Energiewährung der Zelle."
+  }
+ ],
+ "emph": [
+  "ATP,"
+ ],
+ "stimme": "ca1e84655b30"
+}

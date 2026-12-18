@@ -1,0 +1,240 @@
+{
+ "titel": "Kreatin fürs Gehirn: Was die Studien wirklich zeigen",
+ "videotitel": "Kreatin fürs Gehirn: Was ist wirklich belegt?",
+ "dauer": 95.168,
+ "rows": 5,
+ "nsec": 5,
+ "tafeln": [
+  {
+   "code": "A1",
+   "c": 0,
+   "r": 0,
+   "rolle": "hook",
+   "titel": "KREATIN IM KOPF",
+   "szene": 0,
+   "kapitel": "Kreatin im Kopf",
+   "bild": "Halbtransparente Kopf-Silhouette neben einem Oberarmmuskel, beide mit demselben Akku-Symbol für Phosphokreatin, technische Linienzeichnung.",
+   "einblendung": "Gleicher Energiepuffer",
+   "zeilen": [
+    {
+     "id": "h1",
+     "start": 0.12,
+     "ende": 1.84,
+     "text": "Kreatin kennst du für *Muskeln*."
+    },
+    {
+     "id": "h2",
+     "start": 1.94,
+     "ende": 4.4,
+     "text": "Aber dein *Gehirn* nutzt denselben Energiepuffer."
+    }
+   ]
+  },
+  {
+   "code": "A2",
+   "c": 1,
+   "r": 0,
+   "rolle": "inhalt",
+   "titel": "ENERGIEPUFFER",
+   "szene": 1,
+   "kapitel": "Energiepuffer",
+   "bild": "Nervenzelle im Querschnitt mit Mitochondrium: Phosphokreatin als Akku-Symbol gibt ein Phosphat an ADP weiter, ATP entsteht, beschriftete Pfeile.",
+   "einblendung": "ATP = Energiewährung",
+   "zeilen": [
+    {
+     "id": "a1",
+     "start": 4.7,
+     "ende": 8.59,
+     "text": "Nervenzellen verbrauchen ständig *ATP*, die Energiewährung der Zelle."
+    },
+    {
+     "id": "a2",
+     "start": 8.69,
+     "ende": 13.77,
+     "text": "Phosphokreatin gibt blitzschnell ein Phosphat ab und baut so ATP *wieder auf*."
+    },
+    {
+     "id": "a3",
+     "start": 13.87,
+     "ende": 16.81,
+     "text": "Einen Teil seines Kreatins bildet das Gehirn *selbst*."
+    }
+   ]
+  },
+  {
+   "code": "B1",
+   "c": 0,
+   "r": 1,
+   "rolle": "inhalt",
+   "titel": "ENGES TOR",
+   "szene": 2,
+   "kapitel": "Enges Tor",
+   "bild": "Blut-Hirn-Schranke als Gefäßwand mit schmalen Transporter-Toren; davor viele Kreatin-Moleküle, dahinter nur wenige. Daneben zwei Füllstandsanzeigen Muskel und Gehirn.",
+   "einblendung": "+3 bis 10 %",
+   "zeilen": [
+    {
+     "id": "b1",
+     "start": 17.11,
+     "ende": 21.38,
+     "text": "Der Rest muss durch die *Blut-Hirn-Schranke*, eine Art Grenzkontrolle der Hirngefäße."
+    },
+    {
+     "id": "b2",
+     "start": 21.48,
+     "ende": 24.47,
+     "text": "Dort lässt ein Transporter nur *begrenzt* Kreatin durch."
+    }
+   ]
+  },
+  {
+   "code": "B2",
+   "c": 1,
+   "r": 1,
+   "rolle": "fortsetzung",
+   "titel": "ENGES TOR · II",
+   "szene": 2,
+   "kapitel": "Enges Tor",
+   "bild": "Blut-Hirn-Schranke als Gefäßwand mit schmalen Transporter-Toren; davor viele Kreatin-Moleküle, dahinter nur wenige. Daneben zwei Füllstandsanzeigen Muskel und Gehirn.",
+   "einblendung": "+3 bis 10 %",
+   "zeilen": [
+    {
+     "id": "b3",
+     "start": 24.57,
+     "ende": 30.14,
+     "text": "Messungen zeigen: Als Ergänzung steigt Kreatin im Gehirn meist nur um drei bis zehn *Prozent*."
+    },
+    {
+     "id": "b4",
+     "start": 30.24,
+     "ende": 34.72,
+     "text": "In einzelnen Studien stieg es *gar nicht*. Im Muskel ist der Anstieg deutlich größer."
+    }
+   ]
+  },
+  {
+   "code": "C1",
+   "c": 0,
+   "r": 2,
+   "rolle": "inhalt",
+   "titel": "WAS STUDIEN ZEIGEN",
+   "szene": 3,
+   "kapitel": "Was Studien zeigen",
+   "bild": "Forest-Plot im Datenblatt-Stil: Gesamtkognition und Planen auf der Nulllinie, Gedächtnis knapp rechts davon, mit Stempel „doppelt gezählt“: eine Person als mehrere Punkte.",
+   "einblendung": "Gedächtnis: nicht gesichert",
+   "zeilen": [
+    {
+     "id": "c1",
+     "start": 35.02,
+     "ende": 42.28,
+     "text": "Und das Denken? Das hat eine Meta-Analyse von 2024 untersucht, also eine Auswertung vieler kontrollierter Studien."
+    },
+    {
+     "id": "c2",
+     "start": 42.38,
+     "ende": 47.46,
+     "text": "Beim Denken insgesamt und beim Planen und Steuern: *kein* nachweisbarer Unterschied zu Placebo."
+    },
+    {
+     "id": "c3",
+     "start": 47.56,
+     "ende": 53.09,
+     "text": "Beim *Gedächtnis* fand sie einen kleinen Effekt. Aber sie zählte mehrere Tests derselben Leute *einzeln*."
+    }
+   ]
+  },
+  {
+   "code": "C2",
+   "c": 1,
+   "r": 2,
+   "rolle": "fortsetzung",
+   "titel": "WAS STUDIEN ZEIGEN · II",
+   "szene": 3,
+   "kapitel": "Was Studien zeigen",
+   "bild": "Forest-Plot im Datenblatt-Stil: Gesamtkognition und Planen auf der Nulllinie, Gedächtnis knapp rechts davon, mit Stempel „doppelt gezählt“: eine Person als mehrere Punkte.",
+   "einblendung": "Gedächtnis: nicht gesichert",
+   "zeilen": [
+    {
+     "id": "c4",
+     "start": 53.19,
+     "ende": 59.13,
+     "text": "Die europäische Lebensmittelbehörde EFSA zieht daraus *keine* Schlüsse. Einen belegten Effekt aufs Denken sieht sie nicht."
+    },
+    {
+     "id": "c5",
+     "start": 59.23,
+     "ende": 64.79,
+     "text": "Eine ältere Gedächtnis-Analyse hatte dasselbe Problem. Nach der Korrektur blieb kein *Gesamteffekt*."
+    }
+   ]
+  },
+  {
+   "code": "D1",
+   "c": 0,
+   "r": 3,
+   "rolle": "inhalt",
+   "titel": "WO DAS WISSEN ENDET",
+   "szene": 4,
+   "kapitel": "Wo das Wissen endet",
+   "bild": "Gehirn-Schema mit Fragezeichen an drei Feldern: Alter, Ernährung, Schlafentzug; dünne Studienbalken mit Lupe.",
+   "einblendung": "Kein Hirn-Booster",
+   "zeilen": [
+    {
+     "id": "d1",
+     "start": 65.09,
+     "ende": 68.89,
+     "text": "Der Mythos „Kreatin macht *schlauer*“ hält den Daten also nicht stand."
+    },
+    {
+     "id": "d2",
+     "start": 69.0,
+     "ende": 75.02,
+     "text": "Ob Ältere oder Vegetarier mehr profitieren, ist *unklar*. Die Studien widersprechen sich oder stehen allein."
+    },
+    {
+     "id": "d3",
+     "start": 75.12,
+     "ende": 79.8,
+     "text": "Ein Effekt bei Schlafentzug kam aus einer *kleinen* Studie mit sehr hoher Einzeldosis."
+    }
+   ]
+  },
+  {
+   "code": "D2",
+   "c": 1,
+   "r": 3,
+   "rolle": "merke",
+   "titel": "MERKE",
+   "szene": 5,
+   "kapitel": "Merke",
+   "bild": "Kleines Kreatin-Molekül passiert ein enges Tor ins Gehirn, daneben ein Fragezeichen beim Gedächtnis-Areal.",
+   "einblendung": "Gedächtnis-Effekt: offen",
+   "zeilen": [
+    {
+     "id": "e1",
+     "start": 80.1,
+     "ende": 88.08,
+     "text": "Merke: Als Ergänzung steigt Kreatin im Gehirn nur um *wenige* Prozent. Ob es dem Gedächtnis hilft, ist *offen*. Ein Hirn-Booster ist es nicht."
+    }
+   ]
+  },
+  {
+   "code": "E1",
+   "c": 0,
+   "r": 4,
+   "rolle": "quellen",
+   "titel": "QUELLEN",
+   "szene": 5,
+   "kapitel": "Merke",
+   "bild": "Kleines Kreatin-Molekül passiert ein enges Tor ins Gehirn, daneben ein Fragezeichen beim Gedächtnis-Areal.",
+   "einblendung": "Gedächtnis-Effekt: offen",
+   "zeilen": [
+    {
+     "id": "e2",
+     "start": 89.78,
+     "ende": 92.57,
+     "text": "Was hast du bisher über Kreatin und Gehirn gehört?"
+    }
+   ]
+  }
+ ]
+}

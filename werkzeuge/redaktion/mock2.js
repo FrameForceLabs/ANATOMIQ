@@ -1,0 +1,55 @@
+(() => {
+  const store = new Map(), subs = new Set();
+  const put = (p, d) => store.set(p, JSON.parse(JSON.stringify(d)));
+  const T0 = '2026-12-18T01:41:00.000Z';
+  const ag = [
+    ['scout', { name: 'Scout', rolle: 'Themen-Scout', form: 'eule', farbe: '#f5b83d', accessoire: 'lampe', art: 'agent', status: 'aktiv', reihe: 10, zeitplan: 'jede Nacht um 02:36 Uhr', zustand: 'fertig', zuletzt: T0, nachricht: '10 neue Themen aus 18 Kandidaten!', beschreibung: 'Sucht jede Nacht neue Studien und Fragen.' }],
+    ['du', { name: 'Du', rolle: 'Freigabe', form: 'rund', farbe: '#eef0f3', accessoire: 'stempel', art: 'mensch', status: 'aktiv', reihe: 20 }],
+    ['fakten', { name: 'Fakten', rolle: 'Recherche & Faktencheck', form: 'kapsel', farbe: '#2ec4b6', accessoire: 'kolben', art: 'agent', status: 'aktiv', reihe: 30, zustand: 'sucht', taetigkeit: 'PRÜFT', zeitplan: 'jede Nacht um 03:47 Uhr', nachricht: 'Ich prüfe gerade deine Freigaben …', beschreibung: 'Recherchiert freigegebene Themen und legt Dossiers an.' }],
+    ['skript', { name: 'Skript', rolle: 'Sprechertext', form: 'wuerfel', farbe: '#ff8a65', accessoire: 'rolle', art: 'agent', status: 'geplant', reihe: 40 }],
+    ['stimme', { name: 'Stimme', rolle: 'Vertonung', form: 'tropfen', farbe: '#c86bfa', accessoire: 'mikro', art: 'agent', status: 'geplant', reihe: 50 }],
+    ['animation', { name: 'Animation', rolle: 'Grafik & Bewegung', form: 'geist', farbe: '#4d9fff', accessoire: 'pinsel', art: 'agent', status: 'geplant', reihe: 60 }],
+    ['mix', { name: 'Mix', rolle: 'Schnitt & Ton', form: 'rund', farbe: '#ff5fa2', accessoire: 'kopfhoerer', art: 'agent', status: 'geplant', reihe: 70 }],
+    ['pruefer', { name: 'Prüfer', rolle: 'Qualitätskontrolle', form: 'kapsel', farbe: '#8bd450', accessoire: 'lupe', art: 'agent', status: 'geplant', reihe: 80 }],
+    ['kanal', { name: 'Kanal', rolle: 'Folge in den Kanal stellen', form: 'wuerfel', farbe: '#5ad1ff', accessoire: 'handy', art: 'agent', status: 'geplant', reihe: 90 }]
+  ];
+  ag.forEach(([id, d]) => put('agenten/' + id, d));
+  const K = ['Medikament', 'Körperfunktion', 'Supplements', 'Hormone & Anabolika', 'Blutwerte', 'Medikament', 'Blutwerte', 'Hormone & Anabolika', 'Körperfunktion', 'Training & Ernährung'];
+  const TT = ['Abnehmspritzen: Warum auch Muskeln schwinden', 'Schilddrüse: Wie T3 den Grundumsatz steuert', 'Kreatin im Gehirn: Was Studien zeigen', 'SARMs: Was über Leber und HDL bekannt ist', 'Ferritin: Warum Sportler leere Eisenspeicher haben', 'Kortison: Warum es Muskeln abbaut', 'Insulinresistenz: Was der HOMA-Wert misst', 'Schlafmangel und Testosteron', 'Koffein: Der Trick mit dem Adenosin', 'Muskelkater: Was wirklich dahintersteckt'];
+  TT.forEach((t, i) => put('themen/n20261218-' + String(i + 1).padStart(2, '0'), { titel: t, hook: 'Beispiel-Hook für den Test, ein Satz, der neugierig macht?', warum: 'Beispieltext: neue Studie im Dezember, viele Fragen in Foren.', punkte: ['Erster Kernpunkt als Beispiel', 'Zweiter Kernpunkt mit etwas mehr Text, damit die Zeile umbricht', 'Dritter Punkt'], kategorie: K[i], evidenz: i % 3 ? 'RCT + Übersichtsarbeit' : 'Beobachtungsstudie (Zusammenhang)', quellen: [{ t: 'Beispielquelle 2025, Journal', u: 'https://pubmed.ncbi.nlm.nih.gov/' }, { t: 'Leitlinie Beispiel', u: 'https://example.org/' }], score: 9 - (i % 5), status: 'neu', von: 'scout', lauf: '20261218', erstellt: T0, notiz: '' }));
+  put('themen/p-niere', { titel: 'Blutwerte 3/3: Warum Kreatinin lügt', kategorie: 'Blutwerte', status: 'produziert', von: 'du', erstellt: '2026-12-17T20:00:00.000Z', entschieden: '2026-12-17T21:02:00.000Z' });
+
+  ['01','02','03','04','05','06'].forEach((n, i) => { const p = 'themen/n20261218-' + n; store.set(p, { ...store.get(p), status: 'freigegeben', entschieden: '2026-12-18T05:0' + i + ':00.000Z' }); });
+  put('recherchen/n20261218-01', { thema: 'n20261218-01', titel: 'Abnehmspritzen: Warum auch Muskeln schwinden', stand: 'fertig', urteil: 'gemischt', fazit: 'Unter Inkretin-Mitteln besteht ein Teil des Gewichtsverlusts aus fettfreier Masse. Krafttraining bremst den Verlust in einer RCT deutlich, die Datenlage zu Muskelfunktion ist aber noch dünn.', nq: 7, korrekturen: 1, lauf: '20261219-0347', aktualisiert: '2026-12-19T02:58:00.000Z' });
+  put('recherchen/n20261218-02', { thema: 'n20261218-02', titel: 'Schilddrüse', stand: 'laeuft', aktualisiert: '2026-12-19T03:01:00.000Z' });
+  put('recherchen/n20261218-03', { thema: 'n20261218-03', titel: 'Kreatin', stand: 'fehler', hinweis: 'Suche lieferte keine Primärquelle', aktualisiert: '2026-12-19T03:02:00.000Z' });
+  put('recherchen/n20261218-05', { thema: 'n20261218-05', titel: 'Ferritin', stand: 'fertig', urteil: 'solide', fazit: 'Ferritin zeigt die Eisenspeicher früher als Hämoglobin. Bei Entzündung steigt es als Akute-Phase-Protein und kann einen Mangel verdecken.', nq: 6, korrekturen: 0, lauf: '20261219-0347', aktualisiert: '2026-12-19T03:10:00.000Z' });
+  put('dossiers/n20261218-01', { thema: 'n20261218-01', titel: 'Abnehmspritzen: Warum auch Muskeln schwinden', lauf: '20261219-0347', aktualisiert: '2026-12-19T02:58:00.000Z', urteil: 'gemischt',
+    fazit: 'Unter Inkretin-Mitteln besteht ein Teil des Gewichtsverlusts aus fettfreier Masse. Krafttraining bremst den Verlust in einer RCT deutlich, die Datenlage zu Muskelfunktion ist aber noch dünn.',
+    kernbotschaft: 'Die Spritze nimmt Fett und ein Stück Muskel – Krafttraining holt sich einen Teil davon zurück.',
+    check: [ { aussage: 'Ein Teil des Gewichtsverlusts ist Magermasse', ergebnis: 'bestaetigt', hinweis: 'In Zulassungsstudien mit DXA etwa ein Viertel bis ein Drittel des Verlusts fettfreie Masse.', q: [1, 2] }, { aussage: 'Kraft stieg mit Training um etwa 10 %', ergebnis: 'praezisiert', hinweis: 'Wert stammt aus der Pressemitteilung; der Fachartikel nennt den Unterschied zwischen den Gruppen, nicht den absoluten Anstieg.', q: [3] }, { aussage: 'Fettverlust blieb gleich', ergebnis: 'korrigiert', hinweis: 'Fettverlust war in der Trainingsgruppe leicht größer, der Unterschied aber nicht signifikant.', q: [3] } ],
+    befunde: [ { aussage: 'Fettfreie Masse sinkt mit, wenn das Gewicht stark fällt', status: 'belegt', beleg: 'DXA-Substudien großer RCTs, Erwachsene mit Adipositas', q: [1, 2] }, { aussage: 'Krafttraining schützt einen Teil der Muskelmasse', status: 'teilweise', beleg: 'Eine RCT mit 120 Teilnehmenden, 50–70 Jahre, ein Zentrum', q: [3] }, { aussage: 'Fettfreie Masse ist nicht gleich Muskel', status: 'belegt', beleg: 'DXA misst auch Wasser, Organe und Glykogen mit', q: [4] }, { aussage: 'Funktionelle Folgen im Alltag', status: 'unklar', beleg: 'Kaum Daten zu Stürzen oder Gebrechlichkeit', q: [] } ],
+    zahlen: [ { wert: '≈ 25–40 %', bedeutung: 'Anteil fettfreier Masse am Gewichtsverlust in DXA-Substudien', q: [1, 2] }, { wert: '120', bedeutung: 'Teilnehmende in der T-REx-Studie (50–70 Jahre)', q: [3] }, { wert: '40 Wochen', bedeutung: 'Dauer der Studie', q: [3] } ],
+    ablauf: [ 'Das Mittel dämpft Appetit und verlangsamt die Magenentleerung.', 'Weniger Energiezufuhr: Der Körper greift Fett- und Eiweißreserven an.', 'Ohne Trainingsreiz baut der Muskel Eiweiß schneller ab als auf.', 'Krafttraining setzt einen Wachstumsreiz und bremst den Abbau.' ],
+    mythen: [ { mythos: 'Die Spritze baut gezielt Muskeln ab.', fakt: 'Muskelverlust kommt bei jeder starken Gewichtsabnahme vor, nicht nur durch das Mittel.', q: [4] } ],
+    grenzen: [ 'Nur eine RCT zu Training plus Wirkstoff; Ergebnisse nicht auf jüngere Menschen übertragbar.', 'Zahlen zur Kraft stammen teils aus einer Pressemitteilung.' ],
+    bildideen: [ 'Körper-Schnitt mit Fett (gelb) und Muskel (rot), die sich im Zeitraffer verkleinern.', 'Zwei Balken nebeneinander: mit und ohne Training.' ],
+    offen: [ 'Bleibt der Schutz nach dem Absetzen erhalten?' ],
+    quellen: [ { n: 1, t: 'Wilding et al., Semaglutide in adults with obesity, NEJM 2021', u: 'https://www.nejm.org/doi/full/10.1056/NEJMoa2032183', art: 'RCT', gelesen: 'abstract', jahr: 2021 }, { n: 2, t: 'Neeland et al., Changes in lean body mass with GLP-1 RA, Diabetes Obes Metab 2024', u: 'https://pubmed.ncbi.nlm.nih.gov/', art: 'Review', gelesen: 'abstract', jahr: 2024 }, { n: 3, t: 'T-REx trial, Pressemitteilung UWA 2026', u: 'https://www.uwa.edu.au/', art: 'Presse', gelesen: 'presse', jahr: 2026 }, { n: 4, t: 'Heymsfield et al., Body composition assessment, 2024', u: 'https://pubmed.ncbi.nlm.nih.gov/', art: 'Review', gelesen: 'suchergebnis', jahr: 2024 } ] });
+  put('laeufe/20261218-0236', { agent: 'scout', start: '2026-12-18T01:36:00.000Z', ende: T0, kandidaten: 18, gewaehlt: 10, zusammenfassung: '10 Themen aus 18 Kandidaten' });
+  put('laeufe/fakten-20261219-0347', { agent: 'fakten', start: '2026-12-19T02:47:00.000Z', ende: '2026-12-19T03:10:00.000Z', kandidaten: 6, gewaehlt: 2, zusammenfassung: '2 Dossiers fertig, 1 Korrektur, 4 folgen morgen' });
+  const snapDoc = p => { const d = store.get(p); return { id: p.split('/').pop(), exists: !!d, data: () => d && Object.freeze({ ...d }), metadata: { fromCache: false, hasPendingWrites: false } }; };
+  const run = q => {
+    let ds = [...store.entries()].filter(([p]) => p.split('/').slice(0, -1).join('/') === q.c).map(([p, d]) => ({ p, d }));
+    for (const [f, op, v] of q.w) ds = ds.filter(({ d }) => op === 'in' ? v.includes(d[f]) : d[f] === v);
+    if (q.o) ds.sort((a, b) => (String(a.d[q.o[0]] ?? '') < String(b.d[q.o[0]] ?? '') ? -1 : 1) * (q.o[1] === 'desc' ? -1 : 1)); else ds.sort((a, b) => a.p < b.p ? -1 : 1);
+    if (q.l) ds = ds.slice(0, q.l);
+    const docs = ds.map(({ p }) => snapDoc(p)); return { docs, size: docs.length, empty: !docs.length, docChanges: () => [], metadata: { fromCache: false, hasPendingWrites: false } };
+  };
+  const notify = () => subs.forEach(s => setTimeout(() => s.n(run(s.q)), 15));
+  const ref = p => ({ id: p.split('/').pop(), path: p, get: async () => snapDoc(p), set: async d => { put(p, d); notify(); }, update: async d => { if (!store.has(p)) throw { code: 'invalid_argument' }; put(p, { ...store.get(p), ...d }); notify(); }, delete: async () => { store.delete(p); notify(); }, collection: c => qry(p + '/' + c) });
+  const qry = (c, w = [], o = null, l = 0) => ({ path: c, where: (f, op, v) => qry(c, [...w, [f, op, v]], o, l), orderBy: (f, d = 'asc') => qry(c, w, [f, d], l), limit: n => qry(c, w, o, n), get: async () => run({ c, w, o, l }), onSnapshot: (n, e) => { const s = { q: { c, w, o, l }, n }; subs.add(s); setTimeout(() => n(run(s.q)), 60); return () => subs.delete(s); }, doc: id => ref(c + '/' + (id || Math.random().toString(36).slice(2))), add: async d => { const r = ref(c + '/' + Math.random().toString(36).slice(2)); await r.set(d); return r; } });
+  const db = { doc: ref, collection: c => qry(c) };
+  window.__store = store;
+  window.claude = { use: async n => n === 'db' ? db : null };
+})();

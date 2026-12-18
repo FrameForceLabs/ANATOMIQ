@@ -1,0 +1,21 @@
+{
+ "id": "a3",
+ "say": "Einen Teil seines Kreatins bildet das Gehirn selbst.",
+ "cap": "Einen Teil seines Kreatins bildet das Gehirn selbst.",
+ "score": 1.0,
+ "asr": "Einen Teil seines Kreatins bildet das Gehirn selbst.",
+ "versuche": [
+  {
+   "seed": 1148,
+   "score": 1.0,
+   "unklar": [],
+   "dauer": 2.94,
+   "rechenzeit": 21.6,
+   "asr": "Einen Teil seines Kreatins bildet das Gehirn selbst."
+  }
+ ],
+ "emph": [
+  "selbst."
+ ],
+ "stimme": "ca1e84655b30"
+}

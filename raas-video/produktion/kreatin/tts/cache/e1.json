@@ -1,0 +1,22 @@
+{
+ "id": "e1",
+ "say": "Merke: Als Ergänzung steigt Kreatin im Gehirn nur um wenige Prozent. Ob es dem Gedächtnis hilft, ist offen. Ein Hirn-Booster ist es nicht.",
+ "cap": "Merke: Als Ergänzung steigt Kreatin im Gehirn nur um wenige Prozent. Ob es dem Gedächtnis hilft, ist offen. Ein Hirn-Booster ist es nicht.",
+ "score": 1.0,
+ "asr": "Merke, als Ergänzung steigt Kreatin im Gehirn nur um wenige Prozent. Ob es dem Gedächtnis hilft, ist offen. Ein Hirnbooster ist es nicht.",
+ "versuche": [
+  {
+   "seed": 1150,
+   "score": 1.0,
+   "unklar": [],
+   "dauer": 7.98,
+   "rechenzeit": 44.0,
+   "asr": "Merke, als Ergänzung steigt Kreatin im Gehirn nur um wenige Prozent. Ob es dem Gedächtnis hilft, ist offen. Ein Hirnbooster ist es nicht."
+  }
+ ],
+ "emph": [
+  "wenige",
+  "offen."
+ ],
+ "stimme": "ca1e84655b30"
+}

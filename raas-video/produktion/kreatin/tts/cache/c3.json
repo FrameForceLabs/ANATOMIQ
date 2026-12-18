@@ -1,0 +1,22 @@
+{
+ "id": "c3",
+ "say": "Beim Gedächtnis fand sie einen kleinen Effekt. Aber sie zählte mehrere Tests derselben Leute einzeln.",
+ "cap": "Beim Gedächtnis fand sie einen kleinen Effekt. Aber sie zählte mehrere Tests derselben Leute einzeln.",
+ "score": 1.0,
+ "asr": "Beim Gedächtnis fand sie einen kleinen Effekt, aber sie zählte mehrere Tests derselben Leute einzeln.",
+ "versuche": [
+  {
+   "seed": 1150,
+   "score": 1.0,
+   "unklar": [],
+   "dauer": 5.53,
+   "rechenzeit": 40.3,
+   "asr": "Beim Gedächtnis fand sie einen kleinen Effekt, aber sie zählte mehrere Tests derselben Leute einzeln."
+  }
+ ],
+ "emph": [
+  "Gedächtnis",
+  "einzeln."
+ ],
+ "stimme": "ca1e84655b30"
+}

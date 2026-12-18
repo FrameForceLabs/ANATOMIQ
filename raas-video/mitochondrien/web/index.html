@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Mitochondrien – Render</title>
+<style>
+@font-face{font-family:'Plex Cond';font-weight:400;src:url(node_modules/@ibm/plex-sans-condensed/fonts/complete/woff2/IBMPlexSansCondensed-Regular.woff2)}
+@font-face{font-family:'Plex Cond';font-weight:400;font-style:italic;src:url(node_modules/@ibm/plex-sans-condensed/fonts/complete/woff2/IBMPlexSansCondensed-Italic.woff2)}
+@font-face{font-family:'Plex Cond';font-weight:500;src:url(node_modules/@ibm/plex-sans-condensed/fonts/complete/woff2/IBMPlexSansCondensed-Medium.woff2)}
+@font-face{font-family:'Plex Cond';font-weight:600;src:url(node_modules/@ibm/plex-sans-condensed/fonts/complete/woff2/IBMPlexSansCondensed-SemiBold.woff2)}
+@font-face{font-family:'Plex Cond';font-weight:700;src:url(node_modules/@ibm/plex-sans-condensed/fonts/complete/woff2/IBMPlexSansCondensed-Bold.woff2)}
+@font-face{font-family:'Plex Mono';font-weight:400;src:url(node_modules/@ibm/plex-mono/fonts/complete/woff2/IBMPlexMono-Regular.woff2)}
+@font-face{font-family:'Plex Mono';font-weight:500;src:url(node_modules/@ibm/plex-mono/fonts/complete/woff2/IBMPlexMono-Medium.woff2)}
+@font-face{font-family:'Plex Mono';font-weight:600;src:url(node_modules/@ibm/plex-mono/fonts/complete/woff2/IBMPlexMono-SemiBold.woff2)}
+@font-face{font-family:'Plex Serif';font-weight:400;font-style:italic;src:url(node_modules/@ibm/plex-serif/fonts/complete/woff2/IBMPlexSerif-Italic.woff2)}
+@font-face{font-family:'Plex Serif';font-weight:500;font-style:italic;src:url(node_modules/@ibm/plex-serif/fonts/complete/woff2/IBMPlexSerif-MediumItalic.woff2)}
+@font-face{font-family:'Plex Serif';font-weight:400;src:url(node_modules/@ibm/plex-serif/fonts/complete/woff2/IBMPlexSerif-Regular.woff2)}
+html,body{margin:0;padding:0;background:#F3EEE3;overflow:hidden}
+svg{display:block}
+text{font-kerning:normal}
+</style>
+</head>
+<body>
+<svg id="stage" xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920"></svg>
+<script src="timing.js"></script>
+<script src="lib.js"></script>
+
+<script src="kit.js"></script>
+<script src="cells_a.js"></script>
+<script src="cells_b.js"></script>
+<script src="cells_c.js"></script>
+<script src="cells_d.js"></script>
+<script src="engine.js"></script>
+</body>
+</html>

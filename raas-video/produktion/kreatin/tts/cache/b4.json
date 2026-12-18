@@ -1,0 +1,22 @@
+{
+ "id": "b4",
+ "say": "In einzelnen Studien stieg es gar nicht. Im Muskel ist der Anstieg deutlich größer.",
+ "cap": "In einzelnen Studien stieg es gar nicht. Im Muskel ist der Anstieg deutlich größer.",
+ "score": 1.0,
+ "asr": "In einzelnen Studien stieg es gar nicht. Im Muskel ist der Anstieg deutlich größer.",
+ "versuche": [
+  {
+   "seed": 1150,
+   "score": 1.0,
+   "unklar": [],
+   "dauer": 4.48,
+   "rechenzeit": 36.2,
+   "asr": "In einzelnen Studien stieg es gar nicht. Im Muskel ist der Anstieg deutlich größer."
+  }
+ ],
+ "emph": [
+  "gar",
+  "nicht."
+ ],
+ "stimme": "ca1e84655b30"
+}

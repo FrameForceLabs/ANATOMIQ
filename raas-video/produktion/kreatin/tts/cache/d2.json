@@ -1,0 +1,21 @@
+{
+ "id": "d2",
+ "say": "Ob Ältere oder Vegetarier mehr profitieren, ist unklar. Die Studien widersprechen sich oder stehen allein.",
+ "cap": "Ob Ältere oder Vegetarier mehr profitieren, ist unklar. Die Studien widersprechen sich oder stehen allein.",
+ "score": 1.0,
+ "asr": "Ob Ältere oder Vegetarier mehr profitieren, ist unklar, die Studien widersprechen sich oder stehen allein.",
+ "versuche": [
+  {
+   "seed": 1150,
+   "score": 1.0,
+   "unklar": [],
+   "dauer": 6.03,
+   "rechenzeit": 34.4,
+   "asr": "Ob Ältere oder Vegetarier mehr profitieren, ist unklar, die Studien widersprechen sich oder stehen allein."
+  }
+ ],
+ "emph": [
+  "unklar."
+ ],
+ "stimme": "ca1e84655b30"
+}

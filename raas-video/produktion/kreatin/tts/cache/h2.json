@@ -1,0 +1,21 @@
+{
+ "id": "h2",
+ "say": "Aber dein Gehirn nutzt denselben Energiepuffer.",
+ "cap": "Aber dein Gehirn nutzt denselben Energiepuffer.",
+ "score": 1.0,
+ "asr": "Aber dein Gehirn nutzt denselben Energiepuffer.",
+ "versuche": [
+  {
+   "seed": 1154,
+   "score": 1.0,
+   "unklar": [],
+   "dauer": 2.46,
+   "rechenzeit": 19.1,
+   "asr": "Aber dein Gehirn nutzt denselben Energiepuffer."
+  }
+ ],
+ "emph": [
+  "Gehirn"
+ ],
+ "stimme": "ca1e84655b30"
+}

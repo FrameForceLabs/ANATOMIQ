@@ -1,0 +1,19 @@
+{
+ "id": "c1",
+ "say": "Und das Denken? Das hat eine Meta-Analyse von 2024 untersucht, also eine Auswertung vieler kontrollierter Studien.",
+ "cap": "Und das Denken? Das hat eine Meta-Analyse von 2024 untersucht, also eine Auswertung vieler kontrollierter Studien.",
+ "score": 1.0,
+ "asr": "Und das Denken, das hat eine Meta-Analyse von 2024 untersucht, also eine Auswertung vieler kontrollierter Studien.",
+ "versuche": [
+  {
+   "seed": 1148,
+   "score": 1.0,
+   "unklar": [],
+   "dauer": 7.26,
+   "rechenzeit": 46.2,
+   "asr": "Und das Denken, das hat eine Meta-Analyse von 2024 untersucht, also eine Auswertung vieler kontrollierter Studien."
+  }
+ ],
+ "emph": [],
+ "stimme": "ca1e84655b30"
+}

@@ -1,0 +1,1381 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Redaktion Datenblatt Körper</title>
+<meta name="claude:search" content="Redaktionsseite mit animierten Agenten-Figuren in einer Pipeline und einem Board für Themenvorschläge. Ein nächtlicher Scout-Agent trägt neue Themen ein; man gibt sie frei, verbirgt sie oder ergänzt Notizen und kann weitere Agenten anlegen. Ein Fakten-Agent recherchiert freigegebene Themen kurz nach der Freigabe, sonst nachts, und legt Dossiers mit Faktencheck und Quellen an. Direkt danach schreibt ein Skript-Agent daraus sprechfertige Videotexte; die Agenten Stimme, Animation und Mix machen daraus ein Video, das man hier privat ansieht, abnimmt und herunterlädt. Ein Klick auf einen Agenten zeigt seine Aufgaben: in Arbeit, als Nächstes, erledigt. Dunkles Raster, Pixel-Schrift und leuchtende Figuren wie in einem Videospiel. Auch: Content-Pipeline, Ideen-Inbox, Themen-Board.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&family=Nunito:wght@500;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#111318;--grid:rgba(255,255,255,.045);--pan:#1a1d23;--pan2:#23272f;--line:#323843;--ink:#f2f1ea;--mute:#a7aebb;--gold:#f6c744;--green:#4ee08a;--red:#ff6b6b;--px:'Silkscreen',ui-monospace,monospace;--fn:'Nunito',ui-rounded,system-ui,sans-serif;--sw:110px;--fw:100px;--fh:110px;--rt:90px}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html,body{margin:0;background:var(--bg);color:var(--ink)}
+body{font:16px/1.55 var(--fn);overflow-x:clip;background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:32px 32px}
+a{color:#9fd3ff}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.top{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:14px max(4vw,16px);border-bottom:2px solid var(--line);background:#111318}
+.logo{width:48px;height:42px;flex:none;shape-rendering:crispEdges}
+.brand{display:grid;gap:2px}
+h1{margin:0;font:700 clamp(28px,5vw,46px)/1.05 var(--px);color:var(--gold);text-shadow:0 3px 0 #7a4f0e}
+.brand p{margin:0;font-weight:800;font-size:15px;color:var(--ink)}
+.live{margin-left:auto;display:inline-flex;align-items:center;gap:8px;font:700 15px var(--px);color:var(--mute)}
+.live i{width:12px;height:12px;background:currentColor}
+.live[data-s=live]{color:var(--green)}.live[data-s=live] i{animation:blk 1.2s steps(2,jump-none) infinite}
+.live[data-s=verbinde],.live[data-s=langsam]{color:var(--gold)}
+@keyframes blk{50%{opacity:.15}}
+.stage{padding:clamp(14px,2.5vw,30px) 0 6px}
+.wrap{overflow-x:auto;padding:0 16px;scroll-snap-type:x proximity;scrollbar-width:thin}
+.rail{position:relative;display:flex;--gap:clamp(4px,.8vw,10px);gap:var(--gap);width:max-content;min-width:100%;justify-content:center;padding:var(--rt) 6px 4px}
+.rail::before{content:"";position:absolute;left:34px;right:34px;top:calc(var(--rt) + var(--fh) - 9px);border-top:3px dashed #3c424e}
+.st{position:relative;width:var(--sw);display:flex;flex-direction:column;align-items:center;gap:3px;background:none;border:0;padding:0 0 8px;cursor:pointer;scroll-snap-align:center;border-radius:12px;--s:var(--mute)}
+.st:hover .fig{transform:translateY(-3px)}
+.fig{width:var(--fw);height:var(--fh);overflow:visible;display:block;transition:transform .2s}
+.nm{font:700 16px/1.2 var(--px);color:var(--ink);text-align:center}
+.ss{font:400 13px/1.2 var(--px);font-style:normal;color:var(--s);text-align:center}
+.st-geplant .fig{opacity:.5}
+.bub{position:absolute;bottom:calc(100% - 16px);left:50%;transform:translateX(-50%);width:max-content;max-width:170px;background:#f2f1ea;color:#15171c;font:800 13px/1.3 var(--fn);padding:6px 10px;border-radius:10px;text-align:center;animation:pop .45s cubic-bezier(.2,1.5,.4,1) both,flt 3.4s ease-in-out .5s infinite;z-index:2}
+.bub.hi{bottom:calc(100% + 28px)}
+.cnt{position:absolute;top:4px;left:calc(50% + 20px);min-width:30px;height:30px;padding:0 7px;display:grid;place-items:center;background:var(--gold);color:#17140a;font:700 15px var(--px);border:2px solid #17140a;z-index:2;animation:pop2 .45s cubic-bezier(.2,1.6,.4,1) both,pulse 2.2s ease-in-out .5s infinite}
+@keyframes pop2{from{transform:scale(.3);opacity:0}}
+@keyframes pulse{50%{transform:scale(1.12)}}
+.bub::after{content:"";position:absolute;left:50%;bottom:-7px;margin-left:-7px;border:7px solid transparent;border-bottom:0;border-top-color:#f2f1ea}
+@keyframes pop{from{opacity:0;transform:translate(-50%,8px) scale(.7)}}
+@keyframes flt{50%{transform:translate(-50%,-3px)}}
+.okc{position:absolute;top:-30px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:6px;background:#2fbf6b;color:#05150b;font:700 15px var(--px);padding:4px 10px;border:2px solid #0d2416;opacity:0;pointer-events:none;z-index:3}
+.st.okgo .okc{animation:okc 2.4s ease both}
+@keyframes okc{0%{opacity:0;transform:translate(-50%,10px) scale(.6)}12%{opacity:1;transform:translate(-50%,0) scale(1.08)}20%{transform:translate(-50%,0) scale(1)}80%{opacity:1}100%{opacity:0;transform:translate(-50%,-8px)}}
+.st.okgo .bd{animation:hop .6s ease 2}
+@keyframes hop{40%{transform:translateY(-14px) scale(.96,1.06)}}
+.bd{animation:bob 2.8s ease-in-out infinite;animation-delay:var(--d,0s);transform-origin:60px 120px}
+@keyframes bob{50%{transform:translateY(-5px) scale(.985,1.025)}}
+.st-sucht .bd{animation-duration:1.2s}
+.st-geplant .bd{animation:breathe 4.4s ease-in-out infinite;animation-delay:var(--d,0s)}
+@keyframes breathe{50%{transform:scale(1.025,.975)}}
+.ey{animation:wink 5.2s infinite;animation-delay:calc(var(--d,0s) * 3);transform-box:fill-box;transform-origin:center}
+@keyframes wink{0%,93%,100%{transform:scaleY(1)}96%{transform:scaleY(.1)}}
+.beam{opacity:.22}
+.st-sucht .beam{opacity:1;animation:sweep 2.4s ease-in-out infinite}
+@keyframes sweep{0%,100%{transform:rotate(-16deg)}50%{transform:rotate(12deg)}}
+.zz text{font:700 13px var(--px);fill:#cfd6e6;opacity:0;animation:zz 3.6s linear infinite}
+.zz .z2{animation-delay:1.2s}.zz .z3{animation-delay:2.4s}
+@keyframes zz{0%{opacity:0;transform:translate(0,4px)}25%{opacity:.9}100%{opacity:0;transform:translate(8px,-14px)}}
+.sp path{animation:tw 2.2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.sp path:nth-child(2){animation-delay:.7s}.sp path:nth-child(3){animation-delay:1.4s}
+@keyframes tw{0%,100%{opacity:0;transform:scale(.3)}50%{opacity:1;transform:scale(1)}}
+.bl{animation:bub 1.8s ease-in infinite}.b2{animation-delay:.9s}
+@keyframes bub{0%{transform:translateY(0);opacity:1}100%{transform:translateY(-11px);opacity:0}}
+.pk{position:absolute;left:calc(50% - var(--sw) - var(--gap) - 4px);top:calc(var(--fh) - 13px);width:9px;height:9px;background:var(--gold);box-shadow:0 0 9px 2px rgba(246,199,68,.55);opacity:0;animation:pk 2.7s linear infinite;pointer-events:none}
+.pk.p2{animation-delay:.9s}.pk.p3{animation-delay:1.8s}
+@keyframes pk{0%{opacity:0;transform:translateX(0)}12%,78%{opacity:1}100%{opacity:0;transform:translateX(calc(var(--sw) + var(--gap) - 26px))}}
+.add .ph{width:calc(var(--fw) - 18px);height:calc(var(--fh) - 26px);margin:12px 0 14px;border:3px dashed #485060;border-radius:22px;display:grid;place-items:center;color:#7d8594;font:700 34px var(--px)}
+.add:hover .ph{border-color:var(--gold);color:var(--gold)}
+.log{margin:16px max(4vw,16px) 0;background:var(--pan);border:2px solid var(--line);padding:14px 18px 10px;box-shadow:0 7px 0 rgba(0,0,0,.28)}
+.log h2{margin:0 0 6px;font:700 18px var(--px);color:var(--gold)}
+.log ol{list-style:none;margin:0;padding:0}
+.log li{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline;padding:6px 0;border-top:1px solid #262a32}
+.log li:first-child{border-top:0}
+.tag{font:700 13px var(--px);background:var(--t,#9aa0aa);color:#14161b;padding:1px 8px}
+.log time{margin-left:auto;color:var(--mute);font-size:14px}
+.log .lt{font-weight:800}
+.log .none{color:var(--mute)}
+.board{max-width:1240px;margin:0 auto;padding:clamp(28px,4vw,52px) max(4vw,16px) 72px}
+.bh{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:end;justify-content:space-between}
+.bh h2{margin:0;font:900 clamp(30px,3.8vw,42px)/1.05 var(--fn)}
+.bh p{margin:6px 0 0;color:var(--mute);max-width:62ch}
+.tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:20px 0 18px}
+.tabs{display:flex;flex-wrap:wrap;gap:6px}
+.tab{flex:none;min-height:44px;padding:0 12px;background:var(--pan);border:2px solid var(--line);color:var(--mute);font:700 14px var(--px);cursor:pointer;display:inline-flex;align-items:center;gap:8px}
+.tab b{font:700 13px var(--px);background:#2c313b;color:var(--ink);padding:0 6px}
+.tab[aria-selected=true]{background:var(--gold);border-color:var(--gold);color:#17140a}
+.tab[aria-selected=true] b{background:#17140a;color:var(--gold)}
+.srch{flex:1 1 200px;display:flex;align-items:center;gap:8px;background:var(--pan);border:2px solid var(--line);padding:0 12px;min-height:44px}
+.srch input{flex:1;background:none;border:0;color:var(--ink);font:16px var(--fn);height:40px;outline:0}
+.srch:focus-within{border-color:var(--gold)}
+.b{min-height:44px;padding:0 14px;border:2px solid var(--line);background:var(--pan2);color:var(--ink);font:800 15px var(--fn);display:inline-flex;align-items:center;justify-content:center;gap:7px;cursor:pointer}
+.b:hover{border-color:#5a6372}
+.b svg{width:18px;height:18px;flex:none}
+.b.ok{background:#2fbf6b;border-color:#2fbf6b;color:#06150c}
+.b.gold{background:var(--gold);border-color:var(--gold);color:#1a1504}
+.b.warn{background:#3a1d20;border-color:#ff6b6b;color:#ffd5d5}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:16px;align-items:start}
+.card{position:relative;background:var(--pan);border:2px solid var(--line);padding:16px 16px 14px;display:flex;flex-direction:column;gap:9px;box-shadow:0 7px 0 rgba(0,0,0,.28);animation:cin .45s ease both;animation-delay:calc(var(--i,0) * 45ms)}
+@keyframes cin{from{opacity:0;transform:translateY(14px)}}
+.card .hd{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center}
+.kat{font:700 13px var(--px);color:#121418;background:var(--k);padding:1px 8px}
+.sc{margin-left:auto;display:flex;align-items:center;gap:6px;color:var(--mute);font-size:14px}
+.sc i{display:flex;gap:2px}.sc i u{width:7px;height:10px;background:#333a45;text-decoration:none}.sc i u.on{background:var(--gold)}
+.card h3{margin:0;font:900 20px/1.25 var(--fn)}
+.hook{margin:0;font-weight:700;color:#ffe9a8}
+.card p{margin:0}
+.wh b,.ev b{color:var(--mute);font-weight:800}
+.card ul{margin:0;padding-left:20px}
+.card li{margin:2px 0}
+.src{margin:0;padding-left:20px;font-size:14px;color:var(--mute)}
+.src a{overflow-wrap:anywhere}
+.nt{background:#2a2614;border:2px solid #5d521f;padding:8px 10px;color:#fff1b8;white-space:pre-wrap}
+.nt b{font:700 13px var(--px);color:var(--gold);display:block}
+.ed{display:grid;gap:8px}
+.ed textarea,.pn textarea,.pn input[type=text],.pn select{width:100%;background:#101216;border:2px solid var(--line);color:var(--ink);font:16px/1.45 var(--fn);padding:10px 12px}
+.ed textarea{min-height:96px;resize:vertical}
+.ed textarea:focus,.pn textarea:focus,.pn input:focus,.pn select:focus{border-color:var(--gold);outline:0}
+.row{display:flex;flex-wrap:wrap;gap:8px}
+.card .act{margin-top:4px}
+.meta{display:flex;flex-wrap:wrap;gap:4px 12px;color:var(--mute);font-size:14px;border-top:1px solid #2a2f38;padding-top:8px}
+.stt{font:700 13px var(--px);color:var(--c)}
+.card.stamp::after{content:"FREIGEGEBEN";position:absolute;left:50%;top:42%;font:700 26px var(--px);color:var(--green);border:4px solid var(--green);background:rgba(17,19,24,.82);padding:4px 12px;transform:translate(-50%,-50%) rotate(-11deg) scale(1.7);opacity:0;animation:stp .42s cubic-bezier(.2,1.6,.4,1) forwards}
+@keyframes stp{to{opacity:1;transform:translate(-50%,-50%) rotate(-11deg) scale(1)}}
+.card.weg{animation:weg .38s ease forwards}
+@keyframes weg{to{opacity:0;transform:scale(.94) translateY(8px)}}
+.empty{grid-column:1/-1;display:grid;justify-items:center;text-align:center;gap:6px;padding:28px 16px;background:var(--pan);border:2px dashed var(--line)}
+.empty .fig{width:150px;height:165px}
+.empty h3{margin:0;font:700 20px var(--px);color:var(--gold)}
+.empty p{margin:0;color:var(--mute);max-width:52ch}
+.ov{position:fixed;inset:0;background:rgba(6,7,9,.72);display:grid;place-items:center;padding:16px;z-index:50}
+.ov[hidden]{display:none}
+.pn{position:relative;background:var(--pan);border:2px solid var(--line);width:min(100%,580px);max-height:calc(100% - 8px);overflow:auto;padding:20px;box-shadow:0 10px 0 rgba(0,0,0,.35);animation:cin .3s ease both}
+.pn h2{margin:0 0 4px;font:700 24px var(--px);color:var(--gold)}
+.pn .x{position:absolute;top:10px;right:10px;width:44px;height:44px;border:0;background:none;font:700 22px var(--px);color:var(--mute);cursor:pointer}
+.pn label{display:grid;gap:4px;font-weight:800;margin-top:12px}
+.pn label span{font-size:14px;color:var(--mute);font-weight:700}
+.pn .hero{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.pn .hero .fig{width:130px;height:143px}
+.pn dl{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;margin:14px 0 0}
+.pn dt{color:var(--mute);font-weight:800}.pn dd{margin:0}
+.sw{display:flex;flex-wrap:wrap;gap:8px}
+.sw label{margin:0;display:block}
+.sw input{position:absolute;opacity:0;width:1px;height:1px}
+.sw span{display:block;width:40px;height:40px;border:3px solid transparent;background:var(--c);box-shadow:inset 0 0 0 2px #111318}
+.sw input:checked+span{border-color:#fff}
+.sw input:focus-visible+span{outline:3px solid var(--gold);outline-offset:2px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:0 12px}
+.runs{margin:10px 0 0;padding-left:20px}
+.hint{color:var(--mute);font-size:14px;margin:12px 0 0}
+.toast{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);display:flex;align-items:center;gap:12px;background:#f2f1ea;color:#15171c;font-weight:800;padding:8px 8px 8px 16px;max-width:calc(100% - 32px);z-index:60;box-shadow:0 7px 0 rgba(0,0,0,.4);animation:cin .25s ease both}
+.toast[hidden]{display:none}
+.toast .b{min-height:40px;background:#15171c;color:#f2f1ea;border-color:#15171c}
+.foot{max-width:1240px;margin:0 auto;padding:0 max(4vw,16px) 40px;color:var(--mute);font-size:14px}
+.pk.g{background:var(--green);box-shadow:0 0 9px 2px rgba(78,224,138,.5)}
+.cnt.q{top:calc(var(--fh) - 44px);left:auto;right:calc(50% + 16px);background:var(--qc,#2ec4b6);color:#061413;border-color:#061413}
+.st-sucht .bl{animation-duration:.75s}
+.rc{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;background:#11272a;border:2px solid #1f5053;padding:8px 10px;font-size:15px;font-weight:800;color:#d5f3ef}
+.rc .rcb{font:700 12px var(--px);background:#2ec4b6;color:#061413;padding:1px 6px}
+.rc p{margin:0;flex-basis:100%;font-weight:600;font-size:15px;color:#cfe9e5}
+.rc .kx{color:#ffb38f}
+.rc .wn{color:var(--gold)}
+.rc.run{border-style:dashed}.rc.run .rcb{animation:blk 1s steps(2,jump-none) infinite}
+.rc.wait{background:#1b1e25;border:2px dashed #3a404c;color:var(--mute)}.rc.wait .rcb{background:#3a404c;color:var(--ink)}
+.rc.sk{background:#2a1c16;border-color:#6b3b2a;color:#ffe2d6}.rc.sk .rcb{background:#ff8a65;color:#1a0a04}.rc.sk p{color:#f3cdbd}
+.rc.sk.wait{background:#1b1e25;border-color:#3a404c;color:var(--mute)}.rc.sk.wait .rcb{background:#3a404c;color:var(--ink)}
+.rc .b.sm{min-height:36px;padding:0 10px;font-size:14px;margin-left:auto}
+.b.tx-b{background:#2d1c15;border-color:#ff8a65;color:#ffe2d6}
+.dz-k.tx-k .lb{background:#ff8a65;color:#1a0a04}
+.sz{border-left:4px solid #ff8a65;padding:2px 0 2px 14px}
+.sz .bi{margin:0 0 8px;color:var(--mute);font-size:14px}
+.sz .eb{display:inline-block;margin:0 0 8px;font:700 12px var(--px);color:#1a0a04;background:#ffd0bd;padding:2px 7px}
+.zl{margin:0;padding:0;list-style:none;display:grid;gap:7px}
+.zl li{display:grid;grid-template-columns:30px 1fr;gap:2px 8px;font-size:17px;font-weight:700;line-height:1.4}
+.zl .lid{font:700 12px var(--px);color:var(--mute);padding-top:5px}
+.zl em{font-style:normal;color:#ffb38f;text-decoration:underline 2px;text-underline-offset:3px}
+.zl li.mk{background:#2a2614;border:2px solid var(--gold);padding:6px 8px}
+.tg{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 0}.tg span{font-weight:800;font-size:14px;color:#9fd3ff;background:#15263a;padding:2px 8px}
+.tx-w{margin:22px 0 0;border-top:2px solid var(--line);padding-top:6px}
+.kick{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);width:min(880px,calc(100% - 24px));z-index:45;display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;background:#11272a;border:2px solid #2ec4b6;padding:10px 12px 12px 14px;box-shadow:0 8px 0 rgba(0,0,0,.35),0 18px 44px rgba(0,0,0,.5);animation:kin .35s cubic-bezier(.2,1.3,.4,1) both;overflow:hidden}
+@keyframes kin{from{transform:translate(-50%,28px);opacity:0}to{transform:translate(-50%,0);opacity:1}}
+body.kon{padding-bottom:calc(var(--kh,0px) + 28px)}
+body.kon .toast{bottom:calc(var(--kh,0px) + 30px)}
+.kick[hidden]{display:none}
+.kick .kl{font:700 13px var(--px);background:#2ec4b6;color:#061413;padding:2px 7px;flex:none}
+.kick .kt{flex:1 1 240px;min-width:0;font-weight:800;color:#e3f7f4}
+.kick .kt small{display:block;font-weight:600;font-size:14px;color:#a9d6d0}
+.kick .cd{font:700 28px/1 var(--px);color:var(--gold);min-width:2.2ch;text-align:right;flex:none}
+.kick .row{display:flex;gap:8px;flex-wrap:wrap}
+.kick .bar{position:absolute;left:0;bottom:0;height:4px;width:100%;background:#2ec4b6;transform-origin:left;animation:kbar var(--t,30s) linear both}
+@keyframes kbar{from{transform:scaleX(1)}to{transform:scaleX(0)}}
+.kick.run .kl{animation:blk 1s steps(2,jump-none) infinite}
+.kick.err{background:#2a1719;border-color:#ff6b6b}.kick.err .kl{background:#ff6b6b;color:#1a0505}.kick.err .kt{color:#ffe1e1}.kick.err .kt small{color:#e7b4b4}
+.kick.info{background:#1b1e25;border-color:#3a404c}.kick.info .kl{background:#3a404c;color:var(--ink)}.kick.info .kt{color:var(--ink)}
+@media(prefers-reduced-motion:reduce){.kick .bar{display:none}}
+@media(max-width:700px){.kick{bottom:8px;width:calc(100% - 16px);align-items:flex-start;gap:8px 10px;padding:10px 10px 12px}.kick .kl{margin-top:3px}.kick .kt{flex:1 1 150px;font-size:15px}.kick .kt small{font-size:13px}.kick .cd{font-size:22px}.kick .row{flex-basis:100%}.kick .row .b{flex:1}body.kon .toast{bottom:calc(var(--kh,0px) + 18px)}}
+.rc.err{background:#2a1618;border-color:#6b2a2f;color:#ffd5d5}.rc.err .rcb{background:var(--red);color:#1a0606}
+.urt{font:700 12px var(--px);padding:1px 7px;color:#0b0d10;background:var(--u)}
+.dots::after{content:"";animation:dots 1.4s steps(1,end) infinite}
+@keyframes dots{0%{content:""}25%{content:"."}50%{content:".."}75%{content:"..."}}
+.b.dz-b{background:#12302f;border-color:#2ec4b6;color:#c9fbf3}
+.pn.wide{width:min(100%,800px);padding:22px clamp(16px,3vw,30px) 26px}
+.dz-k{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center;margin:0 48px 4px 0}
+.dz-k .lb{font:700 13px var(--px);color:#061413;background:#2ec4b6;padding:1px 8px}
+.pn .dz h2{font:900 clamp(22px,3.2vw,30px)/1.2 var(--fn);color:var(--ink);margin:8px 48px 4px 0}
+.stamp2{display:inline-block;font:700 15px var(--px);color:var(--u);border:3px solid var(--u);padding:1px 10px;transform:rotate(-5deg);animation:stp2 .5s cubic-bezier(.2,1.6,.4,1) .2s both}
+@keyframes stp2{from{opacity:0;transform:rotate(-5deg) scale(1.9)}}
+.dz .meta2{margin:0;color:var(--mute);font-size:14px}
+.dz .lead{margin:14px 0 0;font-size:17px;font-weight:700}
+.kern{margin:14px 0 0;border:3px solid var(--gold);background:#2a2614;padding:10px 14px;font-weight:900;color:#fff1b8}
+.kern b{display:block;font:700 12px var(--px);color:var(--gold);margin-bottom:2px}
+.dz section{animation:cin .4s ease both;animation-delay:calc(var(--i,0) * 70ms + 120ms)}
+.dz.still section,.dz.still .stamp2{animation:none}
+.dz h3{margin:24px 0 9px;font:700 15px var(--px);color:var(--gold);display:flex;align-items:center;gap:8px}
+.dz h3::before{content:"";width:10px;height:10px;background:currentColor;flex:none}
+.ck,.bf{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.ck li,.bf li{background:#1f2329;border:2px solid #2c313a;padding:9px 11px;display:grid;gap:4px}
+.chip{justify-self:start;font:700 12px var(--px);padding:1px 7px;color:#0b0d10;background:var(--c)}
+.ck q{font-weight:800}
+.hw{color:#b9c0cc;font-size:15px}
+.qn{font:700 11px var(--px);color:#9fd3ff;margin-left:5px;white-space:nowrap}
+.zg{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,170px),1fr));gap:8px}
+.zt{background:#151a1f;border:2px solid #24464a;padding:10px 11px;display:grid;gap:5px;align-content:start}
+.zt b{font:700 21px/1.15 var(--px);color:#7cf0c8;overflow-wrap:anywhere}
+.zt span{font-size:14px;color:#cfd5df}
+.ab{list-style:none;margin:0;padding:0;counter-reset:ab;display:grid;gap:12px}
+.ab li{counter-increment:ab;position:relative;padding:4px 0 0 44px;min-height:32px}
+.ab li::before{content:counter(ab);position:absolute;left:0;top:0;width:30px;height:30px;display:grid;place-items:center;background:#2ec4b6;color:#061413;font:700 15px var(--px)}
+.ab li:not(:last-child)::after{content:"";position:absolute;left:14px;top:32px;bottom:-12px;border-left:2px dashed #2c6b68}
+.my{display:grid;gap:8px}
+.my>div{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));border:2px solid #2c313a}
+.my p{margin:0;padding:9px 11px}
+.my p:first-child{background:#2a1618;color:#ffd0d0}
+.my p:last-child{background:#10261b;color:#c8f5d8}
+.my p b{display:block;font:700 12px var(--px);margin-bottom:2px}
+.dz .pl{margin:0;padding-left:20px}.dz .pl li{margin:4px 0}
+.ql{margin:0;padding:0;list-style:none;display:grid;gap:9px;font-size:15px}
+.ql li{display:grid;grid-template-columns:28px 1fr;gap:3px 8px}
+.ql .nr{font:700 14px var(--px);color:var(--mute)}
+.ql .qm{grid-column:2;display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center}
+.ql a{overflow-wrap:anywhere}
+.gl{font-size:13px;font-weight:800;color:var(--c)}
+.skel{height:14px;margin:12px 0;background:linear-gradient(90deg,#23272f 0%,#313743 50%,#23272f 100%);background-size:200% 100%;animation:sh 1.2s linear infinite}
+.skel.s2{width:72%}.skel.s3{width:86%}
+@keyframes sh{to{background-position:-200% 0}}
+.dz .acts{margin-top:24px;display:flex;flex-wrap:wrap;gap:8px}
+@media(max-width:700px){:root{--sw:96px;--fw:84px;--fh:92px;--rt:86px}.nm{font-size:14px}.bub{max-width:140px}.log time{margin-left:0;width:100%}}
+@media(max-width:520px){.card .act{display:grid;grid-template-columns:1fr 1fr}.card .act .b:first-child{grid-column:1/-1}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.zz text{opacity:.8}.pk{display:none}}
+
+.rc.vd{background:#1d1530;border-color:#4b3577;color:#eadcff}.rc.vd .rcb{background:#c86bfa;color:#16061f}
+.rc.vd.wait{background:#1b1e25;border-color:#3a404c;color:var(--mute)}.rc.vd.wait .rcb{background:#3a404c;color:var(--ink)}
+.rc.vd.err{background:#2a1618;border-color:#6b2a2f;color:#ffd5d5}.rc.vd.err .rcb{background:var(--red);color:#1a0606}
+.rc.vd.run{border-style:dashed}.rc.vd.run .rcb{animation:blk 1s steps(2,jump-none) infinite}
+.ps{display:flex;flex-wrap:wrap;gap:4px;margin:0;padding:0;list-style:none}
+.ps li{font:700 11px var(--px);padding:2px 7px;background:#2a2340;color:#a99cc6}
+.ps li.ok{background:#3b2a5a;color:#e5d4ff}.ps li.ok::before{content:"✓ "}
+.ps li.on{background:#c86bfa;color:#16061f}
+.vth{position:relative;width:54px;height:96px;padding:0;border:2px solid #6d4fa3;background:#0d0b12;cursor:pointer;flex:none;display:grid;place-items:center;overflow:hidden}
+.vth img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.vth i{position:relative;width:30px;height:30px;border-radius:50%;background:rgba(0,0,0,.62);display:grid;place-items:center;color:#fff}
+.vth svg{width:14px;height:14px}
+.vth:focus-visible,.tk:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.b.vd-b{background:#241736;border-color:#c86bfa;color:#f1e4ff}
+a.b{text-decoration:none}
+.ab2{font:700 12px var(--px);background:#4ee08a;color:#06150c;padding:1px 7px}
+.dz-k.vd-k .lb{background:#c86bfa;color:#16061f}
+.pn .vh{font:900 24px/1.2 var(--fn);color:var(--ink);margin:8px 48px 4px 0}
+.vp{margin:12px auto 0;width:min(100%,calc(62vh * 9 / 16));aspect-ratio:9/16;background:#000;border:2px solid var(--line)}
+.vp video{width:100%;height:100%;display:block;background:#000}
+.kv{margin:18px 0 0;border-top:2px solid var(--line);padding-top:4px}
+.kv h3{margin:12px 0 8px;font:700 15px var(--px);color:var(--gold)}
+.kv p{margin:0 0 8px}
+.kv .kap{margin:0 0 10px;padding-left:20px;font-size:15px}
+.tlw{margin:4px 0 0}
+.tlh{display:flex;align-items:center;gap:8px;margin:18px 0 8px;font:700 14px var(--px);color:var(--gold)}
+.tlh span{font:700 12px var(--px);background:var(--pan2);color:var(--ink);padding:1px 7px}
+.tl{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.tk{width:100%;text-align:left;display:grid;gap:2px;background:#1f2329;border:2px solid #2c313a;padding:8px 10px;color:var(--ink);font:inherit}
+button.tk{cursor:pointer}button.tk:hover{border-color:#5a6372}
+.tk b{font-weight:800;font-size:15px;line-height:1.3;overflow-wrap:anywhere}
+.tk span{font-size:13.5px;color:var(--mute)}
+.tl.a .tk{border-color:var(--ac);box-shadow:inset 5px 0 0 var(--ac)}
+.tl.a li:not(.out) .tk span::after{content:"";animation:dots 1.4s steps(1,end) infinite}
+.tl .out .tk{animation:tout 1.4s ease forwards}
+@keyframes tout{55%{transform:translateX(0);opacity:1}to{transform:translateX(80px);opacity:0}}
+.tl .neu .tk{animation:tin 2s ease}
+@keyframes tin{from{background:#183323;border-color:var(--green)}}
+.tl .more{color:var(--mute);font-size:14px;padding-left:4px}
+.tl0{margin:0;color:var(--mute);font-size:14px}
+.hand{margin:12px 0 0;display:flex;align-items:center;gap:8px;font-weight:800;color:#c8f5d8;background:#10261b;border:2px solid #2a6b45;padding:6px 10px;animation:hand 4.5s ease forwards}
+.hand svg{width:18px;height:18px;flex:none}
+@keyframes hand{0%{transform:translateX(-14px);opacity:0}10%{transform:none;opacity:1}85%{opacity:1}to{opacity:0}}
+</style>
+</head>
+<body>
+<claude-header class="top">
+  <svg class="logo" id="logo" viewBox="0 0 16 14" aria-hidden="true"></svg>
+  <div class="brand">
+    <h1>Redaktion</h1>
+    <p>Datenblatt Körper · Agenten-Pipeline</p>
+  </div>
+  <span class="live" id="live" data-s="verbinde" role="status"><i></i><span id="liveT">VERBINDE</span></span>
+</claude-header>
+
+<main>
+<section class="stage" aria-label="Agenten-Pipeline">
+  <div class="wrap"><div class="rail" id="rail"></div></div>
+  <section class="log" aria-labelledby="logH">
+    <h2 id="logH">Protokoll</h2>
+    <ol id="log"><li class="none">Noch keine Einträge.</li></ol>
+  </section>
+</section>
+
+<section class="board" aria-labelledby="boardH">
+  <div class="bh">
+    <div>
+      <h2 id="boardH">Themen-Vorschläge</h2>
+      <p id="boardP">Der Scout legt jede Nacht 10 neue Vorschläge ab. Gib frei, was ein Video werden soll, verbirg den Rest oder ergänze eine Notiz. Freigegebene Themen recherchiert Fakten kurz nach der Freigabe und legt ein Dossier an. Direkt danach schreibt Skript den Sprechertext.</p>
+    </div>
+    <button class="b gold" type="button" id="neuThema"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="3" stroke-linecap="square"/></svg>Eigenes Thema</button>
+  </div>
+  <div class="tools">
+    <div class="tabs" role="tablist" id="tabs" aria-label="Status"></div>
+    <label class="srch"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.6"/></svg><input id="q" type="search" placeholder="Themen durchsuchen" aria-label="Themen durchsuchen" autocomplete="off"></label>
+  </div>
+  <div class="grid" id="liste" aria-live="polite"></div>
+</section>
+<p class="foot">Nur Aufklärung: Scout und Fakten liefern Erklär-Themen und Recherchen, keine Anleitungen, Dosierungen oder Bezugsquellen. Jede Aussage wird vor dem Video noch einmal geprüft.</p>
+</main>
+
+<div class="ov" id="ov" hidden><div class="pn" id="pn" role="dialog" aria-modal="true" aria-labelledby="pnH"></div></div>
+<div class="kick" id="kick" role="region" aria-label="Fakten-Start" hidden></div>
+<div class="toast" id="toast" hidden role="status"><span id="toastT"></span><button class="b" type="button" id="toastU" hidden>Rückgängig</button></div>
+
+<script>
+{
+const $ = (s, r = document) => r.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const https = u => (typeof u === 'string' && /^https:\/\/\S+$/i.test(u)) ? u : '';
+const col = (c, f) => /^#[0-9a-f]{6}$/i.test(c || '') ? c : f;
+const mix = (hex, t) => { const n = parseInt(hex.slice(1), 16), to = t < 0 ? 0 : 255, p = Math.abs(t); return '#' + [n >> 16, n >> 8 & 255, n & 255].map(v => Math.round(v + (to - v) * p).toString(16).padStart(2, '0')).join(''); };
+const fDT = new Intl.DateTimeFormat('de-DE', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' });
+const when = iso => { const d = new Date(iso); return iso && !isNaN(d) ? fDT.format(d) : ''; };
+const now = () => new Date().toISOString();
+const txt = (s, n) => { s = String(s ?? '').trim(); return s.length > n ? s.slice(0, n - 1) + '…' : s; };
+
+// Pixel-Logo: kleine Eule
+const PIX = ['....O......O....', '...OO......OO...', '...OOOOOOOOOO...', '..OOWWOOOOWWOO..', '..OWWKWOOWKWWO..', '..OWWWWOOWWWWO..', '..OOWWOYYOWWOO..', '..OOOOOYYOOOOO..', '..OOBBBBBBBBOO..', '..OBBBBBBBBBBO..', '..OBBBBBBBBBBO..', '...OBBBBBBBBO...', '....OOOOOOOO....', '....Y.Y..Y.Y....'];
+const PC = { O: '#f5b83d', W: '#ffffff', K: '#1b1b22', Y: '#ff8a3d', B: '#ffe2a8' };
+$('#logo').innerHTML = PIX.map((r, y) => [...r].map((c, x) => PC[c] ? `<rect x="${x}" y="${y}" width="1.02" height="1.02" fill="${PC[c]}"/>` : '').join('')).join('');
+
+// ---------- Figuren ----------
+const FORM = {
+  rund:    { d: 'M60,44 C84,44 96,62 96,82 C96,104 80,116 60,116 C40,116 24,104 24,82 C24,62 36,44 60,44 Z', e: 77, w: 36, top: 44, gl: [44, 58, 10, 6] },
+  eule:    { d: 'M24,86 C24,60 33,47 42,42 L38,24 L53,37 C57.5,36 62.5,36 67,37 L82,24 L78,42 C87,47 96,60 96,86 C96,107 80,116 60,116 C40,116 24,107 24,86 Z', e: 72, w: 36, top: 38, gl: [41, 56, 8, 5] },
+  tropfen: { d: 'M60,28 C70,44 94,60 94,86 C94,105 79,116 60,116 C41,116 26,105 26,86 C26,60 50,44 60,28 Z', e: 82, w: 33, top: 44, gl: [46, 64, 7, 4.5] },
+  kapsel:  { d: 'M60,32 C75,32 86,43 86,58 L86,96 C86,108 75,116 60,116 C45,116 34,108 34,96 L34,58 C34,43 45,32 60,32 Z', e: 66, w: 26, ex: 10, top: 32, gl: [47, 47, 6, 4.5] },
+  wuerfel: { d: 'M44,46 L76,46 C86,46 92,52 92,62 L92,104 C92,111 86,116 78,116 L42,116 C34,116 28,111 28,104 L28,62 C28,52 34,46 44,46 Z', e: 78, w: 32, top: 46, gl: [41, 57, 8, 4.5] },
+  geist:   { d: 'M28,82 C28,56 42,40 60,40 C78,40 92,56 92,82 L92,112 C87,107 82,107 77,112 C72,117 66,117 60,112 C54,107 50,107 44,112 C39,117 33,117 28,112 Z', e: 72, w: 32, top: 40, gl: [44, 54, 8, 5] }
+};
+const HEAD = { lampe: 1, kopfhoerer: 1 };
+const ACC = {
+  lampe: o => { const y = o.e - 20; return `<g class="beam" style="transform-origin:60px ${y}px"><path d="M60,${y} L130,${y - 54} L130,${y - 14} Z" fill="url(#${o.id}l)"/></g><path d="M${60 - o.w + 6},${y + 6} Q60,${y - 3} ${60 + o.w - 6},${y + 6}" fill="none" stroke="#2b2d35" stroke-width="5" stroke-linecap="round"/><rect x="52" y="${y - 6}" width="16" height="11" rx="3.5" fill="#3a3d46"/><circle cx="60" cy="${y - .5}" r="4.2" fill="#fff4c2"/>`; },
+  kopfhoerer: o => `<path d="M${60 - o.w - 3},${o.e + 2} C${60 - o.w - 3},${o.top - 16} ${60 + o.w + 3},${o.top - 16} ${60 + o.w + 3},${o.e + 2}" fill="none" stroke="#2b2d35" stroke-width="5"/><rect x="${60 - o.w - 9}" y="${o.e - 9}" width="11" height="21" rx="5" fill="#2b2d35"/><rect x="${60 + o.w - 2}" y="${o.e - 9}" width="11" height="21" rx="5" fill="#2b2d35"/><rect x="${60 - o.w - 7}" y="${o.e - 5}" width="5" height="13" rx="2.5" fill="#ffd166"/><rect x="${60 + o.w + 2}" y="${o.e - 5}" width="5" height="13" rx="2.5" fill="#ffd166"/>`,
+  stempel: o => `<g class="stp" transform="translate(${o.x},${o.y}) rotate(12)"><circle cx="0" cy="-20" r="6.5" fill="#d49b5c"/><rect x="-2.6" y="-15" width="5.2" height="12" rx="2" fill="#b07a40"/><rect x="-11" y="-4" width="22" height="8" rx="2.5" fill="#3a3d46"/><rect x="-12" y="4" width="24" height="5" rx="1.5" fill="#3fd47a"/></g>`,
+  kolben: o => `<g transform="translate(${o.x},${o.y})"><rect x="-3.5" y="-22" width="7" height="12" rx="1.5" fill="#e8f6ff" opacity=".9"/><path d="M-4,-11 L-12,7 C-13.5,10.5 -11.5,13 -8,13 L8,13 C11.5,13 13.5,10.5 12,7 L4,-11 Z" fill="#e8f6ff" fill-opacity=".3" stroke="#e8f6ff" stroke-width="1.6"/><path d="M-8.6,0 L8.6,0 L12,7 C13.5,10.5 11.5,13 8,13 L-8,13 C-11.5,13 -13.5,10.5 -12,7 Z" fill="#7cf0c8"/><circle class="bl" cx="-2" cy="6" r="1.8" fill="#fff"/><circle class="bl b2" cx="3" cy="8" r="1.3" fill="#fff"/></g>`,
+  rolle: o => `<g transform="translate(${o.x},${o.y}) rotate(8)"><rect x="-11" y="-17" width="22" height="28" rx="3" fill="#fff6e0"/><rect x="-13" y="-20" width="26" height="6" rx="3" fill="#f0dcb0"/><rect x="-13" y="9" width="26" height="6" rx="3" fill="#f0dcb0"/><path d="M-6,-8 h12 M-6,-3 h9 M-6,2 h12" stroke="#c9b48a" stroke-width="1.6" stroke-linecap="round"/><path d="M10,-24 C18,-30 24,-30 26,-28 C22,-22 16,-16 10,-12 Z" fill="#fff"/><path d="M10,-12 L4,-2" stroke="#3a3d46" stroke-width="1.6" stroke-linecap="round"/></g>`,
+  mikro: o => `<g transform="translate(${o.x},${o.y}) rotate(-14)"><rect x="-3" y="-4" width="6" height="20" rx="3" fill="#2b2d35"/><rect x="-5.5" y="-6" width="11" height="4" rx="2" fill="#8a8f99"/><circle cx="0" cy="-13" r="8.5" fill="#cfd3da"/><path d="M-6,-16 h12 M-7,-12 h14 M-6,-8 h12 M-3,-20 v14 M3,-20 v14" stroke="#9aa0aa" stroke-width="1"/></g>`,
+  pinsel: o => `<g transform="translate(${o.x},${o.y}) rotate(28)"><rect x="-2.6" y="-6" width="5.2" height="22" rx="2.6" fill="#ffd166"/><rect x="-3.4" y="-13" width="6.8" height="8" rx="1" fill="#c9ced6"/><path d="M-3.4,-13 C-4,-19 -1,-24 0,-26 C1,-24 4,-19 3.4,-13 Z" fill="#ff5fa2"/></g>`,
+  lupe: o => `<g transform="translate(${o.x},${o.y}) rotate(-20)"><rect x="-2.6" y="2" width="5.2" height="16" rx="2.6" fill="#7a4e2d"/><circle cx="0" cy="-8" r="10" fill="#bfe9ff" fill-opacity=".45"/><circle cx="0" cy="-8" r="10" fill="none" stroke="#3a3d46" stroke-width="3.5"/><path d="M-5,-12 a6,6 0 0 1 6,-3" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/></g>`,
+  handy: o => `<g transform="translate(${o.x},${o.y}) rotate(10)"><rect x="-10" y="-20" width="20" height="34" rx="4.5" fill="#2b2d35"/><rect x="-8" y="-17" width="16" height="27" rx="2.5" fill="#5ad1ff"/><path d="M-3,-8 L5,-3.5 L-3,1 Z" fill="#fff"/></g>`,
+  keins: () => ''
+};
+let U = 0;
+function fig(a, st) {
+  const f = FORM[a.form] || FORM.rund, c = col(a.farbe, '#f5b83d'), dk = mix(c, -.38), lt = mix(c, .5), id = 'f' + (++U);
+  const e = f.e, ex = f.ex || 12, w = f.w, sleep = st === 'geplant', acc = ACC[a.accessoire] ? a.accessoire : 'keins', held = !HEAD[acc] && acc !== 'keins';
+  const o = { id, e, w, top: f.top, x: 60 + w + 5, y: e + 12 };
+  const eyes = sleep
+    ? `<path d="M${53 - ex},${e + 1} q7,6 14,0 M${53 + ex},${e + 1} q7,6 14,0" fill="none" stroke="#1b1b22" stroke-width="3" stroke-linecap="round"/>`
+    : `<g class="ey"><ellipse cx="${60 - ex}" cy="${e}" rx="8" ry="9.5" fill="#fff"/><ellipse cx="${60 + ex}" cy="${e}" rx="8" ry="9.5" fill="#fff"/><circle cx="${61 - ex}" cy="${e + 1.5}" r="5" fill="#1b1b22"/><circle cx="${61 + ex}" cy="${e + 1.5}" r="5" fill="#1b1b22"/><circle cx="${63 - ex}" cy="${e - 1.5}" r="1.8" fill="#fff"/><circle cx="${63 + ex}" cy="${e - 1.5}" r="1.8" fill="#fff"/></g>`;
+  const owl = a.form === 'eule';
+  const extra = owl ? `<ellipse cx="60" cy="100" rx="21" ry="13" fill="${lt}" opacity=".55"/><path d="M52,96 q3,3 6,0 M62,96 q3,3 6,0 M57,103 q3,3 6,0" fill="none" stroke="${dk}" stroke-width="1.5" stroke-linecap="round" opacity=".6"/><circle cx="${60 - ex}" cy="${e}" r="12.5" fill="${lt}" opacity=".75"/><circle cx="${60 + ex}" cy="${e}" r="12.5" fill="${lt}" opacity=".75"/>` : '';
+  const mouth = owl ? `<path d="M56,${e + 9} L64,${e + 9} L60,${e + 15} Z" fill="#ff8a3d"/>`
+    : st === 'sucht' ? `<ellipse cx="60" cy="${e + 13}" rx="3" ry="3.6" fill="#1b1b22"/>`
+    : st === 'fehler' ? `<path d="M55,${e + 14} h10" stroke="#1b1b22" stroke-width="2.6" stroke-linecap="round"/>`
+    : `<path d="M54,${e + 11} Q60,${e + 17} 66,${e + 11}" fill="none" stroke="#1b1b22" stroke-width="2.6" stroke-linecap="round"/>`;
+  const blush = `<ellipse cx="${50 - ex}" cy="${e + 10}" rx="5.5" ry="3.2" fill="#ff7aa2" opacity=".5"/><ellipse cx="${70 + ex}" cy="${e + 10}" rx="5.5" ry="3.2" fill="#ff7aa2" opacity=".5"/>`;
+  const ay = e + 22;
+  const armL = `<ellipse cx="${60 - w}" cy="${ay}" rx="6" ry="10" transform="rotate(22 ${60 - w} ${ay})" fill="${dk}"/>`;
+  const armR = held ? `<ellipse cx="${60 + w + 1}" cy="${e + 15}" rx="6" ry="10" transform="rotate(-38 ${60 + w + 1} ${e + 15})" fill="${c}"/>`
+    : `<ellipse cx="${60 + w}" cy="${ay}" rx="6" ry="10" transform="rotate(-22 ${60 + w} ${ay})" fill="${dk}"/>`;
+  const feet = a.form === 'geist' ? '' : `<ellipse cx="47" cy="116" rx="10" ry="5.5" fill="${dk}"/><ellipse cx="73" cy="116" rx="10" ry="5.5" fill="${dk}"/>`;
+  const g = f.gl;
+  const deco = sleep ? `<g class="zz"><text x="86" y="${f.top + 4}">z</text><text class="z2" x="95" y="${f.top - 7}">z</text><text class="z3" x="104" y="${f.top - 18}">Z</text></g>`
+    : st === 'fehler' ? `<g><circle cx="100" cy="${f.top}" r="10" fill="#ff5d5d"/><path d="M100,${f.top - 5} v6" stroke="#fff" stroke-width="3" stroke-linecap="round"/><circle cx="100" cy="${f.top + 5}" r="1.7" fill="#fff"/></g>`
+    : (st === 'fertig' || st === 'sucht') ? `<g class="sp"><path d="M101,${f.top - 6} l2,5 5,2 -5,2 -2,5 -2,-5 -5,-2 5,-2 Z" fill="#fff6c8"/><path d="M16,${f.top + 10} l1.5,4 4,1.5 -4,1.5 -1.5,4 -1.5,-4 -4,-1.5 4,-1.5 Z" fill="#fff6c8"/><path d="M108,${f.top + 26} l1.2,3 3,1.2 -3,1.2 -1.2,3 -1.2,-3 -3,-1.2 3,-1.2 Z" fill="#fff6c8"/></g>` : '';
+  return `<svg class="fig" viewBox="0 0 120 132" aria-hidden="true"><defs><radialGradient id="${id}b" cx=".36" cy=".3" r=".82"><stop offset="0" stop-color="${lt}"/><stop offset=".55" stop-color="${c}"/><stop offset="1" stop-color="${dk}"/></radialGradient><radialGradient id="${id}g"><stop offset="0" stop-color="${c}" stop-opacity=".5"/><stop offset="1" stop-color="${c}" stop-opacity="0"/></radialGradient><linearGradient id="${id}l" x1="0" x2="1"><stop offset="0" stop-color="#fff4c2" stop-opacity=".85"/><stop offset="1" stop-color="#fff4c2" stop-opacity="0"/></linearGradient></defs>${sleep ? '' : `<circle cx="60" cy="80" r="58" fill="url(#${id}g)"/>`}<ellipse cx="60" cy="123" rx="${a.form === 'geist' ? 22 : 31}" ry="5.5" fill="#000" opacity=".38"/><g class="bd">${feet}${armL}<path d="${f.d}" fill="url(#${id}b)"/>${extra}<ellipse cx="${g[0]}" cy="${g[1]}" rx="${g[2]}" ry="${g[3]}" transform="rotate(-28 ${g[0]} ${g[1]})" fill="#fff" opacity=".5"/>${blush}${eyes}${mouth}${ACC[acc](o)}${armR}</g>${deco}</svg>`;
+}
+
+// ---------- Zustand ----------
+const S = { db: null, ag: new Map(), tA: new Map(), tB: new Map(), runs: [], tab: 'neu', q: '', drafts: {}, open: {}, neu: { titel: '', hook: '', kat: 'Eigenes Thema', notiz: '' }, ag2: { name: '', rolle: '', form: 'rund', farbe: '#2ec4b6', acc: 'lupe', text: '' }, panel: null, live: 'verbinde', last: null, rec: new Map(), dos: new Map(), pk: '', ctl: new Map(), skr: new Map(), txt: new Map(), tk: '', tw: '', prod: new Map(), vid: new Map(), vk: '', tlK: '', tlA: null, tlOut: new Map(), hand: null, dl: null, dlBusy: false };
+const KS = { mcp: undefined, why: '', phase: 'aus', until: 0, iv: 0, reason: '', msg: '', want: '', wantAt: 0, nach: false, auto: 0, lastZ: undefined, g0: '', firedAt: 0, done0: -1, first: true, snooze: false, stamp: '', freed: '', hard: false };
+const themen = () => { const m = new Map(S.tA); for (const [k, v] of S.tB) m.set(k, v); return m; };
+const KAT = { 'Körperfunktion': '#6cb8ff', 'Medikament': '#ff9a6b', 'Hormone & Anabolika': '#ff6fae', 'Blutwerte': '#ff7b7b', 'Supplements': '#3fd0c0', 'Training & Ernährung': '#9be15d', 'Eigenes Thema': '#f6c744' };
+const STAT = { neu: 'Neu', freigegeben: 'Freigegeben', verborgen: 'Verborgen', produziert: 'Produziert', alle: 'Alle' };
+const SCOL = { neu: '#f6c744', freigegeben: '#4ee08a', verborgen: '#8b93a1', produziert: '#6cb8ff' };
+const LAB = { wartet: ['FREIGABE', '#f6c744'], ok: ['ALLES OK', '#4ee08a'], geplant: ['GEPLANT', '#7d8594'], sucht: ['SUCHT ...', '#f6c744'], fertig: ['FERTIG', '#4ee08a'], fehler: ['FEHLER', '#ff6b6b'], bereit: ['BEREIT', '#aab2c0'] };
+const SCOUT_DEF = { name: 'Scout', form: 'eule', farbe: '#f5b83d', accessoire: 'lampe' };
+const URT = { solide: ['SOLIDE', '#4ee08a', 'GEPRÜFT', 'solide'], gemischt: ['GEMISCHT', '#f6c744', 'MIT VORSICHT', 'gemischt'], duenn: ['DÜNN', '#ff8a65', 'DÜNNE LAGE', 'dünn'] };
+const CHK = { bestaetigt: ['BESTÄTIGT', '#4ee08a'], praezisiert: ['PRÄZISIERT', '#6cb8ff'], korrigiert: ['KORRIGIERT', '#ff8a65'], nicht_belegt: ['NICHT BELEGT', '#ff6b6b'] };
+const BEF = { belegt: ['BELEGT', '#4ee08a'], teilweise: ['TEILWEISE', '#f6c744'], unklar: ['UNKLAR', '#aab2c0'], widerlegt: ['WIDERLEGT', '#ff6b6b'] };
+const GEL = { volltext: ['Volltext gelesen', '#4ee08a'], abstract: ['Abstract gelesen', '#9fd3ff'], suchergebnis: ['nur Suchergebnis', '#f6c744'], presse: ['nur Pressemeldung', '#ff8a65'] };
+const recOf = id => S.rec.get(id) || null;
+function needsRec(id, t) {
+  const r = recOf(id) || {}, s = r.stand;
+  if (s === 'wunsch') return (t.status || 'neu') !== 'verborgen';
+  if (t.status !== 'freigegeben') return false;
+  if (s === 'fertig') return !!(t.aktualisiert && r.aktualisiert && String(t.aktualisiert) > String(r.aktualisiert));
+  return s !== 'laeuft';
+}
+const QUEUE = { fakten: () => { let n = 0; for (const [id, t] of themen()) if (needsRec(id, t)) n++; return n; } };
+const skrOf = id => S.skr.get(id) || null;
+const sk = () => S.ag.get('skript');
+const skOn = () => { const a = sk(); return !!(a && a.status === 'aktiv' && /^trig_[A-Za-z0-9]{8,}$/.test(String(a.trigger || ''))); };
+const skRun = () => { const a = sk(); if (!a || a.zustand !== 'sucht') return false; const g = Date.parse(a.gestartet || ''); return !!g && Date.now() - g < 30 * 60e3; };
+const skAlt = (r, k) => { const kt = k && (k.aktualisiert || k.dossier); return !!(r && r.stand === 'fertig' && r.aktualisiert && kt && String(r.aktualisiert) > String(kt)); };
+function needsSkr(id, t) {
+  if (t.status !== 'freigegeben') return false;
+  const r = recOf(id); if (!r || r.stand !== 'fertig') return false;
+  if (t.aktualisiert && r.aktualisiert && String(t.aktualisiert) > String(r.aktualisiert)) return false;
+  const k = skrOf(id); if (!k) return true;
+  if (k.stand === 'wunsch' || k.stand === 'fehler') return true;
+  if (k.stand === 'laeuft') return !skRun();
+  return skAlt(r, k);
+}
+QUEUE.skript = () => { let n = 0; for (const [id, t] of themen()) if (needsSkr(id, t)) n++; return n; };
+// ---------- Produktion: Stimme → Animation → Mix ----------
+const prodOf = id => S.prod.get(id) || null;
+const prA = () => S.ag.get('stimme');
+const PR_MS = 4 * 3600e3, STEP = ['stimme', 'animation', 'mix'], STEPN = ['Stimme', 'Animation', 'Mix'], STEPV = ['spricht', 'zeichnet', 'mischt'];
+const prOn = () => { const a = prA(); return !!(a && a.status === 'aktiv' && /^trig_[A-Za-z0-9]{8,}$/.test(String(a.trigger || ''))); };
+const prRun = () => { const c = S.ctl.get('produktion') || {}; if (!c.laeuft) return false; const g = Date.parse(c.gestartet || ''); return !!g && Date.now() - g < PR_MS; };
+const prFertig = p => !!(p && p.stand === 'fertig' && (p.vorschau || p.vorschau_id));
+const prAlt = (p, k) => !!(prFertig(p) && k && k.aktualisiert && p.text && String(k.aktualisiert) > String(p.text));
+const stepOf = p => p && p.stand === 'laeuft' ? (STEP.includes(p.schritt) ? p.schritt : 'stimme') : '';
+const prLive = p => !!(p && p.stand === 'laeuft' && prRun());
+const blobUrl = (u, id) => (typeof u === 'string' && (/^https:\/\/\S+$/i.test(u) || /^\/_blob\/[A-Za-z0-9._~-]+$/.test(u))) ? u : (typeof id === 'string' && /^[A-Za-z0-9._~-]{6,200}$/.test(id)) ? '/_blob/' + id : '';
+function needsProd(id, t) {
+  const p = prodOf(id);
+  if (t.status !== 'freigegeben' && !(t.status === 'produziert' && p && p.stand === 'wunsch')) return false;
+  const k = skrOf(id); if (!k || k.stand !== 'fertig' || !(+k.dauer > 0)) return false;
+  if (!p) return true;
+  if (p.stand === 'wunsch' || p.stand === 'fehler') return true;
+  if (p.stand === 'laeuft') return !prRun();
+  return prAlt(p, k);
+}
+const prAt = (stp) => [...S.prod.entries()].filter(([, p]) => prLive(p) && stepOf(p) === stp);
+QUEUE.stimme = () => { let n = 0; for (const [id, t] of themen()) if (needsProd(id, t) && !prLive(prodOf(id))) n++; return n; };
+QUEUE.animation = () => prAt('stimme').length;
+QUEUE.mix = () => prAt('animation').length;
+
+// ---------- Aufgaben je Agent ----------
+const NEXT = { scout: 'du', du: 'fakten', fakten: 'skript', skript: 'stimme', stimme: 'animation', animation: 'mix' };
+const nextName = aid => aid === 'mix' ? 'dich zur Abnahme' : ((S.ag.get(NEXT[aid]) || {}).name || NEXT[aid] || 'den nächsten Agenten');
+const vTitle = (id, x) => { const t = themen().get(id) || {}, k = skrOf(id) || {}; return txt((x && x.titel) || k.videotitel || t.titel || id, 90); };
+const desc = (a, b) => String(b.t || '').localeCompare(String(a.t || ''));
+function tasksOf(aid) {
+  const T = themen(), A = [], N = [], E = [], ag = S.ag.get(aid);
+  if (!ag) return null;
+  if (aid === 'scout') {
+    if (ag.zustand === 'sucht') A.push({ id: 'scout-lauf', ti: 'Sucht neue Themen', m: 'gestartet ' + when(ag.gestartet) });
+    for (const [id, t] of T) if (!t.von || t.von === 'scout') E.push({ id, ti: txt(t.titel, 90), m: 'vorgeschlagen ' + when(t.erstellt), t: t.erstellt });
+  } else if (ag.art === 'mensch') {
+    for (const [id, t] of T) if ((t.status || 'neu') === 'neu') N.push({ id, ti: txt(t.titel, 90), m: 'wartet auf Freigabe', t: t.erstellt });
+    for (const [id, t] of T) if (t.entschieden && t.status && t.status !== 'neu') E.push({ id, ti: txt(t.titel, 90), m: (STAT[t.status] || t.status) + ' ' + when(t.entschieden), t: t.entschieden });
+  } else if (aid === 'fakten') {
+    for (const [id, t] of T) {
+      const r = recOf(id);
+      if (r && r.stand === 'laeuft' && fkRun()) A.push({ id, ti: txt(t.titel, 90), m: 'recherchiert gerade', t: r.aktualisiert });
+      else if (needsRec(id, t)) N.push({ id, ti: txt(t.titel, 90), m: r && r.stand === 'wunsch' ? 'neue Recherche angefragt' : waitTxt(), t: t.entschieden || t.erstellt });
+      if (r && URT[r.urteil]) E.push({ id, ti: txt(t.titel, 90), m: 'Dossier ' + URT[r.urteil][3] + ' · ' + when(r.aktualisiert), t: r.aktualisiert, o: 'dossier' });
+    }
+  } else if (aid === 'skript') {
+    for (const [id, t] of T) {
+      const k = skrOf(id);
+      if (k && k.stand === 'laeuft' && skRun()) A.push({ id, ti: vTitle(id), m: 'schreibt gerade', t: k.aktualisiert });
+      else if (needsSkr(id, t)) N.push({ id, ti: vTitle(id), m: k && k.stand === 'wunsch' ? 'neuer Text angefragt' : skWaitTxt(), t: (recOf(id) || {}).aktualisiert });
+      if (k && +k.dauer > 0) E.push({ id, ti: vTitle(id), m: 'Text ≈ ' + Math.round(+k.dauer) + ' s · ' + when(k.aktualisiert), t: k.aktualisiert, o: 'text' });
+    }
+  } else if (STEP.includes(aid)) {
+    const i = STEP.indexOf(aid);
+    for (const [id, p] of S.prod) {
+      const j = STEP.indexOf(stepOf(p)), live = prLive(p);
+      if (live && j === i) A.push({ id, ti: vTitle(id, p), m: STEPV[i] + ' gerade', t: p.aktualisiert });
+      if (live && i > 0 && j === i - 1) N.push({ id, ti: vTitle(id, p), m: STEPN[i - 1] + ' ist dran, danach ' + ag.name, t: p.aktualisiert });
+      const done = prFertig(p) || (live && j > i) || (aid === 'stimme' && p.stimme && +p.stimme.dauer > 0 && !(live && j === 0));
+      if (done) {
+        const m = aid === 'stimme' && p.stimme && +p.stimme.dauer > 0 ? `vertont, ${Math.round(+p.stimme.dauer)} s` + (+p.stimme.mittel_asr > 0 ? ` · ${Math.round(+p.stimme.mittel_asr * 100)} % verständlich` : '')
+          : aid === 'animation' && +p.tafeln > 0 ? `${Math.round(+p.tafeln)} Tafeln gezeichnet` : aid === 'mix' ? `Video fertig${+p.dauer > 0 ? ', ' + Math.round(+p.dauer) + ' s' : ''}` : 'erledigt';
+        E.push({ id, ti: vTitle(id, p), m: m + (p.aktualisiert ? ' · ' + when(p.aktualisiert) : ''), t: p.aktualisiert, o: prFertig(p) ? 'video' : 'text' });
+      }
+    }
+    if (i === 0) for (const [id, t] of T) if (needsProd(id, t) && !prLive(prodOf(id))) { const p = prodOf(id); N.push({ id, ti: vTitle(id, p), m: p && p.stand === 'wunsch' ? 'angefragt · ' + prWaitTxt() : p && p.stand === 'fehler' ? 'neuer Versuch · ' + prWaitTxt() : prWaitTxt(), t: p && p.stand === 'wunsch' ? '9' : (skrOf(id) || {}).aktualisiert }); }
+  } else return null;
+  A.sort(desc); N.sort(desc); E.sort(desc);
+  return { A, N, E };
+}
+const tlKey = aid => { const L = tasksOf(aid); return L ? JSON.stringify([L.A.map(x => [x.id, x.m]), L.N.map(x => [x.id, x.m]), L.E.slice(0, 8).map(x => [x.id, x.m])]) : ''; };
+function tlHTML(aid) {
+  const L = tasksOf(aid); if (!L) return '';
+  const ag = S.ag.get(aid) || {}, ids = new Set(L.A.map(x => x.id)), prev = S.tlA && S.tlA.aid === aid ? S.tlA : null, nowMs = Date.now();
+  if (prev) for (const [id, ti] of prev.m) if (!ids.has(id) && id !== 'scout-lauf') { S.tlOut.set(id, { ti, until: nowMs + 1400 }); if (L.E.some(x => x.id === id)) S.hand = { ti, nx: nextName(aid), until: nowMs + 4500, aid }; }
+  for (const [id, o] of S.tlOut) if (o.until < nowMs || ids.has(id)) S.tlOut.delete(id);
+  const newDone = prev ? new Set(L.E.filter(x => !prev.e.has(x.id)).map(x => x.id)) : new Set();
+  S.tlA = { aid, m: new Map(L.A.map(x => [x.id, x.ti])), e: new Set(L.E.map(x => x.id)) };
+  if (S.tlOut.size) setTimeout(() => { if (S.panel && S.panel.kind === 'agent') drawPanel(); }, 1450);
+  const item = (x, cls) => { const inner = `<b>${esc(x.ti)}</b><span>${esc(x.m || '')}</span>`; return `<li${cls ? ` class="${cls}"` : ''}>${x.o ? `<button type="button" class="tk" data-p="task" data-o="${x.o}" data-id="${esc(x.id)}">${inner}</button>` : `<div class="tk">${inner}</div>`}</li>`; };
+  const mensch = ag.art === 'mensch', h1 = mensch ? 'Wartet auf dich' : 'In Arbeit';
+  const outs = [...S.tlOut.entries()].map(([id, o]) => item({ id, ti: o.ti, m: 'fertig → ' + nextName(aid) }, 'out')).join('');
+  const sec = (h, arr, cls, empty, max, extra) => `<h3 class="tlh">${h}<span>${arr.length}</span></h3>` + (arr.length || extra ? `<ul class="tl ${cls}">${arr.slice(0, max).map(x => item(x, cls === 'e' && newDone.has(x.id) ? 'neu' : '')).join('')}${extra || ''}${arr.length > max ? `<li class="more">… und ${arr.length - max} weitere</li>` : ''}</ul>` : `<p class="tl0">${empty}</p>`);
+  const hand = S.hand && S.hand.aid === aid && S.hand.until > nowMs ? `<p class="hand" role="status" style="animation-delay:-${((nowMs - S.hand.until + 4500) / 1000).toFixed(2)}s">${ICON.ok}„${esc(txt(S.hand.ti, 60))}“ ist fertig und geht weiter an ${esc(S.hand.nx)}.</p>` : '';
+  return `<div class="tlw" style="--ac:${col(ag.farbe, '#2ec4b6')}">${hand}`
+    + (mensch ? '' : sec(h1, L.A, 'a', 'Gerade nichts in Arbeit.', 20, outs))
+    + sec(mensch ? h1 : 'Als Nächstes', L.N, 'n', mensch ? 'Nichts wartet auf dich.' : 'Nichts in der Warteschlange.', 8)
+    + sec('Erledigt', L.E, 'e', 'Noch nichts erledigt.', 8) + '</div>';
+}
+
+const queueOf = a => a.status === 'aktiv' && a.art !== 'mensch' && QUEUE[a.id] ? QUEUE[a.id]() : 0;
+const labOf = (a, st) => st === 'sucht' && a.taetigkeit ? [txt(String(a.taetigkeit).toUpperCase(), 12) + ' ...', LAB.sucht[1]] : LAB[st];
+const neuCount = () => { let n = 0; for (const t of themen().values()) if ((t.status || 'neu') === 'neu') n++; return n; };
+const agents = () => [...S.ag.entries()].map(([id, a]) => ({ id, ...a })).sort((x, y) => (+x.reihe || 0) - (+y.reihe || 0) || x.id.localeCompare(y.id));
+function stateOf(a) {
+  if (a.art === 'mensch') return neuCount() > 0 ? 'wartet' : 'ok';
+  if (a.status !== 'aktiv') return 'geplant';
+  return { sucht: 'sucht', fertig: 'fertig', fehler: 'fehler' }[a.zustand] || 'bereit';
+}
+function bubbleOf(a, st) {
+  if (st === 'geplant') return '';
+  if (a.art === 'mensch') return '';
+  if (a.id === 'fakten' && KS.phase === 'count') return `Ich lege in ${kickSecs()} s los!`;
+  if (a.id === 'fakten' && (KS.phase === 'start' || KS.phase === 'unterwegs')) return 'Bin unterwegs!';
+  return txt(a.nachricht, 46);
+}
+
+// ---------- Bühne ----------
+let stageKey = '';
+function renderStage() {
+  const list = agents(), qs = list.map(queueOf);
+  const key = JSON.stringify(list.map(a => [a.id, a.name, a.rolle, a.form, a.farbe, a.accessoire, a.art, a.status, a.zustand, a.nachricht, a.taetigkeit])) + '|' + (neuCount() > 0) + '|' + qs.map(n => n > 0 ? 1 : 0).join('') + '|' + KS.phase;
+  if (key !== stageKey) {
+    stageKey = key;
+    const rail = $('#rail');
+    let nb = 0;
+    rail.innerHTML = list.map((a, i) => {
+      const st = stateOf(a), [lab, lc] = labOf(a, st), b = bubbleOf(a, st), qn = qs[i];
+      const q = qn > 0 ? `<span class="cnt q" data-q="${esc(a.id)}" style="--qc:${col(a.farbe, '#2ec4b6')}" title="Warteschlange">${qn}</span>${i > 0 ? '<i class="pk g"></i><i class="pk g p2"></i><i class="pk g p3"></i>' : ''}` : '';
+      const du = a.art === 'mensch' ? `<span class="okc" aria-hidden="true">✓ OK</span>${st === 'wartet' ? `<span class="cnt du" title="Neue Themen">${neuCount()}</span>${i > 0 ? '<i class="pk"></i><i class="pk p2"></i><i class="pk p3"></i>' : ''}` : ''}` : '';
+      return `<button type="button" class="st st-${st}" data-ag="${esc(a.id)}" style="--d:${(-i * .37).toFixed(2)}s;--s:${lc}" aria-label="${esc(a.name)}: ${esc(a.rolle || '')}, ${lab}${qn > 0 ? `, ${qn} in der Warteschlange` : ''}">${b ? `<span class="bub${nb++ % 2 ? ' hi' : ''}">${esc(b)}</span>` : ''}${du}${q}${fig(a, st)}<b class="nm">${esc(txt(a.name, 14))}</b><i class="ss">${lab}</i></button>`;
+    }).join('') + `<button type="button" class="st add" id="addAg" aria-label="Neuen Agenten anlegen"><span class="ph">+</span><b class="nm">Agent</b><i class="ss">HINZUFÜGEN</i></button>`;
+  }
+  const c = $('#rail .cnt.du'); if (c) c.textContent = neuCount();
+  list.forEach((a, i) => { const el = $(`#rail .cnt.q[data-q="${CSS.escape(a.id)}"]`); if (el) el.textContent = qs[i]; });
+}
+let okT = 0;
+function okChip() { const du = $('#rail .st-wartet, #rail .st-ok'); if (!du) return; du.classList.remove('okgo'); void du.offsetWidth; du.classList.add('okgo'); clearTimeout(okT); okT = setTimeout(() => { const d = $('#rail .okgo'); d && d.classList.remove('okgo'); }, 2500); }
+
+// ---------- Protokoll ----------
+function renderLog() {
+  const names = Object.fromEntries(agents().map(a => [a.id, a])), rows = [];
+  for (const r of S.runs) { const a = names[r.agent] || (r.agent === 'produktion' ? { name: 'Produktion', farbe: '#c86bfa' } : {}); rows.push({ t: r.ende || r.start, tag: (a.name || r.agent || 'Agent'), c: col(a.farbe, '#f5b83d'), x: r.zusammenfassung || `${r.gewaehlt ?? '?'} Themen aus ${r.kandidaten ?? '?'} Kandidaten` }); }
+  const du = agents().find(a => a.art === 'mensch');
+  for (const [, t] of themen()) if (t.entschieden && t.status && t.status !== 'neu') rows.push({ t: t.entschieden, tag: du ? du.name : 'Du', c: '#eef0f3', x: `${STAT[t.status] || t.status}: ${t.titel || ''}` });
+  rows.sort((a, b) => String(b.t).localeCompare(String(a.t)));
+  $('#log').innerHTML = rows.length ? rows.slice(0, 7).map(r => `<li><span class="tag" style="--t:${r.c}">${esc(txt(r.tag, 12))}</span><span class="lt">${esc(txt(r.x, 140))}</span><time>${esc(when(r.t))}</time></li>`).join('') : '<li class="none">Noch keine Einträge. Der erste Lauf des Scouts erscheint hier.</li>';
+}
+
+// ---------- Board ----------
+const ICON = {
+  play: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5Z" fill="currentColor"/></svg>',
+  dl: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M6.5 10 12 15.5 17.5 10M4 20h16" fill="none" stroke="currentColor" stroke-width="2.4"/></svg>',
+  mic: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3" fill="none" stroke="currentColor" stroke-width="2.2"/></svg>',
+  copy: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="13" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M5 16V4h11" fill="none" stroke="currentColor" stroke-width="2.2"/></svg>',
+  ok: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5" fill="none" stroke="currentColor" stroke-width="3"/></svg>',
+  hide: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.6-6.5 10-6.5S22 12 22 12s-3.6 6.5-10 6.5S2 12 2 12Z" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="12" cy="12" r="3" fill="currentColor"/><path d="M4 20 20 4" stroke="currentColor" stroke-width="2.4"/></svg>',
+  edit: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16v4Z" fill="none" stroke="currentColor" stroke-width="2.2"/></svg>',
+  back: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 7 4 12l5 5M4 12h10a6 6 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2.4"/></svg>',
+  film: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M10 9v6l5-3-5-3Z" fill="currentColor"/></svg>',
+  doc: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6Z" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M9 11h7M9 15h7M9 7h4" stroke="currentColor" stroke-width="2"/></svg>',
+  redo: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12a7 7 0 1 1-2.1-5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M18 3v5h-5" fill="none" stroke="currentColor" stroke-width="2.4"/></svg>'
+};
+function counts() { const c = { neu: 0, freigegeben: 0, verborgen: 0, produziert: 0, alle: 0 }; for (const t of themen().values()) { const s = c[t.status] !== undefined ? t.status : 'neu'; c[s]++; c.alle++; } return c; }
+function renderTabs() {
+  const c = counts();
+  $('#tabs').innerHTML = Object.keys(STAT).map(k => `<button type="button" role="tab" class="tab" data-tab="${k}" aria-selected="${S.tab === k}">${STAT[k]}<b>${c[k]}</b></button>`).join('');
+}
+function list() {
+  const q = S.q.trim().toLowerCase();
+  return [...themen().entries()].map(([id, t]) => ({ id, ...t, status: STAT[t.status] && t.status !== 'alle' ? t.status : 'neu', _rec: recOf(id), _skr: skrOf(id), _prod: prodOf(id) }))
+    .filter(t => (S.tab === 'alle' || t.status === S.tab) && (!q || [t.titel, t.hook, t.warum, t.notiz, t.kategorie, t.evidenz, t._rec && t._rec.fazit, t._skr && t._skr.hook, t._skr && t._skr.videotitel, ...(Array.isArray(t.punkte) ? t.punkte : [])].join(' ').toLowerCase().includes(q)))
+    .sort((a, b) => S.tab === 'freigegeben' ? String(b.entschieden || '').localeCompare(String(a.entschieden || '')) : (String(b.erstellt || '').slice(0, 13).localeCompare(String(a.erstellt || '').slice(0, 13)) || (+b.score || 0) - (+a.score || 0) || a.id.localeCompare(b.id)));
+}
+function recBox(t) {
+  const r = t._rec, fa = S.ag.get('fakten'), aktiv = fa && fa.status === 'aktiv';
+  if (!r) return t.status === 'freigegeben' && aktiv ? `<div class="rc wait"><span class="rcb">FAKTEN</span><span>Wartet auf Recherche · ${waitTxt()}</span></div>` : '';
+  if (r.stand === 'laeuft') return '<div class="rc run"><span class="rcb">FAKTEN</span><span>recherchiert gerade<span class="dots" aria-hidden="true"></span></span></div>';
+  if (r.stand === 'fehler') return `<div class="rc err"><span class="rcb">FAKTEN</span><span>Recherche hat nicht geklappt${r.hinweis ? ': ' + esc(txt(r.hinweis, 90)) : ''} · nächster Versuch im nächsten Lauf</span></div>`;
+  const u = URT[r.urteil], k = Math.max(0, Math.round(+r.korrekturen || 0)), n = Math.max(0, Math.round(+r.nq || 0));
+  if (!u) return r.stand === 'wunsch' ? `<div class="rc wait"><span class="rcb">FAKTEN</span><span>Recherche angefragt · ${waitTxt()}</span></div>` : '';
+  return `<div class="rc"><span class="rcb">DOSSIER</span><span class="urt" style="--u:${u[1]}">${u[0]}</span>${n ? `<span>${n} Quellen</span>` : ''}${k ? `<span class="kx">${k} ${k === 1 ? 'Korrektur' : 'Korrekturen'}</span>` : ''}${r.stand === 'wunsch' ? '<span class="wn">Neue Recherche angefragt</span>' : ''}${r.stand === 'fertig' && t.status === 'freigegeben' && t.aktualisiert && r.aktualisiert && String(t.aktualisiert) > String(r.aktualisiert) ? '<span class="wn">Notiz geändert · Fakten prüft neu</span>' : ''}${r.fazit ? `<p>${esc(txt(r.fazit, 230))}</p>` : ''}</div>`;
+}
+function skKick() {
+  const a = sk(), c = S.ctl.get('skript') || {}, t0 = Date.parse(c.angestossen || '');
+  return !!(a && t0 && Date.now() - t0 < LOCK_MS && String(c.g0 ?? '') === String(a.gestartet || ''));
+}
+function skWaitTxt() {
+  if (!skOn()) return 'kommt nachts';
+  if (skRun()) return 'kommt gleich';
+  if (skKick()) return 'Skript startet gleich';
+  if (fkRun()) return 'kommt direkt nach Fakten';
+  return 'kommt spätestens nachts';
+}
+function skrBox(t) {
+  const a = sk(); if (!a || a.status !== 'aktiv') return '';
+  const r = t._rec, k = t._skr, L = '<span class="rcb">SKRIPT</span>';
+  if (!r || !URT[r.urteil]) return '';
+  const go = skOn() && !skRun() && !skKick() && KS.mcp !== null ? '<button class="b sm" type="button" data-act="skstart">Jetzt schreiben</button>' : '';
+  const hat = k && +k.dauer > 0;
+  if (k && k.stand === 'laeuft' && skRun()) return `<div class="rc sk run">${L}<span>${hat ? 'schreibt den Text neu' : 'schreibt gerade'}<span class="dots" aria-hidden="true"></span></span></div>`;
+  if (k && k.stand === 'fehler' && !hat) return `<div class="rc sk err">${L}<span>Text hat nicht geklappt${k.hinweis ? ': ' + esc(txt(k.hinweis, 90)) : ''} · nächster Versuch im nächsten Lauf</span>${go}</div>`;
+  if (hat) {
+    const alt = skAlt(r, k);
+    return `<div class="rc sk">${L}<span>Text fertig</span><span>≈ ${Math.round(+k.dauer)} s</span>${k.stand === 'wunsch' ? '<span class="wn">Neuer Text angefragt</span>' : ''}${alt ? '<span class="wn">Neues Dossier · Skript schreibt neu</span>' : ''}${k.stand === 'fehler' ? '<span class="kx">Neufassung hat nicht geklappt</span>' : ''}${k.hook ? `<p>„${esc(txt(k.hook, 170))}“</p>` : ''}</div>`;
+  }
+  if (!needsSkr(t.id, t)) return '';
+  return `<div class="rc sk wait">${L}<span>${k && k.stand === 'wunsch' ? 'Neuer Text angefragt' : 'Wartet auf Sprechertext'} · ${skWaitTxt()}</span>${go}</div>`;
+}
+
+function prKick() {
+  const a = prA(), c = S.ctl.get('produktion') || {}, t0 = Date.parse(c.angestossen || '');
+  return !!(a && t0 && Date.now() - t0 < LOCK_MS && String(c.g0 ?? '') === String(a.gestartet || ''));
+}
+function prWaitTxt() {
+  if (!prOn()) return 'kommt nachts';
+  if (prRun()) return 'kommt nach der laufenden Produktion';
+  if (prKick()) return 'Produktion startet gleich';
+  if (skRun() || fkRun()) return 'kommt direkt nach Skript';
+  return 'kommt spätestens nachts';
+}
+function prodBox(t) {
+  const a = prA(); if (!a || a.status !== 'aktiv') return '';
+  const k = t._skr, p = t._prod, L = '<span class="rcb">VIDEO</span>';
+  if (!k || !(+k.dauer > 0)) return '';
+  const go = prOn() && !prRun() && !prKick() && KS.mcp !== null;
+  if (prLive(p)) {
+    const i = STEP.indexOf(stepOf(p));
+    return `<div class="rc vd run">${L}<ol class="ps" aria-label="Produktion">${STEP.map((s, j) => `<li class="${j < i ? 'ok' : j === i ? 'on' : ''}">${STEPN[j]}</li>`).join('')}</ol><span>${STEPN[i]} ${STEPV[i]} gerade<span class="dots" aria-hidden="true"></span></span></div>`;
+  }
+  if (prFertig(p)) {
+    const cov = blobUrl(p.cover, p.cover_id), alt = prAlt(p, k);
+    return `<div class="rc vd"><button type="button" class="vth" data-act="video" aria-label="Video ansehen: ${esc(txt(p.titel || t.titel, 60))}">${cov ? `<img src="${esc(cov)}" alt="" loading="lazy" width="54" height="96">` : ''}<i>${ICON.play}</i></button>${L}<span>Video fertig${+p.dauer > 0 ? ' · ' + Math.round(+p.dauer) + ' s' : ''}</span>${p.abgenommen ? '<span class="ab2">ABGENOMMEN</span>' : '<span class="wn">Bitte ansehen</span>'}${p.hinweis ? `<span class="kx">${esc(txt(p.hinweis, 90))}</span>` : ''}${alt ? `<span class="wn">Neuer Text · neues Video ${esc(prWaitTxt())}</span>` : ''}${p.stand === 'wunsch' ? '<span class="wn">Neue Fassung angefragt</span>' : ''}</div>`;
+  }
+  if (p && p.stand === 'fehler') return `<div class="rc vd err">${L}<span>Produktion hat nicht geklappt${p.hinweis ? ': ' + esc(txt(p.hinweis, 90)) : ''} · neuer Versuch ${esc(prWaitTxt().replace(/^kommt /, ''))}</span>${go ? '<button class="b sm" type="button" data-act="prstart">Jetzt neu versuchen</button>' : ''}</div>`;
+  if (!needsProd(t.id, t)) return '';
+  return `<div class="rc vd wait">${L}<span>${p && p.stand === 'wunsch' ? 'Produktion angefragt' : 'Wartet auf Produktion'} · ${esc(prWaitTxt())}</span>${go ? '<button class="b sm" type="button" data-act="prstart">Jetzt produzieren</button>' : ''}</div>`;
+}
+function card(t, i) {
+  const k = col(KAT[t.kategorie], '#9aa0aa'), sc = Math.max(0, Math.min(10, Math.round(+t.score || 0)));
+  const src = (Array.isArray(t.quellen) ? t.quellen : []).slice(0, 4).map(s => { const u = https(s && s.u); return `<li>${u ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(txt(s.t || u, 120))}</a>` : esc(txt(s && s.t, 120))}</li>`; }).join('');
+  const pts = (Array.isArray(t.punkte) ? t.punkte : []).slice(0, 4).map(p => `<li>${esc(txt(p, 160))}</li>`).join('');
+  const von = t.von === 'du' ? 'Eigenes Thema' : t.von === 'folge' ? `Folge ${+t.folge || ''} im Kanal` : ((S.ag.get(t.von) || {}).name || 'Scout');
+  const isOpen = !!S.open[t.id], draft = S.drafts[t.id] ?? t.notiz ?? '';
+  const A = {
+    neu: `<button class="b ok" data-act="freigegeben">${ICON.ok}Freigeben</button><button class="b" data-act="verborgen">${ICON.hide}Verbergen</button>`,
+    freigegeben: `<button class="b" data-act="produziert">${ICON.film}Produziert</button><button class="b" data-act="neu">${ICON.back}Zurück zu Neu</button>`,
+    verborgen: `<button class="b" data-act="neu">${ICON.back}Wiederherstellen</button>`,
+    produziert: `<button class="b" data-act="freigegeben">${ICON.back}Zurück zu Freigegeben</button>`
+  }[t.status];
+  const dz = t._rec && URT[t._rec.urteil] ? `<button class="b dz-b" data-act="dossier">${ICON.doc}Dossier</button>` : '';
+  const tx = t._skr && +t._skr.dauer > 0 ? `<button class="b tx-b" data-act="text">${ICON.mic}Text</button>` : '';
+  const vd = prFertig(t._prod) ? `<button class="b vd-b" data-act="video">${ICON.play}Video</button>` : '';
+  return `<article class="card" data-id="${esc(t.id)}" style="--i:${Math.min(i, 12)}">
+<div class="hd"><span class="kat" style="--k:${k}">${esc(txt(t.kategorie || 'Thema', 24))}</span>${S.tab === 'alle' ? `<span class="stt" style="--c:${SCOL[t.status]}">${esc(STAT[t.status].toUpperCase())}</span>` : ''}${sc ? `<span class="sc" title="Potenzial ${sc} von 10">Potenzial <i>${Array.from({ length: 10 }, (_, j) => `<u class="${j < sc ? 'on' : ''}"></u>`).join('')}</i></span>` : ''}</div>
+<h3>${esc(txt(t.titel || 'Ohne Titel', 110))}</h3>
+${t.hook ? `<p class="hook">„${esc(txt(t.hook, 180))}“</p>` : ''}
+${t.warum ? `<p class="wh"><b>Warum jetzt:</b> ${esc(txt(t.warum, 320))}</p>` : ''}
+${pts ? `<ul>${pts}</ul>` : ''}
+${t.evidenz ? `<p class="ev"><b>Evidenz:</b> ${esc(txt(t.evidenz, 160))}</p>` : ''}
+${src ? `<ol class="src">${src}</ol>` : ''}
+${recBox(t)}
+${skrBox(t)}
+${prodBox(t)}
+${t.notiz && !isOpen ? `<p class="nt"><b>Deine Notiz</b>${esc(txt(t.notiz, 2000))}</p>` : ''}
+${isOpen ? `<div class="ed"><textarea id="notiz-${esc(t.id)}" data-note="${esc(t.id)}" aria-label="Notiz zu ${esc(txt(t.titel, 60))}" placeholder="Was soll rein, welcher Blickwinkel, welche Quelle?">${esc(draft)}</textarea><div class="row"><button class="b gold" data-act="save">Notiz speichern</button><button class="b" data-act="cancel">Abbrechen</button></div></div>` : ''}
+<div class="row act">${vd}${dz}${tx}${A}${isOpen ? '' : `<button class="b" data-act="edit">${ICON.edit}Ergänzen</button>`}</div>
+<div class="meta"><span>${esc(von)}${t.erstellt ? ' · ' + esc(when(t.erstellt)) : ''}</span>${t.status !== 'neu' && t.entschieden ? `<span class="stt" style="--c:${SCOL[t.status]}">${esc(STAT[t.status])} ${esc(when(t.entschieden))}</span>` : ''}</div>
+</article>`;
+}
+function emptyState() {
+  const scout = agents().find(a => a.id === 'scout') || SCOUT_DEF, any = themen().size > 0;
+  if (S.tab === 'neu') {
+    const plan = scout.zeitplan ? ` ${esc(scout.zeitplan)}` : ' jede Nacht';
+    return `<div class="empty">${fig(scout, any ? 'fertig' : 'geplant')}<h3>${any ? 'Alles abgearbeitet' : 'Noch keine Vorschläge'}</h3><p>${any ? 'Neue Vorschläge kommen mit der nächsten Suche des Scouts.' : `Der Scout sucht${plan} und legt dann 10 Themen hier ab.`}${S.q ? ' Die Suche filtert gerade.' : ''}</p></div>`;
+  }
+  return `<div class="empty"><h3>Noch nichts hier</h3><p>${S.q ? 'Keine Treffer für die Suche.' : { freigegeben: 'Freigegebene Themen landen hier und sind die Warteschlange für die nächsten Videos.', verborgen: 'Verborgene Vorschläge bleiben hier, damit der Scout sie nicht erneut vorschlägt.', produziert: 'Themen, aus denen schon ein Video geworden ist.', alle: 'Sobald der Scout gesucht hat, stehen hier alle Themen.' }[S.tab]}</p></div>`;
+}
+const cardKey = new Map();
+function renderList() {
+  renderTabs();
+  const wt = waitTxt() + '|' + skWaitTxt() + '|' + prWaitTxt() + '|' + prRun() + '|' + (KS.mcp === null ? 0 : 1);
+  const L = $('#liste'), items = list(), act = document.activeElement, lock = act && L.contains(act) && act.tagName === 'TEXTAREA' ? act.closest('.card') : null;
+  if (!items.length) { if (!lock) { L.innerHTML = emptyState(); cardKey.clear(); } return; }
+  const keep = new Map([...L.querySelectorAll('.card')].map(el => [el.dataset.id, el]));
+  const frag = [];
+  items.forEach((t, i) => {
+    const k = JSON.stringify([t, S.open[t.id] || 0, S.tab, wt]), old = keep.get(t.id);
+    if (old && (cardKey.get(t.id) === k || old === lock)) { frag.push(old); old.style.setProperty('--i', 0); old.style.animation = 'none'; }
+    else { const tmp = document.createElement('div'); tmp.innerHTML = card(t, i); const el = tmp.firstElementChild; if (old) el.style.animation = 'none'; cardKey.set(t.id, k); frag.push(el); }
+  });
+  if (lock && !frag.includes(lock)) frag.unshift(lock);
+  [...L.children].forEach(el => { if (!frag.includes(el)) el.remove(); });
+  frag.forEach((el, i) => { if (L.children[i] !== el) { if (el === lock) return; L.insertBefore(el, L.children[i] || null); } });
+}
+function renderAll() { kickSync(); skSync(); renderStage(); renderLog(); renderList(); if (S.panel && S.panel.kind === 'dossier' && JSON.stringify(recOf(S.panel.id)) !== S.pk) drawPanel(); if (S.panel && S.panel.kind === 'text' && JSON.stringify(skrOf(S.panel.id)) !== S.tk) drawPanel(); if (S.panel && S.panel.kind === 'video' && JSON.stringify(prodOf(S.panel.id)) !== S.vk) drawPanel(); if (S.panel && S.panel.kind === 'agent' && tlKey(S.panel.id) !== S.tlK) drawPanel(); snap(); }
+
+// ---------- Aktionen ----------
+let undoFn = null, toastT = 0;
+function toast(msg, undo) {
+  $('#toastT').textContent = msg; $('#toastU').hidden = !undo; undoFn = undo || null; $('#toast').hidden = false;
+  clearTimeout(toastT); toastT = setTimeout(() => { $('#toast').hidden = true; undoFn = null; }, undo ? 7000 : 4000);
+}
+$('#toastU').addEventListener('click', async () => { const f = undoFn; $('#toast').hidden = true; undoFn = null; if (f) { try { await f(); } catch (e) { toast('Rückgängig ging nicht.'); } } });
+const VERB = { freigegeben: 'Freigegeben', verborgen: 'Verborgen', produziert: 'Als produziert markiert', neu: 'Zurück zu Neu' };
+async function setStatus(id, st) {
+  const t = themen().get(id); if (!t || !S.db) { toast('Keine Verbindung zur Datenbank.'); return; }
+  const prev = { status: t.status || 'neu', entschieden: t.entschieden ?? null };
+  try {
+    await S.db.doc('themen/' + id).update({ status: st, entschieden: st === 'neu' ? null : now() });
+    toast(`${VERB[st]}: ${txt(t.titel, 48)}`, () => S.db.doc('themen/' + id).update(prev));
+    if (st === 'freigegeben' && prev.status === 'neu') okChip();
+    if (st === 'freigegeben') armKick('freigabe');
+  } catch (e) { toast('Konnte nicht speichern (' + (e && e.code || 'Fehler') + ').'); renderList(); }
+}
+$('#liste').addEventListener('click', e => {
+  const b = e.target.closest('button[data-act]'); if (!b) return;
+  const el = b.closest('.card'), id = el && el.dataset.id, act = b.dataset.act; if (!id) return;
+  if (act === 'dossier') { openPanel('dossier', id); return; }
+  if (act === 'text') { openPanel('text', id); return; }
+  if (act === 'video') { openPanel('video', id); return; }
+  if (act === 'prstart') { b.disabled = true; prWunsch(id, 'karte').then(ok => { if (!ok) b.disabled = false; }); return; }
+  if (act === 'skstart') { b.disabled = true; fireSkript('karte').then(r => { toast(SKMSG[r] || SKMSG.fehler); if (!['ok', 'gerade', 'laeuft'].includes(r)) b.disabled = false; renderList(); }); return; }
+  if (act === 'edit') { S.open[id] = 1; S.drafts[id] = S.drafts[id] ?? (themen().get(id) || {}).notiz ?? ''; renderList(); const ta = document.getElementById('notiz-' + id); if (ta) { ta.focus(); ta.setSelectionRange(ta.value.length, ta.value.length); } snap(); return; }
+  if (act === 'cancel') { delete S.open[id]; delete S.drafts[id]; renderList(); snap(); return; }
+  if (act === 'save') {
+    const v = String(S.drafts[id] ?? '').trim().slice(0, 2000); if (!S.db) { toast('Keine Verbindung zur Datenbank.'); return; }
+    b.disabled = true;
+    S.db.doc('themen/' + id).update({ notiz: v, aktualisiert: now() }).then(() => { delete S.open[id]; delete S.drafts[id]; document.activeElement && document.activeElement.blur(); renderList(); snap(); toast(v ? 'Notiz gespeichert.' : 'Notiz entfernt.'); armKick('notiz'); }).catch(err => { b.disabled = false; toast('Konnte nicht speichern (' + (err && err.code || 'Fehler') + ').'); });
+    return;
+  }
+  if (STAT[act]) {
+    if (act === 'freigegeben' && S.tab === 'neu') { el.classList.add('stamp'); setTimeout(() => setStatus(id, act), 520); }
+    else { el.classList.add('weg'); setTimeout(() => setStatus(id, act), 300); }
+  }
+});
+$('#tabs').addEventListener('click', e => { const b = e.target.closest('[data-tab]'); if (!b) return; S.tab = b.dataset.tab; renderList(); snap(); });
+$('#tabs').addEventListener('keydown', e => { if (!/Arrow(Left|Right)/.test(e.key)) return; const ks = Object.keys(STAT), i = ks.indexOf(S.tab) + (e.key === 'ArrowRight' ? 1 : -1); S.tab = ks[(i + ks.length) % ks.length]; renderList(); snap(); const t = $(`#tabs [data-tab="${S.tab}"]`); t && t.focus(); });
+document.addEventListener('input', e => {
+  const el = e.target;
+  if (el.id === 'q') { S.q = el.value; renderList(); }
+  else if (el.id === 'tx-wunsch') S.tw = el.value;
+  else if (el.dataset.note) S.drafts[el.dataset.note] = el.value;
+  else if (el.id && el.id.startsWith('nt-')) S.neu[el.id.slice(3)] = el.value;
+  else if (el.name === 'ag-farbe' || (el.id && el.id.startsWith('ag-'))) { const k = el.name === 'ag-farbe' ? 'farbe' : el.id.slice(3); S.ag2[k] = el.value; const p = $('#agPrev'); if (p) p.innerHTML = fig({ name: S.ag2.name, form: S.ag2.form, farbe: S.ag2.farbe, accessoire: S.ag2.acc }, 'bereit'); }
+  snap();
+});
+
+// ---------- Panels ----------
+let lastFocus = null;
+function openPanel(kind, id) { lastFocus = document.activeElement; S.panel = { kind, id }; drawPanel(); $('#ov').hidden = false; const f = $('#pn input, #pn textarea, #pn select, #pn .b'); (f || $('#pn .x')).focus(); snap(); }
+// Video speichern: nur über die Fähigkeit „downloads“ (ein normaler Download-Link tut im Artefakt nichts)
+async function saveVideo(u, name) {
+  if (!S.dl || S.dlBusy || !/^\/_blob\/[A-Za-z0-9_-]+$|^https:\/\//.test(u || '')) return;
+  S.dlBusy = true;
+  try {
+    const r = await fetch(u); if (!r.ok) throw new Error('http');
+    const len = +r.headers.get('Content-Length') || 0, rd = r.body && r.body.getReader(); let blob;
+    if (rd) {
+      const parts = []; let got = 0;
+      for (;;) { const { done, value } = await rd.read(); if (done) break; parts.push(value); got += value.length;
+        $('#toastT').textContent = len ? `Video wird geladen … ${Math.round(got / len * 100)} %` : `Video wird geladen … ${(got / 1048576).toFixed(1)} MB`; $('#toastU').hidden = true; $('#toast').hidden = false; clearTimeout(toastT); }
+      blob = new Blob(parts, { type: 'video/mp4' });
+    } else blob = await r.blob();
+    $('#toastT').textContent = 'Bitte das Speichern bestätigen';
+    await S.dl.save({ filename: name, data: blob });
+    toast('Video gespeichert');
+  } catch (e) {
+    const c = e && e.code;
+    toast(c === 'declined' ? 'Download abgebrochen' : c === 'rate_limited' ? 'Es ist schon ein Download offen – bitte kurz warten' : c === 'host_unavailable' ? 'Diese App kann keine Dateien speichern – bitte im Browser öffnen' : 'Das Video konnte nicht geladen werden.');
+  } finally { S.dlBusy = false; }
+}
+function closePanel() { $('#ov').hidden = true; S.panel = null; $('#pn').innerHTML = ''; $('#pn').dataset.k = ''; snap(); lastFocus && lastFocus.focus && lastFocus.focus(); }
+const loading = new Set();
+async function loadDossier(id) {
+  if (!S.db || loading.has(id)) return;
+  loading.add(id);
+  const at = (recOf(id) || {}).aktualisiert || '';
+  try {
+    const s = await S.db.doc('dossiers/' + id).get();
+    const ex = s && (typeof s.exists === 'function' ? s.exists() : s.exists);
+    const data = s && ex !== false && typeof s.data === 'function' ? s.data() : null;
+    S.dos.set(id, data ? { at, data } : { at, miss: 1 });
+  } catch (e) { S.dos.set(id, { at, err: (e && e.code) || 'Fehler' }); }
+  loading.delete(id);
+  if (S.panel && S.panel.kind === 'dossier' && S.panel.id === id) drawPanel();
+}
+async function loadText(id) {
+  if (!S.db || loading.has('t:' + id)) return;
+  loading.add('t:' + id);
+  const at = (skrOf(id) || {}).aktualisiert || '';
+  try {
+    const s = await S.db.doc('sprechertexte/' + id).get();
+    const ex = s && (typeof s.exists === 'function' ? s.exists() : s.exists);
+    const data = s && ex !== false && typeof s.data === 'function' ? s.data() : null;
+    S.txt.set(id, data ? { at, data } : { at, miss: 1 });
+  } catch (e) { S.txt.set(id, { at, err: (e && e.code) || 'Fehler' }); }
+  loading.delete('t:' + id);
+  if (S.panel && S.panel.kind === 'text' && S.panel.id === id) drawPanel();
+}
+
+async function loadVideo(id) {
+  if (!S.db || loading.has('v:' + id)) return;
+  loading.add('v:' + id);
+  const at = (prodOf(id) || {}).aktualisiert || '';
+  try {
+    const s = await S.db.doc('videos/' + id).get();
+    const ex = s && (typeof s.exists === 'function' ? s.exists() : s.exists);
+    const data = s && ex !== false && typeof s.data === 'function' ? s.data() : null;
+    S.vid.set(id, data ? { at, data } : { at, miss: 1 });
+  } catch (e) { S.vid.set(id, { at, err: (e && e.code) || 'Fehler' }); }
+  loading.delete('v:' + id);
+  if (S.panel && S.panel.kind === 'video' && S.panel.id === id) drawPanel();
+}
+function videoHTML(t, p, c) {
+  const d = (c && c.data) || {}, v = blobUrl(p.vorschau || d.vorschau, p.vorschau_id || d.vorschau_id), cov = blobUrl(p.cover || d.cover, p.cover_id || d.cover_id), voll = blobUrl(d.voll || p.voll, d.voll_id || p.voll_id);
+  const k = d.kanal && typeof d.kanal === 'object' ? d.kanal : {}, st = d.stimme && typeof d.stimme === 'object' ? d.stimme : (p.stimme || {}), an = d.animation && typeof d.animation === 'object' ? d.animation : {}, mx = d.mix && typeof d.mix === 'object' ? d.mix : {};
+  const pct = x => +x > 0 ? (Math.round(+x * 1000) / 10).toLocaleString('de-DE') + ' %' : '';
+  const taf = Array.isArray(an.tafeln) ? an.tafeln.length : +p.tafeln || 0;
+  const rows = [
+    ['Dauer', +p.dauer > 0 ? Math.round(+p.dauer) + ' s' : ''],
+    ['Stimme', +st.mittel_asr > 0 ? `${pct(st.mittel_asr)} verständlich, schwächste Zeile ${pct(st.min_asr)}` : ''],
+    ['Animation', taf ? `${taf} Tafeln${an.grundfassung || p.grundfassung ? ', nur Grundfassung' : ''}` : ''],
+    ['Ton', Number.isFinite(+mx.lufs) && mx.lufs !== null && mx.lufs !== '' ? `${String(mx.lufs).replace('.', ',')} LUFS` + (mx.musik ? ` · Musik: ${String(mx.musik).replace(/^bibliothek:/, 'Bibliothek, ')}` : '') : ''],
+    ['Fertig', when(p.aktualisiert)],
+    ['Größe', +d.groesse_mb > 0 ? String(d.groesse_mb).replace('.', ',') + ' MB' : '']
+  ].filter(r => r[1]);
+  const hw = arr(an.hinweise, 6).map(h => `<li>${esc(txt(h, 200))}</li>`).join('');
+  const tags = arr(k.tags, 10).map(x => `<span>#${esc(String(x).replace(/^#/, ''))}</span>`).join('');
+  const kap = arr(k.chapters, 10).map(x => `<li>${esc(String(Math.floor((+x.t || 0) / 60)) + ':' + String(Math.round(+x.t || 0) % 60).padStart(2, '0'))} ${esc(txt(x.l, 60))}</li>`).join('');
+  const frei = ['freigegeben', 'produziert'].includes((themen().get(S.panel.id) || {}).status);
+  const name = 'datenblatt-' + String(S.panel.id).replace(/[^a-z0-9-]/gi, '') + '.mp4';
+  const info = c && c.err ? `<p class="hint">Details nicht geladen (${esc(c.err)}). <button class="b sm" type="button" data-p="reload-v">Erneut laden</button></p>` : !c ? '<p class="hint" role="status">Details werden geladen …</p>' : '';
+  return `<div class="dz-k vd-k"><span class="lb">VIDEO</span>${p.abgenommen ? '<span class="ab2">ABGENOMMEN</span>' : ''}${p.stand === 'laeuft' && prRun() ? '<span class="wn">Neue Fassung in Arbeit</span>' : ''}</div>
+<h2 id="pnH" class="vh">${esc(txt(p.titel || k.title || t.titel || 'Video', 140))}</h2>
+${v ? `<div class="vp"><video controls playsinline preload="metadata"${cov ? ` poster="${esc(cov)}"` : ''} src="${esc(v)}"></video></div>` : '<p class="hint">Für dieses Thema gibt es noch kein Video.</p>'}
+<div class="row" style="margin-top:14px">${frei && !p.abgenommen && v ? `<button class="b ok" type="button" data-p="abnehmen">${ICON.ok}Abnehmen</button>` : ''}${voll && S.dl ? `<button class="b" type="button" data-p="dl-video" data-u="${esc(voll)}" data-n="${esc(name)}">${ICON.dl}Herunterladen</button>` : ''}${p.stand !== 'laeuft' || !prRun() ? `<button class="b" type="button" data-p="prneu">${ICON.redo}Neu produzieren</button>` : ''}</div>
+${p.hinweis ? `<p class="kern"><b>HINWEIS</b>${esc(txt(p.hinweis, 400))}</p>` : ''}
+${rows.length ? `<dl>${rows.map(([a, b]) => `<dt>${a}</dt><dd>${esc(b)}</dd>`).join('')}</dl>` : ''}
+${hw ? `<h3 class="tlh">Hinweise von Animation</h3><ul class="pl">${hw}</ul>` : ''}
+${info}
+${k.title || k.desc ? `<section class="kv"><h3>Für den Kanal</h3>${k.title ? `<p><b>${esc(txt(k.title, 140))}</b></p>` : ''}${k.desc ? `<p>${esc(txt(k.desc, 900))}</p>` : ''}${kap ? `<ol class="kap">${kap}</ol>` : ''}${tags ? `<div class="tg">${tags}</div>` : ''}<div class="row" style="margin-top:12px"><button class="b" type="button" data-p="cp-kanal">${ICON.copy}Beschreibung kopieren</button></div></section>` : ''}
+<p class="hint">Privat: Das Video ist nur auf dieser Seite zu sehen. In den öffentlichen Kanal kommt es erst nach deiner Abnahme. Der Agent Kanal ist noch in Planung; bis dahin stellt Claude abgenommene Videos auf deinen Wunsch ein.</p>`;
+}
+const PRMSG = { ok: 'Die Produktion ist gestartet. Ein Video braucht etwa 1,5 bis 2 Stunden.', laeuft: 'Die Produktion läuft schon. Dein Video kommt danach dran.', gerade: 'Die Produktion wurde gerade schon gestartet.', aus: 'Starten geht hier nicht. Die Produktion läuft nachts um 05:43 Uhr.', erlaubnis: 'claude.ai braucht einmal deine Erlaubnis. Tippe noch einmal auf den Knopf.', offen: 'Die Antwort kam nicht an. Schau in ein paar Minuten, ob Stimme arbeitet.', fehler: 'Die Produktion konnte nicht starten. Sie läuft nachts um 05:43 Uhr.' };
+// Nur die eigenen Felder schreiben: Die Sperre (laeuft, lauf, gestartet, ende) gehört der Produktion in der Cloud.
+async function prCtl(o) { const d = S.db.doc('steuerung/produktion'); try { await d.update(o); } catch (e) { await d.set(o); } }
+async function fireProd(anlass) {
+  const a = prA(); if (!a || !prOn() || !S.db) return 'aus';
+  if (prRun()) return 'laeuft';
+  const c = S.ctl.get('produktion') || {}, t0 = Date.parse(c.angestossen || '');
+  if (t0 && Date.now() - t0 < LOCK_MS && String(c.g0 ?? '') === String(a.gestartet || '')) return 'gerade';
+  const m = await mcpReady(); if (!m) return 'aus';
+  const g0 = String(a.gestartet || '');
+  try { await prCtl({ angestossen: now(), anlass, g0 }); } catch (e) { }
+  try { await m.callTool(SRV, 'fire_trigger', { trigger_id: a.trigger }); setTimeout(renderList, LOCK_MS + 1000); return 'ok'; }
+  catch (e) {
+    const code = (e && e.code) || 'upstream_error';
+    const offen = ['server_unavailable', 'cancelled'].includes(code) || (code === 'upstream_error' && !e.retryable);
+    if (!offen) prCtl({ angestossen: null, anlass: 'fehler: ' + code, g0 }).catch(() => { });
+    return offen ? 'offen' : ['approval_required', 'consent_required', 'not_in_manifest'].includes(code) ? 'erlaubnis' : 'fehler';
+  }
+}
+async function prWunsch(id, anlass) {
+  const t = themen().get(id) || {}, p = prodOf(id); if (!S.db) { toast('Keine Verbindung zur Datenbank.'); return false; }
+  try {
+    if (p) await S.db.doc('produktion/' + id).update({ stand: 'wunsch', angefragt: now() });
+    else await S.db.doc('produktion/' + id).set({ thema: id, titel: (skrOf(id) || {}).videotitel || t.titel || '', stand: 'wunsch', angefragt: now() });
+  } catch (err) { toast('Konnte nicht speichern (' + (err && err.code || 'Fehler') + ').'); return false; }
+  const r = await fireProd(anlass);
+  toast(r === 'ok' ? PRMSG.ok : r === 'laeuft' ? PRMSG.laeuft : r === 'gerade' ? PRMSG.gerade : r === 'erlaubnis' ? PRMSG.erlaubnis : r === 'offen' ? PRMSG.offen : 'Angefragt. Die Produktion holt das Video im nächsten Lauf, spätestens nachts.');
+  renderList(); return true;
+}
+function prPanel(qn) {
+  if (!prOn()) return '';
+  const can = KS.mcp !== null && qn > 0 && !prRun() && !prKick();
+  const st = KS.mcp === null ? ` Starten geht von hier aus nicht (${esc(KS.why || 'unbekannt')}).` : '';
+  return `<p class="hint" style="margin:14px 0 0">Stimme, Animation und Mix arbeiten als Kette. Sie starten direkt nach Skript mit einem Video; nachts um 05:43 Uhr holen sie bis zu zwei liegen gebliebene nach. Ein Video braucht etwa 1,5 bis 2 Stunden.${st}</p>${can ? `<div class="row" style="margin-top:12px"><button class="b ok" type="button" data-p="prstart">Jetzt produzieren (${qn})</button></div>` : ''}`;
+}
+const qref = q => { const a = (Array.isArray(q) ? q : []).map(n => Math.round(+n)).filter(n => n > 0).slice(0, 6); return a.length ? `<span class="qn">[${a.join(', ')}]</span>` : ''; };
+const arr = (x, n) => (Array.isArray(x) ? x : []).filter(v => v != null).slice(0, n);
+function dossierHTML(t, r, d, still) {
+  const u = URT[d.urteil] || URT[r.urteil];
+  let i = 0; const sec = (h, body) => body ? `<section style="--i:${i++}"><h3>${h}</h3>${body}</section>` : '';
+  const li = (x, n, m) => arr(x, n).map(s => `<li>${esc(txt(s, m))}</li>`).join('');
+  const check = arr(d.check, 10).map(c => { const k = CHK[c.ergebnis] || ['GEPRÜFT', '#aab2c0']; return `<li><span class="chip" style="--c:${k[1]}">${k[0]}</span><q>${esc(txt(c.aussage, 240))}</q>${c.hinweis ? `<span class="hw">${esc(txt(c.hinweis, 340))}${qref(c.q)}</span>` : ''}</li>`; }).join('');
+  const bef = arr(d.befunde, 10).map(b => { const k = BEF[b.status] || BEF.unklar; return `<li><span class="chip" style="--c:${k[1]}">${k[0]}</span><b>${esc(txt(b.aussage, 240))}</b>${b.beleg ? `<span class="hw">${esc(txt(b.beleg, 360))}${qref(b.q)}</span>` : qref(b.q)}</li>`; }).join('');
+  const zah = arr(d.zahlen, 8).map(z => `<div class="zt"><b>${esc(txt(z.wert, 44))}</b><span>${esc(txt(z.bedeutung, 200))}${qref(z.q)}</span></div>`).join('');
+  const myt = arr(d.mythen, 4).map(m => `<div><p><b>MYTHOS</b>${esc(txt(m.mythos, 220))}</p><p><b>FAKT</b>${esc(txt(m.fakt, 300))}${qref(m.q)}</p></div>`).join('');
+  const qs = arr(d.quellen, 16).map((s, j) => { const h = https(s.u), g = GEL[s.gelesen], n = Math.round(+s.n) || j + 1; return `<li><span class="nr">${n}</span><span>${h ? `<a href="${esc(h)}" target="_blank" rel="noopener">${esc(txt(s.t || h, 220))}</a>` : esc(txt(s.t, 220))}${s.jahr ? ` <span class="hw">(${esc(txt(s.jahr, 8))})</span>` : ''}</span><span class="qm">${s.art ? `<span class="chip" style="--c:#3a404c;color:var(--ink)">${esc(txt(String(s.art).toUpperCase(), 22))}</span>` : ''}${g ? `<span class="gl" style="--c:${g[1]}">${g[0]}</span>` : ''}</span></li>`; }).join('');
+  const nq = arr(d.quellen, 99).length;
+  return `<article class="dz${still ? ' still' : ''}">
+<div class="dz-k"><span class="lb">DOSSIER</span>${t.kategorie ? `<span class="kat" style="--k:${col(KAT[t.kategorie], '#9aa0aa')}">${esc(txt(t.kategorie, 24))}</span>` : ''}${u ? `<span class="stamp2" style="--u:${u[1]}">${u[2]}</span>` : ''}</div>
+<h2 id="pnH">${esc(txt(d.titel || t.titel || 'Dossier', 140))}</h2>
+<p class="meta2">Recherchiert von Fakten${d.aktualisiert || r.aktualisiert ? ' · ' + esc(when(d.aktualisiert || r.aktualisiert)) : ''}${nq ? ` · ${nq} Quellen` : ''}${u ? ` · Evidenz ${u[3]}` : ''}</p>
+${d.fazit ? `<p class="lead">${esc(txt(d.fazit, 700))}</p>` : ''}
+${d.kernbotschaft ? `<p class="kern"><b>MERKE</b>${esc(txt(d.kernbotschaft, 220))}</p>` : ''}
+${sec('Faktencheck des Vorschlags', check && `<ul class="ck">${check}</ul>`)}
+${sec('Befunde', bef && `<ul class="bf">${bef}</ul>`)}
+${sec('Zahlen fürs Video', zah && `<div class="zg">${zah}</div>`)}
+${sec('Ablauf Schritt für Schritt', li(d.ablauf, 8, 260) && `<ol class="ab">${li(d.ablauf, 8, 260)}</ol>`)}
+${sec('Mythos und Fakt', myt && `<div class="my">${myt}</div>`)}
+${sec('Grenzen und Vorsicht', li(d.grenzen, 6, 300) && `<ul class="pl">${li(d.grenzen, 6, 300)}</ul>`)}
+${sec('Bildideen', li(d.bildideen, 5, 260) && `<ul class="pl">${li(d.bildideen, 5, 260)}</ul>`)}
+${sec('Offene Fragen', li(d.offen, 5, 260) && `<ul class="pl">${li(d.offen, 5, 260)}</ul>`)}
+${sec('Quellen', qs && `<ol class="ql">${qs}</ol>`)}
+<div class="acts">${r.stand === 'wunsch' ? '<span class="b" aria-disabled="true">Neue Recherche angefragt</span>' : `<button class="b" type="button" data-p="nochmal">${ICON.redo}Neu recherchieren</button>`}<button class="b gold" type="button" data-p="close">Schließen</button></div>
+</article>`;
+}
+const emph = s => esc(s).replace(/\*([^*]+)\*/g, '<em>$1</em>');
+const plainTx = s => String(s ?? '').replace(/\*/g, '');
+function textHTML(t, k, d, still) {
+  const Z = arr(d.zeilen, 40), SZ = arr(d.szenen, 10);
+  const scenes = [...new Set(Z.map(z => Math.round(+z.scene) || 0))].sort((a, b) => a - b);
+  let i = 0; const sec = (h, body) => body ? `<section style="--i:${i++}"><h3>${h}</h3>${body}</section>` : '';
+  const sz = scenes.map(n => {
+    const s = SZ.find(x => Math.round(+x.scene) === n) || {};
+    const li = Z.filter(z => (Math.round(+z.scene) || 0) === n).map(z => `<li${z.hold ? ' class="mk"' : ''}><span class="lid">${esc(txt(z.id, 4))}</span><span>${emph(txt(z.text, 240))}${qref(z.q)}</span></li>`).join('');
+    return sec(`Szene ${n}${s.kapitel ? ' · ' + esc(txt(s.kapitel, 30)) : ''}`, `<div class="sz">${s.einblendung ? `<span class="eb">AUF DEM BILD: ${esc(txt(s.einblendung, 50))}</span>` : ''}${s.bild ? `<p class="bi">Bild: ${esc(txt(s.bild, 260))}</p>` : ''}<ol class="zl">${li}</ol></div>`);
+  }).join('');
+  const vs = arr(d.vorsicht, 5).map(v => `<li>${esc(txt(v, 240))}</li>`).join('');
+  const au = arr(d.aussprache, 10).map(a => `<li><b>${esc(txt(a.wort, 40))}</b>: ${esc(txt(a.hinweis, 80))}</li>`).join('');
+  const tg = arr(d.tags, 8).map(x => `<span>#${esc(txt(String(x).replace(/^#/, ''), 30))}</span>`).join('');
+  const qs = arr(d.quellen, 16).map((s, j) => { const h = https(s.u), n = Math.round(+s.n) || j + 1; return `<li><span class="nr">${n}</span><span>${h ? `<a href="${esc(h)}" target="_blank" rel="noopener">${esc(txt(s.t || h, 220))}</a>` : esc(txt(s.t, 220))}</span></li>`; }).join('');
+  const dauer = Math.round(+d.dauer || +k.dauer || 0), w = Math.round(+d.woerter || +k.woerter || 0);
+  return `<article class="dz tx${still ? ' still' : ''}">
+<div class="dz-k tx-k"><span class="lb">SPRECHERTEXT</span>${t.kategorie ? `<span class="kat" style="--k:${col(KAT[t.kategorie], '#9aa0aa')}">${esc(txt(t.kategorie, 24))}</span>` : ''}${dauer ? `<span class="stamp2" style="--u:#ff8a65">≈ ${dauer} S</span>` : ''}</div>
+<h2 id="pnH">${esc(txt(d.videotitel || t.titel || 'Sprechertext', 140))}</h2>
+<p class="meta2">Geschrieben von Skript${d.aktualisiert ? ' · ' + esc(when(d.aktualisiert)) : ''}${w ? ` · ${w} Wörter` : ''}${d.dossier ? ' · nach dem Dossier vom ' + esc(when(d.dossier)) : ''}</p>
+${d.aenderung ? `<p class="lead">Neu geschrieben: ${esc(txt(d.aenderung, 260))}</p>` : ''}
+${k.stand === 'wunsch' ? '<p class="kern"><b>ANGEFRAGT</b>Skript schreibt diesen Text neu.</p>' : ''}
+${sz}
+${sec('Vorsicht beim Texten', vs && `<ul class="pl">${vs}</ul>`)}
+${sec('Aussprache', au && `<ul class="pl">${au}</ul>`)}
+${sec('Beschreibung und Tags', (d.beschreibung || tg) ? `${d.beschreibung ? `<p style="margin:0">${esc(txt(d.beschreibung, 900))}</p>` : ''}${tg ? `<div class="tg">${tg}</div>` : ''}` : '')}
+${sec('Quellen', qs && `<ol class="ql">${qs}</ol>`)}
+<div class="acts"><button class="b gold" type="button" data-p="cp-text">${ICON.copy}Text kopieren</button><button class="b" type="button" data-p="cp-json">${ICON.copy}script.json kopieren</button>${d.beschreibung ? `<button class="b" type="button" data-p="cp-desc">${ICON.copy}Beschreibung kopieren</button>` : ''}<button class="b dz-b" type="button" data-p="to-dossier">${ICON.doc}Dossier</button></div>
+${k.stand === 'wunsch' || (k.stand === 'laeuft' && skRun()) ? '' : `<div class="tx-w"><label for="tx-wunsch">Neu schreiben lassen <span>optional: Was soll anders werden?</span><textarea id="tx-wunsch" rows="2" maxlength="200" placeholder="z. B. kürzer, mehr zum Mechanismus, anderer Hook">${esc(S.tw)}</textarea></label><div class="row" style="margin-top:10px"><button class="b" type="button" data-p="neutext">${ICON.redo}Neu schreiben</button></div></div>`}
+</article>`;
+}
+async function copyText(s) {
+  try { if (navigator.clipboard && navigator.clipboard.writeText) { await navigator.clipboard.writeText(s); return true; } } catch (e) { }
+  try { const ta = document.createElement('textarea'); ta.value = s; ta.setAttribute('readonly', ''); ta.style.cssText = 'position:fixed;left:-9999px;top:0;opacity:0'; document.body.appendChild(ta); ta.select(); const ok = document.execCommand('copy'); ta.remove(); return !!ok; } catch (e) { return false; }
+}
+function drawPanel() {
+  const P = S.panel, pn = $('#pn'); if (!P) return;
+  const pk = P.kind + ':' + P.id, again = pn.dataset.k === pk, top = again ? pn.scrollTop : 0;
+  pn.dataset.k = pk; pn.classList.toggle('wide', P.kind === 'dossier' || P.kind === 'text' || P.kind === 'video');
+  const X = '<button class="x" type="button" data-p="close" aria-label="Schließen"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19" stroke="currentColor" stroke-width="3"/></svg></button>';
+  if (P.kind === 'agent') {
+    const a = S.ag.get(P.id); if (!a) { closePanel(); return; }
+    const st = stateOf(a), [lab, lc] = labOf(a, st), rid = STEP.includes(P.id) ? 'produktion' : P.id, runs = S.runs.filter(r => r.agent === rid).slice(0, 5), qn = a.status === 'aktiv' && QUEUE[P.id] ? QUEUE[P.id]() : null;
+    S.tlK = tlKey(P.id); if (!again) { S.tlA = null; S.tlOut.clear(); S.hand = null; }
+    pn.innerHTML = `${X}<div class="hero">${fig(a, st)}<div><h2 id="pnH">${esc(a.name)}</h2><p style="margin:0;font-weight:800">${esc(a.rolle || '')}</p><p class="stt" style="--c:${lc};margin:6px 0 0">${lab}</p></div></div>
+${a.beschreibung ? `<p>${esc(a.beschreibung)}</p>` : ''}
+<dl>${a.zeitplan ? `<dt>Zeitplan</dt><dd>${esc(a.zeitplan)}</dd>` : ''}${a.zuletzt ? `<dt>Zuletzt</dt><dd>${esc(when(a.zuletzt))}</dd>` : ''}${a.nachricht ? `<dt>Meldung</dt><dd>${esc(a.nachricht)}</dd>` : ''}${qn !== null ? `<dt>Warteschlange</dt><dd>${qn} ${qn === 1 ? 'Thema' : 'Themen'}</dd>` : ''}${P.id === 'fakten' ? `<dt>Dossiers</dt><dd>${[...S.rec.values()].filter(r => URT[r.urteil]).length}</dd>` : ''}${P.id === 'skript' ? `<dt>Texte</dt><dd>${[...S.skr.values()].filter(k => +k.dauer > 0).length}</dd>` : ''}<dt>Art</dt><dd>${a.art === 'mensch' ? 'Du (Freigabe)' : a.status === 'aktiv' ? 'Aktiver Agent' : 'Geplant, arbeitet noch nicht selbst'}</dd></dl>
+${a.status === 'aktiv' ? tlHTML(P.id) : ''}
+${P.id === 'fakten' ? kickPanel(qn) : P.id === 'skript' ? skPanel(qn) : P.id === 'stimme' ? prPanel(qn) : (P.id === 'animation' || P.id === 'mix') && a.status === 'aktiv' ? '<p class="hint" style="margin:14px 0 0">Arbeitet in einer Kette mit Stimme, Animation und Mix. Gestartet wird sie über Stimme oder direkt nach Skript.</p>' : ''}
+${runs.length ? `<h3 class="tlh">Letzte Läufe</h3><ol class="runs">${runs.map(r => `<li>${esc(when(r.ende || r.start))}: ${esc(r.zusammenfassung || `${r.gewaehlt ?? '?'} Themen aus ${r.kandidaten ?? '?'} Kandidaten`)}</li>`).join('')}</ol>` : ''}
+${a.status !== 'aktiv' && a.art !== 'mensch' ? `<p class="hint">Damit ${esc(a.name)} wirklich arbeitet, richtet Claude ihn mit dir ein: Aufgabe, Zeitplan und Zugriff auf diese Seite.</p><div class="row" style="margin-top:12px"><button class="b warn" type="button" data-p="del">Entfernen</button></div>` : ''}`;
+  } else if (P.kind === 'neuer-agent') {
+    const v = S.ag2, F = { rund: 'Rund', eule: 'Eule', tropfen: 'Tropfen', kapsel: 'Kapsel', wuerfel: 'Würfel', geist: 'Geist' }, AC = { lupe: 'Lupe', kolben: 'Kolben', rolle: 'Schriftrolle', mikro: 'Mikrofon', pinsel: 'Pinsel', kopfhoerer: 'Kopfhörer', stempel: 'Stempel', handy: 'Handy', lampe: 'Stirnlampe', keins: 'Nichts' };
+    const SW = ['#2ec4b6', '#ff8a65', '#c86bfa', '#4d9fff', '#ff5fa2', '#8bd450', '#5ad1ff', '#f5b83d', '#ff6b6b', '#eef0f3'];
+    pn.innerHTML = `${X}<h2 id="pnH">Neuer Agent</h2><div class="hero"><div id="agPrev">${fig({ form: v.form, farbe: v.farbe, accessoire: v.acc }, 'bereit')}</div><p class="hint" style="flex:1 1 200px;margin:0">Er startet als geplant und schläft, bis Claude ihn mit Aufgabe und Zeitplan einrichtet.</p></div>
+<form id="agForm"><label for="ag-name">Name<input id="ag-name" type="text" maxlength="14" required value="${esc(v.name)}" placeholder="z. B. Faktencheck"></label>
+<label for="ag-rolle">Aufgabe<input id="ag-rolle" type="text" maxlength="40" value="${esc(v.rolle)}" placeholder="z. B. Prüft Quellen der freigegebenen Themen"></label>
+<div class="two"><label for="ag-form">Körper<select id="ag-form">${Object.entries(F).map(([k, l]) => `<option value="${k}"${v.form === k ? ' selected' : ''}>${l}</option>`).join('')}</select></label>
+<label for="ag-acc">Werkzeug<select id="ag-acc">${Object.entries(AC).map(([k, l]) => `<option value="${k}"${v.acc === k ? ' selected' : ''}>${l}</option>`).join('')}</select></label></div>
+<fieldset style="border:0;padding:0;margin:12px 0 0"><legend style="font-weight:800">Farbe</legend><div class="sw">${SW.map((c, i) => `<label><input type="radio" name="ag-farbe" id="ag-farbe-${i}" value="${c}"${v.farbe === c ? ' checked' : ''}><span style="--c:${c}" title="${c}"></span></label>`).join('')}</div></fieldset>
+<label for="ag-text">Beschreibung<textarea id="ag-text" rows="3" maxlength="400" placeholder="Was soll der Agent tun, wie oft, was legt er hier ab?">${esc(v.text)}</textarea></label>
+<div class="row" style="margin-top:16px"><button class="b gold" type="submit">Agent anlegen</button><button class="b" type="button" data-p="close">Abbrechen</button></div></form>`;
+  } else if (P.kind === 'neues-thema') {
+    const v = S.neu;
+    pn.innerHTML = `${X}<h2 id="pnH">Eigenes Thema</h2><p class="hint" style="margin-top:4px">Landet direkt bei den freigegebenen Themen.</p>
+<form id="ntForm"><label for="nt-titel">Titel<input id="nt-titel" type="text" maxlength="110" required value="${esc(v.titel)}" placeholder="z. B. Wie Schilddrüsenhormone den Grundumsatz steuern"></label>
+<label for="nt-hook">Hook <span>erster Satz im Video, optional</span><input id="nt-hook" type="text" maxlength="180" value="${esc(v.hook)}"></label>
+<label for="nt-kat">Bereich<select id="nt-kat">${Object.keys(KAT).map(k => `<option${v.kat === k ? ' selected' : ''}>${esc(k)}</option>`).join('')}</select></label>
+<label for="nt-notiz">Notiz <span>optional</span><textarea id="nt-notiz" rows="3" maxlength="2000">${esc(v.notiz)}</textarea></label>
+<div class="row" style="margin-top:16px"><button class="b gold" type="submit">Thema speichern</button><button class="b" type="button" data-p="close">Abbrechen</button></div></form>`;
+  } else if (P.kind === 'dossier') {
+    const t = themen().get(P.id) || {}, r = recOf(P.id) || {}, c = S.dos.get(P.id);
+    S.pk = JSON.stringify(recOf(P.id));
+    if (!c || c.at !== (r.aktualisiert || '')) loadDossier(P.id);
+    const d = c && c.data;
+    pn.innerHTML = X + (d ? dossierHTML(t, r, d, again)
+      : c && c.miss ? `<h2 id="pnH">Noch kein Dossier</h2><p>${r.stand === 'laeuft' ? 'Fakten recherchiert dieses Thema gerade. Das Dossier erscheint hier, sobald es fertig ist.' : 'Für dieses Thema gibt es noch keine Recherche. Fakten nimmt freigegebene Themen kurz nach der Freigabe dran, spätestens nachts.'}</p><div class="row" style="margin-top:16px"><button class="b gold" type="button" data-p="close">Schließen</button></div>`
+      : c && c.err ? `<h2 id="pnH">Dossier nicht geladen</h2><p>Die Verbindung hat nicht geklappt (${esc(c.err)}).</p><div class="row" style="margin-top:16px"><button class="b gold" type="button" data-p="reload">Erneut laden</button><button class="b" type="button" data-p="close">Schließen</button></div>`
+      : `<div class="dz-k"><span class="lb">DOSSIER</span></div><h2 id="pnH" style="font:900 24px/1.2 var(--fn);margin:8px 48px 4px 0">${esc(txt(t.titel || 'Dossier', 140))}</h2><p class="hint" role="status">Dossier wird geladen …</p><div class="skel"></div><div class="skel s2"></div><div class="skel s3"></div><div class="skel s2"></div>`);
+  } else if (P.kind === 'text') {
+    const t = themen().get(P.id) || {}, k = skrOf(P.id) || {}, c = S.txt.get(P.id);
+    S.tk = JSON.stringify(skrOf(P.id));
+    if (!c || c.at !== (k.aktualisiert || '')) loadText(P.id);
+    const d = c && c.data;
+    pn.innerHTML = X + (d ? textHTML(t, k, d, again)
+      : c && c.miss ? `<h2 id="pnH">Noch kein Text</h2><p>${k.stand === 'laeuft' ? 'Skript schreibt diesen Text gerade. Er erscheint hier, sobald er fertig ist.' : 'Für dieses Thema gibt es noch keinen Sprechertext. Skript schreibt ihn direkt nach der Recherche von Fakten.'}</p><div class="row" style="margin-top:16px"><button class="b gold" type="button" data-p="close">Schließen</button></div>`
+      : c && c.err ? `<h2 id="pnH">Text nicht geladen</h2><p>Die Verbindung hat nicht geklappt (${esc(c.err)}).</p><div class="row" style="margin-top:16px"><button class="b gold" type="button" data-p="reload-t">Erneut laden</button><button class="b" type="button" data-p="close">Schließen</button></div>`
+      : `<div class="dz-k tx-k"><span class="lb">SPRECHERTEXT</span></div><h2 id="pnH" style="font:900 24px/1.2 var(--fn);margin:8px 48px 4px 0">${esc(txt(t.titel || 'Sprechertext', 140))}</h2><p class="hint" role="status">Text wird geladen …</p><div class="skel"></div><div class="skel s2"></div><div class="skel s3"></div>`);
+  } else if (P.kind === 'video') {
+    const t = themen().get(P.id) || {}, p = prodOf(P.id) || {}, c = S.vid.get(P.id);
+    S.vk = JSON.stringify(prodOf(P.id));
+    if (!c || c.at !== (p.aktualisiert || '')) loadVideo(P.id);
+    const old = again ? pn.querySelector('.vp video') : null;
+    pn.innerHTML = X + videoHTML(t, p, c);
+    if (old) { const nv = pn.querySelector('.vp video'); if (nv && nv.getAttribute('src') === old.getAttribute('src')) nv.replaceWith(old); }
+  }
+  if (top) pn.scrollTop = top;
+}
+$('#ov').addEventListener('click', e => { if (e.target.id === 'ov') closePanel(); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && !$('#ov').hidden) closePanel(); });
+$('#pn').addEventListener('click', async e => {
+  const b = e.target.closest('[data-p]'); if (!b) return;
+  if (b.dataset.p === 'close') return closePanel();
+  if (b.dataset.p === 'fkstart') { closePanel(); fireKick(true); return; }
+  if (b.dataset.p === 'skstart') { b.disabled = true; const r = await fireSkript('knopf'); closePanel(); toast(SKMSG[r] || SKMSG.fehler); return; }
+  if (b.dataset.p === 'task') { const o = b.dataset.o, id = b.dataset.id; if (id && ['dossier', 'text', 'video'].includes(o)) openPanel(o, id); return; }
+  if (b.dataset.p === 'reload-v') { S.vid.delete(S.panel && S.panel.id); drawPanel(); return; }
+  if (b.dataset.p === 'prstart') { b.disabled = true; const r = await fireProd('knopf'); closePanel(); toast(PRMSG[r] || PRMSG.fehler); return; }
+  if (b.dataset.p === 'prneu') { const id = S.panel && S.panel.id; if (!id) return; b.disabled = true; const ok = await prWunsch(id, 'neu'); if (!ok) b.disabled = false; else drawPanel(); return; }
+  if (b.dataset.p === 'abnehmen') {
+    const id = S.panel && S.panel.id; if (!S.db || !id) return;
+    b.disabled = true;
+    try {
+      await S.db.doc('produktion/' + id).update({ abgenommen: now() });
+      await S.db.doc('themen/' + id).update({ status: 'produziert', entschieden: now() });
+      toast('Abgenommen. Das Thema steht jetzt unter „Produziert“.', async () => { await S.db.doc('produktion/' + id).update({ abgenommen: null }); await S.db.doc('themen/' + id).update({ status: 'freigegeben' }); });
+    } catch (err) { b.disabled = false; toast('Konnte nicht speichern (' + (err && err.code || 'Fehler') + ').'); }
+    return;
+  }
+  if (b.dataset.p === 'dl-video') { saveVideo(b.dataset.u, b.dataset.n); return; }
+  if (b.dataset.p === 'cp-kanal') {
+    const c = S.vid.get(S.panel && S.panel.id), k = c && c.data && c.data.kanal; if (!k) return;
+    const tags = arr(k.tags, 10);
+    const ok = await copyText(String(k.desc || '') + (tags.length ? '\n\n' + tags.map(x => '#' + String(x).replace(/^#/, '')).join(' ') : '')); b.focus();
+    toast(ok ? 'Kopiert.' : 'Kopieren ging nicht. Markiere den Text von Hand.');
+    return;
+  }
+  if (b.dataset.p === 'reload-t') { S.txt.delete(S.panel && S.panel.id); drawPanel(); return; }
+  if (b.dataset.p === 'to-dossier') { const id = S.panel && S.panel.id; if (id) openPanel('dossier', id); return; }
+  if (b.dataset.p === 'cp-text' || b.dataset.p === 'cp-json' || b.dataset.p === 'cp-desc') {
+    const c = S.txt.get(S.panel && S.panel.id), d = c && c.data; if (!d) return;
+    const Z = arr(d.zeilen, 40), tags = arr(d.tags, 8);
+    const out = b.dataset.p === 'cp-text' ? [...new Set(Z.map(z => Math.round(+z.scene) || 0))].sort((x, y) => x - y).map(n => Z.filter(z => (Math.round(+z.scene) || 0) === n).map(z => plainTx(z.text)).join('\n')).join('\n\n')
+      : b.dataset.p === 'cp-json' ? '[\n' + Z.map(z => ' ' + JSON.stringify(Object.assign({ id: String(z.id), scene: Math.round(+z.scene) || 0 }, z.hold ? { hold: +z.hold } : {}, { text: String(z.text || '') }))).join(',\n') + '\n]'
+      : String(d.beschreibung || '') + (tags.length ? '\n\n' + tags.map(x => '#' + String(x).replace(/^#/, '')).join(' ') : '');
+    const ok = await copyText(out); b.focus();
+    toast(ok ? 'Kopiert.' : 'Kopieren ging nicht. Markiere den Text von Hand.');
+    return;
+  }
+  if (b.dataset.p === 'neutext') {
+    const id = S.panel && S.panel.id; if (!S.db || !id) return;
+    const w = String(S.tw || '').trim().slice(0, 200);
+    b.disabled = true;
+    try {
+      await S.db.doc('skripte/' + id).update({ stand: 'wunsch', gewuenscht: now(), wunsch: w || null });
+      S.tw = '';
+      const r = await fireSkript('wunsch');
+      toast(r === 'ok' ? 'Neuer Text angefragt. Skript legt gleich los.' : r === 'laeuft' ? 'Neuer Text angefragt. Skript schreibt gerade, danach ist er dran.' : 'Neuer Text angefragt. Skript schreibt ihn im nächsten Lauf, spätestens nachts.');
+    } catch (err) { b.disabled = false; toast('Konnte nicht speichern (' + (err && err.code || 'Fehler') + ').'); }
+    return;
+  }
+  if (b.dataset.p === 'reload') { S.dos.delete(S.panel && S.panel.id); drawPanel(); return; }
+  if (b.dataset.p === 'nochmal') {
+    const id = S.panel && S.panel.id; if (!S.db || !id) return;
+    b.disabled = true;
+    try { await S.db.doc('recherchen/' + id).update({ stand: 'wunsch', gewuenscht: now() }); toast(kickOn() && KS.mcp !== null ? 'Neue Recherche angefragt. Fakten legt gleich los.' : 'Fakten recherchiert das Thema in der nächsten Nacht neu.'); armKick('wunsch'); }
+    catch (err) { b.disabled = false; toast('Konnte nicht speichern (' + (err && err.code || 'Fehler') + ').'); }
+    return;
+  }
+  if (b.dataset.p === 'del') {
+    if (!b.dataset.sure) { b.dataset.sure = 1; b.textContent = 'Wirklich entfernen?'; return; }
+    const id = S.panel && S.panel.id; if (!S.db || !id) return;
+    try { await S.db.doc('agenten/' + id).delete(); closePanel(); toast('Agent entfernt.'); } catch (err) { toast('Konnte nicht entfernen (' + (err && err.code || 'Fehler') + ').'); }
+  }
+});
+$('#pn').addEventListener('submit', async e => {
+  e.preventDefault(); if (!S.db) { toast('Keine Verbindung zur Datenbank.'); return; }
+  const btn = e.target.querySelector('[type=submit]'); btn.disabled = true;
+  try {
+    if (e.target.id === 'ntForm') {
+      const v = S.neu, titel = v.titel.trim(); if (!titel) { btn.disabled = false; return; }
+      const t = now();
+      await S.db.collection('themen').doc('u' + Date.now().toString(36)).set({ titel: titel.slice(0, 110), hook: v.hook.trim().slice(0, 180), kategorie: v.kat in KAT ? v.kat : 'Eigenes Thema', notiz: v.notiz.trim().slice(0, 2000), status: 'freigegeben', von: 'du', erstellt: t, entschieden: t });
+      S.neu = { titel: '', hook: '', kat: 'Eigenes Thema', notiz: '' }; closePanel(); S.tab = 'freigegeben'; renderList(); toast('Thema gespeichert.'); okChip(); armKick('freigabe');
+    } else if (e.target.id === 'agForm') {
+      const v = S.ag2, name = v.name.trim(); if (!name) { btn.disabled = false; return; }
+      const id = (name.toLowerCase().normalize('NFKD').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'agent') + '-' + Date.now().toString(36);
+      const max = Math.max(0, ...agents().map(a => +a.reihe || 0));
+      await S.db.collection('agenten').doc(id).set({ name: name.slice(0, 14), rolle: v.rolle.trim().slice(0, 40), form: FORM[v.form] ? v.form : 'rund', farbe: col(v.farbe, '#2ec4b6'), accessoire: ACC[v.acc] ? v.acc : 'keins', beschreibung: v.text.trim().slice(0, 400), art: 'agent', status: 'geplant', reihe: max + 10, zustand: 'bereit', nachricht: '', angelegt: now() });
+      S.ag2 = { name: '', rolle: '', form: 'rund', farbe: '#2ec4b6', acc: 'lupe', text: '' }; closePanel(); toast(`${name} steht jetzt in der Pipeline.`);
+    }
+  } catch (err) { btn.disabled = false; toast('Konnte nicht speichern (' + (err && err.code || 'Fehler') + ').'); }
+});
+$('#rail').addEventListener('click', e => { const s = e.target.closest('.st'); if (!s) return; if (s.id === 'addAg') openPanel('neuer-agent'); else openPanel('agent', s.dataset.ag); });
+$('#neuThema').addEventListener('click', () => openPanel('neues-thema'));
+
+// ---------- Sofortstart: Fakten startet nach Freigaben ----------
+// Die Seite startet die geplante Aufgabe von Fakten über den Connector „Claude Code Remote“ (fire_trigger).
+// Fehlt er, recherchiert Fakten wie bisher nachts.
+const SRV = 'Claude Code Remote', KICK_S = 30, LOCK_MS = 4 * 60e3, RUN_MS = 40 * 60e3, WAIT_MS = 6 * 60e3;
+const fk = () => S.ag.get('fakten');
+const kickOn = () => { const a = fk(); return !!(a && a.status === 'aktiv' && a.ausloeser === 'freigabe' && /^trig_[A-Za-z0-9]{8,}$/.test(String(a.trigger || ''))); };
+const fkRun = () => { const a = fk(); if (!a || a.zustand !== 'sucht') return false; const g = Date.parse(a.gestartet || ''); return !!g && Date.now() - g < RUN_MS; };
+const ctl = () => S.ctl.get('fakten') || {};
+const doneN = () => { let n = 0; for (const r of S.rec.values()) if (r.stand === 'fertig') n++; return n; };
+const kickSecs = () => Math.max(0, Math.ceil((KS.until - Date.now()) / 1000));
+function waitTxt() {
+  if (!kickOn() || KS.mcp === null || KS.hard) return 'kommt nachts';
+  if (KS.phase === 'count') return 'Fakten startet gleich';
+  if (KS.phase === 'start' || KS.phase === 'unterwegs' || fkRun()) return 'kommt bald dran';
+  return 'kommt spätestens nachts dran';
+}
+let mcpP = null;
+function mcpReady() {
+  if (!mcpP) mcpP = (async () => {
+    let m = null;
+    try { m = await window.claude?.use?.('mcp'); } catch (e) { m = null; }
+    if (!m) { KS.mcp = null; KS.why = 'in dieser Ansicht nicht möglich'; return null; }
+    try {
+      const l = await m.listTools(SRV), sv = ((l && l.servers) || []).find(x => x.server === SRV);
+      if (!sv || !(sv.tools || []).some(t => t.name === 'fire_trigger')) { KS.mcp = null; KS.why = 'Claude Code Remote ist nicht verbunden'; return null; }
+    } catch (e) {
+      if (e && ['held_export', 'not_granted', 'capability_disabled', 'capability_removed'].includes(e.code)) { KS.mcp = null; KS.why = 'in dieser Ansicht nicht möglich'; return null; }
+    }
+    KS.mcp = m; return m;
+  })().then(m => { if (!m && KS.phase === 'count') stopKick(); drawKick(); renderList(); return m; });
+  return mcpP;
+}
+function armKick(reason) { KS.want = reason; KS.wantAt = Date.now(); KS.snooze = false; setTimeout(kickSync, 900); setTimeout(kickSync, 2500); }
+function startCount(reason) {
+  KS.phase = 'count'; KS.reason = reason; KS.until = Date.now() + KICK_S * 1000; KS.msg = '';
+  clearInterval(KS.iv); KS.iv = setInterval(kickTick, 250);
+  drawKick(); renderStage(); renderList();
+}
+function kickTick() {
+  if (KS.phase !== 'count') { clearInterval(KS.iv); KS.iv = 0; return; }
+  const sec = kickSecs(), cd = $('#kick .cd'), bub = $('#rail .st[data-ag="fakten"] .bub');
+  if (cd && cd.textContent !== String(sec)) cd.textContent = sec;
+  if (bub) bub.textContent = `Ich lege in ${sec} s los!`;
+  if (sec <= 0) fireKick(false);
+}
+function stopKick(phase) { clearInterval(KS.iv); KS.iv = 0; KS.phase = phase || 'aus'; drawKick(); renderStage(); renderList(); }
+async function fireKick(manual) {
+  clearInterval(KS.iv); KS.iv = 0;
+  const a = fk();
+  if (KS.phase === 'start') return;
+  if (manual) KS.snooze = false;
+  if (!a || !kickOn() || !S.db) { if (KS.phase === 'count') stopKick(); return; }
+  if (!manual && QUEUE.fakten() === 0) return stopKick();
+  if (fkRun()) { KS.nach = true; return stopKick(); }
+  const c = ctl(), t0 = Date.parse(c.angestossen || '');
+  if (t0 && Date.now() - t0 < LOCK_MS && c.angestossen !== KS.freed && String(c.g0 ?? '') === String(a.gestartet || '')) { KS.phase = 'unterwegs'; KS.firedAt = t0; KS.g0 = String(c.g0 ?? ''); KS.msg = 'Fakten wurde gerade schon gestartet.'; drawKick(); renderStage(); renderList(); return; }
+  KS.phase = 'start'; KS.msg = ''; drawKick(); renderStage();
+  const m = await mcpReady();
+  if (!m) { stopKick(); toast('Sofortstart ist hier nicht verfügbar. Fakten recherchiert nachts.'); return; }
+  const g0 = String(a.gestartet || '');
+  KS.stamp = now(); KS.hard = false;
+  try { await S.db.doc('steuerung/fakten').set({ ...ctl(), angestossen: KS.stamp, anlass: manual ? 'knopf' : (KS.reason || 'freigabe'), warteschlange: QUEUE.fakten(), g0 }); } catch (e) { }
+  try {
+    await m.callTool(SRV, 'fire_trigger', { trigger_id: a.trigger });
+    KS.phase = 'unterwegs'; KS.firedAt = Date.now(); KS.g0 = g0; KS.msg = '';
+    toast('Fakten ist gestartet. Die ersten Dossiers kommen in ein paar Minuten.');
+  } catch (e) { kickError(e, g0); }
+  drawKick(); renderStage(); renderList();
+}
+function kickError(e, g0) {
+  const code = (e && e.code) || 'upstream_error';
+  const frei = () => { KS.freed = KS.stamp; if (S.db) S.db.doc('steuerung/fakten').set({ ...ctl(), angestossen: null, anlass: 'fehler: ' + code, g0 }).catch(() => { }); };
+  if (['approval_required', 'consent_required', 'not_in_manifest'].includes(code)) {
+    frei(); KS.phase = 'erlaubnis';
+    KS.msg = code === 'not_in_manifest' ? 'Der Start ist für diese Seite gerade nicht erlaubt.' : 'Fakten braucht einmal deine Erlaubnis, um seine Aufgabe zu starten.';
+    return;
+  }
+  if (code === 'upstream_error' && e.retryable) { frei(); KS.phase = 'fehler'; KS.msg = 'Der Start kam nicht durch. Versuch es gleich nochmal.'; return; }
+  if (['server_not_connected', 'needs_reauth', 'selection_required', 'server_not_found'].includes(code)) {
+    frei(); KS.phase = 'fehler'; KS.hard = true;
+    KS.msg = code === 'needs_reauth' ? 'Claude Code Remote muss in claude.ai neu verbunden werden (Einstellungen, Connectors).' : code === 'selection_required' ? 'Wähle in claude.ai, welche Verbindung „Claude Code Remote“ diese Seite nutzen soll.' : 'Claude Code Remote ist für dich nicht verbunden. Prüfe in claude.ai die Einstellungen unter Connectors.';
+    return;
+  }
+  if (['blocked_by_policy', 'held_export', 'not_granted', 'capability_disabled', 'capability_removed', 'self_only', 'bad_request', 'transform_error'].includes(code)) {
+    frei(); KS.mcp = null; KS.why = 'in dieser Ansicht nicht möglich'; KS.phase = 'fehler';
+    KS.msg = code === 'held_export' && e.message ? String(e.message) : 'Fakten kann von dieser Ansicht aus nicht gestartet werden.';
+    return;
+  }
+  if (code === 'tool_error') { frei(); KS.phase = 'fehler'; KS.hard = true; KS.msg = 'Die Aufgabe hat den Start abgelehnt' + (e.message ? ': ' + txt(String(e.message), 160) : '.'); return; }
+  // Antwort offen (Zeitüberschreitung, Abbruch …): Der Start kann trotzdem geklappt haben. Nicht doppelt starten, sondern warten.
+  KS.phase = 'unterwegs'; KS.firedAt = Date.now(); KS.g0 = g0; KS.msg = 'Die Antwort kam nicht an. Ich warte, ob Fakten sich meldet.';
+}
+function kickSync() {
+  const a = fk();
+  if (!a || !kickOn()) { if (KS.phase === 'count') stopKick(); KS.lastZ = a && a.zustand; drawKick(); return; }
+  const z = a.zustand || 'bereit', g = String(a.gestartet || ''), n = QUEUE.fakten(), run = fkRun();
+  if (KS.phase === 'unterwegs' && g && g !== KS.g0) { KS.phase = 'aus'; KS.msg = ''; }
+  if (KS.phase === 'unterwegs' && Date.now() - KS.firedAt > WAIT_MS) { KS.phase = 'fehler'; KS.msg = 'Fakten hat sich nach dem Start nicht gemeldet.'; }
+  if (z === 'sucht' && KS.lastZ !== 'sucht') { KS.done0 = doneN(); if (KS.phase === 'count') stopKick(); }
+  if (KS.lastZ === 'sucht' && z !== 'sucht') {
+    const vor = KS.done0 < 0 || doneN() > KS.done0;
+    if (z !== 'fehler' && n > 0 && !KS.snooze && !KS.hard && KS.mcp !== null && ((vor && KS.auto < 6) || KS.nach)) { KS.auto++; KS.nach = false; startCount('weiter'); }
+    KS.nach = false; KS.done0 = -1;
+  }
+  KS.lastZ = z;
+  if (KS.want) {
+    if (n > 0) {
+      const r = KS.want; KS.want = '';
+      if (run || KS.phase === 'start' || KS.phase === 'unterwegs') KS.nach = true;
+      else if (KS.mcp !== null && !KS.hard && KS.phase !== 'erlaubnis') startCount(r);
+    } else if (Date.now() - KS.wantAt > 6000) KS.want = '';
+  }
+  if (KS.phase === 'count' && (n === 0 || fkRun())) stopKick();
+  if (KS.first && S.live === 'live') {
+    KS.first = false;
+    const sp = Date.parse(ctl().spaeter || '');
+    if (n > 0 && !run && KS.phase === 'aus' && KS.mcp !== null && !(sp && Date.now() - sp < 6 * 3600e3)) startCount('wartet');
+  }
+  drawKick();
+}
+function drawKick() {
+  const el = $('#kick'); if (!el) return;
+  const n = QUEUE.fakten(), L = '<span class="kl">FAKTEN</span>';
+  let cls = '', h = '';
+  if (kickOn()) {
+    if (KS.phase === 'count') {
+      const sec = kickSecs();
+      const head = { freigabe: 'Neue Freigabe! Fakten legt gleich los.', wunsch: 'Neue Recherche angefragt. Fakten legt gleich los.', notiz: 'Notiz geändert. Fakten prüft das Thema gleich neu.', weiter: 'Fakten macht mit den nächsten Themen weiter.', wartet: `${n} ${n === 1 ? 'Freigabe wartet' : 'Freigaben warten'} auf Fakten.` }[KS.reason] || 'Fakten legt gleich los.';
+      h = `${L}<span class="kt"><span>${esc(head)}</span><small>${n} ${n === 1 ? 'Thema' : 'Themen'} in der Warteschlange · bis zu 5 pro Lauf, etwa 2 Minuten pro Thema</small></span><span class="cd" aria-hidden="true">${sec}</span><span class="row"><button class="b ok" type="button" data-k="jetzt">Jetzt starten</button><button class="b" type="button" data-k="spaeter">Später</button></span><i class="bar" style="--t:${sec}s"></i>`;
+    } else if (KS.phase === 'start') { cls = 'run'; h = `${L}<span class="kt">Starte Fakten<span class="dots" aria-hidden="true"></span></span>`; }
+    else if (KS.phase === 'unterwegs') { cls = 'run'; h = `${L}<span class="kt"><span>Fakten ist gestartet und meldet sich gleich.</span>${KS.msg ? `<small>${esc(KS.msg)}</small>` : ''}</span>`; }
+    else if (KS.phase === 'erlaubnis') { h = `${L}<span class="kt"><span>${esc(KS.msg)}</span><small>Nach dem Klick fragt claude.ai dich einmal, ob diese Seite die Aufgabe von Fakten starten darf.</small></span><span class="row"><button class="b ok" type="button" data-k="jetzt">Erlauben und starten</button><button class="b" type="button" data-k="zu">Nicht jetzt</button></span>`; }
+    else if (KS.phase === 'fehler') { cls = 'err'; h = `${L}<span class="kt"><span>${esc(KS.msg)}</span>${n > 0 ? '<small>Die Freigaben bleiben in der Warteschlange. Spätestens nachts um 03:47 Uhr geht es weiter.</small>' : ''}</span><span class="row">${KS.mcp !== null ? '<button class="b" type="button" data-k="jetzt">Nochmal starten</button>' : ''}<button class="b" type="button" data-k="zu">Schließen</button></span>`; }
+    else if (KS.nach && fkRun()) { cls = 'info'; h = `${L}<span class="kt">Fakten arbeitet noch. Deine neue Freigabe kommt direkt danach dran.</span>`; }
+  }
+  const key = cls + '|' + (KS.phase === 'count' ? KS.until : '') + '|' + h.replace(/<span class="cd" aria-hidden="true">\d+<\/span>/, '').replace(/--t:\d+s/, '');
+  if (el.dataset.k === key) return;
+  el.dataset.k = key; el.className = 'kick' + (cls ? ' ' + cls : ''); el.innerHTML = h; el.hidden = !h;
+  document.body.classList.toggle('kon', !!h); kickH();
+}
+function kickH() { const el = $('#kick'); if (el && !el.hidden) document.body.style.setProperty('--kh', el.offsetHeight + 'px'); }
+if (window.ResizeObserver) new ResizeObserver(kickH).observe($('#kick'));
+function kickPanel(qn) {
+  if (!kickOn()) return '';
+  const can = KS.mcp !== null && qn > 0 && !fkRun() && KS.phase !== 'start' && KS.phase !== 'unterwegs';
+  const st = KS.mcp === null ? `Sofortstart nicht verfügbar (${esc(KS.why || 'unbekannt')}). Fakten arbeitet dann nur nachts.` : KS.mcp === undefined ? 'Der Sofortstart wird gerade geprüft.' : 'Der Sofortstart ist bereit.';
+  return `<p class="hint" style="margin:14px 0 0">Nach jeder Freigabe startet Fakten ${KICK_S} Sekunden später von selbst. Mehrere Freigaben hintereinander landen im selben Lauf. ${st}</p>${can ? `<div class="row" style="margin-top:12px"><button class="b ok" type="button" data-p="fkstart">Jetzt recherchieren (${qn})</button></div>` : ''}`;
+}
+$('#kick').addEventListener('click', e => {
+  const b = e.target.closest('[data-k]'); if (!b) return;
+  const k = b.dataset.k;
+  if (k === 'jetzt') { b.disabled = true; fireKick(true); }
+  else if (k === 'spaeter') {
+    KS.snooze = true; stopKick();
+    if (S.db) S.db.doc('steuerung/fakten').set({ ...ctl(), spaeter: now() }).catch(() => { });
+    toast('Okay, die Freigaben warten. Spätestens nachts recherchiert Fakten sie.');
+  } else if (k === 'zu') { KS.msg = ''; stopKick(); }
+});
+
+// ---------- Skript starten ----------
+// Normal startet Fakten den Agenten Skript am Ende seines Laufs selbst (als Unteragent).
+// Die Seite startet Skript zusätzlich bei „Neu schreiben“, über „Jetzt schreiben“ und wenn Fakten eine Anfrage hinterlassen hat.
+const SKS = { tried: '' };
+const SKMSG = { ok: 'Skript ist gestartet. Die Texte kommen in ein paar Minuten.', laeuft: 'Skript schreibt gerade schon.', gerade: 'Skript wurde gerade schon gestartet.', aus: 'Starten geht hier nicht. Skript schreibt nachts um 05:13 Uhr.', erlaubnis: 'claude.ai braucht einmal deine Erlaubnis. Tippe noch einmal auf den Knopf.', offen: 'Die Antwort kam nicht an. Schau in ein paar Minuten, ob Skript schreibt.', fehler: 'Skript konnte nicht starten. Er schreibt nachts um 05:13 Uhr.' };
+async function fireSkript(anlass) {
+  const a = sk(); if (!a || !skOn() || !S.db) return 'aus';
+  if (skRun()) return 'laeuft';
+  const c = S.ctl.get('skript') || {}, t0 = Date.parse(c.angestossen || '');
+  if (t0 && Date.now() - t0 < LOCK_MS && String(c.g0 ?? '') === String(a.gestartet || '')) return 'gerade';
+  const m = await mcpReady(); if (!m) return 'aus';
+  const g0 = String(a.gestartet || '');
+  try { await S.db.doc('steuerung/skript').set({ ...c, angestossen: now(), anlass, g0 }); } catch (e) { }
+  try { await m.callTool(SRV, 'fire_trigger', { trigger_id: a.trigger }); setTimeout(renderList, LOCK_MS + 1000); return 'ok'; }
+  catch (e) {
+    const code = (e && e.code) || 'upstream_error';
+    const offen = ['server_unavailable', 'cancelled'].includes(code) || (code === 'upstream_error' && !e.retryable);
+    if (!offen) S.db.doc('steuerung/skript').set({ ...(S.ctl.get('skript') || {}), angestossen: null, anlass: 'fehler: ' + code, g0 }).catch(() => { });
+    return offen ? 'offen' : ['approval_required', 'consent_required', 'not_in_manifest'].includes(code) ? 'erlaubnis' : 'fehler';
+  }
+}
+function skSync() {
+  const a = sk(), c = S.ctl.get('skript') || {};
+  if (!a || !skOn() || S.live !== 'live' || KS.mcp === null) return;
+  const an = String(c.anfrage || ''); if (!an || an === SKS.tried) return;
+  const ta = Date.parse(an); if (!ta || Date.now() - ta > 12 * 3600e3) return;
+  if (a.gestartet && String(a.gestartet) > an) return;
+  if (skRun() || QUEUE.skript() === 0) return;
+  SKS.tried = an;
+  fireSkript('fakten').then(r => {
+    if (r === 'ok') toast('Fakten ist fertig. Skript schreibt jetzt die Texte.');
+    else if (r === 'erlaubnis') toast('Skript wartet auf deine Erlaubnis: Tippe bei Skript auf „Jetzt schreiben“.');
+  });
+}
+function skPanel(qn) {
+  if (!skOn()) return '';
+  const can = KS.mcp !== null && qn > 0 && !skRun() && !skKick();
+  const st = KS.mcp === null ? ` Starten geht von hier aus nicht (${esc(KS.why || 'unbekannt')}).` : '';
+  return `<p class="hint" style="margin:14px 0 0">Skript startet direkt nach jedem Lauf von Fakten und schreibt aus den neuen Dossiers die Texte. Nachts um 05:13 Uhr holt er nach, was liegen geblieben ist.${st}</p>${can ? `<div class="row" style="margin-top:12px"><button class="b ok" type="button" data-p="skstart">Jetzt schreiben (${qn})</button></div>` : ''}`;
+}
+
+// ---------- Export ----------
+addEventListener('claude:export', e => e.detail.setRows('#liste', [...themen().entries()].map(([id, t]) => ({ Titel: t.titel || '', Status: STAT[t.status] || 'Neu', Bereich: t.kategorie || '', Hook: t.hook || '', 'Warum jetzt': t.warum || '', Kernpunkte: (t.punkte || []).join(' | '), Evidenz: t.evidenz || '', Quellen: (t.quellen || []).map(s => `${s.t || ''} ${https(s.u)}`.trim()).join(' | '), Notiz: t.notiz || '', Potenzial: t.score ?? '', Recherche: (r => !r ? '' : r.stand === 'laeuft' ? 'läuft' : r.stand === 'fehler' ? 'Fehler' : URT[r.urteil] ? 'Dossier, Evidenz ' + URT[r.urteil][3] : 'angefragt')(recOf(id)), Video: (p => !p ? '' : prFertig(p) ? 'fertig' + (p.abgenommen ? ', abgenommen' : '') : p.stand === 'laeuft' ? 'in Produktion' : p.stand === 'fehler' ? 'Fehler' : 'angefragt')(prodOf(id)), Erstellt: when(t.erstellt) }))));
+
+// ---------- Live-Daten ----------
+function setLive(s) { S.live = s; $('#live').dataset.s = s; $('#liveT').textContent = { live: 'LIVE', verbinde: 'VERBINDE', langsam: 'VERZÖGERT', offline: 'OFFLINE' }[s]; }
+async function connect() {
+  let db = null;
+  try { db = await window.claude?.use?.('db'); } catch (e) { db = null; }
+  if (!db) { setLive('offline'); $('#log').innerHTML = '<li class="none">Die Daten sind in dieser Ansicht nicht erreichbar. Öffne die Seite angemeldet auf claude.ai.</li>'; return; }
+  S.db = db;
+  mcpReady();
+  if (S.panel && S.panel.kind === 'dossier') drawPanel();
+  const fresh = { a: 0, t1: 0, t2: 0, r: 0, rc: 0, st: 0, sk: 0, pr: 0 };
+  const timer = setTimeout(() => { if (S.live !== 'live') setLive('langsam'); }, 10000);
+  const done = k => { fresh[k] = 1; if (Object.values(fresh).every(Boolean)) { clearTimeout(timer); setLive('live'); } };
+  const fail = e => { clearTimeout(timer); setLive('offline'); toast('Verbindung verloren (' + (e && e.code || 'Fehler') + ').'); };
+  let q = 0; const later = () => { if (!q) q = requestAnimationFrame(() => { q = 0; renderAll(); }); };
+  db.collection('agenten').onSnapshot(s => { S.ag = new Map(s.docs.map(d => [d.id, d.data()])); if (!s.metadata.fromCache) done('a'); later(); }, fail);
+  db.collection('themen').where('status', 'in', ['freigegeben', 'produziert']).onSnapshot(s => { S.tA = new Map(s.docs.map(d => [d.id, d.data()])); if (!s.metadata.fromCache) done('t1'); later(); }, fail);
+  db.collection('themen').orderBy('erstellt', 'desc').limit(400).onSnapshot(s => { S.tB = new Map(s.docs.map(d => [d.id, d.data()])); if (!s.metadata.fromCache) done('t2'); later(); }, fail);
+  db.collection('recherchen').onSnapshot(s => { S.rec = new Map(s.docs.map(d => [d.id, d.data()])); if (!s.metadata.fromCache) done('rc'); later(); }, fail);
+  db.collection('steuerung').onSnapshot(s => { S.ctl = new Map(s.docs.map(d => [d.id, d.data()])); if (!s.metadata.fromCache) done('st'); later(); }, () => done('st'));
+  db.collection('skripte').onSnapshot(s => { S.skr = new Map(s.docs.map(d => [d.id, d.data()])); if (!s.metadata.fromCache) done('sk'); later(); }, () => done('sk'));
+  db.collection('produktion').onSnapshot(s => { S.prod = new Map(s.docs.map(d => [d.id, d.data()])); if (!s.metadata.fromCache) done('pr'); later(); }, () => done('pr'));
+  db.collection('laeufe').orderBy('start', 'desc').limit(15).onSnapshot(s => { S.runs = s.docs.map(d => ({ id: d.id, ...d.data() })); if (!s.metadata.fromCache) done('r'); later(); }, fail);
+}
+
+(async () => { try { S.dl = window.claude && window.claude.use ? await window.claude.use('downloads') : null; } catch (e) { S.dl = null; } if (S.dl && S.panel && S.panel.kind === 'video') drawPanel(); })();
+// ---------- Start + Zwischenstand bei neuer Version ----------
+const hot = window.claude?.hot;
+const getState = () => ({ tab: S.tab, q: S.q, drafts: S.drafts, open: S.open, neu: S.neu, ag2: S.ag2, panel: S.panel });
+function snap() { try { hot?.snapshot?.(getState); } catch (e) { } }
+function start(d) {
+  d = d || {};
+  if (STAT[d.tab]) S.tab = d.tab;
+  if (typeof d.q === 'string') { S.q = d.q; $('#q').value = d.q; }
+  if (d.drafts && typeof d.drafts === 'object') S.drafts = d.drafts;
+  if (d.open && typeof d.open === 'object') S.open = d.open;
+  if (d.neu && typeof d.neu === 'object') Object.assign(S.neu, d.neu);
+  if (d.ag2 && typeof d.ag2 === 'object') Object.assign(S.ag2, d.ag2);
+  renderAll();
+  if (d.panel && d.panel.kind && d.panel.kind !== 'agent') openPanel(d.panel.kind, d.panel.id);
+  connect();
+}
+snap();
+if (hot?.ready) hot.ready(start); else start(hot?.data ?? {});
+}
+</script>
+</body>
+</html>

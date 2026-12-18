@@ -1,0 +1,60 @@
+{
+ "id": "niere",
+ "src": "/home/user/raas-video/niere/out/niere_tiktok.mp4",
+ "cover_at": 1.9,
+ "title": "Blutwerte 3/3: Warum Kreatinin lügt",
+ "hook": "Kreatinin zu hoch – sind deine Nieren kaputt? Bei Kraftsportlern lügt der Wert oft.",
+ "desc": "Warum die Kreatinin-Formel muskulöse Menschen für nierenkrank hält und warum Kreatin-Pulver und Fleisch den Wert heben. Cystatin C als besserer Wert – laut internationaler Leitlinie auch für Bodybuilder – samt seinen Störfaktoren. Was Harnstoff wirklich anzeigt. Dazu eine Fallserie mit zehn Kraftsportlern: Narben in den Nierenfiltern nach jahrelangem Anabolika-Konsum, und warum solche Schäden spät auffallen. Nur Aufklärung: keine Anleitung, keine Dosierungen, kein Arztersatz.",
+ "tags": [
+  "nierenwerte",
+  "kreatinin",
+  "cystatinc",
+  "harnstoff",
+  "anabolika",
+  "medizinerklärt"
+ ],
+ "chapters": [
+  {
+   "t": 0,
+   "l": "Kreatinin zu hoch?"
+  },
+  {
+   "t": 5.93,
+   "l": "Kreatinin & Formel"
+  },
+  {
+   "t": 21.66,
+   "l": "Cystatin C"
+  },
+  {
+   "t": 38.88,
+   "l": "Harnstoff"
+  },
+  {
+   "t": 46.66,
+   "l": "Anabolika & Niere"
+  },
+  {
+   "t": 63.92,
+   "l": "Merke"
+  }
+ ],
+ "sources": [
+  {
+   "t": "Baxmann et al. 2008, Clin J Am Soc Nephrol (206 Gesunde)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/18235143/"
+  },
+  {
+   "t": "KDIGO 2024 CKD-Leitlinie (Tabelle 8)",
+   "u": "https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf"
+  },
+  {
+   "t": "Herlitz et al. 2010, J Am Soc Nephrol (Fallserie)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2799287"
+  },
+  {
+   "t": "NIDDK: Factors Affecting eGFR Accuracy",
+   "u": "https://www.niddk.nih.gov/research-funding/research-programs/kidney-clinical-research-epidemiology/laboratory/factors-affecting-egfr-accuracy/clinical-measurements"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+[
+ {"id": "h1", "scene": 0, "text": "Kreatinin zu hoch. Sind deine Nieren *kaputt*?"},
+ {"id": "h2", "scene": 0, "text": "Bei Kraftsportlern *lügt* dieser Wert oft. Und manchmal *versteckt* er echte Schäden."},
+
+ {"id": "a1", "scene": 1, "text": "Deine Nieren filtern jeden Tag rund *180 Liter* aus deinem Blut."},
+ {"id": "a2", "scene": 1, "text": "Wie gut, schätzt das Labor über *Kreatinin*, ein Abfallprodukt deiner *Muskeln*."},
+ {"id": "a3", "scene": 1, "text": "Das Problem: *Mehr* Muskeln, *mehr* Kreatinin. Die Formel glaubt dann, deine Nieren filtern *schlechter*."},
+ {"id": "a4", "scene": 1, "text": "Auch *Kreatin*-Pulver und viel Fleisch heben den Wert, ohne dass die Niere schlechter arbeitet."},
+
+ {"id": "b1", "scene": 2, "text": "Der bessere Wert für dich: *Cystatin C*."},
+ {"id": "b2", "scene": 2, "text": "Das bilden fast *alle* Körperzellen, gleichmäßig, egal wie viel Muskeln du hast."},
+ {"id": "b3", "scene": 2, "text": "In einer Studie hing Kreatinin klar mit der *Muskelmasse* zusammen. Cystatin C *nicht*."},
+ {"id": "b4", "scene": 2, "text": "Die internationale Nieren-Leitlinie nennt Cystatin C deshalb ausdrücklich *auch* für Bodybuilder."},
+ {"id": "b5", "scene": 2, "text": "Aber Achtung: *Kortison*, Schilddrüse und *Entzündungen* können es verfälschen."},
+
+ {"id": "c1", "scene": 3, "text": "Und *Harnstoff*? Der entsteht beim Abbau von *Eiweiß*."},
+ {"id": "c2", "scene": 3, "text": "Viel Protein, wenig Trinken, harte Diät: Harnstoff steigt. Allein sagt er über die Niere *wenig*."},
+
+ {"id": "d1", "scene": 4, "text": "Jetzt zu Anabolika. Eine Fallserie: zehn Kraftsportler mit Nierenschaden nach jahrelangem Konsum."},
+ {"id": "d2", "scene": 4, "text": "Neun hatten *Narben* in den Nierenfiltern."},
+ {"id": "d3", "scene": 4, "text": "Vermutlich überlasten die *Muskelmasse* und die Hormone selbst die Filter."},
+ {"id": "d4", "scene": 4, "text": "Und weil Kreatinin bei viel Muskeln sowieso hoch ist, fällt so ein Schaden leicht *spät* auf."},
+ {"id": "d5", "scene": 4, "text": "Nach dem Absetzen besserten sich die Werte bei den meisten. Einer landete an der *Dialyse*."},
+
+ {"id": "e1", "scene": 5, "hold": 1.6, "text": "Merke: Bei viel Muskeln sagen *Cystatin C* und *Eiweiß im Urin* mehr als Kreatinin."},
+ {"id": "e2", "scene": 5, "text": "Welche Werte soll ich als Nächstes erklären? Schreib's in die *Kommentare*."}
+]
