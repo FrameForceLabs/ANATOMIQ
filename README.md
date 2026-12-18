@@ -43,6 +43,11 @@ Lizenzen der genutzten Modelle: VoxCPM2 Apache-2.0, Parakeet TDT v3 CC-BY-4.0, A
 - **Wo:** `graphify-out/graph.json` (der Graph) und `graphify-out/GRAPH_REPORT.md` (lesbare Zusammenfassung). Der Skill liegt unter `.claude/skills/graphify/`.
 - **Inhalt:** nur Code (Python, JavaScript, Shell, JSON-Konfiguration), lokal erzeugt, ohne KI-Schlüssel und ohne Kosten. Videos, Audios, Bilder, Modelle, `node_modules`, Caches und Zwischendateien sind ausgeschlossen (`.graphifyignore`).
 - **Nicht enthalten:** die Doku-Dateien (Markdown, HTML-Seiten, Textdateien). Für sie braucht Graphify ein KI-Modell: entweder `/graphify .` in einer Claude-Code-Sitzung (nutzt das Kontingent der Sitzung) oder `graphify extract .` mit einem API-Schlüssel (kostet pro Lauf).
-- **Abfragen:** `graphify query "Welche Dateien gehören zur Videoproduktion?"`, `graphify explain "stimme.py"`, `graphify path "stimme.py" "mischen.py"`.
+- **Abfragen:** am besten mit Datei- oder Funktionsnamen:
+  - `graphify explain "mischen.py"`: was die Datei enthält und importiert
+  - `graphify outline raas-video/werkstatt/stimme/stimme.py`: alle Funktionen mit Zeilennummer
+  - `graphify def tts_text` und `graphify callers synth`: wo eine Funktion steht und wer sie aufruft
+  - `graphify query "stimme mischen render"`: Suche mit Stichwörtern
+- **Grenze:** Ganze Fragen wie „Welche Dateien gehören zur Videoproduktion?“ beantwortet der reine Code-Graph schlecht. Ihm fehlen die Beschreibungen, die nur ein KI-Modell schreibt, und die Skripte der Kette hängen über Dateien zusammen, nicht über Code-Aufrufe. Den Ablauf erklären diese README (Abschnitt „Ablauf der Agenten“) und `raas-video/werkstatt/PRODUKTION.md`.
 - **Nach Änderungen aktualisieren:** `graphify update .` ausführen (lokal, kostenlos), dann `graphify-out/graph.json` und `graphify-out/GRAPH_REPORT.md` mitcommitten.
 - **Installation:** In Cloud-Sitzungen installiert `.claude/hooks/session-start.sh` das Programm beim Start automatisch. Auf einem eigenen Rechner: `uv tool install graphifyy==0.9.131` (oder `pip install graphifyy==0.9.131`).
