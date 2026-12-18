@@ -1,0 +1,64 @@
+{
+ "id": "leber",
+ "src": "/home/user/raas-video/leber/out/leber_tiktok.mp4",
+ "cover_at": 3.1,
+ "title": "Blutwerte 2/3: Leberwerte & Tabletten",
+ "hook": "Leberwerte zu hoch, obwohl du kaum trinkst? Training – oder Tabletten.",
+ "desc": "ALT, AST und GGT einfach erklärt: warum hartes Krafttraining Leberwerte eine Woche lang hochtreibt und wie GGT und CK Muskel von Leber trennen. Dann der First Pass: warum 17α-alkylierte Tabletten die Leber überleben, welche vier Leberschäden damit zusammenhängen und wie Testosteron-Undecanoat über die Lymphe an der Leber vorbeikommt. Mit Daten aus dem spanischen Leberschaden-Register und den Warnzeichen für einen Gallenstau. Nur Aufklärung: keine Anleitung, keine Dosierungen, kein Arztersatz.",
+ "tags": [
+  "leberwerte",
+  "alt",
+  "ggt",
+  "firstpass",
+  "anabolika",
+  "medizinerklärt"
+ ],
+ "chapters": [
+  {
+   "t": 0,
+   "l": "Leberwerte zu hoch?"
+  },
+  {
+   "t": 5.11,
+   "l": "ALT, AST, GGT, CK"
+  },
+  {
+   "t": 21.85,
+   "l": "First Pass"
+  },
+  {
+   "t": 30.81,
+   "l": "17α-Alkylierung"
+  },
+  {
+   "t": 45.54,
+   "l": "Vier Leberschäden"
+  },
+  {
+   "t": 59.19,
+   "l": "Register Spanien"
+  },
+  {
+   "t": 68.74,
+   "l": "Spritzen, Gele, Warnzeichen"
+  }
+ ],
+ "sources": [
+  {
+   "t": "Pettersson et al. 2008, Br J Clin Pharmacol (15 Männer)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/17764474/"
+  },
+  {
+   "t": "LiverTox (NIH): Androgenic Steroids",
+   "u": "https://www.ncbi.nlm.nih.gov/books/NBK548931/"
+  },
+  {
+   "t": "Robles-Díaz et al. 2015, Aliment Pharmacol Ther (Register)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/25394890/"
+  },
+  {
+   "t": "Shackleford et al. 2003, J Pharmacol Exp Ther (Tiermodell)",
+   "u": "https://jpet.aspetjournals.org/content/306/3/925.full.pdf"
+  }
+ ]
+}

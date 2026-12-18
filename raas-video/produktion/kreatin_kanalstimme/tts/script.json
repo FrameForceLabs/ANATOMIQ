@@ -1,0 +1,98 @@
+[
+ {
+  "id": "h1",
+  "scene": 0,
+  "text": "Kreatin kennst du für *Muskeln*."
+ },
+ {
+  "id": "h2",
+  "scene": 0,
+  "text": "Aber dein *Gehirn* nutzt denselben Energiepuffer."
+ },
+ {
+  "id": "a1",
+  "scene": 1,
+  "text": "Nervenzellen verbrauchen ständig *ATP*, die Energiewährung der Zelle."
+ },
+ {
+  "id": "a2",
+  "scene": 1,
+  "text": "Phosphokreatin gibt blitzschnell ein Phosphat ab und baut so ATP *wieder auf*."
+ },
+ {
+  "id": "a3",
+  "scene": 1,
+  "text": "Einen Teil seines Kreatins bildet das Gehirn *selbst*."
+ },
+ {
+  "id": "b1",
+  "scene": 2,
+  "text": "Der Rest muss durch die *Blut-Hirn-Schranke*, eine Art Grenzkontrolle der Hirngefäße."
+ },
+ {
+  "id": "b2",
+  "scene": 2,
+  "text": "Dort lässt ein Transporter nur *begrenzt* Kreatin durch."
+ },
+ {
+  "id": "b3",
+  "scene": 2,
+  "text": "Messungen zeigen: Als Ergänzung steigt Kreatin im Gehirn meist nur um drei bis zehn *Prozent*."
+ },
+ {
+  "id": "b4",
+  "scene": 2,
+  "text": "In einzelnen Studien stieg es *gar nicht*. Im Muskel ist der Anstieg deutlich größer."
+ },
+ {
+  "id": "c1",
+  "scene": 3,
+  "text": "Und das Denken? Das hat eine Meta-Analyse von 2024 untersucht, also eine Auswertung vieler kontrollierter Studien."
+ },
+ {
+  "id": "c2",
+  "scene": 3,
+  "text": "Beim Denken insgesamt und beim Planen und Steuern: *kein* nachweisbarer Unterschied zu Placebo."
+ },
+ {
+  "id": "c3",
+  "scene": 3,
+  "text": "Beim *Gedächtnis* fand sie einen kleinen Effekt. Aber sie zählte mehrere Tests derselben Leute *einzeln*."
+ },
+ {
+  "id": "c4",
+  "scene": 3,
+  "text": "Die europäische Lebensmittelbehörde EFSA zieht daraus *keine* Schlüsse. Einen belegten Effekt aufs Denken sieht sie nicht."
+ },
+ {
+  "id": "c5",
+  "scene": 3,
+  "text": "Eine ältere Gedächtnis-Analyse hatte dasselbe Problem. Nach der Korrektur blieb kein *Gesamteffekt*."
+ },
+ {
+  "id": "d1",
+  "scene": 4,
+  "text": "Der Mythos „Kreatin macht *schlauer*“ hält den Daten also nicht stand."
+ },
+ {
+  "id": "d2",
+  "scene": 4,
+  "text": "Ob Ältere oder Vegetarier mehr profitieren, ist *unklar*. Die Studien widersprechen sich oder stehen allein."
+ },
+ {
+  "id": "d3",
+  "scene": 4,
+  "text": "Ein Effekt bei Schlafentzug kam aus einer *kleinen* Studie mit sehr hoher Einzeldosis."
+ },
+ {
+  "id": "e1",
+  "scene": 5,
+  "text": "Merke: Als Ergänzung steigt Kreatin im Gehirn nur um *wenige* Prozent. Ob es dem Gedächtnis hilft, ist *offen*. Ein Hirn-Booster ist es nicht.",
+  "hold": 1.6
+ },
+ {
+  "id": "e2",
+  "scene": 5,
+  "text": "Was hast du bisher über Kreatin und Gehirn gehört?"
+ }
+]

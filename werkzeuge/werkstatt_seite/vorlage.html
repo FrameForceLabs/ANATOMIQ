@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Werkstatt Datenblatt Körper</title>
+<meta name="claude:search" content="Private Werkstatt eines Erklärvideo-Kanals: eine Übersicht aller Werkzeuge, mit denen automatische Läufe aus einem Sprechertext ein fertiges Hochkant-Video machen – Stimme, Animation und Mix. Zeigt die Kette in drei Schritten, Beispielbilder im Kanalstil, den Piktogramm-Katalog und eine Dateiliste auf Millimeterpapier-Grund. Auch: Toolkit, Pipeline, Produktionsordner.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+@font-face{font-family:"Plex Cond";src:url(animation/engine/fonts/IBMPlexSansCondensed-Regular.woff2) format("woff2");font-weight:400}
+@font-face{font-family:"Plex Cond";src:url(animation/engine/fonts/IBMPlexSansCondensed-SemiBold.woff2) format("woff2");font-weight:600}
+@font-face{font-family:"Plex Cond";src:url(animation/engine/fonts/IBMPlexSansCondensed-Bold.woff2) format("woff2");font-weight:700}
+@font-face{font-family:"Plex Mono";src:url(animation/engine/fonts/IBMPlexMono-Regular.woff2) format("woff2");font-weight:400}
+:root{color-scheme:light dark;--bg:light-dark(#F3EEE3,#1b1916);--grid:light-dark(#e3dccd,#2a2622);--ink:light-dark(#231F1C,#ece5d6);--mute:light-dark(#6b6259,#a99f90);--rust:light-dark(#A3412A,#e0876c);--card:light-dark(#fbf8f1,#24211d);--line:light-dark(#d6cdbb,#3a342e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:24px 24px;color:var(--ink);font:16px/1.55 "Plex Cond","IBM Plex Sans Condensed","Arial Narrow",sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+h1{font-size:clamp(34px,5vw,52px);line-height:1.05;margin:0 0 12px;font-weight:700}
+h2{font-size:clamp(24px,3vw,32px);line-height:1.1;margin:0 0 14px;font-weight:700}
+p{margin:0 0 12px;max-width:68ch}
+code,pre{font-family:"Plex Mono","IBM Plex Mono",ui-monospace,monospace;font-size:13.5px}
+code{overflow-wrap:anywhere}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px 12px;margin:8px 0 0;border-radius:6px}
+img{max-width:100%;display:block;border-radius:6px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,48px);align-items:center}
+.hero figure{margin:0}
+.hero img{box-shadow:0 10px 30px rgb(0 0 0 / .18);width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top;height:auto}
+figcaption{color:var(--mute);font-size:14px;margin-top:8px}
+.lead{font-size:18px}
+.note{border-left:4px solid var(--rust);padding:6px 0 6px 12px;margin:16px 0 0}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;counter-reset:s}
+.step{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:16px}
+.step h3{margin:0 0 4px;font-size:22px;color:var(--rust)}
+.step .t{color:var(--mute);font-size:14px;margin-bottom:8px}
+.step ul{margin:0;padding-left:18px}
+.strip{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px}
+.strip figure{margin:0}
+.lic{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;padding:0;list-style:none;margin:0}
+.lic li{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 12px}
+.lic b{display:block}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;background:var(--card);font-size:15px}
+td,th{padding:6px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+tr.g th{background:var(--bg);font-size:17px;padding-top:14px}
+tr.g span{color:var(--mute);font-weight:400;font-size:14px;margin-left:8px}
+td.n{text-align:right;white-space:nowrap;color:var(--mute)}
+@media(max-width:820px){.hero,.steps{grid-template-columns:minmax(0,1fr)}.strip{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:600px){table{font-size:13px}td:nth-child(2){display:none}}
+</style>
+</head>
+<body>
+<section class="band"><div class="wrap hero">
+ <div>
+  <h1>Werkstatt</h1>
+  <p class="lead">Alle Werkzeuge, mit denen die Cloud-Läufe aus einem freigegebenen Sprechertext ein fertiges Video im Stil der Folgen 1–6 machen: <b>Stimme → Animation → Mix</b>.</p>
+  <p>Ein Lauf lädt die Dateien aus <code>index.json</code> in seine Sitzung, richtet mit <code>einrichten.sh</code> Stimme und Spracherkennung ein und arbeitet dann <code>PRODUKTION.md</code> ab. Das Video landet privat auf der Redaktionsseite zur Abnahme.</p>
+  <p class="note">Diese Seite ist privat. Nichts hier wird veröffentlicht. Stand {{STAND}} · {{N}} Dateien · {{TOTAL}}.</p>
+ </div>
+ <figure><img class="kat" src="animation/katalog_1.jpg" alt="Seite 1 des Piktogramm-Katalogs: Organe, Zellen und Gegenstände in Strichzeichnung" width="1080" height="1920"><figcaption>Katalog, Seite 1 von 4: 87 Bausteine aus den Folgen 1–6, jeder mit Aufruf und Größe.</figcaption></figure>
+</div></section>
+
+<section class="band"><div class="wrap">
+ <h2>Drei Schritte pro Video</h2>
+ <div class="steps">
+  <div class="step"><h3>Stimme</h3><div class="t">ca. 10–12 Minuten</div>
+   <ul><li>VoiceStudio mit VoxCPM2, synthetische Kanalstimme A-T1</li><li>jede Zeile per Spracherkennung (Parakeet) geprüft, schwache Zeilen neu</li><li>Ausgabe: <code>audio/voice.wav</code>, Wort-Zeiten <code>tts/timing.json</code></li></ul>
+   <pre>$PY stimme/stimme.py --text &lt;prj&gt;/sprechertext.json --out &lt;prj&gt; --asr $PARAKEET_DIR</pre></div>
+  <div class="step"><h3>Animation</h3><div class="t">Unteragent, 60–90 Minuten</div>
+   <ul><li>Gerüst mit Tafelplan, dann jede Tafel von Hand gezeichnet</li><li>alle Auftritte wortgenau an die Stimme gebunden</li><li>Prüfung mit Kontaktbögen, dann Render 1080 × 1920</li></ul>
+   <pre>python3 animation/geruest.py --prj &lt;prj&gt; --nr 07
+cd &lt;prj&gt;/web &amp;&amp; node pruefen.js</pre></div>
+  <div class="step"><h3>Mix</h3><div class="t">ca. 3–5 Minuten</div>
+   <ul><li>Musik mit Drop und Schluss, Geräusche auf die Auftritte</li><li>Lautheit −14 LUFS, Schnitt mit Cover und Vorschau</li><li>Ausgabe: <code>out/&lt;kurz&gt;_tiktok.mp4</code>, <code>kanal/spec.json</code></li></ul>
+   <pre>python3 mix/mischen.py --prj &lt;prj&gt; --py $PY --musik bibliothek</pre></div>
+ </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+ <h2>Der Stil, an den sich Animation hält</h2>
+ <p>Kontaktbögen der sechs Folgen, je 12 Bilder. Regeln dazu stehen in <code>animation/STIL.md</code>.</p>
+ <div class="strip">
+  <figure><img src="animation/beispiele/stil_raas.jpg" alt="Kontaktbogen Folge RAAS" loading="lazy"><figcaption>RAAS</figcaption></figure>
+  <figure><img src="animation/beispiele/stil_anabolika.jpg" alt="Kontaktbogen Folge Anabolika" loading="lazy"><figcaption>Anabolika</figcaption></figure>
+  <figure><img src="animation/beispiele/stil_mitochondrien.jpg" alt="Kontaktbogen Folge Mitochondrien" loading="lazy"><figcaption>Mitochondrien</figcaption></figure>
+  <figure><img src="animation/beispiele/stil_blutwerte.jpg" alt="Kontaktbogen Folge Blutwerte" loading="lazy"><figcaption>Blutwerte</figcaption></figure>
+  <figure><img src="animation/beispiele/stil_leber.jpg" alt="Kontaktbogen Folge Leber" loading="lazy"><figcaption>Leber</figcaption></figure>
+  <figure><img src="animation/beispiele/stil_niere.jpg" alt="Kontaktbogen Folge Niere" loading="lazy"><figcaption>Niere</figcaption></figure>
+ </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+ <h2>Lizenzen der Bausteine</h2>
+ <ul class="lic">
+  <li><b>VoiceStudio</b>AGPL-3.0, nur intern als Dienst genutzt, Stand 1e88718</li>
+  <li><b>VoxCPM2</b>Apache-2.0, Sprachsynthese</li>
+  <li><b>Parakeet TDT 0.6b v3</b>CC-BY-4.0, Aussprache-Prüfung</li>
+  <li><b>ComfyUI</b>GPL-3.0, optionaler Server für KI-Musik</li>
+  <li><b>ACE-Step 1.5</b>MIT, Musikmodell</li>
+  <li><b>IBM Plex</b>SIL OFL 1.1, Schriften der Videos</li>
+ </ul>
+</div></section>
+
+<section class="band"><div class="wrap">
+ <h2>Alle Dateien</h2>
+ <div class="scroll"><table>
+{{ROWS}}
+ </table></div>
+</div></section>
+</body>
+</html>

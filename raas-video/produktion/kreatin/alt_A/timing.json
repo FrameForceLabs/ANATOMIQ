@@ -1,0 +1,1440 @@
+{
+ "total": 90.866,
+ "segments": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "cap": "Kreatin kennst du für Muskeln.",
+   "say": "Kreatin kennst du für Muskeln.",
+   "score": 1.0,
+   "asr": "Kreatin kennst du für Muskeln.",
+   "emph": [
+    "Muskeln."
+   ],
+   "start": 0.12,
+   "end": 1.668,
+   "words": [
+    [
+     "Kreatin",
+     0.12,
+     0.66
+    ],
+    [
+     "kennst",
+     0.67,
+     0.98
+    ],
+    [
+     "du",
+     0.99,
+     1.07
+    ],
+    [
+     "für",
+     1.07,
+     1.23
+    ],
+    [
+     "Muskeln.",
+     1.23,
+     1.668
+    ]
+   ]
+  },
+  {
+   "id": "h2",
+   "scene": 0,
+   "cap": "Aber dein Gehirn nutzt denselben Energiepuffer.",
+   "say": "Aber dein Gehirn nutzt denselben Energiepuffer.",
+   "score": 1.0,
+   "asr": "Aber dein Gehirn nutzt denselben Energiepuffer.",
+   "emph": [
+    "Gehirn"
+   ],
+   "start": 1.768,
+   "end": 4.331,
+   "words": [
+    [
+     "Aber",
+     1.768,
+     1.948
+    ],
+    [
+     "dein",
+     1.998,
+     2.228
+    ],
+    [
+     "Gehirn",
+     2.238,
+     2.708
+    ],
+    [
+     "nutzt",
+     2.718,
+     3.108
+    ],
+    [
+     "denselben",
+     3.118,
+     3.518
+    ],
+    [
+     "Energiepuffer.",
+     3.518,
+     4.331
+    ]
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "cap": "Nervenzellen verbrauchen ständig ATP, die Energiewährung der Zelle.",
+   "say": "Nervenzellen verbrauchen ständig A-T-P, die Energiewährung der Zelle.",
+   "score": 1.0,
+   "asr": "Nervenzellen verbrauchen ständig ATP, die Energiewährung der Zelle.",
+   "emph": [
+    "ATP,"
+   ],
+   "start": 4.631,
+   "end": 8.583,
+   "words": [
+    [
+     "Nervenzellen",
+     4.631,
+     5.421
+    ],
+    [
+     "verbrauchen",
+     5.421,
+     5.821
+    ],
+    [
+     "ständig",
+     5.821,
+     6.331
+    ],
+    [
+     "ATP,",
+     6.381,
+     6.771
+    ],
+    [
+     "die",
+     7.101,
+     7.261
+    ],
+    [
+     "Energiewährung",
+     7.261,
+     8.061
+    ],
+    [
+     "der",
+     8.061,
+     8.221
+    ],
+    [
+     "Zelle.",
+     8.221,
+     8.583
+    ]
+   ]
+  },
+  {
+   "id": "a2",
+   "scene": 1,
+   "cap": "Phosphokreatin gibt blitzschnell ein Phosphat ab und baut so ATP wieder auf.",
+   "say": "Phosphokreatin gibt blitzschnell ein Phosphat ab und baut so A-T-P wieder auf.",
+   "score": 1.0,
+   "asr": "Phosphokreatin gibt blitzschnell ein Phosphat ab und baut so ATP wieder auf.",
+   "emph": [
+    "wieder",
+    "auf."
+   ],
+   "start": 8.683,
+   "end": 13.246,
+   "words": [
+    [
+     "Phosphokreatin",
+     8.683,
+     9.623
+    ],
+    [
+     "gibt",
+     9.633,
+     9.873
+    ],
+    [
+     "blitzschnell",
+     9.873,
+     10.433
+    ],
+    [
+     "ein",
+     10.433,
+     10.513
+    ],
+    [
+     "Phosphat",
+     10.513,
+     11.073
+    ],
+    [
+     "ab",
+     11.073,
+     11.263
+    ],
+    [
+     "und",
+     11.313,
+     11.473
+    ],
+    [
+     "baut",
+     11.473,
+     11.783
+    ],
+    [
+     "so",
+     11.793,
+     11.983
+    ],
+    [
+     "ATP",
+     12.033,
+     12.503
+    ],
+    [
+     "wieder",
+     12.673,
+     12.993
+    ],
+    [
+     "auf.",
+     12.993,
+     13.246
+    ]
+   ]
+  },
+  {
+   "id": "a3",
+   "scene": 1,
+   "cap": "Einen Teil seines Kreatins bildet das Gehirn selbst.",
+   "say": "Einen Teil seines Kreatins bildet das Gehirn selbst.",
+   "score": 1.0,
+   "asr": "Einen Teil seines Kreatins bildet das Gehirn selbst.",
+   "emph": [
+    "selbst."
+   ],
+   "start": 13.346,
+   "end": 16.129,
+   "words": [
+    [
+     "Einen",
+     13.346,
+     13.576
+    ],
+    [
+     "Teil",
+     13.576,
+     13.806
+    ],
+    [
+     "seines",
+     13.816,
+     14.056
+    ],
+    [
+     "Kreatins",
+     14.056,
+     14.856
+    ],
+    [
+     "bildet",
+     14.856,
+     15.176
+    ],
+    [
+     "das",
+     15.176,
+     15.336
+    ],
+    [
+     "Gehirn",
+     15.336,
+     15.726
+    ],
+    [
+     "selbst.",
+     15.736,
+     16.126
+    ]
+   ]
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "cap": "Der Rest muss durch die Blut-Hirn-Schranke, eine Art Grenzkontrolle der Hirngefäße.",
+   "say": "Der Rest muss durch die Blut-Hirn-Schranke, eine Art Grenzkontrolle der Hirngefäße.",
+   "score": 1.0,
+   "asr": "Der Rest muss durch die Bluthirnschranke, eine Art Grenzkontrolle der Hirngefäße.",
+   "emph": [
+    "Blut-Hirn-Schranke,"
+   ],
+   "start": 16.429,
+   "end": 20.524,
+   "words": [
+    [
+     "Der",
+     16.429,
+     16.489
+    ],
+    [
+     "Rest",
+     16.499,
+     16.739
+    ],
+    [
+     "muss",
+     16.739,
+     16.889
+    ],
+    [
+     "durch",
+     16.979,
+     17.139
+    ],
+    [
+     "die",
+     17.139,
+     17.219
+    ],
+    [
+     "Blut-Hirn-Schranke,",
+     17.219,
+     18.249
+    ],
+    [
+     "eine",
+     18.419,
+     18.579
+    ],
+    [
+     "Art",
+     18.579,
+     18.729
+    ],
+    [
+     "Grenzkontrolle",
+     18.819,
+     19.619
+    ],
+    [
+     "der",
+     19.619,
+     19.699
+    ],
+    [
+     "Hirngefäße.",
+     19.699,
+     20.489
+    ]
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "cap": "Dort lässt ein Transporter nur begrenzt Kreatin durch.",
+   "say": "Dort lässt ein Transporter nur begrenzt Kreatin durch.",
+   "score": 0.966,
+   "asr": "Dort lässt ein Transpor nur begrenzt Kreatin durch.",
+   "emph": [
+    "begrenzt"
+   ],
+   "start": 20.624,
+   "end": 23.486,
+   "words": [
+    [
+     "Dort",
+     20.624,
+     20.774
+    ],
+    [
+     "lässt",
+     20.774,
+     21.164
+    ],
+    [
+     "ein",
+     21.174,
+     21.334
+    ],
+    [
+     "Transporter",
+     21.334,
+     21.924
+    ],
+    [
+     "nur",
+     21.974,
+     22.134
+    ],
+    [
+     "begrenzt",
+     22.134,
+     22.524
+    ],
+    [
+     "Kreatin",
+     22.534,
+     23.284
+    ],
+    [
+     "durch.",
+     23.334,
+     23.468
+    ]
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "cap": "Messungen zeigen: Als Ergänzung steigt Kreatin im Gehirn meist nur um drei bis zehn Prozent.",
+   "say": "Messungen zeigen: Als Ergänzung steigt Kreatin im Gehirn meist nur um drei bis zehn Prozent.",
+   "score": 1.0,
+   "asr": "Messungen zeigen. Als Ergänzung steigt Kreatin im Gehirn meist nur um 3 bis 10 Prozent.",
+   "emph": [
+    "Prozent."
+   ],
+   "start": 23.586,
+   "end": 28.564,
+   "words": [
+    [
+     "Messungen",
+     23.586,
+     24.136
+    ],
+    [
+     "zeigen:",
+     24.136,
+     24.486
+    ],
+    [
+     "Als",
+     24.616,
+     24.846
+    ],
+    [
+     "Ergänzung",
+     24.856,
+     25.336
+    ],
+    [
+     "steigt",
+     25.336,
+     25.656
+    ],
+    [
+     "Kreatin",
+     25.656,
+     26.296
+    ],
+    [
+     "im",
+     26.296,
+     26.446
+    ],
+    [
+     "Gehirn",
+     26.456,
+     26.766
+    ],
+    [
+     "meist",
+     26.776,
+     27.016
+    ],
+    [
+     "nur",
+     27.016,
+     27.176
+    ],
+    [
+     "um",
+     27.176,
+     27.326
+    ],
+    [
+     "drei",
+     27.416,
+     27.656
+    ],
+    [
+     "bis",
+     27.656,
+     27.833
+    ],
+    [
+     "zehn",
+     27.896,
+     28.006
+    ],
+    [
+     "Prozent.",
+     28.136,
+     28.564
+    ]
+   ]
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "cap": "In einzelnen Studien stieg es gar nicht. Im Muskel ist der Anstieg deutlich größer.",
+   "say": "In einzelnen Studien stieg es gar nicht. Im Muskel ist der Anstieg deutlich größer.",
+   "score": 1.0,
+   "asr": "In einzelnen Studien stieg es gar nicht. Im Muskel ist der Anstieg deutlich größer.",
+   "emph": [
+    "gar",
+    "nicht."
+   ],
+   "start": 28.664,
+   "end": 32.834,
+   "words": [
+    [
+     "In",
+     28.664,
+     28.724
+    ],
+    [
+     "einzelnen",
+     28.734,
+     29.294
+    ],
+    [
+     "Studien",
+     29.294,
+     29.694
+    ],
+    [
+     "stieg",
+     29.694,
+     30.004
+    ],
+    [
+     "es",
+     30.014,
+     30.164
+    ],
+    [
+     "gar",
+     30.174,
+     30.334
+    ],
+    [
+     "nicht.",
+     30.334,
+     30.532
+    ],
+    [
+     "Im",
+     30.654,
+     30.804
+    ],
+    [
+     "Muskel",
+     30.814,
+     31.284
+    ],
+    [
+     "ist",
+     31.294,
+     31.454
+    ],
+    [
+     "der",
+     31.454,
+     31.534
+    ],
+    [
+     "Anstieg",
+     31.534,
+     31.924
+    ],
+    [
+     "deutlich",
+     32.014,
+     32.414
+    ],
+    [
+     "größer.",
+     32.414,
+     32.834
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "scene": 3,
+   "cap": "Und das Denken? Das hat eine Meta-Analyse von 2024 untersucht, also eine Auswertung vieler kontrollierter Studien.",
+   "say": "Und das Denken? Das hat eine Meta-Analyse von 2024 untersucht, also eine Auswertung vieler kontrollierter Studien.",
+   "score": 1.0,
+   "asr": "Und das Denken? Das hat eine Meta-Analyse von 2024 untersucht, also eine Auswertung vieler kontrollierter Studien.",
+   "emph": [],
+   "start": 33.134,
+   "end": 40.259,
+   "words": [
+    [
+     "Und",
+     33.134,
+     33.194
+    ],
+    [
+     "das",
+     33.204,
+     33.434
+    ],
+    [
+     "Denken?",
+     33.444,
+     33.967
+    ],
+    [
+     "Das",
+     34.244,
+     34.474
+    ],
+    [
+     "hat",
+     34.484,
+     34.714
+    ],
+    [
+     "eine",
+     34.724,
+     34.884
+    ],
+    [
+     "Meta-Analyse",
+     34.884,
+     35.834
+    ],
+    [
+     "von",
+     35.844,
+     36.021
+    ],
+    [
+     "2024",
+     36.084,
+     37.124
+    ],
+    [
+     "untersucht,",
+     37.124,
+     37.621
+    ],
+    [
+     "also",
+     37.844,
+     38.154
+    ],
+    [
+     "eine",
+     38.164,
+     38.324
+    ],
+    [
+     "Auswertung",
+     38.324,
+     38.884
+    ],
+    [
+     "vieler",
+     38.884,
+     39.194
+    ],
+    [
+     "kontrollierter",
+     39.204,
+     39.844
+    ],
+    [
+     "Studien.",
+     39.844,
+     40.259
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "scene": 3,
+   "cap": "Beim Denken insgesamt und beim Planen und Steuern: kein nachweisbarer Unterschied zu Placebo.",
+   "say": "Beim Denken insgesamt und beim Planen und Steuern: kein nachweisbarer Unterschied zu Placebo.",
+   "score": 1.0,
+   "asr": "Beim Denken insgesamt und beim Planen und Steuern. Kein nachweisbarer Unterschied zu Placebo.",
+   "emph": [
+    "kein"
+   ],
+   "start": 40.359,
+   "end": 45.382,
+   "words": [
+    [
+     "Beim",
+     40.359,
+     40.499
+    ],
+    [
+     "Denken",
+     40.509,
+     40.979
+    ],
+    [
+     "insgesamt",
+     40.989,
+     41.539
+    ],
+    [
+     "und",
+     41.629,
+     41.789
+    ],
+    [
+     "beim",
+     41.789,
+     42.019
+    ],
+    [
+     "Planen",
+     42.029,
+     42.419
+    ],
+    [
+     "und",
+     42.429,
+     42.589
+    ],
+    [
+     "Steuern:",
+     42.589,
+     43.006
+    ],
+    [
+     "kein",
+     43.149,
+     43.459
+    ],
+    [
+     "nachweisbarer",
+     43.469,
+     44.189
+    ],
+    [
+     "Unterschied",
+     44.189,
+     44.589
+    ],
+    [
+     "zu",
+     44.589,
+     44.739
+    ],
+    [
+     "Placebo.",
+     44.749,
+     45.382
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "scene": 3,
+   "cap": "Beim Gedächtnis fand sie einen kleinen Effekt. Aber sie zählte mehrere Tests derselben Leute einzeln.",
+   "say": "Beim Gedächtnis fand sie einen kleinen Effekt. Aber sie zählte mehrere Tests derselben Leute einzeln.",
+   "score": 1.0,
+   "asr": "Beim Gedächtnis fand sie einen kleinen Effekt, aber sie zählte mehrere Tests derselben Leute einzeln.",
+   "emph": [
+    "Gedächtnis",
+    "einzeln."
+   ],
+   "start": 45.482,
+   "end": 50.164,
+   "words": [
+    [
+     "Beim",
+     45.482,
+     45.542
+    ],
+    [
+     "Gedächtnis",
+     45.552,
+     46.182
+    ],
+    [
+     "fand",
+     46.192,
+     46.352
+    ],
+    [
+     "sie",
+     46.352,
+     46.512
+    ],
+    [
+     "einen",
+     46.512,
+     46.752
+    ],
+    [
+     "kleinen",
+     46.752,
+     47.072
+    ],
+    [
+     "Effekt.",
+     47.072,
+     47.489
+    ],
+    [
+     "Aber",
+     47.552,
+     47.712
+    ],
+    [
+     "sie",
+     47.712,
+     47.872
+    ],
+    [
+     "zählte",
+     47.872,
+     48.272
+    ],
+    [
+     "mehrere",
+     48.272,
+     48.672
+    ],
+    [
+     "Tests",
+     48.672,
+     48.902
+    ],
+    [
+     "derselben",
+     48.992,
+     49.392
+    ],
+    [
+     "Leute",
+     49.392,
+     49.782
+    ],
+    [
+     "einzeln.",
+     49.792,
+     50.164
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "scene": 3,
+   "cap": "Die europäische Lebensmittelbehörde EFSA zieht daraus keine Schlüsse. Einen belegten Effekt aufs Denken sieht sie nicht.",
+   "say": "Die europäische Lebensmittelbehörde Efsa zieht daraus keine Schlüsse. Einen belegten Effekt aufs Denken sieht sie nicht.",
+   "score": 1.0,
+   "asr": "Die Europäische Lebensmittelbehörde EFSA zieht daraus keine Schlüsse. Einen belegten Effekt aufs Denken sieht sie nicht.",
+   "emph": [
+    "keine"
+   ],
+   "start": 50.264,
+   "end": 56.1,
+   "words": [
+    [
+     "Die",
+     50.264,
+     50.324
+    ],
+    [
+     "europäische",
+     50.334,
+     50.894
+    ],
+    [
+     "Lebensmittelbehörde",
+     50.894,
+     51.844
+    ],
+    [
+     "EFSA",
+     51.854,
+     52.284
+    ],
+    [
+     "zieht",
+     52.334,
+     52.574
+    ],
+    [
+     "daraus",
+     52.574,
+     52.894
+    ],
+    [
+     "keine",
+     52.894,
+     53.134
+    ],
+    [
+     "Schlüsse.",
+     53.134,
+     53.524
+    ],
+    [
+     "Einen",
+     53.694,
+     54.014
+    ],
+    [
+     "belegten",
+     54.014,
+     54.494
+    ],
+    [
+     "Effekt",
+     54.494,
+     54.814
+    ],
+    [
+     "aufs",
+     54.814,
+     55.044
+    ],
+    [
+     "Denken",
+     55.054,
+     55.454
+    ],
+    [
+     "sieht",
+     55.454,
+     55.684
+    ],
+    [
+     "sie",
+     55.694,
+     55.924
+    ],
+    [
+     "nicht.",
+     55.934,
+     56.1
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "scene": 3,
+   "cap": "Eine ältere Gedächtnis-Analyse hatte dasselbe Problem. Nach der Korrektur blieb kein Gesamteffekt.",
+   "say": "Eine ältere Gedächtnis-Analyse hatte dasselbe Problem. Nach der Korrektur blieb kein Gesamteffekt.",
+   "score": 1.0,
+   "asr": "Eine ältere Gedächtnisanalyse hatte dasselbe Problem. Nach der Korrektur blieb kein Gesamteffekt.",
+   "emph": [
+    "Gesamteffekt."
+   ],
+   "start": 56.2,
+   "end": 61.898,
+   "words": [
+    [
+     "Eine",
+     56.2,
+     56.35
+    ],
+    [
+     "ältere",
+     56.35,
+     56.82
+    ],
+    [
+     "Gedächtnis-Analyse",
+     56.83,
+     57.98
+    ],
+    [
+     "hatte",
+     58.03,
+     58.27
+    ],
+    [
+     "dasselbe",
+     58.27,
+     58.82
+    ],
+    [
+     "Problem.",
+     58.83,
+     59.26
+    ],
+    [
+     "Nach",
+     59.47,
+     59.78
+    ],
+    [
+     "der",
+     59.79,
+     59.95
+    ],
+    [
+     "Korrektur",
+     59.95,
+     60.5
+    ],
+    [
+     "blieb",
+     60.51,
+     60.9
+    ],
+    [
+     "kein",
+     60.91,
+     61.14
+    ],
+    [
+     "Gesamteffekt.",
+     61.15,
+     61.898
+    ]
+   ]
+  },
+  {
+   "id": "d1",
+   "scene": 4,
+   "cap": "Der Mythos „Kreatin macht schlauer“ hält den Daten also nicht stand.",
+   "say": "Der Mythos „Kreatin macht schlauer“ hält den Daten also nicht stand.",
+   "score": 1.0,
+   "asr": "Der Mythos Kreatin macht schlauer, hält den Daten also nicht stand.",
+   "emph": [
+    "schlauer“"
+   ],
+   "start": 62.198,
+   "end": 65.536,
+   "words": [
+    [
+     "Der",
+     62.198,
+     62.258
+    ],
+    [
+     "Mythos",
+     62.238,
+     62.658
+    ],
+    [
+     "„Kreatin",
+     62.668,
+     63.298
+    ],
+    [
+     "macht",
+     63.308,
+     63.468
+    ],
+    [
+     "schlauer“",
+     63.468,
+     63.885
+    ],
+    [
+     "hält",
+     63.948,
+     64.178
+    ],
+    [
+     "den",
+     64.188,
+     64.348
+    ],
+    [
+     "Daten",
+     64.348,
+     64.748
+    ],
+    [
+     "also",
+     64.748,
+     64.908
+    ],
+    [
+     "nicht",
+     64.908,
+     65.228
+    ],
+    [
+     "stand.",
+     65.228,
+     65.537
+    ]
+   ]
+  },
+  {
+   "id": "d2",
+   "scene": 4,
+   "cap": "Ob Ältere oder Vegetarier mehr profitieren, ist unklar. Die Studien widersprechen sich oder stehen allein.",
+   "say": "Ob Ältere oder Vegetarier mehr profitieren, ist unklar. Die Studien widersprechen sich oder stehen allein.",
+   "score": 1.0,
+   "asr": "Ob Ältere oder Vegetarier mehr profitieren, ist unklar, die Studien widersprechen sich oder stehen allein.",
+   "emph": [
+    "unklar."
+   ],
+   "start": 65.636,
+   "end": 71.046,
+   "words": [
+    [
+     "Ob",
+     65.636,
+     65.696
+    ],
+    [
+     "Ältere",
+     65.786,
+     66.256
+    ],
+    [
+     "oder",
+     66.266,
+     66.426
+    ],
+    [
+     "Vegetarier",
+     66.426,
+     67.216
+    ],
+    [
+     "mehr",
+     67.226,
+     67.386
+    ],
+    [
+     "profitieren,",
+     67.386,
+     67.984
+    ],
+    [
+     "ist",
+     68.026,
+     68.186
+    ],
+    [
+     "unklar.",
+     68.186,
+     68.576
+    ],
+    [
+     "Die",
+     68.746,
+     68.826
+    ],
+    [
+     "Studien",
+     68.826,
+     69.306
+    ],
+    [
+     "widersprechen",
+     69.306,
+     69.946
+    ],
+    [
+     "sich",
+     69.946,
+     70.106
+    ],
+    [
+     "oder",
+     70.106,
+     70.346
+    ],
+    [
+     "stehen",
+     70.346,
+     70.666
+    ],
+    [
+     "allein.",
+     70.666,
+     71.046
+    ]
+   ]
+  },
+  {
+   "id": "d3",
+   "scene": 4,
+   "cap": "Ein Effekt bei Schlafentzug kam aus einer kleinen Studie mit sehr hoher Einzeldosis.",
+   "say": "Ein Effekt bei Schlafentzug kam aus einer kleinen Studie mit sehr hoher Einzeldosis.",
+   "score": 0.993,
+   "asr": "Ein Effekt bei Schlafenzug kam aus einer kleinen Studie mit sehr hoher Einzeldosis.",
+   "emph": [
+    "kleinen"
+   ],
+   "start": 71.146,
+   "end": 75.445,
+   "words": [
+    [
+     "Ein",
+     71.146,
+     71.206
+    ],
+    [
+     "Effekt",
+     71.216,
+     71.616
+    ],
+    [
+     "bei",
+     71.616,
+     71.846
+    ],
+    [
+     "Schlafentzug",
+     71.856,
+     72.686
+    ],
+    [
+     "kam",
+     72.736,
+     72.896
+    ],
+    [
+     "aus",
+     72.896,
+     73.056
+    ],
+    [
+     "einer",
+     73.056,
+     73.216
+    ],
+    [
+     "kleinen",
+     73.216,
+     73.616
+    ],
+    [
+     "Studie",
+     73.616,
+     74.006
+    ],
+    [
+     "mit",
+     74.016,
+     74.176
+    ],
+    [
+     "sehr",
+     74.176,
+     74.336
+    ],
+    [
+     "hoher",
+     74.336,
+     74.576
+    ],
+    [
+     "Einzeldosis.",
+     74.576,
+     75.444
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 5,
+   "cap": "Merke: Als Ergänzung steigt Kreatin im Gehirn nur um wenige Prozent. Ob es dem Gedächtnis hilft, ist offen. Ein Hirn-Booster ist es nicht.",
+   "say": "Merke: Als Ergänzung steigt Kreatin im Gehirn nur um wenige Prozent. Ob es dem Gedächtnis hilft, ist offen. Ein Hirn-Booster ist es nicht.",
+   "score": 1.0,
+   "asr": "Merke. Als Ergänzung steigt Kreatin im Gehirn nur um wenige Prozent. Ob es dem Gedächtnis hilft, ist offen. Ein Hirnbooster ist es nicht.",
+   "emph": [
+    "wenige",
+    "offen."
+   ],
+   "start": 75.745,
+   "end": 83.983,
+   "words": [
+    [
+     "Merke:",
+     75.745,
+     76.165
+    ],
+    [
+     "Als",
+     76.455,
+     76.685
+    ],
+    [
+     "Ergänzung",
+     76.695,
+     77.255
+    ],
+    [
+     "steigt",
+     77.255,
+     77.575
+    ],
+    [
+     "Kreatin",
+     77.575,
+     78.205
+    ],
+    [
+     "im",
+     78.215,
+     78.365
+    ],
+    [
+     "Gehirn",
+     78.375,
+     78.765
+    ],
+    [
+     "nur",
+     78.775,
+     78.935
+    ],
+    [
+     "um",
+     78.935,
+     79.085
+    ],
+    [
+     "wenige",
+     79.095,
+     79.495
+    ],
+    [
+     "Prozent.",
+     79.495,
+     79.832
+    ],
+    [
+     "Ob",
+     79.975,
+     80.165
+    ],
+    [
+     "es",
+     80.215,
+     80.365
+    ],
+    [
+     "dem",
+     80.375,
+     80.535
+    ],
+    [
+     "Gedächtnis",
+     80.535,
+     81.095
+    ],
+    [
+     "hilft,",
+     81.095,
+     81.405
+    ],
+    [
+     "ist",
+     81.575,
+     81.735
+    ],
+    [
+     "offen.",
+     81.735,
+     82.072
+    ],
+    [
+     "Ein",
+     82.295,
+     82.455
+    ],
+    [
+     "Hirn-Booster",
+     82.455,
+     83.335
+    ],
+    [
+     "ist",
+     83.335,
+     83.495
+    ],
+    [
+     "es",
+     83.495,
+     83.685
+    ],
+    [
+     "nicht.",
+     83.735,
+     83.984
+    ]
+   ]
+  },
+  {
+   "id": "e2",
+   "scene": 5,
+   "cap": "Was hast du bisher über Kreatin und Gehirn gehört?",
+   "say": "Was hast du bisher über Kreatin und Gehirn gehört?",
+   "score": 1.0,
+   "asr": "Was hast du bisher über Kreatin und Gehirn gehört?",
+   "emph": [],
+   "start": 85.683,
+   "end": 88.266,
+   "words": [
+    [
+     "Was",
+     85.683,
+     85.77
+    ],
+    [
+     "hast",
+     85.834,
+     86.073
+    ],
+    [
+     "du",
+     86.073,
+     86.224
+    ],
+    [
+     "bisher",
+     86.233,
+     86.553
+    ],
+    [
+     "über",
+     86.553,
+     86.713
+    ],
+    [
+     "Kreatin",
+     86.713,
+     87.353
+    ],
+    [
+     "und",
+     87.353,
+     87.513
+    ],
+    [
+     "Gehirn",
+     87.513,
+     87.903
+    ],
+    [
+     "gehört?",
+     87.993,
+     88.266
+    ]
+   ]
+  }
+ ]
+}

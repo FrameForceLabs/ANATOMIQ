@@ -1,0 +1,57 @@
+# --- Sprachmodelle (groß; werden mit raas-video/werkstatt/einrichten.sh geladen) ---
+models/
+*.onnx
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.gguf
+
+# --- Abhängigkeiten ---
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# --- Caches und Zwischendateien ---
+**/tts/cache*/
+*.npy
+*.log
+*.tmp
+.cache/
+**/_t_in.wav
+**/_t_out.wav
+**/_take.wav
+**/_h.txt
+
+# --- Prüfbilder (Einzelbilder und Kontaktbögen aus Render-Prüfungen) ---
+**/pruefung/
+**/frames/
+
+# --- Videos in voller Auflösung und Render-Zwischenstände ---
+# (die fertigen Kanal-Videos in 720p unter raas-video/kanal/v/ bleiben im Repository)
+*_tiktok.mp4
+video_noaudio.mp4
+_gross.mp4
+**/out/*.mp4
+*.m4a
+
+# --- Audio-Zwischendateien; erlaubt sind nur Kanalstimme und Stimmvarianten ---
+*.wav
+!raas-video/werkstatt/stimme/kanalstimme.wav
+!raas-video/werkstatt/stimme/varianten/
+!raas-video/werkstatt/stimme/varianten/*.wav
+
+# --- Umgebungsdateien und Schlüssel ---
+.env
+.env.*
+*.pem
+*.key
+credentials*.json
+.claude/settings.local.json
+
+# --- Graphify: nur graph.json und GRAPH_REPORT.md werden eingecheckt ---
+graphify-out/*
+!graphify-out/graph.json
+!graphify-out/GRAPH_REPORT.md

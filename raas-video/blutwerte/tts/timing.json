@@ -1,0 +1,1588 @@
+{
+ "total": 81.944,
+ "segments": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "cap": "Anabolika machen dein Blut dicker. Und das gute Cholesterin bricht ein.",
+   "say": "[[ anabˈoːlika ]] machen dein Blut dicker. Und das gute [[ koːlɛsteːrˈiːn ]] bricht ein.",
+   "score": 1.0,
+   "asr": "Anabolika machen dein Blut dicker und das gute Cholesterin bricht ein.",
+   "emph": [
+    "dicker.",
+    "gute"
+   ],
+   "start": 0.12,
+   "end": 3.268,
+   "words": [
+    [
+     "Anabolika",
+     0.175,
+     0.638
+    ],
+    [
+     "machen",
+     0.671,
+     0.859
+    ],
+    [
+     "dein",
+     0.881,
+     0.98
+    ],
+    [
+     "Blut",
+     1.002,
+     1.179
+    ],
+    [
+     "dicker.",
+     1.212,
+     1.43
+    ],
+    [
+     "Und",
+     1.784,
+     1.883
+    ],
+    [
+     "das",
+     1.905,
+     2.026
+    ],
+    [
+     "gute",
+     2.06,
+     2.253
+    ],
+    [
+     "Cholesterin",
+     2.275,
+     2.783
+    ],
+    [
+     "bricht",
+     2.816,
+     2.992
+    ],
+    [
+     "ein.",
+     3.07,
+     3.202
+    ]
+   ]
+  },
+  {
+   "id": "h2",
+   "scene": 0,
+   "cap": "Acht Blutwerte, die jeder Kraftsportler kennen sollte.",
+   "say": "Acht [[ blˈuːtvˌeːɾtə, ]] die jeder [[ krˈaftʃpɔɾtlɜ ]] kennen sollte.",
+   "score": 1.0,
+   "asr": "8 Blutwerte, die jeder Kraftsportler kennen sollte.",
+   "emph": [],
+   "start": 3.358,
+   "end": 5.671,
+   "words": [
+    [
+     "Acht",
+     3.413,
+     3.568
+    ],
+    [
+     "Blutwerte,",
+     3.59,
+     4.108
+    ],
+    [
+     "die",
+     4.24,
+     4.329
+    ],
+    [
+     "jeder",
+     4.351,
+     4.538
+    ],
+    [
+     "Kraftsportler",
+     4.56,
+     5.101
+    ],
+    [
+     "kennen",
+     5.145,
+     5.299
+    ],
+    [
+     "sollte.",
+     5.332,
+     5.597
+    ]
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "cap": "Erythrozyten sind deine roten Blutkörperchen. Sie tragen Hämoglobin, das den Sauerstoff bindet.",
+   "say": "[[ eːrytroːtsˈyːtən ]] sind deine roten [[ blˈuːtkœrpɐçən. ]] Sie tragen [[ hɛːmoːɡloːbˈiːn, ]] das den [[ zˈaʊɜʃtɔf ]] bindet.",
+   "score": 1.0,
+   "asr": "Erythrozyten sind deine roten Blutkörperchen. Sie tragen Hämoglobin, das den Sauerstoff bindet.",
+   "emph": [
+    "Erythrozyten",
+    "Hämoglobin,"
+   ],
+   "start": 5.931,
+   "end": 10.042,
+   "words": [
+    [
+     "Erythrozyten",
+     5.975,
+     6.63
+    ],
+    [
+     "sind",
+     6.674,
+     6.763
+    ],
+    [
+     "deine",
+     6.785,
+     6.95
+    ],
+    [
+     "roten",
+     6.972,
+     7.182
+    ],
+    [
+     "Blutkörperchen.",
+     7.204,
+     7.788
+    ],
+    [
+     "Sie",
+     7.976,
+     8.086
+    ],
+    [
+     "tragen",
+     8.12,
+     8.384
+    ],
+    [
+     "Hämoglobin,",
+     8.407,
+     8.988
+    ],
+    [
+     "das",
+     9.066,
+     9.165
+    ],
+    [
+     "den",
+     9.198,
+     9.297
+    ],
+    [
+     "Sauerstoff",
+     9.32,
+     9.673
+    ],
+    [
+     "bindet.",
+     9.706,
+     9.981
+    ]
+   ]
+  },
+  {
+   "id": "a2",
+   "scene": 1,
+   "cap": "Der Hämatokrit sagt, wie viel Prozent deines Blutes aus diesen Zellen besteht.",
+   "say": "Der [[ hɛːmatoːkrˈiːt ]] sagt, wie viel Prozent deines Blutes aus diesen Zellen besteht.",
+   "score": 0.985,
+   "asr": "Der Hämatokrid sagt, wie viel Prozent deines Blutes aus diesen Zellen besteht.",
+   "emph": [
+    "Hämatokrit"
+   ],
+   "start": 10.132,
+   "end": 13.571,
+   "words": [
+    [
+     "Der",
+     10.18,
+     10.29
+    ],
+    [
+     "Hämatokrit",
+     10.335,
+     10.916
+    ],
+    [
+     "sagt,",
+     10.95,
+     11.226
+    ],
+    [
+     "wie",
+     11.347,
+     11.435
+    ],
+    [
+     "viel",
+     11.457,
+     11.601
+    ],
+    [
+     "Prozent",
+     11.634,
+     11.987
+    ],
+    [
+     "deines",
+     12.009,
+     12.185
+    ],
+    [
+     "Blutes",
+     12.229,
+     12.516
+    ],
+    [
+     "aus",
+     12.582,
+     12.682
+    ],
+    [
+     "diesen",
+     12.726,
+     12.935
+    ],
+    [
+     "Zellen",
+     12.968,
+     13.167
+    ],
+    [
+     "besteht.",
+     13.211,
+     13.498
+    ]
+   ]
+  },
+  {
+   "id": "a3",
+   "scene": 1,
+   "cap": "Testosteron pusht das Hormon EPO und senkt Hepcidin. Mehr Eisen, mehr rote Zellen.",
+   "say": "[[ tˌɛstoːsteːrˈoːn ]] pusht das [[ hɔɾmˈoːn ]] [[ ˌeːpeːˈoː ]] und senkt [[ hɛptsiːdˈiːn. ]] Mehr Eisen, mehr rote Zellen.",
+   "score": 0.97,
+   "asr": "Estosteron pusht das Hormon Epio und senkt Kepcidin. Mehr Eisen, mehr rote Zellen.",
+   "emph": [
+    "EPO",
+    "Hepcidin."
+   ],
+   "start": 13.661,
+   "end": 17.851,
+   "words": [
+    [
+     "Testosteron",
+     13.711,
+     14.262
+    ],
+    [
+     "pusht",
+     14.306,
+     14.472
+    ],
+    [
+     "das",
+     14.505,
+     14.593
+    ],
+    [
+     "Hormon",
+     14.626,
+     14.858
+    ],
+    [
+     "EPO",
+     14.924,
+     15.3
+    ],
+    [
+     "und",
+     15.399,
+     15.51
+    ],
+    [
+     "senkt",
+     15.532,
+     15.719
+    ],
+    [
+     "Hepcidin.",
+     15.742,
+     16.251
+    ],
+    [
+     "Mehr",
+     16.439,
+     16.593
+    ],
+    [
+     "Eisen,",
+     16.692,
+     16.968
+    ],
+    [
+     "mehr",
+     17.123,
+     17.266
+    ],
+    [
+     "rote",
+     17.288,
+     17.464
+    ],
+    [
+     "Zellen.",
+     17.509,
+     17.795
+    ]
+   ]
+  },
+  {
+   "id": "a4",
+   "scene": 1,
+   "cap": "Je höher die Dosis, desto höher der Hämatokrit. Das Blut wird zäher.",
+   "say": "Je höher die Dosis, desto höher der [[ hɛːmatoːkrˈiːt. ]] Das Blut wird [[ tsˈɛːhɐ. ]]",
+   "score": 0.981,
+   "asr": "Je höher die Dosis, desto höher der Hämatokrid. Das Blut wird zäher.",
+   "emph": [
+    "zäher."
+   ],
+   "start": 17.941,
+   "end": 21.13,
+   "words": [
+    [
+     "Je",
+     17.974,
+     18.095
+    ],
+    [
+     "höher",
+     18.151,
+     18.349
+    ],
+    [
+     "die",
+     18.371,
+     18.448
+    ],
+    [
+     "Dosis,",
+     18.47,
+     18.801
+    ],
+    [
+     "desto",
+     18.89,
+     19.099
+    ],
+    [
+     "höher",
+     19.143,
+     19.331
+    ],
+    [
+     "der",
+     19.353,
+     19.43
+    ],
+    [
+     "Hämatokrit.",
+     19.463,
+     19.937
+    ],
+    [
+     "Das",
+     20.224,
+     20.335
+    ],
+    [
+     "Blut",
+     20.379,
+     20.577
+    ],
+    [
+     "wird",
+     20.599,
+     20.721
+    ],
+    [
+     "zäher.",
+     20.743,
+     21.046
+    ]
+   ]
+  },
+  {
+   "id": "a5",
+   "scene": 1,
+   "cap": "Bei Testosterontherapie wird ab 54 Prozent pausiert. Denn hohe Werte hängen mit Thrombosen und Herzinfarkten zusammen.",
+   "say": "Bei [[ tˌɛstoːsteːrˈoːnteːrapˌiː ]] wird ab 54 Prozent pausiert. Denn hohe Werte hängen mit [[ trɔmbˈoːzən ]] und Herzinfarkten zusammen.",
+   "score": 0.982,
+   "asr": "Bei Testosteron Therapie wird ab 54% pausiert, denn hohe Werte hängen mit Thrombos und Herzinfarkt zusammen.",
+   "emph": [
+    "54",
+    "Prozent",
+    "Thrombosen",
+    "Herzinfarkten"
+   ],
+   "start": 21.22,
+   "end": 27.45,
+   "words": [
+    [
+     "Bei",
+     21.26,
+     21.393
+    ],
+    [
+     "Testosterontherapie",
+     21.437,
+     22.319
+    ],
+    [
+     "wird",
+     22.341,
+     22.474
+    ],
+    [
+     "ab",
+     22.507,
+     22.595
+    ],
+    [
+     "54",
+     22.628,
+     23.513
+    ],
+    [
+     "Prozent",
+     23.558,
+     23.873
+    ],
+    [
+     "pausiert.",
+     23.928,
+     24.337
+    ],
+    [
+     "Denn",
+     24.546,
+     24.635
+    ],
+    [
+     "hohe",
+     24.657,
+     24.888
+    ],
+    [
+     "Werte",
+     24.921,
+     25.164
+    ],
+    [
+     "hängen",
+     25.208,
+     25.429
+    ],
+    [
+     "mit",
+     25.451,
+     25.539
+    ],
+    [
+     "Thrombosen",
+     25.572,
+     26.118
+    ],
+    [
+     "und",
+     26.217,
+     26.328
+    ],
+    [
+     "Herzinfarkten",
+     26.35,
+     26.992
+    ],
+    [
+     "zusammen.",
+     27.026,
+     27.379
+    ]
+   ]
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "cap": "Jetzt die Blutfette. LDL bringt Cholesterin in die Gewebe. Zu viel davon landet in den Gefäßwänden.",
+   "say": "Jetzt die [[ blˈuːtfɛtə. ]] LDL bringt [[ koːlɛsteːrˈiːn ]] in die Gewebe. Zu viel davon landet in den Gefäßwänden.",
+   "score": 0.975,
+   "asr": "Jetzt die Blutwitte. LDL bringt Cholesterin in die Gewebe. Zu viel davon landet in den Gefäßwänden.",
+   "emph": [
+    "LDL",
+    "Gefäßwänden."
+   ],
+   "start": 27.71,
+   "end": 32.259,
+   "words": [
+    [
+     "Jetzt",
+     27.743,
+     27.92
+    ],
+    [
+     "die",
+     27.953,
+     28.019
+    ],
+    [
+     "Blutfette.",
+     28.052,
+     28.427
+    ],
+    [
+     "LDL",
+     28.648,
+     29.048
+    ],
+    [
+     "bringt",
+     29.092,
+     29.28
+    ],
+    [
+     "Cholesterin",
+     29.324,
+     29.864
+    ],
+    [
+     "in",
+     29.886,
+     29.942
+    ],
+    [
+     "die",
+     29.964,
+     30.03
+    ],
+    [
+     "Gewebe.",
+     30.052,
+     30.306
+    ],
+    [
+     "Zu",
+     30.526,
+     30.67
+    ],
+    [
+     "viel",
+     30.692,
+     30.824
+    ],
+    [
+     "davon",
+     30.846,
+     31.089
+    ],
+    [
+     "landet",
+     31.133,
+     31.354
+    ],
+    [
+     "in",
+     31.376,
+     31.431
+    ],
+    [
+     "den",
+     31.464,
+     31.563
+    ],
+    [
+     "Gefäßwänden.",
+     31.586,
+     32.204
+    ]
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "cap": "HDL holt es zurück zur Leber. Darum gilt es als das gute.",
+   "say": "HDL holt es zurück zur Leber. Darum gilt es als das gute.",
+   "score": 0.989,
+   "asr": "HDL holt es zurückzuleber, darum gilt es als das Gute.",
+   "emph": [
+    "HDL",
+    "gute."
+   ],
+   "start": 32.349,
+   "end": 35.191,
+   "words": [
+    [
+     "HDL",
+     32.391,
+     32.779
+    ],
+    [
+     "holt",
+     32.812,
+     32.966
+    ],
+    [
+     "es",
+     32.988,
+     33.044
+    ],
+    [
+     "zurück",
+     33.077,
+     33.308
+    ],
+    [
+     "zur",
+     33.341,
+     33.452
+    ],
+    [
+     "Leber.",
+     33.474,
+     33.672
+    ],
+    [
+     "Darum",
+     34.037,
+     34.29
+    ],
+    [
+     "gilt",
+     34.312,
+     34.467
+    ],
+    [
+     "es",
+     34.5,
+     34.566
+    ],
+    [
+     "als",
+     34.599,
+     34.687
+    ],
+    [
+     "das",
+     34.731,
+     34.842
+    ],
+    [
+     "gute.",
+     34.875,
+     35.105
+    ]
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "cap": "Triglyceride sind Fette für Energie. Sie steigen vor allem durch Zucker und Alkohol.",
+   "say": "[[ triɡlytseːrˈiːdə ]] sind Fette für Energie. Sie steigen vor allem durch Zucker und [[ ˈalkohoːl. ]]",
+   "score": 0.993,
+   "asr": "Triglyceride sind fetter für Energie, sie steigen vor allem durch Zucker und Alkohol.",
+   "emph": [
+    "Triglyceride",
+    "Zucker",
+    "Alkohol."
+   ],
+   "start": 35.281,
+   "end": 38.97,
+   "words": [
+    [
+     "Triglyceride",
+     35.303,
+     35.946
+    ],
+    [
+     "sind",
+     35.979,
+     36.1
+    ],
+    [
+     "Fette",
+     36.134,
+     36.299
+    ],
+    [
+     "für",
+     36.343,
+     36.453
+    ],
+    [
+     "Energie.",
+     36.52,
+     36.862
+    ],
+    [
+     "Sie",
+     37.038,
+     37.149
+    ],
+    [
+     "steigen",
+     37.182,
+     37.435
+    ],
+    [
+     "vor",
+     37.479,
+     37.568
+    ],
+    [
+     "allem",
+     37.634,
+     37.766
+    ],
+    [
+     "durch",
+     37.821,
+     37.965
+    ],
+    [
+     "Zucker",
+     37.998,
+     38.289
+    ],
+    [
+     "und",
+     38.355,
+     38.466
+    ],
+    [
+     "Alkohol.",
+     38.543,
+     38.894
+    ]
+   ]
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "cap": "Und Anabolika? Bei Triglyceriden: uneinheitlich. Bei HDL: eindeutig.",
+   "say": "Und [[ anabˈoːlika? ]] Bei [[ triɡlytseːrˈiːdən: ]] uneinheitlich. Bei HDL: eindeutig.",
+   "score": 1.0,
+   "asr": "Und Anabolika bei Triglyceriden. Uneinheitlich. Bei HDL eindeutig.",
+   "emph": [
+    "uneinheitlich.",
+    "eindeutig."
+   ],
+   "start": 39.06,
+   "end": 43.213,
+   "words": [
+    [
+     "Und",
+     39.12,
+     39.263
+    ],
+    [
+     "Anabolika?",
+     39.318,
+     39.792
+    ],
+    [
+     "Bei",
+     40.069,
+     40.179
+    ],
+    [
+     "Triglyceriden:",
+     40.212,
+     40.785
+    ],
+    [
+     "uneinheitlich.",
+     41.017,
+     41.648
+    ],
+    [
+     "Bei",
+     41.858,
+     41.979
+    ],
+    [
+     "HDL:",
+     42.001,
+     42.453
+    ],
+    [
+     "eindeutig.",
+     42.696,
+     43.169
+    ]
+   ]
+  },
+  {
+   "id": "b5",
+   "scene": 2,
+   "cap": "Unter oralem Stanozolol fiel HDL in sechs Wochen um ein Drittel. LDL stieg um fast 30 Prozent.",
+   "say": "Unter oralem [[ stanoːtsoːlˈoːl ]] fiel HDL in sechs Wochen um ein Drittel. LDL stieg um fast 30 Prozent.",
+   "score": 0.975,
+   "asr": "Unter oralem Stanazolol viel HDL in sechs Wochen um ein Drittel. LDL-Stieg um fast 30 Prozent.",
+   "emph": [
+    "Drittel.",
+    "30",
+    "Prozent."
+   ],
+   "start": 43.303,
+   "end": 48.206,
+   "words": [
+    [
+     "Unter",
+     43.358,
+     43.513
+    ],
+    [
+     "oralem",
+     43.546,
+     43.877
+    ],
+    [
+     "Stanozolol",
+     43.91,
+     44.417
+    ],
+    [
+     "fiel",
+     44.439,
+     44.66
+    ],
+    [
+     "HDL",
+     44.693,
+     45.002
+    ],
+    [
+     "in",
+     45.024,
+     45.09
+    ],
+    [
+     "sechs",
+     45.145,
+     45.321
+    ],
+    [
+     "Wochen",
+     45.343,
+     45.652
+    ],
+    [
+     "um",
+     45.685,
+     45.763
+    ],
+    [
+     "ein",
+     45.785,
+     45.873
+    ],
+    [
+     "Drittel.",
+     45.895,
+     46.186
+    ],
+    [
+     "LDL",
+     46.462,
+     46.804
+    ],
+    [
+     "stieg",
+     46.837,
+     47.091
+    ],
+    [
+     "um",
+     47.113,
+     47.168
+    ],
+    [
+     "fast",
+     47.19,
+     47.367
+    ],
+    [
+     "30",
+     47.389,
+     47.692
+    ],
+    [
+     "Prozent.",
+     47.725,
+     48.137
+    ]
+   ]
+  },
+  {
+   "id": "b6",
+   "scene": 2,
+   "cap": "Mit Testosteron-Spritzen: deutlich weniger.",
+   "say": "Mit [[ tˌɛstoːsteːrˈoːn ]] Spritzen: deutlich weniger.",
+   "score": 1.0,
+   "asr": "Mit Testosteronspritzen deutlich weniger.",
+   "emph": [
+    "weniger."
+   ],
+   "start": 48.296,
+   "end": 50.439,
+   "words": [
+    [
+     "Mit",
+     48.329,
+     48.45
+    ],
+    [
+     "Testosteron-Spritzen:",
+     48.506,
+     49.487
+    ],
+    [
+     "deutlich",
+     49.653,
+     50.006
+    ],
+    [
+     "weniger.",
+     50.039,
+     50.354
+    ]
+   ]
+  },
+  {
+   "id": "b7",
+   "scene": 2,
+   "cap": "Denn Tabletten gehen zuerst durch die Leber und treiben dort ein Enzym hoch, das HDL abbaut.",
+   "say": "Denn Tabletten gehen zuerst durch die Leber und treiben dort ein [[ ɛntsˈyːm ]] hoch, das HDL [[ ˈapbaʊt. ]]",
+   "score": 1.0,
+   "asr": "Denn Tabletten gehen zuerst durch die Leber und treiben dort ein Enzym hoch, das HDL abbaut.",
+   "emph": [
+    "Leber",
+    "abbaut."
+   ],
+   "start": 50.529,
+   "end": 54.838,
+   "words": [
+    [
+     "Denn",
+     50.567,
+     50.677
+    ],
+    [
+     "Tabletten",
+     50.71,
+     51.085
+    ],
+    [
+     "gehen",
+     51.129,
+     51.284
+    ],
+    [
+     "zuerst",
+     51.306,
+     51.604
+    ],
+    [
+     "durch",
+     51.626,
+     51.802
+    ],
+    [
+     "die",
+     51.835,
+     51.924
+    ],
+    [
+     "Leber",
+     51.946,
+     52.236
+    ],
+    [
+     "und",
+     52.27,
+     52.38
+    ],
+    [
+     "treiben",
+     52.424,
+     52.7
+    ],
+    [
+     "dort",
+     52.733,
+     52.91
+    ],
+    [
+     "ein",
+     52.998,
+     53.064
+    ],
+    [
+     "Enzym",
+     53.108,
+     53.417
+    ],
+    [
+     "hoch,",
+     53.439,
+     53.737
+    ],
+    [
+     "das",
+     53.869,
+     53.979
+    ],
+    [
+     "HDL",
+     54.002,
+     54.377
+    ],
+    [
+     "abbaut.",
+     54.454,
+     54.793
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "scene": 3,
+   "cap": "Noch genauer: ApoB. Jedes Teilchen, das sich in der Gefäßwand festsetzen kann, trägt genau ein ApoB.",
+   "say": "Noch genauer: [[ ˈapo bˈeː. ]] Jedes Teilchen, das sich in der Gefäßwand festsetzen kann, trägt genau ein [[ ˈapo bˈeː. ]]",
+   "score": 1.0,
+   "asr": "Noch genauer, Apo B. Jedes Teilchen, das sich in der Gefäßwand festsetzen kann, trägt genau ein Apo B.",
+   "emph": [
+    "ApoB.",
+    "genau",
+    "ein"
+   ],
+   "start": 55.098,
+   "end": 59.948,
+   "words": [
+    [
+     "Noch",
+     55.153,
+     55.286
+    ],
+    [
+     "genauer:",
+     55.33,
+     55.606
+    ],
+    [
+     "ApoB.",
+     55.838,
+     56.177
+    ],
+    [
+     "Jedes",
+     56.431,
+     56.685
+    ],
+    [
+     "Teilchen,",
+     56.718,
+     57.115
+    ],
+    [
+     "das",
+     57.192,
+     57.302
+    ],
+    [
+     "sich",
+     57.324,
+     57.457
+    ],
+    [
+     "in",
+     57.479,
+     57.534
+    ],
+    [
+     "der",
+     57.556,
+     57.633
+    ],
+    [
+     "Gefäßwand",
+     57.655,
+     58.085
+    ],
+    [
+     "festsetzen",
+     58.13,
+     58.604
+    ],
+    [
+     "kann,",
+     58.637,
+     58.824
+    ],
+    [
+     "trägt",
+     58.913,
+     59.089
+    ],
+    [
+     "genau",
+     59.111,
+     59.353
+    ],
+    [
+     "ein",
+     59.42,
+     59.517
+    ],
+    [
+     "ApoB.",
+     59.583,
+     59.892
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "scene": 3,
+   "cap": "ApoB zählt also die gefährlichen Teilchen. Und unter Anabolika steigt es.",
+   "say": "[[ ˈapo bˈeː ]] zählt also die gefährlichen Teilchen. Und unter [[ anabˈoːlika ]] steigt es.",
+   "score": 0.984,
+   "asr": "Apobe zählt also die gefährlichen Teilchen. Und unter Anaboika steigt es.",
+   "emph": [
+    "zählt",
+    "steigt"
+   ],
+   "start": 60.038,
+   "end": 63.481,
+   "words": [
+    [
+     "ApoB",
+     60.138,
+     60.447
+    ],
+    [
+     "zählt",
+     60.469,
+     60.772
+    ],
+    [
+     "also",
+     60.849,
+     60.993
+    ],
+    [
+     "die",
+     61.015,
+     61.092
+    ],
+    [
+     "gefährlichen",
+     61.114,
+     61.522
+    ],
+    [
+     "Teilchen.",
+     61.544,
+     61.941
+    ],
+    [
+     "Und",
+     62.096,
+     62.206
+    ],
+    [
+     "unter",
+     62.272,
+     62.449
+    ],
+    [
+     "Anabolika",
+     62.482,
+     62.934
+    ],
+    [
+     "steigt",
+     62.979,
+     63.281
+    ],
+    [
+     "es.",
+     63.315,
+     63.403
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "scene": 3,
+   "cap": "Lp(a) ist zu über 90 Prozent Genetik. Einmal im Leben messen reicht meist.",
+   "say": "[[ ˌɛlpˌeː ˈaː ]] ist zu über 90 Prozent [[ ɡeːnˈeːtɪk. ]] Einmal im Leben messen reicht meist.",
+   "score": 0.984,
+   "asr": "LPA ist zu über 90% Genetik, einmal im Nebenmessen reicht meist.",
+   "emph": [
+    "Lp(a)",
+    "90",
+    "Prozent"
+   ],
+   "start": 63.571,
+   "end": 67.542,
+   "words": [
+    [
+     "Lp(a)",
+     63.651,
+     64.172
+    ],
+    [
+     "ist",
+     64.227,
+     64.315
+    ],
+    [
+     "zu",
+     64.337,
+     64.426
+    ],
+    [
+     "über",
+     64.47,
+     64.569
+    ],
+    [
+     "90",
+     64.591,
+     64.979
+    ],
+    [
+     "Prozent",
+     65.024,
+     65.399
+    ],
+    [
+     "Genetik.",
+     65.433,
+     65.786
+    ],
+    [
+     "Einmal",
+     66.04,
+     66.282
+    ],
+    [
+     "im",
+     66.315,
+     66.37
+    ],
+    [
+     "Leben",
+     66.393,
+     66.602
+    ],
+    [
+     "messen",
+     66.635,
+     66.867
+    ],
+    [
+     "reicht",
+     66.9,
+     67.143
+    ],
+    [
+     "meist.",
+     67.176,
+     67.473
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "scene": 3,
+   "cap": "Anabolika senken es sogar. Das Gesamtprofil gilt trotzdem als gefäßschädlich.",
+   "say": "[[ anabˈoːlika ]] senken es sogar. Das Gesamtprofil gilt trotzdem als gefäßschädlich.",
+   "score": 0.955,
+   "asr": "Anaboliker senken ist sogar. Das Gesamtprofil gilt trotzdem als gefäßschädlich.",
+   "emph": [
+    "senken",
+    "gefäßschädlich."
+   ],
+   "start": 67.632,
+   "end": 71.494,
+   "words": [
+    [
+     "Anabolika",
+     67.695,
+     68.247
+    ],
+    [
+     "senken",
+     68.291,
+     68.618
+    ],
+    [
+     "es",
+     68.651,
+     68.706
+    ],
+    [
+     "sogar.",
+     68.729,
+     68.96
+    ],
+    [
+     "Das",
+     69.247,
+     69.391
+    ],
+    [
+     "Gesamtprofil",
+     69.424,
+     70.074
+    ],
+    [
+     "gilt",
+     70.108,
+     70.262
+    ],
+    [
+     "trotzdem",
+     70.295,
+     70.615
+    ],
+    [
+     "als",
+     70.637,
+     70.725
+    ],
+    [
+     "gefäßschädlich.",
+     70.759,
+     71.425
+    ]
+   ]
+  },
+  {
+   "id": "d1",
+   "scene": 4,
+   "cap": "Die gute Nachricht: Nach dem Absetzen erholen sich die Werte meist.",
+   "say": "Die gute Nachricht: Nach dem Absetzen erholen sich die Werte meist.",
+   "score": 1.0,
+   "asr": "Die gute Nachricht, nach dem Absetzen erholen sich die Werte meist.",
+   "emph": [],
+   "start": 71.754,
+   "end": 74.545,
+   "words": [
+    [
+     "Die",
+     71.787,
+     71.875
+    ],
+    [
+     "gute",
+     71.919,
+     72.129
+    ],
+    [
+     "Nachricht:",
+     72.162,
+     72.57
+    ],
+    [
+     "Nach",
+     72.747,
+     72.879
+    ],
+    [
+     "dem",
+     72.901,
+     73.0
+    ],
+    [
+     "Absetzen",
+     73.055,
+     73.375
+    ],
+    [
+     "erholen",
+     73.408,
+     73.695
+    ],
+    [
+     "sich",
+     73.717,
+     73.828
+    ],
+    [
+     "die",
+     73.85,
+     73.916
+    ],
+    [
+     "Werte",
+     73.938,
+     74.147
+    ],
+    [
+     "meist.",
+     74.192,
+     74.511
+    ]
+   ]
+  },
+  {
+   "id": "d2",
+   "scene": 4,
+   "cap": "Aber hohes LDL und dickes Blut tun nicht weh. Du siehst sie nur im Labor.",
+   "say": "Aber hohes LDL und dickes Blut tun nicht weh. Du siehst sie nur im [[ labˈoːɾ. ]]",
+   "score": 1.0,
+   "asr": "Aber hohes LDL und dickes Blut tun nicht weh. Du siehst sie nur im Labor.",
+   "emph": [
+    "nicht",
+    "weh.",
+    "Labor."
+   ],
+   "start": 74.635,
+   "end": 78.048,
+   "words": [
+    [
+     "Aber",
+     74.727,
+     74.826
+    ],
+    [
+     "hohes",
+     74.881,
+     75.08
+    ],
+    [
+     "LDL",
+     75.168,
+     75.543
+    ],
+    [
+     "und",
+     75.587,
+     75.675
+    ],
+    [
+     "dickes",
+     75.719,
+     75.907
+    ],
+    [
+     "Blut",
+     75.94,
+     76.117
+    ],
+    [
+     "tun",
+     76.139,
+     76.304
+    ],
+    [
+     "nicht",
+     76.326,
+     76.508
+    ],
+    [
+     "weh.",
+     76.541,
+     76.686
+    ],
+    [
+     "Du",
+     76.952,
+     77.062
+    ],
+    [
+     "siehst",
+     77.095,
+     77.283
+    ],
+    [
+     "sie",
+     77.327,
+     77.393
+    ],
+    [
+     "nur",
+     77.426,
+     77.547
+    ],
+    [
+     "im",
+     77.603,
+     77.669
+    ],
+    [
+     "Labor.",
+     77.691,
+     77.982
+    ]
+   ]
+  },
+  {
+   "id": "d3",
+   "scene": 4,
+   "cap": "In Teil zwei: die Leber.",
+   "say": "In Teil zwei: die Leber.",
+   "score": 1.0,
+   "asr": "In Teil 2 die Leber",
+   "emph": [
+    "Leber."
+   ],
+   "start": 78.138,
+   "end": 79.344,
+   "words": [
+    [
+     "In",
+     78.191,
+     78.279
+    ],
+    [
+     "Teil",
+     78.312,
+     78.511
+    ],
+    [
+     "zwei:",
+     78.533,
+     78.809
+    ],
+    [
+     "die",
+     78.93,
+     79.018
+    ],
+    [
+     "Leber.",
+     79.052,
+     79.282
+    ]
+   ]
+  }
+ ]
+}

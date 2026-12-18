@@ -1,0 +1,2593 @@
+{
+ "total": 168.894,
+ "segments": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "cap": "Ab dem vierten Januar ist NMN in der EU erlaubt.",
+   "say": "Ab dem vierten [[ jˈanuaːɾ ]] ist [[ ˌɛnˌɛmˈɛn ]] in der [[ ˌeːˈuː ]] erlaubt.",
+   "score": 0.959,
+   "asr": "Ab dem 4. Januar ist NMN in der EU erlaubt.",
+   "emph": [
+    "vierten",
+    "erlaubt."
+   ],
+   "start": 0.12,
+   "end": 2.909,
+   "words": [
+    [
+     "Ab",
+     0.188,
+     0.316
+    ],
+    [
+     "dem",
+     0.351,
+     0.49
+    ],
+    [
+     "vierten",
+     0.549,
+     0.829
+    ],
+    [
+     "Januar",
+     0.864,
+     1.294
+    ],
+    [
+     "ist",
+     1.34,
+     1.48
+    ],
+    [
+     "NMN",
+     1.549,
+     1.909
+    ],
+    [
+     "in",
+     1.956,
+     2.037
+    ],
+    [
+     "der",
+     2.083,
+     2.153
+    ],
+    [
+     "EU",
+     2.211,
+     2.373
+    ],
+    [
+     "erlaubt.",
+     2.409,
+     2.842
+    ]
+   ]
+  },
+  {
+   "id": "h2",
+   "scene": 0,
+   "cap": "Das Versprechen: Es soll deine Zellkraftwerke wieder jung machen.",
+   "say": "Das Versprechen: Es soll deine Zellkraftwerke wieder jung machen.",
+   "score": 1.0,
+   "asr": "Das Versprechen, es soll deine Zellkraftwerke wieder jung machen.",
+   "emph": [
+    "Zellkraftwerke",
+    "jung"
+   ],
+   "start": 3.069,
+   "end": 6.022,
+   "words": [
+    [
+     "Das",
+     3.104,
+     3.22
+    ],
+    [
+     "Versprechen:",
+     3.266,
+     3.812
+    ],
+    [
+     "Es",
+     3.975,
+     4.033
+    ],
+    [
+     "soll",
+     4.067,
+     4.207
+    ],
+    [
+     "deine",
+     4.242,
+     4.404
+    ],
+    [
+     "Zellkraftwerke",
+     4.462,
+     5.292
+    ],
+    [
+     "wieder",
+     5.316,
+     5.513
+    ],
+    [
+     "jung",
+     5.548,
+     5.675
+    ],
+    [
+     "machen.",
+     5.71,
+     5.966
+    ]
+   ]
+  },
+  {
+   "id": "h3",
+   "scene": 0,
+   "cap": "Stimmt das? Und was machen Anabolika mit genau diesen Kraftwerken?",
+   "say": "Stimmt das? Und was machen [[ anabˈoːlika ]] mit genau diesen Kraftwerken?",
+   "score": 0.973,
+   "asr": "Stimmt das? Und was machen Anaboliker mit genau diesen Kraftwerken?",
+   "emph": [
+    "Anabolika"
+   ],
+   "start": 6.182,
+   "end": 9.913,
+   "words": [
+    [
+     "Stimmt",
+     6.229,
+     6.507
+    ],
+    [
+     "das?",
+     6.542,
+     6.705
+    ],
+    [
+     "Und",
+     7.263,
+     7.425
+    ],
+    [
+     "was",
+     7.46,
+     7.623
+    ],
+    [
+     "machen",
+     7.657,
+     7.901
+    ],
+    [
+     "Anabolika",
+     7.96,
+     8.495
+    ],
+    [
+     "mit",
+     8.519,
+     8.647
+    ],
+    [
+     "genau",
+     8.67,
+     8.96
+    ],
+    [
+     "diesen",
+     9.007,
+     9.192
+    ],
+    [
+     "Kraftwerken?",
+     9.227,
+     9.831
+    ]
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "cap": "In fast jeder Zelle arbeiten hunderte bis tausende Mitochondrien.",
+   "say": "In fast jeder Zelle arbeiten hunderte bis tausende [[ mitoxˈɔndriən. ]]",
+   "score": 0.991,
+   "asr": "In fast jeder Zelle arbeiten hunderte bis tausende Mitochondrin.",
+   "emph": [
+    "hunderte",
+    "tausende"
+   ],
+   "start": 10.313,
+   "end": 13.603,
+   "words": [
+    [
+     "In",
+     10.383,
+     10.487
+    ],
+    [
+     "fast",
+     10.534,
+     10.731
+    ],
+    [
+     "jeder",
+     10.789,
+     11.044
+    ],
+    [
+     "Zelle",
+     11.079,
+     11.346
+    ],
+    [
+     "arbeiten",
+     11.474,
+     11.822
+    ],
+    [
+     "hunderte",
+     11.857,
+     12.291
+    ],
+    [
+     "bis",
+     12.338,
+     12.454
+    ],
+    [
+     "tausende",
+     12.501,
+     12.934
+    ],
+    [
+     "Mitochondrien.",
+     12.958,
+     13.527
+    ]
+   ]
+  },
+  {
+   "id": "a2",
+   "scene": 1,
+   "cap": "Sie machen aus Nahrung und Sauerstoff ATP, die Energiewährung deiner Zellen.",
+   "say": "Sie machen aus Nahrung und Sauerstoff [[ ˌaːtˌeːpˈeː, ]] die Energiewährung deiner Zellen.",
+   "score": 1.0,
+   "asr": "Sie machen aus Nahrung und Sauerstoff ATP die Energiewährung deiner Zellen.",
+   "emph": [
+    "ATP,"
+   ],
+   "start": 13.763,
+   "end": 17.574,
+   "words": [
+    [
+     "Sie",
+     13.828,
+     13.921
+    ],
+    [
+     "machen",
+     13.967,
+     14.246
+    ],
+    [
+     "aus",
+     14.304,
+     14.408
+    ],
+    [
+     "Nahrung",
+     14.431,
+     14.838
+    ],
+    [
+     "und",
+     14.931,
+     15.058
+    ],
+    [
+     "Sauerstoff",
+     15.093,
+     15.488
+    ],
+    [
+     "ATP,",
+     15.535,
+     16.096
+    ],
+    [
+     "die",
+     16.224,
+     16.329
+    ],
+    [
+     "Energiewährung",
+     16.387,
+     16.897
+    ],
+    [
+     "deiner",
+     16.932,
+     17.141
+    ],
+    [
+     "Zellen.",
+     17.188,
+     17.513
+    ]
+   ]
+  },
+  {
+   "id": "a3",
+   "scene": 1,
+   "cap": "Dafür brauchen sie einen Helfer: NAD+.",
+   "say": "Dafür brauchen sie einen Helfer: [[ ˌɛnˌaːdˈeː plˈʊs. ]]",
+   "score": 1.0,
+   "asr": "Dafür brauchen Sie einen Helfer, NAD Plus.",
+   "emph": [
+    "NAD+."
+   ],
+   "start": 17.734,
+   "end": 20.209,
+   "words": [
+    [
+     "Dafür",
+     17.78,
+     18.094
+    ],
+    [
+     "brauchen",
+     18.14,
+     18.477
+    ],
+    [
+     "sie",
+     18.5,
+     18.605
+    ],
+    [
+     "einen",
+     18.663,
+     18.814
+    ],
+    [
+     "Helfer:",
+     18.872,
+     19.174
+    ],
+    [
+     "NAD+.",
+     19.464,
+     20.153
+    ]
+   ]
+  },
+  {
+   "id": "a4",
+   "scene": 1,
+   "cap": "NAD+ ist kein Treibstoff. Es ist ein Shuttle: Es bringt Elektronen zur Atmungskette.",
+   "say": "[[ ˌɛnˌaːdˈeː plˈʊs ]] ist kein Treibstoff. Es ist ein [[ ʃˈatəl: ]] Es bringt Elektronen zur Atmungskette.",
+   "score": 1.0,
+   "asr": "NAD Plus ist kein Treibstoff. Es ist ein Shuttle. Es bringt Elektronen zur Atmungskette.",
+   "emph": [
+    "Treibstoff.",
+    "Shuttle:"
+   ],
+   "start": 20.369,
+   "end": 25.295,
+   "words": [
+    [
+     "NAD+",
+     20.438,
+     21.146
+    ],
+    [
+     "ist",
+     21.193,
+     21.332
+    ],
+    [
+     "kein",
+     21.378,
+     21.529
+    ],
+    [
+     "Treibstoff.",
+     21.576,
+     22.124
+    ],
+    [
+     "Es",
+     22.485,
+     22.613
+    ],
+    [
+     "ist",
+     22.613,
+     22.718
+    ],
+    [
+     "ein",
+     22.799,
+     22.903
+    ],
+    [
+     "Shuttle:",
+     22.95,
+     23.307
+    ],
+    [
+     "Es",
+     23.563,
+     23.644
+    ],
+    [
+     "bringt",
+     23.691,
+     23.9
+    ],
+    [
+     "Elektronen",
+     23.958,
+     24.457
+    ],
+    [
+     "zur",
+     24.492,
+     24.608
+    ],
+    [
+     "Atmungskette.",
+     24.701,
+     25.246
+    ]
+   ]
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "cap": "Im Alter lassen die Kraftwerke nach. Aus drei Gründen.",
+   "say": "Im Alter lassen die Kraftwerke nach. Aus drei Gründen.",
+   "score": 1.0,
+   "asr": "Im Alter lassen die Kraftwerke nach, aus drei Gründen.",
+   "emph": [
+    "drei"
+   ],
+   "start": 25.695,
+   "end": 28.509,
+   "words": [
+    [
+     "Im",
+     25.776,
+     25.869
+    ],
+    [
+     "Alter",
+     25.985,
+     26.183
+    ],
+    [
+     "lassen",
+     26.229,
+     26.438
+    ],
+    [
+     "die",
+     26.461,
+     26.543
+    ],
+    [
+     "Kraftwerke",
+     26.566,
+     27.077
+    ],
+    [
+     "nach.",
+     27.1,
+     27.332
+    ],
+    [
+     "Aus",
+     27.623,
+     27.739
+    ],
+    [
+     "drei",
+     27.774,
+     28.016
+    ],
+    [
+     "Gründen.",
+     28.051,
+     28.446
+    ]
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "cap": "Erstens: Die Müllabfuhr wird langsamer. Kaputte Mitochondrien werden nicht mehr sauber entsorgt.",
+   "say": "Erstens: Die Müllabfuhr wird langsamer. [[ kapˈʊtə ]] [[ mˌitoxˈɔndrɪən ]] werden nicht mehr sauber entsorgt.",
+   "score": 1.0,
+   "asr": "Erstens die Müllabfuhr wird langsamer. Kaputte Mitochondrien werden nicht mehr sauber entsorgt.",
+   "emph": [
+    "Erstens:",
+    "langsamer."
+   ],
+   "start": 28.669,
+   "end": 33.702,
+   "words": [
+    [
+     "Erstens:",
+     28.758,
+     29.281
+    ],
+    [
+     "Die",
+     29.421,
+     29.514
+    ],
+    [
+     "Müllabfuhr",
+     29.537,
+     29.978
+    ],
+    [
+     "wird",
+     30.001,
+     30.141
+    ],
+    [
+     "langsamer.",
+     30.164,
+     30.636
+    ],
+    [
+     "Kaputte",
+     30.997,
+     31.345
+    ],
+    [
+     "Mitochondrien",
+     31.38,
+     32.042
+    ],
+    [
+     "werden",
+     32.112,
+     32.344
+    ],
+    [
+     "nicht",
+     32.367,
+     32.553
+    ],
+    [
+     "mehr",
+     32.576,
+     32.762
+    ],
+    [
+     "sauber",
+     32.797,
+     33.11
+    ],
+    [
+     "entsorgt.",
+     33.156,
+     33.644
+    ]
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "cap": "Zweitens: Der Neubau-Schalter PGC-1α wird leiser. Es entstehen weniger neue Kraftwerke.",
+   "say": "Zweitens: Der Neubau-Schalter [[ pˌeːɡˌeːtsˈeː ˈaɪns ˈalfaː ]] wird leiser. Es entstehen weniger neue Kraftwerke.",
+   "score": 0.987,
+   "asr": "Zweitens, der Neubauschalter PGC1 Alpha wird leise. Es entstehen wenige neue Kraftwerke.",
+   "emph": [
+    "Zweitens:",
+    "leiser."
+   ],
+   "start": 33.862,
+   "end": 39.56,
+   "words": [
+    [
+     "Zweitens:",
+     33.947,
+     34.572
+    ],
+    [
+     "Der",
+     34.746,
+     34.851
+    ],
+    [
+     "Neubau-Schalter",
+     34.874,
+     35.513
+    ],
+    [
+     "PGC-1α",
+     35.571,
+     36.581
+    ],
+    [
+     "wird",
+     36.65,
+     36.801
+    ],
+    [
+     "leiser.",
+     36.825,
+     37.182
+    ],
+    [
+     "Es",
+     37.798,
+     37.891
+    ],
+    [
+     "entstehen",
+     37.926,
+     38.379
+    ],
+    [
+     "weniger",
+     38.413,
+     38.715
+    ],
+    [
+     "neue",
+     38.75,
+     38.913
+    ],
+    [
+     "Kraftwerke.",
+     38.959,
+     39.516
+    ]
+   ]
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "cap": "Drittens: NAD+ sinkt. Gealterte Zellen senden Entzündungssignale und locken Immunzellen an.",
+   "say": "Drittens: [[ ˌɛnˌaːdˈeː plˈʊs ]] sinkt. Gealterte Zellen senden [[ ɛnttsˈʏndʊŋszɪɡnˌaːlə ]] und locken [[ ɪmˈuːntsˌɛlən ]] an.",
+   "score": 0.988,
+   "asr": "Drittens, NAD Plus sinkt. Gealterte Zellen senden Entzündungssignale und locken Immonzellen an.",
+   "emph": [
+    "Drittens:",
+    "sinkt."
+   ],
+   "start": 39.72,
+   "end": 45.344,
+   "words": [
+    [
+     "Drittens:",
+     39.77,
+     40.28
+    ],
+    [
+     "NAD+",
+     40.548,
+     41.117
+    ],
+    [
+     "sinkt.",
+     41.163,
+     41.495
+    ],
+    [
+     "Gealterte",
+     41.763,
+     42.204
+    ],
+    [
+     "Zellen",
+     42.262,
+     42.68
+    ],
+    [
+     "senden",
+     42.808,
+     43.144
+    ],
+    [
+     "Entzündungssignale",
+     43.179,
+     44.085
+    ],
+    [
+     "und",
+     44.131,
+     44.271
+    ],
+    [
+     "locken",
+     44.294,
+     44.549
+    ],
+    [
+     "Immunzellen",
+     44.596,
+     45.06
+    ],
+    [
+     "an.",
+     45.153,
+     45.269
+    ]
+   ]
+  },
+  {
+   "id": "b5",
+   "scene": 2,
+   "cap": "Die tragen das Enzym CD38. Und das frisst NAD+ und NMN.",
+   "say": "Die tragen das [[ ɛntsˈyːm ]] [[ tsˌeːdˈeː ˈaxtʊntdɾˌaɪsɪç. ]] Und das frisst [[ ˌɛnˌaːdˈeː plˈʊs ]] und [[ ˌɛnˌɛmˈɛn. ]]",
+   "score": 1.0,
+   "asr": "Die tragen das Enzym CD38 und das frisst Na D plus und NmN.",
+   "emph": [
+    "frisst"
+   ],
+   "start": 45.504,
+   "end": 50.195,
+   "words": [
+    [
+     "Die",
+     45.539,
+     45.69
+    ],
+    [
+     "tragen",
+     45.736,
+     46.05
+    ],
+    [
+     "das",
+     46.073,
+     46.177
+    ],
+    [
+     "Enzym",
+     46.201,
+     46.607
+    ],
+    [
+     "CD38.",
+     46.63,
+     47.605
+    ],
+    [
+     "Und",
+     48.14,
+     48.233
+    ],
+    [
+     "das",
+     48.268,
+     48.396
+    ],
+    [
+     "frisst",
+     48.431,
+     48.724
+    ],
+    [
+     "NAD+",
+     48.794,
+     49.444
+    ],
+    [
+     "und",
+     49.548,
+     49.665
+    ],
+    [
+     "NMN.",
+     49.757,
+     50.094
+    ]
+   ]
+  },
+  {
+   "id": "b6",
+   "scene": 2,
+   "cap": "Defekte Kraftwerke bilden mehr freie Radikale, und die schädigen weitere. Ein Teufelskreis.",
+   "say": "Defekte Kraftwerke bilden mehr freie Radikale, und die schädigen weitere. Ein Teufelskreis.",
+   "score": 0.98,
+   "asr": "Defekte Kraftwerke bilden mehr freie Radikale und erschädigen weitere. Ein Teufelskreis.",
+   "emph": [
+    "Radikale,",
+    "Teufelskreis."
+   ],
+   "start": 50.355,
+   "end": 55.301,
+   "words": [
+    [
+     "Defekte",
+     50.401,
+     50.877
+    ],
+    [
+     "Kraftwerke",
+     50.947,
+     51.458
+    ],
+    [
+     "bilden",
+     51.493,
+     51.76
+    ],
+    [
+     "mehr",
+     51.783,
+     51.946
+    ],
+    [
+     "freie",
+     51.992,
+     52.236
+    ],
+    [
+     "Radikale,",
+     52.283,
+     52.869
+    ],
+    [
+     "und",
+     53.044,
+     53.137
+    ],
+    [
+     "die",
+     53.16,
+     53.23
+    ],
+    [
+     "schädigen",
+     53.264,
+     53.578
+    ],
+    [
+     "weitere.",
+     53.624,
+     53.984
+    ],
+    [
+     "Ein",
+     54.287,
+     54.403
+    ],
+    [
+     "Teufelskreis.",
+     54.438,
+     55.242
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "scene": 3,
+   "cap": "Und Anabolika? Der Muskel wächst. Ob seine Kraftwerke leiden, ist unklar.",
+   "say": "Und [[ anabˈoːlika? ]] Der Muskel wächst. Ob seine Kraftwerke leiden, ist unklar.",
+   "score": 1.0,
+   "asr": "Und Anabolika. Der Muskel wächst. Ob seine Kraftwerke leiden, ist unklar.",
+   "emph": [
+    "Anabolika?",
+    "unklar."
+   ],
+   "start": 55.701,
+   "end": 60.26,
+   "words": [
+    [
+     "Und",
+     55.809,
+     55.937
+    ],
+    [
+     "Anabolika?",
+     55.983,
+     56.66
+    ],
+    [
+     "Der",
+     57.195,
+     57.299
+    ],
+    [
+     "Muskel",
+     57.357,
+     57.647
+    ],
+    [
+     "wächst.",
+     57.671,
+     57.996
+    ],
+    [
+     "Ob",
+     58.252,
+     58.333
+    ],
+    [
+     "seine",
+     58.368,
+     58.554
+    ],
+    [
+     "Kraftwerke",
+     58.589,
+     59.099
+    ],
+    [
+     "leiden,",
+     59.134,
+     59.517
+    ],
+    [
+     "ist",
+     59.633,
+     59.761
+    ],
+    [
+     "unklar.",
+     59.843,
+     60.212
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "scene": 3,
+   "cap": "Deutlicher wird es am Herzen: Im Labor starben Herzmuskelzellen von Ratten unter hohen Dosen den programmierten Zelltod.",
+   "say": "Deutlicher wird es am Herzen: Im [[ labˈoːɾ ]] starben [[ hˈɛɾtsmʊskəltsˌɛlən ]] von Ratten unter hohen Dosen den programmierten Zelltod.",
+   "score": 1.0,
+   "asr": "Deutlicher wird es am Herzen. Im Labor starben Herzmuskelzellen von Ratten unter hohen Dosen den programmierten Zelltod.",
+   "emph": [
+    "Herzen:",
+    "Zelltod."
+   ],
+   "start": 60.42,
+   "end": 66.656,
+   "words": [
+    [
+     "Deutlicher",
+     60.465,
+     60.929
+    ],
+    [
+     "wird",
+     60.953,
+     61.15
+    ],
+    [
+     "es",
+     61.208,
+     61.301
+    ],
+    [
+     "am",
+     61.347,
+     61.405
+    ],
+    [
+     "Herzen:",
+     61.452,
+     61.873
+    ],
+    [
+     "Im",
+     62.198,
+     62.315
+    ],
+    [
+     "Labor",
+     62.349,
+     62.698
+    ],
+    [
+     "starben",
+     62.721,
+     63.023
+    ],
+    [
+     "Herzmuskelzellen",
+     63.046,
+     63.963
+    ],
+    [
+     "von",
+     64.021,
+     64.126
+    ],
+    [
+     "Ratten",
+     64.172,
+     64.544
+    ],
+    [
+     "unter",
+     64.625,
+     64.776
+    ],
+    [
+     "hohen",
+     64.834,
+     65.055
+    ],
+    [
+     "Dosen",
+     65.089,
+     65.345
+    ],
+    [
+     "den",
+     65.368,
+     65.472
+    ],
+    [
+     "programmierten",
+     65.496,
+     66.053
+    ],
+    [
+     "Zelltod.",
+     66.076,
+     66.599
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "scene": 3,
+   "cap": "Und beim Menschen pumpt das Herz von Langzeitnutzern schwächer.",
+   "say": "Und beim Menschen pumpt das Herz von Langzeitnutzern schwächer.",
+   "score": 0.972,
+   "asr": "Und beim Menschen pumpt das Herz von Langzeitmutzern Schwäche.",
+   "emph": [
+    "schwächer."
+   ],
+   "start": 66.816,
+   "end": 69.708,
+   "words": [
+    [
+     "Und",
+     66.839,
+     66.967
+    ],
+    [
+     "beim",
+     67.037,
+     67.176
+    ],
+    [
+     "Menschen",
+     67.199,
+     67.513
+    ],
+    [
+     "pumpt",
+     67.582,
+     67.803
+    ],
+    [
+     "das",
+     67.838,
+     67.931
+    ],
+    [
+     "Herz",
+     67.965,
+     68.302
+    ],
+    [
+     "von",
+     68.36,
+     68.499
+    ],
+    [
+     "Langzeitnutzern",
+     68.523,
+     69.289
+    ],
+    [
+     "schwächer.",
+     69.312,
+     69.644
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "scene": 3,
+   "cap": "In Leberzellen blockiert Nandrolon die Atmungskette gleich an zwei Stellen. Die freien Radikale steigen.",
+   "say": "In [[ lˈeːbɜtsˌɛlən ]] blockiert [[ nandroːlˈoːn ]] die Atmungskette gleich an zwei Stellen. Die freien Radikale steigen.",
+   "score": 0.989,
+   "asr": "In Leberzellen blockiert Nandrolon die Atmuskette gleich an zwei Stellen, die freien Radikale steigen.",
+   "emph": [
+    "zwei",
+    "steigen."
+   ],
+   "start": 69.868,
+   "end": 75.369,
+   "words": [
+    [
+     "In",
+     69.942,
+     70.07
+    ],
+    [
+     "Leberzellen",
+     70.105,
+     70.697
+    ],
+    [
+     "blockiert",
+     70.743,
+     71.208
+    ],
+    [
+     "Nandrolon",
+     71.254,
+     71.719
+    ],
+    [
+     "die",
+     71.742,
+     71.823
+    ],
+    [
+     "Atmungskette",
+     71.87,
+     72.439
+    ],
+    [
+     "gleich",
+     72.52,
+     72.822
+    ],
+    [
+     "an",
+     72.856,
+     72.961
+    ],
+    [
+     "zwei",
+     72.996,
+     73.302
+    ],
+    [
+     "Stellen.",
+     73.349,
+     73.697
+    ],
+    [
+     "Die",
+     73.942,
+     74.046
+    ],
+    [
+     "freien",
+     74.092,
+     74.406
+    ],
+    [
+     "Radikale",
+     74.452,
+     74.882
+    ],
+    [
+     "steigen.",
+     74.917,
+     75.3
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "scene": 3,
+   "cap": "Im Gehirn flutet zu viel Testosteron Nervenzellen mit Kalzium, bis sie sterben. Auch das im Labor.",
+   "say": "Im Gehirn flutet zu viel [[ tˌɛstoːsteːrˈoːn ]] [[ nˈɛɾfəntsˌɛlən ]] mit Kalzium, bis sie sterben. Auch das im [[ labˈoːɾ. ]]",
+   "score": 0.975,
+   "asr": "Im Gehirn flutet zu viel Testosteron-Nervenzellen mit Calcium, bis sie sterben, auch das im Labor.",
+   "emph": [
+    "Gehirn",
+    "Kalzium,"
+   ],
+   "start": 75.529,
+   "end": 80.776,
+   "words": [
+    [
+     "Im",
+     75.564,
+     75.668
+    ],
+    [
+     "Gehirn",
+     75.703,
+     76.073
+    ],
+    [
+     "flutet",
+     76.108,
+     76.387
+    ],
+    [
+     "zu",
+     76.41,
+     76.538
+    ],
+    [
+     "viel",
+     76.584,
+     76.747
+    ],
+    [
+     "Testosteron",
+     76.782,
+     77.49
+    ],
+    [
+     "Nervenzellen",
+     77.525,
+     78.059
+    ],
+    [
+     "mit",
+     78.082,
+     78.175
+    ],
+    [
+     "Kalzium,",
+     78.222,
+     78.86
+    ],
+    [
+     "bis",
+     79.011,
+     79.092
+    ],
+    [
+     "sie",
+     79.127,
+     79.243
+    ],
+    [
+     "sterben.",
+     79.266,
+     79.615
+    ],
+    [
+     "Auch",
+     79.905,
+     80.045
+    ],
+    [
+     "das",
+     80.091,
+     80.196
+    ],
+    [
+     "im",
+     80.265,
+     80.347
+    ],
+    [
+     "Labor.",
+     80.381,
+     80.707
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "scene": 3,
+   "cap": "Und bei Langzeitnutzern gilt: Je höher die Gesamtdosis, desto schlechter das räumliche Gedächtnis.",
+   "say": "Und bei Langzeitnutzern gilt: Je höher die Gesamtdosis, desto schlechter das räumliche Gedächtnis.",
+   "score": 0.988,
+   "asr": "Und bei Langzeitnutzern gilt, je höher die Gesamtdose ist, desto schlechter das räumliche Gedächtnis.",
+   "emph": [
+    "höher",
+    "schlechter"
+   ],
+   "start": 80.936,
+   "end": 85.636,
+   "words": [
+    [
+     "Und",
+     80.973,
+     81.158
+    ],
+    [
+     "bei",
+     81.217,
+     81.333
+    ],
+    [
+     "Langzeitnutzern",
+     81.356,
+     82.052
+    ],
+    [
+     "gilt:",
+     82.099,
+     82.343
+    ],
+    [
+     "Je",
+     82.528,
+     82.61
+    ],
+    [
+     "höher",
+     82.645,
+     82.874
+    ],
+    [
+     "die",
+     82.909,
+     82.991
+    ],
+    [
+     "Gesamtdosis,",
+     83.025,
+     83.676
+    ],
+    [
+     "desto",
+     83.826,
+     84.082
+    ],
+    [
+     "schlechter",
+     84.129,
+     84.498
+    ],
+    [
+     "das",
+     84.522,
+     84.626
+    ],
+    [
+     "räumliche",
+     84.661,
+     85.033
+    ],
+    [
+     "Gedächtnis.",
+     85.056,
+     85.567
+    ]
+   ]
+  },
+  {
+   "id": "d1",
+   "scene": 4,
+   "cap": "Lässt sich NAD+ einfach auffüllen? Dafür gibt es drei Vorstufen.",
+   "say": "Lässt sich [[ ˌɛnˌaːdˈeː plˈʊs ]] einfach auffüllen? Dafür gibt es drei Vorstufen.",
+   "score": 1.0,
+   "asr": "Lässt sich NAD Plus einfach auffüllen? Dafür gibt es drei Vorstufen.",
+   "emph": [
+    "auffüllen?",
+    "drei"
+   ],
+   "start": 86.036,
+   "end": 89.851,
+   "words": [
+    [
+     "Lässt",
+     86.091,
+     86.312
+    ],
+    [
+     "sich",
+     86.358,
+     86.498
+    ],
+    [
+     "NAD+",
+     86.579,
+     87.136
+    ],
+    [
+     "einfach",
+     87.241,
+     87.496
+    ],
+    [
+     "auffüllen?",
+     87.578,
+     88.037
+    ],
+    [
+     "Dafür",
+     88.398,
+     88.676
+    ],
+    [
+     "gibt",
+     88.711,
+     88.874
+    ],
+    [
+     "es",
+     88.897,
+     88.967
+    ],
+    [
+     "drei",
+     89.013,
+     89.23
+    ],
+    [
+     "Vorstufen.",
+     89.265,
+     89.799
+    ]
+   ]
+  },
+  {
+   "id": "d2",
+   "scene": 4,
+   "cap": "Niacinamid, also Vitamin B3. Dazu NR und NMN.",
+   "say": "[[ niːaˌtsiːnamˈiːt, ]] also Vitamin B3. Dazu [[ ˌɛn ˈɛɾ ]] und [[ ˌɛnˌɛmˈɛn. ]]",
+   "score": 1.0,
+   "asr": "Niacinamid, also Vitamin B3, dazu N R und NmN.",
+   "emph": [
+    "Niacinamid,",
+    "NR",
+    "NMN."
+   ],
+   "start": 90.011,
+   "end": 94.141,
+   "words": [
+    [
+     "Niacinamid,",
+     90.063,
+     90.944
+    ],
+    [
+     "also",
+     91.211,
+     91.362
+    ],
+    [
+     "Vitamin",
+     91.385,
+     91.803
+    ],
+    [
+     "B3.",
+     91.85,
+     92.279
+    ],
+    [
+     "Dazu",
+     92.617,
+     92.953
+    ],
+    [
+     "NR",
+     93.035,
+     93.328
+    ],
+    [
+     "und",
+     93.433,
+     93.584
+    ],
+    [
+     "NMN.",
+     93.677,
+     94.085
+    ]
+   ]
+  },
+  {
+   "id": "d3",
+   "scene": 4,
+   "cap": "Alle landen im selben Recyclingweg. NR und NMN umgehen dabei den Engpass, das Enzym NAMPT.",
+   "say": "Alle landen im selben [[ risˈaɪklɪŋveːk. ]] [[ ˌɛn ˈɛɾ ]] und [[ ˌɛnˌɛmˈɛn ]] umgehen dabei den Engpass, das [[ ɛntsˈyːm ]] [[ ˌɛn ˌaː ˌɛm pˌeː tˈeː. ]]",
+   "score": 0.986,
+   "asr": "Alle landen im selben Recyclingweg. Nr und Enmen umgehen dabei den Engpass, das Enzym N AMPT.",
+   "emph": [
+    "Recyclingweg.",
+    "Engpass,"
+   ],
+   "start": 94.301,
+   "end": 100.233,
+   "words": [
+    [
+     "Alle",
+     94.404,
+     94.555
+    ],
+    [
+     "landen",
+     94.578,
+     94.915
+    ],
+    [
+     "im",
+     94.95,
+     95.008
+    ],
+    [
+     "selben",
+     95.054,
+     95.344
+    ],
+    [
+     "Recyclingweg.",
+     95.368,
+     96.095
+    ],
+    [
+     "NR",
+     96.479,
+     96.77
+    ],
+    [
+     "und",
+     96.862,
+     96.979
+    ],
+    [
+     "NMN",
+     97.071,
+     97.338
+    ],
+    [
+     "umgehen",
+     97.396,
+     97.745
+    ],
+    [
+     "dabei",
+     97.791,
+     98.035
+    ],
+    [
+     "den",
+     98.058,
+     98.198
+    ],
+    [
+     "Engpass,",
+     98.268,
+     98.624
+    ],
+    [
+     "das",
+     98.834,
+     98.95
+    ],
+    [
+     "Enzym",
+     98.996,
+     99.368
+    ],
+    [
+     "NAMPT.",
+     99.438,
+     100.192
+    ]
+   ]
+  },
+  {
+   "id": "d4",
+   "scene": 4,
+   "cap": "Und spannend: Training steigert NAMPT im Muskel. Bei Älteren um fast ein Drittel.",
+   "say": "Und spannend: Training steigert [[ ˌɛn ˌaː ˌɛm pˌeː tˈeː ]] im Muskel. Bei Älteren um fast ein Drittel.",
+   "score": 1.0,
+   "asr": "Und spannend, Training steigert NAMPT im Muskel. Bei älteren um fast ein Drittel.",
+   "emph": [
+    "Training",
+    "Drittel."
+   ],
+   "start": 100.393,
+   "end": 104.918,
+   "words": [
+    [
+     "Und",
+     100.436,
+     100.587
+    ],
+    [
+     "spannend:",
+     100.61,
+     100.97
+    ],
+    [
+     "Training",
+     101.144,
+     101.489
+    ],
+    [
+     "steigert",
+     101.547,
+     101.907
+    ],
+    [
+     "NAMPT",
+     102.0,
+     102.685
+    ],
+    [
+     "im",
+     102.708,
+     102.778
+    ],
+    [
+     "Muskel.",
+     102.813,
+     103.184
+    ],
+    [
+     "Bei",
+     103.417,
+     103.545
+    ],
+    [
+     "Älteren",
+     103.661,
+     103.997
+    ],
+    [
+     "um",
+     104.021,
+     104.079
+    ],
+    [
+     "fast",
+     104.102,
+     104.346
+    ],
+    [
+     "ein",
+     104.369,
+     104.485
+    ],
+    [
+     "Drittel.",
+     104.509,
+     104.853
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 5,
+   "cap": "Was zeigen Studien am Menschen? NMN und NR heben NAD+ im Blut, und zwar zuverlässig.",
+   "say": "Was zeigen Studien am Menschen? [[ ˌɛnˌɛmˈɛn ]] und [[ ˌɛn ˈɛɾ ]] heben [[ ˌɛnˌaːdˈeː plˈʊs ]] im Blut, und zwar zuverlässig.",
+   "score": 1.0,
+   "asr": "Was zeigen Studien am Menschen? NMN und NR heben NAD plus im Blut und zwar zuverlässig.",
+   "emph": [
+    "Menschen?",
+    "zuverlässig."
+   ],
+   "start": 105.318,
+   "end": 111.085,
+   "words": [
+    [
+     "Was",
+     105.359,
+     105.568
+    ],
+    [
+     "zeigen",
+     105.614,
+     105.974
+    ],
+    [
+     "Studien",
+     105.998,
+     106.45
+    ],
+    [
+     "am",
+     106.497,
+     106.555
+    ],
+    [
+     "Menschen?",
+     106.59,
+     106.947
+    ],
+    [
+     "NMN",
+     107.296,
+     107.61
+    ],
+    [
+     "und",
+     107.691,
+     107.842
+    ],
+    [
+     "NR",
+     107.935,
+     108.26
+    ],
+    [
+     "heben",
+     108.283,
+     108.527
+    ],
+    [
+     "NAD+",
+     108.608,
+     109.235
+    ],
+    [
+     "im",
+     109.293,
+     109.363
+    ],
+    [
+     "Blut,",
+     109.386,
+     109.653
+    ],
+    [
+     "und",
+     109.769,
+     109.955
+    ],
+    [
+     "zwar",
+     110.094,
+     110.28
+    ],
+    [
+     "zuverlässig.",
+     110.315,
+     111.03
+    ]
+   ]
+  },
+  {
+   "id": "e2",
+   "scene": 5,
+   "cap": "Bei älteren Männern veränderte NR den NAD-Stoffwechsel im Muskel, und Entzündungswerte sanken.",
+   "say": "Bei älteren Männern veränderte [[ ˌɛn ˈɛɾ ]] den [[ ˌɛnˌaːdˈeː ]] Stoffwechsel im Muskel, und Entzündungswerte sanken.",
+   "score": 0.994,
+   "asr": "Bei älteren Männern veränderte in R den NAD-Stoffwechsel im Muskel und Entzündungswerte sanken.",
+   "emph": [
+    "sanken."
+   ],
+   "start": 111.245,
+   "end": 116.27,
+   "words": [
+    [
+     "Bei",
+     111.268,
+     111.396
+    ],
+    [
+     "älteren",
+     111.5,
+     111.814
+    ],
+    [
+     "Männern",
+     111.849,
+     112.127
+    ],
+    [
+     "veränderte",
+     112.185,
+     112.638
+    ],
+    [
+     "NR",
+     112.708,
+     112.986
+    ],
+    [
+     "den",
+     113.01,
+     113.137
+    ],
+    [
+     "NAD-Stoffwechsel",
+     113.219,
+     114.206
+    ],
+    [
+     "im",
+     114.264,
+     114.31
+    ],
+    [
+     "Muskel,",
+     114.333,
+     114.705
+    ],
+    [
+     "und",
+     114.879,
+     115.041
+    ],
+    [
+     "Entzündungswerte",
+     115.111,
+     115.75
+    ],
+    [
+     "sanken.",
+     115.796,
+     116.204
+    ]
+   ]
+  },
+  {
+   "id": "e3",
+   "scene": 5,
+   "cap": "Aber die Mitochondrien arbeiteten nicht besser.",
+   "say": "Aber die [[ mitoxˈɔndriən ]] arbeiteten nicht besser.",
+   "score": 1.0,
+   "asr": "Aber die Mitochondrien arbeiteten nicht besser.",
+   "emph": [
+    "nicht"
+   ],
+   "start": 116.43,
+   "end": 118.46,
+   "words": [
+    [
+     "Aber",
+     116.511,
+     116.627
+    ],
+    [
+     "die",
+     116.662,
+     116.778
+    ],
+    [
+     "Mitochondrien",
+     116.802,
+     117.278
+    ],
+    [
+     "arbeiteten",
+     117.405,
+     117.846
+    ],
+    [
+     "nicht",
+     117.87,
+     118.099
+    ],
+    [
+     "besser.",
+     118.123,
+     118.401
+    ]
+   ]
+  },
+  {
+   "id": "e4",
+   "scene": 5,
+   "cap": "Bei Frauen mit Prädiabetes verbesserte NMN die Insulinwirkung im Muskel um ein Viertel.",
+   "say": "Bei Frauen mit Prädiabetes verbesserte [[ ˌɛnˌɛmˈɛn ]] die [[ ɪnzuːlˈiːnvɪɾkʊŋ ]] im Muskel um ein Viertel.",
+   "score": 1.0,
+   "asr": "Bei Frauen mit Prädiabetes verbesserte NMN die Insulinwirkung im Muskel um ein Viertel.",
+   "emph": [
+    "Viertel."
+   ],
+   "start": 118.62,
+   "end": 123.148,
+   "words": [
+    [
+     "Bei",
+     118.655,
+     118.783
+    ],
+    [
+     "Frauen",
+     118.852,
+     119.247
+    ],
+    [
+     "mit",
+     119.282,
+     119.386
+    ],
+    [
+     "Prädiabetes",
+     119.421,
+     120.013
+    ],
+    [
+     "verbesserte",
+     120.06,
+     120.536
+    ],
+    [
+     "NMN",
+     120.629,
+     120.965
+    ],
+    [
+     "die",
+     121.0,
+     121.07
+    ],
+    [
+     "Insulinwirkung",
+     121.105,
+     121.871
+    ],
+    [
+     "im",
+     121.94,
+     122.01
+    ],
+    [
+     "Muskel",
+     122.057,
+     122.393
+    ],
+    [
+     "um",
+     122.44,
+     122.521
+    ],
+    [
+     "ein",
+     122.544,
+     122.683
+    ],
+    [
+     "Viertel.",
+     122.719,
+     123.127
+    ]
+   ]
+  },
+  {
+   "id": "e5",
+   "scene": 5,
+   "cap": "Dass es das Leben verlängert oder Anabolika-Schäden repariert? Dafür gibt es beim Menschen keinen Beleg.",
+   "say": "Dass es das Leben verlängert oder [[ anabˈoːlika ]] Schäden repariert? Dafür gibt es beim Menschen keinen Beleg.",
+   "score": 0.983,
+   "asr": "dass es das Leben verlängert oder anabolikerschäden repariert. Dafür gibt es beim Menschen keinen Beleg.",
+   "emph": [
+    "verlängert",
+    "repariert?",
+    "keinen"
+   ],
+   "start": 123.308,
+   "end": 128.724,
+   "words": [
+    [
+     "Dass",
+     123.343,
+     123.482
+    ],
+    [
+     "es",
+     123.529,
+     123.598
+    ],
+    [
+     "das",
+     123.645,
+     123.796
+    ],
+    [
+     "Leben",
+     123.854,
+     124.132
+    ],
+    [
+     "verlängert",
+     124.167,
+     124.601
+    ],
+    [
+     "oder",
+     124.741,
+     124.915
+    ],
+    [
+     "Anabolika-Schäden",
+     124.938,
+     125.797
+    ],
+    [
+     "repariert?",
+     125.832,
+     126.33
+    ],
+    [
+     "Dafür",
+     126.807,
+     127.143
+    ],
+    [
+     "gibt",
+     127.178,
+     127.364
+    ],
+    [
+     "es",
+     127.399,
+     127.457
+    ],
+    [
+     "beim",
+     127.503,
+     127.631
+    ],
+    [
+     "Menschen",
+     127.666,
+     127.968
+    ],
+    [
+     "keinen",
+     128.015,
+     128.32
+    ],
+    [
+     "Beleg.",
+     128.356,
+     128.669
+    ]
+   ]
+  },
+  {
+   "id": "f1",
+   "scene": 6,
+   "cap": "Mythos: Niacinamid bremst deine Langlebigkeits-Enzyme. Das ist vor allem ein Reagenzglas-Befund.",
+   "say": "[[ mˈyːtɔs: ]] [[ niːaˌtsiːnamˈiːt ]] bremst deine Langlebigkeits [[ ɛntsˈyːmə. ]] Das ist vor allem ein Reagenzglas-Befund.",
+   "score": 0.975,
+   "asr": "Mythos Yacinamid bremst eine Langlebigkeitsenzyme. Das ist vor allem ein Reagenzglasbefund.",
+   "emph": [
+    "Mythos:",
+    "Reagenzglas-Befund."
+   ],
+   "start": 129.124,
+   "end": 134.77,
+   "words": [
+    [
+     "Mythos:",
+     129.171,
+     129.668
+    ],
+    [
+     "Niacinamid",
+     129.819,
+     130.493
+    ],
+    [
+     "bremst",
+     130.539,
+     130.76
+    ],
+    [
+     "deine",
+     130.783,
+     130.946
+    ],
+    [
+     "Langlebigkeits-Enzyme.",
+     130.98,
+     132.176
+    ],
+    [
+     "Das",
+     132.676,
+     132.804
+    ],
+    [
+     "ist",
+     132.862,
+     132.978
+    ],
+    [
+     "vor",
+     133.024,
+     133.129
+    ],
+    [
+     "allem",
+     133.21,
+     133.396
+    ],
+    [
+     "ein",
+     133.454,
+     133.559
+    ],
+    [
+     "Reagenzglas-Befund.",
+     133.582,
+     134.705
+    ]
+   ]
+  },
+  {
+   "id": "f2",
+   "scene": 6,
+   "cap": "In der Zelle wird daraus schnell NAD+.",
+   "say": "In der Zelle wird daraus schnell [[ ˌɛnˌaːdˈeː plˈʊs. ]]",
+   "score": 1.0,
+   "asr": "In der Zelle wird daraus schnell NAD Plus.",
+   "emph": [
+    "NAD+."
+   ],
+   "start": 134.93,
+   "end": 137.206,
+   "words": [
+    [
+     "In",
+     134.971,
+     135.041
+    ],
+    [
+     "der",
+     135.075,
+     135.18
+    ],
+    [
+     "Zelle",
+     135.226,
+     135.551
+    ],
+    [
+     "wird",
+     135.598,
+     135.749
+    ],
+    [
+     "daraus",
+     135.795,
+     136.132
+    ],
+    [
+     "schnell",
+     136.19,
+     136.399
+    ],
+    [
+     "NAD+.",
+     136.481,
+     137.131
+    ]
+   ]
+  },
+  {
+   "id": "f3",
+   "scene": 6,
+   "cap": "Echtes Risiko: zu viel B3. Überschüssiges Niacin wird zu 4PY abgebaut.",
+   "say": "Echtes Risiko: zu viel B3. Überschüssiges [[ niːaˈtsiːn ]] wird zu [[ fˈiːɾ pˈeː ˈʏpsilɔn ]] abgebaut.",
+   "score": 0.976,
+   "asr": "Echtes Risiko, zu viel B3. Überschüssiges Nazin wird zu 4PY abgebaut.",
+   "emph": [
+    "Echtes",
+    "4PY"
+   ],
+   "start": 137.366,
+   "end": 142.779,
+   "words": [
+    [
+     "Echtes",
+     137.465,
+     137.733
+    ],
+    [
+     "Risiko:",
+     137.78,
+     138.29
+    ],
+    [
+     "zu",
+     138.616,
+     138.732
+    ],
+    [
+     "viel",
+     138.766,
+     138.917
+    ],
+    [
+     "B3.",
+     138.941,
+     139.393
+    ],
+    [
+     "Überschüssiges",
+     139.673,
+     140.253
+    ],
+    [
+     "Niacin",
+     140.288,
+     140.718
+    ],
+    [
+     "wird",
+     140.799,
+     140.996
+    ],
+    [
+     "zu",
+     141.031,
+     141.182
+    ],
+    [
+     "4PY",
+     141.24,
+     142.185
+    ],
+    [
+     "abgebaut.",
+     142.266,
+     142.708
+    ]
+   ]
+  },
+  {
+   "id": "f4",
+   "scene": 6,
+   "cap": "Und hohe 4PY-Werte gingen mit mehr Herzinfarkten und Schlaganfällen einher.",
+   "say": "Und hohe [[ fˈiːɾ pˈeː ˈʏpsilɔn ]] Werte gingen mit mehr Herzinfarkten und Schlaganfällen einher.",
+   "score": 0.992,
+   "asr": "Und hohe vier p Werte gingen mit mehr Herzinfarkten und Schlaganfällen einher.",
+   "emph": [
+    "Herzinfarkten",
+    "Schlaganfällen"
+   ],
+   "start": 142.939,
+   "end": 147.558,
+   "words": [
+    [
+     "Und",
+     142.98,
+     143.12
+    ],
+    [
+     "hohe",
+     143.143,
+     143.34
+    ],
+    [
+     "4PY-Werte",
+     143.375,
+     144.559
+    ],
+    [
+     "gingen",
+     144.606,
+     144.884
+    ],
+    [
+     "mit",
+     144.919,
+     145.012
+    ],
+    [
+     "mehr",
+     145.059,
+     145.268
+    ],
+    [
+     "Herzinfarkten",
+     145.291,
+     146.21
+    ],
+    [
+     "und",
+     146.326,
+     146.431
+    ],
+    [
+     "Schlaganfällen",
+     146.478,
+     147.116
+    ],
+    [
+     "einher.",
+     147.174,
+     147.511
+    ]
+   ]
+  },
+  {
+   "id": "g1",
+   "scene": 7,
+   "cap": "Zur Rechtslage: NR ist seit 2020 zugelassen. NMN ab Januar, nur für Erwachsene, mit Höchstmenge, und anfangs von nur einem Hersteller.",
+   "say": "Zur Rechtslage: [[ ˌɛn ˈɛɾ ]] ist seit [[ tsvaɪtaʊzəntsvˈantsɪç ]] zugelassen. [[ ˌɛnˌɛmˈɛn ]] ab [[ jˈanuːˌɑːɾ, ]] nur für Erwachsene, mit Höchstmenge, und anfangs von nur [[ ˈaɪnəm ]] Hersteller.",
+   "score": 0.988,
+   "asr": "Zur Rechtslage NR ist seit 2020 zugelassen. NMN App Januar nur für Erwachsene mit Höchstmenge und anfangs von nur einem Hersteller.",
+   "emph": [
+    "Erwachsene,",
+    "Höchstmenge,",
+    "einem"
+   ],
+   "start": 147.958,
+   "end": 156.365,
+   "words": [
+    [
+     "Zur",
+     148.011,
+     148.208
+    ],
+    [
+     "Rechtslage:",
+     148.232,
+     148.847
+    ],
+    [
+     "NR",
+     149.125,
+     149.416
+    ],
+    [
+     "ist",
+     149.497,
+     149.613
+    ],
+    [
+     "seit",
+     149.636,
+     149.764
+    ],
+    [
+     "2020",
+     149.787,
+     150.588
+    ],
+    [
+     "zugelassen.",
+     150.681,
+     151.169
+    ],
+    [
+     "NMN",
+     151.715,
+     152.005
+    ],
+    [
+     "ab",
+     152.087,
+     152.18
+    ],
+    [
+     "Januar,",
+     152.203,
+     152.609
+    ],
+    [
+     "nur",
+     152.772,
+     152.969
+    ],
+    [
+     "für",
+     152.992,
+     153.085
+    ],
+    [
+     "Erwachsene,",
+     153.109,
+     153.644
+    ],
+    [
+     "mit",
+     153.772,
+     153.889
+    ],
+    [
+     "Höchstmenge,",
+     153.912,
+     154.563
+    ],
+    [
+     "und",
+     154.714,
+     154.842
+    ],
+    [
+     "anfangs",
+     154.946,
+     155.248
+    ],
+    [
+     "von",
+     155.271,
+     155.364
+    ],
+    [
+     "nur",
+     155.411,
+     155.573
+    ],
+    [
+     "einem",
+     155.643,
+     155.834
+    ],
+    [
+     "Hersteller.",
+     155.858,
+     156.299
+    ]
+   ]
+  },
+  {
+   "id": "g2",
+   "scene": 7,
+   "cap": "Fazit: Was nachweislich neue Kraftwerke baut, kommt nicht aus der Dose. Es ist Training.",
+   "say": "[[ fˈaːtsɪt: ]] Was nachweislich neue Kraftwerke baut, kommt nicht aus der Dose. Es ist Training.",
+   "score": 0.993,
+   "asr": "Fazit, was nachweislich neue Kraftwerke baut, kommt nichts aus der Dose. Es ist Training.",
+   "emph": [
+    "Fazit:",
+    "Training."
+   ],
+   "start": 156.525,
+   "end": 161.415,
+   "words": [
+    [
+     "Fazit:",
+     156.596,
+     157.017
+    ],
+    [
+     "Was",
+     157.226,
+     157.342
+    ],
+    [
+     "nachweislich",
+     157.388,
+     157.946
+    ],
+    [
+     "neue",
+     157.981,
+     158.166
+    ],
+    [
+     "Kraftwerke",
+     158.213,
+     158.677
+    ],
+    [
+     "baut,",
+     158.735,
+     159.002
+    ],
+    [
+     "kommt",
+     159.165,
+     159.362
+    ],
+    [
+     "nicht",
+     159.385,
+     159.571
+    ],
+    [
+     "aus",
+     159.629,
+     159.699
+    ],
+    [
+     "der",
+     159.722,
+     159.815
+    ],
+    [
+     "Dose.",
+     159.861,
+     160.14
+    ],
+    [
+     "Es",
+     160.71,
+     160.814
+    ],
+    [
+     "ist",
+     160.814,
+     160.953
+    ],
+    [
+     "Training.",
+     160.989,
+     161.345
+    ]
+   ]
+  },
+  {
+   "id": "g3",
+   "scene": 7,
+   "cap": "Welches Supplement soll ich als Nächstes zerlegen? Schreib es in die Kommentare!",
+   "say": "Welches [[ sˈaplɪmənt ]] soll ich als Nächstes zerlegen? Schreib es in die Kommentare!",
+   "score": 0.993,
+   "asr": "Welches Supplement soll ich als nächstes zerlegen? Schreibt es in die Kommentare.",
+   "emph": [
+    "zerlegen?",
+    "Kommentare!"
+   ],
+   "start": 161.575,
+   "end": 165.694,
+   "words": [
+    [
+     "Welches",
+     161.61,
+     161.994
+    ],
+    [
+     "Supplement",
+     162.017,
+     162.586
+    ],
+    [
+     "soll",
+     162.655,
+     162.841
+    ],
+    [
+     "ich",
+     162.899,
+     163.027
+    ],
+    [
+     "als",
+     163.085,
+     163.201
+    ],
+    [
+     "Nächstes",
+     163.247,
+     163.584
+    ],
+    [
+     "zerlegen?",
+     163.643,
+     164.14
+    ],
+    [
+     "Schreib",
+     164.466,
+     164.745
+    ],
+    [
+     "es",
+     164.78,
+     164.838
+    ],
+    [
+     "in",
+     164.861,
+     164.93
+    ],
+    [
+     "die",
+     164.965,
+     165.035
+    ],
+    [
+     "Kommentare!",
+     165.07,
+     165.619
+    ]
+   ]
+  }
+ ]
+}

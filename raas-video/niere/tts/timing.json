@@ -1,0 +1,1455 @@
+{
+ "total": 75.371,
+ "segments": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "cap": "Kreatinin zu hoch. Sind deine Nieren kaputt?",
+   "say": "[[ kreːatiːnˈiːn ]] zu hoch. Sind deine Nieren [[ kapˈʊt? ]]",
+   "score": 0.986,
+   "asr": "Kratinin zu hoch, sind deine Nieren kaputt?",
+   "emph": [
+    "kaputt?"
+   ],
+   "start": 0.12,
+   "end": 2.051,
+   "words": [
+    [
+     "Kreatinin",
+     0.173,
+     0.559
+    ],
+    [
+     "zu",
+     0.582,
+     0.703
+    ],
+    [
+     "hoch.",
+     0.725,
+     0.912
+    ],
+    [
+     "Sind",
+     1.067,
+     1.199
+    ],
+    [
+     "deine",
+     1.255,
+     1.409
+    ],
+    [
+     "Nieren",
+     1.431,
+     1.652
+    ],
+    [
+     "kaputt?",
+     1.685,
+     2.0
+    ]
+   ]
+  },
+  {
+   "id": "h2",
+   "scene": 0,
+   "cap": "Bei Kraftsportlern lügt dieser Wert oft. Und manchmal versteckt er echte Schäden.",
+   "say": "Bei [[ krˈaftʃpɔɾtlɜn ]] lügt dieser Wert oft. Und manchmal versteckt er echte Schäden.",
+   "score": 1.0,
+   "asr": "Bei Kraftsportlern lügt dieser Wert oft und manchmal versteckt er echte Schäden.",
+   "emph": [
+    "lügt",
+    "versteckt"
+   ],
+   "start": 2.141,
+   "end": 5.671,
+   "words": [
+    [
+     "Bei",
+     2.189,
+     2.343
+    ],
+    [
+     "Kraftsportlern",
+     2.387,
+     3.038
+    ],
+    [
+     "lügt",
+     3.061,
+     3.242
+    ],
+    [
+     "dieser",
+     3.286,
+     3.463
+    ],
+    [
+     "Wert",
+     3.485,
+     3.65
+    ],
+    [
+     "oft.",
+     3.728,
+     3.893
+    ],
+    [
+     "Und",
+     4.246,
+     4.323
+    ],
+    [
+     "manchmal",
+     4.379,
+     4.698
+    ],
+    [
+     "versteckt",
+     4.721,
+     5.06
+    ],
+    [
+     "er",
+     5.082,
+     5.148
+    ],
+    [
+     "echte",
+     5.204,
+     5.358
+    ],
+    [
+     "Schäden.",
+     5.391,
+     5.612
+    ]
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "cap": "Deine Nieren filtern jeden Tag rund 180 Liter aus deinem Blut.",
+   "say": "Deine Nieren filtern jeden Tag rund 180 Liter aus deinem Blut.",
+   "score": 1.0,
+   "asr": "Deine Nieren filtern jeden Tag rund 180 Liter aus deinem Blut.",
+   "emph": [
+    "180",
+    "Liter"
+   ],
+   "start": 5.931,
+   "end": 9.243,
+   "words": [
+    [
+     "Deine",
+     5.972,
+     6.16
+    ],
+    [
+     "Nieren",
+     6.182,
+     6.447
+    ],
+    [
+     "filtern",
+     6.469,
+     6.756
+    ],
+    [
+     "jeden",
+     6.778,
+     6.987
+    ],
+    [
+     "Tag",
+     7.02,
+     7.219
+    ],
+    [
+     "rund",
+     7.263,
+     7.406
+    ],
+    [
+     "180",
+     7.473,
+     8.334
+    ],
+    [
+     "Liter",
+     8.356,
+     8.574
+    ],
+    [
+     "aus",
+     8.618,
+     8.718
+    ],
+    [
+     "deinem",
+     8.74,
+     8.927
+    ],
+    [
+     "Blut.",
+     8.96,
+     9.192
+    ]
+   ]
+  },
+  {
+   "id": "a2",
+   "scene": 1,
+   "cap": "Wie gut, schätzt das Labor über Kreatinin, ein Abfallprodukt deiner Muskeln.",
+   "say": "Wie gut, schätzt das [[ labˈoːɾ ]] über [[ kreːatiːnˈiːn, ]] ein Abfallprodukt deiner Muskeln.",
+   "score": 0.992,
+   "asr": "Wie gut schätzt das Labor über Kratinin ein Abfallprodukt deiner Muskeln?",
+   "emph": [
+    "Kreatinin,",
+    "Muskeln."
+   ],
+   "start": 9.333,
+   "end": 12.804,
+   "words": [
+    [
+     "Wie",
+     9.374,
+     9.473
+    ],
+    [
+     "gut,",
+     9.495,
+     9.727
+    ],
+    [
+     "schätzt",
+     9.925,
+     10.113
+    ],
+    [
+     "das",
+     10.157,
+     10.267
+    ],
+    [
+     "Labor",
+     10.3,
+     10.587
+    ],
+    [
+     "über",
+     10.642,
+     10.785
+    ],
+    [
+     "Kreatinin,",
+     10.819,
+     11.352
+    ],
+    [
+     "ein",
+     11.474,
+     11.606
+    ],
+    [
+     "Abfallprodukt",
+     11.683,
+     12.202
+    ],
+    [
+     "deiner",
+     12.224,
+     12.367
+    ],
+    [
+     "Muskeln.",
+     12.411,
+     12.738
+    ]
+   ]
+  },
+  {
+   "id": "a3",
+   "scene": 1,
+   "cap": "Das Problem: Mehr Muskeln, mehr Kreatinin. Die Formel glaubt dann, deine Nieren filtern schlechter.",
+   "say": "Das Problem: Mehr Muskeln, mehr [[ kreːatiːnˈiːn. ]] Die Formel glaubt dann, deine Nieren filtern schlechter.",
+   "score": 0.981,
+   "asr": "Das Problem, mehr Muskeln, mehr Kratinin. Die Formel glaubt an, deine Nieren filtern schlechter.",
+   "emph": [
+    "Mehr",
+    "mehr",
+    "schlechter."
+   ],
+   "start": 12.894,
+   "end": 17.372,
+   "words": [
+    [
+     "Das",
+     12.927,
+     13.037
+    ],
+    [
+     "Problem:",
+     13.07,
+     13.501
+    ],
+    [
+     "Mehr",
+     13.633,
+     13.839
+    ],
+    [
+     "Muskeln,",
+     13.872,
+     14.236
+    ],
+    [
+     "mehr",
+     14.358,
+     14.515
+    ],
+    [
+     "Kreatinin.",
+     14.548,
+     14.968
+    ],
+    [
+     "Die",
+     15.188,
+     15.299
+    ],
+    [
+     "Formel",
+     15.332,
+     15.585
+    ],
+    [
+     "glaubt",
+     15.619,
+     15.806
+    ],
+    [
+     "dann,",
+     15.828,
+     15.972
+    ],
+    [
+     "deine",
+     16.181,
+     16.324
+    ],
+    [
+     "Nieren",
+     16.358,
+     16.6
+    ],
+    [
+     "filtern",
+     16.622,
+     16.909
+    ],
+    [
+     "schlechter.",
+     16.942,
+     17.318
+    ]
+   ]
+  },
+  {
+   "id": "a4",
+   "scene": 1,
+   "cap": "Auch Kreatin-Pulver und viel Fleisch heben den Wert, ohne dass die Niere schlechter arbeitet.",
+   "say": "Auch [[ kreːatˈiːn ]] Pulver und viel Fleisch heben den Wert, ohne dass die Niere schlechter arbeitet.",
+   "score": 0.993,
+   "asr": "Auch Kratinpulver und viel Fleisch heben den Wert, ohne dass die Niere schlechter arbeitet.",
+   "emph": [
+    "Kreatin-Pulver"
+   ],
+   "start": 17.462,
+   "end": 21.397,
+   "words": [
+    [
+     "Auch",
+     17.538,
+     17.681
+    ],
+    [
+     "Kreatin-Pulver",
+     17.704,
+     18.443
+    ],
+    [
+     "und",
+     18.499,
+     18.609
+    ],
+    [
+     "viel",
+     18.642,
+     18.797
+    ],
+    [
+     "Fleisch",
+     18.841,
+     19.15
+    ],
+    [
+     "heben",
+     19.183,
+     19.359
+    ],
+    [
+     "den",
+     19.381,
+     19.513
+    ],
+    [
+     "Wert,",
+     19.536,
+     19.745
+    ],
+    [
+     "ohne",
+     19.933,
+     20.076
+    ],
+    [
+     "dass",
+     20.109,
+     20.208
+    ],
+    [
+     "die",
+     20.241,
+     20.308
+    ],
+    [
+     "Niere",
+     20.341,
+     20.583
+    ],
+    [
+     "schlechter",
+     20.605,
+     20.881
+    ],
+    [
+     "arbeitet.",
+     20.98,
+     21.333
+    ]
+   ]
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "cap": "Der bessere Wert für dich: Cystatin C.",
+   "say": "Der bessere Wert für dich: [[ tsɪstatˈiːn ]] C.",
+   "score": 0.967,
+   "asr": "Der bessere Wert für dich Zystatin C.",
+   "emph": [
+    "Cystatin",
+    "C."
+   ],
+   "start": 21.657,
+   "end": 23.495,
+   "words": [
+    [
+     "Der",
+     21.709,
+     21.786
+    ],
+    [
+     "bessere",
+     21.83,
+     22.095
+    ],
+    [
+     "Wert",
+     22.128,
+     22.304
+    ],
+    [
+     "für",
+     22.326,
+     22.414
+    ],
+    [
+     "dich:",
+     22.448,
+     22.602
+    ],
+    [
+     "Cystatin",
+     22.79,
+     23.226
+    ],
+    [
+     "C.",
+     23.248,
+     23.49
+    ]
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "cap": "Das bilden fast alle Körperzellen, gleichmäßig, egal wie viel Muskeln du hast.",
+   "say": "Das bilden fast alle [[ kˈœɾpɜtsˌɛlən, ]] gleichmäßig, egal wie viel Muskeln du hast.",
+   "score": 0.992,
+   "asr": "Das bilden fast alle Körperzellen gleichmäßig, egal wie viele Muskeln du hast.",
+   "emph": [
+    "alle"
+   ],
+   "start": 23.585,
+   "end": 26.99,
+   "words": [
+    [
+     "Das",
+     23.607,
+     23.728
+    ],
+    [
+     "bilden",
+     23.761,
+     24.015
+    ],
+    [
+     "fast",
+     24.059,
+     24.269
+    ],
+    [
+     "alle",
+     24.357,
+     24.454
+    ],
+    [
+     "Körperzellen,",
+     24.487,
+     25.017
+    ],
+    [
+     "gleichmäßig,",
+     25.116,
+     25.59
+    ],
+    [
+     "egal",
+     25.689,
+     25.932
+    ],
+    [
+     "wie",
+     25.954,
+     26.064
+    ],
+    [
+     "viel",
+     26.098,
+     26.252
+    ],
+    [
+     "Muskeln",
+     26.296,
+     26.561
+    ],
+    [
+     "du",
+     26.594,
+     26.704
+    ],
+    [
+     "hast.",
+     26.737,
+     26.914
+    ]
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "cap": "In einer Studie hing Kreatinin klar mit der Muskelmasse zusammen. Cystatin C nicht.",
+   "say": "In einer Studie hing [[ kreːatiːnˈiːn ]] klar mit der Muskelmasse zusammen. [[ tsɪstatˈiːn ]] C nicht.",
+   "score": 0.978,
+   "asr": "In einer Studie hing Kratinin klar mit der Muskelmasse zusammen. Cistatin C nicht.",
+   "emph": [
+    "Muskelmasse",
+    "nicht."
+   ],
+   "start": 27.08,
+   "end": 30.813,
+   "words": [
+    [
+     "In",
+     27.128,
+     27.217
+    ],
+    [
+     "einer",
+     27.261,
+     27.382
+    ],
+    [
+     "Studie",
+     27.426,
+     27.757
+    ],
+    [
+     "hing",
+     27.79,
+     27.9
+    ],
+    [
+     "Kreatinin",
+     27.922,
+     28.364
+    ],
+    [
+     "klar",
+     28.408,
+     28.617
+    ],
+    [
+     "mit",
+     28.639,
+     28.705
+    ],
+    [
+     "der",
+     28.728,
+     28.794
+    ],
+    [
+     "Muskelmasse",
+     28.827,
+     29.3
+    ],
+    [
+     "zusammen.",
+     29.322,
+     29.686
+    ],
+    [
+     "Cystatin",
+     29.907,
+     30.326
+    ],
+    [
+     "C",
+     30.348,
+     30.502
+    ],
+    [
+     "nicht.",
+     30.536,
+     30.742
+    ]
+   ]
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "cap": "Die internationale Nieren-Leitlinie nennt Cystatin C deshalb ausdrücklich auch für Bodybuilder.",
+   "say": "Die internationale Nieren-Leitlinie nennt [[ tsɪstatˈiːn ]] C deshalb ausdrücklich auch für [[ bˈɔdibɪldɜ. ]]",
+   "score": 0.976,
+   "asr": "Die internationale Nierenleitlinie nennt sich Statin C deshalb ausdrücklich auch für Bodybuilder.",
+   "emph": [
+    "auch"
+   ],
+   "start": 30.903,
+   "end": 34.993,
+   "words": [
+    [
+     "Die",
+     30.936,
+     31.046
+    ],
+    [
+     "internationale",
+     31.102,
+     31.664
+    ],
+    [
+     "Nieren-Leitlinie",
+     31.686,
+     32.37
+    ],
+    [
+     "nennt",
+     32.392,
+     32.646
+    ],
+    [
+     "Cystatin",
+     32.668,
+     33.153
+    ],
+    [
+     "C",
+     33.197,
+     33.341
+    ],
+    [
+     "deshalb",
+     33.363,
+     33.638
+    ],
+    [
+     "ausdrücklich",
+     33.704,
+     34.146
+    ],
+    [
+     "auch",
+     34.234,
+     34.319
+    ],
+    [
+     "für",
+     34.341,
+     34.473
+    ],
+    [
+     "Bodybuilder.",
+     34.495,
+     34.936
+    ]
+   ]
+  },
+  {
+   "id": "b5",
+   "scene": 2,
+   "cap": "Aber Achtung: Kortison, Schilddrüse und Entzündungen können es verfälschen.",
+   "say": "Aber Achtung: [[ kɔɾtiːzˈoːn, ]] Schilddrüse und Entzündungen können es verfälschen.",
+   "score": 0.976,
+   "asr": "Aber Achtung, Portison, Schilddrüse und Entzündungen können es erfälschen.",
+   "emph": [
+    "Kortison,",
+    "Entzündungen"
+   ],
+   "start": 35.083,
+   "end": 38.622,
+   "words": [
+    [
+     "Aber",
+     35.149,
+     35.303
+    ],
+    [
+     "Achtung:",
+     35.391,
+     35.667
+    ],
+    [
+     "Kortison,",
+     35.888,
+     36.433
+    ],
+    [
+     "Schilddrüse",
+     36.555,
+     37.04
+    ],
+    [
+     "und",
+     37.117,
+     37.217
+    ],
+    [
+     "Entzündungen",
+     37.272,
+     37.805
+    ],
+    [
+     "können",
+     37.861,
+     38.048
+    ],
+    [
+     "es",
+     38.081,
+     38.125
+    ],
+    [
+     "verfälschen.",
+     38.147,
+     38.556
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "scene": 3,
+   "cap": "Und Harnstoff? Der entsteht beim Abbau von Eiweiß.",
+   "say": "Und [[ hˈaɾnʃtɔf? ]] Der entsteht beim [[ ˈapbaʊ ]] von Eiweiß.",
+   "score": 1.0,
+   "asr": "Und Harnstoff, der entsteht beim Abbau von Eiweiß.",
+   "emph": [
+    "Harnstoff?",
+    "Eiweiß."
+   ],
+   "start": 38.882,
+   "end": 41.388,
+   "words": [
+    [
+     "Und",
+     38.971,
+     39.07
+    ],
+    [
+     "Harnstoff?",
+     39.115,
+     39.539
+    ],
+    [
+     "Der",
+     39.749,
+     39.837
+    ],
+    [
+     "entsteht",
+     39.87,
+     40.19
+    ],
+    [
+     "beim",
+     40.245,
+     40.422
+    ],
+    [
+     "Abbau",
+     40.51,
+     40.731
+    ],
+    [
+     "von",
+     40.753,
+     40.874
+    ],
+    [
+     "Eiweiß.",
+     40.951,
+     41.303
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "scene": 3,
+   "cap": "Viel Protein, wenig Trinken, harte Diät: Harnstoff steigt. Allein sagt er über die Niere wenig.",
+   "say": "Viel Protein, wenig Trinken, harte [[ diˈɛːt: ]] [[ hˈaɾnʃtɔf ]] steigt. Allein sagt er über die Niere wenig.",
+   "score": 0.987,
+   "asr": "Viel Protein, wenig trinken, harte Diät, Handstoff steigt. Allein sagt er über die Niere wenig.",
+   "emph": [
+    "wenig."
+   ],
+   "start": 41.478,
+   "end": 46.398,
+   "words": [
+    [
+     "Viel",
+     41.521,
+     41.731
+    ],
+    [
+     "Protein,",
+     41.753,
+     42.194
+    ],
+    [
+     "wenig",
+     42.349,
+     42.558
+    ],
+    [
+     "Trinken,",
+     42.602,
+     42.988
+    ],
+    [
+     "harte",
+     43.077,
+     43.297
+    ],
+    [
+     "Diät:",
+     43.363,
+     43.617
+    ],
+    [
+     "Harnstoff",
+     43.838,
+     44.169
+    ],
+    [
+     "steigt.",
+     44.191,
+     44.488
+    ],
+    [
+     "Allein",
+     44.853,
+     45.117
+    ],
+    [
+     "sagt",
+     45.139,
+     45.338
+    ],
+    [
+     "er",
+     45.36,
+     45.437
+    ],
+    [
+     "über",
+     45.503,
+     45.625
+    ],
+    [
+     "die",
+     45.647,
+     45.724
+    ],
+    [
+     "Niere",
+     45.757,
+     45.978
+    ],
+    [
+     "wenig.",
+     46.011,
+     46.326
+    ]
+   ]
+  },
+  {
+   "id": "d1",
+   "scene": 4,
+   "cap": "Jetzt zu Anabolika. Eine Fallserie: zehn Kraftsportler mit Nierenschaden nach jahrelangem Konsum.",
+   "say": "Jetzt zu [[ anabˈoːlika. ]] Eine [[ fˈalzeːrɪə: ]] zehn [[ krˈaftʃpɔɾtlɜ ]] mit Nierenschaden nach jahrelangem [[ kɔnzˈuːm. ]]",
+   "score": 0.988,
+   "asr": "Jetzt zu Anabolika. Eine Fallserie. Zehn Kraftsportler mit nie ein Schaden nach jahrelangem Konsum.",
+   "emph": [],
+   "start": 46.658,
+   "end": 51.096,
+   "words": [
+    [
+     "Jetzt",
+     46.701,
+     46.877
+    ],
+    [
+     "zu",
+     46.91,
+     47.043
+    ],
+    [
+     "Anabolika.",
+     47.087,
+     47.561
+    ],
+    [
+     "Eine",
+     47.837,
+     47.958
+    ],
+    [
+     "Fallserie:",
+     47.992,
+     48.455
+    ],
+    [
+     "zehn",
+     48.642,
+     48.808
+    ],
+    [
+     "Kraftsportler",
+     48.841,
+     49.414
+    ],
+    [
+     "mit",
+     49.436,
+     49.547
+    ],
+    [
+     "Nierenschaden",
+     49.569,
+     50.065
+    ],
+    [
+     "nach",
+     50.098,
+     50.197
+    ],
+    [
+     "jahrelangem",
+     50.231,
+     50.661
+    ],
+    [
+     "Konsum.",
+     50.694,
+     51.025
+    ]
+   ]
+  },
+  {
+   "id": "d2",
+   "scene": 4,
+   "cap": "Neun hatten Narben in den Nierenfiltern.",
+   "say": "Neun hatten Narben in den Nierenfiltern.",
+   "score": 0.955,
+   "asr": "Neun hatten Namen in den Nierenfiltern.",
+   "emph": [
+    "Narben"
+   ],
+   "start": 51.186,
+   "end": 52.918,
+   "words": [
+    [
+     "Neun",
+     51.23,
+     51.451
+    ],
+    [
+     "hatten",
+     51.473,
+     51.693
+    ],
+    [
+     "Narben",
+     51.76,
+     52.002
+    ],
+    [
+     "in",
+     52.035,
+     52.079
+    ],
+    [
+     "den",
+     52.112,
+     52.223
+    ],
+    [
+     "Nierenfiltern.",
+     52.256,
+     52.829
+    ]
+   ]
+  },
+  {
+   "id": "d3",
+   "scene": 4,
+   "cap": "Vermutlich überlasten die Muskelmasse und die Hormone selbst die Filter.",
+   "say": "Vermutlich überlasten die Muskelmasse und die Hormone selbst die Filter.",
+   "score": 1.0,
+   "asr": "Vermutlich überlasten die Muskelmasse und die Hormone selbst die Filter.",
+   "emph": [
+    "Muskelmasse"
+   ],
+   "start": 53.008,
+   "end": 55.821,
+   "words": [
+    [
+     "Vermutlich",
+     53.03,
+     53.438
+    ],
+    [
+     "überlasten",
+     53.482,
+     53.857
+    ],
+    [
+     "die",
+     53.879,
+     53.957
+    ],
+    [
+     "Muskelmasse",
+     53.99,
+     54.547
+    ],
+    [
+     "und",
+     54.581,
+     54.691
+    ],
+    [
+     "die",
+     54.713,
+     54.79
+    ],
+    [
+     "Hormone",
+     54.812,
+     55.11
+    ],
+    [
+     "selbst",
+     55.143,
+     55.353
+    ],
+    [
+     "die",
+     55.375,
+     55.474
+    ],
+    [
+     "Filter.",
+     55.507,
+     55.761
+    ]
+   ]
+  },
+  {
+   "id": "d4",
+   "scene": 4,
+   "cap": "Und weil Kreatinin bei viel Muskeln sowieso hoch ist, fällt so ein Schaden leicht spät auf.",
+   "say": "Und weil [[ kreːatiːnˈiːn ]] bei viel Muskeln [[ zoviˈzoː ]] hoch ist, fällt so ein Schaden leicht spät auf.",
+   "score": 0.987,
+   "asr": "Und weil Kreatinin bei vielen Muskeln sowieso hoch ist, fällt so ein Schaden leicht spät auf.",
+   "emph": [
+    "spät"
+   ],
+   "start": 55.911,
+   "end": 59.75,
+   "words": [
+    [
+     "Und",
+     55.956,
+     56.088
+    ],
+    [
+     "weil",
+     56.11,
+     56.287
+    ],
+    [
+     "Kreatinin",
+     56.309,
+     56.772
+    ],
+    [
+     "bei",
+     56.816,
+     56.937
+    ],
+    [
+     "viel",
+     56.97,
+     57.136
+    ],
+    [
+     "Muskeln",
+     57.18,
+     57.478
+    ],
+    [
+     "sowieso",
+     57.5,
+     57.754
+    ],
+    [
+     "hoch",
+     57.776,
+     57.974
+    ],
+    [
+     "ist,",
+     58.018,
+     58.184
+    ],
+    [
+     "fällt",
+     58.316,
+     58.493
+    ],
+    [
+     "so",
+     58.515,
+     58.603
+    ],
+    [
+     "ein",
+     58.625,
+     58.702
+    ],
+    [
+     "Schaden",
+     58.757,
+     58.978
+    ],
+    [
+     "leicht",
+     59.0,
+     59.198
+    ],
+    [
+     "spät",
+     59.232,
+     59.425
+    ],
+    [
+     "auf.",
+     59.525,
+     59.701
+    ]
+   ]
+  },
+  {
+   "id": "d5",
+   "scene": 4,
+   "cap": "Nach dem Absetzen besserten sich die Werte bei den meisten. Einer landete an der Dialyse.",
+   "say": "Nach dem Absetzen besserten sich die Werte bei den meisten. Einer landete an der Dialyse.",
+   "score": 1.0,
+   "asr": "Nach dem Absetzen besserten sich die Werte bei den meisten. Einer landete an der Dialyse.",
+   "emph": [
+    "Dialyse."
+   ],
+   "start": 59.84,
+   "end": 63.664,
+   "words": [
+    [
+     "Nach",
+     59.889,
+     60.043
+    ],
+    [
+     "dem",
+     60.076,
+     60.198
+    ],
+    [
+     "Absetzen",
+     60.253,
+     60.65
+    ],
+    [
+     "besserten",
+     60.705,
+     61.025
+    ],
+    [
+     "sich",
+     61.047,
+     61.179
+    ],
+    [
+     "die",
+     61.201,
+     61.289
+    ],
+    [
+     "Werte",
+     61.311,
+     61.565
+    ],
+    [
+     "bei",
+     61.598,
+     61.664
+    ],
+    [
+     "den",
+     61.686,
+     61.797
+    ],
+    [
+     "meisten.",
+     61.819,
+     62.161
+    ],
+    [
+     "Einer",
+     62.338,
+     62.525
+    ],
+    [
+     "landete",
+     62.558,
+     62.911
+    ],
+    [
+     "an",
+     62.977,
+     63.032
+    ],
+    [
+     "der",
+     63.065,
+     63.143
+    ],
+    [
+     "Dialyse.",
+     63.165,
+     63.589
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 5,
+   "cap": "Merke: Bei viel Muskeln sagen Cystatin C und Eiweiß im Urin mehr als Kreatinin.",
+   "say": "Merke: Bei viel Muskeln sagen [[ tsɪstatˈiːn ]] C und Eiweiß im Urin mehr als [[ kreːatiːnˈiːn. ]]",
+   "score": 0.985,
+   "asr": "Merke, bei vielen Muskeln sagen Cystatin C und Eiweiß im Urin mehr als Kreatinin.",
+   "emph": [
+    "Cystatin",
+    "C",
+    "Eiweiß",
+    "Urin"
+   ],
+   "start": 63.924,
+   "end": 67.94,
+   "words": [
+    [
+     "Merke:",
+     63.977,
+     64.319
+    ],
+    [
+     "Bei",
+     64.551,
+     64.65
+    ],
+    [
+     "viel",
+     64.694,
+     64.893
+    ],
+    [
+     "Muskeln",
+     64.926,
+     65.268
+    ],
+    [
+     "sagen",
+     65.29,
+     65.488
+    ],
+    [
+     "Cystatin",
+     65.511,
+     65.91
+    ],
+    [
+     "C",
+     65.944,
+     66.198
+    ],
+    [
+     "und",
+     66.243,
+     66.353
+    ],
+    [
+     "Eiweiß",
+     66.431,
+     66.721
+    ],
+    [
+     "im",
+     66.766,
+     66.821
+    ],
+    [
+     "Urin",
+     66.854,
+     67.072
+    ],
+    [
+     "mehr",
+     67.094,
+     67.26
+    ],
+    [
+     "als",
+     67.304,
+     67.403
+    ],
+    [
+     "Kreatinin.",
+     67.425,
+     67.888
+    ]
+   ]
+  },
+  {
+   "id": "e2",
+   "scene": 5,
+   "cap": "Welche Werte soll ich als Nächstes erklären? Schreib's in die Kommentare.",
+   "say": "Welche Werte soll ich als Nächstes erklären? Schreib's in die Kommentare.",
+   "score": 1.0,
+   "asr": "Welche Werte soll ich als nächstes erklären? Schreib's in die Kommentare.",
+   "emph": [
+    "Kommentare."
+   ],
+   "start": 69.63,
+   "end": 72.771,
+   "words": [
+    [
+     "Welche",
+     69.671,
+     69.925
+    ],
+    [
+     "Werte",
+     69.958,
+     70.201
+    ],
+    [
+     "soll",
+     70.223,
+     70.355
+    ],
+    [
+     "ich",
+     70.388,
+     70.476
+    ],
+    [
+     "als",
+     70.521,
+     70.609
+    ],
+    [
+     "Nächstes",
+     70.642,
+     70.951
+    ],
+    [
+     "erklären?",
+     70.973,
+     71.359
+    ],
+    [
+     "Schreib's",
+     71.679,
+     72.021
+    ],
+    [
+     "in",
+     72.054,
+     72.098
+    ],
+    [
+     "die",
+     72.12,
+     72.186
+    ],
+    [
+     "Kommentare.",
+     72.209,
+     72.706
+    ]
+   ]
+  }
+ ]
+}

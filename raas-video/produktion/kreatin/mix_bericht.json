@@ -1,0 +1,40 @@
+{
+ "id": "kreatin",
+ "schritte": [
+  "Musik-Bibliothek leer → eingebaute Synth-Musik",
+  "TikTok-Fassung auf 2.2 Mbit/s verkleinert (Upload-Grenze 32 MB)"
+ ],
+ "musik_dramaturgie": {
+  "drop": "b1",
+  "bend": "e1",
+  "out": "e2",
+  "levels": [
+   [
+    "a1",
+    1
+   ],
+   [
+    "c1",
+    2
+   ],
+   [
+    "d1",
+    2
+   ],
+   [
+    "e1",
+    2
+   ]
+  ]
+ },
+ "musik": "synth",
+ "lautheit": "gain +3.37 dB -> {'input_i': '-14.27', 'input_tp': '-0.66', 'input_lra': '1.20'}",
+ "lufs": -14.3,
+ "datei": "/home/user/raas-video/produktion/kreatin/out/kreatin_tiktok.mp4",
+ "vorschau": "/home/user/raas-video/produktion/kreatin/out/vorschau.mp4",
+ "cover": "/home/user/raas-video/produktion/kreatin/out/cover.jpg",
+ "dauer_s": 95.17,
+ "groesse_mb": 26.9,
+ "vorschau_mb": 10.2,
+ "ok": true
+}

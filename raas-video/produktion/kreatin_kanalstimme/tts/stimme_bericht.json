@@ -1,0 +1,13 @@
+{
+ "dauer": 86.19,
+ "zeilen": 19,
+ "min_asr": 0.96,
+ "mittel_asr": 0.994,
+ "wpm_roh": 174.5,
+ "tempo_faktor": 1.0,
+ "schwach": [],
+ "rechenzeit_s": 97,
+ "stimme": "Kanalstimme · KI-Stimme des Nutzers",
+ "klangkette": "neutral",
+ "engine": "VoiceStudio / VoxCPM2"
+}

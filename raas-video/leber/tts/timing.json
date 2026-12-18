@@ -1,0 +1,1644 @@
+{
+ "total": 83.019,
+ "segments": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "cap": "Deine Leberwerte sind zu hoch, obwohl du kaum Alkohol trinkst?",
+   "say": "Deine Leberwerte sind zu hoch, obwohl du kaum [[ ˈalkohoːl ]] trinkst?",
+   "score": 1.0,
+   "asr": "Deine Leberwerte sind zu hoch, obwohl du kaum Alkohol trinkst.",
+   "emph": [
+    "Leberwerte"
+   ],
+   "start": 0.12,
+   "end": 2.782,
+   "words": [
+    [
+     "Deine",
+     0.153,
+     0.33
+    ],
+    [
+     "Leberwerte",
+     0.363,
+     0.896
+    ],
+    [
+     "sind",
+     0.93,
+     1.051
+    ],
+    [
+     "zu",
+     1.073,
+     1.161
+    ],
+    [
+     "hoch,",
+     1.183,
+     1.404
+    ],
+    [
+     "obwohl",
+     1.47,
+     1.702
+    ],
+    [
+     "du",
+     1.724,
+     1.801
+    ],
+    [
+     "kaum",
+     1.845,
+     2.01
+    ],
+    [
+     "Alkohol",
+     2.088,
+     2.385
+    ],
+    [
+     "trinkst?",
+     2.441,
+     2.716
+    ]
+   ]
+  },
+  {
+   "id": "h2",
+   "scene": 0,
+   "cap": "Das kann am Training liegen. Oder an Tabletten.",
+   "say": "Das kann am Training liegen. Oder an Tabletten.",
+   "score": 1.0,
+   "asr": "Das kann am Training liegen oder an Tabletten.",
+   "emph": [
+    "Training",
+    "Tabletten."
+   ],
+   "start": 2.872,
+   "end": 4.853,
+   "words": [
+    [
+     "Das",
+     2.905,
+     3.037
+    ],
+    [
+     "kann",
+     3.071,
+     3.192
+    ],
+    [
+     "am",
+     3.225,
+     3.302
+    ],
+    [
+     "Training",
+     3.336,
+     3.614
+    ],
+    [
+     "liegen.",
+     3.636,
+     3.89
+    ],
+    [
+     "Oder",
+     4.078,
+     4.243
+    ],
+    [
+     "an",
+     4.287,
+     4.365
+    ],
+    [
+     "Tabletten.",
+     4.398,
+     4.786
+    ]
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "cap": "ALT sitzt vor allem in Leberzellen. Gehen sie kaputt, landet es im Blut.",
+   "say": "[[ ˌaːˌɛltˈeː ]] sitzt vor allem in [[ lˈeːbɜtsˌɛlən. ]] Gehen sie [[ kapˈʊt, ]] landet es im Blut.",
+   "score": 0.982,
+   "asr": "ILT sitzt vor allem in Leberzellen. Gehen sie kaputt, landet es im Blut.",
+   "emph": [
+    "ALT",
+    "Blut."
+   ],
+   "start": 5.113,
+   "end": 8.468,
+   "words": [
+    [
+     "ALT",
+     5.179,
+     5.579
+    ],
+    [
+     "sitzt",
+     5.613,
+     5.811
+    ],
+    [
+     "vor",
+     5.844,
+     5.944
+    ],
+    [
+     "allem",
+     6.01,
+     6.131
+    ],
+    [
+     "in",
+     6.197,
+     6.263
+    ],
+    [
+     "Leberzellen.",
+     6.285,
+     6.738
+    ],
+    [
+     "Gehen",
+     6.936,
+     7.091
+    ],
+    [
+     "sie",
+     7.113,
+     7.19
+    ],
+    [
+     "kaputt,",
+     7.245,
+     7.576
+    ],
+    [
+     "landet",
+     7.731,
+     7.973
+    ],
+    [
+     "es",
+     7.995,
+     8.061
+    ],
+    [
+     "im",
+     8.106,
+     8.161
+    ],
+    [
+     "Blut.",
+     8.183,
+     8.413
+    ]
+   ]
+  },
+  {
+   "id": "a2",
+   "scene": 1,
+   "cap": "AST steckt zusätzlich in Muskeln und im Herz.",
+   "say": "[[ ˌaːˌɛstˈeː ]] steckt zusätzlich in Muskeln und im Herz.",
+   "score": 1.0,
+   "asr": "AST steckt zusätzlich in Muskeln und im Herz.",
+   "emph": [
+    "AST",
+    "Muskeln"
+   ],
+   "start": 8.558,
+   "end": 10.836,
+   "words": [
+    [
+     "AST",
+     8.613,
+     9.025
+    ],
+    [
+     "steckt",
+     9.048,
+     9.246
+    ],
+    [
+     "zusätzlich",
+     9.29,
+     9.676
+    ],
+    [
+     "in",
+     9.721,
+     9.787
+    ],
+    [
+     "Muskeln",
+     9.831,
+     10.207
+    ],
+    [
+     "und",
+     10.273,
+     10.405
+    ],
+    [
+     "im",
+     10.45,
+     10.505
+    ],
+    [
+     "Herz.",
+     10.538,
+     10.769
+    ]
+   ]
+  },
+  {
+   "id": "a3",
+   "scene": 1,
+   "cap": "Deshalb steigen beide nach hartem Training. In einer Studie noch eine Woche danach.",
+   "say": "Deshalb steigen beide nach hartem Training. In einer Studie noch eine Woche danach.",
+   "score": 1.0,
+   "asr": "Deshalb steigen beide nach hartem Training, in einer Studie noch eine Woche danach.",
+   "emph": [
+    "eine",
+    "Woche"
+   ],
+   "start": 10.926,
+   "end": 14.102,
+   "words": [
+    [
+     "Deshalb",
+     10.959,
+     11.235
+    ],
+    [
+     "steigen",
+     11.29,
+     11.566
+    ],
+    [
+     "beide",
+     11.599,
+     11.786
+    ],
+    [
+     "nach",
+     11.808,
+     11.908
+    ],
+    [
+     "hartem",
+     11.93,
+     12.183
+    ],
+    [
+     "Training.",
+     12.216,
+     12.503
+    ],
+    [
+     "In",
+     12.713,
+     12.779
+    ],
+    [
+     "einer",
+     12.823,
+     12.967
+    ],
+    [
+     "Studie",
+     13.011,
+     13.309
+    ],
+    [
+     "noch",
+     13.331,
+     13.43
+    ],
+    [
+     "eine",
+     13.474,
+     13.571
+    ],
+    [
+     "Woche",
+     13.593,
+     13.75
+    ],
+    [
+     "danach.",
+     13.784,
+     14.038
+    ]
+   ]
+  },
+  {
+   "id": "a4",
+   "scene": 1,
+   "cap": "GGT sitzt in Leber und Gallenwegen, nicht im Muskel. Es steigt bei Alkohol und wenn sich Galle staut.",
+   "say": "[[ ɡˌeːɡˌeːtˈeː ]] sitzt in Leber und Gallenwegen, nicht im Muskel. Es steigt bei [[ ˈalkohoːl ]] und wenn sich Galle staut.",
+   "score": 0.994,
+   "asr": "GGT sitzt in Leber und Gallenwegen, nicht im Muskeln. Es steigt bei Alkohol und wenn sich Galle staut.",
+   "emph": [
+    "GGT",
+    "Alkohol",
+    "staut."
+   ],
+   "start": 14.192,
+   "end": 18.992,
+   "words": [
+    [
+     "GGT",
+     14.243,
+     14.679
+    ],
+    [
+     "sitzt",
+     14.712,
+     14.922
+    ],
+    [
+     "in",
+     14.955,
+     15.021
+    ],
+    [
+     "Leber",
+     15.076,
+     15.352
+    ],
+    [
+     "und",
+     15.418,
+     15.54
+    ],
+    [
+     "Gallenwegen,",
+     15.562,
+     16.08
+    ],
+    [
+     "nicht",
+     16.168,
+     16.356
+    ],
+    [
+     "im",
+     16.389,
+     16.433
+    ],
+    [
+     "Muskel.",
+     16.455,
+     16.775
+    ],
+    [
+     "Es",
+     16.985,
+     17.073
+    ],
+    [
+     "steigt",
+     17.106,
+     17.393
+    ],
+    [
+     "bei",
+     17.426,
+     17.525
+    ],
+    [
+     "Alkohol",
+     17.592,
+     17.979
+    ],
+    [
+     "und",
+     18.046,
+     18.167
+    ],
+    [
+     "wenn",
+     18.189,
+     18.321
+    ],
+    [
+     "sich",
+     18.344,
+     18.454
+    ],
+    [
+     "Galle",
+     18.476,
+     18.641
+    ],
+    [
+     "staut.",
+     18.664,
+     18.942
+    ]
+   ]
+  },
+  {
+   "id": "a5",
+   "scene": 1,
+   "cap": "Deshalb wird oft die CK mitgemessen, der Muskelwert.",
+   "say": "Deshalb wird oft die [[ tsˌeːkˈaː ]] mitgemessen, der Muskelwert.",
+   "score": 1.0,
+   "asr": "Deshalb wird oft die CK mitgemessen, der Muskelwert.",
+   "emph": [
+    "CK"
+   ],
+   "start": 19.082,
+   "end": 21.594,
+   "words": [
+    [
+     "Deshalb",
+     19.134,
+     19.443
+    ],
+    [
+     "wird",
+     19.465,
+     19.597
+    ],
+    [
+     "oft",
+     19.685,
+     19.762
+    ],
+    [
+     "die",
+     19.785,
+     19.873
+    ],
+    [
+     "CK",
+     19.906,
+     20.27
+    ],
+    [
+     "mitgemessen,",
+     20.292,
+     20.777
+    ],
+    [
+     "der",
+     20.954,
+     21.031
+    ],
+    [
+     "Muskelwert.",
+     21.064,
+     21.527
+    ]
+   ]
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "cap": "Warum gerade Tabletten? Wegen des First Pass.",
+   "say": "Warum gerade Tabletten? Wegen des [[ fˈœːɾst ]] Pass.",
+   "score": 1.0,
+   "asr": "Warum gerade Tabletten? Wegen des First Pass.",
+   "emph": [
+    "First",
+    "Pass."
+   ],
+   "start": 21.854,
+   "end": 23.771,
+   "words": [
+    [
+     "Warum",
+     21.892,
+     22.101
+    ],
+    [
+     "gerade",
+     22.123,
+     22.333
+    ],
+    [
+     "Tabletten?",
+     22.388,
+     22.708
+    ],
+    [
+     "Wegen",
+     22.885,
+     23.061
+    ],
+    [
+     "des",
+     23.083,
+     23.172
+    ],
+    [
+     "First",
+     23.227,
+     23.433
+    ],
+    [
+     "Pass.",
+     23.466,
+     23.708
+    ]
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "cap": "Alles, was du schluckst, fließt vom Darm über die Pfortader zuerst durch die Leber.",
+   "say": "Alles, was du schluckst, fließt vom Darm über die Pfortader zuerst durch die Leber.",
+   "score": 0.992,
+   "asr": "Alles, was du schluckst, fließt vom Darm über die Pfortade zuerst durch die Leber.",
+   "emph": [
+    "zuerst"
+   ],
+   "start": 23.861,
+   "end": 27.29,
+   "words": [
+    [
+     "Alles,",
+     23.949,
+     24.159
+    ],
+    [
+     "was",
+     24.291,
+     24.401
+    ],
+    [
+     "du",
+     24.435,
+     24.512
+    ],
+    [
+     "schluckst,",
+     24.545,
+     24.854
+    ],
+    [
+     "fließt",
+     24.986,
+     25.295
+    ],
+    [
+     "vom",
+     25.328,
+     25.438
+    ],
+    [
+     "Darm",
+     25.471,
+     25.637
+    ],
+    [
+     "über",
+     25.681,
+     25.769
+    ],
+    [
+     "die",
+     25.791,
+     25.868
+    ],
+    [
+     "Pfortader",
+     25.901,
+     26.343
+    ],
+    [
+     "zuerst",
+     26.365,
+     26.704
+    ],
+    [
+     "durch",
+     26.737,
+     26.859
+    ],
+    [
+     "die",
+     26.892,
+     26.969
+    ],
+    [
+     "Leber.",
+     26.991,
+     27.234
+    ]
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "cap": "Und die baut normales Testosteron fast komplett ab, bevor es wirken kann.",
+   "say": "Und die baut normales [[ tˌɛstoːsteːrˈoːn ]] fast komplett ab, bevor es wirken kann.",
+   "score": 1.0,
+   "asr": "Und die baut normales Testosteron fast komplett ab, bevor es wirken kann.",
+   "emph": [
+    "komplett"
+   ],
+   "start": 27.38,
+   "end": 30.721,
+   "words": [
+    [
+     "Und",
+     27.421,
+     27.52
+    ],
+    [
+     "die",
+     27.553,
+     27.631
+    ],
+    [
+     "baut",
+     27.675,
+     27.862
+    ],
+    [
+     "normales",
+     27.884,
+     28.237
+    ],
+    [
+     "Testosteron",
+     28.27,
+     28.888
+    ],
+    [
+     "fast",
+     28.921,
+     29.108
+    ],
+    [
+     "komplett",
+     29.153,
+     29.468
+    ],
+    [
+     "ab,",
+     29.556,
+     29.644
+    ],
+    [
+     "bevor",
+     29.843,
+     30.119
+    ],
+    [
+     "es",
+     30.152,
+     30.207
+    ],
+    [
+     "wirken",
+     30.229,
+     30.45
+    ],
+    [
+     "kann.",
+     30.483,
+     30.659
+    ]
+   ]
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "cap": "Der Trick: eine Methylgruppe an Position 17. Das nennt man 17α-Alkylierung.",
+   "say": "Der Trick: eine [[ meːtˈyːlɡrʊpə ]] an Position 17. Das nennt man [[ zˈiːptseːn ˈalfa alkyːlˈiːrʊŋ. ]]",
+   "score": 0.987,
+   "asr": "Der Trick, eine Methylgruppe an Position 17, das nennt man 17-Alpha-Alkulierung.",
+   "emph": [
+    "Methylgruppe",
+    "17α-Alkylierung."
+   ],
+   "start": 30.811,
+   "end": 35.112,
+   "words": [
+    [
+     "Der",
+     30.856,
+     30.955
+    ],
+    [
+     "Trick:",
+     30.988,
+     31.22
+    ],
+    [
+     "eine",
+     31.396,
+     31.507
+    ],
+    [
+     "Methylgruppe",
+     31.54,
+     32.073
+    ],
+    [
+     "an",
+     32.118,
+     32.184
+    ],
+    [
+     "Position",
+     32.217,
+     32.68
+    ],
+    [
+     "17.",
+     32.702,
+     33.033
+    ],
+    [
+     "Das",
+     33.265,
+     33.386
+    ],
+    [
+     "nennt",
+     33.431,
+     33.585
+    ],
+    [
+     "man",
+     33.651,
+     33.739
+    ],
+    [
+     "17α-Alkylierung.",
+     33.762,
+     35.035
+    ]
+   ]
+  },
+  {
+   "id": "b5",
+   "scene": 2,
+   "cap": "Sie blockiert den Abbau. Der Wirkstoff überlebt die Leber und wirkt als Tablette.",
+   "say": "Sie blockiert den [[ ˈapbaʊ. ]] Der [[ vˈɪɾkʃtɔf ]] überlebt die Leber und wirkt als [[ tablˈɛtə. ]]",
+   "score": 0.992,
+   "asr": "Sie blockiert den Abbau. Der Wirkstoff überlebt die Leber und wirkt als Tablett.",
+   "emph": [
+    "blockiert"
+   ],
+   "start": 35.202,
+   "end": 38.655,
+   "words": [
+    [
+     "Sie",
+     35.262,
+     35.361
+    ],
+    [
+     "blockiert",
+     35.395,
+     35.758
+    ],
+    [
+     "den",
+     35.781,
+     35.88
+    ],
+    [
+     "Abbau.",
+     35.935,
+     36.167
+    ],
+    [
+     "Der",
+     36.432,
+     36.531
+    ],
+    [
+     "Wirkstoff",
+     36.564,
+     36.917
+    ],
+    [
+     "überlebt",
+     36.961,
+     37.281
+    ],
+    [
+     "die",
+     37.303,
+     37.369
+    ],
+    [
+     "Leber",
+     37.391,
+     37.7
+    ],
+    [
+     "und",
+     37.755,
+     37.865
+    ],
+    [
+     "wirkt",
+     37.888,
+     38.064
+    ],
+    [
+     "als",
+     38.119,
+     38.218
+    ],
+    [
+     "Tablette.",
+     38.274,
+     38.604
+    ]
+   ]
+  },
+  {
+   "id": "b6",
+   "scene": 2,
+   "cap": "Der Preis: Die Leber bekommt die volle Ladung ab.",
+   "say": "Der Preis: Die Leber bekommt die volle [[ lˈaːdʊŋ ]] ab.",
+   "score": 1.0,
+   "asr": "Der Preis, die Leber bekommt die volle Ladung ab.",
+   "emph": [
+    "volle",
+    "Ladung"
+   ],
+   "start": 38.745,
+   "end": 40.787,
+   "words": [
+    [
+     "Der",
+     38.795,
+     38.861
+    ],
+    [
+     "Preis:",
+     38.894,
+     39.269
+    ],
+    [
+     "Die",
+     39.435,
+     39.512
+    ],
+    [
+     "Leber",
+     39.534,
+     39.744
+    ],
+    [
+     "bekommt",
+     39.777,
+     40.019
+    ],
+    [
+     "die",
+     40.041,
+     40.119
+    ],
+    [
+     "volle",
+     40.141,
+     40.298
+    ],
+    [
+     "Ladung",
+     40.343,
+     40.573
+    ],
+    [
+     "ab.",
+     40.65,
+     40.727
+    ]
+   ]
+  },
+  {
+   "id": "b7",
+   "scene": 2,
+   "cap": "Testosteron-Undecanoat nimmt einen Umweg: in Fetttröpfchen über die Lymphe, an der Leber vorbei.",
+   "say": "[[ tˌɛstoːsteːrˈoːn ]] [[ ˌʊndeːkaːnoːˈaːt ]] nimmt einen Umweg: in [[ fˈɛt trˌœpfçən ]] über die [[ lˈymfə, ]] an der Leber vorbei.",
+   "score": 0.969,
+   "asr": "Testosteron und Kanorart nimmt einen Umweg in Fetttröpfchen über die Lymphe an der Leber vorbei.",
+   "emph": [
+    "Lymphe,"
+   ],
+   "start": 40.877,
+   "end": 45.278,
+   "words": [
+    [
+     "Testosteron-Undecanoat",
+     40.925,
+     42.116
+    ],
+    [
+     "nimmt",
+     42.139,
+     42.326
+    ],
+    [
+     "einen",
+     42.392,
+     42.536
+    ],
+    [
+     "Umweg:",
+     42.602,
+     42.966
+    ],
+    [
+     "in",
+     43.109,
+     43.153
+    ],
+    [
+     "Fetttröpfchen",
+     43.208,
+     43.716
+    ],
+    [
+     "über",
+     43.793,
+     43.903
+    ],
+    [
+     "die",
+     43.925,
+     44.003
+    ],
+    [
+     "Lymphe,",
+     44.036,
+     44.399
+    ],
+    [
+     "an",
+     44.532,
+     44.598
+    ],
+    [
+     "der",
+     44.62,
+     44.686
+    ],
+    [
+     "Leber",
+     44.708,
+     44.907
+    ],
+    [
+     "vorbei.",
+     44.94,
+     45.26
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "scene": 3,
+   "cap": "17α-alkylierte Steroide hängen mit vier Leberschäden zusammen.",
+   "say": "[[ zˈiːptseːn ˈalfa alkyːlˈiːɾtə ]] Steroide hängen mit vier Leberschäden zusammen.",
+   "score": 0.984,
+   "asr": "Siebzehn Alpha alkulierte Steroide hängen mit vier Leberschäden zusammen.",
+   "emph": [
+    "vier"
+   ],
+   "start": 45.538,
+   "end": 48.913,
+   "words": [
+    [
+     "17α-alkylierte",
+     45.599,
+     46.746
+    ],
+    [
+     "Steroide",
+     46.768,
+     47.198
+    ],
+    [
+     "hängen",
+     47.22,
+     47.54
+    ],
+    [
+     "mit",
+     47.595,
+     47.694
+    ],
+    [
+     "vier",
+     47.739,
+     47.944
+    ],
+    [
+     "Leberschäden",
+     47.967,
+     48.463
+    ],
+    [
+     "zusammen.",
+     48.496,
+     48.86
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "scene": 3,
+   "cap": "Leicht erhöhte Werte. Ein Gallenstau mit Gelbsucht. Blutgefüllte Hohlräume. Und Tumoren, meist gutartig, selten Krebs.",
+   "say": "Leicht erhöhte Werte. Ein Gallenstau mit [[ ɡˈɛlbzʊxt. ]] [[ blˈuːtɡəfʏltə ]] Hohlräume. Und Tumoren, meist gutartig, selten Krebs.",
+   "score": 0.995,
+   "asr": "Leicht erhöhte Werte. Ein Gallenstau mit Gelbsucht, Lutgefüllte Hohlräume und Tumoren meist gutartig, selten Krebs.",
+   "emph": [
+    "Gallenstau",
+    "Hohlräume.",
+    "Tumoren,"
+   ],
+   "start": 49.003,
+   "end": 54.952,
+   "words": [
+    [
+     "Leicht",
+     49.067,
+     49.277
+    ],
+    [
+     "erhöhte",
+     49.31,
+     49.608
+    ],
+    [
+     "Werte.",
+     49.63,
+     49.872
+    ],
+    [
+     "Ein",
+     50.17,
+     50.303
+    ],
+    [
+     "Gallenstau",
+     50.325,
+     50.749
+    ],
+    [
+     "mit",
+     50.783,
+     50.882
+    ],
+    [
+     "Gelbsucht.",
+     50.904,
+     51.345
+    ],
+    [
+     "Blutgefüllte",
+     51.511,
+     51.974
+    ],
+    [
+     "Hohlräume.",
+     52.018,
+     52.455
+    ],
+    [
+     "Und",
+     52.808,
+     52.885
+    ],
+    [
+     "Tumoren,",
+     52.919,
+     53.331
+    ],
+    [
+     "meist",
+     53.474,
+     53.684
+    ],
+    [
+     "gutartig,",
+     53.717,
+     54.169
+    ],
+    [
+     "selten",
+     54.324,
+     54.555
+    ],
+    [
+     "Krebs.",
+     54.588,
+     54.897
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "scene": 3,
+   "cap": "Der Gallenstau ist tückisch: Die GGT bleibt oft fast normal. Das Bilirubin schießt hoch.",
+   "say": "Der Gallenstau ist tückisch: Die [[ ɡˌeːɡˌeːtˈeː ]] bleibt oft fast normal. Das [[ biːliruːbˈiːn ]] schießt hoch.",
+   "score": 0.986,
+   "asr": "Der Gallenstau ist tickisch, die GGT bleibt oft fast normal. Das Bilirubin schießt hoch.",
+   "emph": [
+    "normal.",
+    "Bilirubin"
+   ],
+   "start": 55.042,
+   "end": 59.097,
+   "words": [
+    [
+     "Der",
+     55.075,
+     55.174
+    ],
+    [
+     "Gallenstau",
+     55.207,
+     55.627
+    ],
+    [
+     "ist",
+     55.66,
+     55.759
+    ],
+    [
+     "tückisch:",
+     55.814,
+     56.079
+    ],
+    [
+     "Die",
+     56.211,
+     56.277
+    ],
+    [
+     "GGT",
+     56.31,
+     56.685
+    ],
+    [
+     "bleibt",
+     56.73,
+     56.983
+    ],
+    [
+     "oft",
+     57.06,
+     57.204
+    ],
+    [
+     "fast",
+     57.226,
+     57.435
+    ],
+    [
+     "normal.",
+     57.458,
+     57.821
+    ],
+    [
+     "Das",
+     57.987,
+     58.097
+    ],
+    [
+     "Bilirubin",
+     58.12,
+     58.605
+    ],
+    [
+     "schießt",
+     58.638,
+     58.814
+    ],
+    [
+     "hoch.",
+     58.847,
+     59.046
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "scene": 3,
+   "cap": "In Spanien stieg der Anteil von Anabolika an allen Medikamenten-Leberschäden von unter einem auf acht Prozent.",
+   "say": "In Spanien stieg der Anteil von [[ anabˈoːlika ]] an allen Medikamenten-Leberschäden von unter [[ ˈaɪnəm ]] auf acht Prozent.",
+   "score": 1.0,
+   "asr": "In Spanien stieg der Anteil von Anabolika an allen Medikamenten Leberschäden von unter einem auf acht Prozent.",
+   "emph": [
+    "einem",
+    "acht"
+   ],
+   "start": 59.187,
+   "end": 64.168,
+   "words": [
+    [
+     "In",
+     59.255,
+     59.333
+    ],
+    [
+     "Spanien",
+     59.377,
+     59.796
+    ],
+    [
+     "stieg",
+     59.906,
+     60.105
+    ],
+    [
+     "der",
+     60.138,
+     60.237
+    ],
+    [
+     "Anteil",
+     60.292,
+     60.601
+    ],
+    [
+     "von",
+     60.634,
+     60.744
+    ],
+    [
+     "Anabolika",
+     60.788,
+     61.241
+    ],
+    [
+     "an",
+     61.296,
+     61.351
+    ],
+    [
+     "allen",
+     61.439,
+     61.594
+    ],
+    [
+     "Medikamenten-Leberschäden",
+     61.638,
+     62.752
+    ],
+    [
+     "von",
+     62.785,
+     62.895
+    ],
+    [
+     "unter",
+     62.961,
+     63.105
+    ],
+    [
+     "einem",
+     63.193,
+     63.375
+    ],
+    [
+     "auf",
+     63.408,
+     63.507
+    ],
+    [
+     "acht",
+     63.563,
+     63.695
+    ],
+    [
+     "Prozent.",
+     63.729,
+     64.104
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "scene": 3,
+   "cap": "Meist junge Männer um die 30. Bei extremem Bilirubin drohte sogar ein Nierenversagen.",
+   "say": "Meist junge Männer um die 30. Bei extremem [[ biːliruːbˈiːn ]] drohte sogar ein Nierenversagen.",
+   "score": 0.987,
+   "asr": "Meist junge Männer um die dreißig. Bei extremem Bilubin drohte sogar ein Nierenversagen.",
+   "emph": [
+    "Nierenversagen."
+   ],
+   "start": 64.258,
+   "end": 68.481,
+   "words": [
+    [
+     "Meist",
+     64.313,
+     64.556
+    ],
+    [
+     "junge",
+     64.633,
+     64.842
+    ],
+    [
+     "Männer",
+     64.887,
+     65.063
+    ],
+    [
+     "um",
+     65.096,
+     65.151
+    ],
+    [
+     "die",
+     65.184,
+     65.273
+    ],
+    [
+     "30.",
+     65.295,
+     65.703
+    ],
+    [
+     "Bei",
+     65.968,
+     66.089
+    ],
+    [
+     "extremem",
+     66.144,
+     66.541
+    ],
+    [
+     "Bilirubin",
+     66.563,
+     67.06
+    ],
+    [
+     "drohte",
+     67.082,
+     67.324
+    ],
+    [
+     "sogar",
+     67.38,
+     67.622
+    ],
+    [
+     "ein",
+     67.655,
+     67.755
+    ],
+    [
+     "Nierenversagen.",
+     67.788,
+     68.418
+    ]
+   ]
+  },
+  {
+   "id": "d1",
+   "scene": 4,
+   "cap": "Spritzen und Gele umgehen den First Pass. Leberschäden sind dort selten. Blutwerte und Herz trifft es trotzdem.",
+   "say": "Spritzen und [[ ɡˈeːlə ]] umgehen den [[ fˈœːɾst ]] Pass. Leberschäden sind dort selten. [[ blˈuːtvˌeːɾtə ]] und Herz trifft es trotzdem.",
+   "score": 0.978,
+   "asr": "Spritzen und Gele umgehen den Firstpass. Lebeschäden sind dort selten. Gut, Werte und Herz trifft es trotzdem.",
+   "emph": [
+    "selten."
+   ],
+   "start": 68.741,
+   "end": 73.876,
+   "words": [
+    [
+     "Spritzen",
+     68.763,
+     69.094
+    ],
+    [
+     "und",
+     69.171,
+     69.281
+    ],
+    [
+     "Gele",
+     69.315,
+     69.535
+    ],
+    [
+     "umgehen",
+     69.557,
+     69.866
+    ],
+    [
+     "den",
+     69.888,
+     69.987
+    ],
+    [
+     "First",
+     70.02,
+     70.252
+    ],
+    [
+     "Pass.",
+     70.285,
+     70.473
+    ],
+    [
+     "Leberschäden",
+     70.716,
+     71.223
+    ],
+    [
+     "sind",
+     71.245,
+     71.355
+    ],
+    [
+     "dort",
+     71.388,
+     71.543
+    ],
+    [
+     "selten.",
+     71.576,
+     71.879
+    ],
+    [
+     "Blutwerte",
+     72.21,
+     72.718
+    ],
+    [
+     "und",
+     72.762,
+     72.85
+    ],
+    [
+     "Herz",
+     72.894,
+     73.104
+    ],
+    [
+     "trifft",
+     73.137,
+     73.313
+    ],
+    [
+     "es",
+     73.346,
+     73.413
+    ],
+    [
+     "trotzdem.",
+     73.457,
+     73.821
+    ]
+   ]
+  },
+  {
+   "id": "d2",
+   "scene": 4,
+   "cap": "Gelbe Augen, dunkler Urin, starker Juckreiz? Dann sofort zum Arzt.",
+   "say": "Gelbe Augen, dunkler Urin, starker Juckreiz? Dann sofort zum Arzt.",
+   "score": 1.0,
+   "asr": "Gelbe Augen, dunkler Urin, starker Juckreiz, dann sofort zum Arzt.",
+   "emph": [
+    "Arzt."
+   ],
+   "start": 73.966,
+   "end": 77.273,
+   "words": [
+    [
+     "Gelbe",
+     73.999,
+     74.209
+    ],
+    [
+     "Augen,",
+     74.286,
+     74.517
+    ],
+    [
+     "dunkler",
+     74.749,
+     74.97
+    ],
+    [
+     "Urin,",
+     75.014,
+     75.334
+    ],
+    [
+     "starker",
+     75.455,
+     75.709
+    ],
+    [
+     "Juckreiz?",
+     75.753,
+     76.161
+    ],
+    [
+     "Dann",
+     76.349,
+     76.448
+    ],
+    [
+     "sofort",
+     76.47,
+     76.768
+    ],
+    [
+     "zum",
+     76.79,
+     76.911
+    ],
+    [
+     "Arzt.",
+     77.011,
+     77.229
+    ]
+   ]
+  },
+  {
+   "id": "d3",
+   "scene": 4,
+   "cap": "Teil drei: die Niere. Und warum Kreatinin bei Kraftsportlern lügt.",
+   "say": "Teil drei: die Niere. Und warum [[ kreːatiːnˈiːn ]] bei [[ krˈaftʃpɔɾtlɜn ]] lügt.",
+   "score": 0.991,
+   "asr": "Teil 3 Die Niere und warum Kratinin bei Kraftsportlern lügt.",
+   "emph": [
+    "Niere.",
+    "lügt."
+   ],
+   "start": 77.363,
+   "end": 80.419,
+   "words": [
+    [
+     "Teil",
+     77.431,
+     77.596
+    ],
+    [
+     "drei:",
+     77.618,
+     77.828
+    ],
+    [
+     "die",
+     78.015,
+     78.093
+    ],
+    [
+     "Niere.",
+     78.115,
+     78.357
+    ],
+    [
+     "Und",
+     78.523,
+     78.633
+    ],
+    [
+     "warum",
+     78.666,
+     78.876
+    ],
+    [
+     "Kreatinin",
+     78.909,
+     79.317
+    ],
+    [
+     "bei",
+     79.35,
+     79.483
+    ],
+    [
+     "Kraftsportlern",
+     79.516,
+     80.111
+    ],
+    [
+     "lügt.",
+     80.134,
+     80.363
+    ]
+   ]
+  }
+ ]
+}

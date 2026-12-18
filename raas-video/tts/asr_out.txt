@@ -1,0 +1,293 @@
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 22050
+   output_sample_rate: 16000
+
+a1  CAP: Das Renin-Angiotensin-Aldosteron-System, kurz RAAS, steuert Blutdruck, Salz- und Wasserhaushalt.
+     ASR: Das Renin-Angiotensin Adosterons dem Kurzras steuert Bluthoek, Salz und Wasserhaushand.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 22050
+   output_sample_rate: 16000
+
+a2  CAP: Genau hier greifen viele der wichtigsten Blutdruckmedikamente an.
+     ASR: Genau hier greifen viele der wichtigsten Bluktrob-Medikamente an.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 22050
+   output_sample_rate: 16000
+
+b1  CAP: Alles beginnt in der Niere.
+     ASR: Alles beginnt in der Niere.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 22050
+   output_sample_rate: 16000
+
+b2  CAP: Drei Signale lösen die Reninfreisetzung aus:
+     ASR: Drei Signale lösen die Reninfreisetzung aus.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 22050
+   output_sample_rate: 16000
+
+/project/sherpa-onnx/csrc/offline-whisper-greedy-search-decoder.cc:Decode:307 Warning: the decode stopped at the token limit (44 tokens for 7.45 s of audio, max_tokens_per_second=6, max_context_tokens=224) rather than at an end-of-text token. The text may be truncated. Set the per-stream options 'max_tokens_per_second' and/or 'max_context_tokens' to allow more tokens.
+b3  CAP: ein sinkender Druck in der zuführenden Arteriole, wenig Kochsalz an der Macula densa und Sympathikus-Impulse über Beta-1-Rezeptoren.
+     ASR: Ein sinkender Druck in der zuführenden Atriole wenig Kochsalz an der Make-O-Lar-Denser und zum Partikus-Himpulse über Beta-1-Re
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 22050
+   output_sample_rate: 16000
+
+/project/sherpa-onnx/csrc/offline-whisper-greedy-search-decoder.cc:Decode:307 Warning: the decode stopped at the token limit (23 tokens for 3.85 s of audio, max_tokens_per_second=6, max_context_tokens=224) rather than at an end-of-text token. The text may be truncated. Set the per-stream options 'max_tokens_per_second' and/or 'max_context_tokens' to allow more tokens.
+b4  CAP: Dann schütten die juxtaglomerulären Zellen das Enzym Renin ins Blut aus.
+     ASR: Dann schütten die Juxtaklomerulärenzellen das Enzymophänien ins Bl
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 22050
+   output_sample_rate: 16000
+
+c1  CAP: Renin spaltet Angiotensinogen, ein Eiweiß aus der Leber, zu Angiotensin I – zehn Aminosäuren lang und kaum wirksam.
+     ASR: Renine spaltet Angiotensinogen ein Eiweiß aus der Liebe zu Angiotensin 1, 10 Aminosuren lang und kaum wirksam.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 22050
+   output_sample_rate: 16000
+
+c2  CAP: Das Angiotensin-Konversionsenzym ACE sitzt vor allem auf dem Endothel der Lungenkapillaren.
+     ASR: Das Andiotensin von Versionsen-Zym ACE sitzt vor allem auf dem Endotel der Lungenkappelaren.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 22050
+   output_sample_rate: 16000
+
+c3  CAP: Es trennt zwei Aminosäuren ab – so entsteht Angiotensin II, das eigentliche Wirkhormon.
+     ASR: Es trennt zwei Aminosuren ab, so entsteht an die Utensin 2 das eigentliche Wehrkommun.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 22050
+   output_sample_rate: 16000
+
+c4  CAP: Nebenbei baut ACE auch das gefäßerweiternde Bradykinin ab.
+     ASR: Nebenbei baut ACE auch das Gefäßewahl Tende Pratikinien ab.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 22050
+   output_sample_rate: 16000
+
+d1  CAP: Angiotensin II bindet an den AT1-Rezeptor.
+     ASR: Andiotensin 2 bindet an den RT1 Rezeptor.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 22050
+   output_sample_rate: 16000
+
+d2  CAP: Die Arteriolen verengen sich, die Nebennierenrinde schüttet Aldosteron aus, Durst und ADH-Ausschüttung steigen.
+     ASR: Die Adderionen verengen sich, die neben ihren Rinde schüttet Aldosteron aus, Durst und ADH Ausschüttung steigen.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 22050
+   output_sample_rate: 16000
+
+/project/sherpa-onnx/csrc/offline-whisper-greedy-search-decoder.cc:Decode:307 Warning: the decode stopped at the token limit (25 tokens for 4.32 s of audio, max_tokens_per_second=6, max_context_tokens=224) rather than at an end-of-text token. The text may be truncated. Set the per-stream options 'max_tokens_per_second' and/or 'max_context_tokens' to allow more tokens.
+d3  CAP: Aldosteron aktiviert im Sammelrohr Natriumkanäle und die Natrium-Kalium-Pumpe.
+     ASR: Aldosteron aktiviert im Sammel Ronatrium-Kanäle und den Natrium-Kalium-
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 22050
+   output_sample_rate: 16000
+
+d4  CAP: Natrium und Wasser bleiben im Körper, Kalium wird ausgeschieden.
+     ASR: Natrium und Wasser bleiben im Körper, Kalium wird ausgeschieden.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 22050
+   output_sample_rate: 16000
+
+d5  CAP: Ergebnis: mehr Volumen, mehr Gefäßwiderstand, höherer Blutdruck.
+     ASR: Ergebnis, mehr Volumen, mehr Gefäßwiderstand, höherer Blutdruck.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 22050
+   output_sample_rate: 16000
+
+d6  CAP: Langfristig fördert Angiotensin II außerdem Umbau und Fibrose in Herz, Gefäßen und Niere.
+     ASR: Langfristig fördert Andiotensin 2 außerdem Umbau und Viprose in Herz, Gefäßen und Niere.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 22050
+   output_sample_rate: 16000
+
+e1  CAP: Und hier setzen die Medikamente an.
+     ASR: Und hier setzen die Medikamente an.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 22050
+   output_sample_rate: 16000
+
+e2  CAP: Betablocker drosseln die Reninfreisetzung.
+     ASR: Mit Uplock hört Russen die Reninfreisetzung.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 22050
+   output_sample_rate: 16000
+
+e3  CAP: Aliskiren hemmt Renin direkt.
+     ASR: Alles kehren Hemdtraining direkt.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 22050
+   output_sample_rate: 16000
+
+/project/sherpa-onnx/csrc/offline-whisper-greedy-search-decoder.cc:Decode:307 Warning: the decode stopped at the token limit (35 tokens for 5.98 s of audio, max_tokens_per_second=6, max_context_tokens=224) rather than at an end-of-text token. The text may be truncated. Set the per-stream options 'max_tokens_per_second' and/or 'max_context_tokens' to allow more tokens.
+e4  CAP: ACE-Hemmer wie Ramipril blockieren das Konversionsenzym: weniger Angiotensin II, weniger Aldosteron.
+     ASR: A.C.A. Helma-Viramibryl blockieren das Konversion-Senzym. Wenige Angiotennen sind zwei, wenige
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 22050
+   output_sample_rate: 16000
+
+/project/sherpa-onnx/csrc/offline-whisper-greedy-search-decoder.cc:Decode:307 Warning: the decode stopped at the token limit (33 tokens for 5.57 s of audio, max_tokens_per_second=6, max_context_tokens=224) rather than at an end-of-text token. The text may be truncated. Set the per-stream options 'max_tokens_per_second' and/or 'max_context_tokens' to allow more tokens.
+e5  CAP: Weil auch Bradykinin langsamer abgebaut wird, kann ein trockener Reizhusten auftreten, selten ein Angioödem.
+     ASR: Weil auch Pradekinin langsamer abgebaut wird, kann ein trockener Reizhüsten auftreten, selten ein Andiode
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 22050
+   output_sample_rate: 16000
+
+e6  CAP: Sartane wie Candesartan blockieren den AT1-Rezeptor.
+     ASR: Satane wie kann das Atan bockieren den Ateins Rezeptor?
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 22050
+   output_sample_rate: 16000
+
+/project/sherpa-onnx/csrc/offline-whisper-greedy-search-decoder.cc:Decode:307 Warning: the decode stopped at the token limit (19 tokens for 3.22 s of audio, max_tokens_per_second=6, max_context_tokens=224) rather than at an end-of-text token. The text may be truncated. Set the per-stream options 'max_tokens_per_second' and/or 'max_context_tokens' to allow more tokens.
+e7  CAP: Angiotensin II ist zwar vorhanden, kann aber nicht wirken.
+     ASR: An die O-Tensin 2 ist zwar vorhanden, kann aber nicht wirken
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 22050
+   output_sample_rate: 16000
+
+e8  CAP: Bradykinin bleibt unberührt – Husten ist deshalb selten.
+     ASR: Pratikinien bleibt unerührt, Hosten ist deshalb selten.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 22050
+   output_sample_rate: 16000
+
+e9  CAP: Mineralokortikoid-Rezeptor-Antagonisten, kurz MRA, wie Spironolacton blockieren die Wirkung von Aldosteron.
+     ASR: Mineralokorticoid Rezeptorhantagonisten kurz MRR, wie Spironolakton, blockieren die Wirkung von Aldosteron.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 22050
+   output_sample_rate: 16000
+
+f1  CAP: Diuretika greifen direkt im Nephron an – an verschiedenen Abschnitten.
+     ASR: Die Orätika greifen direkt im Niffrun an an verschiedenen Abschnitten.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 22050
+   output_sample_rate: 16000
+
+/project/sherpa-onnx/csrc/offline-whisper-greedy-search-decoder.cc:Decode:307 Warning: the decode stopped at the token limit (37 tokens for 6.19 s of audio, max_tokens_per_second=6, max_context_tokens=224) rather than at an end-of-text token. The text may be truncated. Set the per-stream options 'max_tokens_per_second' and/or 'max_context_tokens' to allow more tokens.
+f2  CAP: Schleifendiuretika wie Furosemid hemmen in der Henle-Schleife den Natrium-Kalium-2-Chlorid-Kotransporter.
+     ASR: Schleifen die Ritika wie Phoresemi-Tammin in der Hängleschleife den Natrium-Caliium-2-Cluridic
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 22050
+   output_sample_rate: 16000
+
+/project/sherpa-onnx/csrc/offline-whisper-greedy-search-decoder.cc:Decode:307 Warning: the decode stopped at the token limit (8 tokens for 1.40 s of audio, max_tokens_per_second=6, max_context_tokens=224) rather than at an end-of-text token. The text may be truncated. Set the per-stream options 'max_tokens_per_second' and/or 'max_context_tokens' to allow more tokens.
+f3  CAP: Sie wirken am stärksten.
+     ASR: Sie jirken am stärksten
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 22050
+   output_sample_rate: 16000
+
+/project/sherpa-onnx/csrc/offline-whisper-greedy-search-decoder.cc:Decode:307 Warning: the decode stopped at the token limit (30 tokens for 5.16 s of audio, max_tokens_per_second=6, max_context_tokens=224) rather than at an end-of-text token. The text may be truncated. Set the per-stream options 'max_tokens_per_second' and/or 'max_context_tokens' to allow more tokens.
+f4  CAP: Thiazide wie Hydrochlorothiazid hemmen im distalen Tubulus den Natrium-Chlorid-Kotransporter.
+     ASR: Zerzide wie Hydrochlorhuzerzit hemmen im Distantubulus dener Triumchlorit
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 22050
+   output_sample_rate: 16000
+
+f5  CAP: Kaliumsparende Diuretika wie Amilorid blockieren im Sammelrohr den epithelialen Natriumkanal.
+     ASR: Kallion sparende Theoretiker wie Amelorid blockieren im Sammelrohr den epithelialen Natriumkanal.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 22050
+   output_sample_rate: 16000
+
+f6  CAP: Schleifendiuretika und Thiazide führen zu Kaliumverlust.
+     ASR: schleifen die Orätika und der Zieleführer zu Kaliumverlust.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 22050
+   output_sample_rate: 16000
+
+f7  CAP: Und: Der Volumenverlust aktiviert reflektorisch das RAAS.
+     ASR: und der Volumenverlust aktiviert reflektorisch das Ras.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 22050
+   output_sample_rate: 16000
+
+g1  CAP: Deshalb ergänzen sich RAS-Blocker und Diuretika so gut.
+     ASR: Deshalb ergänzen sich RS-Blocke und Theoretika so gut.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 22050
+   output_sample_rate: 16000
+
+g2  CAP: Das Diuretikum aktiviert das RAAS – der ACE-Hemmer oder das Sartan blockiert diese Gegenregulation und gleicht den Kaliumverlust teilweise aus.
+     ASR: Das Theoretikum aktiviert das Ras, der Azehemma oder das Satan blockiert diese gegen Regulation und gleicht den Calliumphylus teilweise aus.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 22050
+   output_sample_rate: 16000
+
+g3  CAP: Die Kombination gehört zu den bevorzugten Startkombinationen der Leitlinien, am besten in einer einzigen Tablette.
+     ASR: Die Kombination gehört zu den bevorzugten Startkombinationen der Light-Linien am besten in einer einzigen Tablette.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 22050
+   output_sample_rate: 16000
+
+g4  CAP: ACE-Hemmer plus Sartan dagegen: In der ONTARGET-Studie mit über 25.000 Patienten brachte die doppelte Blockade keinen Zusatznutzen.
+     ASR: A.C.E. Hämmer plus Satanda gegen. In der Ontarget-Studie Le mit über 25.000 Patienten brachte die doppelte Blockade keinen Zusatz nutzen.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 22050
+   output_sample_rate: 16000
+
+g5  CAP: Dafür traten häufiger Hyperkaliämie, Hypotonie und Nierenfunktionsstörungen auf.
+     ASR: Dafür traten häufige Hyperkaliemihypotonie und Nierenfunktionsstörungen auf.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 22050
+   output_sample_rate: 16000
+
+g6  CAP: Sie wird nicht empfohlen – ebenso wenig Aliskiren zusätzlich zu ACE-Hemmer oder Sartan.
+     ASR: Sie wird nicht empfohlen, ebenso wenig Allesgieren zusätzlich zu Azehe, Hammer oder Satan.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 22050
+   output_sample_rate: 16000
+
+h1  CAP: Bei Herzinsuffizienz mit reduzierter Pumpfunktion senkt ein MRA zusätzlich zum RAS-Blocker die Sterblichkeit.
+     ASR: Bei Herzen-Suffizienz mit reduzierter Pumpfunktionen senkt ein MRer zusätzlich zum RS-Blocker die Sterblichkeit.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 22050
+   output_sample_rate: 16000
+
+h2  CAP: Kalium und Nierenwerte müssen dabei engmaschig kontrolliert werden.
+     ASR: Kalium und ihren Wertemissens dabei engmarschisch kontrolliert werden.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 22050
+   output_sample_rate: 16000
+
+h3  CAP: Vorsicht bei Schmerzmitteln wie Ibuprofen oder Diclofenac.
+     ASR: Vorsicht bei Schnatzmitteln wie Ibuprofen oder die Klofinak.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 22050
+   output_sample_rate: 16000
+
+/project/sherpa-onnx/csrc/offline-whisper-greedy-search-decoder.cc:Decode:307 Warning: the decode stopped at the token limit (26 tokens for 4.44 s of audio, max_tokens_per_second=6, max_context_tokens=224) rather than at an end-of-text token. The text may be truncated. Set the per-stream options 'max_tokens_per_second' and/or 'max_context_tokens' to allow more tokens.
+h4  CAP: Sie hemmen gefäßerweiternde Prostaglandine – die zuführende Arteriole verengt sich.
+     ASR: Sie hemmen gefäßerweitende Prostaklandine, die zuführende Atriole verend
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 22050
+   output_sample_rate: 16000
+
+/project/sherpa-onnx/csrc/offline-whisper-greedy-search-decoder.cc:Decode:307 Warning: the decode stopped at the token limit (25 tokens for 4.30 s of audio, max_tokens_per_second=6, max_context_tokens=224) rather than at an end-of-text token. The text may be truncated. Set the per-stream options 'max_tokens_per_second' and/or 'max_context_tokens' to allow more tokens.
+h5  CAP: Der RAS-Blocker weitet die abführende, das Diuretikum senkt das Volumen.
+     ASR: Der RIS-Blocker weitet die Abführende, dass die Eurethikum senkt
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 22050
+   output_sample_rate: 16000
+
+h6  CAP: Der Filtrationsdruck im Glomerulus bricht ein.
+     ASR: Der Filtrationsdruck im Glomerulus bricht ein.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 22050
+   output_sample_rate: 16000
+
+h7  CAP: Dieses sogenannte „Triple Whammy“ kann ein akutes Nierenversagen auslösen.
+     ASR: Dieses sogenannte Triple-Vemmy kann ein akutes Nierenversagen auslösen.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 22050
+   output_sample_rate: 16000
+
+i1  CAP: Hier alle Angriffspunkte im Überblick.
+     ASR: Hier alle Angriffspunkte im Überblick.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 22050
+   output_sample_rate: 16000
+
+i2  CAP: Wichtig: Dieses Video ersetzt keine ärztliche Beratung.
+     ASR: Wichtig dieses Video ersetzt keine ärztliche Beratung.

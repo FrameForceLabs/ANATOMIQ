@@ -1,0 +1,30 @@
+# Graphify: nur Code und Doku in den Graphen (gitignore-Syntax; .gitignore gilt zusätzlich)
+# Videos, Audios, Bilder, Schriften
+*.mp4
+*.mov
+*.webm
+*.mp3
+*.wav
+*.m4a
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+*.woff2
+*.ttf
+# Sprachmodelle, Abhängigkeiten, Caches, Zwischendateien
+models/
+node_modules/
+**/tts/
+**/pruefung/
+**/frames/
+*.npy
+*.log
+package-lock.json
+# Erzeugte Daten (Wortzeiten, Tafel-Daten), keine Quelltexte
+**/timing.js
+**/timing.json
+# Graphify selbst
+graphify-out/
+.claude/skills/graphify/references/
