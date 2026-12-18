@@ -11,9 +11,13 @@ Inhaltliche Regel: wissenschaftliche Korrektheit vor Optik; erklären statt anle
 | `raas-video/anabolika`, `mitochondrien`, `blutwerte`, `leber`, `niere` | Folgen 2–6: Recherche (`recherche_*.md`), Szenen, Sprechertext, Timing, Übersichtsbilder |
 | `raas-video/kanal` | Kanal-Seite wie ein TikTok-Account (`index.html`, `videos.json`), Titelbilder (`c/`) und die 6 fertigen Videos (`v/*.mp4`, 720p) |
 | `raas-video/redaktion` | Redaktionsseite mit den Agenten (`index.html`) und deren Aufträge: Scout, Fakten, Skript (`*-prompt.md`, `REDAKTION.md`) |
-| `raas-video/werkstatt` | Werkzeuge der selbstständigen Kette: `stimme/` (Agent Stimme, Kanalstimme), `animation/` (Gerüst, Stil, Render), `mix/` (Musik, Effekte, Mischung, Größenbegrenzung), `comfy/` (ComfyUI-Anbindung, z. B. ACE-Step-Musik), `PRODUKTION.md` (Auftrag der Cloud-Produktion), `einrichten.sh` |
+| `raas-video/werkstatt` | Werkzeuge der selbstständigen Kette: `stimme/` (Agent Stimme; `kanalstimme.wav/.json` = freigegebene KI-Stimme des Nutzers, `varianten/` = frühere Stimmen), `animation/` (Gerüst, Stil, Render), `mix/` (Musik, Effekte, Mischung, Größenbegrenzung), `comfy/` (ComfyUI-Anbindung, z. B. ACE-Step-Musik), `PRODUKTION.md` (Auftrag der Cloud-Produktion), `einrichten.sh` |
 | `raas-video/produktion/kreatin` | Lokaler Ende-zu-Ende-Test der Kette (Stimme → Gerüst → Render → Mix) |
-| `raas-video/stimmproben` | Hörproben der Stimmvarianten (MP3) |
+| `raas-video/produktion/kreatin_kanalstimme` | Stimmtest der neuen Kanalstimme mit dem ganzen Kreatin-Text: Ergebnis in `STIMMTEST.md`, Zeitplan und Prüfbericht in `tts/` |
+| `raas-video/stimmproben` | Hörproben (MP3): frühere Stimmvarianten und unter `kanalstimme_neu/` die neue Kanalstimme |
+| `.claude/` | Projekt-Einstellungen für Claude Code: Graphify-Skill (`skills/graphify/`), Start-Hook für Cloud-Sitzungen (`hooks/session-start.sh`), `settings.json` |
+| `graphify-out/` | Wissensgraph des Projekts: `graph.json` und `GRAPH_REPORT.md` (siehe unten) |
+| `CLAUDE.md` | Kurze Arbeitsanweisung für Claude-Sitzungen (zuerst den Graphen nutzen) |
 | `werkzeuge/` | Hilfsskripte aus der Entwicklung: Aufträge der geplanten Aufgaben (`auftraege/`), Tests der Redaktionsseite (`redaktion/shot*.js`, Mocks), Stimm-Analyse und Klon-Tests (`stimme_klon/`), VoiceStudio-Testskripte, Builder der Werkstatt-Seite |
 
 ## Ablauf der Agenten
@@ -26,7 +30,19 @@ Scout (nachts, Themenvorschläge) → Freigabe auf der Redaktionsseite → **Fak
 
 - Sprachmodelle (`models/`, ca. 2 GB: Parakeet, Whisper, Piper) – siehe `werkstatt/einrichten.sh`
 - `node_modules` – `npm install` in `web/` bzw. im Animationsprojekt
-- Vollauflösende Renders (`*_tiktok.mp4`, `video_noaudio.mp4`), Zwischen-WAVs und Caches (`*.npy`, TTS-Cache), Prüfbilder
+- Vollauflösende Renders (`*_tiktok.mp4`, `video_noaudio.mp4`), Zwischen-WAVs und Caches (`*.npy`, TTS-Cache `tts/cache*/`), Prüfbilder (`pruefung/`)
+- Schlüssel und Umgebungsdateien (`.env`); die Regeln stehen in `.gitignore`
 - Die Installationen von VoiceStudio (AGPL-3.0) und ComfyUI (GPL-3.0) selbst
 
 Lizenzen der genutzten Modelle: VoxCPM2 Apache-2.0, Parakeet TDT v3 CC-BY-4.0, ACE-Step 1.5 MIT.
+
+## Graphify (Wissensgraph des Projekts)
+
+[Graphify](https://github.com/Graphify-Labs/graphify) liest den Code und baut daraus einen Graphen: welche Datei welche Funktion enthält, wer wen aufruft, welche Teile zusammengehören. Claude-Sitzungen fragen zuerst diesen Graphen, statt alle Dateien zu durchsuchen (steht in `CLAUDE.md`).
+
+- **Wo:** `graphify-out/graph.json` (der Graph) und `graphify-out/GRAPH_REPORT.md` (lesbare Zusammenfassung). Der Skill liegt unter `.claude/skills/graphify/`.
+- **Inhalt:** nur Code (Python, JavaScript, Shell, JSON-Konfiguration), lokal erzeugt, ohne KI-Schlüssel und ohne Kosten. Videos, Audios, Bilder, Modelle, `node_modules`, Caches und Zwischendateien sind ausgeschlossen (`.graphifyignore`).
+- **Nicht enthalten:** die Doku-Dateien (Markdown, HTML-Seiten, Textdateien). Für sie braucht Graphify ein KI-Modell: entweder `/graphify .` in einer Claude-Code-Sitzung (nutzt das Kontingent der Sitzung) oder `graphify extract .` mit einem API-Schlüssel (kostet pro Lauf).
+- **Abfragen:** `graphify query "Welche Dateien gehören zur Videoproduktion?"`, `graphify explain "stimme.py"`, `graphify path "stimme.py" "mischen.py"`.
+- **Nach Änderungen aktualisieren:** `graphify update .` ausführen (lokal, kostenlos), dann `graphify-out/graph.json` und `graphify-out/GRAPH_REPORT.md` mitcommitten.
+- **Installation:** In Cloud-Sitzungen installiert `.claude/hooks/session-start.sh` das Programm beim Start automatisch. Auf einem eigenen Rechner: `uv tool install graphifyy==0.9.131` (oder `pip install graphifyy==0.9.131`).
