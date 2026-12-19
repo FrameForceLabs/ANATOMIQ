@@ -1,17 +1,17 @@
-# Graph Report - anatomiq  (2026-12-18)
+# Graph Report - anatomiq  (2026-12-19)
 
 ## Corpus Check
-- 200 files · ~384,578 words
+- 203 files · ~403,111 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 2 file(s) not represented in the graph (top: (none) 2)
 
 ## Summary
-- 1762 nodes · 3096 edges · 116 communities (82 shown, 34 thin omitted)
+- 1783 nodes · 3138 edges · 118 communities (82 shown, 36 thin omitted)
 - Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 23 edges (avg confidence: 0.85)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `35bcfbda`
+- Built from commit: `1b93394d`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -61,7 +61,7 @@
 - kreatin/audio/sfx.py
 - mix/sfx.py
 - scipy_signal
-- blutwerte/audio/music.py
+- anabolika/audio/music.py
 - leber/audio/music.py
 - mitochondrien/audio/music.py
 - niere/audio/music.py
@@ -117,6 +117,8 @@
 - klon_test3.sh
 - klon_traeger_test.sh
 - klon_de_vorlage.sh
+- pruefen.py
+- McpError
 
 ## God Nodes (most connected - your core abstractions)
 1. `el()` - 14 edges
@@ -145,7 +147,7 @@
 ## Import Cycles
 - None detected.
 
-## Communities (116 total, 34 thin omitted)
+## Communities (118 total, 36 thin omitted)
 
 ### Community 0 - "main.mjs"
 Cohesion: 0.11
@@ -228,8 +230,8 @@ Cohesion: 0.14
 Nodes (25): Anim, Arrow(), arrowHead(), Badge(), Box(), C, Callout(), clamp() (+17 more)
 
 ### Community 20 - "numpy"
-Cohesion: 0.11
-Nodes (23): add(), env_adsr(), heart(), ir(), kick(), mtof(), pad(), piano() (+15 more)
+Cohesion: 0.12
+Nodes (25): line_alpha(), add(), env_adsr(), heart(), intensity(), ir(), kick(), mtof() (+17 more)
 
 ### Community 26 - "page.js"
 Cohesion: 0.17
@@ -248,8 +250,8 @@ Cohesion: 0.16
 Nodes (13): asr(), cap_words(), chain(), hint_ok(), line(), norm(), recognizer(), score() (+5 more)
 
 ### Community 30 - "re"
-Cohesion: 0.16
-Nodes (8): run(), run(), run(), run(), run(), run(), run(), run()
+Cohesion: 0.12
+Nodes (9): run(), run(), run(), run(), run(), run(), run(), run() (+1 more)
 
 ### Community 31 - "ref_path"
 Cohesion: 0.11
@@ -303,9 +305,9 @@ Nodes (13): boom(), bp(), chime(), lp(), place(), plot(), pop(), rise() (+5 more
 Cohesion: 0.31
 Nodes (8): add(), env_adsr(), ir(), mtof(), pad(), piano(), sub(), tick()
 
-### Community 45 - "blutwerte/audio/music.py"
-Cohesion: 0.27
-Nodes (13): add(), env_adsr(), heart(), intensity(), ir(), kick(), mtof(), pad() (+5 more)
+### Community 45 - "anabolika/audio/music.py"
+Cohesion: 0.22
+Nodes (11): add(), env_adsr(), heart(), ir(), kick(), mtof(), pad(), piano() (+3 more)
 
 ### Community 46 - "leber/audio/music.py"
 Cohesion: 0.27
@@ -339,12 +341,8 @@ Nodes (6): { chromium }, fs, OUT, path, { spawn }, TMP
 Cohesion: 0.18
 Nodes (7): { chromium }, fs, log, open(), src, tab(), wait()
 
-### Community 54 - "geruest.py"
-Cohesion: 0.14
-Nodes (3): fit(), word_vars(), run()
-
 ### Community 55 - "check_pubmed.py"
-Cohesion: 0.26
+Cohesion: 0.23
 Nodes (6): load(), main(), norm(), page_title(), fetch(), load()
 
 ### Community 56 - "anabolika/web/render.js"
@@ -396,8 +394,8 @@ Cohesion: 0.20
 Nodes (10): HF_HOME, log(), OMNIVOICE_ANALYTICS_DISABLED, OMNIVOICE_DATA_DIR, OMNIVOICE_DEVICE, OMNIVOICE_DIAGNOSTICS_DISABLED, OMNIVOICE_IDLE_TIMEOUT_S, OMNIVOICE_SIDECAR_IDLE_TIMEOUT_S (+2 more)
 
 ### Community 68 - "shot7.js"
-Cohesion: 0.18
-Nodes (7): { chromium }, fs, log, serve, src, {chromium}, serve
+Cohesion: 0.11
+Nodes (12): { chromium }, fs, log, serve, src, { chromium }, fs, log (+4 more)
 
 ### Community 69 - "shot4.js"
 Cohesion: 0.22
@@ -475,10 +473,14 @@ Nodes (3): build(), Can(), TestTube()
 Cohesion: 0.67
 Nodes (3): build(), Marrow(), ROWS8
 
+### Community 116 - "pruefen.py"
+Cohesion: 0.24
+Nodes (7): jload(), norm(), probe(), run(), score(), zahl(), zahlen()
+
 ## Knowledge Gaps
 - **9 isolated node(s):** `HF_HOME`, `OMNIVOICE_ANALYTICS_DISABLED`, `OMNIVOICE_DATA_DIR`, `OMNIVOICE_DEVICE`, `OMNIVOICE_DIAGNOSTICS_DISABLED` (+4 more)
-  These have ≤1 connection - possible missing edges. (Counts symbols only; 784 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **34 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+  These have ≤1 connection - possible missing edges. (Counts symbols only; 794 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **36 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
@@ -489,11 +491,11 @@ _Questions this graph is uniquely positioned to answer:_
   _9 weakly-connected nodes found - possible missing edges._
 - **Should `main.mjs` be split into smaller, more focused modules?**
   _Cohesion score 0.1054421768707483 - nodes in this community are weakly interconnected._
+- **Why does `check_dossier()` connect `check_dossiers.py` to `check_pubmed.py`?**
+  _High betweenness centrality (0.000) - this node is a cross-community bridge._
 - **Should `main_check.mjs` be split into smaller, more focused modules?**
   _Cohesion score 0.1054421768707483 - nodes in this community are weakly interconnected._
+- **Why does `plot()` connect `anabolika/audio/sfx.py` to `numpy`?**
+  _High betweenness centrality (0.000) - this node is a cross-community bridge._
 - **Should `anabolika/web/kit.js` be split into smaller, more focused modules?**
   _Cohesion score 0.06747638326585695 - nodes in this community are weakly interconnected._
-- **Should `ref_playwright` be split into smaller, more focused modules?**
-  _Cohesion score 0.06685633001422475 - nodes in this community are weakly interconnected._
-- **Should `anabolika/web/lib.js` be split into smaller, more focused modules?**
-  _Cohesion score 0.1411764705882353 - nodes in this community are weakly interconnected._

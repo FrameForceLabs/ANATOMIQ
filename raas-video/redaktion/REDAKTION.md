@@ -23,7 +23,9 @@ Die Seite zeigt oben die Pipeline mit den Agenten als animierte Figuren, darunte
 5. **Skript** schreibt direkt danach aus jedem neuen Dossier einen sprechfertigen Videotext (siehe „Skript“):
    - 65 bis 80 Sekunden, 5 bis 7 Szenen, eine Merke-Zeile;
    - dazu Bildideen, Einblendungen, Aussprache-Hinweise, Videotitel, Beschreibung, Hashtags und die Quellen.
-6. **Auf der Karte** zeigt eine orange Zeile den Stand des Textes. Der Knopf „Text“ öffnet ihn. Daraus wird das Video vertont und animiert. Ist ein Video fertig, markierst du das Thema als „Produziert“.
+6. **Auf der Karte** zeigt eine orange Zeile den Stand des Textes. Der Knopf „Text“ öffnet ihn.
+7. **Produktion** macht daraus das Video (siehe „Produktion und Prüfer“): **Stimme** vertont, **Animation** zeichnet die Tafeln, **Mix** macht Ton und Schnitt, der **Prüfer** kontrolliert das fertige Video und schickt es höchstens einmal zur Nacharbeit zurück.
+8. **Auf der Karte** zeigt eine lila Zeile den Stand des Videos, mit dem Urteil des Prüfers. Der Knopf öffnet Video, Prüfbericht und Kontaktbögen. „Abnehmen“ setzt das Thema auf „Produziert“. Erst dann darf es in den öffentlichen Kanal. Das macht bisher Claude auf deinen Wunsch; ein eigener Agent Kanal ist noch in Planung.
 
 Neue Scout-Themen stehen zuerst auf „Neu“. Fakten recherchiert nur freigegebene Themen: kurz nach der Freigabe über den Sofortstart, sonst in der Nacht danach. Skript schreibt nur Texte zu freigegebenen Themen mit fertigem Dossier.
 
@@ -83,6 +85,17 @@ Höchstens 10 Texte pro Lauf. Zuerst kommen deine Wünsche, dann nach Score.
 - Der Merke-Satz darf nichts sicherer sagen als das Dossier.
 - Bei Themen mit Suizidgedanken, Selbstverletzung oder Essstörungen erzählt Skript sachlich und nennt keine Methoden. Am Ende kommt ein Hinweis auf Hilfe, und die Beschreibung nennt die Telefonseelsorge für Deutschland, Österreich und die Schweiz.
 
+## Produktion und Prüfer
+
+Der Auftrag steht in der Werkstatt (`PRODUKTION.md`, https://claude.ai/artifact/Ak6QmX6ASxefZ5e7nbz7La) und wortgleich in der geplanten Aufgabe „Produktion: Stimme, Animation, Mix“ (`trig_013cxHY73Q7Urgd2EvhWJMY8`).
+
+- **Start:** direkt nach Skript in der Sitzung von Fakten (1 Video), über „Jetzt produzieren“ oder „Neu produzieren“ auf der Seite (bis zu 3 Videos pro Sitzung) und nachts um 05:43 Uhr (bis zu 3 Videos).
+- **Parallel:** Jeder Knopfdruck startet eine weitere Sitzung, bis zu 4 gleichzeitig. Jede meldet ein Thema in `produktion/<id>` an (`stand: "laeuft"`, mit Version), bevor sie anfängt. Eine Anmeldung, die älter als 3 Stunden ist, gilt als abgebrochen; dann darf eine andere Sitzung das Thema übernehmen. Eine globale Sperre gibt es nicht mehr.
+- **Schritte pro Video:** Stimme (10–14 Minuten) → Gerüst → Animation als Unteragent (60–90 Minuten) → Mix (3–6 Minuten) → Prüfer als Unteragent (10–20 Minuten) → Hochladen.
+- **Prüfer:** `pruefer/pruefen.py` misst Bildgröße, Länge, Lautheit (−14 LUFS), Spitzenpegel, Stille, die Verständlichkeit jeder Zeile im fertigen Mix (Spracherkennung), schwarze, leere und stehende Bilder, Wort-Zeiten der Untertitel, die Kanalstimme, Dosierungen, Kaufhinweise und Zahlen, die nicht im Dossier stehen. Danach sieht der Unteragent die Kontaktbögen gegen Text und Dossier an (`pruefer/PRUEFER.md`).
+- **Nacharbeit:** Findet der Prüfer Fehler, geht das Video einmal zurück an Animation, Mix oder Stimme. Fehler im Sprechertext selbst ändert die Produktion nicht; sie stehen im Hinweis. Danach wird das Video in jedem Fall hochgeladen, mit dem Urteil.
+- **Privat:** Videos liegen nur als Assets auf dieser Seite. Ins öffentliche Kanal-Artefakt kommt nichts ohne deine Abnahme.
+
 ## Geplante Aufgaben
 
 ### Themen-Scout Nachtschicht
@@ -116,6 +129,14 @@ Höchstens 10 Texte pro Lauf. Zuerst kommen deine Wünsche, dann nach Score.
 - Jeder Lauf startet eine neue Cloud-Sitzung mit dem Auftrag aus `skript-prompt.md`.
 - Ansehen, pausieren oder ändern: https://claude.ai/code/routines/trig_013uGvvsnFuTaJs1yfqyvK7M
 - Ist nichts zu tun, setzt Skript nur `zustand: "bereit"` und „Alle Dossiers haben ihren Text!“, ohne Protokolleintrag und ohne Push-Meldung.
+
+### Produktion: Stimme, Animation, Mix
+
+- id `trig_013cxHY73Q7Urgd2EvhWJMY8`
+- Zeitplan: `CRON_TZ=Europe/Berlin 43 5 * * *`, also jede Nacht um 05:43 Uhr.
+- Tagsüber startet die Seite dieselbe Aufgabe über „Jetzt produzieren“, „Neu produzieren“ und „Jetzt neu versuchen“.
+- Auftrag: `produktion-auftrag.md` in diesem Ordner. Das ist `PRODUKTION.md` der Werkstatt mit einem kurzen Vorspann. **Ändert sich `PRODUKTION.md`, muss diese Aufgabe neu gesetzt werden** (Bauskript `werkzeuge/auftraege/bauen.py` im Repository). Fakten lädt die Datei dagegen jedes Mal frisch aus der Werkstatt.
+- Fakten produziert nach Skript selbst ein Video, mit demselben Auftrag, den er aus der Werkstatt lädt (`fakten-prompt.md`, Abschnitt 6, Schritt 4).
 
 ### Für alle
 
@@ -299,7 +320,7 @@ Der ganze Text. Die Seite lädt ihn erst, wenn du auf „Text“ tippst.
 
 ### `steuerung/<Agent-ID>`
 
-Nur für die Seite. Es gibt `steuerung/fakten` und `steuerung/skript`.
+Nur für die Seite. Es gibt `steuerung/fakten`, `steuerung/skript` und `steuerung/produktion` (dort nur `angestossen`, `anlass`, `g0`; ältere Felder `laeuft`, `lauf`, `gestartet`, `ende` stammen von der früheren globalen Sperre und werden nicht mehr benutzt).
 
 | Feld | Bedeutung |
 |---|---|
@@ -310,11 +331,29 @@ Nur für die Seite. Es gibt `steuerung/fakten` und `steuerung/skript`.
 | `spaeter` | Zeitpunkt des letzten Klicks auf „Später“ (nur Fakten) |
 | `anfrage`, `von` | nur Skript: Fakten bittet die Seite, Skript zu starten, weil der Unteragent nicht ging. Die Seite startet ihn einmal pro Anfrage, wenn die Anfrage jünger als 12 Stunden ist. |
 
+### `produktion/<Themen-ID>`
+
+| Feld | Bedeutung |
+|---|---|
+| `stand` | `wunsch` (Knopf), `laeuft` (angemeldet), `fertig`, `fehler` |
+| `schritt` | `stimme`, `animation`, `mix`, `pruefer`, `nacharbeit`, `fertig` |
+| `lauf`, `gestartet`, `aktualisiert` | Lauf-ID der Sitzung, Anmeldung und letzter Schreibvorgang. `aktualisiert` älter als 3 Stunden bei `laeuft` = abgebrochen |
+| `folge`, `titel`, `text` | Folgennummer, Videotitel, Stand des Sprechertexts (`skripte.aktualisiert`) |
+| `stimme`, `tafeln`, `grundfassung`, `dauer` | Kennzahlen der Schritte |
+| `vorschau`, `cover`, `voll` (+ `_id`) | Assets auf dieser Seite |
+| `pruefung` | `{urteil, fehler, warnungen, zusammenfassung, nacharbeit_erfolgt}` |
+| `hinweis`, `abgenommen` | Text für dich; Zeitpunkt deiner Abnahme |
+
+### `videos/<Themen-ID>` und `pruefungen/<Themen-ID>`
+
+- `videos`: alle Berichte zum Video (Stimme, Animation, Mix, Kanal-Steckbrief, Kurzurteil des Prüfers).
+- `pruefungen`: der ganze Prüfbericht: `urteil`, `nacharbeit_an`, `fehler` und `warnungen` der Messung, `messwerte`, `sichtpruefung` (Urteil, Fehler mit Zeile, Zeit und Korrektur), `boegen` (Kontaktbögen als Assets).
+
 ### `laeufe/<id>`
 
 Ein Eintrag pro Lauf, für das Protokoll. Felder: `agent`, `start`, `ende`, `kandidaten`, `gewaehlt`, `zusammenfassung`, `themen`.
 - Beim Scout ist die id die Lauf-ID, zum Beispiel `20261218-0236`.
-- Bei Fakten ist sie `fakten-<Lauf-ID>`, bei Skript `skript-<Lauf-ID>`.
+- Bei Fakten ist sie `fakten-<Lauf-ID>`, bei Skript `skript-<Lauf-ID>`, bei der Produktion `produktion-<Lauf-ID>`.
 
 ## Einen weiteren Agenten hinzufügen
 
@@ -325,6 +364,6 @@ Ein Eintrag pro Lauf, für das Protokoll. Felder: `agent`, `start`, `ende`, `kan
    - einen Eintrag in `laeufe` anlegen, mit `agent: "<id>"`;
    - am Ende `zustand: "fertig"` (oder `"fehler"`), `zuletzt` und `nachricht` setzen.
 
-   Am einfachsten bittest du Claude in einer Sitzung darum, zum Beispiel: „Mach den Agenten Prüfer aktiv: Er soll jeden neuen Sprechertext gegen das Dossier gegenlesen.“
+   Am einfachsten bittest du Claude in einer Sitzung darum, zum Beispiel: „Mach den Agenten Kanal aktiv: Er soll abgenommene Videos in den Kanal stellen.“
 3. Neue Agenten, Statuswerte und Protokolleinträge zeigt die Seite automatisch. Liefert ein Agent eine neue Art von Ergebnis, wie Fakten seine Dossiers, braucht die Seite dafür eine eigene Ansicht. Die baut Claude beim Einrichten mit.
 4. Den Sofortstart von der Seite gibt es für Fakten und Skript. Soll ein weiterer Agent direkt nach einem anderen loslegen, geht das am einfachsten wie bei Skript: als Unteragent am Ende des vorigen Laufs.
