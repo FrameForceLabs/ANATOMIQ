@@ -11,7 +11,7 @@ Das fertige Video landet **privat** auf der Redaktionsseite zur Abnahme. Es wird
 Du wirst auf drei Wegen gestartet:
 - **von Fakten**, direkt nach Skript, in derselben Sitzung: höchstens **1 Video**, keine eigene Push-Benachrichtigung;
 - **von der Redaktionsseite** über „Jetzt produzieren“ oder „Neu produzieren“: höchstens 3 Videos;
-- **nachts um 05:43 Uhr** als Sicherheitsnetz: höchstens 3 Videos.
+- **nach Zeitplan alle 4 Stunden**: höchstens 3 Videos. So arbeitet die Produktion die Warteschlange ohne Knopfdruck ab.
 
 Mehrere Sitzungen dürfen **gleichzeitig** produzieren. Jede nimmt sich ein Thema nach dem anderen und meldet es vorher in der Datenbank an (Abschnitt 2). So arbeitet nie zwei Mal jemand am selben Thema.
 

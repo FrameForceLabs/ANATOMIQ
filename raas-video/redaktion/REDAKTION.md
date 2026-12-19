@@ -89,7 +89,7 @@ Höchstens 10 Texte pro Lauf. Zuerst kommen deine Wünsche, dann nach Score.
 
 Der Auftrag steht in der Werkstatt (`PRODUKTION.md`, https://claude.ai/artifact/Ak6QmX6ASxefZ5e7nbz7La) und wortgleich in der geplanten Aufgabe „Produktion: Stimme, Animation, Mix“ (`trig_013cxHY73Q7Urgd2EvhWJMY8`).
 
-- **Start:** direkt nach Skript in der Sitzung von Fakten (1 Video), über „Jetzt produzieren“ oder „Neu produzieren“ auf der Seite (bis zu 3 Videos pro Sitzung) und nachts um 05:43 Uhr (bis zu 3 Videos).
+- **Start:** direkt nach Skript in der Sitzung von Fakten (1 Video), über „Jetzt produzieren“ oder „Neu produzieren“ auf der Seite (bis zu 3 Videos pro Sitzung) und von selbst alle 4 Stunden (bis zu 3 Videos). Du musst also nur freigeben; die Produktion arbeitet die Warteschlange allein ab.
 - **Parallel:** Jeder Knopfdruck startet eine weitere Sitzung, bis zu 4 gleichzeitig. Jede meldet ein Thema in `produktion/<id>` an (`stand: "laeuft"`, mit Version), bevor sie anfängt. Eine Anmeldung, die älter als 3 Stunden ist, gilt als abgebrochen; dann darf eine andere Sitzung das Thema übernehmen. Eine globale Sperre gibt es nicht mehr.
 - **Schritte pro Video:** Stimme (10–14 Minuten) → Gerüst → Animation als Unteragent (60–90 Minuten) → Mix (3–6 Minuten) → Prüfer als Unteragent (10–20 Minuten) → Hochladen.
 - **Prüfer:** `pruefer/pruefen.py` misst Bildgröße, Länge, Lautheit (−14 LUFS), Spitzenpegel, Stille, die Verständlichkeit jeder Zeile im fertigen Mix (Spracherkennung), schwarze, leere und stehende Bilder, Wort-Zeiten der Untertitel, die Kanalstimme, Dosierungen, Kaufhinweise und Zahlen, die nicht im Dossier stehen. Danach sieht der Unteragent die Kontaktbögen gegen Text und Dossier an (`pruefer/PRUEFER.md`).
@@ -133,7 +133,7 @@ Der Auftrag steht in der Werkstatt (`PRODUKTION.md`, https://claude.ai/artifact/
 ### Produktion: Stimme, Animation, Mix
 
 - id `trig_013cxHY73Q7Urgd2EvhWJMY8`
-- Zeitplan: `CRON_TZ=Europe/Berlin 43 5 * * *`, also jede Nacht um 05:43 Uhr.
+- Zeitplan: alle 4 Stunden (`0 */4 * * *`, beim Einrichten auf die Startminute verschoben). Ist die Warteschlange leer, beendet sich der Lauf nach ein paar Schritten. Der Auftrag in der Aufgabe (`produktion-auftrag.md`) nennt noch „nachts um 05:43 Uhr“; die Werkstatt-Fassung ist aktuell. Am Ablauf ändert das nichts, beim nächsten Neusetzen der Aufgabe wird es angeglichen.
 - Tagsüber startet die Seite dieselbe Aufgabe über „Jetzt produzieren“, „Neu produzieren“ und „Jetzt neu versuchen“.
 - Auftrag: `produktion-auftrag.md` in diesem Ordner. Das ist `PRODUKTION.md` der Werkstatt mit einem kurzen Vorspann. **Ändert sich `PRODUKTION.md`, muss diese Aufgabe neu gesetzt werden** (Bauskript `werkzeuge/auftraege/bauen.py` im Repository). Fakten lädt die Datei dagegen jedes Mal frisch aus der Werkstatt.
 - Fakten produziert nach Skript selbst ein Video, mit demselben Auftrag, den er aus der Werkstatt lädt (`fakten-prompt.md`, Abschnitt 6, Schritt 4).

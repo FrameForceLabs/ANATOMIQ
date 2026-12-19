@@ -116,7 +116,7 @@ Bei Suizidgedanken, Selbstverletzung oder Essstörungen: sachlich und ruhig, kei
   05:13 (Netz)  Skript ──► Sprechertext (sprechertexte, skripte)
                      │  Fakten produziert danach selbst 1 Video
                      ▼
-  Knopf / 05:43 Produktion (bis zu 4 Sitzungen parallel, je bis zu 3 Videos)
+  Knopf / alle 4 h Produktion (bis zu 4 Sitzungen parallel, je bis zu 3 Videos)
                  Stimme ─► Animation ─► Mix ─► Prüfer ─(max. 1× Nacharbeit)
                      │
                      ▼
@@ -223,7 +223,7 @@ Die ID eines Themas (`<id>`) ist in allen Sammlungen dieselbe. So hängt alles z
 ## 7. Steuerung: Starts, Warteschlangen, Anmeldung, Fehler
 
 ### Wie Agenten starten
-- **Zeitplan** (nachts): Scout 02:36, Fakten 03:47, Skript 05:13, Produktion 05:43 (Berliner Zeit). Die Nacht ist das Sicherheitsnetz.
+- **Zeitplan:** Scout 02:36, Fakten 03:47, Skript 05:13 (nachts, Berliner Zeit, als Sicherheitsnetz). Die Produktion startet alle 4 Stunden von selbst und arbeitet die Warteschlange ab, ohne Knopfdruck.
 - **Sofortstart von der Seite:** Nach einer Freigabe zeigt die Seite 30 Sekunden Countdown; weitere Freigaben verlängern ihn, damit sie im selben Lauf landen. Dann startet die Seite die geplante Aufgabe über eine Schnittstelle („Jetzt ausführen“). Gleiches gilt für die Knöpfe „Jetzt schreiben“ und „Jetzt produzieren“.
 - **Kette:** Fakten ruft Skript als Unteragenten auf und produziert danach 1 Video selbst. Grund: Eine laufende Cloud-Sitzung kann im Original keine andere geplante Aufgabe starten.
 
