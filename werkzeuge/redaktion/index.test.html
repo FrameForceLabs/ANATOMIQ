@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Redaktion Datenblatt Körper</title>
-<meta name="claude:search" content="Redaktionsseite mit animierten Agenten-Figuren in einer Pipeline und einem Board für Themenvorschläge. Ein nächtlicher Scout-Agent trägt neue Themen ein; man gibt sie frei, verbirgt sie oder ergänzt Notizen und kann weitere Agenten anlegen. Ein Fakten-Agent recherchiert freigegebene Themen kurz nach der Freigabe, sonst nachts, und legt Dossiers mit Faktencheck und Quellen an. Direkt danach schreibt ein Skript-Agent daraus sprechfertige Videotexte; die Agenten Stimme, Animation und Mix machen daraus ein Video, das man hier privat ansieht und abnimmt. Ein Klick auf einen Agenten zeigt seine Aufgaben: in Arbeit, als Nächstes, erledigt. Dunkles Raster, Pixel-Schrift und leuchtende Figuren wie in einem Videospiel. Auch: Content-Pipeline, Ideen-Inbox, Themen-Board.">
+<meta name="claude:search" content="Redaktionsseite mit animierten Agenten-Figuren in einer Pipeline und einem Board für Themenvorschläge. Ein nächtlicher Scout-Agent trägt neue Themen ein; man gibt sie frei, verbirgt sie oder ergänzt Notizen und kann weitere Agenten anlegen. Ein Fakten-Agent recherchiert freigegebene Themen kurz nach der Freigabe, sonst nachts, und legt Dossiers mit Faktencheck und Quellen an. Direkt danach schreibt ein Skript-Agent daraus sprechfertige Videotexte; die Agenten Stimme, Animation und Mix machen daraus ein Video, ein Prüfer-Agent kontrolliert Technik, Ton, Bilder und Aussagen und schickt es höchstens einmal zur Nacharbeit; man sieht es hier privat an, liest den Prüfbericht, nimmt es ab und lädt es herunter. Mehrere Produktionen laufen gleichzeitig, jede an einem anderen Thema. Ein Klick auf einen Agenten zeigt seine Aufgaben: in Arbeit, als Nächstes, erledigt. Dunkles Raster, Pixel-Schrift und leuchtende Figuren wie in einem Videospiel. Auch: Content-Pipeline, Ideen-Inbox, Themen-Board.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&family=Nunito:wght@500;700;800;900&display=swap" rel="stylesheet">
@@ -271,6 +271,10 @@ body.kon .toast{bottom:calc(var(--kh,0px) + 30px)}
 .b.vd-b{background:#241736;border-color:#c86bfa;color:#f1e4ff}
 a.b{text-decoration:none}
 .ab2{font:700 12px var(--px);background:#4ee08a;color:#06150c;padding:1px 7px}
+.pf{font:700 11px var(--px);padding:1px 6px}.pf.ok{background:#8bd450;color:#0c1805}.pf.no{background:#ff8a65;color:#1d0800}
+.pfb{margin:16px 0 0;padding:12px 14px;border-left:4px solid #8bd450;background:rgba(139,212,80,.08)}.pfb.no{border-color:#ff8a65;background:rgba(255,138,101,.08)}
+.pfb h3{margin:0 0 6px;font:700 14px var(--px)}.pfb p{margin:0 0 8px}.pfb details{margin-top:6px}.pfb summary{cursor:pointer}
+.pfg{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:8px;margin-top:10px}.pfg img{width:100%;height:auto;display:block}
 .dz-k.vd-k .lb{background:#c86bfa;color:#16061f}
 .pn .vh{font:900 24px/1.2 var(--fn);color:var(--ink);margin:8px 48px 4px 0}
 .vp{margin:12px auto 0;width:min(100%,calc(62vh * 9 / 16));aspect-ratio:9/16;background:#000;border:2px solid var(--line)}
@@ -443,16 +447,20 @@ function needsSkr(id, t) {
   return skAlt(r, k);
 }
 QUEUE.skript = () => { let n = 0; for (const [id, t] of themen()) if (needsSkr(id, t)) n++; return n; };
-// ---------- Produktion: Stimme → Animation → Mix ----------
+// ---------- Produktion: Stimme → Animation → Mix → Prüfer (mehrere Sitzungen parallel, Anmeldung pro Thema) ----------
 const prodOf = id => S.prod.get(id) || null;
 const prA = () => S.ag.get('stimme');
-const PR_MS = 4 * 3600e3, STEP = ['stimme', 'animation', 'mix'], STEPN = ['Stimme', 'Animation', 'Mix'], STEPV = ['spricht', 'zeichnet', 'mischt'];
+const PR_MS = 3 * 3600e3, PR_MAX = 4, STEP = ['stimme', 'animation', 'mix', 'pruefer'], STEPN = ['Stimme', 'Animation', 'Mix', 'Prüfer'], STEPV = ['spricht', 'zeichnet', 'mischt', 'prüft'];
 const prOn = () => { const a = prA(); return !!(a && a.status === 'aktiv' && /^trig_[A-Za-z0-9]{8,}$/.test(String(a.trigger || ''))); };
-const prRun = () => { const c = S.ctl.get('produktion') || {}; if (!c.laeuft) return false; const g = Date.parse(c.gestartet || ''); return !!g && Date.now() - g < PR_MS; };
+// Eine Produktion läuft, solange ihr Thema auf „laeuft“ steht und sie es in den letzten 3 Stunden aktualisiert hat.
+const prFrisch = p => { const g = Date.parse((p && (p.aktualisiert || p.gestartet)) || ''); return !!g && Date.now() - g < PR_MS; };
+const prRunN = () => { let n = 0; for (const p of S.prod.values()) if (p && p.stand === 'laeuft' && prFrisch(p)) n++; return n; };
+const prRun = () => prRunN() > 0;
+const prVoll = () => prRunN() >= PR_MAX;
 const prFertig = p => !!(p && p.stand === 'fertig' && (p.vorschau || p.vorschau_id));
 const prAlt = (p, k) => !!(prFertig(p) && k && k.aktualisiert && p.text && String(k.aktualisiert) > String(p.text));
-const stepOf = p => p && p.stand === 'laeuft' ? (STEP.includes(p.schritt) ? p.schritt : 'stimme') : '';
-const prLive = p => !!(p && p.stand === 'laeuft' && prRun());
+const stepOf = p => p && p.stand === 'laeuft' ? (p.schritt === 'nacharbeit' ? 'pruefer' : STEP.includes(p.schritt) ? p.schritt : 'stimme') : '';
+const prLive = p => !!(p && p.stand === 'laeuft' && prFrisch(p));
 const blobUrl = (u, id) => (typeof u === 'string' && (/^https:\/\/\S+$/i.test(u) || /^\/_blob\/[A-Za-z0-9._~-]+$/.test(u))) ? u : (typeof id === 'string' && /^[A-Za-z0-9._~-]{6,200}$/.test(id)) ? '/_blob/' + id : '';
 function needsProd(id, t) {
   const p = prodOf(id);
@@ -460,17 +468,18 @@ function needsProd(id, t) {
   const k = skrOf(id); if (!k || k.stand !== 'fertig' || !(+k.dauer > 0)) return false;
   if (!p) return true;
   if (p.stand === 'wunsch' || p.stand === 'fehler') return true;
-  if (p.stand === 'laeuft') return !prRun();
+  if (p.stand === 'laeuft') return !prFrisch(p);
   return prAlt(p, k);
 }
 const prAt = (stp) => [...S.prod.entries()].filter(([, p]) => prLive(p) && stepOf(p) === stp);
 QUEUE.stimme = () => { let n = 0; for (const [id, t] of themen()) if (needsProd(id, t) && !prLive(prodOf(id))) n++; return n; };
 QUEUE.animation = () => prAt('stimme').length;
 QUEUE.mix = () => prAt('animation').length;
+QUEUE.pruefer = () => prAt('mix').length;
 
 // ---------- Aufgaben je Agent ----------
-const NEXT = { scout: 'du', du: 'fakten', fakten: 'skript', skript: 'stimme', stimme: 'animation', animation: 'mix' };
-const nextName = aid => aid === 'mix' ? 'dich zur Abnahme' : ((S.ag.get(NEXT[aid]) || {}).name || NEXT[aid] || 'den nächsten Agenten');
+const NEXT = { scout: 'du', du: 'fakten', fakten: 'skript', skript: 'stimme', stimme: 'animation', animation: 'mix', mix: 'pruefer' };
+const nextName = aid => aid === 'pruefer' ? 'dich zur Abnahme' : ((S.ag.get(NEXT[aid]) || {}).name || NEXT[aid] || 'den nächsten Agenten');
 const vTitle = (id, x) => { const t = themen().get(id) || {}, k = skrOf(id) || {}; return txt((x && x.titel) || k.videotitel || t.titel || id, 90); };
 const desc = (a, b) => String(b.t || '').localeCompare(String(a.t || ''));
 function tasksOf(aid) {
@@ -505,7 +514,7 @@ function tasksOf(aid) {
       const done = prFertig(p) || (live && j > i) || (aid === 'stimme' && p.stimme && +p.stimme.dauer > 0 && !(live && j === 0));
       if (done) {
         const m = aid === 'stimme' && p.stimme && +p.stimme.dauer > 0 ? `vertont, ${Math.round(+p.stimme.dauer)} s` + (+p.stimme.mittel_asr > 0 ? ` · ${Math.round(+p.stimme.mittel_asr * 100)} % verständlich` : '')
-          : aid === 'animation' && +p.tafeln > 0 ? `${Math.round(+p.tafeln)} Tafeln gezeichnet` : aid === 'mix' ? `Video fertig${+p.dauer > 0 ? ', ' + Math.round(+p.dauer) + ' s' : ''}` : 'erledigt';
+          : aid === 'animation' && +p.tafeln > 0 ? `${Math.round(+p.tafeln)} Tafeln gezeichnet` : aid === 'mix' ? `gemischt${+p.dauer > 0 ? ', ' + Math.round(+p.dauer) + ' s' : ''}` : aid === 'pruefer' && p.pruefung ? (p.pruefung.urteil === 'bestanden' ? 'bestanden' : `${+p.pruefung.fehler || 0} Fehler offen`) + (p.pruefung.nacharbeit_erfolgt ? ', nachgebessert' : '') : 'erledigt';
         E.push({ id, ti: vTitle(id, p), m: m + (p.aktualisiert ? ' · ' + when(p.aktualisiert) : ''), t: p.aktualisiert, o: prFertig(p) ? 'video' : 'text' });
       }
     }
@@ -650,23 +659,29 @@ function prKick() {
 }
 function prWaitTxt() {
   if (!prOn()) return 'kommt nachts';
-  if (prRun()) return 'kommt nach der laufenden Produktion';
+  if (prVoll()) return 'kommt nach den laufenden Produktionen';
   if (prKick()) return 'Produktion startet gleich';
   if (skRun() || fkRun()) return 'kommt direkt nach Skript';
   return 'kommt spätestens nachts';
+}
+// Urteil des Prüfers als kurzes Abzeichen
+function prfBadge(p) {
+  const r = p && p.pruefung; if (!r || typeof r !== 'object') return '';
+  const n = +r.fehler || 0;
+  return r.urteil === 'bestanden' ? '<span class="pf ok">PRÜFER ✓</span>' : `<span class="pf no">PRÜFER: ${n ? n + (n === 1 ? ' Fehler' : ' Fehler') : 'Nacharbeit'}</span>`;
 }
 function prodBox(t) {
   const a = prA(); if (!a || a.status !== 'aktiv') return '';
   const k = t._skr, p = t._prod, L = '<span class="rcb">VIDEO</span>';
   if (!k || !(+k.dauer > 0)) return '';
-  const go = prOn() && !prRun() && !prKick() && KS.mcp !== null;
+  const go = prOn() && !prVoll() && !prKick() && KS.mcp !== null;
   if (prLive(p)) {
     const i = STEP.indexOf(stepOf(p));
-    return `<div class="rc vd run">${L}<ol class="ps" aria-label="Produktion">${STEP.map((s, j) => `<li class="${j < i ? 'ok' : j === i ? 'on' : ''}">${STEPN[j]}</li>`).join('')}</ol><span>${STEPN[i]} ${STEPV[i]} gerade<span class="dots" aria-hidden="true"></span></span></div>`;
+    return `<div class="rc vd run">${L}<ol class="ps" aria-label="Produktion">${STEP.map((s, j) => `<li class="${j < i ? 'ok' : j === i ? 'on' : ''}">${STEPN[j]}</li>`).join('')}</ol><span>${p.schritt === 'nacharbeit' ? 'Nacharbeit nach der Prüfung' : STEPN[i] + ' ' + STEPV[i] + ' gerade'}<span class="dots" aria-hidden="true"></span></span></div>`;
   }
   if (prFertig(p)) {
     const cov = blobUrl(p.cover, p.cover_id), alt = prAlt(p, k);
-    return `<div class="rc vd"><button type="button" class="vth" data-act="video" aria-label="Video ansehen: ${esc(txt(p.titel || t.titel, 60))}">${cov ? `<img src="${esc(cov)}" alt="" loading="lazy" width="54" height="96">` : ''}<i>${ICON.play}</i></button>${L}<span>Video fertig${+p.dauer > 0 ? ' · ' + Math.round(+p.dauer) + ' s' : ''}</span>${p.abgenommen ? '<span class="ab2">ABGENOMMEN</span>' : '<span class="wn">Bitte ansehen</span>'}${p.hinweis ? `<span class="kx">${esc(txt(p.hinweis, 90))}</span>` : ''}${alt ? `<span class="wn">Neuer Text · neues Video ${esc(prWaitTxt())}</span>` : ''}${p.stand === 'wunsch' ? '<span class="wn">Neue Fassung angefragt</span>' : ''}</div>`;
+    return `<div class="rc vd"><button type="button" class="vth" data-act="video" aria-label="Video ansehen: ${esc(txt(p.titel || t.titel, 60))}">${cov ? `<img src="${esc(cov)}" alt="" loading="lazy" width="54" height="96">` : ''}<i>${ICON.play}</i></button>${L}<span>Video fertig${+p.dauer > 0 ? ' · ' + Math.round(+p.dauer) + ' s' : ''}</span>${prfBadge(p)}${p.abgenommen ? '<span class="ab2">ABGENOMMEN</span>' : '<span class="wn">Bitte ansehen</span>'}${p.hinweis ? `<span class="kx">${esc(txt(p.hinweis, 90))}</span>` : ''}${alt ? `<span class="wn">Neuer Text · neues Video ${esc(prWaitTxt())}</span>` : ''}${p.stand === 'wunsch' ? '<span class="wn">Neue Fassung angefragt</span>' : ''}</div>`;
   }
   if (p && p.stand === 'fehler') return `<div class="rc vd err">${L}<span>Produktion hat nicht geklappt${p.hinweis ? ': ' + esc(txt(p.hinweis, 90)) : ''} · neuer Versuch ${esc(prWaitTxt().replace(/^kommt /, ''))}</span>${go ? '<button class="b sm" type="button" data-act="prstart">Jetzt neu versuchen</button>' : ''}</div>`;
   if (!needsProd(t.id, t)) return '';
@@ -715,7 +730,7 @@ function emptyState() {
 const cardKey = new Map();
 function renderList() {
   renderTabs();
-  const wt = waitTxt() + '|' + skWaitTxt() + '|' + prWaitTxt() + '|' + prRun() + '|' + (KS.mcp === null ? 0 : 1);
+  const wt = waitTxt() + '|' + skWaitTxt() + '|' + prWaitTxt() + '|' + prRunN() + '|' + (KS.mcp === null ? 0 : 1);
   const L = $('#liste'), items = list(), act = document.activeElement, lock = act && L.contains(act) && act.tagName === 'TEXTAREA' ? act.closest('.card') : null;
   if (!items.length) { if (!lock) { L.innerHTML = emptyState(); cardKey.clear(); } return; }
   const keep = new Map([...L.querySelectorAll('.card')].map(el => [el.dataset.id, el]));
@@ -843,7 +858,9 @@ async function loadVideo(id) {
     const s = await S.db.doc('videos/' + id).get();
     const ex = s && (typeof s.exists === 'function' ? s.exists() : s.exists);
     const data = s && ex !== false && typeof s.data === 'function' ? s.data() : null;
-    S.vid.set(id, data ? { at, data } : { at, miss: 1 });
+    let pr = null;
+    try { const q = await S.db.doc('pruefungen/' + id).get(); const qx = q && (typeof q.exists === 'function' ? q.exists() : q.exists); pr = q && qx !== false && typeof q.data === 'function' ? q.data() : null; } catch (e) { }
+    S.vid.set(id, data ? { at, data, pr } : { at, miss: 1, pr });
   } catch (e) { S.vid.set(id, { at, err: (e && e.code) || 'Fehler' }); }
   loading.delete('v:' + id);
   if (S.panel && S.panel.kind === 'video' && S.panel.id === id) drawPanel();
@@ -858,6 +875,7 @@ function videoHTML(t, p, c) {
     ['Stimme', +st.mittel_asr > 0 ? `${pct(st.mittel_asr)} verständlich, schwächste Zeile ${pct(st.min_asr)}` : ''],
     ['Animation', taf ? `${taf} Tafeln${an.grundfassung || p.grundfassung ? ', nur Grundfassung' : ''}` : ''],
     ['Ton', Number.isFinite(+mx.lufs) && mx.lufs !== null && mx.lufs !== '' ? `${String(mx.lufs).replace('.', ',')} LUFS` + (mx.musik ? ` · Musik: ${String(mx.musik).replace(/^bibliothek:/, 'Bibliothek, ')}` : '') : ''],
+    ['Prüfer', p.pruefung && typeof p.pruefung === 'object' ? (p.pruefung.urteil === 'bestanden' ? 'bestanden' : 'Nacharbeit nötig') + (+p.pruefung.fehler ? ` · ${+p.pruefung.fehler} Fehler` : '') + (+p.pruefung.warnungen ? ` · ${+p.pruefung.warnungen} Hinweise` : '') + (p.pruefung.nacharbeit_erfolgt ? ' · einmal nachgebessert' : '') : ''],
     ['Fertig', when(p.aktualisiert)],
     ['Größe', +d.groesse_mb > 0 ? String(d.groesse_mb).replace('.', ',') + ' MB' : '']
   ].filter(r => r[1]);
@@ -867,23 +885,36 @@ function videoHTML(t, p, c) {
   const frei = ['freigegeben', 'produziert'].includes((themen().get(S.panel.id) || {}).status);
   const name = 'datenblatt-' + String(S.panel.id).replace(/[^a-z0-9-]/gi, '') + '.mp4';
   const info = c && c.err ? `<p class="hint">Details nicht geladen (${esc(c.err)}). <button class="b sm" type="button" data-p="reload-v">Erneut laden</button></p>` : !c ? '<p class="hint" role="status">Details werden geladen …</p>' : '';
-  return `<div class="dz-k vd-k"><span class="lb">VIDEO</span>${p.abgenommen ? '<span class="ab2">ABGENOMMEN</span>' : ''}${p.stand === 'laeuft' && prRun() ? '<span class="wn">Neue Fassung in Arbeit</span>' : ''}</div>
+  return `<div class="dz-k vd-k"><span class="lb">VIDEO</span>${p.abgenommen ? '<span class="ab2">ABGENOMMEN</span>' : ''}${prLive(p) ? '<span class="wn">Neue Fassung in Arbeit</span>' : ''}</div>
 <h2 id="pnH" class="vh">${esc(txt(p.titel || k.title || t.titel || 'Video', 140))}</h2>
 ${v ? `<div class="vp"><video controls playsinline preload="metadata"${cov ? ` poster="${esc(cov)}"` : ''} src="${esc(v)}"></video></div>` : '<p class="hint">Für dieses Thema gibt es noch kein Video.</p>'}
-<div class="row" style="margin-top:14px">${frei && !p.abgenommen && v ? `<button class="b ok" type="button" data-p="abnehmen">${ICON.ok}Abnehmen</button>` : ''}${voll && S.dl ? `<button class="b" type="button" data-p="dl-video" data-u="${esc(voll)}" data-n="${esc(name)}">${ICON.dl}Herunterladen</button>` : ''}${p.stand !== 'laeuft' || !prRun() ? `<button class="b" type="button" data-p="prneu">${ICON.redo}Neu produzieren</button>` : ''}</div>
+<div class="row" style="margin-top:14px">${frei && !p.abgenommen && v ? `<button class="b ok" type="button" data-p="abnehmen">${ICON.ok}Abnehmen</button>` : ''}${voll && S.dl ? `<button class="b" type="button" data-p="dl-video" data-u="${esc(voll)}" data-n="${esc(name)}">${ICON.dl}Herunterladen</button>` : ''}${!prLive(p) ? `<button class="b" type="button" data-p="prneu">${ICON.redo}Neu produzieren</button>` : ''}</div>
 ${p.hinweis ? `<p class="kern"><b>HINWEIS</b>${esc(txt(p.hinweis, 400))}</p>` : ''}
 ${rows.length ? `<dl>${rows.map(([a, b]) => `<dt>${a}</dt><dd>${esc(b)}</dd>`).join('')}</dl>` : ''}
+${prfHTML(p, c)}
 ${hw ? `<h3 class="tlh">Hinweise von Animation</h3><ul class="pl">${hw}</ul>` : ''}
 ${info}
 ${k.title || k.desc ? `<section class="kv"><h3>Für den Kanal</h3>${k.title ? `<p><b>${esc(txt(k.title, 140))}</b></p>` : ''}${k.desc ? `<p>${esc(txt(k.desc, 900))}</p>` : ''}${kap ? `<ol class="kap">${kap}</ol>` : ''}${tags ? `<div class="tg">${tags}</div>` : ''}<div class="row" style="margin-top:12px"><button class="b" type="button" data-p="cp-kanal">${ICON.copy}Beschreibung kopieren</button></div></section>` : ''}
 <p class="hint">Privat: Das Video ist nur auf dieser Seite zu sehen. In den öffentlichen Kanal kommt es erst nach deiner Abnahme. Der Agent Kanal ist noch in Planung; bis dahin stellt Claude abgenommene Videos auf deinen Wunsch ein.</p>`;
 }
-const PRMSG = { ok: 'Die Produktion ist gestartet. Ein Video braucht etwa 1,5 bis 2 Stunden.', laeuft: 'Die Produktion läuft schon. Dein Video kommt danach dran.', gerade: 'Die Produktion wurde gerade schon gestartet.', aus: 'Starten geht hier nicht. Die Produktion läuft nachts um 05:43 Uhr.', erlaubnis: 'claude.ai braucht einmal deine Erlaubnis. Tippe noch einmal auf den Knopf.', offen: 'Die Antwort kam nicht an. Schau in ein paar Minuten, ob Stimme arbeitet.', fehler: 'Die Produktion konnte nicht starten. Sie läuft nachts um 05:43 Uhr.' };
-// Nur die eigenen Felder schreiben: Die Sperre (laeuft, lauf, gestartet, ende) gehört der Produktion in der Cloud.
+// Prüfbericht: Urteil, Fehler mit Korrektur, Hinweise, Kontaktbögen
+function prfHTML(p, c) {
+  const r = (c && c.pr) || null, z = p.pruefung && typeof p.pruefung === 'object' ? p.pruefung : null;
+  if (!r && !z) return '';
+  const sp = r && r.sichtpruefung && typeof r.sichtpruefung === 'object' ? r.sichtpruefung : {};
+  const ok = (r ? r.urteil : z.urteil) === 'bestanden';
+  const F = [...arr(r && r.fehler, 12).map(f => ({ w: f.wo || f.bereich, x: f.was })), ...arr(sp.fehler, 12).map(f => ({ w: [f.zeile, f.t != null ? (String(f.t).replace('.', ',') + ' s') : ''].filter(Boolean).join(' · ') || f.art, x: f.was + (f.korrektur ? ' → ' + f.korrektur : '') }))];
+  const W = [...arr(r && r.warnungen, 8).map(w => w.was), ...arr(sp.warnungen, 6)].filter(Boolean);
+  const B = arr(r && r.boegen, 4).map(b => blobUrl(b && b.url, b && b.id)).filter(Boolean);
+  const zs = sp.zusammenfassung || (z && z.zusammenfassung) || '';
+  return `<section class="pfb ${ok ? 'ok' : 'no'}"><h3>Prüfer: ${ok ? 'bestanden' : 'Nacharbeit nötig'}</h3>${zs ? `<p>${esc(txt(zs, 400))}</p>` : ''}${F.length ? `<ul class="pl">${F.map(f => `<li>${f.w ? `<b>${esc(txt(f.w, 40))}</b> ` : ''}${esc(txt(f.x, 260))}</li>`).join('')}</ul>` : ''}${W.length ? `<details><summary>${W.length} Hinweise</summary><ul class="pl">${W.map(w => `<li>${esc(txt(w, 220))}</li>`).join('')}</ul></details>` : ''}${B.length ? `<div class="pfg">${B.map((u, i) => `<a href="${esc(u)}" target="_blank" rel="noopener"><img src="${esc(u)}" alt="Kontaktbogen ${i + 1}: Standbilder je Zeile" loading="lazy"></a>`).join('')}</div>` : ''}</section>`;
+}
+const PRMSG = { ok: 'Eine Produktion ist gestartet. Ein Video braucht etwa 1,5 bis 2 Stunden.', laeuft: `Es laufen schon ${PR_MAX} Produktionen. Dein Video kommt danach dran.`, gerade: 'Die Produktion wurde gerade schon gestartet.', aus: 'Starten geht hier nicht. Die Produktion läuft nachts um 05:43 Uhr.', erlaubnis: 'claude.ai braucht einmal deine Erlaubnis. Tippe noch einmal auf den Knopf.', offen: 'Die Antwort kam nicht an. Schau in ein paar Minuten, ob Stimme arbeitet.', fehler: 'Die Produktion konnte nicht starten. Sie läuft nachts um 05:43 Uhr.' };
+// Nur die eigenen Felder schreiben. Welche Produktion woran arbeitet, steht in produktion/<id> (Anmeldung pro Thema).
 async function prCtl(o) { const d = S.db.doc('steuerung/produktion'); try { await d.update(o); } catch (e) { await d.set(o); } }
 async function fireProd(anlass) {
   const a = prA(); if (!a || !prOn() || !S.db) return 'aus';
-  if (prRun()) return 'laeuft';
+  if (prVoll()) return 'laeuft';
   const c = S.ctl.get('produktion') || {}, t0 = Date.parse(c.angestossen || '');
   if (t0 && Date.now() - t0 < LOCK_MS && String(c.g0 ?? '') === String(a.gestartet || '')) return 'gerade';
   const m = await mcpReady(); if (!m) return 'aus';
@@ -909,9 +940,10 @@ async function prWunsch(id, anlass) {
 }
 function prPanel(qn) {
   if (!prOn()) return '';
-  const can = KS.mcp !== null && qn > 0 && !prRun() && !prKick();
+  const can = KS.mcp !== null && qn > 0 && !prVoll() && !prKick();
+  const n = prRunN();
   const st = KS.mcp === null ? ` Starten geht von hier aus nicht (${esc(KS.why || 'unbekannt')}).` : '';
-  return `<p class="hint" style="margin:14px 0 0">Stimme, Animation und Mix arbeiten als Kette. Sie starten direkt nach Skript mit einem Video; nachts um 05:43 Uhr holen sie bis zu zwei liegen gebliebene nach. Ein Video braucht etwa 1,5 bis 2 Stunden.${st}</p>${can ? `<div class="row" style="margin-top:12px"><button class="b ok" type="button" data-p="prstart">Jetzt produzieren (${qn})</button></div>` : ''}`;
+  return `<p class="hint" style="margin:14px 0 0">Stimme, Animation, Mix und Prüfer arbeiten als Kette. Sie starten direkt nach Skript mit einem Video; nachts um 05:43 Uhr holt die Produktion bis zu drei liegen gebliebene nach. Jeder Knopfdruck startet eine weitere Produktion, bis zu ${PR_MAX} gleichzeitig, jede an einem anderen Thema. Ein Video braucht etwa 1,5 bis 2 Stunden.${n ? ` Gerade ${n === 1 ? 'läuft 1 Produktion' : 'laufen ' + n + ' Produktionen'}.` : ''}${st}</p>${can ? `<div class="row" style="margin-top:12px"><button class="b ok" type="button" data-p="prstart">Jetzt produzieren (${qn})</button></div>` : ''}`;
 }
 const qref = q => { const a = (Array.isArray(q) ? q : []).map(n => Math.round(+n)).filter(n => n > 0).slice(0, 6); return a.length ? `<span class="qn">[${a.join(', ')}]</span>` : ''; };
 const arr = (x, n) => (Array.isArray(x) ? x : []).filter(v => v != null).slice(0, n);

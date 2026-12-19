@@ -1,6 +1,6 @@
 {
  "name": "Werkstatt Datenblatt Körper",
- "stand": "2026-12-18",
+ "stand": "2026-12-19",
  "hinweis": "Alle Pfade aus 'dateien' mit dem Werkzeug Artifact (read, paths, out_dir) nach $HOME/werk/werkstatt laden.",
  "dateien": [
   "PRODUKTION.md",
@@ -62,10 +62,12 @@
   "mix/mix.py",
   "mix/music.py",
   "mix/sfx.py",
+  "pruefer/PRUEFER.md",
+  "pruefer/pruefen.py",
   "stimme/kanalstimme.json",
   "stimme/kanalstimme.wav",
   "stimme/lexikon_tts.json",
   "stimme/stimme.py"
  ],
- "bytes": 6585055
+ "bytes": 6616937
 }

@@ -17,7 +17,7 @@ json.dump({"name": "Werkstatt Datenblatt Körper", "stand": stand,
           open(os.path.join(W, "index.json"), "w"), ensure_ascii=False, indent=1)
 
 ZWECK = {
- "PRODUKTION.md": "Auftrag für die Cloud-Sitzung: Warteschlange, Sperre, drei Schritte, Eintragen",
+ "PRODUKTION.md": "Auftrag für die Cloud-Sitzung: Warteschlange, Anmeldung pro Thema, vier Schritte, Nacharbeit, Eintragen",
  "einrichten.sh": "richtet VoiceStudio, VoxCPM2 und Parakeet in einer frischen Sitzung ein",
  "stimme/stimme.py": "spricht den Text Zeile für Zeile, prüft jede Zeile per Spracherkennung",
  "stimme/kanalstimme.wav": "Referenz der Kanalstimme: freigegebene KI-Stimme des Nutzers, Musik und Effekte entfernt",
@@ -31,6 +31,8 @@ ZWECK = {
  "animation/engine/kit_bib.js": "34 gezeichnete Piktogramme aus den Folgen 1–6",
  "animation/engine/pruefen.js": "prüft Fehler, Überstände, Überlappungen; macht Kontaktbögen",
  "animation/engine/render.js": "rendert das stumme Video (1080 × 1920, 30 fps)",
+ "pruefer/pruefen.py": "Prüfer: misst Technik, Ton, Bilder und Inhalt; Kontaktbögen und Bericht",
+ "pruefer/PRUEFER.md": "Arbeitsanleitung des Agenten Prüfer (Sichtprüfung gegen Text und Dossier)",
  "mix/mischen.py": "Musik, Geräusche, Lautheit −14 LUFS, Schnitt, Vorschau, Cover",
  "comfy/musik_ace.py": "Musik mit ACE-Step 1.5 über einen ComfyUI-Server",
  "comfy/comfy.py": "kleiner Client für die ComfyUI-Schnittstelle",
