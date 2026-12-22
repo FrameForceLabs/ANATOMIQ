@@ -47,10 +47,9 @@ Die Kanalstimme von „Datenblatt Körper“ hier nicht benutzen. Aufruf des Sti
 python stimme.py --text <sprechertext.json> --out <projektordner> --ref eigentlich.wav --ref-json eigentlich.json
 ```
 
-Der Befehl gilt für `raas-video/werkstatt/stimme/stimme.py`. Der Video-Skill `erklaer-video` nimmt von allein die andere Kanalstimme. Sein Sprecher kann außerdem keine Vorlage mit Text, `eigentlich.json` läuft dort also nicht unverändert. Das vor dem ersten Video lösen.
+Der Befehl gilt für `raas-video/werkstatt/stimme/stimme.py`.
 
-## Wünsche für die Produktion (noch nicht umgesetzt)
+## Produktion
 
-Diese Notiz ändert nichts an Bild, Animation, Rendering oder Veröffentlichung.
-
-- **Bildstil:** Der Nutzer hat am 22.12.2026 Referenzbilder geschickt. Sie zeigen flache Vektorfiguren mit dünner Kontur, groß im Bild, meist von der Seite. Dazu kommen Hintergründe mit Farbverlauf und Lichtstimmung, einzelne leuchtende Akzente und Untertitel Wort für Wort in der Bildmitte, weiß mit dunkler Kontur. Selten steht eine große Zahl oder ein kurzes Schild im Bild. Nur den Stil als Richtung nehmen, keine Figuren, Szenen oder Logos daraus.
+Eigentlich hat einen eigenen Ablauf mit eigenem Bildstil im Ordner `eigentlich/` (siehe `eigentlich/README.md`). „Datenblatt Körper“ und der Skill `erklaer-video` bleiben dafür unverändert.
+Referenz für den Stil sind Bilder des Nutzers vom 22.12.2026. Nur die Richtung übernehmen, keine Figuren, Szenen oder Logos daraus.

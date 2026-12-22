@@ -1,17 +1,17 @@
-# Graph Report - anatomiq  (2026-12-19)
+# Graph Report - ANATOMIQ  (2026-12-22)
 
 ## Corpus Check
-- 203 files · ~403,111 words
+- 237 files · ~412,699 words
 - Verdict: corpus is large enough that graph structure adds value.
-- Unclassified: 2 file(s) not represented in the graph (top: (none) 2)
+- Unclassified: 4 file(s) not represented in the graph (top: (none) 2, .otf 2)
 
 ## Summary
-- 1783 nodes · 3138 edges · 118 communities (82 shown, 36 thin omitted)
+- 2130 nodes · 3474 edges · 151 communities (114 shown, 37 thin omitted)
 - Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 23 edges (avg confidence: 0.85)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `1b93394d`
+- Built from commit: `04225f7c`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -51,7 +51,7 @@
 - cells_v6.js
 - niere/cells.js
 - shot6.js
-- scipy_signal
+- soundfile
 - klon_de_test.sh
 - anabolika/audio/sfx.py
 - blutwerte/audio/sfx.py
@@ -61,7 +61,7 @@
 - kreatin/audio/sfx.py
 - mix/sfx.py
 - scipy_signal
-- anabolika/audio/music.py
+- Datenblatt Körper: das ganze Projekt und wie man es nachbaut
 - leber/audio/music.py
 - mitochondrien/audio/music.py
 - niere/audio/music.py
@@ -119,6 +119,39 @@
 - klon_de_vorlage.sh
 - pruefen.py
 - McpError
+- Datenbank
+- figuren.js
+- Pilot 1: Der gebrochene Arm
+- fakten-prompt.md
+- 5. Pro Thema: die Schritte
+- 5. Pro Thema: die Schritte
+- os
+- Format „Eigentlich“: Themen, Hook und Spannungskette
+- blutwerte/audio/music.py
+- Anabolika & Androgene: Recherche für Video 2
+- Mitochondrien, Anabolika & NAD⁺-Vorstufen: Recherche für Video 3
+- Stil „Datenblatt Körper“ – verbindlich für jede Animation
+- scout-prompt.md
+- skript-prompt.md
+- Bausteine der Engine (Kurzreferenz)
+- skript-prompt.v1.md
+- skript-prompt.v2.md
+- skript-prompt.v3.md
+- Account „Eigentlich“
+- szenen.js
+- fakten-prompt.v-before-kritik.md
+- fakten-prompt.v-before-ts.md
+- Blutwerte 3/3: Nierenwerte bei Kraftsportlern – Recherche für Video 6
+- Blutwerte 1/3: Blutbild, Blutfette und Anabolika – Recherche für Video 4
+- Blutwerte 2/3: Leberwerte, Tabletten und der First Pass – Recherche für Video 5
+- ANATOMIQ
+- Agent Prüfer – Qualitätskontrolle vor dem Hochladen
+- ANATOMIQ – Hinweise für Claude
+- Kanal-Artefakt „Datenblatt Körper“
+- Stimmtest: neue Kanalstimme mit dem Kreatin-Text
+- Agent Animation – Arbeitsanleitung
+- Ablauf für „Eigentlich“
+- .claude/CLAUDE.md
 
 ## God Nodes (most connected - your core abstractions)
 1. `el()` - 14 edges
@@ -129,7 +162,7 @@
 6. `el()` - 14 edges
 7. `el()` - 14 edges
 8. `el()` - 14 edges
-9. `drawPanel()` - 13 edges
+9. `Datenblatt Körper: das ganze Projekt und wie man es nachbaut` - 14 edges
 10. `renderList()` - 13 edges
 
 ## Surprising Connections (you probably didn't know these)
@@ -147,7 +180,7 @@
 ## Import Cycles
 - None detected.
 
-## Communities (118 total, 36 thin omitted)
+## Communities (151 total, 37 thin omitted)
 
 ### Community 0 - "main.mjs"
 Cohesion: 0.11
@@ -162,8 +195,8 @@ Cohesion: 0.07
 Nodes (21): build(), build(), iconBone(), iconBrain(), iconBreast(), iconFollicle(), iconLarynx(), iconLiver() (+13 more)
 
 ### Community 3 - "ref_playwright"
-Cohesion: 0.07
-Nodes (22): { chromium }, fs, { chromium }, { chromium }, fs, { chromium }, { chromium }, fs (+14 more)
+Cohesion: 0.06
+Nodes (25): { chromium }, fs, path, { chromium }, fs, { chromium }, { chromium }, fs (+17 more)
 
 ### Community 4 - "anabolika/web/lib.js"
 Cohesion: 0.14
@@ -230,8 +263,8 @@ Cohesion: 0.14
 Nodes (25): Anim, Arrow(), arrowHead(), Badge(), Box(), C, Callout(), clamp() (+17 more)
 
 ### Community 20 - "numpy"
-Cohesion: 0.12
-Nodes (25): line_alpha(), add(), env_adsr(), heart(), intensity(), ir(), kick(), mtof() (+17 more)
+Cohesion: 0.14
+Nodes (18): add(), env_adsr(), heart(), ir(), kick(), mtof(), pad(), piano() (+10 more)
 
 ### Community 26 - "page.js"
 Cohesion: 0.17
@@ -242,15 +275,15 @@ Cohesion: 0.11
 Nodes (22): author, dependencies, @fontsource/ibm-plex-mono@^5.3.2, @fontsource/ibm-plex-sans-condensed@^5.3.1, @fontsource/ibm-plex-serif@^5.3.1, @ibm/plex-mono@^2.5.0, @ibm/plex-sans-condensed@^3.0.0, @ibm/plex-serif@^2.0.0 (+14 more)
 
 ### Community 28 - "json"
-Cohesion: 0.10
-Nodes (10): ausfuehren(), _get(), modelle(), verfuegbar(), load(), load(), load(), load() (+2 more)
+Cohesion: 0.12
+Nodes (6): load(), load(), load(), load(), epmc(), load()
 
 ### Community 29 - "stimme.py"
 Cohesion: 0.16
 Nodes (13): asr(), cap_words(), chain(), hint_ok(), line(), norm(), recognizer(), score() (+5 more)
 
 ### Community 30 - "re"
-Cohesion: 0.12
+Cohesion: 0.15
 Nodes (9): run(), run(), run(), run(), run(), run(), run(), run() (+1 more)
 
 ### Community 31 - "ref_path"
@@ -269,9 +302,9 @@ Nodes (7): Body(), build(), crPath(), DialysisIcon(), DocIcon(), PowderTub(), St
 Cohesion: 0.15
 Nodes (10): agent(), { chromium }, close(), fs, log, open(), serve, src (+2 more)
 
-### Community 35 - "scipy_signal"
-Cohesion: 0.12
-Nodes (13): f0(), load(), f0(), load(), f0(), load(), f0(), load() (+5 more)
+### Community 35 - "soundfile"
+Cohesion: 0.11
+Nodes (17): f0(), load(), ltas(), f0(), load(), ltas(), f0(), load() (+9 more)
 
 ### Community 37 - "anabolika/audio/sfx.py"
 Cohesion: 0.29
@@ -302,12 +335,12 @@ Cohesion: 0.29
 Nodes (13): boom(), bp(), chime(), lp(), place(), plot(), pop(), rise() (+5 more)
 
 ### Community 44 - "scipy_signal"
-Cohesion: 0.31
+Cohesion: 0.20
 Nodes (8): add(), env_adsr(), ir(), mtof(), pad(), piano(), sub(), tick()
 
-### Community 45 - "anabolika/audio/music.py"
-Cohesion: 0.22
-Nodes (11): add(), env_adsr(), heart(), ir(), kick(), mtof(), pad(), piano() (+3 more)
+### Community 45 - "Datenblatt Körper: das ganze Projekt und wie man es nachbaut"
+Cohesion: 0.05
+Nodes (42): 10. Stolpersteine aus der Praxis, 11. Dateien im Repository, 12. Stand und offene Punkte (19.12.2026), 1. Das Projekt in Kürze, 2. Feste Regeln (gelten für jede KI und jeden Schritt), 3. Wie ein fertiges Video aussieht, 4. Aufbau der Automatik (Überblick), 5. Die Agenten im Einzelnen (+34 more)
 
 ### Community 46 - "leber/audio/music.py"
 Cohesion: 0.27
@@ -341,8 +374,12 @@ Nodes (6): { chromium }, fs, OUT, path, { spawn }, TMP
 Cohesion: 0.18
 Nodes (7): { chromium }, fs, log, open(), src, tab(), wait()
 
+### Community 54 - "geruest.py"
+Cohesion: 0.18
+Nodes (3): fit(), word_vars(), run()
+
 ### Community 55 - "check_pubmed.py"
-Cohesion: 0.23
+Cohesion: 0.26
 Nodes (6): load(), main(), norm(), page_title(), fetch(), load()
 
 ### Community 56 - "anabolika/web/render.js"
@@ -474,28 +511,152 @@ Cohesion: 0.67
 Nodes (3): build(), Marrow(), ROWS8
 
 ### Community 116 - "pruefen.py"
-Cohesion: 0.24
+Cohesion: 0.23
 Nodes (7): jload(), norm(), probe(), run(), score(), zahl(), zahlen()
 
+### Community 118 - "Datenbank"
+Cohesion: 0.07
+Nodes (27): Ablauf, `agenten/<id>`, Datenbank, `dossiers/<Themen-ID>`, Einen weiteren Agenten hinzufügen, Fakten-Check Nachtschicht, Für alle, Geplante Aufgaben (+19 more)
+
+### Community 119 - "figuren.js"
+Cohesion: 0.17
+Nodes (17): bild(), blase(), form(), glied(), gruppe(), HAAR, kasten(), kopf() (+9 more)
+
+### Community 120 - "Pilot 1: Der gebrochene Arm"
+Cohesion: 0.12
+Nodes (16): Die drei besten Hooks, Die drei besten Hooks, Die drei besten Hooks, Drei Pilot Themen für „Eigentlich“, Finales Sprecherskript, Finales Sprecherskript, Finales Sprecherskript, Pilot 1: Der gebrochene Arm (+8 more)
+
+### Community 121 - "fakten-prompt.md"
+Cohesion: 0.12
+Nodes (16): 1. Werkzeuge, 1. Werkzeuge, 2. Start, 2. Start, 3. Warteschlange, 3. Warteschlange, 4. Pro Thema, nacheinander, 4. Pro Thema, nacheinander (+8 more)
+
+### Community 122 - "5. Pro Thema: die Schritte"
+Cohesion: 0.12
+Nodes (15): 1. Werkzeuge und Orte, 2. Start, Warteschlange und Anmeldung pro Thema, 3. Werkstatt laden (einmal pro Sitzung), 4. Pro Thema: anmelden und Projekt anlegen, 5. Pro Thema: die Schritte, 6. Abschluss (immer, auch nach Fehlern), a) Stimme, b) Übergabe (+7 more)
+
+### Community 123 - "5. Pro Thema: die Schritte"
+Cohesion: 0.12
+Nodes (15): 1. Werkzeuge und Orte, 2. Start, Warteschlange und Anmeldung pro Thema, 3. Werkstatt laden (einmal pro Sitzung), 4. Pro Thema: anmelden und Projekt anlegen, 5. Pro Thema: die Schritte, 6. Abschluss (immer, auch nach Fehlern), a) Stimme, b) Übergabe (+7 more)
+
+### Community 124 - "os"
+Cohesion: 0.20
+Nodes (4): ausfuehren(), _get(), modelle(), verfuegbar()
+
+### Community 125 - "Format „Eigentlich“: Themen, Hook und Spannungskette"
+Cohesion: 0.13
+Nodes (14): 1. Themenfeld, 2. Hook, 3. Spannungskette: Jeder Satz öffnet eine neue Frage, 4. Drei Nähe Stufen, 5. Satzprüfung (vor jedem finalen Skript), Die sechs Säulen, Format „Eigentlich“: Themen, Hook und Spannungskette, Grenzen (+6 more)
+
+### Community 126 - "blutwerte/audio/music.py"
+Cohesion: 0.27
+Nodes (13): add(), env_adsr(), heart(), intensity(), ir(), kick(), mtof(), pad() (+5 more)
+
+### Community 127 - "Anabolika & Androgene: Recherche für Video 2"
+Cohesion: 0.18
+Nodes (10): 1. Physiologie: Was Testosteron im Körper macht, 2. Mechanismus in der Muskelfaser, 3. Studien zum Muskelaufbau, 4. Risiken: Studienlage, 5. Einordnung für das Video, Anabolika & Androgene: Recherche für Video 2, Bhasin et al. 1996, *New England Journal of Medicine* 335:1–7 ([PubMed 8637535](https://pubmed.ncbi.nlm.nih.gov/8637535/)), Bhasin et al. 2001, *Am J Physiol Endocrinol Metab* 281:E1172 ([PubMed 11701431](https://pubmed.ncbi.nlm.nih.gov/11701431/)) (+2 more)
+
+### Community 128 - "Mitochondrien, Anabolika & NAD⁺-Vorstufen: Recherche für Video 3"
+Cohesion: 0.18
+Nodes (10): 1. Grundlagen: Kraftwerk und Shuttle, 2. Warum Mitochondrien im Alter nachlassen, 3. Anabolika und Mitochondrien, 4. NAD⁺-Vorstufen und der Recyclingweg, 5. Was Studien am Menschen zeigen, 6. Mythos und echtes Risiko, 7. Rechtslage EU/Deutschland (Stand 17.12.2026), 8. Bewusst nicht übernommen (+2 more)
+
+### Community 129 - "Stil „Datenblatt Körper“ – verbindlich für jede Animation"
+Cohesion: 0.20
+Nodes (9): 1. Grundlook (nie ändern), 2. Farben (nur aus `C`), 3. Aufbau, 4. Schrift-Größen, 5. Bewegung (wortgenau), 6. Kamera, 7. Inhalt und Korrektheit (Redaktionsregeln gelten auch fürs Bild), 8. Wiederverwenden statt neu erfinden (+1 more)
+
+### Community 130 - "scout-prompt.md"
+Cohesion: 0.22
+Nodes (8): 1. Werkzeuge, 2. Start melden, 3. Bestehende Themen lesen, 4. Recherche, 5. Inhaltliche Regeln (zwingend), 6. Themen schreiben, 7. Lauf protokollieren, 8. Fehler
+
+### Community 131 - "skript-prompt.md"
+Cohesion: 0.22
+Nodes (8): 1. Werkzeuge, 2. Start, 3. Warteschlange, 4. Pro Thema, nacheinander, 5. So klingt der Kanal, 6. Inhaltliche Regeln (zwingend), 7. Abschluss, 8. Fehler
+
+### Community 132 - "Bausteine der Engine (Kurzreferenz)"
+Cohesion: 0.22
+Nodes (8): Animation (`A` = Animations-Liste der Tafel; `cell.A`), Bausteine der Engine (Kurzreferenz), Bibliothek aus den Folgen (`kit_bib.js`), Grundlagen (`lib.js`), HUD-Einstellungen (`config.js`), Kamera, Abschnitte, Ton (`kit.js`), Labor und Organe (`kit_lab.js`), Zeit (aus `timing.js`, vom Agenten Stimme)
+
+### Community 133 - "skript-prompt.v1.md"
+Cohesion: 0.22
+Nodes (8): 1. Werkzeuge, 2. Start, 3. Warteschlange, 4. Pro Thema, nacheinander, 5. So klingt der Kanal, 6. Inhaltliche Regeln (zwingend), 7. Abschluss, 8. Fehler
+
+### Community 134 - "skript-prompt.v2.md"
+Cohesion: 0.22
+Nodes (8): 1. Werkzeuge, 2. Start, 3. Warteschlange, 4. Pro Thema, nacheinander, 5. So klingt der Kanal, 6. Inhaltliche Regeln (zwingend), 7. Abschluss, 8. Fehler
+
+### Community 135 - "skript-prompt.v3.md"
+Cohesion: 0.22
+Nodes (8): 1. Werkzeuge, 2. Start, 3. Warteschlange, 4. Pro Thema, nacheinander, 5. So klingt der Kanal, 6. Inhaltliche Regeln (zwingend), 7. Abschluss, 8. Fehler
+
+### Community 136 - "Account „Eigentlich“"
+Cohesion: 0.25
+Nodes (7): Account „Eigentlich“, Bedeutung der Marke, Das Wort „eigentlich“, Endfrage und Markensatz, Identität, Produktion, Stimme
+
+### Community 137 - "szenen.js"
+Cohesion: 0.29
+Nodes (7): BLASS, BRAUN, HELL, MANN, sterne(), SZENEN, zeichne()
+
+### Community 138 - "fakten-prompt.v-before-kritik.md"
+Cohesion: 0.25
+Nodes (7): 1. Werkzeuge, 2. Start, 3. Warteschlange, 4. Pro Thema, nacheinander, 5. Inhaltliche Regeln (zwingend), 6. Abschluss, 7. Fehler
+
+### Community 139 - "fakten-prompt.v-before-ts.md"
+Cohesion: 0.25
+Nodes (7): 1. Werkzeuge, 2. Start, 3. Warteschlange, 4. Pro Thema, nacheinander, 5. Inhaltliche Regeln (zwingend), 6. Abschluss, 7. Fehler
+
+### Community 140 - "Blutwerte 3/3: Nierenwerte bei Kraftsportlern – Recherche für Video 6"
+Cohesion: 0.29
+Nodes (6): 1. Kreatinin und eGFR, 2. Cystatin C, 3. Harnstoff, 4. Anabolika und Niere, 5. Merke, Blutwerte 3/3: Nierenwerte bei Kraftsportlern – Recherche für Video 6
+
+### Community 141 - "Blutwerte 1/3: Blutbild, Blutfette und Anabolika – Recherche für Video 4"
+Cohesion: 0.33
+Nodes (5): 1. Rotes Blutbild, 2. Blutfette, 3. ApoB und Lp(a), 4. Fazit, Blutwerte 1/3: Blutbild, Blutfette und Anabolika – Recherche für Video 4
+
+### Community 142 - "Blutwerte 2/3: Leberwerte, Tabletten und der First Pass – Recherche für Video 5"
+Cohesion: 0.33
+Nodes (5): 1. ALT, AST, GGT und CK, 2. First Pass und 17α-Alkylierung, 3. Vier Leberschäden, 4. Spritzen, Gele und Warnzeichen, Blutwerte 2/3: Leberwerte, Tabletten und der First Pass – Recherche für Video 5
+
+### Community 143 - "ANATOMIQ"
+Cohesion: 0.33
+Nodes (5): Ablauf der Agenten, ANATOMIQ, Graphify (Wissensgraph des Projekts), Inhalt, Nicht im Repository (zu groß oder wiederherstellbar)
+
+### Community 144 - "Agent Prüfer – Qualitätskontrolle vor dem Hochladen"
+Cohesion: 0.40
+Nodes (4): Ablauf, Agent Prüfer – Qualitätskontrolle vor dem Hochladen, Eingaben im Projektordner `<prj>`, Regeln
+
+### Community 145 - "ANATOMIQ – Hinweise für Claude"
+Cohesion: 0.50
+Nodes (3): Account „Eigentlich“, ANATOMIQ – Hinweise für Claude, Zuerst den Graphify-Graphen nutzen
+
+### Community 146 - "Kanal-Artefakt „Datenblatt Körper“"
+Cohesion: 0.50
+Nodes (3): Kanal-Artefakt „Datenblatt Körper“, Neue Folge hinzufügen, Teilen & Download (seit 17.12.2026)
+
+### Community 147 - "Stimmtest: neue Kanalstimme mit dem Kreatin-Text"
+Cohesion: 0.50
+Nodes (3): Ergebnis, Stimmtest: neue Kanalstimme mit dem Kreatin-Text, Was hier liegt
+
+### Community 148 - "Agent Animation – Arbeitsanleitung"
+Cohesion: 0.50
+Nodes (3): Agent Animation – Arbeitsanleitung, Regeln, Schritte
+
 ## Knowledge Gaps
-- **9 isolated node(s):** `HF_HOME`, `OMNIVOICE_ANALYTICS_DISABLED`, `OMNIVOICE_DATA_DIR`, `OMNIVOICE_DEVICE`, `OMNIVOICE_DIAGNOSTICS_DISABLED` (+4 more)
-  These have ≤1 connection - possible missing edges. (Counts symbols only; 794 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **36 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **9 isolated node(s):** `PATH`, `UV_LINK_MODE`, `OMNIVOICE_DATA_DIR`, `HF_HOME`, `OMNIVOICE_DEVICE` (+4 more)
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 1074 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **37 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `boom()` connect `blutwerte/audio/sfx.py` to `numpy`?**
-  _High betweenness centrality (0.001) - this node is a cross-community bridge._
-- **What connects `HF_HOME`, `OMNIVOICE_ANALYTICS_DISABLED`, `OMNIVOICE_DATA_DIR` to the rest of the system?**
-  _9 weakly-connected nodes found - possible missing edges._
+- **Why does `check_dossier()` connect `check_dossiers.py` to `re`?**
+  _High betweenness centrality (0.002) - this node is a cross-community bridge._
+- **What connects `PATH`, `UV_LINK_MODE`, `OMNIVOICE_DATA_DIR` to the rest of the system?**
+  _9 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `main.mjs` be split into smaller, more focused modules?**
   _Cohesion score 0.1054421768707483 - nodes in this community are weakly interconnected._
-- **Why does `check_dossier()` connect `check_dossiers.py` to `check_pubmed.py`?**
+- **Why does `texts()` connect `check_dossiers.py` to `json`?**
   _High betweenness centrality (0.000) - this node is a cross-community bridge._
 - **Should `main_check.mjs` be split into smaller, more focused modules?**
   _Cohesion score 0.1054421768707483 - nodes in this community are weakly interconnected._
-- **Why does `plot()` connect `anabolika/audio/sfx.py` to `numpy`?**
+- **Why does `pad()` connect `niere/audio/music.py` to `numpy`?**
   _High betweenness centrality (0.000) - this node is a cross-community bridge._
 - **Should `anabolika/web/kit.js` be split into smaller, more focused modules?**
   _Cohesion score 0.06747638326585695 - nodes in this community are weakly interconnected._

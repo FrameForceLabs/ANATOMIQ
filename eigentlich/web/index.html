@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Eigentlich – Render</title>
+<style>
+@font-face{font-family:'Inter E';font-weight:800;src:url(fonts/Inter-ExtraBold.otf)}
+@font-face{font-family:'Inter E';font-weight:600;src:url(fonts/Inter-SemiBold.otf)}
+html,body{margin:0;padding:0;background:#0b0f1c;overflow:hidden}
+svg{display:block}
+text{font-family:'Inter E';font-kerning:normal}
+</style>
+</head>
+<body>
+<svg id="stage" xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920"></svg>
+<script src="figuren.js"></script>
+<script src="szenen.js"></script>
+<script>
+const P = new URLSearchParams(location.search);
+window.zeige = (id, t, wort) => { document.getElementById('stage').innerHTML = bild(id, t, wort); };
+Promise.all([document.fonts.load("800 40px 'Inter E'"), document.fonts.load("600 40px 'Inter E'")]).then(() => {
+  if (P.get('szene')) zeige(P.get('szene'), +(P.get('t') || 1), P.get('wort') || undefined);
+  window.READY = true;
+});
+</script>
+</body>
+</html>

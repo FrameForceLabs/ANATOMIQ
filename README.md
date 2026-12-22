@@ -18,6 +18,7 @@ Inhaltliche Regel: wissenschaftliche Korrektheit vor Optik; erklären statt anle
 | `.claude/` | Projekt-Einstellungen für Claude Code: Graphify-Skill (`skills/graphify/`), Start-Hook für Cloud-Sitzungen (`hooks/session-start.sh`), `settings.json` |
 | `graphify-out/` | Wissensgraph des Projekts: `graph.json` und `GRAPH_REPORT.md` (siehe unten) |
 | `ACCOUNT.md`, `FORMAT_EIGENTLICH.md`, `IDEEN_START.md` | Zweiter Account „Eigentlich“ (@eigentlich.gedacht): Identität, Regeln für Themen, Hook und Skript, erste drei Pilot Themen |
+| `eigentlich/` | Eigener Ablauf und Bildstil nur für den Account Eigentlich |
 | `CLAUDE.md` | Kurze Arbeitsanweisung für Claude-Sitzungen (zuerst den Graphen nutzen) |
 | `werkzeuge/` | Hilfsskripte aus der Entwicklung: `auftraege/` (Aufträge der geplanten Aufgaben und ihr Bauskript), `redaktion/` (Tests der Redaktionsseite `shot*.js`, Mocks, Prüf- und Patch-Skripte, frühere Auftragsfassungen), `stimme_klon/` (Stimm-Analyse, Klon-Tests und Mess-Skripte des Stimmtests), `voicestudio/` (VoiceStudio-Testskripte), `werkstatt_seite/` (Builder der Werkstatt-Seite) |
 
