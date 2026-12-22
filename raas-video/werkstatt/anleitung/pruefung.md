@@ -13,7 +13,7 @@ Prüfe jedes Bild gegen Sprechertext und Dossier:
 Bild 1 ist das Titelbild. Bei Zweifel einzelne Sekunden groß ansehen: `redakteur.py bild 12.3 45` (bis zu 6 auf einem Blatt).
 
 **Was dann?**
-- Echter Fehler in 1 bis 3, 5 oder deutlich in 4 und 6: `web/cells.js` korrigieren, `redakteur.py tafeln`, `redakteur.py film`, noch einmal ansehen. **Höchstens eine solche Runde**, sie kostet rund 1 Minute, weil nur die geänderten Sekunden neu gerechnet werden. Danach die drei Dateien neu hochladen.
+- Echter Fehler in 1 bis 3, 5 oder deutlich in 4 und 6: `web/cells.js` korrigieren, `redakteur.py tafeln`, `redakteur.py film`, noch einmal ansehen. **Höchstens eine solche Runde**, sie kostet rund 1 Minute, weil nur die geänderten Sekunden neu gerechnet werden. Hochgeladen wird erst, wenn der Bogen in Ordnung ist.
 - Kleinigkeiten (Geschmack, leichte Enge, kurze ruhige Stelle): nicht nacharbeiten, im Schlusstext nennen.
 - Fehler im gesprochenen Text: nur bei falscher Aussage, Menge oder Zahl den Text ändern und ab `text` neu laufen lassen. Sonst im Schlusstext nennen.
 - Meldet die Messung „Stimme schwer verständlich“ bei einzelnen Zeilen, ist das nur ein Hinweis; die Automatik hat die Musik schon leiser gemacht.

@@ -42,7 +42,7 @@ Ein abgebrochener Lauf setzt beim ersten fehlenden Schritt an. Die Zeichnung wir
 - **Vorab rechnen:** `tafeln` startet den Film im Hintergrund, während der Agent die Bögen ansieht.
 - **Stück-Speicher:** `render.js --speicher` behält jedes 5-Sekunden-Stück mit einer Prüfsumme des Bildinhalts. Nach einer Korrektur werden nur die betroffenen Stücke neu gerechnet, der Ton nur bei anderen Tönen.
 - **Bögen:** nach einer Korrektur nur die geänderten Tafeln. `redakteur.py bild 12.3 45` zeigt einzelne Sekunden groß.
-- **Abschluss gebündelt:** Bogen ansehen, hochladen und speichern in einer Antwort.
+- **Abschluss gebündelt:** Speicherlisten gehen immer mit dem nächsten Schritt zusammen raus, die letzte zusammen mit der Nachricht aufs Handy. Hochgeladen wird erst nach der Sichtprüfung.
 
 Gemessen an Folge 10 (79 s, 4 Kerne): ganzer Film 111 bis 119 s, nach einer Korrektur an einer frühen Tafel 58 s.
 

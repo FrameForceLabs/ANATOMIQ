@@ -530,7 +530,7 @@ def cmd_film(a):
     for x in r["fehler"]: print(f"- FEHLER {x.get('wo', '')} {x['was']}" + (f" → {x['an']}" if x.get("an") else ""))
     for x in r["warnungen"][:8]: print(f"- Hinweis {x.get('wo', '')} {x['was']}")
     print("Bogen (Bild 1 = Titelbild): " + " ".join(f"{prj}/pruefer/{b['datei']}" for b in m.get("boegen", [])))
-    print("WEITER, alles in einer Antwort: Bogen ansehen, diese drei Dateien hochladen, Liste speichern. Zeigt der Bogen doch einen Fehler, wird nach der Korrektur neu hochgeladen.")
+    print("WEITER in einer Antwort: Bogen ansehen und Liste speichern. Erst wenn der Bogen in Ordnung ist, alle drei Dateien zusammen hochladen.")
     print(f"Hochladen: video {prj}/out/{ST['kurz']}_tiktok.mp4 · vorschau {prj}/out/vorschau.mp4 · cover {prj}/out/cover.jpg")
     speichern(agent_doc(6))
 
