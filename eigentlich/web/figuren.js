@@ -17,6 +17,16 @@ const schein = (id, c, a = 1) => `<radialGradient id="${id}"><stop offset="0" st
 const licht = (id, x, y, a, b = a) => `<ellipse cx="${x}" cy="${y}" rx="${a}" ry="${b}" fill="url(#${id})"/>`;
 const zufall = n => { const s = Math.sin(n * 127.1 + 11.7) * 43758.5453; return s - Math.floor(s); };
 
+// Bewegung: weicher Übergang, Aufploppen, Blinzeln, Sprechen
+const weich = (a, b, x) => { const u = Math.max(0, Math.min(1, (x - a) / (b - a))); return u * u * (3 - 2 * u); };
+const misch = (a, b, u) => a + (b - a) * u;
+const plopp = x => x <= 0 ? 0 : x > .6 ? 1 : 1 - Math.exp(-9 * x) * Math.cos(15 * x);
+const blinzelt = (t, n = 0) => (t + 1 + n * 1.7) % 3.1 < .12;
+const redet = (t, an) => an && Math.sin(t * 21) + Math.sin(t * 13.3) > -.2;
+const ploppen = (x, cx, cy, inhalt) => x <= 0 ? '' : gruppe(`translate(${cx},${cy}) scale(${plopp(x)}) translate(${-cx},${-cy})`, inhalt);
+// seit(c, 'name') = Sekunden seit einem Ereignis im Text (negativ: kommt noch); ohne Angabe schon lange vorbei
+const seit = (c, k) => c && c[k] !== undefined ? c[k] : 9;
+
 const HAAR = {
   kurz: 'M-108,-128 C-122,-215 -60,-262 14,-258 C62,-257 100,-236 106,-196 C84,-186 66,-190 50,-198 C34,-176 20,-172 4,-172 L-4,-128 C-10,-112 -26,-112 -34,-126 C-46,-138 -56,-120 -50,-96 C-60,-70 -72,-52 -84,-44 C-100,-68 -106,-98 -108,-128Z',
   junge: 'M-106,-120 C-128,-214 -66,-262 -10,-256 L2,-284 L22,-256 C70,-256 104,-232 108,-190 C92,-176 78,-186 62,-196 C50,-172 24,-166 2,-170 C-2,-146 -12,-130 -30,-130 C-46,-130 -54,-116 -52,-92 C-62,-74 -72,-60 -82,-54 C-98,-74 -104,-98 -106,-120Z',
@@ -65,7 +75,10 @@ function untertitel(w) {
 }
 const marke = () => `<text x="547" y="1668" text-anchor="middle" font-size="34" font-weight="600" letter-spacing="14" fill="#fff" opacity=".34">EIGENTLICH</text>`;
 const rahmen = `<rect width="1080" height="1920" fill="url(#vig)"/>`;
-function bild(id, t, wort) {
-  const s = SZENEN[id], defs = `<radialGradient id="vig" cx=".5" cy=".46" r=".78"><stop offset=".55" stop-color="#05060C" stop-opacity="0"/><stop offset="1" stop-color="#05060C" stop-opacity=".58"/></radialGradient>` + schein('uGlow', AKZENT, .55);
-  const r = s.zeichne(t); return `<defs>${defs}${r.defs}</defs>${r.bild}${rahmen}${marke()}${untertitel(wort === undefined ? s.wort : wort)}`;
+const DEFS = `<radialGradient id="vig" cx=".5" cy=".46" r=".78"><stop offset=".55" stop-color="#05060C" stop-opacity="0"/><stop offset="1" stop-color="#05060C" stop-opacity=".58"/></radialGradient>` + schein('uGlow', AKZENT, .55);
+// Ein fertiges Bild: Szene mit Kamera [x, y, zoom], darüber Rand, Schriftzug und Untertitel
+function bild(id, t, c, kam, wort, frisch = 1) {
+  const r = SZENEN[id](t, c || {}); let [x, y, z] = kam || [540, 960, 1]; z = Math.max(1, z);
+  x = Math.max(540 / z, Math.min(1080 - 540 / z, x)); y = Math.max(960 / z, Math.min(1920 - 960 / z, y));
+  return `<defs>${DEFS}${r.defs}</defs><g transform="translate(540,960) scale(${z}) translate(${-x},${-y})">${r.bild}</g>${rahmen}${r.vorn || ''}${marke()}${wort ? gruppe(`translate(540,868) scale(${frisch}) translate(-540,-868)`, untertitel(wort)) : ''}`;
 }

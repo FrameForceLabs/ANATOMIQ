@@ -1,0 +1,133 @@
+{
+ "titel": "Der gebrochene Arm",
+ "zeilen": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "text": "Sein Arm ist gebrochen. Er entschuldigt sich beim Sanitäter."
+  },
+  {
+   "id": "h2",
+   "scene": 0,
+   "text": "„Tut mir leid, dass Sie extra kommen mussten.“",
+   "hold": 0.15
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "text": "Auf dem Röntgenbild ist der Knochen zweimal durch."
+  },
+  {
+   "id": "a2",
+   "scene": 1,
+   "text": "Er fragt, ob das wirklich einen Gips braucht."
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "text": "Klingt nach Schock. Oder nach einem sehr höflichen Menschen."
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "text": "Für seine Tochter hätte er die halbe Klinik geweckt.",
+   "hold": 0.15
+  },
+  {
+   "id": "c1",
+   "scene": 3,
+   "text": "Mit sieben fiel er vom Fahrrad."
+  },
+  {
+   "id": "c2",
+   "scene": 3,
+   "text": "Das Knie blutete, und in der Küche seufzte jemand.",
+   "hold": 0.85
+  },
+  {
+   "id": "c3",
+   "scene": 3,
+   "text": "„Stell dich nicht so an.“",
+   "hold": 0.35
+  },
+  {
+   "id": "c4",
+   "scene": 3,
+   "text": "Er hörte sofort auf zu weinen. Er hatte gelernt: Mein Schmerz macht anderen Arbeit."
+  },
+  {
+   "id": "d1",
+   "scene": 4,
+   "text": "Eine Frau sitzt mit neununddreißig Grad Fieber vor dem Laptop."
+  },
+  {
+   "id": "d2",
+   "scene": 4,
+   "text": "Ihr Freund will Suppe bringen. „Brauchst du nicht“, schreibt sie."
+  },
+  {
+   "id": "d3",
+   "scene": 4,
+   "text": "Nach zwei Jahren fragt er nicht mehr.",
+   "hold": 0.2
+  },
+  {
+   "id": "d4",
+   "scene": 4,
+   "text": "Er hält sie für stark, und sie hält ihn für kalt."
+  },
+  {
+   "id": "e1",
+   "scene": 5,
+   "text": "In der Psychologie heißt so ein übernommener Satz Introjekt."
+  },
+  {
+   "id": "e2",
+   "scene": 5,
+   "text": "Er klingt wie deine Stimme, hat aber einen anderen Absender."
+  },
+  {
+   "id": "f1",
+   "scene": 6,
+   "text": "Neulich hat dich jemand gefragt, wie es dir geht."
+  },
+  {
+   "id": "f2",
+   "scene": 6,
+   "text": "Du hast angefangen, die Wahrheit zu tippen."
+  },
+  {
+   "id": "f3",
+   "scene": 6,
+   "text": "Dann hast du sie gelöscht und „alles gut“ geschickt."
+  },
+  {
+   "id": "f4",
+   "scene": 6,
+   "text": "Manche Menschen glauben dir das seit zehn Jahren.",
+   "hold": 0.15
+  },
+  {
+   "id": "g1",
+   "scene": 7,
+   "text": "Sein Arm war nach sechs Wochen wieder heil. Der Satz aus der Küche tut heute noch weh.",
+   "hold": 0.25
+  },
+  {
+   "id": "g2",
+   "scene": 7,
+   "text": "Eigentlich wolltest du nie stark sein. Du wolltest nur niemandem zur Last fallen.",
+   "hold": 0.45
+  },
+  {
+   "id": "k1",
+   "scene": 8,
+   "text": "Wer hat zuerst geseufzt, als dir etwas wehtat?"
+  }
+ ],
+ "aussprache": [
+  {
+   "wort": "Introjekt"
+  }
+ ]
+}

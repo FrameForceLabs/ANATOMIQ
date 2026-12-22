@@ -13,15 +13,15 @@ text{font-family:'Inter E';font-kerning:normal}
 </head>
 <body>
 <svg id="stage" xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920"></svg>
-<script src="figuren.js"></script>
-<script src="szenen.js"></script>
 <script>
-const P = new URLSearchParams(location.search);
-window.zeige = (id, t, wort) => { document.getElementById('stage').innerHTML = bild(id, t, wort); };
-Promise.all([document.fonts.load("800 40px 'Inter E'"), document.fonts.load("600 40px 'Inter E'")]).then(() => {
-  if (P.get('szene')) zeige(P.get('szene'), +(P.get('t') || 1), P.get('wort') || undefined);
-  window.READY = true;
-});
+// index.html?folge=../folge01  → lädt timing.js, szenen.js und schnitt.js der Folge
+const F = new URLSearchParams(location.search).get('folge') || '../folge01';
+const lade = p => new Promise((ok, nein) => { const s = document.createElement('script'); s.src = p; s.onload = ok; s.onerror = () => nein(new Error('fehlt: ' + p)); document.body.append(s); });
+(async () => {
+  for (const p of ['figuren.js', F + '/szenen.js', F + '/timing.js', F + '/schnitt.js', 'film.js']) await lade(p);
+  await Promise.all([document.fonts.load("800 40px 'Inter E'"), document.fonts.load("600 40px 'Inter E'")]);
+  renderFrame(0); window.READY = true;
+})();
 </script>
 </body>
 </html>
