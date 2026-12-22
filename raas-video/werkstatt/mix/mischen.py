@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 # Agent Mix – Ton und Schnitt in einem Durchgang:
-#   python3 mischen.py --prj <projekt> [--musik synth|ace|bibliothek] [--py <python mit numpy/scipy>]
+#   python3 mischen.py --prj <projekt> [--nur ton|bild] [--musik synth|ace|bibliothek] [--py <python mit numpy/scipy>]
+# „--nur ton“ (Musik, Geräusche, Mischung) braucht das Bild nicht und läuft deshalb neben dem Rendern; „--nur bild“ fügt danach alles zusammen.
 # Erwartet: <prj>/audio/voice.wav + <prj>/tts/timing.json (Stimme), <prj>/out/video_noaudio.mp4 +
 #           <prj>/audio/sfx_cues.json (Animation), <prj>/sprechertext.json (Redaktion).
 # Ergebnis: <prj>/out/<id>_tiktok.mp4 (1080×1920, AAC, −14 LUFS), <prj>/out/cover.jpg, <prj>/out/vorschau.mp4
@@ -13,6 +14,7 @@ ap.add_argument("--prj", required=True)
 ap.add_argument("--id", default=None, help="Kurzname für Dateien (Standard: Ordnername)")
 ap.add_argument("--musik", choices=["synth", "ace", "bibliothek"], default="synth")
 ap.add_argument("--py", default=sys.executable, help="Python mit numpy + scipy (z. B. VoiceStudio-venv)")
+ap.add_argument("--nur", choices=["ton", "bild"], default=None)
 ap.add_argument("--musik-pegel", type=float, default=0.50)
 A = ap.parse_args()
 PRJ = os.path.abspath(A.prj); AU = f"{PRJ}/audio"; OUT = f"{PRJ}/out"
@@ -26,69 +28,75 @@ def run(cmd, **kw):
     r = subprocess.run(cmd, capture_output=True, text=True, **kw)
     if r.returncode: raise SystemExit(f"FEHLER bei {' '.join(cmd[:3])} …:\n{r.stdout[-1500:]}\n{r.stderr[-2500:]}")
     return r.stdout
-for need in (f"{AU}/voice.wav", f"{OUT}/video_noaudio.mp4", f"{AU}/sfx_cues.json"):
+for need in ([] if A.nur == "bild" else [f"{AU}/voice.wav", f"{AU}/sfx_cues.json"]) + ([] if A.nur == "ton" else [f"{OUT}/video_noaudio.mp4"]):
     if not os.path.exists(need): raise SystemExit("fehlt: " + need)
 
-# 1) Skripte in den Projektordner (sie finden ihre Dateien relativ zu sich selbst)
-for f in ("music.py", "sfx.py", "mix.py"): shutil.copy2(f"{HERE}/{f}", f"{AU}/{f}")
+def ton():
+    # 1) Skripte in den Projektordner (sie finden ihre Dateien relativ zu sich selbst)
+    for f in ("music.py", "sfx.py", "mix.py"): shutil.copy2(f"{HERE}/{f}", f"{AU}/{f}")
 
-# 2) Musik-Dramaturgie: drop = Beginn der kritischen Szene (Studien/Risiken), bend = Merke, out = letzte Zeile
-if not os.path.exists(f"{AU}/cfg.json"):
-    scenes = []
-    for z in DOC["zeilen"]:
-        if z["id"] in SEG and (not scenes or scenes[-1][0] != z["scene"]): scenes.append((z["scene"], z["id"]))
-    first = [i for _, i in scenes]
-    crit = re.compile(r"Studie|Meta-Analyse|Risiko|Schaden|Mythos|Placebo|Nebenwirk|Gefahr|kein", re.I)
-    cand = [sid for (sc, sid) in scenes[2:-1] if any(crit.search(z["text"]) for z in DOC["zeilen"] if z["scene"] == sc)]
-    drop = cand[0] if cand else (first[len(first) // 2] if len(first) > 2 else SEG[len(SEG) // 2])
-    bend = first[-1] if len(first) > 1 and first[-1] != drop else SEG[-2]
-    out = SEG[-1]
-    levels = []
-    for k, sid in enumerate(first[1:]):
-        if sid in (drop,): continue
-        levels.append([sid, 1 if k == 0 else 2])
-    cfg = {"drop": drop, "bend": bend, "out": out, "levels": levels}
-    json.dump(cfg, open(f"{AU}/cfg.json", "w"), ensure_ascii=False)
-cfg = json.load(open(f"{AU}/cfg.json")); rep["musik_dramaturgie"] = cfg
+    # 2) Musik-Dramaturgie: drop = Beginn der kritischen Szene (Studien/Risiken), bend = Merke, out = letzte Zeile
+    if not os.path.exists(f"{AU}/cfg.json"):
+        scenes = []
+        for z in DOC["zeilen"]:
+            if z["id"] in SEG and (not scenes or scenes[-1][0] != z["scene"]): scenes.append((z["scene"], z["id"]))
+        first = [i for _, i in scenes]
+        crit = re.compile(r"Studie|Meta-Analyse|Risiko|Schaden|Mythos|Placebo|Nebenwirk|Gefahr|kein", re.I)
+        cand = [sid for (sc, sid) in scenes[2:-1] if any(crit.search(z["text"]) for z in DOC["zeilen"] if z["scene"] == sc)]
+        drop = cand[0] if cand else (first[len(first) // 2] if len(first) > 2 else SEG[len(SEG) // 2])
+        bend = first[-1] if len(first) > 1 and first[-1] != drop else SEG[-2]
+        out = SEG[-1]
+        levels = []
+        for k, sid in enumerate(first[1:]):
+            if sid in (drop,): continue
+            levels.append([sid, 1 if k == 0 else 2])
+        cfg = {"drop": drop, "bend": bend, "out": out, "levels": levels}
+        json.dump(cfg, open(f"{AU}/cfg.json", "w"), ensure_ascii=False)
+    cfg = json.load(open(f"{AU}/cfg.json")); rep["musik_dramaturgie"] = cfg
 
-# 3) Musik
-quelle = "synth"
-if A.musik == "ace":
-    r = subprocess.run([sys.executable, os.path.join(os.path.dirname(HERE), "comfy", "musik_ace.py"), "--dauer", f"{TM['total'] + 1.5:.1f}",
-                        "--out", f"{AU}/music_ace.wav"], capture_output=True, text=True)
-    print(r.stdout[-800:], r.stderr[-800:])
-    if r.returncode == 0 and os.path.exists(f"{AU}/music_ace.wav"): quelle = "ace"
-    else: rep["schritte"].append("ComfyUI/ACE nicht verfügbar → eingebaute Synth-Musik")
-if A.musik == "bibliothek":
-    lib = sorted(f for f in os.listdir(f"{HERE}/bibliothek") if f.endswith((".ogg", ".wav", ".flac", ".mp3"))) if os.path.isdir(f"{HERE}/bibliothek") else []
-    if lib:
-        pick = lib[sum(map(ord, VID)) % len(lib)]
-        run(["ffmpeg", "-v", "error", "-y", "-stream_loop", "-1", "-i", f"{HERE}/bibliothek/{pick}", "-t", f"{TM['total'] + 1.5:.2f}",
-             "-ar", "44100", "-ac", "2", f"{AU}/music_ace.wav"])
-        quelle = "bibliothek:" + pick
-    else: rep["schritte"].append("Musik-Bibliothek leer → eingebaute Synth-Musik")
-if quelle == "synth":
-    print(run([A.py, f"{AU}/music.py"]).strip())
-else:
-    # KI-Musik als Bett: Einblenden, kurzer Stopp vor dem „drop“ wie in den Folgen 1–6, langes Ausblenden
-    T = TM["total"] + 0.5
-    td = next(s["start"] for s in TM["segments"] if s["id"] == cfg["drop"])
-    af = (f"afade=t=in:d=0.4,volume='if(between(t,{td - 0.40:.2f},{td:.2f}),0,1)':eval=frame,"
-          f"afade=t=out:st={T - 4:.2f}:d=4,atrim=0:{T:.2f},aformat=sample_fmts=s16:channel_layouts=stereo")
-    run(["ffmpeg", "-v", "error", "-y", "-i", f"{AU}/music_ace.wav", "-af", af, "-ar", "44100", f"{AU}/music.wav"])
-rep["musik"] = quelle
+    # 3) Musik
+    quelle = "synth"
+    if A.musik == "ace":
+        r = subprocess.run([sys.executable, os.path.join(os.path.dirname(HERE), "comfy", "musik_ace.py"), "--dauer", f"{TM['total'] + 1.5:.1f}",
+                            "--out", f"{AU}/music_ace.wav"], capture_output=True, text=True)
+        print(r.stdout[-800:], r.stderr[-800:])
+        if r.returncode == 0 and os.path.exists(f"{AU}/music_ace.wav"): quelle = "ace"
+        else: rep["schritte"].append("ComfyUI/ACE nicht verfügbar → eingebaute Synth-Musik")
+    if A.musik == "bibliothek":
+        lib = sorted(f for f in os.listdir(f"{HERE}/bibliothek") if f.endswith((".ogg", ".wav", ".flac", ".mp3"))) if os.path.isdir(f"{HERE}/bibliothek") else []
+        if lib:
+            pick = lib[sum(map(ord, VID)) % len(lib)]
+            run(["ffmpeg", "-v", "error", "-y", "-stream_loop", "-1", "-i", f"{HERE}/bibliothek/{pick}", "-t", f"{TM['total'] + 1.5:.2f}",
+                 "-ar", "44100", "-ac", "2", f"{AU}/music_ace.wav"])
+            quelle = "bibliothek:" + pick
+        else: rep["schritte"].append("Musik-Bibliothek leer → eingebaute Synth-Musik")
+    if quelle == "synth":
+        print(run([A.py, f"{AU}/music.py"]).strip())
+    else:
+        # KI-Musik als Bett: Einblenden, kurzer Stopp vor dem „drop“ wie in den Folgen 1–6, langes Ausblenden
+        T = TM["total"] + 0.5
+        td = next(s["start"] for s in TM["segments"] if s["id"] == cfg["drop"])
+        af = (f"afade=t=in:d=0.4,volume='if(between(t,{td - 0.40:.2f},{td:.2f}),0,1)':eval=frame,"
+              f"afade=t=out:st={T - 4:.2f}:d=4,atrim=0:{T:.2f},aformat=sample_fmts=s16:channel_layouts=stereo")
+        run(["ffmpeg", "-v", "error", "-y", "-i", f"{AU}/music_ace.wav", "-af", af, "-ar", "44100", f"{AU}/music.wav"])
+    rep["musik"] = quelle
 
-# 4) Soundeffekte + Mischung (−14 LUFS, Musik unter der Stimme geduckt)
-print(run([A.py, f"{AU}/sfx.py"]).strip())
-# Klangkette der Stimme (stimme.py schreibt sie in den Bericht): "neutral" = Klang der Kanalstimme nicht verändern
-try: kette = json.load(open(f"{PRJ}/tts/stimme_bericht.json")).get("klangkette", "handy")
-except Exception: kette = "handy"
-rep["stimmkette"] = kette
-mix_out = run([sys.executable, f"{AU}/mix.py", f"{AU}/mix.m4a", str(A.musik_pegel if quelle == "synth" else A.musik_pegel * 0.8), "1.0", kette])
-print(mix_out.strip()); rep["lautheit"] = mix_out.strip().split("\n")[-1]
-import re as _re
-_m = _re.search(r"input_i'?\s*:\s*'?(-?[0-9.]+)", rep["lautheit"])
-rep["lufs"] = round(float(_m.group(1)), 1) if _m else None
+    # 4) Soundeffekte + Mischung (−14 LUFS, Musik unter der Stimme geduckt)
+    print(run([A.py, f"{AU}/sfx.py"]).strip())
+    # Klangkette der Stimme (stimme.py schreibt sie in den Bericht): "neutral" = Klang der Kanalstimme nicht verändern
+    try: kette = json.load(open(f"{PRJ}/tts/stimme_bericht.json")).get("klangkette", "handy")
+    except Exception: kette = "handy"
+    rep["stimmkette"] = kette
+    mix_out = run([sys.executable, f"{AU}/mix.py", f"{AU}/mix.m4a", str(A.musik_pegel if quelle == "synth" else A.musik_pegel * 0.8), "1.0", kette])
+    print(mix_out.strip()); rep["lautheit"] = mix_out.strip().split("\n")[-1]
+    import re as _re
+    _m = _re.search(r"input_i'?\s*:\s*'?(-?[0-9.]+)", rep["lautheit"])
+    rep["lufs"] = round(float(_m.group(1)), 1) if _m else None
+    json.dump(rep, open(f"{AU}/ton.json", "w"), ensure_ascii=False)
+
+if A.nur != "bild": ton()
+if A.nur == "ton": raise SystemExit(0)
+rep = json.load(open(f"{AU}/ton.json"))
 
 # 5) Bild + Ton zusammen, Titelbild, Vorschau
 final = f"{OUT}/{VID}_tiktok.mp4"
@@ -108,8 +116,12 @@ if os.path.getsize(final) > LIM:
     rep["schritte"].append(f"TikTok-Fassung auf {vb / 1e6:.1f} Mbit/s verkleinert (Upload-Grenze 32 MB)")
 cover_t = 1.9
 run(["ffmpeg", "-v", "error", "-y", "-ss", str(cover_t), "-i", final, "-frames:v", "1", "-q:v", "3", f"{OUT}/cover.jpg"])
-run(["ffmpeg", "-v", "error", "-y", "-i", final, "-vf", "scale=720:1280:flags=lanczos", "-c:v", "libx264", "-preset", "medium",
-     "-crf", "24", "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", f"{OUT}/vorschau.mp4"])
+if os.path.exists(f"{OUT}/klein_noaudio.mp4"):              # hat render.js schon im selben Durchgang geschrieben
+    run(["ffmpeg", "-v", "error", "-y", "-i", f"{OUT}/klein_noaudio.mp4", "-i", f"{AU}/mix.m4a", "-map", "0:v:0", "-map", "1:a:0", "-c", "copy", "-shortest",
+         "-movflags", "+faststart", f"{OUT}/vorschau.mp4"])
+else:
+    run(["ffmpeg", "-v", "error", "-y", "-i", final, "-vf", "scale=720:1280:flags=lanczos", "-c:v", "libx264", "-preset", "medium",
+         "-crf", "24", "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", f"{OUT}/vorschau.mp4"])
 probe = json.loads(run(["ffprobe", "-v", "error", "-show_entries", "format=duration,size:stream=width,height,codec_name",
                         "-of", "json", final]))
 rep["datei"] = final; rep["vorschau"] = f"{OUT}/vorschau.mp4"; rep["cover"] = f"{OUT}/cover.jpg"

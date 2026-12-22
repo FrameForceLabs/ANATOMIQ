@@ -12,18 +12,19 @@ ENGINE = os.path.join(HERE, "engine")
 ap = argparse.ArgumentParser()
 ap.add_argument("--prj", required=True)
 ap.add_argument("--nr", default="")
+ap.add_argument("--zeiten", default="", help="andere Zeitdatei als tts/timing.json (z. B. geschätzte Zeiten, solange die Stimme noch rechnet)")
 ap.add_argument("--force", action="store_true", help="cells.js und config.js überschreiben")
 A = ap.parse_args()
 PRJ = os.path.abspath(A.prj)
 DOC = json.load(open(f"{PRJ}/sprechertext.json"))
-TM = json.load(open(f"{PRJ}/tts/timing.json"))
+TM = json.load(open(A.zeiten or f"{PRJ}/tts/timing.json"))
 SEG = {s["id"]: s for s in TM["segments"]}
 WEB = f"{PRJ}/web"
 os.makedirs(WEB, exist_ok=True)
 
 # ---------- Engine kopieren (immer aktuell aus der Werkstatt) ----------
 for f in ["engine.js", "lib.js", "kit.js", "kit_lab.js", "kit_bib.js", "index.html", "paper.png", "render.js",
-          "still.js", "export_sfx.js", "pruefen.js", "_server.js"]:
+          "export_sfx.js", "pruefen.js", "_server.js"]:
     shutil.copy2(f"{ENGINE}/{f}", f"{WEB}/{f}")
 shutil.copytree(f"{ENGINE}/fonts", f"{WEB}/fonts", dirs_exist_ok=True)
 open(f"{WEB}/timing.js", "w").write("window.TIMING=" + json.dumps(TM, ensure_ascii=False) + ";\n")

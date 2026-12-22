@@ -32,7 +32,8 @@ r = run(",loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json[out]", ["-map", "[out]
 m = json.loads(re.findall(r"\{[^{}]*\"input_i\"[^{}]*\}", r.stderr, re.S)[-1])
 print("pass1:", {k: m[k] for k in ("input_i", "input_tp", "input_lra", "input_thresh")})
 gain = -14.0 - float(m['input_i'])
-r = run(f",volume={gain:.2f}dB,alimiter=limit=0.80:attack=4:release=60:level=disabled[out]",
+# Begrenzer bei 192 kHz: Sonst rutschen Spitzen zwischen den Abtastwerten durch und das Video übersteuert auf dem Handy.
+r = run(f",volume={gain + 0.3:.2f}dB,aresample=192000,alimiter=limit=0.68:attack=4:release=60:level=disabled,aresample=48000[out]",
         ["-map", "[out]", "-ar", "48000", "-c:a", "aac", "-b:a", "192k", OUT])
 if r.returncode: print(r.stderr[-1500:])
 v = subprocess.run(["ffmpeg", "-hide_banner", "-i", OUT, "-af", "loudnorm=I=-14:TP=-1.5:print_format=json", "-f", "null", "-"], capture_output=True, text=True)

@@ -56,8 +56,8 @@ td.n{text-align:right;white-space:nowrap;color:var(--mute)}
  <div>
   <h1>Werkstatt</h1>
   <p class="lead">Alle Werkzeuge, mit denen die Cloud-Läufe aus einem freigegebenen Sprechertext ein fertiges Video im Stil der Folgen 1–6 machen: <b>Stimme → Animation → Mix → Prüfer</b>.</p>
-  <p>Ein Lauf lädt die Dateien aus <code>index.json</code> in seine Sitzung, richtet mit <code>einrichten.sh</code> Stimme und Spracherkennung ein und arbeitet dann <code>PRODUKTION.md</code> ab. Das Video landet privat auf der Redaktionsseite zur Abnahme.</p>
-  <p class="note">Diese Seite ist privat. Nichts hier wird veröffentlicht. Stand 2026-12-19 · 65 Dateien · 6.3 MB.</p>
+  <p>Ein Lauf lädt die zwei Pakete aus <code>paket/</code> und arbeitet mit <code>redakteur.py</code>. Einrichtung, Stimme und Animation laufen gleichzeitig. Das fertige Video landet privat auf der Redaktionsseite.</p>
+  <p class="note">Diese Seite ist privat. Nichts hier wird veröffentlicht. Stand 2026-12-22 · 78 Dateien · 7.3 MB.</p>
  </div>
  <figure><img class="kat" src="animation/katalog_1.jpg" alt="Seite 1 des Piktogramm-Katalogs: Organe, Zellen und Gegenstände in Strichzeichnung" width="1080" height="1920"><figcaption>Katalog, Seite 1 von 4: 87 Bausteine aus den Folgen 1–6, jeder mit Aufruf und Größe.</figcaption></figure>
 </div></section>
@@ -65,17 +65,17 @@ td.n{text-align:right;white-space:nowrap;color:var(--mute)}
 <section class="band"><div class="wrap">
  <h2>Vier Schritte pro Video</h2>
  <div class="steps">
-  <div class="step"><h3>Stimme</h3><div class="t">ca. 10–12 Minuten</div>
-   <ul><li>VoiceStudio mit VoxCPM2, freigegebene Kanalstimme (KI-Stimme des Nutzers)</li><li>jede Zeile per Spracherkennung (Parakeet) geprüft, schwache Zeilen neu</li><li>Ausgabe: <code>audio/voice.wav</code>, Wort-Zeiten <code>tts/timing.json</code></li></ul>
-   <pre>$PY stimme/stimme.py --text &lt;prj&gt;/sprechertext.json --out &lt;prj&gt; --asr $PARAKEET_DIR</pre></div>
-  <div class="step"><h3>Animation</h3><div class="t">Unteragent, 60–90 Minuten</div>
+  <div class="step"><h3>Stimme</h3><div class="t">ca. 4 Minuten, neben der Animation</div>
+   <ul><li>VoxCPM2, alle Zeilen als Stapel, freigegebene Kanalstimme (KI-Stimme des Nutzers)</li><li>jede Zeile per Spracherkennung (Parakeet) geprüft, schwache Zeilen neu</li><li>Ausgabe: <code>audio/voice.wav</code>, Wort-Zeiten <code>tts/timing.json</code></li></ul>
+   <pre>$PY stimme/stimme.py --text &lt;prj&gt;/sprechertext.json --out &lt;prj&gt; --asr $PARAKEET_DIR --teile $VOICESTUDIO_TEILE</pre></div>
+  <div class="step"><h3>Animation</h3><div class="t">ca. 5 Minuten</div>
    <ul><li>Gerüst mit Tafelplan, dann jede Tafel von Hand gezeichnet</li><li>alle Auftritte wortgenau an die Stimme gebunden</li><li>Prüfung mit Kontaktbögen, dann Render 1080 × 1920</li></ul>
    <pre>python3 animation/geruest.py --prj &lt;prj&gt; --nr 07
 cd &lt;prj&gt;/web &amp;&amp; node pruefen.js</pre></div>
-  <div class="step"><h3>Mix</h3><div class="t">ca. 3–5 Minuten</div>
+  <div class="step"><h3>Mix</h3><div class="t">ca. 3 Minuten mit Render</div>
    <ul><li>Musik mit Drop und Schluss, Geräusche auf die Auftritte</li><li>Lautheit −14 LUFS, Schnitt mit Cover und Vorschau</li><li>Ausgabe: <code>out/&lt;kurz&gt;_tiktok.mp4</code>, <code>kanal/spec.json</code></li></ul>
    <pre>python3 mix/mischen.py --prj &lt;prj&gt; --py $PY --musik bibliothek</pre></div>
-  <div class="step"><h3>Prüfer</h3><div class="t">Unteragent, ca. 10–20 Minuten</div>
+  <div class="step"><h3>Prüfer</h3><div class="t">ca. 1 Minute</div>
    <ul><li>misst Format, Länge, Lautheit, Stille und die Verständlichkeit der Stimme im fertigen Mix</li><li>sucht schwarze oder leere Bilder, Dosierungen, Kaufhinweise und Zahlen ohne Beleg im Dossier</li><li>sieht jedes Bild gegen Text und Dossier an; schickt höchstens einmal zur Nacharbeit zurück</li></ul>
    <pre>$PY pruefer/pruefen.py --prj &lt;prj&gt; --asr $PARAKEET_DIR</pre></div>
  </div>
@@ -97,7 +97,7 @@ cd &lt;prj&gt;/web &amp;&amp; node pruefen.js</pre></div>
 <section class="band"><div class="wrap">
  <h2>Lizenzen der Bausteine</h2>
  <ul class="lic">
-  <li><b>VoiceStudio</b>AGPL-3.0, nur intern als Dienst genutzt, Stand 1e88718</li>
+  <li><b>VoiceStudio</b>AGPL-3.0, zwei Dateien (Einstellungen, Klang), nur intern genutzt, Stand 1e88718</li>
   <li><b>VoxCPM2</b>Apache-2.0, Sprachsynthese</li>
   <li><b>Parakeet TDT 0.6b v3</b>CC-BY-4.0, Aussprache-Prüfung</li>
   <li><b>ComfyUI</b>GPL-3.0, optionaler Server für KI-Musik</li>
@@ -109,11 +109,15 @@ cd &lt;prj&gt;/web &amp;&amp; node pruefen.js</pre></div>
 <section class="band"><div class="wrap">
  <h2>Alle Dateien</h2>
  <div class="scroll"><table>
-<tr class="g"><th colspan="3">Wurzel <span>2 Dateien · 22 KB</span></th></tr>
-<tr><td><code>PRODUKTION.md</code></td><td>Auftrag für die Cloud-Sitzung: Warteschlange, Anmeldung pro Thema, vier Schritte, Nacharbeit, Eintragen</td><td class="n">19 KB</td></tr>
-<tr><td><code>einrichten.sh</code></td><td>richtet VoiceStudio, VoxCPM2 und Parakeet in einer frischen Sitzung ein</td><td class="n">3 KB</td></tr>
+<tr class="g"><th colspan="3">Wurzel <span>6 Dateien · 76 KB</span></th></tr>
+<tr><td><code>PRODUKTION.md</code></td><td>alter Auftrag der früheren Agenten-Kette, nicht mehr benutzt</td><td class="n">19 KB</td></tr>
+<tr><td><code>einrichten.sh</code></td><td>richtet Python-Umgebung, VoxCPM2 und Parakeet in einer frischen Sitzung ein</td><td class="n">4 KB</td></tr>
+<tr><td><code>laden.py</code></td><td>lädt die Modelle in vielen Stücken gleichzeitig und prüft sie</td><td class="n">2 KB</td></tr>
+<tr><td><code>packen.py</code></td><td></td><td class="n">3 KB</td></tr>
+<tr><td><code>redakteur.py</code></td><td>alle Schritte als Befehle: start, dossier, text, tafeln, film, fertig</td><td class="n">43 KB</td></tr>
+<tr><td><code>regeln.py</code></td><td></td><td class="n">5 KB</td></tr>
 <tr class="g"><th colspan="3">animation/ <span>51 Dateien · 4.9 MB</span></th></tr>
-<tr><td><code>animation/ANIMATION.md</code></td><td>Arbeitsanleitung des Agenten Animation</td><td class="n">4 KB</td></tr>
+<tr><td><code>animation/ANIMATION.md</code></td><td>Arbeitsanleitung des Agenten Animation</td><td class="n">5 KB</td></tr>
 <tr><td><code>animation/API.md</code></td><td>alle Bausteine der Engine</td><td class="n">7 KB</td></tr>
 <tr><td><code>animation/STIL.md</code></td><td>Stilregeln der Folgen 1–6</td><td class="n">6 KB</td></tr>
 <tr><td><code>animation/beispiele/blutwerte/cells.js</code></td><td></td><td class="n">31 KB</td></tr>
@@ -132,7 +136,7 @@ cd &lt;prj&gt;/web &amp;&amp; node pruefen.js</pre></div>
 <tr><td><code>animation/beispiele/stil_niere.jpg</code></td><td></td><td class="n">242 KB</td></tr>
 <tr><td><code>animation/beispiele/stil_raas.jpg</code></td><td></td><td class="n">391 KB</td></tr>
 <tr><td><code>animation/engine/_server.js</code></td><td></td><td class="n">1 KB</td></tr>
-<tr><td><code>animation/engine/engine.js</code></td><td>Kamera, HUD, Untertitel, Takt (unverändert aus Folge 6)</td><td class="n">16 KB</td></tr>
+<tr><td><code>animation/engine/engine.js</code></td><td>Kamera, HUD, Untertitel, Takt (unverändert aus Folge 6)</td><td class="n">17 KB</td></tr>
 <tr><td><code>animation/engine/export_sfx.js</code></td><td></td><td class="n">1 KB</td></tr>
 <tr><td><code>animation/engine/fonts/IBMPlexMono-Medium.woff2</code></td><td></td><td class="n">49 KB</td></tr>
 <tr><td><code>animation/engine/fonts/IBMPlexMono-Regular.woff2</code></td><td></td><td class="n">48 KB</td></tr>
@@ -149,37 +153,47 @@ cd &lt;prj&gt;/web &amp;&amp; node pruefen.js</pre></div>
 <tr><td><code>animation/engine/index.html</code></td><td></td><td class="n">2 KB</td></tr>
 <tr><td><code>animation/engine/katalog.html</code></td><td></td><td class="n">2 KB</td></tr>
 <tr><td><code>animation/engine/katalog.js</code></td><td></td><td class="n">1 KB</td></tr>
-<tr><td><code>animation/engine/katalog_draw.js</code></td><td></td><td class="n">8 KB</td></tr>
+<tr><td><code>animation/engine/katalog_draw.js</code></td><td></td><td class="n">9 KB</td></tr>
 <tr><td><code>animation/engine/kit.js</code></td><td></td><td class="n">13 KB</td></tr>
 <tr><td><code>animation/engine/kit_bib.js</code></td><td>34 gezeichnete Piktogramme aus den Folgen 1–6</td><td class="n">29 KB</td></tr>
 <tr><td><code>animation/engine/kit_lab.js</code></td><td></td><td class="n">23 KB</td></tr>
 <tr><td><code>animation/engine/lib.js</code></td><td></td><td class="n">16 KB</td></tr>
 <tr><td><code>animation/engine/make_bg.py</code></td><td></td><td class="n">1 KB</td></tr>
 <tr><td><code>animation/engine/paper.png</code></td><td></td><td class="n">1.3 MB</td></tr>
-<tr><td><code>animation/engine/pruefen.js</code></td><td>prüft Fehler, Überstände, Überlappungen; macht Kontaktbögen</td><td class="n">6 KB</td></tr>
-<tr><td><code>animation/engine/render.js</code></td><td>rendert das stumme Video (1080 × 1920, 30 fps)</td><td class="n">4 KB</td></tr>
+<tr><td><code>animation/engine/pruefen.js</code></td><td>prüft Fehler, Überstände, Überlappungen; macht Kontaktbögen</td><td class="n">12 KB</td></tr>
+<tr><td><code>animation/engine/render.js</code></td><td>rendert das stumme Video (1080 × 1920, 30 fps)</td><td class="n">5 KB</td></tr>
 <tr><td><code>animation/engine/still.js</code></td><td></td><td class="n">1 KB</td></tr>
-<tr><td><code>animation/geruest.py</code></td><td>legt Projekt-Web, Tafelplan und lauffähige Grundfassung an</td><td class="n">13 KB</td></tr>
+<tr><td><code>animation/geruest.py</code></td><td>legt Projekt-Web, Tafelplan und lauffähige Grundfassung an</td><td class="n">15 KB</td></tr>
 <tr><td><code>animation/katalog_1.jpg</code></td><td></td><td class="n">295 KB</td></tr>
 <tr><td><code>animation/katalog_2.jpg</code></td><td></td><td class="n">276 KB</td></tr>
 <tr><td><code>animation/katalog_3.jpg</code></td><td></td><td class="n">251 KB</td></tr>
 <tr><td><code>animation/katalog_4.jpg</code></td><td></td><td class="n">137 KB</td></tr>
+<tr class="g"><th colspan="3">anleitung/ <span>7 Dateien · 810 KB</span></th></tr>
+<tr><td><code>anleitung/katalog.jpg</code></td><td></td><td class="n">341 KB</td></tr>
+<tr><td><code>anleitung/pruefung.md</code></td><td></td><td class="n">2 KB</td></tr>
+<tr><td><code>anleitung/recherche.md</code></td><td></td><td class="n">4 KB</td></tr>
+<tr><td><code>anleitung/skript.md</code></td><td></td><td class="n">5 KB</td></tr>
+<tr><td><code>anleitung/stil.jpg</code></td><td></td><td class="n">433 KB</td></tr>
+<tr><td><code>anleitung/vorbild.js</code></td><td></td><td class="n">16 KB</td></tr>
+<tr><td><code>anleitung/zeichnen.md</code></td><td></td><td class="n">9 KB</td></tr>
 <tr class="g"><th colspan="3">comfy/ <span>2 Dateien · 7 KB</span></th></tr>
 <tr><td><code>comfy/comfy.py</code></td><td>kleiner Client für die ComfyUI-Schnittstelle</td><td class="n">3 KB</td></tr>
 <tr><td><code>comfy/musik_ace.py</code></td><td>Musik mit ACE-Step 1.5 über einen ComfyUI-Server</td><td class="n">4 KB</td></tr>
-<tr class="g"><th colspan="3">mix/ <span>4 Dateien · 27 KB</span></th></tr>
-<tr><td><code>mix/mischen.py</code></td><td>Musik, Geräusche, Lautheit −14 LUFS, Schnitt, Vorschau, Cover</td><td class="n">9 KB</td></tr>
+<tr class="g"><th colspan="3">mix/ <span>4 Dateien · 28 KB</span></th></tr>
+<tr><td><code>mix/mischen.py</code></td><td>Musik, Geräusche, Lautheit −14 LUFS, Schnitt, Vorschau, Cover</td><td class="n">10 KB</td></tr>
 <tr><td><code>mix/mix.py</code></td><td></td><td class="n">3 KB</td></tr>
 <tr><td><code>mix/music.py</code></td><td></td><td class="n">10 KB</td></tr>
 <tr><td><code>mix/sfx.py</code></td><td></td><td class="n">5 KB</td></tr>
-<tr class="g"><th colspan="3">pruefer/ <span>2 Dateien · 26 KB</span></th></tr>
+<tr class="g"><th colspan="3">pruefer/ <span>2 Dateien · 23 KB</span></th></tr>
 <tr><td><code>pruefer/PRUEFER.md</code></td><td>Arbeitsanleitung des Agenten Prüfer (Sichtprüfung gegen Text und Dossier)</td><td class="n">5 KB</td></tr>
-<tr><td><code>pruefer/pruefen.py</code></td><td>Prüfer: misst Technik, Ton, Bilder und Inhalt; Kontaktbögen und Bericht</td><td class="n">21 KB</td></tr>
-<tr class="g"><th colspan="3">stimme/ <span>4 Dateien · 1.3 MB</span></th></tr>
+<tr><td><code>pruefer/pruefen.py</code></td><td>Prüfer: misst Technik, Ton, Bilder und Inhalt; Kontaktbögen und Bericht</td><td class="n">18 KB</td></tr>
+<tr class="g"><th colspan="3">stimme/ <span>6 Dateien · 1.4 MB</span></th></tr>
 <tr><td><code>stimme/kanalstimme.json</code></td><td>Einstellungen und Herkunft der Kanalstimme (Modus, Aussprache-Regeln, Klangkette)</td><td class="n">2 KB</td></tr>
 <tr><td><code>stimme/kanalstimme.wav</code></td><td>Referenz der Kanalstimme: freigegebene KI-Stimme des Nutzers, Musik und Effekte entfernt</td><td class="n">1.3 MB</td></tr>
+<tr><td><code>stimme/kanalstimme_vorlage.bin</code></td><td></td><td class="n">91 KB</td></tr>
 <tr><td><code>stimme/lexikon_tts.json</code></td><td>Aussprache-Lexikon (Fachwörter, Abkürzungen)</td><td class="n">1 KB</td></tr>
-<tr><td><code>stimme/stimme.py</code></td><td>spricht den Text Zeile für Zeile, prüft jede Zeile per Spracherkennung</td><td class="n">15 KB</td></tr>
+<tr><td><code>stimme/sprecher.py</code></td><td>rechnet alle Zeilen gemeinsam mit VoxCPM2</td><td class="n">11 KB</td></tr>
+<tr><td><code>stimme/stimme.py</code></td><td>spricht den Text Zeile für Zeile, prüft jede Zeile per Spracherkennung</td><td class="n">17 KB</td></tr>
  </table></div>
 </div></section>
 </body>

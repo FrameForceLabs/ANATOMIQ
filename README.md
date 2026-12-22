@@ -11,7 +11,7 @@ Inhaltliche Regel: wissenschaftliche Korrektheit vor Optik; erklären statt anle
 | `raas-video/anabolika`, `mitochondrien`, `blutwerte`, `leber`, `niere` | Folgen 2–6: Recherche (`recherche_*.md`), Szenen, Sprechertext, Timing, Übersichtsbilder |
 | `raas-video/kanal` | Kanal-Seite wie ein TikTok-Account (`index.html`, `videos.json`), Titelbilder (`c/`) und die 6 fertigen Videos (`v/*.mp4`, 720p) |
 | `raas-video/redaktion` | Redaktionsseite (`index.html`), Auftrag des einen Agenten (`redakteur-auftrag.md`), Doku `REDAKTION.md`; die `*-prompt.md` und `produktion-auftrag.md` sind die abgelösten Aufträge der früheren Kette |
-| `raas-video/werkstatt` | Werkzeuge des Redakteurs: `redakteur.py` (Hilfsskript für alle Schritte), `anleitung/`, `packen.py`, `regeln.py`, `stimme/` (`kanalstimme.wav/.json` = freigegebene KI-Stimme des Nutzers), `animation/`, `mix/`, `pruefer/`, `comfy/`, `einrichten.sh` |
+| `raas-video/werkstatt` | Werkzeuge des Redakteurs: `redakteur.py` (Hilfsskript für alle Schritte), `anleitung/`, `packen.py`, `regeln.py`, `stimme/` (`kanalstimme.wav/.json` = freigegebene KI-Stimme des Nutzers), `animation/`, `mix/`, `pruefer/`, `comfy/`, `einrichten.sh`, `laden.py` (schneller Modell-Download) |
 | `raas-video/produktion/kreatin` | Lokaler Ende-zu-Ende-Test der Kette (Stimme → Gerüst → Render → Mix) |
 | `raas-video/produktion/kreatin_kanalstimme` | Stimmtest der neuen Kanalstimme mit dem ganzen Kreatin-Text: Ergebnis in `STIMMTEST.md`, Zeitplan und Prüfbericht in `tts/` |
 | `raas-video/stimmproben` | Hörproben (MP3): frühere Stimmvarianten und unter `kanalstimme_neu/` die neue Kanalstimme |
@@ -22,7 +22,7 @@ Inhaltliche Regel: wissenschaftliche Korrektheit vor Optik; erklären statt anle
 
 ## Ablauf
 
-Auf der Redaktionsseite „Neue Themen suchen“ → ein Thema mit „Video machen“ bestätigen → **ein Agent** macht nacheinander Recherche, Text, Stimme (VoiceStudio/VoxCPM2 mit der Kanalstimme), Animation (Stil der Folgen 1–6), Schnitt und Ton (−14 LUFS, TikTok-MP4) und Prüfung → Video privat auf der Seite zum Herunterladen.
+Auf der Redaktionsseite „Neue Themen suchen“ → ein Thema mit „Video machen“ bestätigen → **ein Agent** macht nacheinander Recherche, Text, Stimme (VoxCPM2 mit der Kanalstimme, läuft neben der Animation), Animation (Stil der Folgen 1–6), Schnitt und Ton (−14 LUFS, TikTok-MP4) und Prüfung → Video privat auf der Seite zum Herunterladen.
 
 Er startet nur auf Knopfdruck, immer nur ein Auftrag. Das ganze Projekt mit Bauanleitung für andere KIs steht in **`ANLEITUNG_FUER_KI.md`**.
 

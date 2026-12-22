@@ -7,6 +7,7 @@
 # Urteil: "bestanden" (keine Fehler) oder "nacharbeit" (mindestens ein Fehler). Warnungen sind Hinweise für die Sichtprüfung.
 # Braucht: ffmpeg/ffprobe, numpy; für die Verständlichkeit im Mix sherpa-onnx + Parakeet (sonst wird dieser Teil übersprungen).
 import argparse, datetime, difflib, glob, json, os, re, subprocess, sys
+from concurrent.futures import ThreadPoolExecutor
 
 import numpy as np
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -47,6 +48,10 @@ def probe(p):
                    "-of", "json", p])
     return json.loads(o) if c == 0 else None
 dauer = None
+# Für die Bildmessung (108 × 192) reicht die Vorschau; sie wird neben den Tonmessungen entpackt.
+W_, H_ = 108, 192; fps_s = 2
+BILDQUELLE = f"{OUT}/vorschau.mp4" if os.path.exists(f"{OUT}/vorschau.mp4") else video
+KLEIN = ThreadPoolExecutor(1).submit(lambda: subprocess.run(["ffmpeg", "-v", "error", "-i", str(BILDQUELLE), "-vf", f"fps={fps_s},scale={W_}:{H_},format=gray", "-f", "rawvideo", "-"], capture_output=True))
 if not video or not os.path.exists(video):
     F("technik", "Fertiges Video fehlt (out/*_tiktok.mp4)", an="mix")
 else:
@@ -181,8 +186,7 @@ else: W("animation", "Keine Tafelprüfung (pruefung/bericht.json) – node pruef
 
 # ---------------- 6) Bilder: schwarz, leer, eingefroren + Kontaktbögen ----------------
 if video and os.path.exists(video) and dauer:
-    W_, H_ = 108, 192; fps_s = 2
-    r = subprocess.run(["ffmpeg", "-v", "error", "-i", video, "-vf", f"fps={fps_s},scale={W_}:{H_},format=gray", "-f", "rawvideo", "-"], capture_output=True)
+    r = KLEIN.result()
     fr = np.frombuffer(r.stdout, np.uint8)
     n = len(fr) // (W_ * H_); fr = fr[: n * W_ * H_].reshape(n, H_, W_).astype(np.int16)
     if n:
@@ -221,9 +225,10 @@ if video and os.path.exists(video) and dauer:
     zeile_zu = {t: (SEGS[k - 1]["id"] if 0 < k <= len(SEGS) else None) for k, t in enumerate(zeiten)}
     if A.bilder and len(zeiten) > A.bilder: zeiten = [zeiten[round(i * (len(zeiten) - 1) / (A.bilder - 1))] for i in range(A.bilder)]
     bilder = []
-    for k, t in enumerate(zeiten):
+    def bild(k): return run(["ffmpeg", "-v", "error", "-y", "-ss", f"{zeiten[k]}", "-i", video, "-frames:v", "1", "-vf", "scale=360:640", "-q:v", "4", f"{PR}/f_{k:03d}.jpg"])[0]
+    with ThreadPoolExecutor(4) as P: codes = list(P.map(bild, range(len(zeiten))))
+    for k, (t, c) in enumerate(zip(zeiten, codes)):
         f = f"{PR}/f_{k:03d}.jpg"
-        c, _, _ = run(["ffmpeg", "-v", "error", "-y", "-ss", f"{t}", "-i", video, "-frames:v", "1", "-vf", "scale=360:640", "-q:v", "4", f])
         if c == 0 and os.path.exists(f): bilder.append({"t": t, "datei": os.path.basename(f), "zeile": zeile_zu.get(t)})
     boegen = []
     for s in range(0, len(bilder), 12):

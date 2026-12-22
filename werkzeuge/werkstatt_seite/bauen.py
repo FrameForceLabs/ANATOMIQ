@@ -17,8 +17,11 @@ json.dump({"name": "Werkstatt Datenblatt Körper", "stand": stand,
           open(os.path.join(W, "index.json"), "w"), ensure_ascii=False, indent=1)
 
 ZWECK = {
- "PRODUKTION.md": "Auftrag für die Cloud-Sitzung: Warteschlange, Anmeldung pro Thema, vier Schritte, Nacharbeit, Eintragen",
- "einrichten.sh": "richtet VoiceStudio, VoxCPM2 und Parakeet in einer frischen Sitzung ein",
+ "PRODUKTION.md": "alter Auftrag der früheren Agenten-Kette, nicht mehr benutzt",
+ "einrichten.sh": "richtet Python-Umgebung, VoxCPM2 und Parakeet in einer frischen Sitzung ein",
+ "laden.py": "lädt die Modelle in vielen Stücken gleichzeitig und prüft sie",
+ "redakteur.py": "alle Schritte als Befehle: start, dossier, text, tafeln, film, fertig",
+ "stimme/sprecher.py": "rechnet alle Zeilen gemeinsam mit VoxCPM2",
  "stimme/stimme.py": "spricht den Text Zeile für Zeile, prüft jede Zeile per Spracherkennung",
  "stimme/kanalstimme.wav": "Referenz der Kanalstimme: freigegebene KI-Stimme des Nutzers, Musik und Effekte entfernt",
  "stimme/kanalstimme.json": "Einstellungen und Herkunft der Kanalstimme (Modus, Aussprache-Regeln, Klangkette)",

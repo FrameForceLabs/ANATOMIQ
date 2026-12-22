@@ -3,11 +3,11 @@
 #   werkstatt-1.zip  Programme, Anleitungen, Bilder, Schriften   (ändert sich oft)
 #   werkstatt-2.zip  Papier-Hintergrund und Kanalstimme          (ändert sich selten)
 # Gleicher Inhalt ergibt immer dieselbe Datei (feste Zeitstempel). Entpackt entsteht ein Ordner werkstatt/.
-import glob, hashlib, os, subprocess, sys, tempfile, zipfile
+import glob, hashlib, os, re, subprocess, sys, tempfile, zipfile
 H = os.path.dirname(os.path.abspath(__file__)); ziel = os.path.abspath(sys.argv[1] if len(sys.argv) > 1 else "paket"); os.makedirs(ziel, exist_ok=True)
 GROSS = ["animation/engine/paper.png", "stimme/kanalstimme.wav"]
 WEG = {"animation/engine/make_bg.py", "animation/engine/katalog.html", "animation/engine/katalog.js", "animation/engine/katalog_draw.js", "animation/engine/still.js"} | set(GROSS)
-MUSTER = ["redakteur.py", "regeln.py", "einrichten.sh", "anleitung/*", "stimme/stimme.py", "stimme/kanalstimme.json", "stimme/lexikon_tts.json", "animation/geruest.py", "animation/engine/*", "animation/engine/fonts/*",
+MUSTER = ["redakteur.py", "regeln.py", "einrichten.sh", "laden.py", "anleitung/*", "stimme/stimme.py", "stimme/sprecher.py", "stimme/kanalstimme_vorlage.bin", "stimme/kanalstimme.json", "stimme/lexikon_tts.json", "animation/geruest.py", "animation/engine/*", "animation/engine/fonts/*",
           "mix/*.py", "pruefer/pruefen.py"]
 klein = sorted({os.path.relpath(p, H) for m in MUSTER for p in glob.glob(f"{H}/{m}") if os.path.isfile(p)} - WEG)
 for name, dateien in (("werkstatt-1.zip", klein), ("werkstatt-2.zip", GROSS)):
@@ -23,4 +23,8 @@ with tempfile.TemporaryDirectory() as t:
     for p in glob.glob(f"{t}/werkstatt/**/*.py", recursive=True): compile(open(p, encoding="utf-8").read(), p, "exec")
     for p in glob.glob(f"{t}/werkstatt/animation/engine/*.js") + glob.glob(f"{t}/werkstatt/anleitung/*.js"): subprocess.run(["node", "--check", p], check=True)
     subprocess.run(["bash", "-n", f"{t}/werkstatt/einrichten.sh"], check=True)
+    # Jede Datei, die geruest.py in ein Projekt kopiert, muss im Archiv sein (am 22.12. fehlte still.js und hielt einen Lauf auf)
+    liste = re.search(r"for f in \[(.*?)\]:", open(f"{t}/werkstatt/animation/geruest.py", encoding="utf-8").read(), re.S).group(1)
+    fehlt = [f for f in re.findall(r'"([^"]+)"', liste) if not os.path.exists(f"{t}/werkstatt/animation/engine/{f}")]
+    if fehlt or not os.path.exists(f"{t}/werkstatt/stimme/kanalstimme_vorlage.bin"): sys.exit(f"Im Archiv fehlt: {fehlt or 'kanalstimme_vorlage.bin'}")
 print("Archive geprüft.")

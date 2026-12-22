@@ -1,6 +1,6 @@
 {
  "name": "Werkstatt Datenblatt Körper",
- "stand": "2026-12-19",
+ "stand": "2026-12-22",
  "hinweis": "Alle Pfade aus 'dateien' mit dem Werkzeug Artifact (read, paths, out_dir) nach $HOME/werk/werkstatt laden.",
  "dateien": [
   "PRODUKTION.md",
@@ -55,19 +55,32 @@
   "animation/katalog_2.jpg",
   "animation/katalog_3.jpg",
   "animation/katalog_4.jpg",
+  "anleitung/katalog.jpg",
+  "anleitung/pruefung.md",
+  "anleitung/recherche.md",
+  "anleitung/skript.md",
+  "anleitung/stil.jpg",
+  "anleitung/vorbild.js",
+  "anleitung/zeichnen.md",
   "comfy/comfy.py",
   "comfy/musik_ace.py",
   "einrichten.sh",
+  "laden.py",
   "mix/mischen.py",
   "mix/mix.py",
   "mix/music.py",
   "mix/sfx.py",
+  "packen.py",
   "pruefer/PRUEFER.md",
   "pruefer/pruefen.py",
+  "redakteur.py",
+  "regeln.py",
   "stimme/kanalstimme.json",
   "stimme/kanalstimme.wav",
+  "stimme/kanalstimme_vorlage.bin",
   "stimme/lexikon_tts.json",
+  "stimme/sprecher.py",
   "stimme/stimme.py"
  ],
- "bytes": 6616991
+ "bytes": 7616114
 }

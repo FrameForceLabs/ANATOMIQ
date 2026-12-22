@@ -1,17 +1,17 @@
 # Graph Report - anatomiq  (2026-12-22)
 
 ## Corpus Check
-- 207 files · ~404,949 words
+- 209 files · ~407,943 words
 - Verdict: corpus is large enough that graph structure adds value.
-- Unclassified: 2 file(s) not represented in the graph (top: (none) 2)
+- Unclassified: 3 file(s) not represented in the graph (top: (none) 2, .bin 1)
 
 ## Summary
-- 1846 nodes · 3356 edges · 119 communities (83 shown, 36 thin omitted)
-- Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 26 edges (avg confidence: 0.85)
+- 1907 nodes · 3487 edges · 122 communities (84 shown, 38 thin omitted)
+- Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 30 edges (avg confidence: 0.85)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `e4489c2e`
+- Built from commit: `0846cbb4`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -119,13 +119,16 @@
 - klon_de_vorlage.sh
 - pruefen.py
 - McpError
+- sprecher.py
+- os
+- fix_kreatin.py
 
 ## God Nodes (most connected - your core abstractions)
-1. `lies()` - 18 edges
-2. `schreib()` - 17 edges
-3. `el()` - 14 edges
-4. `el()` - 14 edges
-5. `el()` - 14 edges
+1. `lies()` - 21 edges
+2. `schreib()` - 18 edges
+3. `job_film()` - 15 edges
+4. `ende()` - 14 edges
+5. `cmd_start()` - 14 edges
 6. `el()` - 14 edges
 7. `el()` - 14 edges
 8. `el()` - 14 edges
@@ -147,7 +150,7 @@
 ## Import Cycles
 - None detected.
 
-## Communities (119 total, 36 thin omitted)
+## Communities (122 total, 38 thin omitted)
 
 ### Community 0 - "main.mjs"
 Cohesion: 0.11
@@ -163,7 +166,7 @@ Nodes (21): build(), build(), iconBone(), iconBrain(), iconBreast(), iconFollicl
 
 ### Community 3 - "ref_playwright"
 Cohesion: 0.06
-Nodes (24): { chromium }, fs, { chromium }, { chromium }, fs, { chromium }, { chromium }, fs (+16 more)
+Nodes (25): { chromium }, fs, { chromium }, { chromium }, fs, { chromium }, { chromium }, fs (+17 more)
 
 ### Community 4 - "anabolika/web/lib.js"
 Cohesion: 0.14
@@ -242,20 +245,20 @@ Cohesion: 0.11
 Nodes (22): author, dependencies, @fontsource/ibm-plex-mono@^5.3.2, @fontsource/ibm-plex-sans-condensed@^5.3.1, @fontsource/ibm-plex-serif@^5.3.1, @ibm/plex-mono@^2.5.0, @ibm/plex-sans-condensed@^3.0.0, @ibm/plex-serif@^2.0.0 (+14 more)
 
 ### Community 28 - "json"
-Cohesion: 0.10
-Nodes (10): ausfuehren(), _get(), modelle(), verfuegbar(), load(), load(), load(), load() (+2 more)
+Cohesion: 0.12
+Nodes (9): ausfuehren(), _get(), modelle(), verfuegbar(), load(), load(), load(), epmc() (+1 more)
 
 ### Community 29 - "stimme.py"
-Cohesion: 0.17
-Nodes (13): asr(), cap_words(), chain(), hint_ok(), line(), norm(), recognizer(), score() (+5 more)
+Cohesion: 0.09
+Nodes (17): ablegen(), asr(), cap_words(), chain(), hint_ok(), klang(), laut(), norm() (+9 more)
 
 ### Community 30 - "re"
-Cohesion: 0.11
-Nodes (8): run(), run(), run(), run(), run(), run(), run(), run()
+Cohesion: 0.12
+Nodes (10): run(), run(), run(), run(), run(), run(), run(), run() (+2 more)
 
 ### Community 31 - "redakteur.py"
-Cohesion: 0.17
-Nodes (40): agent_doc(), alle(), braucht_video(), cmd_dossier(), cmd_fehler(), cmd_fertig(), cmd_film(), cmd__job() (+32 more)
+Cohesion: 0.12
+Nodes (48): agent_doc(), alle(), braucht_video(), cmd_dossier(), cmd_fehler(), cmd_fertig(), cmd_film(), cmd__job() (+40 more)
 
 ### Community 32 - "cells_v6.js"
 Cohesion: 0.16
@@ -270,7 +273,7 @@ Cohesion: 0.15
 Nodes (10): agent(), { chromium }, close(), fs, log, open(), serve, src (+2 more)
 
 ### Community 35 - "scipy_signal"
-Cohesion: 0.10
+Cohesion: 0.11
 Nodes (18): f0(), load(), ltas(), f0(), load(), ltas(), f0(), load() (+10 more)
 
 ### Community 37 - "anabolika/audio/sfx.py"
@@ -302,12 +305,8 @@ Cohesion: 0.29
 Nodes (13): boom(), bp(), chime(), lp(), place(), plot(), pop(), rise() (+5 more)
 
 ### Community 44 - "scipy_signal"
-Cohesion: 0.31
+Cohesion: 0.20
 Nodes (8): add(), env_adsr(), ir(), mtof(), pad(), piano(), sub(), tick()
-
-### Community 45 - "geruest.py"
-Cohesion: 0.15
-Nodes (3): fit(), word_vars(), run()
 
 ### Community 46 - "leber/audio/music.py"
 Cohesion: 0.27
@@ -334,15 +333,15 @@ Cohesion: 0.19
 Nodes (7): chunkWords(), E(), FL, header(), init(), SEG, stage
 
 ### Community 52 - "engine/render.js"
-Cohesion: 0.09
-Nodes (13): { chromium }, path, { chromium }, fs, OUT, path, { spawn }, TMP (+5 more)
+Cohesion: 0.10
+Nodes (14): { chromium }, path, { chromium }, CRF, fs, os, OUT, path (+6 more)
 
 ### Community 53 - "shot5.js"
 Cohesion: 0.18
 Nodes (7): { chromium }, fs, log, open(), src, tab(), wait()
 
 ### Community 54 - "re"
-Cohesion: 0.14
+Cohesion: 0.15
 Nodes (11): bildtexte(), inhalt(), js_strings(), sichtbar(), zahlen(), load(), main(), norm() (+3 more)
 
 ### Community 55 - "blutwerte/audio/music.py"
@@ -394,8 +393,8 @@ Cohesion: 0.35
 Nodes (10): build(), Card(), CellDetail(), DrugTag(), Enzyme(), FlowDots(), NodeBox(), setState() (+2 more)
 
 ### Community 67 - "einrichten.sh"
-Cohesion: 0.20
-Nodes (10): HF_HOME, log(), OMNIVOICE_ANALYTICS_DISABLED, OMNIVOICE_DATA_DIR, OMNIVOICE_DEVICE, OMNIVOICE_DIAGNOSTICS_DISABLED, OMNIVOICE_IDLE_TIMEOUT_S, OMNIVOICE_SIDECAR_IDLE_TIMEOUT_S (+2 more)
+Cohesion: 0.90
+Nodes (4): log(), modelle_(), python_(), einrichten.sh script
 
 ### Community 68 - "shot7.js"
 Cohesion: 0.11
@@ -478,21 +477,29 @@ Cohesion: 0.67
 Nodes (3): build(), Marrow(), ROWS8
 
 ### Community 116 - "pruefen.py"
-Cohesion: 0.31
-Nodes (6): jload(), norm(), probe(), run(), score(), zahl()
+Cohesion: 0.21
+Nodes (7): bild(), jload(), norm(), probe(), run(), score(), zahl()
+
+### Community 119 - "sprecher.py"
+Cohesion: 0.08
+Nodes (5): lauf(), sag(), Speicher, Stapel, vorlage()
+
+### Community 120 - "os"
+Cohesion: 0.30
+Nodes (5): hole(), main(), pruefe(), schreibe(), summe()
 
 ## Knowledge Gaps
-- **9 isolated node(s):** `HF_HOME`, `OMNIVOICE_ANALYTICS_DISABLED`, `OMNIVOICE_DATA_DIR`, `OMNIVOICE_DEVICE`, `OMNIVOICE_DIAGNOSTICS_DISABLED` (+4 more)
-  These have ≤1 connection - possible missing edges. (Counts symbols only; 807 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **36 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **1 isolated node(s):** `PATH`
+  These have ≤1 connection - possible missing edges. (Counts symbols only; 831 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **38 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `ausfuehren()` connect `json` to `re`, `re`?**
-  _High betweenness centrality (0.004) - this node is a cross-community bridge._
-- **What connects `HF_HOME`, `OMNIVOICE_ANALYTICS_DISABLED`, `OMNIVOICE_DATA_DIR` to the rest of the system?**
-  _9 weakly-connected nodes found - possible missing edges._
+- **Why does `inhalt()` connect `re` to `json`, `redakteur.py`?**
+  _High betweenness centrality (0.001) - this node is a cross-community bridge._
+- **What connects `PATH` to the rest of the system?**
+  _1 weakly-connected nodes found - possible missing edges._
 - **Should `main.mjs` be split into smaller, more focused modules?**
   _Cohesion score 0.1054421768707483 - nodes in this community are weakly interconnected._
 - **Should `main_check.mjs` be split into smaller, more focused modules?**
@@ -500,6 +507,6 @@ _Questions this graph is uniquely positioned to answer:_
 - **Should `anabolika/web/kit.js` be split into smaller, more focused modules?**
   _Cohesion score 0.06747638326585695 - nodes in this community are weakly interconnected._
 - **Should `ref_playwright` be split into smaller, more focused modules?**
-  _Cohesion score 0.06219512195121951 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.059800664451827246 - nodes in this community are weakly interconnected._
 - **Should `anabolika/web/lib.js` be split into smaller, more focused modules?**
   _Cohesion score 0.1411764705882353 - nodes in this community are weakly interconnected._

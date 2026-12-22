@@ -1,13 +1,13 @@
-# Stimme — spricht einen fertigen Sprechertext mit der Kanalstimme über VoiceStudio (Engine VoxCPM2, Apache-2.0).
+# Stimme — spricht einen fertigen Sprechertext mit der Kanalstimme (VoxCPM2, Apache-2.0, mit den Bausteinen von VoiceStudio).
 #
-#   python stimme.py --text sprechertext.json --out <projektordner> [--url http://127.0.0.1:3900]
+#   python stimme.py --text sprechertext.json --out <projektordner>
 #                    [--ref kanalstimme.wav --ref-json kanalstimme.json] [--asr <parakeet-ordner>] [--only h1,a2]
-#   python stimme.py --vorwaermen --out <ordner>      → lädt nur das Sprachmodell (spart später etwa 4 Minuten Warten)
 #
 # sprechertext.json = data des DB-Dokuments sprechertexte/<thema> (Felder zeilen, aussprache).
-# Ablauf je Zeile: Text vorbereiten (Lexikon) → VoiceStudio /generate mit Referenz der Kanalstimme (Klonen, gleiche Stimme
-# in jeder Folge) → Ränder kürzen → Parakeet-Spracherkennung → bei schlechter Verständlichkeit neuer Versuch mit anderem
-# Seed → bester Versuch. Danach: Tempo angleichen, Wortzeiten (für Untertitel und Bild-Takt), Klangkette, Zusammensetzen.
+# Ablauf: Text vorbereiten (Lexikon) → sprecher.py rechnet alle Zeilen gemeinsam mit der Referenz der Kanalstimme (Klonen,
+# gleiche Stimme in jeder Folge) → Klangschritte wie im VoiceStudio-Server → Ränder kürzen → Parakeet-Spracherkennung → bei schlechter
+# Verständlichkeit neuer Versuch mit anderem Seed → bester Versuch. Danach: Tempo angleichen, Wortzeiten (für Untertitel und
+# Bild-Takt), Klangkette, Zusammensetzen.
 # Schreibt <out>/tts/script.json, <out>/tts/cache/<id>.wav|.json, <out>/audio/voice.wav (48 kHz mono),
 # <out>/tts/timing.json, <out>/web/timing.js (falls <out>/web existiert) und <out>/tts/stimme_bericht.json.
 import argparse, difflib, json, os, re, subprocess, sys, time
@@ -16,10 +16,9 @@ from scipy.signal import resample_poly
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ap = argparse.ArgumentParser()
-ap.add_argument("--text", default="")
+ap.add_argument("--text", required=True)
 ap.add_argument("--out", required=True)
-ap.add_argument("--vorwaermen", action="store_true", help="nur das Sprachmodell laden (ein kurzer Satz), dann Ende")
-ap.add_argument("--url", default=os.environ.get("VOICESTUDIO_URL", "http://127.0.0.1:3900"))
+ap.add_argument("--teile", default=os.environ.get("VOICESTUDIO_TEILE", ""), help="Ordner mit den Dateien aus VoiceStudio")
 ap.add_argument("--ref", default=f"{HERE}/kanalstimme.wav")
 ap.add_argument("--ref-json", default=f"{HERE}/kanalstimme.json")
 ap.add_argument("--asr", default=os.environ.get("PARAKEET_DIR", "/opt/werkstatt/parakeet"))
@@ -27,10 +26,9 @@ ap.add_argument("--only", default="")
 ap.add_argument("--tries", type=int, default=3)
 ap.add_argument("--ziel-wpm", type=float, default=None)
 A = ap.parse_args()
-if not A.text and not A.vorwaermen: ap.error("--text fehlt")
 
 SR = 48000
-DOC = {"zeilen": []} if A.vorwaermen else json.load(open(A.text))
+DOC = json.load(open(A.text))
 ZEILEN = DOC["zeilen"]
 REF = json.load(open(A.ref_json))
 GUIDE = float(REF.get("guidance", 2.5))
@@ -92,7 +90,7 @@ def recognizer():
         M = A.asr
         _rec = sherpa_onnx.OfflineRecognizer.from_transducer(
             encoder=f"{M}/encoder.int8.onnx", decoder=f"{M}/decoder.int8.onnx", joiner=f"{M}/joiner.int8.onnx",
-            tokens=f"{M}/tokens.txt", model_type="nemo_transducer", num_threads=4)
+            tokens=f"{M}/tokens.txt", model_type="nemo_transducer", num_threads=2)
     return _rec
 
 PAD = 0.25
@@ -111,8 +109,12 @@ def asr(y):
             chars.append((c, t0 + (t1 - t0) * j / max(1, len(n))))
     return r.text.strip(), chars
 
+def laut(x):
+    """Gleich klingende Schreibweisen angleichen (Creatin = Kreatin), sonst gilt richtig Gesprochenes als Fehler."""
+    return re.sub(r"c(?!h)", "k", norm(x)).replace("kk", "k").replace("ph", "f").replace("th", "t")
+
 def score(hyp, cap):
-    return difflib.SequenceMatcher(None, norm(hyp), norm(cap), autojunk=False).ratio()
+    return difflib.SequenceMatcher(None, laut(hyp), laut(cap), autojunk=False).ratio()
 
 def word_times(words, chars, dur):
     """Start/Ende je Untertitel-Wort: Abgleich Soll-Buchstaben ↔ erkannte Buchstaben, Lücken interpoliert."""
@@ -152,22 +154,32 @@ def word_times(words, chars, dur):
     return out
 
 # ---------- Synthese ----------
-def synth(text, seed):
-    cmd = ["curl", "-s", "-m", "900", "-H", "Expect:", "-X", "POST", f"{A.url}/generate",
-           "--form-string", "engine=voxcpm2", "--form-string", "language=German",
-           "-F", f"ref_audio=@{A.ref}", "--form-string", f"ref_text={REF['text']}",
-           "--form-string", f"text={text}", "--form-string", f"seed={seed}", "--form-string", f"guidance_scale={GUIDE}",
-           "-D", f"{CD}/_h.txt", "-o", f"{CD}/_take.wav"]
-    t0 = time.time()
-    r = subprocess.run(cmd, capture_output=True, text=True)
-    head = open(f"{CD}/_h.txt").read() if os.path.exists(f"{CD}/_h.txt") else ""
-    status = [l for l in head.splitlines() if l.startswith("HTTP/")]   # letzte Statuszeile zählt (vorher evtl. "100 Continue")
-    if r.returncode or not status or " 200 " not in status[-1] + " ":
-        raise RuntimeError(f"VoiceStudio /generate fehlgeschlagen ({r.returncode}): {head[:200]} {open(f'{CD}/_take.wav', 'rb').read(300)!r}")
-    y, sr = sf.read(f"{CD}/_take.wav", dtype="float32")
-    if y.ndim > 1: y = y.mean(1)
-    if sr != SR: y = resample_poly(y, SR, sr).astype(np.float32)
-    return y, time.time() - t0
+sys.path.insert(0, A.teile)
+import torch; torch.set_num_threads(1)                    # die Kerne gehören dem Sprecher
+import audio_dsp                                    # audio_dsp.py aus VoiceStudio
+def klang(y):
+    """Dieselben Schritte wie VoiceStudio nach dem Rechnen (Voreinstellung „broadcast“; VoxCPM2 braucht dort kein Mastering)."""
+    t = torch.from_numpy(np.nan_to_num(y)).reshape(1, -1)
+    t = audio_dsp.trim_speech_padding(audio_dsp.trim_trailing_silence(t, SR), SR)
+    kette = audio_dsp.get_effect_chain("broadcast")
+    if kette: t = audio_dsp.apply_effects_chain(t, sample_rate=SR, chain=kette)
+    return audio_dsp.normalize_audio(t, target_dBFS=-2.0).reshape(-1).numpy().astype(np.float32)
+
+class Sprecher:
+    """sprecher.py im Hintergrund: Aufträge rein, fertige Aufnahmen in beliebiger Reihenfolge raus."""
+    def __init__(self):
+        self.p = subprocess.Popen([sys.executable, f"{HERE}/sprecher.py", "--engine", f"{A.teile}/voxcpm2_subprocess", "--ref", A.ref, "--ref-json", A.ref_json], stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=open(f"{CD}/_sprecher.log", "w"), text=True)
+        print("Sprecher", self.antwort(), flush=True)
+    def antwort(self):
+        z = self.p.stdout.readline()
+        r = json.loads(z) if z else {"fehler": "Sprecher beendet"}
+        if "fehler" in r:
+            self.p.kill(); raise RuntimeError(f"{r['fehler']}\n" + open(f"{CD}/_sprecher.log", errors="replace").read()[-1500:])
+        return r
+    def auftrag(self, i, text, seed):
+        self.p.stdin.write(json.dumps({"id": i, "text": text, "seed": seed, "out": f"{CD}/_{i}.npy"}, ensure_ascii=False) + "\n"); self.p.stdin.flush()
+    def ende(self):
+        self.p.stdin.close(); self.p.wait(30)
 
 def trim(y, thr=0.012, keep=0.04):
     idx = np.where(np.abs(y) > thr)[0]
@@ -179,29 +191,50 @@ def trim(y, thr=0.012, keep=0.04):
 
 def hint_ok(hyp, cap):
     """Schwierige Wörter (Aussprache-Hinweise von Skript), die in der Zeile vorkommen, müssen erkannt werden."""
-    H = norm(hyp); bad = []
+    H = laut(hyp); bad = []
     for w in HINTS:
-        n = norm(w)
-        if n and n in norm(cap):
+        n = laut(w)
+        if n and n in laut(cap):
             m = difflib.SequenceMatcher(None, n, H, autojunk=False).find_longest_match(0, len(n), 0, len(H))
             if m.size < max(3, int(len(n) * 0.8)): bad.append(w)
     return bad
 
-def line(z, tries):
-    words = cap_words(z["text"]); cap = " ".join(words); say = tts_text(z["text"])
-    best = None; log = []
-    for k in range(tries):
-        seed = 1000 + 37 * k + sum(map(ord, z["id"]))
-        y, gt = synth(say, seed); y = trim(y)
+def sprechen(zeilen, tries):
+    """Alle Zeilen sprechen lassen, jede prüfen. Undeutliche bekommen neue Versuche (zwei auf einmal, das kostet im Stapel kaum mehr); der beste zählt."""
+    if not zeilen: return
+    seed = lambda z, k: 1000 + 37 * k + sum(map(ord, z["id"]))
+    Z = {z["id"]: z for z in zeilen}; best, log, los = {}, {i: [] for i in Z}, {i: 1 for i in Z}
+    S = Sprecher()
+    for z in zeilen: S.auftrag(f"{z['id']}.0", tts_text(z["text"]), seed(z, 0))
+    offen = len(Z)
+    while offen:
+        r = S.antwort(); i, k = r["id"].rsplit(".", 1); z, k = Z[i], int(k)
+        cap = " ".join(cap_words(z["text"])); say = tts_text(z["text"])
+        y = trim(klang(np.load(f"{CD}/_{r['id']}.npy"))); os.unlink(f"{CD}/_{r['id']}.npy")
         hyp, chars = asr(y); sc = score(hyp, cap); bad = hint_ok(hyp, cap)
         eff = sc - 0.05 * len(bad)            # undeutliches Fachwort zählt wie ein Fehler
-        log.append(dict(seed=seed, score=round(sc, 3), unklar=bad, dauer=round(len(y) / SR, 2), rechenzeit=round(gt, 1), asr=hyp))
-        print(f"  {z['id']} Versuch {k + 1}: asr {sc:.3f} {('unklar: ' + ','.join(bad)) if bad else ''} {len(y) / SR:.2f}s  ({gt:.0f}s)  | {hyp}", flush=True)
-        if best is None or eff > best[0]: best = (eff, y, hyp, chars, sc)
-        if sc >= 0.95 and not bad: break
-    _, y, hyp, chars, sc = best
-    return y, dict(id=z["id"], say=say, cap=cap, score=round(sc, 3), asr=hyp, versuche=log,
-                   emph=[w.replace("*", "") for w in z["text"].split() if "*" in w])
+        log[i].append(dict(seed=seed(z, k), score=round(sc, 3), unklar=bad, dauer=round(len(y) / SR, 2), asr=hyp))
+        print(f"  {i} Versuch {k + 1}: asr {sc:.3f} {('unklar: ' + ','.join(bad)) if bad else ''} {len(y) / SR:.2f}s  | {hyp}", flush=True)
+        if i not in best or eff > best[i][0]: best[i] = (eff, y, hyp, sc, chars)
+        if len(log[i]) < los[i]: continue                  # der zweite Versuch des Paares rechnet noch
+        _, y, hyp, sc, chars = best[i]
+        if best[i][0] >= 0.95 and not hint_ok(hyp, cap) or los[i] >= tries:
+            offen -= 1
+            ablegen(i, y, dict(id=i, say=say, cap=cap, score=round(sc, 3), asr=hyp, versuche=log[i], stimme=VOICE_ID, zeichen=chars,
+                               emph=[w.replace("*", "") for w in z["text"].split() if "*" in w]))
+        else:
+            for n in range(los[i], min(tries, los[i] + 2)): S.auftrag(f"{i}.{n}", say, seed(z, n))
+            los[i] = min(tries, los[i] + 2)
+    S.ende()
+
+def ablegen(i, y, meta):
+    sf.write(f"{CD}/{i}.wav", y, SR, subtype="FLOAT")
+    with open(f"{CD}/{i}.json", "w") as f: json.dump(meta, f, ensure_ascii=False, indent=1)
+
+def vorhanden(z):
+    try: m = json.load(open(f"{CD}/{z['id']}.json"))
+    except (OSError, ValueError): return False
+    return os.path.exists(f"{CD}/{z['id']}.wav") and m.get("cap") == " ".join(cap_words(z["text"])) and m.get("stimme") == VOICE_ID
 
 def atempo(y, f):
     if abs(f - 1) < 0.01: return y
@@ -226,25 +259,14 @@ def chain(a):
                         Gain(2.5), Limiter(threshold_db=-1.5, release_ms=60)])
     return board(a.astype(np.float32)[None, :], SR)[0].astype(np.float32)
 
-if __name__ == "__main__" and A.vorwaermen:
-    y, sek = synth("Das ist ein kurzer Satz zum Aufwärmen.", 1)
-    print(f"Sprachmodell geladen ({sek:.0f} s)"); sys.exit(0)
-
 if __name__ == "__main__":
     t_start = time.time()
     json.dump([{"id": z["id"], "scene": z["scene"], "text": z["text"], **({"hold": z["hold"]} if z.get("hold") else {})} for z in ZEILEN],
               open(f"{OUT}/tts/script.json", "w"), ensure_ascii=False, indent=1)
+    sprechen([z for z in ZEILEN if z["id"] in ONLY or not vorhanden(z)], A.tries)
     takes = {}
     for z in ZEILEN:
-        cf = f"{CD}/{z['id']}"
-        if os.path.exists(cf + ".wav") and os.path.exists(cf + ".json") and z["id"] not in ONLY and \
-                json.load(open(cf + ".json")).get("cap") == " ".join(cap_words(z["text"])) and \
-                json.load(open(cf + ".json")).get("stimme") == VOICE_ID:
-            y, _ = sf.read(cf + ".wav", dtype="float32"); meta = json.load(open(cf + ".json"))
-        else:
-            y, meta = line(z, A.tries); meta["stimme"] = VOICE_ID
-            sf.write(cf + ".wav", y, SR, subtype="FLOAT"); json.dump(meta, open(cf + ".json", "w"), ensure_ascii=False, indent=1)
-        takes[z["id"]] = (y, meta)
+        with open(f"{CD}/{z['id']}.json") as f: takes[z["id"]] = (sf.read(f"{CD}/{z['id']}.wav", dtype="float32")[0], json.load(f))
     # Tempo: ganze Folge auf das Ziel-Sprechtempo bringen (Tonhöhe bleibt)
     nw = sum(len(cap_words(z["text"])) for z in ZEILEN); sp = sum(len(takes[z["id"]][0]) for z in ZEILEN) / SR
     wpm = nw / sp * 60; f = float(np.clip(ZIEL_WPM / wpm, 1.0, 1.12))
@@ -260,7 +282,8 @@ if __name__ == "__main__":
             gap += float(ZEILEN[i - 1].get("hold", 0))
             audio.append(np.zeros(int(gap * SR), np.float32)); t += gap
         prev = z["scene"]
-        hyp, chars = asr(y)                      # Wortzeiten auf der endgültigen (getempoten) Fassung
+        chars = meta.get("zeichen") if abs(f - 1) < 0.01 else None
+        if not chars: _, chars = asr(y)          # Wortzeiten auf der endgültigen (getempoten) Fassung
         d = len(y) / SR
         wt = word_times(cap_words(z["text"]), chars, d)
         out.append(dict(id=z["id"], scene=z["scene"], cap=meta["cap"], say=meta["say"], score=meta["score"], asr=meta["asr"], emph=meta["emph"],
@@ -277,6 +300,6 @@ if __name__ == "__main__":
     bad = [o["id"] for o in out if o["score"] < 0.85]
     rep = dict(dauer=round(t, 2), zeilen=len(out), min_asr=min(o["score"] for o in out), mittel_asr=round(float(np.mean([o["score"] for o in out])), 3),
                wpm_roh=round(wpm, 1), tempo_faktor=round(f, 3), schwach=bad, rechenzeit_s=round(time.time() - t_start),
-               stimme=REF.get("name"), klangkette=KETTE, engine="VoiceStudio / VoxCPM2")
+               stimme=REF.get("name"), klangkette=KETTE, engine="VoxCPM2 (VoiceStudio)")
     json.dump(rep, open(f"{OUT}/tts/stimme_bericht.json", "w"), ensure_ascii=False, indent=1)
     print("BERICHT", json.dumps(rep, ensure_ascii=False))

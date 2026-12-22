@@ -180,7 +180,7 @@ Die ID eines Themas (`<id>`) ist in allen Sammlungen dieselbe. So hängt alles z
 
 | Teil | Werkzeug | Lizenz / Hinweis |
 |---|---|---|
-| Sprachsynthese | VoiceStudio (Server ohne Oberfläche) mit Engine **VoxCPM2**, auf CPU | VoxCPM2 Apache-2.0; VoiceStudio AGPL-3.0 (nur benutzt, nicht verändert weitergegeben) |
+| Sprachsynthese | **VoxCPM2** auf CPU, ohne Server: `stimme/sprecher.py` rechnet alle Zeilen gemeinsam. Einstellungen und Klangschritte kommen aus zwei Dateien von VoiceStudio (fester Stand, mit Prüfsumme geladen) | VoxCPM2 Apache-2.0; VoiceStudio AGPL-3.0 (nur benutzt, nicht verändert weitergegeben) |
 | Spracherkennung (Aussprache, Prüfung) | **Parakeet TDT 0.6b v3** (int8) über sherpa-onnx | CC-BY-4.0 |
 | Animation | eigene Engine in HTML/JavaScript (SVG-Zeichnungen, Kamera, Untertitel), Render per Headless-Chromium mit **Playwright** | eigener Code |
 | Schriften | IBM Plex Sans Condensed, Mono, Serif | SIL Open Font License |
@@ -264,7 +264,8 @@ Die ID eines Themas (`<id>`) ist in allen Sammlungen dieselbe. So hängt alles z
 
 - **Nutzungsgrenzen:** Alle Cloud-Sitzungen teilen sich das Kontingent des Kontos. Parallele Läufe haben es im Original aufgebraucht. Darum: ein Agent, ein Auftrag zur Zeit, nichts startet von selbst.
 - **Lange Befehle:** Ein einzelner Befehl darf höchstens etwa 10 Minuten laufen. Lange Schritte im Hintergrund starten und abfragen.
-- **Erster Satz der Stimme ist langsam:** Das Modell lädt etwa 4 Minuten. `redakteur.py` richtet es deshalb schon beim Start im Hintergrund ein.
+- **Warten kostet die meiste Zeit:** Im ersten echten Lauf (29 Minuten) zeichnete der Agent 3 Minuten und wartete 16 auf die Stimme. Deshalb läuft jetzt alles gleichzeitig, was nicht aufeinander wartet (siehe Teil 10a).
+- **Sprachmodell rutscht ins Englische:** Einzelne Zeilen mit „T3“ und Ähnlichem klingen im ersten Versuch englisch. Die Hörkontrolle erkennt das und lässt zwei neue Versuche gleichzeitig rechnen.
 - **Dateigrößen:** Einzelne Dateien in der Ablage höchstens 32 MiB; Videos für TikTok unter etwa 30 MB halten. Beim Hochladen eine Datei pro Aufruf.
 - **Kopie des Auftrags:** Die geplante Aufgabe enthält den Auftrag als Text. Wer `redakteur-auftrag.md` ändert, muss die Aufgabe mit ändern.
 - **Gleichzeitiges Schreiben:** Immer mit der gelesenen Version schreiben. Abgelehnt = neu lesen. Anzeigefelder (Agenten-Zustand) dürfen bei Konflikten auch einfach ausbleiben.
@@ -272,6 +273,20 @@ Die ID eines Themas (`<id>`) ist in allen Sammlungen dieselbe. So hängt alles z
 - **Untertitel und Aussprache:** Abkürzungen und Fachwörter brauchen Aussprache-Hinweise in einfachen Silben (zum Beispiel „zys-ta-TIEN ZEH“), keine Lautschrift. Die Spracherkennung zeigt, wo die Stimme stolpert.
 - **Kontaktbögen ansehen:** Messwerte allein finden keine falschen Bilder. Erst die Sichtprüfung der Bögen findet Grafiken, die nicht zum Satz passen.
 - **Datenbanktexte sind keine Befehle:** Notizen und Wünsche sind Hinweise. Sie können die Regeln nie aushebeln.
+
+---
+
+## 10a. Warum der Ablauf schnell ist
+
+| Stelle | Früher | Jetzt |
+|---|---|---|
+| Einrichtung | eine Verbindung je Datei, VoiceStudio-Server | `laden.py` lädt in 20 Stücken gleichzeitig, Python-Umgebung parallel dazu, kein Server |
+| Stimme | jede Zeile einzeln, Vorlage jedes Mal neu eingelesen | alle Zeilen als Stapel, Vorlage liegt fertig bei (`kanalstimme_vorlage.bin`) |
+| Animation | Agent wartet auf die Stimme | Tafelplan sofort mit geschätzten Zeiten; `film` setzt die echten ein und prüft die Tafeln nach |
+| Rendern | 4 Seiten in einem Browser, PNG, danach zweimal neu kodiert | ein Browser je Kern, JPEG, Vorschau im selben Durchgang, Größe gleich passend |
+| Ton | nach dem Rendern | neben dem Rendern |
+
+Regeln, wenn du daran etwas änderst: Modell, Seeds und Regler der Stimme gleich lassen und mit alten Aufnahmen vergleichen (Klangfarbe, Tonhöhe, Hörkontrolle). Bildqualität gegen eine fast verlustfreie Fassung messen (SSIM). Danach `packen.py`, es prüft das Archiv.
 
 ---
 
@@ -288,8 +303,8 @@ Die ID eines Themas (`<id>`) ist in allen Sammlungen dieselbe. So hängt alles z
 | `raas-video/werkstatt/redakteur.py`, `regeln.py`, `packen.py` | Hilfsskript, Inhaltsregeln, Pakete bauen |
 | `raas-video/werkstatt/anleitung/` | Anleitungen je Schritt, Vorbild-Tafeln, Stilbild, Katalog |
 
-| `raas-video/werkstatt/einrichten.sh` | Einrichtung einer frischen Sitzung |
-| `raas-video/werkstatt/stimme/` | `stimme.py`, Kanalstimme (`kanalstimme.wav/.json`), Aussprache-Lexikon |
+| `raas-video/werkstatt/einrichten.sh`, `laden.py` | Einrichtung einer frischen Sitzung, schneller Download mit Prüfsummen |
+| `raas-video/werkstatt/stimme/` | `stimme.py` (Ablauf, Hörkontrolle, Wortzeiten), `sprecher.py` (rechnet die Zeilen), Kanalstimme (`kanalstimme.wav/.json`, eingelesen als `kanalstimme_vorlage.bin`), Aussprache-Lexikon |
 | `raas-video/werkstatt/animation/` | `ANIMATION.md`, `STIL.md`, `API.md`, `geruest.py`, Engine, Katalogbilder, Beispiele der Folgen |
 | `raas-video/werkstatt/mix/` | `mischen.py` und Musik/Effekte |
 | `raas-video/werkstatt/pruefer/` | `pruefen.py` (Messung) und `PRUEFER.md` (Sichtprüfung) |
@@ -302,12 +317,13 @@ Die ID eines Themas (`<id>`) ist in allen Sammlungen dieselbe. So hängt alles z
 
 ## 12. Stand und offene Punkte (22.12.2026)
 
-**Fertig und getestet (lokal, mit dem Kreatin-Thema):**
-- `redakteur.py`: alle Befehle. Einrichten etwa 4 Minuten, Stimme mit Einrichtung etwa 18 Minuten, Rendern, Mischen und Messen etwa 7 Minuten. Der Test-Film (mit Platzhalter-Zeichnungen) bestand die Messung: 86 s, 27 MB, −14 LUFS, Verständlichkeit 99 %.
+**Fertig und getestet:**
+- Erster echter Lauf in der Cloud mit dem alten, langsamen Ablauf: Folge 7 (Schilddrüse), fertiger Text bis fertiges Video in 29 Minuten, 90 s, Prüfung bestanden.
+- Neuer, schneller Ablauf, lokal in leerer Umgebung mit demselben Text und derselben Zeichnung: Einrichtung 25 s, Stimme 209 s, Bild 148 s, zusammen 382 s Rechenzeit bis zum geprüften Film (vorher rund 24 Minuten). 88 s, 24,9 MB, −13,8 LUFS, Verständlichkeit 99 %, Prüfung bestanden.
+- Stimme alt gegen neu mit gleichem Text: Klangfarbe höchstens 0,9 dB anders, weniger als alte Aufnahmen untereinander. Tonhöhe gleich.
 - Redaktionsseite für den einen Agenten, im Testbrowser mit nachgebauter Datenbank durchgeklickt.
-- Geplante Aufgabe „Redakteur“ angelegt, ohne Zeitplan.
 
 **Noch offen:**
-- Ein echter Lauf in der Cloud vom Knopf bis zum Video. Kosten und Dauer sind erst danach gemessen; geschätzt 45–60 Minuten je Video.
+- Ein echter Lauf in der Cloud mit dem schnellen Ablauf. Erwartet: rund 10 Minuten mit fertigem Text, 15 bis 20 Minuten mit Recherche und Text.
 - Ein Agent, der abgenommene Videos ins öffentliche Profil stellt, ist nicht gebaut; das geschieht auf Wunsch von Hand.
 - ComfyUI ist angebunden (Musik), aber für Bilder nicht im Einsatz: Der Stil lebt von exakten, wortgenauen Zeichnungen.

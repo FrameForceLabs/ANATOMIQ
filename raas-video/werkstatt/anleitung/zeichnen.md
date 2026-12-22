@@ -2,6 +2,7 @@
 
 Du zeichnest alle Tafeln als SVG-Code, im Stil der Folgen 1–6. Dafür liest du in **einer** Antwort gleichzeitig: diese Datei, `vorbild.js` (fünf fertige Tafeln), `stil.jpg` (so sieht es fertig aus) und `katalog.jpg` (alle Bausteine mit Name und Größe bei s = 1).
 Dann schreibst du `web/cells.js` in **einem** Zug, alle Tafeln aus dem Tafelplan. Danach `redakteur.py tafeln`.
+Während du zeichnest, wird der Text noch eingesprochen. Die Sekunden im Tafelplan sind geschätzt und verschieben sich um bis zu 2 s. Deshalb hängt alles an `S`, `E`, `W` und `WE`.
 
 ## Was gutes Bild heißt
 - **Zeichnen, nicht beschriften.** Jede gesprochene Zeile bekommt ein eigenes Bild: Organ, Zelle, Ablauf, Vergleich, Kurve, Balken, Menschen zum Zählen. Eine Tafel nur aus Textkästen ist zu wenig.

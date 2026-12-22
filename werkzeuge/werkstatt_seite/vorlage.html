@@ -56,7 +56,7 @@ td.n{text-align:right;white-space:nowrap;color:var(--mute)}
  <div>
   <h1>Werkstatt</h1>
   <p class="lead">Alle Werkzeuge, mit denen die Cloud-Läufe aus einem freigegebenen Sprechertext ein fertiges Video im Stil der Folgen 1–6 machen: <b>Stimme → Animation → Mix → Prüfer</b>.</p>
-  <p>Ein Lauf lädt die Dateien aus <code>index.json</code> in seine Sitzung, richtet mit <code>einrichten.sh</code> Stimme und Spracherkennung ein und arbeitet dann <code>PRODUKTION.md</code> ab. Das Video landet privat auf der Redaktionsseite zur Abnahme.</p>
+  <p>Ein Lauf lädt die zwei Pakete aus <code>paket/</code> und arbeitet mit <code>redakteur.py</code>. Einrichtung, Stimme und Animation laufen gleichzeitig. Das fertige Video landet privat auf der Redaktionsseite.</p>
   <p class="note">Diese Seite ist privat. Nichts hier wird veröffentlicht. Stand {{STAND}} · {{N}} Dateien · {{TOTAL}}.</p>
  </div>
  <figure><img class="kat" src="animation/katalog_1.jpg" alt="Seite 1 des Piktogramm-Katalogs: Organe, Zellen und Gegenstände in Strichzeichnung" width="1080" height="1920"><figcaption>Katalog, Seite 1 von 4: 87 Bausteine aus den Folgen 1–6, jeder mit Aufruf und Größe.</figcaption></figure>
@@ -65,17 +65,17 @@ td.n{text-align:right;white-space:nowrap;color:var(--mute)}
 <section class="band"><div class="wrap">
  <h2>Vier Schritte pro Video</h2>
  <div class="steps">
-  <div class="step"><h3>Stimme</h3><div class="t">ca. 10–12 Minuten</div>
-   <ul><li>VoiceStudio mit VoxCPM2, freigegebene Kanalstimme (KI-Stimme des Nutzers)</li><li>jede Zeile per Spracherkennung (Parakeet) geprüft, schwache Zeilen neu</li><li>Ausgabe: <code>audio/voice.wav</code>, Wort-Zeiten <code>tts/timing.json</code></li></ul>
-   <pre>$PY stimme/stimme.py --text &lt;prj&gt;/sprechertext.json --out &lt;prj&gt; --asr $PARAKEET_DIR</pre></div>
-  <div class="step"><h3>Animation</h3><div class="t">Unteragent, 60–90 Minuten</div>
+  <div class="step"><h3>Stimme</h3><div class="t">ca. 4 Minuten, neben der Animation</div>
+   <ul><li>VoxCPM2, alle Zeilen als Stapel, freigegebene Kanalstimme (KI-Stimme des Nutzers)</li><li>jede Zeile per Spracherkennung (Parakeet) geprüft, schwache Zeilen neu</li><li>Ausgabe: <code>audio/voice.wav</code>, Wort-Zeiten <code>tts/timing.json</code></li></ul>
+   <pre>$PY stimme/stimme.py --text &lt;prj&gt;/sprechertext.json --out &lt;prj&gt; --asr $PARAKEET_DIR --teile $VOICESTUDIO_TEILE</pre></div>
+  <div class="step"><h3>Animation</h3><div class="t">ca. 5 Minuten</div>
    <ul><li>Gerüst mit Tafelplan, dann jede Tafel von Hand gezeichnet</li><li>alle Auftritte wortgenau an die Stimme gebunden</li><li>Prüfung mit Kontaktbögen, dann Render 1080 × 1920</li></ul>
    <pre>python3 animation/geruest.py --prj &lt;prj&gt; --nr 07
 cd &lt;prj&gt;/web &amp;&amp; node pruefen.js</pre></div>
-  <div class="step"><h3>Mix</h3><div class="t">ca. 3–5 Minuten</div>
+  <div class="step"><h3>Mix</h3><div class="t">ca. 3 Minuten mit Render</div>
    <ul><li>Musik mit Drop und Schluss, Geräusche auf die Auftritte</li><li>Lautheit −14 LUFS, Schnitt mit Cover und Vorschau</li><li>Ausgabe: <code>out/&lt;kurz&gt;_tiktok.mp4</code>, <code>kanal/spec.json</code></li></ul>
    <pre>python3 mix/mischen.py --prj &lt;prj&gt; --py $PY --musik bibliothek</pre></div>
-  <div class="step"><h3>Prüfer</h3><div class="t">Unteragent, ca. 10–20 Minuten</div>
+  <div class="step"><h3>Prüfer</h3><div class="t">ca. 1 Minute</div>
    <ul><li>misst Format, Länge, Lautheit, Stille und die Verständlichkeit der Stimme im fertigen Mix</li><li>sucht schwarze oder leere Bilder, Dosierungen, Kaufhinweise und Zahlen ohne Beleg im Dossier</li><li>sieht jedes Bild gegen Text und Dossier an; schickt höchstens einmal zur Nacharbeit zurück</li></ul>
    <pre>$PY pruefer/pruefen.py --prj &lt;prj&gt; --asr $PARAKEET_DIR</pre></div>
  </div>
@@ -97,7 +97,7 @@ cd &lt;prj&gt;/web &amp;&amp; node pruefen.js</pre></div>
 <section class="band"><div class="wrap">
  <h2>Lizenzen der Bausteine</h2>
  <ul class="lic">
-  <li><b>VoiceStudio</b>AGPL-3.0, nur intern als Dienst genutzt, Stand 1e88718</li>
+  <li><b>VoiceStudio</b>AGPL-3.0, zwei Dateien (Einstellungen, Klang), nur intern genutzt, Stand 1e88718</li>
   <li><b>VoxCPM2</b>Apache-2.0, Sprachsynthese</li>
   <li><b>Parakeet TDT 0.6b v3</b>CC-BY-4.0, Aussprache-Prüfung</li>
   <li><b>ComfyUI</b>GPL-3.0, optionaler Server für KI-Musik</li>

@@ -495,10 +495,10 @@ const blobUrl = (u, id) => (typeof u === 'string' && (/^https:\/\/\S+$/i.test(u)
 const STEPS = [
   { id: 'recherche', name: 'Recherche', acc: 'lupe', zeit: 'etwa 5 Minuten', was: 'Sucht Originalstudien, Leitlinien und Gegenstimmen, prüft jede Aussage des Vorschlags und schreibt ein Dossier mit Quellen.' },
   { id: 'text', name: 'Text', acc: 'rolle', zeit: 'etwa 3 Minuten', was: 'Schreibt den Sprechertext nur aus dem Dossier: Hook, drei bis fünf Szenen, ein Merke-Satz und eine Frage.' },
-  { id: 'stimme', name: 'Stimme', acc: 'mikro', zeit: 'etwa 20 Minuten', was: 'Richtet die Werkzeuge ein, spricht den Text mit deiner Kanalstimme ein und prüft jede Zeile auf Verständlichkeit.' },
-  { id: 'animation', name: 'Animation', acc: 'pinsel', zeit: 'etwa 15 Minuten', was: 'Zeichnet alle Tafeln im Stil der Folgen 1 bis 6. Jede Zeichnung erscheint auf ihr Wort.' },
-  { id: 'schnitt', name: 'Schnitt & Ton', acc: 'kopfhoerer', zeit: 'etwa 8 Minuten', was: 'Rendert das Bild und mischt Stimme, Musik und Geräusche.' },
-  { id: 'pruefung', name: 'Prüfung', acc: 'stempel', zeit: 'etwa 5 Minuten', was: 'Misst Ton und Bild, vergleicht jedes Bild mit Text und Quellen und bessert höchstens einmal nach.' },
+  { id: 'stimme', name: 'Stimme', acc: 'mikro', zeit: 'etwa 4 Minuten, nebenbei', was: 'Spricht den Text mit deiner Kanalstimme ein und prüft jede Zeile auf Verständlichkeit. Das läuft im Hintergrund, während die Animation entsteht.' },
+  { id: 'animation', name: 'Animation', acc: 'pinsel', zeit: 'etwa 5 Minuten', was: 'Zeichnet alle Tafeln im Stil der Folgen 1 bis 6. Jede Zeichnung erscheint auf ihr Wort.' },
+  { id: 'schnitt', name: 'Schnitt & Ton', acc: 'kopfhoerer', zeit: 'etwa 4 Minuten', was: 'Rendert das Bild und mischt Stimme, Musik und Geräusche.' },
+  { id: 'pruefung', name: 'Prüfung', acc: 'stempel', zeit: 'etwa 1 Minute', was: 'Misst Ton und Bild, vergleicht jedes Bild mit Text und Quellen und bessert höchstens einmal nach.' },
   { id: 'fertig', name: 'Fertig', acc: 'handy', zeit: '', was: 'Video, Vorschau und Titelbild liegen auf dieser Seite. Du lädst das Video herunter.' }
 ];
 const STEP_ALT = { mix: 5, pruefer: 6, nacharbeit: 6, stimme: 3, animation: 4 };       // Namen aus der früheren Agenten-Kette
@@ -751,7 +751,7 @@ function drawPanel() {
   if (P.kind === 'machen') {
     const t = thema(id), has = fertig(id), a = lage(), blocked = busy();
     h = `<h2 id="pnH">${has ? 'Neu produzieren?' : 'Video machen?'}</h2><p style="font-weight:900;font-size:19px;margin:8px 0">${esc(vTitle(id))}</p>${t.hook ? `<p class="hook">„${esc(txt(t.hook, 180))}“</p>` : ''}
-<p>Der Redakteur macht alle Schritte allein: Recherche, Text, Stimme, Animation, Schnitt, Prüfung. Das dauert etwa 45 bis 60 Minuten. Du kannst die Seite schließen.</p>
+<p>Der Redakteur macht alle Schritte allein: Recherche, Text, Stimme, Animation, Schnitt, Prüfung. Das dauert voraussichtlich 15 bis 20 Minuten. Du kannst die Seite schließen.</p>
 ${has ? '<p class="state y">Das bisherige Video wird durch die neue Fassung ersetzt.</p>' : badges(id) ? `<p class="hint">Schon fertig und wird nicht neu gemacht:</p><div class="badges">${badges(id)}</div>` : ''}
 <label for="wunsch">Wunsch <span>optional: Was ist dir bei diesem Video wichtig?</span><textarea id="wunsch" maxlength="300" placeholder="z. B. kürzer, mehr Zeichnungen zum Ablauf, anderer Hook">${esc(S.wunsch[id] ?? t.wunsch ?? '')}</textarea></label>
 ${blocked ? `<p class="state y">Der Redakteur arbeitet gerade${a.a.thema ? ' an „' + esc(vTitle(a.a.thema)) + '“' : ''}. Starte dieses Video danach.</p>` : ''}
@@ -763,7 +763,7 @@ ${blocked ? `<p class="state y">Der Redakteur arbeitet gerade${a.a.thema ? ' an 
     const done = S.runs.filter(r => r.agent === 'redakteur').slice(0, 8).map(r => `<li>${esc(txt(r.zusammenfassung, 160))} <span class="hw">${esc(when(r.ende || r.start))}</span></li>`).join('');
     h = `<div class="hero">${fig({ form: 'eule', farbe: '#f5b83d', accessoire: 'lupe' }, run ? 'sucht' : 'bereit')}<div><h2 id="pnH">Redakteur</h2><p style="margin:0;font-weight:800">Ein Agent für alle Schritte, nacheinander. Er startet nur, wenn du ihn losschickst.</p></div></div>
 <h3>Gerade in Arbeit</h3><p style="margin:0">${jetzt}</p>${next ? `<h3>Als Nächstes</h3><ol class="tasks">${next}</ol>` : ''}<h3>Erledigt</h3>${done ? `<ul class="pl">${done}</ul>` : '<p class="hint">Noch nichts.</p>'}
-<h3>Seine Aufträge</h3><ul class="pl"><li><b>Neue Themen suchen:</b> 10 Vorschläge mit Quellen, etwa 5 Minuten.</li><li><b>Video machen:</b> ein bestätigtes Thema bis zum fertigen Video, etwa 45 bis 60 Minuten.</li></ul>`;
+<h3>Seine Aufträge</h3><ul class="pl"><li><b>Neue Themen suchen:</b> 10 Vorschläge mit Quellen, etwa 5 Minuten.</li><li><b>Video machen:</b> ein bestätigtes Thema bis zum fertigen Video, voraussichtlich 15 bis 20 Minuten.</li></ul>`;
   } else if (P.kind === 'step') {
     const k = +id, s = STEPS[k - 1], L = lage(), video = L.a.aufgabe === 'VIDEO' && ['arbeitet', 'unterbrochen', 'fehler', 'fertig'].includes(L.k), n = Math.round(+L.a.schritt) || 1;
     const stand = !video ? '' : k < n || L.k === 'fertig' ? 'Erledigt' : k === n ? (L.k === 'arbeitet' ? 'Läuft gerade' : 'Hier stehen geblieben') : 'Kommt noch';

@@ -7,7 +7,7 @@ Stand 22.12.2026. Ein Agent, der **Redakteur**, macht alle Schritte nacheinander
 1. Seite öffnen: <https://claude.ai/artifact/7vvw5eHg4pp4tLHy9Djyzr> (privat).
 2. **Neue Themen suchen** drücken. Nach etwa 5 Minuten liegen 10 Vorschläge mit Quellen da.
 3. Bei einem Thema **Video machen** drücken, wenn gewünscht mit einem Wunsch. Das ist die einzige Bestätigung.
-4. Etwa eine Stunde später liegt das Video unter **Videos**: ansehen, **Herunterladen**, Titel und Beschreibung kopieren.
+4. Voraussichtlich 15 bis 20 Minuten später liegt das Video unter **Videos**: ansehen, **Herunterladen**, Titel und Beschreibung kopieren.
 
 Claude und die Seite müssen dafür nicht offen bleiben. Beim ersten Knopfdruck fragt claude.ai einmal, ob die Seite den Agenten starten darf.
 
@@ -27,7 +27,7 @@ Claude und die Seite müssen dafür nicht offen bleiben. Beim ersten Knopfdruck 
 |---|---|---|
 | 1 | Recherche | `dossiers/<id>` |
 | 2 | Text | `sprechertexte/<id>` |
-| 3 | Stimme | Kanalstimme, jede Zeile auf Verständlichkeit geprüft |
+| 3 | Stimme | Kanalstimme, jede Zeile auf Verständlichkeit geprüft; läuft im Hintergrund, während Schritt 4 entsteht |
 | 4 | Animation | `zeichnungen/<id>` (alle Tafeln) |
 | 5 | Schnitt & Ton | MP4 1080 × 1920, −14 LUFS |
 | 6 | Prüfung | Messung und Sichtprüfung |
