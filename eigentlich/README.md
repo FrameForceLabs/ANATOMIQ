@@ -11,6 +11,11 @@ Nur für den Account @eigentlich.gedacht. „Datenblatt Körper“ und der Skill
 
 `web/figuren.js` enthält Figuren, Licht und Untertitel, `web/film.js` den Ablauf. Fertige Videos kommen nicht ins Repository.
 
+## Ablage der fertigen Videos
+
+Google Drive, Ordner `AI Videos/EIGENTLICH`. Name: zweistellige Folgennummer, Bindestrich, Kurztitel, zum Beispiel `01-gebrochener arm.mp4`, `02-Zahnbürste.mp4`.
+Der Drive-Anschluss nimmt nur Dateien bis etwa 7 MB an. Darüber eine kleinere Fassung rechnen (H.264 in zwei Durchgängen, Bild 560 kbit/s, Ton 96 kbit/s bei rund 75 Sekunden); das Original schickt man dem Nutzer im Chat.
+
 ## Stil
 
 - Flache Figuren mit dünner Kontur: hell bei dunklen Szenen, dunkel bei hellen. Groß im Bild.
