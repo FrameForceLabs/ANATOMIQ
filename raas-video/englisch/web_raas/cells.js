@@ -888,7 +888,7 @@ defScene({
     const tAdh = WX('d2', 'ADH-Ausschüttung');
     A.add(t => { adh.forEach((c, i) => { const u = ((t - tAdh) * .5 + i * .1) % 1; const q = adhS[i % 2].at(u); c.setAttribute('cx', q[0]); c.setAttribute('cy', q[1]); c.style.opacity = t > tAdh ? 1 : 0; }); });
     const hl = G(p3);
-    T(hl, hx0 + 62, hy0 + 64, 'Hypothalamus', { size: 14.5, font: F.serif, italic: true });
+    T(hl, hx0 + 48, hy0 + 64, 'Hypothalamus', { size: 14.5, font: F.serif, italic: true });
     T(hl, hx0 - 70, hy0 + 296 + 40, 'ant.', { size: 17, font: F.mono, anchor: 'middle', fill: C.ink2 });
     T(hl, hx0 + 60, hy0 + 296 + 40, 'post.', { size: 17, font: F.mono, anchor: 'middle', fill: C.ink2 });
     const p3t = G(p3);
@@ -964,7 +964,7 @@ defScene({
     el('path', { d: 'M -10 -18 C -6 -6, 6 -6, 10 -18', fill: 'none', stroke: C.ink, 'stroke-width': 1.4 }, mr);
     T(mr, 0, 14, 'MR', { size: 18, weight: 700, anchor: 'middle' });
     A.fade(mr, tIn + .7, .4);
-    const mrl = T(g, 470, 432, 'mineralocorticoid receptor', { size: 18, font: F.mono, fill: C.ink2, anchor: 'end' });
+    const mrl = T(g, 688, 532, 'mineralocorticoid receptor', { size: 18, font: F.mono, fill: C.ink2, anchor: 'end' });
     A.fade(mrl, tIn + .9, .4, WX('d3', 'collecting duct'), .4);
     // aldosterone path: blood -> MR -> nucleus
     const tAld = WX('d3', 'Aldosterone'), tSam = WX('d3', 'collecting duct');
@@ -1448,7 +1448,7 @@ defScene({
     T(ev, 108, 782, 'thiazide(-like) diuretic or calcium blocker', { size: 23, weight: 600 });
     T(ev, 108, 808, 'preferably as a fixed combination (one pill)', { size: 18, font: F.mono, fill: C.ink2 });
     A.fade(ev, S('g3'), .5);
-    const sA = Stamp(g, 880, 294, 'RECOMMENDED', C.green, { size: 22, w: 220, icon: 'check' });
+    const sA = Stamp(g, 880, 294, 'RECOMMENDED', C.green, { size: 22, w: 250, icon: 'check' });
     A.pop(sA, WX('g3', 'Leitlinien'), .45, 880, 294);
     // ---- card B
     const cB = Card(g, 850, 538, 'B', 'ACE INHIBITOR + SARTAN · DUAL BLOCKADE');

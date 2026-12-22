@@ -1,6 +1,6 @@
 ALT="nachanabolika"; DBID="n20261218-0110-02"; FOLGE="09"
 TITEL="After Steroids: Does Your Testosterone Come Back?"; THEMA="Nach Anabolika: Kommt das eigene Testosteron zurück? (Englisch)"
-MUSIK={"titel":"two faced · purc","bpm":148,"start":45.41,"einsatz":4,"ruhe":36,"anker":{"a1":4,"d1":36}}
+MUSIK={"titel":"two faced · purc","bpm":148,"start":47.03,"einsatz":3,"ruhe":35,"anker":{"h2":3,"d2":35}}
 AUFBAU={"rows":5,"nsec":6,"outro":"f2","cta":"f2"}
 KAPITEL=["After stopping","The control loop","The gap","What studies show","Normal level, all good?","Where knowledge ends","Remember"]
 GRENZEN=["Die 48,2 Prozent nicht auf alle Nutzer übertragen: Einzelklinik, behandlungssuchende Männer.","Nicht behaupten, Anabolika hätten niedrige Werte sicher verursacht: Querschnittsdaten.","Keine Medikamente oder Schemata für einen „Neustart“ nennen."]

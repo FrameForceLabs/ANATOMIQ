@@ -1,0 +1,3 @@
+// node warn.js <web-Ordner> – alle Wortanker, die im gesprochenen Text nicht gefunden werden
+const { chromium } = require('playwright');
+(async () => { const web = require('path').resolve(process.argv[2]); const srv = await require(web + '/_server')(web); const b = await chromium.launch(); const pg = await b.newPage(); const s = new Set(); pg.on('console', m => s.add(m.text())); pg.on('pageerror', e => s.add('FEHLER ' + e.message)); await pg.goto(srv.url + '/index.html'); await pg.waitForFunction(() => window.READY === true); console.log([...s].filter(x => /wor|FEHLER/i.test(x)).join('\n') || 'alle Anker gefunden'); await b.close(); process.exit(0); })();
