@@ -28,3 +28,5 @@ package-lock.json
 # Graphify selbst
 graphify-out/
 .claude/skills/graphify/references/
+# Skill-Paket: Kopie der Werkstatt, sonst steht alles doppelt im Graphen
+.claude/skills/datenblatt-video/

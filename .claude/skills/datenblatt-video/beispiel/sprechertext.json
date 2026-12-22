@@ -1,0 +1,210 @@
+{
+ "sprache": "en",
+ "videotitel": "Creatine for Your Brain: Does It Make You Smarter?",
+ "zeilen": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "text": "Creatine for your *muscles*? Sure. But for your *brain*?",
+   "q": [
+    4
+   ]
+  },
+  {
+   "id": "h2",
+   "scene": 0,
+   "text": "Your brain uses the *same* energy buffer. But does that make you *smarter*?",
+   "q": [
+    4,
+    8
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "text": "Nerve cells constantly burn *ATP*, the energy currency of your cells.",
+   "q": [
+    4
+   ]
+  },
+  {
+   "id": "a2",
+   "scene": 1,
+   "text": "Phosphocreatine hands over a *phosphate*, and rebuilds ATP in a *flash*.",
+   "q": [
+    4
+   ]
+  },
+  {
+   "id": "a3",
+   "scene": 1,
+   "text": "Your brain makes some creatine *itself*. The rest has to cross the *blood-brain barrier*, a kind of border control.",
+   "q": [
+    4,
+    8
+   ]
+  },
+  {
+   "id": "a4",
+   "scene": 1,
+   "text": "There, a transporter lets only a *limited* amount through.",
+   "q": [
+    8
+   ]
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "text": "So with supplements, creatine in the brain usually rises by just *3 to 10 percent*.",
+   "q": [
+    4
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "text": "In some studies, it didn't rise at *all*. In muscle, the increase is clearly *bigger*.",
+   "q": [
+    4
+   ]
+  },
+  {
+   "id": "c1",
+   "scene": 3,
+   "text": "And what about *thinking*? A 2024 analysis pooled *16* controlled studies with almost 500 people.",
+   "q": [
+    1
+   ]
+  },
+  {
+   "id": "c2",
+   "scene": 3,
+   "text": "For overall thinking and planning, there was *no* detectable difference from placebo.",
+   "q": [
+    1
+   ]
+  },
+  {
+   "id": "c3",
+   "scene": 3,
+   "text": "For *memory*, it found a small plus. But it counted several tests from the *same* people separately. That makes the data look bigger than they are.",
+   "q": [
+    1,
+    10
+   ]
+  },
+  {
+   "id": "c4",
+   "scene": 3,
+   "text": "Europe's food safety agency reviewed the evidence. Its conclusion: an effect on thinking is *not* proven.",
+   "q": [
+    9
+   ]
+  },
+  {
+   "id": "d1",
+   "scene": 4,
+   "text": "Do *older* people benefit more? The analyses *contradict* each other.",
+   "q": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "d2",
+   "scene": 4,
+   "text": "And the famous *sleep loss* study? Just *15* people, and one very large serving.",
+   "q": [
+    6
+   ]
+  },
+  {
+   "id": "d3",
+   "scene": 4,
+   "text": "*Vegetarians*? That's one study with young women, and we know of *no* repeat.",
+   "q": [
+    7
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 5,
+   "text": "Remember: Supplements raise creatine in the brain by only a *few percent*. Whether that helps your memory is *open*.",
+   "q": [
+    4,
+    9
+   ],
+   "hold": 1.6
+  },
+  {
+   "id": "e2",
+   "scene": 5,
+   "text": "What have *you* heard about creatine and the brain?",
+   "q": []
+  }
+ ],
+ "szenen": [
+  {
+   "scene": 0,
+   "kapitel": "Creatine for the brain?",
+   "bild": "Pulverdose, Muskel mit Haken, Gehirn mit Fragezeichen.",
+   "einblendung": "Smarter with creatine?"
+  },
+  {
+   "scene": 1,
+   "kapitel": "The energy buffer",
+   "bild": "Nervenzelle; ATP und Phosphokreatin; Blut-Hirn-Schranke mit Transporter.",
+   "einblendung": "PCr → ATP"
+  },
+  {
+   "scene": 2,
+   "kapitel": "What gets in",
+   "bild": "Pegel Gehirn plus 3 bis 10 Prozent; Muskel deutlich mehr.",
+   "einblendung": "+3 to 10%"
+  },
+  {
+   "scene": 3,
+   "kapitel": "Does it help thinking?",
+   "bild": "16 Studien; gleiche Säulen; Gedächtnis mit doppelt gezählten Tests; EFSA.",
+   "einblendung": "Not proven"
+  },
+  {
+   "scene": 4,
+   "kapitel": "Who might benefit?",
+   "bild": "Karten Ältere, Schlafmangel, Vegetarier mit Fragezeichen.",
+   "einblendung": "15 people"
+  },
+  {
+   "scene": 5,
+   "kapitel": "Remember",
+   "bild": "Gehirn mit kleinem Pegel, Fragezeichen.",
+   "einblendung": "Open question"
+  }
+ ],
+ "beschreibung": "Your brain uses creatine as an energy buffer, just like muscle. But supplements usually raise brain creatine by only 3 to 10 percent. A 2024 meta-analysis found no difference for overall thinking; its small memory effect counts tests from the same people more than once. The EFSA sees no proven effect on thinking. For education only: no instructions, no dosing, not medical advice.",
+ "tags": [
+  "creatine",
+  "brainhealth",
+  "supplements",
+  "memory",
+  "sciencefacts"
+ ],
+ "aussprache": [],
+ "vorsicht": [
+  "Kein Hirn-Booster und kein gesicherter Gedächtnis-Effekt.",
+  "Schlafentzug-Befund nur aus kleiner Studie mit sehr hoher Einzeldosis, nicht auf normale Einnahme übertragen.",
+  "Vegetarier-Befund ist eine Einzelstudie mit jungen Frauen.",
+  "Keine Aussage zu Demenz oder Hirnerkrankungen."
+ ],
+ "musik": {
+  "titel": "two faced · purc",
+  "bpm": 148,
+  "start": 45.41,
+  "einsatz": 4,
+  "ruhe": 36,
+  "anker": {
+   "a1": 4,
+   "d1": 36
+  }
+ }
+}

@@ -1,0 +1,288 @@
+{
+ "ablauf": [
+  "Nervenzellen verbrauchen ständig ATP, die Energiewährung der Zelle, vor allem beim Feuern von Signalen.",
+  "Phosphokreatin gibt seine Phosphatgruppe blitzschnell an ADP ab und baut so ATP wieder auf: ein Energiepuffer.",
+  "Das Gehirn bildet einen Teil seines Kreatins selbst; der Rest kommt über einen Transporter durch die Blut-Hirn-Schranke.",
+  "Dieser Transporter lässt nur begrenzt Kreatin durch: Ergänzung hebt den Gehalt im Gehirn nur um wenige Prozent.",
+  "Ob dieser kleine Zuwachs messbar besser denken lässt, hängt vermutlich von der Ausgangslage ab, etwa Alter oder Stress."
+ ],
+ "aktualisiert": "2026-12-18T10:46:53.000Z",
+ "befunde": [
+  {
+   "aussage": "Kreatin und Phosphokreatin halten im Gehirn die Energieversorgung stabil, ähnlich wie im Muskel.",
+   "beleg": "Reviews zur Physiologie: Das Gehirn nutzt das Kreatin-System als Energiepuffer, bildet Kreatin teils selbst und nimmt es über einen Transporter an der Blut-Hirn-Schranke auf; Transporterdefekt führt zu schweren Störungen.",
+   "q": [
+    4,
+    8
+   ],
+   "status": "belegt"
+  },
+  {
+   "aussage": "Kreatin als Ergänzung erhöht den Kreatingehalt im Gehirn nur um wenige Prozent.",
+   "beleg": "Review von Messstudien am Menschen (Magnetresonanz-Spektroskopie): meist 3 bis 10 Prozent Anstieg, Spanne von keiner Änderung bis knapp 15 Prozent; weniger als im Muskel.",
+   "q": [
+    4
+   ],
+   "status": "belegt"
+  },
+  {
+   "aussage": "Ein kleiner Effekt auf das Gedächtnis ist möglich, aber nicht gesichert.",
+   "beleg": "Meta-Analyse von RCTs (2024): SMD 0,31 für Gedächtnis, laut Autoren moderate Sicherheit. Mehrere Tests derselben Personen zählen dort einzeln, das bläht die Fallzahl auf. Die EFSA zieht daraus keine Schlüsse.",
+   "q": [
+    1,
+    10,
+    9
+   ],
+   "status": "unklar"
+  },
+  {
+   "aussage": "Auf Gesamtkognition und exekutive Funktionen wirkt Kreatin nach bisherigen Daten nicht nachweisbar.",
+   "beleg": "Meta-Analyse von RCTs (2024): Gesamtkognition und exekutive Funktion ohne signifikanten Unterschied zu Placebo; Vertrauenswürdigkeit niedrig bis sehr niedrig.",
+   "q": [
+    1
+   ],
+   "status": "belegt"
+  },
+  {
+   "aussage": "Ältere Menschen könnten beim Gedächtnis eher profitieren als Junge.",
+   "beleg": "Meta-Analyse (2022/23): Effekt bei 66- bis 76-Jährigen, nicht bei Jüngeren; Gesamteffekt nach Korrektur verschwunden. Die Meta-Analyse 2024 fand Vorteile eher unter 60 Jahren.",
+   "q": [
+    2,
+    1
+   ],
+   "status": "unklar"
+  },
+  {
+   "aussage": "Unter Stress wie Schlafentzug könnte Kreatin stärker wirken.",
+   "beleg": "Kleines RCT (15 Personen, 2024): sehr hohe Einzeldosis milderte Leistungsabfall bei Schlafentzug; Dosis deutlich über üblichen Mengen, keine unabhängige Wiederholung.",
+   "q": [
+    6,
+    3
+   ],
+   "status": "unklar"
+  },
+  {
+   "aussage": "Vegetarier, die wenig Kreatin über die Nahrung aufnehmen, zeigten in einer Studie einen Gedächtnisvorteil.",
+   "beleg": "RCT mit 128 jungen Frauen (2011): Gedächtnisverbesserung bei Vegetarierinnen, nicht bei Fleischesserinnen; Einzelstudie ohne bekannte Wiederholung.",
+   "q": [
+    7
+   ],
+   "status": "teilweise"
+  },
+  {
+   "aussage": "Die EFSA sieht keinen belegten Ursache-Wirkungs-Zusammenhang zwischen Kreatin und Denkleistung.",
+   "beleg": "EFSA-Stellungnahme 2024 zu einem beantragten Gesundheitsclaim: Ursache-Wirkung für keinen Bereich der Denkleistung belegt; Einzelbefunde ließen sich nicht wiederholen.",
+   "q": [
+    9
+   ],
+   "status": "belegt"
+  }
+ ],
+ "bildideen": [
+  "Nervenzelle im Querschnitt mit Mitochondrium: Phosphokreatin als Akku-Symbol, das Phosphat an ADP weitergibt.",
+  "Blut-Hirn-Schranke als Gefäßwand mit schmalen Transporter-Toren: Im Blut viele Kreatin-Moleküle, im Gehirn nur wenige.",
+  "Zwei Füllstandsanzeigen nebeneinander: Muskel stark gefüllt, Gehirn nur um wenige Prozent höher.",
+  "Forest-Plot-Grafik im Datenblatt-Stil: Gedächtnis rechts der Nulllinie, Gesamtkognition und Exekutive auf der Linie."
+ ],
+ "check": [
+  {
+   "aussage": "Phosphokreatin puffert ATP – in Muskel und Gehirn",
+   "ergebnis": "bestaetigt",
+   "hinweis": "Das Kreatin-Phosphokreatin-System puffert Energie auch im Gehirn; das Gehirn bildet Kreatin teils selbst und nimmt es über einen Transporter an der Blut-Hirn-Schranke auf.",
+   "q": [
+    4,
+    8
+   ]
+  },
+  {
+   "aussage": "Ergänzung erhöht den Kreatingehalt im Gehirn nur moderat",
+   "ergebnis": "bestaetigt",
+   "hinweis": "In den meisten Studien steigt Hirnkreatin um etwa 3 bis 10 Prozent, deutlich weniger als im Muskel; einzelne Studien fanden keinen Anstieg. Der Weg über die Blut-Hirn-Schranke ist begrenzt.",
+   "q": [
+    4,
+    8
+   ]
+  },
+  {
+   "aussage": "Meta-Analyse: Effekt auf Gedächtnis (moderate Sicherheit), sonst schwache Belege",
+   "ergebnis": "korrigiert",
+   "hinweis": "Laut Autoren kleiner Effekt (SMD 0,31), moderate Sicherheit. Aber mehrere Gedächtnistests derselben Personen zählen einzeln; das bläht die Fallzahl auf. Die EFSA zieht daraus keine Schlüsse.",
+   "q": [
+    1,
+    10,
+    9
+   ]
+  },
+  {
+   "aussage": "Meta-Analyse 2024, 16 RCTs, 492 Erwachsene",
+   "ergebnis": "praezisiert",
+   "hinweis": "So im Abstract. Im Ergebnisteil stehen 24 Vergleiche mit etwa 1000 Teilnehmenden, weil mehrere Tests derselben Personen einzeln gezählt wurden (Kommentar 2026).",
+   "q": [
+    1,
+    10
+   ]
+  },
+  {
+   "aussage": "Kritische Reviews sehen die Wirkung aufs Denken nicht gesichert",
+   "ergebnis": "bestaetigt",
+   "hinweis": "Systematischer Review 2024: Die Forschung stützt einen Kognitionseffekt nicht. Frühere Gedächtnis-Meta-Analyse verlor nach Korrektur einer Doppelzählung ihren Gesamteffekt. EFSA 2024: Ursache-Wirkung nicht belegt.",
+   "q": [
+    3,
+    2,
+    9
+   ]
+  }
+ ],
+ "fazit": "Kreatin erhöht den Kreatingehalt im Gehirn messbar, aber nur um wenige Prozent. Ein Effekt aufs Denken ist nicht belegt: Die EFSA sieht keinen Ursache-Wirkungs-Zusammenhang, und beide Meta-Analysen zählten Tests derselben Personen mehrfach. Nach Korrektur blieb bei der älteren nur ein Effekt bei Älteren.",
+ "grenzen": [
+  "Kein „Gehirn-Booster“: Gesamtkognition und exekutive Funktionen ohne nachweisbaren Effekt.",
+  "Studien sind klein und uneinheitlich. Beide Meta-Analysen zählten Tests derselben Personen mehrfach; ein Gedächtnis-Effekt ist nicht gesichert, und welche Altersgruppe profitiert, ist widersprüchlich.",
+  "Der Schlafentzug-Befund stammt aus einer kleinen Studie mit einer sehr hohen Einzeldosis; nicht auf normale Einnahme übertragbar.",
+  "Der Vegetarier-Befund beruht auf einer Einzelstudie mit jungen Frauen.",
+  "Keine Aussage zu Demenz oder Hirnerkrankungen ableitbar; dafür fehlen große Studien."
+ ],
+ "kernbotschaft": "Als Ergänzung steigt Kreatin im Gehirn nur um wenige Prozent. Ob es dem Gedächtnis hilft, ist offen.",
+ "lauf": "20261218-1127",
+ "mythen": [
+  {
+   "fakt": "Für Gesamtkognition und exekutive Funktionen gibt es keinen nachweisbaren Effekt; auch ein kleiner Gedächtnis-Effekt ist nicht gesichert.",
+   "mythos": "Kreatin macht schlauer.",
+   "q": [
+    1,
+    3,
+    9
+   ]
+  },
+  {
+   "fakt": "Die Blut-Hirn-Schranke lässt nur wenig Kreatin durch; der Anstieg im Gehirn ist deutlich kleiner als im Muskel.",
+   "mythos": "Was im Muskel wirkt, wirkt im Gehirn genauso.",
+   "q": [
+    4,
+    8
+   ]
+  }
+ ],
+ "nachtrag": "18.12.2026, bei der Prüfung von Claude ergänzt: Die Meta-Analyse 2024 zählt Tests derselben Personen mehrfach, die EFSA zieht daraus keine Schlüsse (Quellen 9 und 10). Gedächtnis-Befund auf „unklar“ gesetzt.",
+ "offen": [
+  "Welche Menge und Dauer braucht es, damit Hirnkreatin verlässlich steigt?",
+  "Profitieren ältere Menschen oder Menschen mit wenig Kreatin in der Nahrung tatsächlich mehr?",
+  "Hält der Schlafentzug-Effekt in größeren, unabhängigen Studien?"
+ ],
+ "quellen": [
+  {
+   "art": "Meta-Analyse",
+   "gelesen": "volltext",
+   "jahr": 2024,
+   "n": 1,
+   "t": "Xu et al., The effects of creatine supplementation on cognitive function in adults: a systematic review and meta-analysis, Front Nutr 2024",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11275561/"
+  },
+  {
+   "art": "Meta-Analyse",
+   "gelesen": "suchergebnis",
+   "jahr": 2023,
+   "n": 2,
+   "t": "Prokopidis et al., Effects of creatine supplementation on memory in healthy individuals: systematic review and meta-analysis of RCTs, Nutr Rev 2023",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9999677"
+  },
+  {
+   "art": "Review",
+   "gelesen": "suchergebnis",
+   "jahr": 2024,
+   "n": 3,
+   "t": "McMorris et al., Creatine supplementation research fails to support the theoretical basis for an effect on cognition, Behav Brain Res 2024",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/38582412/"
+  },
+  {
+   "art": "Review",
+   "gelesen": "suchergebnis",
+   "jahr": 2019,
+   "n": 4,
+   "t": "Dolan, Gualano & Rawson, Beyond muscle: effects of creatine supplementation on brain creatine, cognitive processing, and traumatic brain injury, Eur J Sport Sci 2019",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/30086660/"
+  },
+  {
+   "art": "Review",
+   "gelesen": "suchergebnis",
+   "jahr": 2018,
+   "n": 5,
+   "t": "Avgerinos et al., Effects of creatine supplementation on cognitive function of healthy individuals: systematic review of RCTs, Exp Gerontol 2018",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/29704637/"
+  },
+  {
+   "art": "RCT",
+   "gelesen": "suchergebnis",
+   "jahr": 2024,
+   "n": 6,
+   "t": "Gordji-Nejad et al., Single dose creatine improves cognitive performance and induces changes in cerebral high energy phosphates during sleep deprivation, Sci Rep 2024",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10902318/"
+  },
+  {
+   "art": "RCT",
+   "gelesen": "suchergebnis",
+   "jahr": 2011,
+   "n": 7,
+   "t": "Benton & Donohoe, The influence of creatine supplementation on the cognitive functioning of vegetarians and omnivores, Br J Nutr 2011",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/21118604/"
+  },
+  {
+   "art": "Review",
+   "gelesen": "suchergebnis",
+   "jahr": 2011,
+   "n": 8,
+   "t": "Tachikawa & Hosoya, Transport characteristics of guanidino compounds at the blood-brain barrier and blood-cerebrospinal fluid barrier, Fluids Barriers CNS 2011",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3058069"
+  },
+  {
+   "art": "Behörde",
+   "gelesen": "abstract",
+   "jahr": 2024,
+   "n": 9,
+   "t": "EFSA NDA Panel, Creatine and improvement in cognitive function: evaluation of a health claim pursuant to Article 13(5) of Regulation (EC) No 1924/2006, EFSA Journal 2024",
+   "u": "https://doi.org/10.2903/j.efsa.2024.9100"
+  },
+  {
+   "art": "Review",
+   "gelesen": "volltext",
+   "jahr": 2026,
+   "n": 10,
+   "t": "Citherlet, Commentary: The effects of creatine supplementation on cognitive function in adults (Kommentar zu Xu et al. 2024), Front Nutr 2026",
+   "u": "https://doi.org/10.3389/fnut.2026.1716285"
+  }
+ ],
+ "thema": "n20261218-0110-08",
+ "titel": "Kreatin fürs Gehirn: Was die Studien wirklich zeigen",
+ "urteil": "gemischt",
+ "zahlen": [
+  {
+   "bedeutung": "Typischer Anstieg des Kreatingehalts im Gehirn nach Ergänzung in den meisten Messstudien.",
+   "q": [
+    4
+   ],
+   "wert": "3 bis 10 Prozent"
+  },
+  {
+   "bedeutung": "Umfang der Meta-Analyse 2024 laut Abstract; im Ergebnisteil mehr, weil Tests einzeln zählen.",
+   "q": [
+    1,
+    10
+   ],
+   "wert": "16 RCTs, 492 Personen"
+  },
+  {
+   "bedeutung": "Gedächtnis-Effekt laut Meta-Analyse 2024; nicht belastbar, weil Tests derselben Personen einzeln zählen.",
+   "q": [
+    1,
+    10
+   ],
+   "wert": "SMD 0,31"
+  },
+  {
+   "bedeutung": "Umfang eines früheren Reviews 2018 bei Gesunden: Kurzzeitgedächtnis eventuell besser, andere Bereiche widersprüchlich.",
+   "q": [
+    5
+   ],
+   "wert": "6 Studien, 281 Personen"
+  }
+ ]
+}

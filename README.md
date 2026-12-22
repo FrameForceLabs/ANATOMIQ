@@ -12,6 +12,7 @@ Inhaltliche Regel: wissenschaftliche Korrektheit vor Optik; erklären statt anle
 | `raas-video/kanal` | Kanal-Seite wie ein TikTok-Account (`index.html`, `videos.json`), Titelbilder (`c/`) und die 6 fertigen Videos (`v/*.mp4`, 720p) |
 | `raas-video/redaktion` | Redaktionsseite (`index.html`), Auftrag des einen Agenten (`redakteur-auftrag.md`), Doku `REDAKTION.md`; die `*-prompt.md` und `produktion-auftrag.md` sind die abgelösten Aufträge der früheren Kette |
 | `raas-video/werkstatt` | Werkzeuge des Redakteurs: `redakteur.py` (Hilfsskript für alle Schritte), `anleitung/`, `packen.py`, `regeln.py`, `stimme/` (`kanalstimme.wav/.json` = freigegebene KI-Stimme des Nutzers), `animation/`, `mix/`, `pruefer/`, `comfy/`, `einrichten.sh`, `laden.py` (schneller Modell-Download) |
+| `.claude/skills/datenblatt-video` | Skill „Thema → fertiges Video“: eigenständiges Paket mit Anleitung, Werkstatt, Kanalstimme und Beispiel; Einstieg `scripts/video.py` |
 | `raas-video/produktion/kreatin` | Lokaler Ende-zu-Ende-Test der Kette (Stimme → Gerüst → Render → Mix) |
 | `raas-video/produktion/kreatin_kanalstimme` | Stimmtest der neuen Kanalstimme mit dem ganzen Kreatin-Text: Ergebnis in `STIMMTEST.md`, Zeitplan und Prüfbericht in `tts/` |
 | `raas-video/stimmproben` | Hörproben (MP3): frühere Stimmvarianten und unter `kanalstimme_neu/` die neue Kanalstimme |

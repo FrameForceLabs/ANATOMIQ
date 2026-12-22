@@ -1,0 +1,15 @@
+{
+ "name": "Kanalstimme · KI-Stimme des Nutzers",
+ "engine": "voxcpm2",
+ "herkunft": "Vom Nutzer selbst erstellte KI-Stimme. Vorlage ist das Original-Audio seines Reels (englisch gesprochen). Freigabe durch den Nutzer am 18.12.2026: „das ist eine KI-Stimme, die ich erstellt hab, du darfst sie genau so benutzen“. Musik und Soundeffekte mit Demucs (Modell htdemucs_ft) entfernt; Ausschnitt 9,17–23,33 s (14,2 s), Klang unverändert, nur −2 dB Pegel gegen Übersteuern.",
+ "sprache_vorlage": "Englisch",
+ "text": "",
+ "guidance": 2.5,
+ "ziel_wpm": 150,
+ "klangkette": "neutral",
+ "z_als_ts": true,
+ "gewaehlt": "2026-12-18: Wunsch des Nutzers: Soundeffekte entfernen, Stimme genau so klingen lassen. Messungen mit deutschen Testsätzen: Sprecher-Ähnlichkeit zur Vorlage (WeSpeaker, 1,0 = gleich) im Nur-Referenz-Modus ≈ 0,67, Fortsetzungs-Klon 0,75–0,84 (aber englische Aussprache bei kurzen Zeilen), über eine deutsche Zwischenvorlage 0,55–0,68; bisherige Stimme A-T1: 0,07. Verständlichkeit im Nur-Referenz-Modus 0,98–1,00. Z am Wortanfang wird als „Ts“ geschrieben (z_als_ts), Kreatin/Kreatinin als „Kre-atin(in)“ (Lexikon), sonst sprach der Klon „Sucker“ statt „Zucker“ und „Kretinin“.",
+ "alte_kanalstimme": "varianten/kanalstimme_A-T1.wav (+ .json)",
+ "transkript_vorlage": "You just say Ultron and it talks back in under a second. Ask it to open an app, read your emails, or check your calendar, and it does it. And if you're stuck, it can even look at your screen and help you out. And no, you don't need to code. Just paste the setup guide into Claude Code and tell it to install it.",
+ "modus": "Nur Referenz (VoxCPM2 „controllable cloning“): Der Klang kommt aus der Vorlage, das englische Transkript wird absichtlich NICHT mitgeschickt. Mit Transkript (Fortsetzungs-Klon) klang die Stimme zwar noch etwas näher am Original, rutschte aber bei kurzen deutschen Sätzen ins Englische („Energy“ statt „Energie“)."
+}
