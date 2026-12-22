@@ -54,3 +54,6 @@ Vorbild ist die Folge über Nierenwerte:
 Stimmt jede Zahl genau mit dem Dossier überein? Ist jede Aussage durch `q` gedeckt? Klingt jeder Satz gesprochen, stimmen Einzahl und Mehrzahl („Anabolika“ ist Mehrzahl)? Wechselt der Gedanke von Szene zu Szene?
 
 Danach: `redakteur.py text`.
+
+## Englische Folgen
+Meldet `start` „SPRACHE: Englisch“, schreibst du Zeilen, `kapitel`, `einblendung`, `videotitel`, `beschreibung` und `tags` auf Englisch (US, gesprochen, einfache Wörter). `bild` und `vorsicht` bleiben deutsch. Alle Regeln gelten gleich, mit drei Unterschieden: die Merke-Zeile beginnt mit „Remember: “, Zahlen haben einen Dezimalpunkt, und die Beschreibung endet mit „For education only: no instructions, no dosing, not medical advice.“

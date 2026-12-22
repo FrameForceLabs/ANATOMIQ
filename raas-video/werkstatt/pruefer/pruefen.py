@@ -119,6 +119,7 @@ def norm(x):
     x = x.lower().replace("%", " prozent").replace("+", " plus")
     x = re.sub(r"\d+", lambda m: zahl(int(m.group())), x)
     return re.sub(r"[^a-zäöüß]", "", x)
+if DOC.get("sprache") == "en": norm = regeln.norm_en
 def score(h, c): return difflib.SequenceMatcher(None, norm(h), norm(c), autojunk=False).ratio()
 
 asr_dir = A.asr

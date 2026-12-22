@@ -32,6 +32,13 @@ open(f"{WEB}/timing.js", "w").write("window.TIMING=" + json.dumps(TM, ensure_asc
 js = lambda s: json.dumps(s, ensure_ascii=False)
 clean = lambda w: re.sub(r"[.,:;!?–„“\"()]", "", w)
 
+# ---------- feste Texte im Bild ----------
+EN = DOC.get("sprache") == "en"
+TX = dict(merke="REMEMBER", quellen="SOURCES", auswahl="SOURCES (SELECTION)", blatt="DATA SHEET", kanal="DATENBLATT KÖRPER · EPISODE", teil="Part", meinung="What do you think?",
+          komm="!{↓ Comments}", cta="NEXT VIDEO · YOU DECIDE", disc="For education only · not medical advice") if EN else \
+     dict(merke="MERKE", quellen="QUELLEN", auswahl="QUELLEN (AUSWAHL)", blatt="DATENBLATT", kanal="DATENBLATT KÖRPER · FOLGE", teil="Teil", meinung="Deine Meinung?",
+          komm="!{↓ Kommentare}", cta="NÄCHSTES VIDEO · DU ENTSCHEIDEST", disc="Nur Aufklärung · keine Anleitung · kein Arztersatz")
+
 # ---------- Zeilen je Szene ----------
 ZEILEN = [z for z in DOC["zeilen"] if z["id"] in SEG]
 SZ = {s["scene"]: s for s in DOC.get("szenen", [])}
@@ -68,12 +75,12 @@ for i, c in enumerate(cells):
 ROWS = math.ceil(len(cells) / 2)
 NSEC = len(scenes) - 1
 SECNO = {sc["scene"]: k for k, sc in enumerate(scenes)}
-kap = lambda s: (SZ.get(s, {}).get("kapitel") or f"Teil {s}").strip()
+kap = lambda s: (SZ.get(s, {}).get("kapitel") or f"{TX['teil']} {s}").strip()
 
 def title_for(c):
     if c["role"] == "hook": return kap(c["scene"]).upper()
-    if c["role"] == "merke": return "MERKE"
-    if c["role"] == "quellen": return "QUELLEN"
+    if c["role"] == "merke": return TX["merke"]
+    if c["role"] == "quellen": return TX["quellen"]
     t = kap(c["scene"]).upper()
     return t if c["role"] == "inhalt" else t + " · II"
 for c in cells: c["title"] = title_for(c)
@@ -93,26 +100,31 @@ for z in ZEILEN:
 WARN0 = {"kein", "keine", "keinen", "nicht", "gar", "unklar", "offen", "Mythos", "begrenzt", "wenige", "einzeln", "kleinen",
          "kleine", "steigt", "sinkt", "Risiko", "schlechter", "falsch", "Gefahr", "Schaden", "Schäden"}
 EVID0 = {"Studie", "Studien", "Meta-Analyse", "Placebo", "Leitlinie", "Merke", "Prozent", "belegt", "Daten", "Messungen"}
-warn = sorted({e for e in emph if e in WARN0 or e.lower() in WARN0} | {"kein", "keine", "nicht", "unklar", "offen", "Mythos"})
-evid = sorted({e for e in emph if e in EVID0} | {"Studie", "Studien", "Meta-Analyse", "Placebo", "Merke", "Prozent"})
+if EN:
+    WARN0 = {"no", "not", "none", "unclear", "myth", "limited", "few", "less", "risk", "worse", "wrong", "danger", "damage", "falls", "rises", "drops"}
+    EVID0 = {"study", "studies", "trial", "trials", "meta-analysis", "placebo", "guideline", "remember", "percent", "proven", "data"}
+    IMMER = ({"no", "not", "unclear", "myth"}, {"study", "Study", "studies", "trial", "placebo", "Remember", "percent"})
+else: IMMER = ({"kein", "keine", "nicht", "unklar", "offen", "Mythos"}, {"Studie", "Studien", "Meta-Analyse", "Placebo", "Merke", "Prozent"})
+warn = sorted({e for e in emph if e in WARN0 or e.lower() in WARN0} | IMMER[0])
+evid = sorted({e for e in emph if e in EVID0 or EN and e.lower() in EVID0} | IMMER[1])
 words_all = " ".join(clean(x) for z in ZEILEN for x in z["text"].replace("*", "").split())
 for ab in re.findall(r"\b[A-ZÄÖÜ]{2,6}\b", words_all):
     if ab not in evid and ab not in ("ATP", "ADP", "DNA"): evid.append(ab)
-phys = sorted({e for e in emph if e[:1].isupper() and e not in evid and e not in warn})
+phys = sorted({e for e in emph if (e[:1].isupper() or EN and len(e) > 4) and e not in evid and e not in warn})
 drug = sorted({h.get("wort", "") for h in DOC.get("aussprache", []) if h.get("wort") and h["wort"] not in evid and h["wort"] not in phys})
 rx = lambda xs: "/^(" + "|".join(re.escape(x).replace("\\-", "-") for x in xs if x) + ")$/"
 last_id = ZEILEN[-1]["id"]
 cta_q = (cta_line or ZEILEN[-1])["text"].replace("*", "")
 cw = cta_q.split()
-cta_l1 = cta_q if len(cta_q) <= 22 else "Deine Meinung?"   # Agent: kurze Frage passend zur letzten Zeile (≤ 22 Zeichen)
-cta_l2 = "!{↓ Kommentare}"
+cta_l1 = cta_q if len(cta_q) <= 22 else TX["meinung"]   # Agent: kurze Frage passend zur letzten Zeile (≤ 22 Zeichen)
+cta_l2 = TX["komm"]
 config = f"""// {DOC.get('titel', '')} — Einstellungen für Engine/HUD (erzeugt von geruest.py; Agent Animation darf alles anpassen)
 window.ROWS = {ROWS};
 window.NSEC = {NSEC};
 window.OUTRO_ID = {js(last_id)}; window.CTA_ID = {js(last_id)};
 window.HOOK = {{ l1: {js(hook_l1)}, l2: {js(h2)} }};   // l1 ≤ 24 Zeichen, l2 ≤ 34 Zeichen (sonst s1/s2 kleiner setzen)
-window.CTA = {{ head: 'NÄCHSTES VIDEO · DU ENTSCHEIDEST', l1: {js(cta_l1)}, l2: {js(cta_l2.strip())} }};
-window.DISC = 'Nur Aufklärung · keine Anleitung · kein Arztersatz';
+window.CTA = {{ head: {js(TX['cta'])}, l1: {js(cta_l1)}, l2: {js(cta_l2.strip())} }};
+window.DISC = {js(TX['disc'])};{chr(10) + "window.LANG = 'en';" if EN else ''}
 window.KW = {{   // Farben der Untertitel-Wörter: phys = Körper (rost), drug = Stoff (blau), warn = Warnung (rot), evid = Beleg (grün)
   phys: {rx(phys)},
   drug: {rx(drug)},
@@ -173,7 +185,7 @@ for c in cells:
                 "  const poster = G(g);",
                 f"  T(poster, 80, 200, {js(poster_t)}, {{ size: {fit(poster_t, 100, 900)}, weight: 700, ls: 4 }});",
                 f"  T(poster, 84, 250, {js(h2 or kap(c['scene']))}, {{ size: 33, font: F.serif, italic: true, fill: C.ink2 }});",
-                f"  T(poster, 1000, 120, 'DATENBLATT {nr}', {{ size: 26, font: F.mono, weight: 600, anchor: 'end', ls: 3 }});",
+                f"  T(poster, 1000, 120, '{TX['blatt']} {nr}', {{ size: 26, font: F.mono, weight: 600, anchor: 'end', ls: 3 }});",
                 "  el('line', { x1: 80, y1: 274, x2: 1000, y2: 274, stroke: C.ink, 'stroke-width': 3 }, poster);",
                 f"  A.fade(poster, S({js(L[-1])}) + .5, .5);",
                 "  // PLATZHALTER: Hook-Bild (groß, sofort ab t = 0 sichtbar, Wörter aus h1/h2 als Auslöser)"]
@@ -183,9 +195,9 @@ for c in cells:
                 out.append(f"  {{ const t = W({js(zid)}, {js(wd)}) - .2, k = G(g); Token(k, {300 + 480 * (L.index(zid))}, {460 + 120 * i}, {js(wd)}, {{ size: 44, fill: C.ochreL }}); A.pop(k, t, .35, {300 + 480 * (L.index(zid))}, {460 + 120 * i}); sfx(t + .05, 'pop', .7); }}")
         out += ["  shot(0, 0, 0, 540, 521, 1.0, { d: .01 });"]
     elif c["role"] == "merke":
-        out += [f"  section(S({js(L[0])}) - .3, {SECNO[c['scene']]}, {js(f'{SECNO[c['scene']]:02d} · MERKE')});",
+        out += [f"  section(S({js(L[0])}) - .3, {SECNO[c['scene']]}, {js(f'{SECNO[c['scene']]:02d} · ' + TX['merke'])});",
                 f"  const t0 = S({js(L[0])}) - .2;",
-                "  const cd = G(g); Card(cd, 70, 100, 940, 700, 'MERKE', { th: 66, tsize: 36 });",
+                f"  const cd = G(g); Card(cd, 70, 100, 940, 700, {js(TX['merke'])}, {{ th: 66, tsize: 36 }});",
                 "  A.fade(cd, t0, .35); sfx(t0 + .1, 'stamp', .8);",
                 "  // PLATZHALTER: 2–3 Merke-Zeilen mit Mark(✓/✗) wie in beispiele/niere (E1). Kurz, groß, Wort-genau einblenden."]
         y = 260
@@ -201,10 +213,10 @@ for c in cells:
         groesse, hoehen = (52, [250]) if len(zeilen) < 2 else (44, [232, 290])
         out += [f"  const t0 = S({js(L[0])}) - .4;",
                 "  const sr = G(g);",
-                f"  T(sr, 80, 150, {js('DATENBLATT KÖRPER · FOLGE ' + nr)}, {{ size: 26, font: F.mono, weight: 600, fill: C.rust, ls: 2 }});",
+                f"  T(sr, 80, 150, {js(TX['kanal'] + ' ' + nr)}, {{ size: 26, font: F.mono, weight: 600, fill: C.rust, ls: 2 }});",
                 *[f"  T(sr, 80, {y}, {js(z)}, {{ size: {groesse}, weight: 700 }});" for y, z in zip(hoehen, zeilen)],
                 "  A.fade(sr, t0, .4);",
-                "  const q = G(g); Box(q, 60, 662, 960, 262, { title: 'QUELLEN (AUSWAHL)', th: 36, tsize: 20 });",
+                f"  const q = G(g); Box(q, 60, 662, 960, 262, {{ title: {js(TX['auswahl'])}, th: 36, tsize: 20 }});",
                 f"  {js(quellen)}.forEach((s, i) => T(q, 82, 730 + i * 38, s.length > 70 ? s.slice(0, 68) + '…' : s, {{ size: 21, font: F.mono, fill: C.ink2 }}));",
                 "  A.fade(q, t0, .4);",
                 f"  shot(S({js(L[0])}) - .45, {c['c']}, {c['r']}, 540, 521, 1.0, {{ d: .6 }});   // muss vor der CTA-Karte ankommen",

@@ -34,6 +34,12 @@ KATEGORIEN = ["Körperfunktion", "Medikament", "Hormone & Anabolika", "Blutwerte
 ARTEN = ["Meta-Analyse", "RCT", "Kohorte", "Fall-Kontrolle", "Querschnitt", "Fallserie", "Tierstudie", "Zellstudie", "Review", "Leitlinie", "Behörde", "Fachbuch", "Presse"]
 SCHLUSS = "Nur Aufklärung: keine Anleitung, keine Dosierungen, kein Arztersatz."
 
+SCHLUSS_EN = "For education only: no instructions, no dosing, not medical advice."
+ENGLISCH = """SPRACHE: Englisch. Dieses Video ist für ein englisches Publikum:
+- Jedes sichtbare Wort im Bild ist englisch (US-Schreibweise): Titel, Kästen, Etiketten, HOOK, CTA. Dezimalpunkt statt Komma (3.57 kg). „schematic“ statt schematisch, „observational“ statt Beobachtung.
+- Feste Texte: CTA head 'NEXT VIDEO · YOU DECIDE', l2 mit '!{↓ Comments}' · Merke-Tafel 'REMEMBER' · Quellen 'SOURCES (SELECTION)' · 'DATA SHEET <Folge>'. window.KW mit englischen Wörtern.
+- Vorgaben (vorbild.js, Bildideen) sind deutsch: Aufbau übernehmen, Texte übersetzen. Membran u. ä.: eigene Beschriftung setzen (top, bottom, title), sonst steht dort Deutsch.
+- Der Name des Kanals bleibt „Datenblatt Körper“. Deine Nachrichten an den Nutzer (--text, Meldung) bleiben deutsch."""
 jetzt = lambda: datetime.datetime.now(datetime.timezone.utc)
 iso = lambda: jetzt().strftime("%Y-%m-%dT%H:%M:%S.000Z")
 def lies(p, d=None):
@@ -198,7 +204,7 @@ def pruefe_tafeln():
     prj = ST["prj"]; zeiten = echte_zeiten(); src = open(f"{prj}/web/cells.js", encoding="utf-8").read()
     r = subprocess.run(["node", "pruefen.js"], cwd=f"{prj}/web", capture_output=True, text=True, timeout=400); aus = [(r.stdout + r.stderr[-800:]).strip()]
     rep = lies(f"{prj}/pruefung/bericht.json", {}) or {}; doc, dos = lies(f"{prj}/sprechertext.json"), lies(f"{prj}/dossier.json", {})
-    f, w, _ = regeln.inhalt({"zeilen": []}, src, None); w = [x for x in w if "dossier.json" not in x["was"]]
+    f, w, _ = regeln.inhalt({"zeilen": [], "sprache": doc.get("sprache")}, src, None); w = [x for x in w if "dossier.json" not in x["was"]]
     _, w2, _ = regeln.inhalt(doc, src, dos or None); w += [x for x in w2 if str(x.get("wo", "")).startswith("Bild")]
     aus += [f"- FEHLER {x['wo']}: {x['was']}" for x in f] + [f"- Hinweis {x['wo']}: {x['was']}" for x in {(x['wo'], x['was']): x for x in w}.values()]
     ok = bool(rep.get("ok")) and not f; rep.update(inhalt=[x["was"] for x in f], ok=ok, zeiten=zeiten); schreib(f"{prj}/pruefung/bericht.json", rep)
@@ -295,10 +301,10 @@ def cmd_start(a):
     if not t: ende(f"Das Thema {tid} gibt es nicht (Datei themen/{tid}.json fehlt).")
     if t.get("status") not in ("freigegeben", "produziert"): ende(f"„{t.get('titel')}“ ist nicht bestätigt (Status {t.get('status')}). Kein Video machen.")
     if prod.get("stand") == "fertig" and not neu: ende(f"„{t.get('titel')}“ hat schon ein fertiges Video. Nichts tun.")
-    folge = prod.get("folge") or f"{max([6] + [int(p['folge']) for p in alle(ordner, 'produktion').values() if str(p.get('folge', '')).isdigit()]) + 1:02d}"
+    folge = prod.get("folge") or t.get("folge") or f"{max([6] + [int(p['folge']) for p in alle(ordner, 'produktion').values() if str(p.get('folge', '')).isdigit()]) + 1:02d}"
     dos, spr, zei = dok(ordner, "dossiers", tid), dok(ordner, "sprechertexte", tid), dok(ordner, "zeichnungen", tid)
     kurz = f"folge{folge}_{kurzname((spr or {}).get('videotitel') or t.get('titel') or tid)}"; prj = f"{FILM}/{kurz}"
-    ST.update(id=tid, titel=(spr or {}).get("videotitel") or t.get("titel"), folge=str(folge), kurz=kurz, prj=prj, neu=neu)
+    ST.update(id=tid, titel=(spr or {}).get("videotitel") or t.get("titel"), folge=str(folge), sprache=(spr or {}).get("sprache") or t.get("sprache") or "de", kurz=kurz, prj=prj, neu=neu)
     ST["vorhanden"] += [f"{s}/{tid}" for s, d in (("produktion", prod), ("dossiers", dos), ("sprechertexte", spr), ("zeichnungen", zei), ("videos", dok(ordner, "videos", tid))) if d]
     ST["prod"] = {**{k: v for k, v in prod.items() if k not in ("angefragt", "text", "grundfassung")}, "thema": tid, "titel": ST["titel"], "stand": "laeuft", "folge": str(folge), "lauf": ST["lauf"], "gestartet": ST["start"], "hinweis": None}
     os.makedirs(prj, exist_ok=True)
@@ -309,6 +315,7 @@ def cmd_start(a):
     if job_stand("einrichten").get("stand") not in ("laeuft", "fertig"): job_starten("einrichten", "1")
     schritt = 1 if not dos else (2 if neu or not spr else 3)
     print(f"BEREIT · Folge {folge} · Projektordner {prj}\nTHEMA „{t.get('titel')}“ · {t.get('kategorie', '')}")
+    if ST["sprache"] == "en": print(ENGLISCH)
     if schritt < 3 or neu:
         for k, w in (("hook", "Hook"), ("warum", "Warum"), ("evidenz", "Evidenz")):
             if t.get(k): print(f"{w}: {t[k]}")
@@ -398,7 +405,7 @@ def cmd_dossier(a):
 def cmd_text(a):
     braucht_video(); p = f"{ST['prj']}/sprechertext.json"; d = lies(p); dos = lies(f"{ST['prj']}/dossier.json", {}); E, W = [], []
     if not isinstance(d, dict) or not isinstance(d.get("zeilen"), list): ende(f"{p} fehlt oder ist kein gültiges JSON mit „zeilen“.")
-    Q = {q["n"]: q for q in dos.get("quellen", [])}; Z = d["zeilen"]; roh = lambda t: t.replace("*", ""); vor = "habcdef"
+    Q = {q["n"]: q for q in dos.get("quellen", [])}; en = ST.get("sprache") == "en"; merke, schluss = ("Remember", SCHLUSS_EN) if en else ("Merke", SCHLUSS); Z = d["zeilen"]; d.update({"sprache": "en"} if en else {}); roh = lambda t: t.replace("*", ""); vor = "habcdef"
     w = sum(len(roh(z["text"]).split()) for z in Z); sc = sorted({z["scene"] for z in Z})
     if sc != list(range(len(sc))) or not 5 <= len(sc) <= 7: E.append(f"5 bis 7 Szenen, durchnummeriert ab 0 (jetzt {sc})")
     if [z["scene"] for z in Z] != sorted(z["scene"] for z in Z): E.append("Zeilen müssen nach Szenen sortiert sein")
@@ -413,7 +420,7 @@ def cmd_text(a):
         if len(re.findall(r"\*[^*]+\*", z["text"])) > 3: W.append(f"{z['id']}: sehr viele betonte Wörter")
         if not set(z.get("q") or []) <= set(Q): E.append(f"{z['id']}: q verweist auf unbekannte Quelle")
         for m in re.finditer(r"\d\s?(?:mg|µg|mcg|ml|IE|I\.E\.|g)\b", roh(z["text"])): E.append(f"{z['id']}: Menge „{m.group(0)}“ – Mengen nur in Worten beschreiben")
-    if sum(bool(z.get("hold")) for z in Z) != 1 or not any(z.get("hold") and z["text"].startswith("Merke") and z["scene"] == sc[-1] for z in Z): E.append("genau eine Zeile „Merke: …“ in der letzten Szene mit \"hold\": 1.6")
+    if sum(bool(z.get("hold")) for z in Z) != 1 or not any(z.get("hold") and z["text"].startswith(merke) and z["scene"] == sc[-1] for z in Z): E.append(f"genau eine Zeile „{merke}: …“ in der letzten Szene mit \"hold\": 1.6")
     if "?" not in Z[-1]["text"]: E.append("die letzte Zeile muss eine Frage an die Zuschauer sein")
     S = d.get("szenen") or []
     if [s.get("scene") for s in S] != sc: E.append("szenen: genau ein Eintrag je Szene, in Reihenfolge")
@@ -421,7 +428,7 @@ def cmd_text(a):
     for s in S:
         if len(s.get("einblendung") or "") > 40: E.append(f"Szene {s['scene']} einblendung: höchstens 40 Zeichen")
     lang(E, "videotitel", d.get("videotitel"), 60, 1); lang(E, "beschreibung", d.get("beschreibung"), 700, 1)
-    if not str(d.get("beschreibung", "")).endswith(SCHLUSS): E.append(f"beschreibung muss enden mit: {SCHLUSS}")
+    if not str(d.get("beschreibung", "")).endswith(schluss): E.append(f"beschreibung muss enden mit: {schluss}")
     d["tags"] = [re.sub(r"[#\s]", "", str(x)).lower() for x in d.get("tags") or []]
     if not 4 <= len(d["tags"]) <= 7: E.append("4 bis 7 tags")
     if not 1 <= len(d.get("vorsicht") or []) <= 4: E.append("vorsicht: 1 bis 4 Punkte")
@@ -486,7 +493,7 @@ def cmd_fertig(a):
     m2 = {k: v for k, v in m.items() if k not in ("boegen", "zahlen_ohne_beleg", "vorsicht")}
     if "verstaendlichkeit" in m2: m2["verstaendlichkeit"] = {k: v for k, v in m2["verstaendlichkeit"].items() if k != "zeilen"}
     spec.pop("src", None)
-    video = {"thema": ST["id"], "titel": ST["titel"], "folge": ST["folge"], "lauf": ST["lauf"], "aktualisiert": iso(), "dauer": m["video"]["dauer"], "groesse_mb": m["video"]["mb"], **assets, "kanal": spec,
+    video = {"thema": ST["id"], **({"sprache": "en"} if ST.get("sprache") == "en" else {}), "titel": ST["titel"], "folge": ST["folge"], "lauf": ST["lauf"], "aktualisiert": iso(), "dauer": m["video"]["dauer"], "groesse_mb": m["video"]["mb"], **assets, "kanal": spec,
              "stimme": lies(f"{prj}/tts/stimme_bericht.json"), "animation": lies(f"{prj}/animation_bericht.json"), "mix": {k: v for k, v in (lies(f"{prj}/mix_bericht.json") or {}).items() if k not in ("datei", "vorschau", "cover")},
              "pruefung": {**kurz, "fehlerliste": r["fehler"], "hinweise": [f"{x.get('wo', '')} {x['was']}".strip() for x in r["warnungen"][:10]], "messwerte": m2}, "vorsicht": doc.get("vorsicht")}
     ST["prod"].update(assets, stand="fertig", dauer=m["video"]["dauer"], tafeln=len((video["animation"] or {}).get("tafeln") or []), pruefung=kurz, hinweis=None if urteil == "bestanden" else o["text"][:240])

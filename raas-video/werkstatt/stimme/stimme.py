@@ -33,11 +33,12 @@ ZEILEN = DOC["zeilen"]
 REF = json.load(open(A.ref_json))
 GUIDE = float(REF.get("guidance", 2.5))
 ZIEL_WPM = A.ziel_wpm or float(REF.get("ziel_wpm", 150))
+EN = DOC.get("sprache") == "en"                       # englische Folge: kein deutsches Lexikon, kein „Ts“ für Z, englische Zahlwörter
 KETTE = REF.get("klangkette", "handy")
 HINTS = [h.get("wort", "") for h in DOC.get("aussprache", []) if h.get("wort")]
 import hashlib
 VOICE_ID = hashlib.sha1(open(A.ref, "rb").read() + json.dumps([REF.get("text"), GUIDE] + ([True] if REF.get("z_als_ts") else []), ensure_ascii=False).encode()).hexdigest()[:12]
-LEX = {k: v for k, v in json.load(open(f"{HERE}/lexikon_tts.json")).items() if not k.startswith("_")}
+LEX = {"T-REx": "T-Rex", "e.g.": "for example"} if EN else {k: v for k, v in json.load(open(f"{HERE}/lexikon_tts.json")).items() if not k.startswith("_")}
 OUT = A.out.rstrip("/")
 CD = f"{OUT}/tts/cache"
 os.makedirs(CD, exist_ok=True); os.makedirs(f"{OUT}/audio", exist_ok=True)
@@ -54,7 +55,7 @@ def tts_text(text):
     t = text.replace("*", "")
     for k in sorted(LEX, key=len, reverse=True):
         t = re.sub(rf"(?<![\wÄÖÜäöüß]){re.escape(k)}(?![\wÄÖÜäöüß])", LEX[k], t)
-    if REF.get("z_als_ts"):
+    if REF.get("z_als_ts") and not EN:
         t = re.sub(r"(?<![\wÄÖÜäöüß])Z(?=[a-zäöüß])", "Ts", t)
         t = re.sub(r"(?<![\wÄÖÜäöüß])z(?=[a-zäöüß])", "ts", t)
     return re.sub(r"\s+", " ", t).strip()
@@ -80,6 +81,9 @@ def norm(x):
     x = x.lower().replace("%", " prozent").replace("+", " plus")
     x = re.sub(r"\d+", lambda m: zahl(int(m.group())), x)
     return re.sub(r"[^a-zäöüß]", "", x)
+
+if EN:
+    sys.path.insert(0, os.path.dirname(HERE)); from regeln import norm_en as norm
 
 # ---------- Spracherkennung (Parakeet, sherpa-onnx) ----------
 _rec = None

@@ -21,7 +21,8 @@ function buildCaptions(hud) {
   const tg = G(g);
   // chunking: <= 2 lines, line <= 21 chars, <= 5 words; break after punctuation
   const chunks = [];
-  const FW = /^(und|oder|aber|bei|der|die|das|den|dem|des|ein|eine|einen|einem|in|im|an|am|auf|aus|zu|zum|zur|mit|von|vom|für|als|wie|so|es|sie|er|ist|hat|wird|noch|nach|dass|je|desto|statt|auch|viele|diese|dir|sich|mehr)$/i;
+  const FW = window.LANG === 'en' ? /^(and|or|but|nor|so|if|than|that|the|a|an|this|these|those|its|your|their|our|my|of|to|in|on|at|for|with|from|by|as|into|about|is|are|was|were|has|had|have|be|been|will|can|not|no|also|just|more|less|it|you|they|we|which|who|what)$/i
+    : /^(und|oder|aber|bei|der|die|das|den|dem|des|ein|eine|einen|einem|in|im|an|am|auf|aus|zu|zum|zur|mit|von|vom|für|als|wie|so|es|sie|er|ist|hat|wird|noch|nach|dass|je|desto|statt|auch|viele|diese|dir|sich|mehr)$/i;
   const wrap = ws => { const lines = [[]]; let ll = 0; for (const w of ws) { const L = w[0].length + (lines[lines.length - 1].length ? 1 : 0); if (ll + L > 21 && lines[lines.length - 1].length) { lines.push([]); ll = 0; } lines[lines.length - 1].push(w); ll += w[0].length + (lines[lines.length - 1].length > 1 ? 1 : 0); } return lines; };
   TM.segments.forEach((s, si) => {
     const ws = s.words.filter(w => w[0] !== '–'), n = ws.length;

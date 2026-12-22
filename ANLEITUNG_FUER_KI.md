@@ -323,7 +323,9 @@ Regeln, wenn du daran etwas änderst: Modell, Seeds und Regler der Stimme gleich
 - Stimme alt gegen neu mit gleichem Text: Klangfarbe höchstens 0,9 dB anders, weniger als alte Aufnahmen untereinander. Tonhöhe gleich.
 - Redaktionsseite für den einen Agenten, im Testbrowser mit nachgebauter Datenbank durchgeklickt.
 
+- Erster echter Lauf in der Cloud mit dem schnellen Ablauf: Folge 8 (SARMs), fertiger Text bis fertiges Video in rund 7 Minuten, 84 s, Prüfung bestanden.
+- Englische Folgen: Steht im Thema `sprache: "en"`, arbeiten Text-, Stimm-, Bild- und Zahlenprüfung auf Englisch. Die deutsche Fassung bleibt als eigenes Thema erhalten. Stimmtest: 19 Zeilen, Verständlichkeit im Mittel 99,5 %.
+
 **Noch offen:**
-- Ein echter Lauf in der Cloud mit dem schnellen Ablauf. Erwartet: rund 10 Minuten mit fertigem Text, 15 bis 20 Minuten mit Recherche und Text.
 - Ein Agent, der abgenommene Videos ins öffentliche Profil stellt, ist nicht gebaut; das geschieht auf Wunsch von Hand.
 - ComfyUI ist angebunden (Musik), aber für Bilder nicht im Einsatz: Der Stil lebt von exakten, wortgenauen Zeichnungen.
