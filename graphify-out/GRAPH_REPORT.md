@@ -1,17 +1,17 @@
 # Graph Report - anatomiq  (2026-12-22)
 
 ## Corpus Check
-- 258 files · ~539,495 words
+- 265 files · ~553,493 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 3 file(s) not represented in the graph (top: (none) 2, .bin 1)
 
 ## Summary
-- 2125 nodes · 3823 edges · 150 communities (100 shown, 50 thin omitted)
-- Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 36 edges (avg confidence: 0.81)
+- 2145 nodes · 3853 edges · 152 communities (101 shown, 51 thin omitted)
+- Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 37 edges (avg confidence: 0.8)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `f6572ff9`
+- Built from commit: `ebbd2cf9`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -70,7 +70,6 @@
 - main.js
 - engine/render.js
 - shot5.js
-- os
 - blutwerte/audio/music.py
 - anabolika/web/render.js
 - blutwerte/web/render.js
@@ -140,6 +139,8 @@
 - sichern.sh
 - film.sh
 - englisch/bauen.py
+- cells_abnehmspritze.js
+- f10.js
 
 ## God Nodes (most connected - your core abstractions)
 1. `build()` - 23 edges
@@ -168,7 +169,7 @@
 ## Import Cycles
 - None detected.
 
-## Communities (150 total, 50 thin omitted)
+## Communities (152 total, 51 thin omitted)
 
 ### Community 0 - "main.mjs"
 Cohesion: 0.11
@@ -271,8 +272,8 @@ Cohesion: 0.07
 Nodes (24): norm_en(), ablegen(), asr(), cap_words(), chain(), hint_ok(), klang(), laut() (+16 more)
 
 ### Community 30 - "re"
-Cohesion: 0.14
-Nodes (11): run(), run(), run(), run(), run(), run(), run(), run() (+3 more)
+Cohesion: 0.12
+Nodes (10): run(), run(), run(), run(), run(), run(), run(), run() (+2 more)
 
 ### Community 31 - "redakteur.py"
 Cohesion: 0.12
@@ -357,10 +358,6 @@ Nodes (8): { chromium }, CRF, fs, os, OUT, path, { spawn }, TMP
 ### Community 53 - "shot5.js"
 Cohesion: 0.18
 Nodes (7): { chromium }, fs, log, open(), src, tab(), wait()
-
-### Community 54 - "os"
-Cohesion: 0.11
-Nodes (3): uebersetze(), w(), start1.sh script
 
 ### Community 55 - "blutwerte/audio/music.py"
 Cohesion: 0.27
@@ -559,25 +556,35 @@ Cohesion: 0.12
 Nodes (12): { chromium }, fs, { chromium }, path, fs, http, path, TYPES (+4 more)
 
 ### Community 144 - "re"
-Cohesion: 0.21
-Nodes (7): bildtexte(), inhalt(), js_strings(), sichtbar(), zahl_en(), zahlen(), zahlen_en()
+Cohesion: 0.18
+Nodes (8): bildtexte(), inhalt(), js_strings(), sichtbar(), zahl_en(), zahlen(), zahlen_en(), norm()
 
 ### Community 145 - "check_dossiers.py"
 Cohesion: 0.27
 Nodes (4): check_dossier(), load(), main(), texts()
 
 ### Community 149 - "englisch/bauen.py"
-Cohesion: 0.20
-Nodes (5): lit(), w(), neu.sh script, probe.sh script, start.sh script
+Cohesion: 0.10
+Nodes (8): uebersetze(), w(), lit(), w(), neu.sh script, probe.sh script, start1.sh script, start.sh script
+
+### Community 150 - "cells_abnehmspritze.js"
+Cohesion: 0.36
+Nodes (6): build(), FallFigure(), InjPen(), lab(), LimbCut(), mono()
+
+### Community 151 - "f10.js"
+Cohesion: 0.36
+Nodes (6): build(), FallFigure(), InjPen(), lab(), LimbCut(), mono()
 
 ## Knowledge Gaps
 - **1 isolated node(s):** `PATH`
-  These have ≤1 connection - possible missing edges. (Counts symbols only; 907 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **50 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+  These have ≤1 connection - possible missing edges. (Counts symbols only; 912 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **51 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
+- **Why does `verfuegbar()` connect `laden.py` to `json`?**
+  _High betweenness centrality (0.003) - this node is a cross-community bridge._
 - **What connects `PATH` to the rest of the system?**
   _1 weakly-connected nodes found - possible missing edges._
 - **Should `main.mjs` be split into smaller, more focused modules?**
@@ -590,5 +597,3 @@ _Questions this graph is uniquely positioned to answer:_
   _Cohesion score 0.06155632984901278 - nodes in this community are weakly interconnected._
 - **Should `anabolika/web/lib.js` be split into smaller, more focused modules?**
   _Cohesion score 0.1411764705882353 - nodes in this community are weakly interconnected._
-- **Should `blutwerte/web/kit.js` be split into smaller, more focused modules?**
-  _Cohesion score 0.06050420168067227 - nodes in this community are weakly interconnected._

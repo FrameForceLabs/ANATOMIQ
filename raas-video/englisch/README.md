@@ -35,7 +35,8 @@ Die Pfade in `bauen.py` und `start.sh` zeigen auf den Arbeitsordner `/home/user/
 | 7 Schilddrüse | 47,03 s | laut 4,9 s, ruhig 56,8 s |
 | 8 SARMs | 45,41 s | laut 6,5 s, ruhig 58,4 s |
 | 9 Testosteron nach Anabolika | 47,03 s | laut 4,9 s, ruhig 56,8 s |
+| 10 Abnehmspritze | 45,41 s | laut 6,5 s, ruhig 58,4 s |
 | 11 | 45,41 s | laut 6,5 s, ruhig 58,4 s |
 
-Folge 10 ist englisch, liegt aber nicht auf dem Song-Takt.
+Folge 10 war schon englisch; `f10.py` (statt `bauen.py`) setzt die richtige Schlussfrage und den Song-Takt.
 Der Song „two faced“ ist nicht im Repository und nicht in den Videos. Startsekunde und Wechsel stehen im Feld `musik`.

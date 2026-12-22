@@ -1,0 +1,252 @@
+{
+ "zeilen": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "q": [
+    5
+   ],
+   "text": "With weight loss shots, you lose *more* than just fat."
+  },
+  {
+   "id": "h2",
+   "scene": 0,
+   "q": [
+    1
+   ],
+   "text": "A new study shows what *lifting weights* can do about it."
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "q": [
+    5
+   ],
+   "text": "The shots lower your *appetite* and create a big energy deficit."
+  },
+  {
+   "id": "a2",
+   "scene": 1,
+   "q": [
+    5
+   ],
+   "text": "Your body covers it mostly with fat, but also with *lean mass*."
+  },
+  {
+   "id": "a3",
+   "scene": 1,
+   "q": [
+    5
+   ],
+   "text": "Lean mass is everything that isn't fat. Muscle, yes, but also *water* and organs."
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "q": [
+    5
+   ],
+   "text": "In a large *tirzepatide* trial, about a quarter of the lost weight was lean mass."
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "q": [
+    5
+   ],
+   "text": "With a placebo plus lifestyle changes, the share was just *as big*."
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "q": [
+    5
+   ],
+   "text": "So the shot does *not* target your muscles. The loss *probably* comes mostly from the deficit."
+  },
+  {
+   "id": "c1",
+   "scene": 3,
+   "q": [
+    1,
+    4
+   ],
+   "text": "The new study: 120 overweight adults, aged 50 to 70, randomly split into two groups."
+  },
+  {
+   "id": "c2",
+   "scene": 3,
+   "q": [
+    1,
+    4
+   ],
+   "text": "Everyone got tirzepatide. Half of them also did *strength training*."
+  },
+  {
+   "id": "c3",
+   "scene": 3,
+   "q": [
+    2
+   ],
+   "text": "They lost about a *quarter* less lean mass, the university reports."
+  },
+  {
+   "id": "c4",
+   "scene": 3,
+   "q": [
+    1,
+    4
+   ],
+   "text": "Total weight loss was about the *same* in both groups."
+  },
+  {
+   "id": "c5",
+   "scene": 3,
+   "q": [
+    2
+   ],
+   "text": "And strength? With training, up about *10 percent*. Without it, down about 10 percent."
+  },
+  {
+   "id": "d1",
+   "scene": 4,
+   "q": [],
+   "text": "So with enough training, do you lose *no* muscle at all?"
+  },
+  {
+   "id": "d2",
+   "scene": 4,
+   "q": [
+    1,
+    2
+   ],
+   "text": "*No*. The training group lost lean mass too, just *less*."
+  },
+  {
+   "id": "e1",
+   "scene": 5,
+   "q": [
+    1,
+    4
+   ],
+   "text": "Keep in mind: this is *one* study, in older adults, with a single drug."
+  },
+  {
+   "id": "e2",
+   "scene": 5,
+   "q": [
+    1
+   ],
+   "text": "Whether the extra strength prevents *falls* later hasn't been studied."
+  },
+  {
+   "id": "f1",
+   "scene": 6,
+   "q": [
+    1,
+    2,
+    5
+   ],
+   "text": "Remember: The shot takes fat and some lean mass. Lifting won't bring it all back, but it makes you *stronger*.",
+   "hold": 1.6
+  },
+  {
+   "id": "f2",
+   "scene": 6,
+   "q": [],
+   "text": "Would you have guessed that dieting alone costs just as much lean mass? Tell me in the comments."
+  }
+ ],
+ "szenen": [
+  {
+   "scene": 0,
+   "kapitel": "Not Just Fat",
+   "einblendung": "More than fat?",
+   "bild": "Körper im Schnitt mit Fett- und Muskelschicht, daneben ein Injektions-Pen; Fett schmilzt, Muskel wird leicht dünner."
+  },
+  {
+   "scene": 1,
+   "kapitel": "What Lean Mass Is",
+   "einblendung": "Lean mass ≠ muscle",
+   "bild": "Körperzusammensetzung als gestapelte Schichten: Fett, Skelettmuskel, Wasser, Organe; Klammer „Lean mass“ über allem außer Fett."
+  },
+  {
+   "scene": 2,
+   "kapitel": "One Quarter",
+   "einblendung": "About 25 % lean mass",
+   "bild": "Zwei Tortendiagramme, Tirzepatide und Placebo, jeweils rund drei Viertel Fett und ein Viertel Magermasse."
+  },
+  {
+   "scene": 3,
+   "kapitel": "Shot Plus Weights",
+   "einblendung": "+10 % vs. −10 % strength",
+   "bild": "Zwei Figurengruppen: eine mit Hantel, eine ohne; Balken für Magermasseverlust und Kraftpfeile nach oben bzw. unten."
+  },
+  {
+   "scene": 4,
+   "kapitel": "No Loss at All?",
+   "einblendung": "Less, not zero",
+   "bild": "Muskelquerschnitt mit kleinem, aber sichtbarem Abbau trotz Hantel-Symbol; Mythos-Stempel."
+  },
+  {
+   "scene": 5,
+   "kapitel": "Where Knowledge Ends",
+   "einblendung": "One study",
+   "bild": "Studienkarte: 120 Personen, 50 bis 70 Jahre, ein Wirkstoff; Fragezeichen über einer Sturz-Silhouette."
+  },
+  {
+   "scene": 6,
+   "kapitel": "Remember",
+   "einblendung": "Lifting = more strength",
+   "bild": "Injektions-Pen und Hantel nebeneinander auf einem technischen Raster, darüber ein Kraftpfeil nach oben."
+  }
+ ],
+ "videotitel": "Weight Loss Shots: What Lifting Weights Does for You",
+ "beschreibung": "Weight loss shots like tirzepatide mostly melt fat, but about a quarter of the loss is lean mass, just as much as with placebo plus lifestyle changes. In a randomized study of 120 adults aged 50 to 70, those who lifted weights lost about a quarter less lean mass and got around 10 percent stronger, with the same total weight loss. It did not stop the loss completely. One study, one drug, older adults. Sources: Nature Medicine 2026, Diabetes Obes Metab 2025, UWA 2026. For education only: no instructions, no dosing, not medical advice.",
+ "tags": [
+  "weightloss",
+  "glp1",
+  "tirzepatide",
+  "strengthtraining",
+  "leanmass",
+  "scienceexplained"
+ ],
+ "vorsicht": [
+  "Nicht auf alle Altersgruppen oder andere Wirkstoffe übertragen: eine Studie, 50 bis 70 Jahre, nur Tirzepatid.",
+  "Magermasse nicht mit Muskel gleichsetzen.",
+  "Magermasse in Kilogramm (3,57 / 4,67) nicht zeigen: nur aus der Fachpresse. Belegt ist „rund ein Viertel weniger“.",
+  "Nicht behaupten, der Kraftvorteil schütze vor Stürzen."
+ ],
+ "aussprache": [],
+ "sprache": "en",
+ "hook": "With weight loss shots, you lose more than just fat. A new study shows what lifting weights can do about it.",
+ "thema": "n20261218-0110-06-en",
+ "titel": "Weight Loss Shots: What Lifting Does for You (Englisch-Test)",
+ "lauf": "20261222-1447",
+ "aktualisiert": "2026-12-22T13:51:17.000Z",
+ "dossier": "2026-12-22T13:50:00.000Z",
+ "quellen": [
+  {
+   "n": 1,
+   "t": "T-REx trial: tirzepatide with or without resistance training in adults aged 50 to 70, Nature Medicine 2026",
+   "u": "https://www.nature.com/articles/s41591-026-04752-5"
+  },
+  {
+   "n": 2,
+   "t": "Resistance training key to maintaining muscle function during GLP-1 weight loss, University of Western Australia 2026",
+   "u": "https://www.uwa.edu.au/news/article/2026/november/resistance-training-key-to-maintaining-muscle-function-during-glp1-weight-loss"
+  },
+  {
+   "n": 4,
+   "t": "ScienceDaily: report on the T-REx trial, 2026",
+   "u": "https://sciencedaily.com/releases/2026/11/261128193128.htm"
+  },
+  {
+   "n": 5,
+   "t": "Look et al., Body composition changes with tirzepatide in SURMOUNT-1, Diabetes Obes Metab 2025",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11965027/"
+  }
+ ],
+ "woerter": 244,
+ "dauer": 82
+}
