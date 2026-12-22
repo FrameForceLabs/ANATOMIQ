@@ -17,3 +17,9 @@ Die Doku-Dateien (Markdown, HTML, Text) sind nicht im Graphen. Die liest du dire
 - Fehlt der Befehl `graphify`: In Cloud-Sitzungen installiert ihn `.claude/hooks/session-start.sh` automatisch, sonst `uv tool install graphifyy==0.9.131`.
 
 Was wo liegt, steht in der `README.md`.
+
+## Account „Eigentlich“
+
+Der Account heißt Eigentlich und der Benutzername ist @eigentlich.gedacht.
+Für Videos dieses Accounts vor Themenwahl und Skript immer `ACCOUNT.md` und `FORMAT_EIGENTLICH.md` lesen und die Hook Prüfung sowie die Satzprüfung vollständig durchführen.
+Für „Datenblatt Körper“ gelten weiter die bisherigen Regeln.
