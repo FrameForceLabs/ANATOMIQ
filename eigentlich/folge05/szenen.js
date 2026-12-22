@@ -8,7 +8,7 @@ const berge = a => form('M0,1500 L170,1180 L300,1330 L470,1080 L640,1300 L820,11
 // Felsvorsprung links; Oberkante y = 1400, reicht bis x = 780. Wand: senkrechter Stein rechts zum Schlagen
 const fels = () => pfad('M-30,1400 L240,1386 L520,1404 L760,1396 L786,1440 L700,1560 L640,1700 L560,1960 H-30Z', 'url(#ge)') + strich('M80,1470 L220,1540 L200,1680 M420,1450 L380,1570 L460,1660 M640,1440 L600,1520', K, 6, 'opacity=".35"');
 const wand = () => pfad('M770,1420 L800,1180 L760,1040 L830,900 L800,740 L1120,640 V1960 H700Z', 'url(#ge)') + strich('M880,860 L850,1000 L930,1120 M960,1240 L900,1380', K, 6, 'opacity=".35"');
-const funken = (u, x, y, n = 9) => u < 0 || u > .35 ? '' : [...Array(n)].map((_, i) => { const a = Math.PI * (.6 + .8 * i / (n - 1)), r = 60 + 620 * u; return strich(`M${x + Math.cos(a) * r * .5},${y - Math.sin(a) * r * .5 + 40} L${x + Math.cos(a) * r},${y - Math.sin(a) * r + 40}`, '#FFE27A', 11 * (1 - u * 2.6)); }).join('');
+const funken = (u, x, y, n = 9) => u < 0 || u > .35 ? '' : [...Array(n)].map((_, i) => { const a = 2 * Math.PI * i / n, r = 70 + 520 * u; return strich(`M${x + Math.cos(a) * r * .5},${y - Math.sin(a) * r * .5} L${x + Math.cos(a) * r},${y - Math.sin(a) * r}`, '#FFE27A', 11 * (1 - u * 2.6)); }).join('');
 const federregen = (u, x, y, n, gold) => u <= 0 ? '' : [...Array(n)].map((_, i) => { const z = u - i * .09; if (z <= 0) return ''; return feder(x + (zufall(i) - .3) * 420 * z + 40 * Math.sin(z * 5 + i), y - 220 * z * (1 - z * .9) + 330 * z * z + zufall(i * 3) * 120, 200 * z * (zufall(i) - .5) + i * 40, .72, gold ? '#FFC94A' : ['#7A6656', '#5E4E44', '#D9D2C4'][i % 3]); }).join('');
 
 // Adler auf dem Felsen. luft, alt, schnabel, krallen, federn; pickt = schlägt gegen die Wand; bricht; zieht: krallen/federn; fisch; dunkel
@@ -21,7 +21,7 @@ SZENEN.fels = (t, c) => {
   const stueck = b > 0 && b < 1.6 ? gruppe(`translate(${640 + 150 * b},${860 - 420 * b + 900 * b * b}) rotate(${520 * b})`, pfad('M-40,-30 C20,-44 66,-10 60,50 C40,20 10,10 -40,24Z', '#C99A3A')) : '';
   const kralle = kr > .7 ? [0, 1, 2].map(i => gruppe(`translate(${600 + 90 * (kr - .7) * (i + 1)},${1330 - 500 * (kr - .7) + 1100 * (kr - .7) ** 2 + i * 14}) rotate(${300 * kr + i * 60})`, pfad('M-20,-10 q36,0 38,34 q-20,-12 -42,-10Z', '#8A8272'))).join('') : '';
   const f = c.fisch ? fisch(690, 1366, 4, .9) : '', gegen = c.voegel ? [0, 1].map(i => adlerflug({ x: 1300 - 330 * ab(c, 'voegel') - i * 260, y: 480 + i * 130, s: .46, dir: -1, schlag: Math.sin(t * 8 + i) })).join('') : '';
-  return { defs: himmel(a) + schein('gl', '#FFE27A', .9), bild: `<rect width="1080" height="1920" fill="url(#hm)"/>${sturm ? '' : licht('so', 820, 520, 420) + kreis(820, 520, 92, '#FFF3CF', 0)}${wolken(t, 4, sturm ? .22 : .6, sturm ? 160 : 14)}${berge(a)}${gegen}${c.wand ? wand() : ''}${fels()}${f}${neu > 0 && neu < 1.6 ? licht('gl', 640, 850, 210 * Math.sin(Math.min(1, neu / 1.6) * Math.PI) + 1) : ''}${adler(o)}${funken(treff, 762, 880)}${stueck}${kralle}${fe > 0 ? federregen(fe, 360, 1040, 26) : ''}${sturm ? regen(t, 46, -420, .5) + wind(t) : ''}` };
+  return { defs: himmel(a) + schein('gl', '#FFE27A', .9), bild: `<rect width="1080" height="1920" fill="url(#hm)"/>${sturm ? '' : licht('so', 820, 520, 420) + kreis(820, 520, 92, '#FFF3CF', 0)}${wolken(t, 4, sturm ? .22 : .6, sturm ? 160 : 14)}${berge(a)}${gegen}${c.wand ? wand() : ''}${fels()}${f}${neu > 0 && neu < 1.6 ? licht('gl', 640, 850, 210 * Math.sin(Math.min(1, neu / 1.6) * Math.PI) + 1) : ''}${adler(o)}${funken(treff, 836, 985)}${stueck}${kralle}${fe > 0 ? federregen(fe, 360, 1040, 26) : ''}${sturm ? regen(t, 46, -420, .5) + wind(t) : ''}` };
 };
 // Porträt: Schnabel krumm, Krallen stumpf
 SZENEN.portrait = (t, c) => {
@@ -70,5 +70,5 @@ SZENEN.warten = (t, c) => {
 // Zwei Zähler: Schmerz mit Ende gegen Schmerz ohne Ende
 SZENEN.zaehler = (t, c) => {
   kontur('#F2E3D0'); const k = ab(c, 'keiner'), n = Math.floor(1000 + t * 37), block = (y, f, a, b, u) => ploppen(u, 540, y + 170, kasten(120, y, 840, 340, 36, f) + text(540, y + 96, a, 58, '#FFFFFFCC', mitte) + text(540, y + 260, b, 150, '#fff', mitte));
-  return { defs: verlauf('za', [[0, '#2A1B3E'], [1, '#6A2F3E']]), bild: `<rect width="1080" height="1920" fill="url(#za)"/>${block(380, '#C98A2E', 'Gehen', '150 Tage', 9)}${block(1080, '#7A2A3A', 'Bleiben', k > 0 ? '∞' : 'Tag ' + n, seit(c, 'bleiben'))}` };
+  return { defs: verlauf('za', [[0, '#2A1B3E'], [1, '#6A2F3E']]), bild: `<rect width="1080" height="1920" fill="url(#za)"/>${block(380, '#C98A2E', c.titel || 'Gehen', '150 Tage', 9)}${block(1080, '#7A2A3A', 'Bleiben', k > 0 ? '∞' : 'Tag ' + n, seit(c, 'bleiben'))}` };
 };
