@@ -88,25 +88,36 @@ const ITEMS = [
   ['Callout(p,ax,ay,lx,ly,str,o)', 'lib', p => { el('circle', { cx: -100, cy: 30, r: 6, fill: C.rust }, p); Callout(p, -100, 30, 40, -40, 'Beschriftung'); }],
 ];
 const FLK = ["400 20px 'Plex Cond'", "700 20px 'Plex Cond'", "400 20px 'Plex Mono'", "600 20px 'Plex Mono'", "italic 400 20px 'Plex Serif'"];
+// Aufruf: katalog.html?seite=1 (4 Seiten, 4 × 6 Kacheln) oder ?kompakt=1 (alles auf einem Bild, für die Zeichenanleitung)
 Promise.all(FLK.map(f => document.fonts.load(f))).then(function draw() {
-  const stage = document.getElementById('stage'); makeDefs(stage);
-  const per = 24, page = +(new URLSearchParams(location.search).get('seite') || 1);
-  el('rect', { x: 0, y: 0, width: 1080, height: 1920, fill: C.paper }, stage);
-  T(stage, 40, 62, `MUSTERKATALOG · SEITE ${page}/${Math.ceil(ITEMS.length / per)}`, { size: 34, font: F.mono, weight: 600, ls: 2 });
-  T(stage, 40, 96, 'Kachel = automatisch eingepasst · „s=1: B×H“ = echte Größe bei Maßstab 1', { size: 22, font: F.mono, fill: C.ink2 });
-  const cols = 4, tw = 1000 / cols, th = 290, ox = 40, oy = 120;
-  const A = new Anim();
+  const stage = document.getElementById('stage'), q = new URLSearchParams(location.search), kompakt = q.get('kompakt'); makeDefs(stage);
+  const W0 = kompakt ? 1600 : 1080, cols = kompakt ? 10 : 4, tw = kompakt ? 160 : 250, th = kompakt ? 172 : 290, ox = kompakt ? 0 : 40, oy = kompakt ? 0 : 120;
+  const per = kompakt ? ITEMS.length : 24, page = kompakt ? 1 : +(q.get('seite') || 1), H0 = kompakt ? Math.ceil(ITEMS.length / cols) * th : 1920;
+  stage.setAttribute('width', W0); stage.setAttribute('height', H0); stage.setAttribute('viewBox', `0 0 ${W0} ${H0}`);
+  el('rect', { x: 0, y: 0, width: W0, height: H0, fill: C.paper }, stage);
+  if (!kompakt) {
+    T(stage, 40, 62, `MUSTERKATALOG · SEITE ${page}/${Math.ceil(ITEMS.length / per)}`, { size: 34, font: F.mono, weight: 600, ls: 2 });
+    T(stage, 40, 96, 'Kachel = automatisch eingepasst · „s=1: B×H“ = echte Größe bei Maßstab 1', { size: 22, font: F.mono, fill: C.ink2 });
+  }
+  const A = new Anim(), rand = kompakt ? 3 : 6, fuss = kompakt ? 44 : 96; window.KATALOG = [];
   ITEMS.slice((page - 1) * per, page * per).forEach((it, i) => {
     const cx = ox + (i % cols) * tw, cy = oy + Math.floor(i / cols) * th;
-    el('rect', { x: cx + 6, y: cy + 6, width: tw - 12, height: th - 12, fill: '#FBF8F1', stroke: C.ink4, 'stroke-width': 1.5 }, stage);
+    el('rect', { x: cx + rand, y: cy + rand, width: tw - 2 * rand, height: th - 2 * rand, fill: '#FBF8F1', stroke: C.ink4, 'stroke-width': 1.5 }, stage);
     const holder = G(stage), inner = G(holder);
     let err = null; try { it[2](inner); } catch (e) { err = e.message; }
     A.run(1e4);
     let bb = { x: 0, y: 0, width: 1, height: 1 }; try { bb = inner.getBBox(); } catch (e) {}
-    const k = Math.min(1.6, (tw - 44) / Math.max(1, bb.width), (th - 96) / Math.max(1, bb.height));
-    holder.setAttribute('transform', `translate(${cx + tw / 2},${cy + 18 + (th - 96) / 2 + 6}) scale(${k.toFixed(3)}) translate(${-(bb.x + bb.width / 2)},${-(bb.y + bb.height / 2)})`);
-    T(stage, cx + 14, cy + th - 44, it[0], { size: it[0].length > 26 ? 14 : 16, font: F.mono, weight: 600 });
-    T(stage, cx + 16, cy + th - 24, err ? 'FEHLER: ' + err.slice(0, 40) : `${it[1].replace('bib/', '')} · s=1: ${Math.round(bb.width)}×${Math.round(bb.height)}`, { size: 14, font: F.mono, fill: err ? C.red : C.ink3 });
+    const k = Math.min(1.6, (tw - (kompakt ? 24 : 44)) / Math.max(1, bb.width), (th - fuss) / Math.max(1, bb.height)), g = `${Math.round(bb.width)}×${Math.round(bb.height)}`;
+    holder.setAttribute('transform', `translate(${cx + tw / 2},${cy + (kompakt ? 8 : 24) + (th - fuss) / 2}) scale(${k.toFixed(3)}) translate(${-(bb.x + bb.width / 2)},${-(bb.y + bb.height / 2)})`);
+    window.KATALOG.push([it[0], g]);
+    if (kompakt) {
+      const n = it[0].replace(/\([^)]*\)/g, '').trim();
+      T(stage, cx + tw / 2, cy + th - 20, n, { size: n.length > 17 ? 11.5 : 14, font: F.mono, weight: 600, anchor: 'middle' });
+      T(stage, cx + tw / 2, cy + th - 8, err ? 'FEHLER' : g, { size: 10.5, font: F.mono, fill: err ? C.red : C.ink3, anchor: 'middle' });
+    } else {
+      T(stage, cx + 14, cy + th - 44, it[0], { size: it[0].length > 26 ? 14 : 16, font: F.mono, weight: 600 });
+      T(stage, cx + 16, cy + th - 24, err ? 'FEHLER: ' + err.slice(0, 40) : `${it[1].replace('bib/', '')} · s=1: ${g}`, { size: 14, font: F.mono, fill: err ? C.red : C.ink3 });
+    }
     if (err) console.error('KATALOG', it[0], err);
   });
   window.N_PAGES = Math.ceil(ITEMS.length / per); window.READY = true;

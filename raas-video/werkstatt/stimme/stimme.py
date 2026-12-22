@@ -2,6 +2,7 @@
 #
 #   python stimme.py --text sprechertext.json --out <projektordner> [--url http://127.0.0.1:3900]
 #                    [--ref kanalstimme.wav --ref-json kanalstimme.json] [--asr <parakeet-ordner>] [--only h1,a2]
+#   python stimme.py --vorwaermen --out <ordner>      → lädt nur das Sprachmodell (spart später etwa 4 Minuten Warten)
 #
 # sprechertext.json = data des DB-Dokuments sprechertexte/<thema> (Felder zeilen, aussprache).
 # Ablauf je Zeile: Text vorbereiten (Lexikon) → VoiceStudio /generate mit Referenz der Kanalstimme (Klonen, gleiche Stimme
@@ -15,8 +16,9 @@ from scipy.signal import resample_poly
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ap = argparse.ArgumentParser()
-ap.add_argument("--text", required=True)
+ap.add_argument("--text", default="")
 ap.add_argument("--out", required=True)
+ap.add_argument("--vorwaermen", action="store_true", help="nur das Sprachmodell laden (ein kurzer Satz), dann Ende")
 ap.add_argument("--url", default=os.environ.get("VOICESTUDIO_URL", "http://127.0.0.1:3900"))
 ap.add_argument("--ref", default=f"{HERE}/kanalstimme.wav")
 ap.add_argument("--ref-json", default=f"{HERE}/kanalstimme.json")
@@ -25,9 +27,10 @@ ap.add_argument("--only", default="")
 ap.add_argument("--tries", type=int, default=3)
 ap.add_argument("--ziel-wpm", type=float, default=None)
 A = ap.parse_args()
+if not A.text and not A.vorwaermen: ap.error("--text fehlt")
 
 SR = 48000
-DOC = json.load(open(A.text))
+DOC = {"zeilen": []} if A.vorwaermen else json.load(open(A.text))
 ZEILEN = DOC["zeilen"]
 REF = json.load(open(A.ref_json))
 GUIDE = float(REF.get("guidance", 2.5))
@@ -222,6 +225,10 @@ def chain(a):
                         PeakFilter(6500, -1.5, 2.5), Compressor(threshold_db=-22, ratio=2.8, attack_ms=4, release_ms=80),
                         Gain(2.5), Limiter(threshold_db=-1.5, release_ms=60)])
     return board(a.astype(np.float32)[None, :], SR)[0].astype(np.float32)
+
+if __name__ == "__main__" and A.vorwaermen:
+    y, sek = synth("Das ist ein kurzer Satz zum Aufwärmen.", 1)
+    print(f"Sprachmodell geladen ({sek:.0f} s)"); sys.exit(0)
 
 if __name__ == "__main__":
     t_start = time.time()

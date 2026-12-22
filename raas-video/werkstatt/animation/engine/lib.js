@@ -200,13 +200,15 @@ function Ion(p, x, y, kind, o = {}) {
 
 // ---------- animation registry ----------
 class Anim {
-  constructor() { this.list = []; }
+  constructor() { this.list = []; this.marks = []; }   // marks: was erscheint wann (nur für pruefen.js)
+  mark(e, t0, d, t1 = null) { this.marks.push({ e, t0, d, t1 }); }
   add(fn) { this.list.push(fn); return fn; }
   run(t) { for (const f of this.list) f(t); }
   // fade element in at t0 (dur), optionally out at t1
-  fade(e, t0, d = .5, t1 = null, d1 = .4, maxO = 1) { this.add(t => { let o = sstep(P(t, t0, d)); if (t1 != null) o *= 1 - sstep(P(t, t1, d1)); e.style.opacity = (o * maxO).toFixed(3); e.style.display = o <= 0.001 ? 'none' : ''; }); return e; }
+  fade(e, t0, d = .5, t1 = null, d1 = .4, maxO = 1) { this.mark(e, t0, d, t1); this.add(t => { let o = sstep(P(t, t0, d)); if (t1 != null) o *= 1 - sstep(P(t, t1, d1)); e.style.opacity = (o * maxO).toFixed(3); e.style.display = o <= 0.001 ? 'none' : ''; }); return e; }
   // draw stroke(s) of element(s)
   draw(e, t0, d = 1, o = {}) {
+    this.mark(e, t0, d);
     const paths = (e.tagName === 'g' ? [...e.querySelectorAll('path,line,polyline,circle,ellipse,rect,polygon')] : [e]).filter(x => x.getAttribute('stroke') && x.getAttribute('stroke') !== 'none');
     const lens = paths.map(x => { try { return x.getTotalLength(); } catch (err) { return 100; } });
     const fills = (e.tagName === 'g' ? [...e.querySelectorAll('*')] : [e]).filter(x => x.getAttribute('fill') && x.getAttribute('fill') !== 'none' && x.tagName !== 'g' && x.tagName !== 'tspan');
@@ -222,6 +224,7 @@ class Anim {
   }
   // scale pop around (cx,cy) in parent coords; keeps element's own transform
   pop(e, t0, d = .45, cx = 0, cy = 0, t1 = null) {
+    this.mark(e, t0, d, t1);
     const orig = e.getAttribute('transform') || '';
     this.add(t => {
       const pr = P(t, t0, d); const s = pr <= 0 ? 0 : (pr >= 1 ? 1 : eOut(pr) + Math.sin(pr * Math.PI) * .12);
@@ -231,6 +234,7 @@ class Anim {
     }); return e;
   }
   slide(e, t0, d, dx, dy) {
+    this.mark(e, t0, d);
     const orig = e.getAttribute('transform') || '';
     this.add(t => { const pr = eOut(P(t, t0, d)); e.setAttribute('transform', `translate(${(dx * (1 - pr)).toFixed(2)},${(dy * (1 - pr)).toFixed(2)}) ${orig}`); e.style.opacity = sstep(P(t, t0, d * .6)); e.style.display = pr <= 0 ? 'none' : ''; });
     return e;

@@ -1,3 +1,5 @@
+> Für den Redakteur gilt `../anleitung/zeichnen.md`. Dieses Dokument beschreibt Gerüst und Engine ausführlich.
+
 # Agent Animation – Arbeitsanleitung
 
 Du zeichnest die Grafiken und Animationen einer neuen Folge, genau im Stil der Folgen 1–6.

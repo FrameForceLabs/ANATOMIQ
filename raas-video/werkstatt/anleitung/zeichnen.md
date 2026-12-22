@@ -1,0 +1,58 @@
+# Schritt 4: Animation → `web/cells.js`
+
+Du zeichnest alle Tafeln als SVG-Code, im Stil der Folgen 1–6. Dafür liest du in **einer** Antwort gleichzeitig: diese Datei, `vorbild.js` (fünf fertige Tafeln), `stil.jpg` (so sieht es fertig aus) und `katalog.jpg` (alle Bausteine mit Name und Größe bei s = 1).
+Dann schreibst du `web/cells.js` in **einem** Zug, alle Tafeln aus dem Tafelplan. Danach `redakteur.py tafeln`.
+
+## Was gutes Bild heißt
+- **Zeichnen, nicht beschriften.** Jede gesprochene Zeile bekommt ein eigenes Bild: Organ, Zelle, Ablauf, Vergleich, Kurve, Balken, Menschen zum Zählen. Eine Tafel nur aus Textkästen ist zu wenig.
+- **Wortgenau.** Pro Zeile 2 bis 5 Auftritte, jeder genau auf seinem Wort. Kein Zeitraum über 5 Sekunden, in dem nichts Neues passiert; lange Zeilen bekommen Zwischenschritte oder ruhige Dauerbewegung (Teilchen, Puls, Pegel).
+- **Ein Gedanke pro Tafel**, von oben nach unten: Titel oder Kasten, darunter 2 bis 3 Bildgruppen. Große Formen, viel Luft.
+- **A1 (Hook):** schon bei t = 0 ein starkes, großes Bild zur Frage, danach pro Wort ein Auftritt. Oben liegt bis etwa y 260 die Hook-Box der Engine; Platz lassen, der Poster-Titel kommt erst nach `h2`.
+- **Merke-Tafel:** `Card(…, 'MERKE …')` mit 2 bis 3 Zeilen: `Mark` ✓/✗, Kopf 62 px, darunter 1–2 Mono-Zeilen. Muss in 2 Sekunden lesbar sein.
+- **Letzte Tafel (Quellen):** oben ein Bild zur Schlussfrage (y 100–330), Mitte y 340–650 frei (dort liegt die CTA-Karte der Engine), unten `Box … 'QUELLEN (AUSWAHL)'` mit 3–4 Kurzquellen „Autor Jahr · Journal (Art)“, höchstens 58 Zeichen. Aufbau wie E2 im Vorbild.
+
+## Leinwand und Kamera
+- Tafel = 1080 × 960, Ursprung oben links. Inhalt nur in **x 60–1020, y 100–940**. Das Etikett (Code + Titel) zeichnet die Engine.
+- `shot(t, c, r, x, y, zoom, { d })`: Kamera zur Stelle (x, y) der Tafel (c, r). Sichtbar sind 1080/zoom px Breite und 858/zoom px Höhe.
+  - Erste Einstellung einer Tafel bei `S(erste Zeile) - .25`, `d: .8`; danach meist eine pro Zeile, von y ≈ 300 nach y ≈ 700, `d: .5–.7`.
+  - **Zoom höchstens 1,08, wenn Kästen über die ganze Breite (x 60–1020) gehen.** 1,12–1,22 nur, wenn alles Wichtige in x 110–970 liegt. `540, 521, 1.0` zeigt die ganze Tafel.
+  - Letzte Tafel: `shot(S(zeile) - .45, c, r, 540, 521, 1.0, { d: .6 })`, sonst liegt die CTA-Karte über der alten Tafel.
+- Was gerade gesprochen wird, muss im Bild sein. Untertitel, Abschnittsanzeige, Hook-Box, CTA und Hinweiszeile zeichnet die Engine; nicht nachbauen.
+
+## Stil (fest)
+- Flach, technisch, wie ein Datenblatt. Kontur `C.ink` 3–3,5 px, Details 2 px, runde Ecken. Keine Verläufe, Fotos, Emojis, Schatten.
+- Farben nur aus `C`: `ink, ink2, ink3, ink4` (Linien/Text, abgestuft) · `rust` Körper/Akzent · `red` Warnung, Schaden, „steigt“ · `green/greenL` Beleg, ok, Norm · `blue/blueL` Stoff, Medikament, Supplement · `ochre/ochreL` Markierung, Token, Balken · `rosa/rosaL/rosaD, beige/beigeD` Gewebe · `vein/veinL, h2o, urine, fat` · weiße Fläche `'#FBF8F1'`.
+- Schrift: `F.cond` (Standard) für Überschriften, `F.mono` für Etiketten, Einheiten, Quellen, `F.serif` mit `italic: true` für Unterzeilen.
+- Größen: Tafel-Titel 84–118 bold, `ls: 3` · Kopfzeile 38 bold · Beschriftung 26–34 bold · Mono 20–24 `C.ink2` · **nie unter 20**. Faustregel Breite: `F.cond` bold ≈ 0,5 × Größe je Zeichen, `F.mono` ≈ 0,6 ×.
+
+## Code
+```js
+window.CELLS = window.CELLS || [];
+window.HOOK = { l1: '!{KREATIN} FÜRS GEHIRN?', l2: 'Was ist wirklich belegt?' };   // l1 ≤ 24 Zeichen, !{…} = Akzentfarbe
+window.CTA  = { head: 'NÄCHSTES VIDEO · DU ENTSCHEIDEST', l1: 'Welcher Mythos', l2: 'als Nächstes? !{↓ Kommentare}' };
+window.KW   = { phys: /^(Gehirn|Muskeln)$/, drug: /^(Kreatin)$/, warn: /^(kein|unklar)$/, evid: /^(Studie|Prozent)$/ };  // Untertitel-Farben: ganze Wörter
+CELLS.push({ c: 1, r: 0, code: 'A2', title: 'ENERGIEPUFFER', build(g, A) {      // c, r, code, title, section(…) aus dem Tafelplan
+  const t0 = S('a1') - .2;
+  section(S('a1') - .3, 1, '01 · ENERGIEPUFFER');
+  { const t = W('a1', 'Nervenzellen') - .2, n = Neuron(g, 330, 330, .9); A.pop(n, t, .4, 330, 330); sfx(t + .05, 'pop', .7); }
+  shot(S('a1') - .25, 1, 0, 540, 300, 1.08, { d: .8 });
+}});
+```
+**Zeit:** `S(id)`, `E(id)` Zeilenanfang/-ende; `W(id, 'Wort', n = 0)` Start des n-ten Worts, das „Wort“ enthält (Schreibweise wie im Tafelplan, ohne Sternchen), `WE(…)` sein Ende. Nie feste Sekunden. Objekte 0,2–0,3 s vor dem Wort, Text 0,1 s.
+**Bewegung:** `A.fade(e, t, d, [tAus, dAus, maxDeckkraft])` · `A.pop(e, t, d, cx, cy, [tAus])` (cx, cy = Mitte, immer angeben) · `A.draw(e, t, d)` zeichnet Linien nach · `A.slide(e, t, d, dx, dy)` · `A.add(t => {…})` eigene Bewegung pro Bild (gleiches t = gleiches Bild; Zufall nur über `RNG(seed)` außerhalb) · `counter(A, txt(p, x, y, '', o), t, d, von, bis, v => fmtDE(v, 0))` · `riseBar(A, p, xMitte, breite, yUnten, yOben, farbe, t, d)` · `popStamp(A, Stamp(g, x, y, 'TEXT', C.red, { size, w, rot }), t, x, y)` dazu `shake(t, 5, .3)`.
+**Ton zu jedem Auftritt:** `sfx(t + .05, typ, 0.4–1)`: `pop` Objekt · `whoosh` Kasten/Wechsel · `tick` Wert/Liste · `chime` gut/✓ · `stamp` · `boom` großer Titel · `rise` steigt · `whip` Riss/Fehler.
+**Grundformen:** `G(p, attrs)` Gruppe · `el('path', { d, fill, stroke, … }, p)` · `T(p, x, y, 'Text', { size, weight, font, fill, anchor: 'start|middle|end', italic, ls, lh })` mit `!{Akzent}`, `^{hoch}`, `_{tief}`, `\n` · `Arrow(p, 'M… L…', { sw, col, dash, both })` · `Inhib(p, d, { col })` Hemmung ⊣ · `Callout(p, zielX, zielY, textX, textY, 'Text')` · `Dim(p, x1, y1, x2, y2, 'Maß')` · `Badge(p, x, y, n, { r, fill })` · `crPath([[x, y], …])` glatte Kurve als d · `samplePath(d, n)` Punkte für Teilchen · `clamp, lerp, sstep, eOut, P(t, t0, d)` · `pol(cx, cy, grad, r)`.
+**Kästen (x, y = oben links):** `Box(p, x, y, w, h, { title, th, tsize, tfill })` hell mit Kopfleiste · `Card(p, x, y, w, h, titel, { th, tsize, num })` · `LabSheet(p, x, y, w, [{ name, unit }], { title, rh, fs })` mit `.rows[i].val.textContent`, `.rows[i].y` · `StudyTag(p, x, y, 'Autor Jahr · Art', { size, anchor })` (y = Mitte) · `Vessel(p, x, yMitte, w, h)`.
+**Pillen, Marken (x, y = Mitte):** `Token(p, x, y, 'ATP', { size, fill, color })` · `Tag(p, x, y, 'Text', { size, fill, color })` · `Mark(p, x, y, true|false, s)` · `Trend(p, x, y, 1|-1|0, farbe, s)`.
+**Organe, Zellen, Dinge:** Form `Name(p, x, y, s, …)`, x/y = Mitte, s = Maßstab. Namen und Größen stehen im Katalogbild. Mit Zusatz: `Kidney(p, x, y, s, { vessels: true })` · `Glomerulus(p, x, y, r, { scar })` · `Body(p, x, y, s, muskeln 0..1, farbe)` mit `.setCol(c)` · `BodyCell(p, x, y, 'blut|leber|muskel|nerv|haut|fett', s)` · `Lipo(p, x, y, r, 'LDL|VLDL|IDL|HDL|Lpa')` · `Tube(p, x, y, w, h)` mit `.set(anteil)` · `Gauge(p, x, yOben, yUnten, min, max, { step, major, unit, zone })` mit `.yOf(v)` · `Counter(p, x, y, { label })` mit `.num` · `Enzyme(p, x, y, r, 'CK', farbe)` mit `.setMouth(grad)` · `Calendar(p, x, y, s, '7', 'Tage')` · `PowderTub/Can(p, x, y, s, 'Label')` · `WaterGlass(p, x, y, s, pegel)` · `Mito(p, x, y, rx, ry)` · `RespChain(p, x, y, breite)` · `DNA(p, x, y, höhe)` · `Hepato(p, x, y, r)` · `Cardiomyocyte(p, x, y, w, h)` · `Tubeway(p, d, farbe, w)` Schlauch · `TMol(p, x, y, r, { label })` · `Ion(p, x, y, 'na|k|cl')`.
+Fehlt ein Bild: als eigene Funktion oben in der Datei, um (0, 0) gezeichnet, mit Parameter `s`, und mit **neuem Namen** (z. B. `HirnTor`). Vorhandene Namen nie neu vergeben.
+
+## Inhalt (geht vor Optik)
+- Nur Fakten aus Sprechertext und Dossier. Jede Zahl im Bild steht dort und meint dieselbe Größe. Keine neuen Studien.
+- Pfeilrichtung, Lage, Reihenfolge, Achsen und Einheiten müssen stimmen. Hemmung ist ⊣, kein Pfeil. Unsicher, wie etwas aussieht: einfaches Schema mit Mono-Etikett „schematisch“.
+- Tier-, Zell- und Beobachtungsdaten im Bild kennzeichnen („Maus“, „Zellkultur“, „Beobachtung“). Kurven ohne echte Daten tragen „schematisch“.
+- Unsicheres sieht unsicher aus: Fragezeichen, gestrichelt, `Trend(…, 0)`, Stempel „OFFEN“. Kein grüner Haken für Offenes. Nichts zeigen, was `vorsicht` ausschließt.
+- Keine Dosierungen, Einnahme- oder Zyklusschemata, Spritzanleitungen, Marken, Bezugsquellen.
+
+## Häufige Fehler
+Mitte bei `A.pop` vergessen (Bild fliegt) · Text breiter als sein Kasten · zwei Texte auf derselben Höhe · Zoom 1,15 bei vollen Kästen · Wort im `W(…)` anders geschrieben als im Text · Deutsch mit ae/ue statt Umlauten · einfaches Anführungszeichen im Text, das den JS-String beendet („geht's“ → Backticks nehmen).

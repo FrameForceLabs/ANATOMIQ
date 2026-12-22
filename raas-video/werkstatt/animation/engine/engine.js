@@ -128,6 +128,7 @@ function init() {
     el('rect', { x: 36, y: 36, width: 76, height: 44, fill: C.ink }, tag);
     T(tag, 74, 67, cell.code, { size: 26, font: F.mono, weight: 600, fill: C.paper, anchor: 'middle' });
     T(tag, 126, 67, cell.title, { size: 25, font: F.mono, weight: 500, fill: C.ink2, ls: 2 });
+    cell.tag = tag; cell.tagW = 90 + tag.lastChild.getBBox().width + 20;
     cell.A = new Anim();
     cell.build(cell.g, cell.A, cell);
   });
@@ -150,7 +151,7 @@ function init() {
     if (mag > .35) sfx(sh.t, 'whoosh', clamp(.35 + mag * .35, .3, 1), sh.d);
   });
   const camAt = t => { let k = 0; for (let i = 0; i < SHOTS.length; i++) if (SHOTS[i].t <= t) k = i; return evalShot(k, t); };
-  window.camAt = camAt;
+  window.camAt = camAt; window.KAMERA = SHOTS.map(s => s.t);
 
   // ---------- HUD ----------
   const hud = G(stage, { id: 'hud' });
@@ -168,8 +169,10 @@ function init() {
   el('rect', { x: 64, y: 190, width: 876, height: 172, fill: 'rgba(243,238,227,.98)', stroke: C.ink, 'stroke-width': 3 }, hook);
   el('rect', { x: 64, y: 190, width: 14, height: 172, fill: C.rust }, hook);
   const HK = window.HOOK || { l1: '!{AB 4. JANUAR} IN DER EU ERLAUBT', l2: 'Macht NMN deine Zellen jünger?' };
-  T(hook, 508, 268, HK.l1, { size: HK.s1 || 52, weight: 700, anchor: 'middle', accent: C.red, accentWeight: 700 });
-  T(hook, 508, 334, HK.l2, { size: HK.s2 || 46, weight: 500, anchor: 'middle', fill: C.ink2, accent: C.rust, accentWeight: 700 });
+  // zu lange Zeilen in Kopf- und Schlusskarte werden kleiner gesetzt statt überzulaufen
+  const fitT = (p, x, y, str, o, maxW) => { let e = T(p, x, y, str, o); const w = e.getBBox().width; if (w > maxW) { e.remove(); e = T(p, x, y, str, Object.assign({}, o, { size: Math.floor(o.size * maxW / w) })); } return e; };
+  fitT(hook, 508, 268, HK.l1, { size: HK.s1 || 52, weight: 700, anchor: 'middle', accent: C.red, accentWeight: 700 }, 830);
+  fitT(hook, 508, 334, HK.l2, { size: HK.s2 || 46, weight: 500, anchor: 'middle', fill: C.ink2, accent: C.rust, accentWeight: 700 }, 830);
   // flash cards (chapter punches)
   const FLASH = (window.FLASH || []).map(f => {
     const g = G(hud), col = f.col || C.red, w = f.w || 860;
@@ -183,7 +186,7 @@ function init() {
   el('rect', { x: 84, y: 560, width: 856, height: 300, fill: 'rgba(243,238,227,.97)', stroke: C.ink, 'stroke-width': 4 }, cta);
   el('rect', { x: 84, y: 560, width: 856, height: 62, fill: C.ink }, cta);
   const CT = window.CTA || { head: 'NÄCHSTES VIDEO · DU ENTSCHEIDEST', l1: 'Welches Supplement', l2: 'als Nächstes? !{↓ Kommentare}' };
-  T(cta, 512, 603, CT.head, { size: 32, font: F.mono, weight: 600, fill: C.paper, anchor: 'middle', ls: 3 });
+  fitT(cta, 512, 603, CT.head, { size: 32, font: F.mono, weight: 600, fill: C.paper, anchor: 'middle', ls: 3 }, 820);
   // speech bubble icon
   const bub = G(cta, { transform: 'translate(190,742)' });
   if (CT.icon === 'follow') {   // „Folgen“: Rahmen mit Plus
@@ -193,14 +196,14 @@ function init() {
     el('path', { d: 'M-62,-46 H62 A14,14 0 0 1 76,-32 V26 A14,14 0 0 1 62,40 H-6 L-34,66 L-30,40 H-62 A14,14 0 0 1 -76,26 V-32 A14,14 0 0 1 -62,-46Z', fill: C.ochreL, stroke: C.ink, 'stroke-width': 4 }, bub);
     [-30, 0, 30].forEach(x => el('circle', { cx: x, cy: -4, r: 8, fill: C.ink }, bub));
   }
-  T(cta, 300, 718, CT.l1, { size: CT.s1 || 58, weight: 700 });
-  T(cta, 300, 784, CT.l2, { size: CT.s2 || 50, weight: 600, accent: C.rust, accentWeight: 700 });
+  fitT(cta, 300, 718, CT.l1, { size: CT.s1 || 58, weight: 700 }, 615);
+  fitT(cta, 300, 784, CT.l2, { size: CT.s2 || 50, weight: 600, accent: C.rust, accentWeight: 700 }, 615);
   const disc = G(hud);
   el('rect', { x: 64, y: 1134, width: 876, height: 52, fill: 'rgba(243,238,227,.95)', stroke: C.ink2, 'stroke-width': 1.5 }, disc);
   T(disc, 502, 1168, window.DISC || 'Nur Aufklärung · keine Kauf- oder Dosierungsempfehlung', { size: 25, font: F.mono, fill: C.ink2, anchor: 'middle' });
   const capUpd = buildCaptions(hud);
 
-  const tOut = S(window.OUTRO_ID || 'g2'), tCTA = S(window.CTA_ID || 'g3') - .2;
+  const tOut = S(window.OUTRO_ID || 'g2'), tCTA = S(window.CTA_ID || 'g3') + (window.CTA_ID && window.CTA_ID === window.OUTRO_ID ? .05 : -.2);   // eigene Schlusstafel: Karte erst nach der Kamerafahrt
   SECTIONS.sort((a, b) => a.t - b.t);
   const hk0 = t => 1 - sstep(P(t, S('h2') + .25, .35));
   window.renderFrame = function (t) {
@@ -214,6 +217,8 @@ function init() {
     for (const cell of CELLS) {
       const [x0, y0, x1, y1] = cell.box, vis = x1 > vx0 && x0 < vx1 && y1 > vy0 && y0 < vy1;
       cell.g.style.display = vis ? '' : 'none';
+      // Tafel-Etikett rückt mit, wenn die Kamera hineinzoomt (sonst wäre es links angeschnitten)
+      if (vis) cell.tag.setAttribute('transform', `translate(${clamp(vx0 - x0 + 24 - 36, 0, Math.max(0, CW - 72 - cell.tagW)).toFixed(1)},0)`);
       cell.A.run(t);
     }
     // HUD

@@ -1,3 +1,5 @@
+> Abgelöst am 22.12.2026 durch den einen Agenten: `../redaktion/redakteur-auftrag.md` und `redakteur.py`.
+
 # Produktion: Stimme → Animation → Mix → Prüfer (Auftrag für die Cloud-Sitzung)
 
 Du produzierst aus fertigen Sprechertexten der Redaktion „Datenblatt Körper“ fertige Videos.

@@ -9,7 +9,7 @@ Die Doku-Dateien (Markdown, HTML, Text) sind nicht im Graphen. Die liest du dire
   `graphify explain "<Datei oder Funktion>"`, `graphify outline DATEI`, `graphify def NAME`, `graphify callers NAME`,
   `graphify query "<Stichwörter>"`, `graphify path "<A>" "<B>"`.
   Nimm Datei- und Funktionsnamen als Stichwörter. Ganze Sätze treffen schlecht, weil der Graph keine KI-Beschreibungen hat.
-  Den Ablauf der Videoproduktion erklären `README.md` und `raas-video/werkstatt/PRODUKTION.md`, nicht der Graph.
+  Den Ablauf der Videoproduktion erklären `README.md` und `raas-video/redaktion/REDAKTION.md`, nicht der Graph.
   Öffne danach nur die Stellen, auf die der Graph zeigt. Gib diese Regel auch an Unteragenten weiter.
 - Lies `graphify-out/GRAPH_REPORT.md` nur, wenn du einen Gesamtüberblick brauchst.
 - Nach Änderungen am Code: `graphify update .` ausführen (lokal, ohne KI, kostenlos) und `graphify-out/graph.json` + `graphify-out/GRAPH_REPORT.md` mitcommitten.

@@ -27,7 +27,8 @@ export OMNIVOICE_DATA_DIR=$T/vsdata HF_HOME=$T/hf OMNIVOICE_DEVICE=cpu OMNIVOICE
 mkdir -p "$OMNIVOICE_DATA_DIR" "$HF_HOME"
 if ! curl -s -m 3 http://127.0.0.1:3900/health | grep -q ok; then
   log "VoiceStudio starten"
-  (cd "$VS" && nohup uv run --no-sync uvicorn main:app --app-dir backend --host 127.0.0.1 --port 3900 > "$T/voicestudio.log" 2>&1 &)
+  # eigene Sitzung und keine geerbten Ausgaben: der Server darf das aufrufende Programm nicht festhalten
+  (cd "$VS" && exec setsid nohup uv run --no-sync uvicorn main:app --app-dir backend --host 127.0.0.1 --port 3900) > "$T/voicestudio.log" 2>&1 < /dev/null &
   for i in $(seq 1 90); do curl -s -m 3 http://127.0.0.1:3900/health | grep -q '"ok"' && break; sleep 2; done
 fi
 curl -s -m 5 http://127.0.0.1:3900/health | grep -q '"ok"' || { echo "VoiceStudio startet nicht"; tail -30 "$T/voicestudio.log"; exit 3; }

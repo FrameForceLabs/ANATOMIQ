@@ -195,16 +195,19 @@ for c in cells:
                 y += 180
         out += [f"  shot(S({js(L[0])}) - .25, {c['c']}, {c['r']}, 540, 450, 1.08, {{ d: .8 }});"]
     elif c["role"] == "quellen":
+        import textwrap                                   # langer Videotitel: zwei Zeilen statt abschneiden
+        zeilen = textwrap.wrap(DOC.get('videotitel') or DOC.get('titel') or '', 36)[:2]
+        groesse, hoehen = (52, [250]) if len(zeilen) < 2 else (44, [232, 290])
         out += [f"  const t0 = S({js(L[0])}) - .4;",
                 "  const sr = G(g);",
                 f"  T(sr, 80, 150, {js('DATENBLATT KÖRPER · FOLGE ' + nr)}, {{ size: 26, font: F.mono, weight: 600, fill: C.rust, ls: 2 }});",
-                f"  T(sr, 80, 250, {js((DOC.get('videotitel') or DOC.get('titel') or '')[:40])}, {{ size: 52, weight: 700 }});",
+                *[f"  T(sr, 80, {y}, {js(z)}, {{ size: {groesse}, weight: 700 }});" for y, z in zip(hoehen, zeilen)],
                 "  A.fade(sr, t0, .4);",
                 "  const q = G(g); Box(q, 60, 662, 960, 262, { title: 'QUELLEN (AUSWAHL)', th: 36, tsize: 20 });",
                 f"  {js(quellen)}.forEach((s, i) => T(q, 82, 730 + i * 38, s.length > 70 ? s.slice(0, 68) + '…' : s, {{ size: 21, font: F.mono, fill: C.ink2 }}));",
                 "  A.fade(q, t0, .4);",
-                f"  shot(S({js(L[0])}) + .2, {c['c']}, {c['r']}, 540, 521, 1.0, {{ d: .7 }});",
-                f"  sfx(S({js(L[0])}) + .2, 'whoosh', .8);"]
+                f"  shot(S({js(L[0])}) - .45, {c['c']}, {c['r']}, 540, 521, 1.0, {{ d: .6 }});   // muss vor der CTA-Karte ankommen",
+                f"  sfx(S({js(L[0])}) - .45, 'whoosh', .8);"]
     else:
         if c["role"] == "inhalt":
             out.append(f"  section(S({js(L[0])}) - .3, {SECNO[c['scene']]}, {js(f'{SECNO[c['scene']]:02d} · ' + kap(c['scene']).upper())});")
@@ -227,5 +230,12 @@ for c in cells:
 cells_js = "\n".join(out)
 if A.force or not os.path.exists(f"{WEB}/cells.js"):
     open(f"{WEB}/cells.js", "w").write(cells_js)
-print(json.dumps({"web": WEB, "tafeln": len(cells), "rows": ROWS, "nsec": NSEC,
-                  "plan": [(c["code"], c["title"], c["lines"]) for c in cells]}, ensure_ascii=False))
+# ---------- Tafelplan als lesbarer Text (für den Agenten) ----------
+print(f"TAFELPLAN {len(cells)} Tafeln · {ROWS} Reihen · {NSEC} Abschnitte · {TM['total']:.1f} s · letzte Zeile {last_id}")
+for c in cells:
+    sz = SZ.get(c["scene"], {})
+    sec = f" · section(S('{c['lines'][0]}') - .3, {SECNO[c['scene']]}, '{SECNO[c['scene']]:02d} · KAPITEL')" if c["role"] in ("inhalt", "merke") else (" · section(0, 0, 'TITEL')" if c["role"] == "hook" else "")
+    print(f"{c['code']} {c['role']} „{c['title']}“ · c {c['c']}, r {c['r']}{sec}")
+    if c["role"] in ("hook", "inhalt") and (sz.get("bild") or sz.get("einblendung")):
+        print("   Bild: " + (sz.get("bild") or "–") + (f" · Einblendung: {sz['einblendung']}" if sz.get("einblendung") else ""))
+    for i in c["lines"]: print(f"   {i} {SEG[i]['start']:.1f}–{SEG[i]['end']:.1f}  {next(z['text'] for z in ZEILEN if z['id'] == i)}")

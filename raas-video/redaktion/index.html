@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Redaktion Datenblatt Körper</title>
-<meta name="claude:search" content="Redaktionsseite mit animierten Agenten-Figuren in einer Pipeline und einem Board für Themenvorschläge. Ein nächtlicher Scout-Agent trägt neue Themen ein; man gibt sie frei, verbirgt sie oder ergänzt Notizen und kann weitere Agenten anlegen. Ein Fakten-Agent recherchiert freigegebene Themen kurz nach der Freigabe, sonst nachts, und legt Dossiers mit Faktencheck und Quellen an. Direkt danach schreibt ein Skript-Agent daraus sprechfertige Videotexte; die Agenten Stimme, Animation und Mix machen daraus ein Video, ein Prüfer-Agent kontrolliert Technik, Ton, Bilder und Aussagen und schickt es höchstens einmal zur Nacharbeit; man sieht es hier privat an, liest den Prüfbericht, nimmt es ab und lädt es herunter. Mehrere Produktionen laufen gleichzeitig, jede an einem anderen Thema. Ein Klick auf einen Agenten zeigt seine Aufgaben: in Arbeit, als Nächstes, erledigt. Dunkles Raster, Pixel-Schrift und leuchtende Figuren wie in einem Videospiel. Auch: Content-Pipeline, Ideen-Inbox, Themen-Board.">
+<meta name="claude:search" content="Redaktionsseite des Videokanals Datenblatt Körper mit einem animierten Redakteur-Agenten: neue Themen suchen lassen, ein Thema bestätigen, den Weg zum fertigen Video in sieben Schritten verfolgen, das Video ansehen und herunterladen. Dossier, Sprechertext und Prüfbericht sind je Thema einsehbar. Auch: Themen-Board, Content-Pipeline, Videoproduktion.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&family=Nunito:wght@500;700;800;900&display=swap" rel="stylesheet">
@@ -302,6 +302,54 @@ button.tk{cursor:pointer}button.tk:hover{border-color:#5a6372}
 .hand{margin:12px 0 0;display:flex;align-items:center;gap:8px;font-weight:800;color:#c8f5d8;background:#10261b;border:2px solid #2a6b45;padding:6px 10px;animation:hand 4.5s ease forwards}
 .hand svg{width:18px;height:18px;flex:none}
 @keyframes hand{0%{transform:translateX(-14px);opacity:0}10%{transform:none;opacity:1}85%{opacity:1}to{opacity:0}}
+/* ---------- ein Agent ---------- */
+.one{max-width:1240px;margin:0 auto;padding:clamp(16px,2.6vw,30px) max(4vw,16px) 0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px clamp(14px,3vw,34px);align-items:center}
+.ag{position:relative;display:grid;justify-items:center;gap:2px;background:none;border:0;padding:30px 6px 4px;cursor:pointer;min-width:150px;--s:var(--mute)}
+.ag .fig{width:150px;height:165px}
+.ag:hover .fig{transform:translateY(-3px)}
+.ag .nm{font-size:19px}.ag .ss{font-size:14px}
+.ag.st-sucht .bd{animation-duration:1.2s}
+.ag.st-sucht .beam{opacity:1;animation:sweep 2.4s ease-in-out infinite}
+.ag.st-geplant .bd{animation:breathe 4.4s ease-in-out infinite}
+.talk{position:relative;background:#f2f1ea;color:#15171c;border-radius:14px;padding:14px 18px 16px;justify-self:start;max-width:640px;width:100%}
+.talk::before{content:"";position:absolute;left:-13px;top:34px;border:8px solid transparent;border-right-color:#f2f1ea;border-left:0;border-right-width:13px}
+.talk .say{margin:0;font:900 clamp(19px,2.4vw,24px)/1.3 var(--fn)}
+.talk .sub{margin:6px 0 0;font-weight:700;color:#4a505c;font-size:15px}
+.talk .row{margin-top:12px}.talk .row[hidden]{display:none}
+.talk .b{border-color:#15171c;background:#fff;color:#15171c}
+.talk .b.gold{background:var(--gold);border-color:#15171c;color:#1a1504}
+.b[disabled],.b[aria-disabled=true]{opacity:.5;cursor:not-allowed}
+.steps{grid-column:1/-1;list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
+.steps button{width:100%;min-height:66px;display:grid;justify-items:center;align-content:center;gap:5px;background:var(--pan);border:2px solid var(--line);color:var(--mute);cursor:pointer;padding:8px 4px;font:700 13px/1.25 var(--px);text-align:center;overflow-wrap:anywhere}
+.steps b{width:26px;height:26px;display:grid;place-items:center;background:#2c313b;color:var(--ink);font:700 13px var(--px)}
+.steps .done button{border-color:#2a6b45;color:#c8f5d8}.steps .done b{background:var(--green);color:#06150c}
+.steps .now button{border-color:var(--gold);color:var(--gold);background:#2a2614}.steps .now b{background:var(--gold);color:#17140a;animation:blk 1.1s steps(2,jump-none) infinite}
+.steps .bad button{border-color:var(--red);color:#ffd5d5;background:#2a1618}.steps .bad b{background:var(--red);color:#1a0606}
+.lage{margin:12px 0 0;grid-column:1/-1;color:var(--mute);font-size:14px}
+.log{max-width:1240px;margin:0 auto 24px}
+.log li b{font-weight:800}
+.srch input{height:44px}
+.board{padding-top:clamp(24px,3.6vw,40px);padding-bottom:30px}
+.card details summary{cursor:pointer;min-height:44px;display:flex;align-items:center;color:var(--mute);font-weight:800}
+.badges{display:flex;flex-wrap:wrap;gap:6px}
+.badge{font:700 13px var(--px);padding:2px 7px;background:#2c313b;color:var(--ink)}
+.badge.g{background:#163524;color:#c8f5d8}.badge.y{background:#3a3212;color:#ffe9a8}.badge.r{background:#3a1d20;color:#ffd5d5}
+.state{margin:0;padding:8px 10px;border:2px solid var(--line);background:#1f2329;font-weight:800;font-size:15px}
+.state.r{border-color:#6b2a2f;background:#2a1618;color:#ffd5d5}.state.y{border-color:#5d521f;background:#2a2614;color:#ffe9a8}.state.g{border-color:#2a6b45;background:#10261b;color:#c8f5d8}
+.vc{display:grid;grid-template-columns:96px minmax(0,1fr);gap:14px;align-items:start}
+.vc .vth{width:96px;height:171px}
+.vc h3{margin:0 0 6px}
+.chip,.pf,.ps li,.tag,.qn,.zl .lid,.my p b,.kern b,.gl{font-size:13px}
+.b.sm,.rc .b.sm,.toast .b{min-height:44px}
+.pfb{border-left-width:2px;border:2px solid #4d6b2c}.pfb.no{border-color:#8a4a33}
+.sz{border-left:0;padding-left:0}
+.pn textarea{min-height:88px;resize:vertical}
+.pn .big{min-height:52px;font-size:17px;flex:1 1 200px}
+.pn ol.tasks{margin:6px 0 0;padding-left:22px}
+.pn h3{margin:18px 0 6px;font:700 15px var(--px);color:var(--gold)}
+.copybox{margin:10px 0 0;background:#101216;border:2px solid var(--line);padding:10px 12px;font:600 15px ui-monospace,monospace;white-space:pre-wrap;overflow-wrap:anywhere;user-select:all}
+@media(max-width:760px){.one{grid-template-columns:minmax(0,1fr);justify-items:center}.ag{padding-top:8px}.ag .fig{width:118px;height:130px}.talk{justify-self:stretch}.talk::before{left:calc(50% - 8px);top:-13px;border:8px solid transparent;border-bottom-color:#f2f1ea;border-top:0;border-bottom-width:13px}.steps{grid-template-columns:repeat(4,minmax(0,1fr));justify-self:stretch}.steps button{min-height:64px;font:800 13px/1.25 var(--fn);overflow-wrap:normal;padding:8px 2px}}
+@media(prefers-reduced-motion:reduce){.steps .now b{animation:none}}
 </style>
 </head>
 <body>
@@ -309,39 +357,45 @@ button.tk{cursor:pointer}button.tk:hover{border-color:#5a6372}
   <svg class="logo" id="logo" viewBox="0 0 16 14" aria-hidden="true"></svg>
   <div class="brand">
     <h1>Redaktion</h1>
-    <p>Datenblatt Körper · Agenten-Pipeline</p>
+    <p>Datenblatt Körper · ein Agent, Schritt für Schritt</p>
   </div>
   <span class="live" id="live" data-s="verbinde" role="status"><i></i><span id="liveT">VERBINDE</span></span>
 </claude-header>
 
 <main>
-<section class="stage" aria-label="Agenten-Pipeline">
-  <div class="wrap"><div class="rail" id="rail"></div></div>
-  <section class="log" aria-labelledby="logH">
-    <h2 id="logH">Protokoll</h2>
-    <ol id="log"><li class="none">Noch keine Einträge.</li></ol>
-  </section>
+<section class="one" aria-label="Der Redakteur">
+  <button type="button" class="ag" id="ag" aria-label="Aufgaben des Redakteurs anzeigen"><span id="figBox"></span><b class="nm">Redakteur</b><i class="ss" id="agS">VERBINDE</i></button>
+  <div class="talk" aria-live="polite">
+    <p class="say" id="say">Ich verbinde mich …</p>
+    <p class="sub" id="sub"></p>
+    <div class="row" id="heroBtns"></div>
+  </div>
+  <ol class="steps" id="steps" aria-label="Die sieben Schritte"></ol>
 </section>
 
 <section class="board" aria-labelledby="boardH">
   <div class="bh">
     <div>
-      <h2 id="boardH">Themen-Vorschläge</h2>
-      <p id="boardP">Der Scout legt jede Nacht 10 neue Vorschläge ab. Gib frei, was ein Video werden soll, verbirg den Rest oder ergänze eine Notiz. Freigegebene Themen recherchiert Fakten kurz nach der Freigabe und legt ein Dossier an. Direkt danach schreibt Skript den Sprechertext.</p>
+      <h2 id="boardH">Themen und Videos</h2>
+      <p>Schick den Redakteur auf Themensuche. Bestätige ein Thema, dann macht er daraus allein ein Video. Er startet nur, wenn du drückst.</p>
     </div>
-    <button class="b gold" type="button" id="neuThema"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="3" stroke-linecap="square"/></svg>Eigenes Thema</button>
+    <button class="b" type="button" id="neuThema"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="3" stroke-linecap="square"/></svg>Eigenes Thema</button>
   </div>
   <div class="tools">
-    <div class="tabs" role="tablist" id="tabs" aria-label="Status"></div>
-    <label class="srch"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.6"/></svg><input id="q" type="search" placeholder="Themen durchsuchen" aria-label="Themen durchsuchen" autocomplete="off"></label>
+    <div class="tabs" role="tablist" id="tabs" aria-label="Ansicht"></div>
+    <label class="srch"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.6"/></svg><input id="q" type="search" placeholder="Durchsuchen" aria-label="Themen durchsuchen" autocomplete="off"></label>
   </div>
-  <div class="grid" id="liste" aria-live="polite"></div>
+  <div class="grid" id="liste"></div>
 </section>
-<p class="foot">Nur Aufklärung: Scout und Fakten liefern Erklär-Themen und Recherchen, keine Anleitungen, Dosierungen oder Bezugsquellen. Jede Aussage wird vor dem Video noch einmal geprüft.</p>
+
+<section class="log" aria-labelledby="logH">
+  <h2 id="logH">Verlauf</h2>
+  <ol id="log"><li class="none">Noch keine Einträge.</li></ol>
+</section>
+<p class="foot">Nur Aufklärung: Die Videos erklären, sie leiten nicht an. Keine Dosierungen, keine Bezugsquellen, kein Arztersatz. Videos bleiben privat auf dieser Seite, bis du sie selbst hochlädst.</p>
 </main>
 
 <div class="ov" id="ov" hidden><div class="pn" id="pn" role="dialog" aria-modal="true" aria-labelledby="pnH"></div></div>
-<div class="kick" id="kick" role="region" aria-label="Fakten-Start" hidden></div>
 <div class="toast" id="toast" hidden role="status"><span id="toastT"></span><button class="b" type="button" id="toastU" hidden>Rückgängig</button></div>
 
 <script>
@@ -355,6 +409,7 @@ const fDT = new Intl.DateTimeFormat('de-DE', { day: '2-digit', month: '2-digit',
 const when = iso => { const d = new Date(iso); return iso && !isNaN(d) ? fDT.format(d) : ''; };
 const now = () => new Date().toISOString();
 const txt = (s, n) => { s = String(s ?? '').trim(); return s.length > n ? s.slice(0, n - 1) + '…' : s; };
+const ms = iso => Date.parse(iso || '') || 0;
 
 // Pixel-Logo: kleine Eule
 const PIX = ['....O......O....', '...OO......OO...', '...OOOOOOOOOO...', '..OOWWOOOOWWOO..', '..OWWKWOOWKWWO..', '..OWWWWOOWWWWO..', '..OOWWOYYOWWOO..', '..OOOOOYYOOOOO..', '..OOBBBBBBBBOO..', '..OBBBBBBBBBBO..', '..OBBBBBBBBBBO..', '...OBBBBBBBBO...', '....OOOOOOOO....', '....Y.Y..Y.Y....'];
@@ -410,10 +465,7 @@ function fig(a, st) {
   return `<svg class="fig" viewBox="0 0 120 132" aria-hidden="true"><defs><radialGradient id="${id}b" cx=".36" cy=".3" r=".82"><stop offset="0" stop-color="${lt}"/><stop offset=".55" stop-color="${c}"/><stop offset="1" stop-color="${dk}"/></radialGradient><radialGradient id="${id}g"><stop offset="0" stop-color="${c}" stop-opacity=".5"/><stop offset="1" stop-color="${c}" stop-opacity="0"/></radialGradient><linearGradient id="${id}l" x1="0" x2="1"><stop offset="0" stop-color="#fff4c2" stop-opacity=".85"/><stop offset="1" stop-color="#fff4c2" stop-opacity="0"/></linearGradient></defs>${sleep ? '' : `<circle cx="60" cy="80" r="58" fill="url(#${id}g)"/>`}<ellipse cx="60" cy="123" rx="${a.form === 'geist' ? 22 : 31}" ry="5.5" fill="#000" opacity=".38"/><g class="bd">${feet}${armL}<path d="${f.d}" fill="url(#${id}b)"/>${extra}<ellipse cx="${g[0]}" cy="${g[1]}" rx="${g[2]}" ry="${g[3]}" transform="rotate(-28 ${g[0]} ${g[1]})" fill="#fff" opacity=".5"/>${blush}${eyes}${mouth}${ACC[acc](o)}${armR}</g>${deco}</svg>`;
 }
 
-// ---------- Zustand ----------
-const S = { db: null, ag: new Map(), tA: new Map(), tB: new Map(), runs: [], tab: 'neu', q: '', drafts: {}, open: {}, neu: { titel: '', hook: '', kat: 'Eigenes Thema', notiz: '' }, ag2: { name: '', rolle: '', form: 'rund', farbe: '#2ec4b6', acc: 'lupe', text: '' }, panel: null, live: 'verbinde', last: null, rec: new Map(), dos: new Map(), pk: '', ctl: new Map(), skr: new Map(), txt: new Map(), tk: '', tw: '', prod: new Map(), vid: new Map(), vk: '', tlK: '', tlA: null, tlOut: new Map(), hand: null, dl: null, dlBusy: false };
-const KS = { mcp: undefined, why: '', phase: 'aus', until: 0, iv: 0, reason: '', msg: '', want: '', wantAt: 0, nach: false, auto: 0, lastZ: undefined, g0: '', firedAt: 0, done0: -1, first: true, snooze: false, stamp: '', freed: '', hard: false };
-const themen = () => { const m = new Map(S.tA); for (const [k, v] of S.tB) m.set(k, v); return m; };
+
 const KAT = { 'Körperfunktion': '#6cb8ff', 'Medikament': '#ff9a6b', 'Hormone & Anabolika': '#ff6fae', 'Blutwerte': '#ff7b7b', 'Supplements': '#3fd0c0', 'Training & Ernährung': '#9be15d', 'Eigenes Thema': '#f6c744' };
 const STAT = { neu: 'Neu', freigegeben: 'Freigegeben', verborgen: 'Verborgen', produziert: 'Produziert', alle: 'Alle' };
 const SCOL = { neu: '#f6c744', freigegeben: '#4ee08a', verborgen: '#8b93a1', produziert: '#6cb8ff' };
@@ -423,176 +475,6 @@ const URT = { solide: ['SOLIDE', '#4ee08a', 'GEPRÜFT', 'solide'], gemischt: ['G
 const CHK = { bestaetigt: ['BESTÄTIGT', '#4ee08a'], praezisiert: ['PRÄZISIERT', '#6cb8ff'], korrigiert: ['KORRIGIERT', '#ff8a65'], nicht_belegt: ['NICHT BELEGT', '#ff6b6b'] };
 const BEF = { belegt: ['BELEGT', '#4ee08a'], teilweise: ['TEILWEISE', '#f6c744'], unklar: ['UNKLAR', '#aab2c0'], widerlegt: ['WIDERLEGT', '#ff6b6b'] };
 const GEL = { volltext: ['Volltext gelesen', '#4ee08a'], abstract: ['Abstract gelesen', '#9fd3ff'], suchergebnis: ['nur Suchergebnis', '#f6c744'], presse: ['nur Pressemeldung', '#ff8a65'] };
-const recOf = id => S.rec.get(id) || null;
-function needsRec(id, t) {
-  const r = recOf(id) || {}, s = r.stand;
-  if (s === 'wunsch') return (t.status || 'neu') !== 'verborgen';
-  if (t.status !== 'freigegeben') return false;
-  if (s === 'fertig') return !!(t.aktualisiert && r.aktualisiert && String(t.aktualisiert) > String(r.aktualisiert));
-  return s !== 'laeuft';
-}
-const QUEUE = { fakten: () => { let n = 0; for (const [id, t] of themen()) if (needsRec(id, t)) n++; return n; } };
-const skrOf = id => S.skr.get(id) || null;
-const sk = () => S.ag.get('skript');
-const skOn = () => { const a = sk(); return !!(a && a.status === 'aktiv' && /^trig_[A-Za-z0-9]{8,}$/.test(String(a.trigger || ''))); };
-const skRun = () => { const a = sk(); if (!a || a.zustand !== 'sucht') return false; const g = Date.parse(a.gestartet || ''); return !!g && Date.now() - g < 30 * 60e3; };
-const skAlt = (r, k) => { const kt = k && (k.aktualisiert || k.dossier); return !!(r && r.stand === 'fertig' && r.aktualisiert && kt && String(r.aktualisiert) > String(kt)); };
-function needsSkr(id, t) {
-  if (t.status !== 'freigegeben') return false;
-  const r = recOf(id); if (!r || r.stand !== 'fertig') return false;
-  if (t.aktualisiert && r.aktualisiert && String(t.aktualisiert) > String(r.aktualisiert)) return false;
-  const k = skrOf(id); if (!k) return true;
-  if (k.stand === 'wunsch' || k.stand === 'fehler') return true;
-  if (k.stand === 'laeuft') return !skRun();
-  return skAlt(r, k);
-}
-QUEUE.skript = () => { let n = 0; for (const [id, t] of themen()) if (needsSkr(id, t)) n++; return n; };
-// ---------- Produktion: Stimme → Animation → Mix → Prüfer (mehrere Sitzungen parallel, Anmeldung pro Thema) ----------
-const prodOf = id => S.prod.get(id) || null;
-const prA = () => S.ag.get('stimme');
-const PR_MS = 3 * 3600e3, PR_MAX = 4, STEP = ['stimme', 'animation', 'mix', 'pruefer'], STEPN = ['Stimme', 'Animation', 'Mix', 'Prüfer'], STEPV = ['spricht', 'zeichnet', 'mischt', 'prüft'];
-const prOn = () => { const a = prA(); return !!(a && a.status === 'aktiv' && /^trig_[A-Za-z0-9]{8,}$/.test(String(a.trigger || ''))); };
-// Eine Produktion läuft, solange ihr Thema auf „laeuft“ steht und sie es in den letzten 3 Stunden aktualisiert hat.
-const prFrisch = p => { const g = Date.parse((p && (p.aktualisiert || p.gestartet)) || ''); return !!g && Date.now() - g < PR_MS; };
-const prRunN = () => { let n = 0; for (const p of S.prod.values()) if (p && p.stand === 'laeuft' && prFrisch(p)) n++; return n; };
-const prRun = () => prRunN() > 0;
-const prVoll = () => prRunN() >= PR_MAX;
-const prFertig = p => !!(p && p.stand === 'fertig' && (p.vorschau || p.vorschau_id));
-const prAlt = (p, k) => !!(prFertig(p) && k && k.aktualisiert && p.text && String(k.aktualisiert) > String(p.text));
-const stepOf = p => p && p.stand === 'laeuft' ? (p.schritt === 'nacharbeit' ? 'pruefer' : STEP.includes(p.schritt) ? p.schritt : 'stimme') : '';
-const prLive = p => !!(p && p.stand === 'laeuft' && prFrisch(p));
-const blobUrl = (u, id) => (typeof u === 'string' && (/^https:\/\/\S+$/i.test(u) || /^\/_blob\/[A-Za-z0-9._~-]+$/.test(u))) ? u : (typeof id === 'string' && /^[A-Za-z0-9._~-]{6,200}$/.test(id)) ? '/_blob/' + id : '';
-function needsProd(id, t) {
-  const p = prodOf(id);
-  if (t.status !== 'freigegeben' && !(t.status === 'produziert' && p && p.stand === 'wunsch')) return false;
-  const k = skrOf(id); if (!k || k.stand !== 'fertig' || !(+k.dauer > 0)) return false;
-  if (!p) return true;
-  if (p.stand === 'wunsch' || p.stand === 'fehler') return true;
-  if (p.stand === 'laeuft') return !prFrisch(p);
-  return prAlt(p, k);
-}
-const prAt = (stp) => [...S.prod.entries()].filter(([, p]) => prLive(p) && stepOf(p) === stp);
-QUEUE.stimme = () => { let n = 0; for (const [id, t] of themen()) if (needsProd(id, t) && !prLive(prodOf(id))) n++; return n; };
-QUEUE.animation = () => prAt('stimme').length;
-QUEUE.mix = () => prAt('animation').length;
-QUEUE.pruefer = () => prAt('mix').length;
-
-// ---------- Aufgaben je Agent ----------
-const NEXT = { scout: 'du', du: 'fakten', fakten: 'skript', skript: 'stimme', stimme: 'animation', animation: 'mix', mix: 'pruefer' };
-const nextName = aid => aid === 'pruefer' ? 'dich zur Abnahme' : ((S.ag.get(NEXT[aid]) || {}).name || NEXT[aid] || 'den nächsten Agenten');
-const vTitle = (id, x) => { const t = themen().get(id) || {}, k = skrOf(id) || {}; return txt((x && x.titel) || k.videotitel || t.titel || id, 90); };
-const desc = (a, b) => String(b.t || '').localeCompare(String(a.t || ''));
-function tasksOf(aid) {
-  const T = themen(), A = [], N = [], E = [], ag = S.ag.get(aid);
-  if (!ag) return null;
-  if (aid === 'scout') {
-    if (ag.zustand === 'sucht') A.push({ id: 'scout-lauf', ti: 'Sucht neue Themen', m: 'gestartet ' + when(ag.gestartet) });
-    for (const [id, t] of T) if (!t.von || t.von === 'scout') E.push({ id, ti: txt(t.titel, 90), m: 'vorgeschlagen ' + when(t.erstellt), t: t.erstellt });
-  } else if (ag.art === 'mensch') {
-    for (const [id, t] of T) if ((t.status || 'neu') === 'neu') N.push({ id, ti: txt(t.titel, 90), m: 'wartet auf Freigabe', t: t.erstellt });
-    for (const [id, t] of T) if (t.entschieden && t.status && t.status !== 'neu') E.push({ id, ti: txt(t.titel, 90), m: (STAT[t.status] || t.status) + ' ' + when(t.entschieden), t: t.entschieden });
-  } else if (aid === 'fakten') {
-    for (const [id, t] of T) {
-      const r = recOf(id);
-      if (r && r.stand === 'laeuft' && fkRun()) A.push({ id, ti: txt(t.titel, 90), m: 'recherchiert gerade', t: r.aktualisiert });
-      else if (needsRec(id, t)) N.push({ id, ti: txt(t.titel, 90), m: r && r.stand === 'wunsch' ? 'neue Recherche angefragt' : waitTxt(), t: t.entschieden || t.erstellt });
-      if (r && URT[r.urteil]) E.push({ id, ti: txt(t.titel, 90), m: 'Dossier ' + URT[r.urteil][3] + ' · ' + when(r.aktualisiert), t: r.aktualisiert, o: 'dossier' });
-    }
-  } else if (aid === 'skript') {
-    for (const [id, t] of T) {
-      const k = skrOf(id);
-      if (k && k.stand === 'laeuft' && skRun()) A.push({ id, ti: vTitle(id), m: 'schreibt gerade', t: k.aktualisiert });
-      else if (needsSkr(id, t)) N.push({ id, ti: vTitle(id), m: k && k.stand === 'wunsch' ? 'neuer Text angefragt' : skWaitTxt(), t: (recOf(id) || {}).aktualisiert });
-      if (k && +k.dauer > 0) E.push({ id, ti: vTitle(id), m: 'Text ≈ ' + Math.round(+k.dauer) + ' s · ' + when(k.aktualisiert), t: k.aktualisiert, o: 'text' });
-    }
-  } else if (STEP.includes(aid)) {
-    const i = STEP.indexOf(aid);
-    for (const [id, p] of S.prod) {
-      const j = STEP.indexOf(stepOf(p)), live = prLive(p);
-      if (live && j === i) A.push({ id, ti: vTitle(id, p), m: STEPV[i] + ' gerade', t: p.aktualisiert });
-      if (live && i > 0 && j === i - 1) N.push({ id, ti: vTitle(id, p), m: STEPN[i - 1] + ' ist dran, danach ' + ag.name, t: p.aktualisiert });
-      const done = prFertig(p) || (live && j > i) || (aid === 'stimme' && p.stimme && +p.stimme.dauer > 0 && !(live && j === 0));
-      if (done) {
-        const m = aid === 'stimme' && p.stimme && +p.stimme.dauer > 0 ? `vertont, ${Math.round(+p.stimme.dauer)} s` + (+p.stimme.mittel_asr > 0 ? ` · ${Math.round(+p.stimme.mittel_asr * 100)} % verständlich` : '')
-          : aid === 'animation' && +p.tafeln > 0 ? `${Math.round(+p.tafeln)} Tafeln gezeichnet` : aid === 'mix' ? `gemischt${+p.dauer > 0 ? ', ' + Math.round(+p.dauer) + ' s' : ''}` : aid === 'pruefer' && p.pruefung ? (p.pruefung.urteil === 'bestanden' ? 'bestanden' : `${+p.pruefung.fehler || 0} Fehler offen`) + (p.pruefung.nacharbeit_erfolgt ? ', nachgebessert' : '') : 'erledigt';
-        E.push({ id, ti: vTitle(id, p), m: m + (p.aktualisiert ? ' · ' + when(p.aktualisiert) : ''), t: p.aktualisiert, o: prFertig(p) ? 'video' : 'text' });
-      }
-    }
-    if (i === 0) for (const [id, t] of T) if (needsProd(id, t) && !prLive(prodOf(id))) { const p = prodOf(id); N.push({ id, ti: vTitle(id, p), m: p && p.stand === 'wunsch' ? 'angefragt · ' + prWaitTxt() : p && p.stand === 'fehler' ? 'neuer Versuch · ' + prWaitTxt() : prWaitTxt(), t: p && p.stand === 'wunsch' ? '9' : (skrOf(id) || {}).aktualisiert }); }
-  } else return null;
-  A.sort(desc); N.sort(desc); E.sort(desc);
-  return { A, N, E };
-}
-const tlKey = aid => { const L = tasksOf(aid); return L ? JSON.stringify([L.A.map(x => [x.id, x.m]), L.N.map(x => [x.id, x.m]), L.E.slice(0, 8).map(x => [x.id, x.m])]) : ''; };
-function tlHTML(aid) {
-  const L = tasksOf(aid); if (!L) return '';
-  const ag = S.ag.get(aid) || {}, ids = new Set(L.A.map(x => x.id)), prev = S.tlA && S.tlA.aid === aid ? S.tlA : null, nowMs = Date.now();
-  if (prev) for (const [id, ti] of prev.m) if (!ids.has(id) && id !== 'scout-lauf') { S.tlOut.set(id, { ti, until: nowMs + 1400 }); if (L.E.some(x => x.id === id)) S.hand = { ti, nx: nextName(aid), until: nowMs + 4500, aid }; }
-  for (const [id, o] of S.tlOut) if (o.until < nowMs || ids.has(id)) S.tlOut.delete(id);
-  const newDone = prev ? new Set(L.E.filter(x => !prev.e.has(x.id)).map(x => x.id)) : new Set();
-  S.tlA = { aid, m: new Map(L.A.map(x => [x.id, x.ti])), e: new Set(L.E.map(x => x.id)) };
-  if (S.tlOut.size) setTimeout(() => { if (S.panel && S.panel.kind === 'agent') drawPanel(); }, 1450);
-  const item = (x, cls) => { const inner = `<b>${esc(x.ti)}</b><span>${esc(x.m || '')}</span>`; return `<li${cls ? ` class="${cls}"` : ''}>${x.o ? `<button type="button" class="tk" data-p="task" data-o="${x.o}" data-id="${esc(x.id)}">${inner}</button>` : `<div class="tk">${inner}</div>`}</li>`; };
-  const mensch = ag.art === 'mensch', h1 = mensch ? 'Wartet auf dich' : 'In Arbeit';
-  const outs = [...S.tlOut.entries()].map(([id, o]) => item({ id, ti: o.ti, m: 'fertig → ' + nextName(aid) }, 'out')).join('');
-  const sec = (h, arr, cls, empty, max, extra) => `<h3 class="tlh">${h}<span>${arr.length}</span></h3>` + (arr.length || extra ? `<ul class="tl ${cls}">${arr.slice(0, max).map(x => item(x, cls === 'e' && newDone.has(x.id) ? 'neu' : '')).join('')}${extra || ''}${arr.length > max ? `<li class="more">… und ${arr.length - max} weitere</li>` : ''}</ul>` : `<p class="tl0">${empty}</p>`);
-  const hand = S.hand && S.hand.aid === aid && S.hand.until > nowMs ? `<p class="hand" role="status" style="animation-delay:-${((nowMs - S.hand.until + 4500) / 1000).toFixed(2)}s">${ICON.ok}„${esc(txt(S.hand.ti, 60))}“ ist fertig und geht weiter an ${esc(S.hand.nx)}.</p>` : '';
-  return `<div class="tlw" style="--ac:${col(ag.farbe, '#2ec4b6')}">${hand}`
-    + (mensch ? '' : sec(h1, L.A, 'a', 'Gerade nichts in Arbeit.', 20, outs))
-    + sec(mensch ? h1 : 'Als Nächstes', L.N, 'n', mensch ? 'Nichts wartet auf dich.' : 'Nichts in der Warteschlange.', 8)
-    + sec('Erledigt', L.E, 'e', 'Noch nichts erledigt.', 8) + '</div>';
-}
-
-const queueOf = a => a.status === 'aktiv' && a.art !== 'mensch' && QUEUE[a.id] ? QUEUE[a.id]() : 0;
-const labOf = (a, st) => st === 'sucht' && a.taetigkeit ? [txt(String(a.taetigkeit).toUpperCase(), 12) + ' ...', LAB.sucht[1]] : LAB[st];
-const neuCount = () => { let n = 0; for (const t of themen().values()) if ((t.status || 'neu') === 'neu') n++; return n; };
-const agents = () => [...S.ag.entries()].map(([id, a]) => ({ id, ...a })).sort((x, y) => (+x.reihe || 0) - (+y.reihe || 0) || x.id.localeCompare(y.id));
-function stateOf(a) {
-  if (a.art === 'mensch') return neuCount() > 0 ? 'wartet' : 'ok';
-  if (a.status !== 'aktiv') return 'geplant';
-  return { sucht: 'sucht', fertig: 'fertig', fehler: 'fehler' }[a.zustand] || 'bereit';
-}
-function bubbleOf(a, st) {
-  if (st === 'geplant') return '';
-  if (a.art === 'mensch') return '';
-  if (a.id === 'fakten' && KS.phase === 'count') return `Ich lege in ${kickSecs()} s los!`;
-  if (a.id === 'fakten' && (KS.phase === 'start' || KS.phase === 'unterwegs')) return 'Bin unterwegs!';
-  return txt(a.nachricht, 46);
-}
-
-// ---------- Bühne ----------
-let stageKey = '';
-function renderStage() {
-  const list = agents(), qs = list.map(queueOf);
-  const key = JSON.stringify(list.map(a => [a.id, a.name, a.rolle, a.form, a.farbe, a.accessoire, a.art, a.status, a.zustand, a.nachricht, a.taetigkeit])) + '|' + (neuCount() > 0) + '|' + qs.map(n => n > 0 ? 1 : 0).join('') + '|' + KS.phase;
-  if (key !== stageKey) {
-    stageKey = key;
-    const rail = $('#rail');
-    let nb = 0;
-    rail.innerHTML = list.map((a, i) => {
-      const st = stateOf(a), [lab, lc] = labOf(a, st), b = bubbleOf(a, st), qn = qs[i];
-      const q = qn > 0 ? `<span class="cnt q" data-q="${esc(a.id)}" style="--qc:${col(a.farbe, '#2ec4b6')}" title="Warteschlange">${qn}</span>${i > 0 ? '<i class="pk g"></i><i class="pk g p2"></i><i class="pk g p3"></i>' : ''}` : '';
-      const du = a.art === 'mensch' ? `<span class="okc" aria-hidden="true">✓ OK</span>${st === 'wartet' ? `<span class="cnt du" title="Neue Themen">${neuCount()}</span>${i > 0 ? '<i class="pk"></i><i class="pk p2"></i><i class="pk p3"></i>' : ''}` : ''}` : '';
-      return `<button type="button" class="st st-${st}" data-ag="${esc(a.id)}" style="--d:${(-i * .37).toFixed(2)}s;--s:${lc}" aria-label="${esc(a.name)}: ${esc(a.rolle || '')}, ${lab}${qn > 0 ? `, ${qn} in der Warteschlange` : ''}">${b ? `<span class="bub${nb++ % 2 ? ' hi' : ''}">${esc(b)}</span>` : ''}${du}${q}${fig(a, st)}<b class="nm">${esc(txt(a.name, 14))}</b><i class="ss">${lab}</i></button>`;
-    }).join('') + `<button type="button" class="st add" id="addAg" aria-label="Neuen Agenten anlegen"><span class="ph">+</span><b class="nm">Agent</b><i class="ss">HINZUFÜGEN</i></button>`;
-  }
-  const c = $('#rail .cnt.du'); if (c) c.textContent = neuCount();
-  list.forEach((a, i) => { const el = $(`#rail .cnt.q[data-q="${CSS.escape(a.id)}"]`); if (el) el.textContent = qs[i]; });
-}
-let okT = 0;
-function okChip() { const du = $('#rail .st-wartet, #rail .st-ok'); if (!du) return; du.classList.remove('okgo'); void du.offsetWidth; du.classList.add('okgo'); clearTimeout(okT); okT = setTimeout(() => { const d = $('#rail .okgo'); d && d.classList.remove('okgo'); }, 2500); }
-
-// ---------- Protokoll ----------
-function renderLog() {
-  const names = Object.fromEntries(agents().map(a => [a.id, a])), rows = [];
-  for (const r of S.runs) { const a = names[r.agent] || (r.agent === 'produktion' ? { name: 'Produktion', farbe: '#c86bfa' } : {}); rows.push({ t: r.ende || r.start, tag: (a.name || r.agent || 'Agent'), c: col(a.farbe, '#f5b83d'), x: r.zusammenfassung || `${r.gewaehlt ?? '?'} Themen aus ${r.kandidaten ?? '?'} Kandidaten` }); }
-  const du = agents().find(a => a.art === 'mensch');
-  for (const [, t] of themen()) if (t.entschieden && t.status && t.status !== 'neu') rows.push({ t: t.entschieden, tag: du ? du.name : 'Du', c: '#eef0f3', x: `${STAT[t.status] || t.status}: ${t.titel || ''}` });
-  rows.sort((a, b) => String(b.t).localeCompare(String(a.t)));
-  $('#log').innerHTML = rows.length ? rows.slice(0, 7).map(r => `<li><span class="tag" style="--t:${r.c}">${esc(txt(r.tag, 12))}</span><span class="lt">${esc(txt(r.x, 140))}</span><time>${esc(when(r.t))}</time></li>`).join('') : '<li class="none">Noch keine Einträge. Der erste Lauf des Scouts erscheint hier.</li>';
-}
-
-// ---------- Board ----------
 const ICON = {
   play: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5Z" fill="currentColor"/></svg>',
   dl: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M6.5 10 12 15.5 17.5 10M4 20h16" fill="none" stroke="currentColor" stroke-width="2.4"/></svg>',
@@ -604,347 +486,161 @@ const ICON = {
   back: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 7 4 12l5 5M4 12h10a6 6 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2.4"/></svg>',
   film: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M10 9v6l5-3-5-3Z" fill="currentColor"/></svg>',
   doc: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6Z" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M9 11h7M9 15h7M9 7h4" stroke="currentColor" stroke-width="2"/></svg>',
-  redo: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12a7 7 0 1 1-2.1-5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M18 3v5h-5" fill="none" stroke="currentColor" stroke-width="2.4"/></svg>'
+  redo: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12a7 7 0 1 1-2.1-5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M18 3v5h-5" fill="none" stroke="currentColor" stroke-width="2.4"/></svg>',
+  such: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.6"/></svg>'
 };
-function counts() { const c = { neu: 0, freigegeben: 0, verborgen: 0, produziert: 0, alle: 0 }; for (const t of themen().values()) { const s = c[t.status] !== undefined ? t.status : 'neu'; c[s]++; c.alle++; } return c; }
-function renderTabs() {
-  const c = counts();
-  $('#tabs').innerHTML = Object.keys(STAT).map(k => `<button type="button" role="tab" class="tab" data-tab="${k}" aria-selected="${S.tab === k}">${STAT[k]}<b>${c[k]}</b></button>`).join('');
+const blobUrl = (u, id) => (typeof u === 'string' && (/^https:\/\/\S+$/i.test(u) || /^\/_blob\/[A-Za-z0-9._~-]+$/.test(u))) ? u : (typeof id === 'string' && /^[A-Za-z0-9._~-]{6,200}$/.test(id)) ? '/_blob/' + id : '';
+
+// ---------- Schritte ----------
+const STEPS = [
+  { id: 'recherche', name: 'Recherche', acc: 'lupe', zeit: 'etwa 5 Minuten', was: 'Sucht Originalstudien, Leitlinien und Gegenstimmen, prüft jede Aussage des Vorschlags und schreibt ein Dossier mit Quellen.' },
+  { id: 'text', name: 'Text', acc: 'rolle', zeit: 'etwa 3 Minuten', was: 'Schreibt den Sprechertext nur aus dem Dossier: Hook, drei bis fünf Szenen, ein Merke-Satz und eine Frage.' },
+  { id: 'stimme', name: 'Stimme', acc: 'mikro', zeit: 'etwa 20 Minuten', was: 'Richtet die Werkzeuge ein, spricht den Text mit deiner Kanalstimme ein und prüft jede Zeile auf Verständlichkeit.' },
+  { id: 'animation', name: 'Animation', acc: 'pinsel', zeit: 'etwa 15 Minuten', was: 'Zeichnet alle Tafeln im Stil der Folgen 1 bis 6. Jede Zeichnung erscheint auf ihr Wort.' },
+  { id: 'schnitt', name: 'Schnitt & Ton', acc: 'kopfhoerer', zeit: 'etwa 8 Minuten', was: 'Rendert das Bild und mischt Stimme, Musik und Geräusche.' },
+  { id: 'pruefung', name: 'Prüfung', acc: 'stempel', zeit: 'etwa 5 Minuten', was: 'Misst Ton und Bild, vergleicht jedes Bild mit Text und Quellen und bessert höchstens einmal nach.' },
+  { id: 'fertig', name: 'Fertig', acc: 'handy', zeit: '', was: 'Video, Vorschau und Titelbild liegen auf dieser Seite. Du lädst das Video herunter.' }
+];
+const STEP_ALT = { mix: 5, pruefer: 6, nacharbeit: 6, stimme: 3, animation: 4 };       // Namen aus der früheren Agenten-Kette
+const stepNr = s => { const i = STEPS.findIndex(x => x.id === s); return i >= 0 ? i + 1 : STEP_ALT[s] || 0; };
+
+// ---------- Zustand ----------
+const S = { db: null, dl: null, tA: new Map(), tB: new Map(), prod: new Map(), rec: new Map(), skr: new Map(), vids: new Map(), ag: null, ctl: new Map(), runs: [],
+  tab: '', q: '', panel: null, live: 'verbinde', wunsch: {}, notiz: {}, neu: { titel: '', hook: '', kat: 'Eigenes Thema', notiz: '' }, dos: new Map(), txt: new Map(), pr: new Map(), busyFire: false, dlBusy: false };
+const themen = () => { const m = new Map(S.tA); for (const [k, v] of S.tB) m.set(k, v); return m; };
+const thema = id => themen().get(id) || {};
+const prodOf = id => S.prod.get(id) || null;
+const fertig = id => { const p = prodOf(id); return !!(S.vids.get(id) || (p && p.stand === 'fertig' && (p.vorschau || p.vorschau_id || p.voll))); };
+const dosInfo = id => { const p = prodOf(id) || {}, r = S.rec.get(id); return p.recherche || (r && r.stand === 'fertig' ? r : null); };
+const txtInfo = id => { const p = prodOf(id) || {}, k = S.skr.get(id); return p.skript || (k && (k.videotitel || +k.dauer > 0) ? k : null); };
+const vTitle = id => { const p = prodOf(id) || {}, v = S.vids.get(id) || {}, t = thema(id); return txt(v.titel || p.titel || (txtInfo(id) || {}).videotitel || t.titel || id, 90); };
+
+// ---------- Was macht der Redakteur gerade? ----------
+const STALE = 40 * 60e3, START_WAIT = 12 * 60e3, START_OLD = 3 * 3600e3;
+function lage() {
+  const a = S.ag || {}, c = S.ctl.get('auftrag') || {}, upd = ms(a.aktualisiert), req = ms(c.angestossen), t = Date.now();
+  if (a.zustand === 'arbeitet' && t - upd < STALE) return { k: 'arbeitet', a, c };
+  if (req && req > upd && t - req < START_WAIT) return { k: 'startet', a, c };
+  if (req && req > upd && t - req < START_OLD) return { k: 'still', a, c };
+  if (a.zustand === 'arbeitet') return { k: 'unterbrochen', a, c };
+  if (a.zustand === 'fehler' || a.zustand === 'fertig') return { k: a.zustand, a, c };
+  return { k: 'bereit', a, c };
 }
-function list() {
-  const q = S.q.trim().toLowerCase();
-  return [...themen().entries()].map(([id, t]) => ({ id, ...t, status: STAT[t.status] && t.status !== 'alle' ? t.status : 'neu', _rec: recOf(id), _skr: skrOf(id), _prod: prodOf(id) }))
-    .filter(t => (S.tab === 'alle' || t.status === S.tab) && (!q || [t.titel, t.hook, t.warum, t.notiz, t.kategorie, t.evidenz, t._rec && t._rec.fazit, t._skr && t._skr.hook, t._skr && t._skr.videotitel, ...(Array.isArray(t.punkte) ? t.punkte : [])].join(' ').toLowerCase().includes(q)))
-    .sort((a, b) => S.tab === 'freigegeben' ? String(b.entschieden || '').localeCompare(String(a.entschieden || '')) : (String(b.erstellt || '').slice(0, 13).localeCompare(String(a.erstellt || '').slice(0, 13)) || (+b.score || 0) - (+a.score || 0) || a.id.localeCompare(b.id)));
-}
-function recBox(t) {
-  const r = t._rec, fa = S.ag.get('fakten'), aktiv = fa && fa.status === 'aktiv';
-  if (!r) return t.status === 'freigegeben' && aktiv ? `<div class="rc wait"><span class="rcb">FAKTEN</span><span>Wartet auf Recherche · ${waitTxt()}</span></div>` : '';
-  if (r.stand === 'laeuft') return '<div class="rc run"><span class="rcb">FAKTEN</span><span>recherchiert gerade<span class="dots" aria-hidden="true"></span></span></div>';
-  if (r.stand === 'fehler') return `<div class="rc err"><span class="rcb">FAKTEN</span><span>Recherche hat nicht geklappt${r.hinweis ? ': ' + esc(txt(r.hinweis, 90)) : ''} · nächster Versuch im nächsten Lauf</span></div>`;
-  const u = URT[r.urteil], k = Math.max(0, Math.round(+r.korrekturen || 0)), n = Math.max(0, Math.round(+r.nq || 0));
-  if (!u) return r.stand === 'wunsch' ? `<div class="rc wait"><span class="rcb">FAKTEN</span><span>Recherche angefragt · ${waitTxt()}</span></div>` : '';
-  return `<div class="rc"><span class="rcb">DOSSIER</span><span class="urt" style="--u:${u[1]}">${u[0]}</span>${n ? `<span>${n} Quellen</span>` : ''}${k ? `<span class="kx">${k} ${k === 1 ? 'Korrektur' : 'Korrekturen'}</span>` : ''}${r.stand === 'wunsch' ? '<span class="wn">Neue Recherche angefragt</span>' : ''}${r.stand === 'fertig' && t.status === 'freigegeben' && t.aktualisiert && r.aktualisiert && String(t.aktualisiert) > String(r.aktualisiert) ? '<span class="wn">Notiz geändert · Fakten prüft neu</span>' : ''}${r.fazit ? `<p>${esc(txt(r.fazit, 230))}</p>` : ''}</div>`;
-}
-function skKick() {
-  const a = sk(), c = S.ctl.get('skript') || {}, t0 = Date.parse(c.angestossen || '');
-  return !!(a && t0 && Date.now() - t0 < LOCK_MS && String(c.g0 ?? '') === String(a.gestartet || ''));
-}
-function skWaitTxt() {
-  if (!skOn()) return 'kommt nachts';
-  if (skRun()) return 'kommt gleich';
-  if (skKick()) return 'Skript startet gleich';
-  if (fkRun()) return 'kommt direkt nach Fakten';
-  return 'kommt spätestens nachts';
-}
-function skrBox(t) {
-  const a = sk(); if (!a || a.status !== 'aktiv') return '';
-  const r = t._rec, k = t._skr, L = '<span class="rcb">SKRIPT</span>';
-  if (!r || !URT[r.urteil]) return '';
-  const go = skOn() && !skRun() && !skKick() && KS.mcp !== null ? '<button class="b sm" type="button" data-act="skstart">Jetzt schreiben</button>' : '';
-  const hat = k && +k.dauer > 0;
-  if (k && k.stand === 'laeuft' && skRun()) return `<div class="rc sk run">${L}<span>${hat ? 'schreibt den Text neu' : 'schreibt gerade'}<span class="dots" aria-hidden="true"></span></span></div>`;
-  if (k && k.stand === 'fehler' && !hat) return `<div class="rc sk err">${L}<span>Text hat nicht geklappt${k.hinweis ? ': ' + esc(txt(k.hinweis, 90)) : ''} · nächster Versuch im nächsten Lauf</span>${go}</div>`;
-  if (hat) {
-    const alt = skAlt(r, k);
-    return `<div class="rc sk">${L}<span>Text fertig</span><span>≈ ${Math.round(+k.dauer)} s</span>${k.stand === 'wunsch' ? '<span class="wn">Neuer Text angefragt</span>' : ''}${alt ? '<span class="wn">Neues Dossier · Skript schreibt neu</span>' : ''}${k.stand === 'fehler' ? '<span class="kx">Neufassung hat nicht geklappt</span>' : ''}${k.hook ? `<p>„${esc(txt(k.hook, 170))}“</p>` : ''}</div>`;
-  }
-  if (!needsSkr(t.id, t)) return '';
-  return `<div class="rc sk wait">${L}<span>${k && k.stand === 'wunsch' ? 'Neuer Text angefragt' : 'Wartet auf Sprechertext'} · ${skWaitTxt()}</span>${go}</div>`;
+const busy = () => S.busyFire || ['arbeitet', 'startet'].includes(lage().k);
+const seit = iso => { const m = Math.max(0, Math.round((Date.now() - ms(iso)) / 60000)); return m < 1 ? 'gerade eben' : m < 90 ? `vor ${m} Min.` : `vor ${Math.round(m / 60)} Std.`; };
+
+function renderHero() {
+  const L = lage(), a = L.a, c = L.c || {}, video = a.aufgabe === 'VIDEO', n = Math.min(7, Math.max(1, Math.round(+a.schritt) || 1));
+  const titel = a.thema ? vTitle(a.thema) : '';
+  let st = 'bereit', acc = 'keins', lab = 'BEREIT', say = 'Bereit. Such neue Themen oder wähle eines aus.', sub = '', btns = '';
+  const suchen = `<button class="b gold" type="button" data-h="suchen"${busy() ? ' disabled' : ''}>${ICON.such}Neue Themen suchen</button>`;
+  if (L.k === 'arbeitet') {
+    st = 'sucht'; acc = video ? STEPS[n - 1].acc : 'lampe'; lab = video ? `SCHRITT ${n} VON 7` : 'SUCHT ...'; say = txt(a.nachricht || 'Ich arbeite …', 140);
+    sub = `${video ? `„${titel}“ · ${STEPS[n - 1].name}${STEPS[n - 1].zeit ? ', ' + STEPS[n - 1].zeit : ''}` : 'Themensuche, etwa 5 Minuten'} · gestartet ${seit(a.gestartet)} · Lebenszeichen ${seit(a.aktualisiert)}`;
+    sub += ' · Du kannst die Seite schließen.';
+  } else if (L.k === 'startet') {
+    acc = 'handy'; lab = 'STARTET ...'; say = 'Auftrag ist angekommen, ich fange gleich an …';
+    sub = `${c.aufgabe === 'VIDEO' && c.thema ? `Video: „${vTitle(c.thema)}“` : 'Neue Themen'} · angefragt ${seit(c.angestossen)}. Das Aufwachen dauert ein paar Minuten.`;
+  } else if (L.k === 'still') {
+    st = 'geplant'; lab = 'KEINE ANTWORT'; say = 'Ich habe mich noch nicht gemeldet.';
+    sub = `Angefragt ${seit(c.angestossen)}. Meist ist dann dein Kontingent gerade aufgebraucht. Du kannst in der Claude-App unter „Code“ nach der Sitzung „Redakteur“ sehen oder es später noch einmal versuchen.`;
+    btns = (c.aufgabe === 'VIDEO' && c.thema ? `<button class="b gold" type="button" data-h="weiter" data-id="${esc(c.thema)}">Noch einmal starten</button>` : suchen);
+  } else if (L.k === 'unterbrochen' || L.k === 'fehler') {
+    st = 'fehler'; lab = L.k === 'fehler' ? 'FEHLER' : 'UNTERBROCHEN';
+    say = L.k === 'fehler' ? txt(a.nachricht || 'Da ging etwas schief.', 160) : 'Ich wurde unterbrochen.';
+    sub = video ? `„${titel}“ · Schritt ${n}: ${STEPS[n - 1].name}. Fertige Schritte bleiben erhalten.` : 'Die Themensuche wurde nicht fertig.';
+    if (L.k === 'unterbrochen') sub += ` Letztes Lebenszeichen ${seit(a.aktualisiert)}.`;
+    btns = (video && a.thema && !fertig(a.thema) ? `<button class="b gold" type="button" data-h="weiter" data-id="${esc(a.thema)}">Weitermachen</button>` : '') + suchen;
+  } else if (L.k === 'fertig') {
+    st = 'fertig'; acc = video ? 'handy' : 'lampe'; lab = 'FERTIG'; say = txt(a.nachricht || 'Fertig!', 140);
+    sub = `${when(a.zuletzt || a.aktualisiert)}`;
+    btns = (video && a.thema && fertig(a.thema) ? `<button class="b gold" type="button" data-h="ansehen" data-id="${esc(a.thema)}">${ICON.play}Video ansehen</button>` : '') + suchen;
+  } else btns = suchen;
+  $('#ag').className = 'ag st-' + st;
+  const fk = st + '|' + acc;
+  if (S.figKey !== fk) { S.figKey = fk; $('#figBox').innerHTML = fig({ form: 'eule', farbe: '#f5b83d', accessoire: acc }, st); }
+  $('#agS').textContent = lab; $('#agS').style.setProperty('--s', st === 'fehler' ? '#ff6b6b' : st === 'sucht' ? '#f6c744' : st === 'fertig' ? '#4ee08a' : '#aab2c0');
+  $('#say').textContent = say; $('#sub').textContent = sub; $('#sub').hidden = !sub;
+  if ($('#heroBtns').innerHTML !== btns) $('#heroBtns').innerHTML = btns;
+  $('#heroBtns').hidden = !btns;
+  const cur = L.k === 'arbeitet' || L.k === 'unterbrochen' || L.k === 'fehler' || L.k === 'fertig' ? (video ? n : 0) : 0;
+  $('#steps').innerHTML = STEPS.map((s, i) => {
+    const k = i + 1, cls = !cur ? '' : k < cur || (L.k === 'fertig' && k <= cur) ? 'done' : k === cur ? (L.k === 'arbeitet' ? 'now' : 'bad') : '';
+    return `<li class="${cls}"><button type="button" data-step="${k}" aria-label="Schritt ${k}: ${esc(s.name)}"><b>${cls === 'done' ? '✓' : k}</b>${esc(s.name)}</button></li>`;
+  }).join('');
 }
 
-function prKick() {
-  const a = prA(), c = S.ctl.get('produktion') || {}, t0 = Date.parse(c.angestossen || '');
-  return !!(a && t0 && Date.now() - t0 < LOCK_MS && String(c.g0 ?? '') === String(a.gestartet || ''));
-}
-function prWaitTxt() {
-  if (!prOn()) return 'kommt nachts';
-  if (prVoll()) return 'kommt nach den laufenden Produktionen';
-  if (prKick()) return 'Produktion startet gleich';
-  if (skRun() || fkRun()) return 'kommt direkt nach Skript';
-  return 'kommt spätestens nachts';
-}
-// Urteil des Prüfers als kurzes Abzeichen
-function prfBadge(p) {
-  const r = p && p.pruefung; if (!r || typeof r !== 'object') return '';
-  const n = +r.fehler || 0;
-  return r.urteil === 'bestanden' ? '<span class="pf ok">PRÜFER ✓</span>' : `<span class="pf no">PRÜFER: ${n ? n + (n === 1 ? ' Fehler' : ' Fehler') : 'Nacharbeit'}</span>`;
-}
-function prodBox(t) {
-  const a = prA(); if (!a || a.status !== 'aktiv') return '';
-  const k = t._skr, p = t._prod, L = '<span class="rcb">VIDEO</span>';
-  if (!k || !(+k.dauer > 0)) return '';
-  const go = prOn() && !prVoll() && !prKick() && KS.mcp !== null;
-  if (prLive(p)) {
-    const i = STEP.indexOf(stepOf(p));
-    return `<div class="rc vd run">${L}<ol class="ps" aria-label="Produktion">${STEP.map((s, j) => `<li class="${j < i ? 'ok' : j === i ? 'on' : ''}">${STEPN[j]}</li>`).join('')}</ol><span>${p.schritt === 'nacharbeit' ? 'Nacharbeit nach der Prüfung' : STEPN[i] + ' ' + STEPV[i] + ' gerade'}<span class="dots" aria-hidden="true"></span></span></div>`;
+// ---------- Themen und Videos ----------
+const TABS = { neu: 'Vorschläge', offen: 'Ausgewählt', videos: 'Videos', weg: 'Verborgen' };
+function groups() {
+  const G = { neu: [], offen: [], videos: [], weg: [] };
+  for (const [id, t] of themen()) {
+    const st = t.status || 'neu';
+    if (st === 'verborgen') G.weg.push([id, t]);
+    else if (fertig(id)) G.videos.push([id, t]);
+    else if (st === 'neu') G.neu.push([id, t]);
+    else if (st === 'freigegeben') G.offen.push([id, t]);
+    else G.videos.push([id, t]);
   }
-  if (prFertig(p)) {
-    const cov = blobUrl(p.cover, p.cover_id), alt = prAlt(p, k);
-    return `<div class="rc vd"><button type="button" class="vth" data-act="video" aria-label="Video ansehen: ${esc(txt(p.titel || t.titel, 60))}">${cov ? `<img src="${esc(cov)}" alt="" loading="lazy" width="54" height="96">` : ''}<i>${ICON.play}</i></button>${L}<span>Video fertig${+p.dauer > 0 ? ' · ' + Math.round(+p.dauer) + ' s' : ''}</span>${prfBadge(p)}${p.abgenommen ? '<span class="ab2">ABGENOMMEN</span>' : '<span class="wn">Bitte ansehen</span>'}${p.hinweis ? `<span class="kx">${esc(txt(p.hinweis, 90))}</span>` : ''}${alt ? `<span class="wn">Neuer Text · neues Video ${esc(prWaitTxt())}</span>` : ''}${p.stand === 'wunsch' ? '<span class="wn">Neue Fassung angefragt</span>' : ''}</div>`;
+  const d = (x, y) => String(y || '').localeCompare(String(x || ''));
+  G.neu.sort((a, b) => d(a[1].lauf || a[1].erstellt, b[1].lauf || b[1].erstellt) || (+b[1].score || 0) - (+a[1].score || 0));
+  G.offen.sort((a, b) => d((prodOf(a[0]) || {}).aktualisiert || a[1].entschieden, (prodOf(b[0]) || {}).aktualisiert || b[1].entschieden));
+  G.videos.sort((a, b) => (fertig(b[0]) - fertig(a[0])) || d((prodOf(a[0]) || {}).aktualisiert || a[1].entschieden, (prodOf(b[0]) || {}).aktualisiert || b[1].entschieden));
+  G.weg.sort((a, b) => d(a[1].entschieden, b[1].entschieden));
+  return G;
+}
+const scoreHTML = s => { const v = Math.max(0, Math.min(10, Math.round(+s || 0))); return v ? `<span class="sc" title="Potenzial ${v} von 10"><i>${Array.from({ length: 10 }, (_, i) => `<u${i < v ? ' class="on"' : ''}></u>`).join('')}</i></span>` : ''; };
+const quellenHTML = t => { const q = arr(t.quellen, 4).map(x => { const h = https(x.u); return `<li>${h ? `<a href="${esc(h)}" target="_blank" rel="noopener">${esc(txt(x.t || h, 160))}</a>` : esc(txt(x.t, 160))}</li>`; }).join(''); return q ? `<details><summary>Quellen</summary><ul class="src">${q}</ul></details>` : ''; };
+function badges(id) {
+  const d = dosInfo(id), k = txtInfo(id), u = d && URT[d.urteil];
+  return `${d ? `<span class="badge g">Recherche fertig${u ? ' · ' + u[3] : ''}</span>` : ''}${k ? `<span class="badge g">Text fertig${+k.dauer ? ' · ' + Math.round(+k.dauer) + ' s' : ''}</span>` : ''}`;
+}
+function statusLine(id) {
+  const p = prodOf(id), L = lage();
+  if (L.a.thema === id && L.k === 'arbeitet') return `<p class="state y">In Arbeit: Schritt ${Math.round(+L.a.schritt) || 1} von 7</p>`;
+  if (L.c && L.c.thema === id && L.k === 'startet') return '<p class="state y">Der Redakteur startet gerade.</p>';
+  if (!p || !p.stand) return '';
+  if (p.stand === 'fehler') return `<p class="state r">Abgebrochen${p.hinweis ? ': ' + esc(txt(p.hinweis, 160)) : ''}</p>`;
+  if (p.stand === 'laeuft' || p.stand === 'wunsch') { const n = stepNr(p.schritt); return `<p class="state r">Nicht fertig geworden${n ? ` (bei Schritt ${n}: ${STEPS[n - 1].name})` : ''}. Fertige Schritte bleiben erhalten.</p>`; }
+  return '';
+}
+function card(id, t, tab) {
+  const kat = `<span class="kat" style="--k:${col(KAT[t.kategorie], '#9aa0aa')}">${esc(txt(t.kategorie || 'Thema', 24))}</span>`;
+  const note = (t.wunsch ? `<p class="nt"><b>DEIN WUNSCH</b>${esc(txt(t.wunsch, 500))}</p>` : '') + (t.notiz ? `<p class="nt"><b>DEINE NOTIZ</b>${esc(txt(t.notiz, 700))}</p>` : '');
+  const dis = busy() ? ' disabled' : '';
+  const docs = `${dosInfo(id) ? `<button class="b" type="button" data-act="dossier">${ICON.doc}Dossier</button>` : ''}${txtInfo(id) ? `<button class="b" type="button" data-act="text">${ICON.mic}Text</button>` : ''}`;
+  if (tab === 'videos') {
+    const v = S.vids.get(id) || {}, p = prodOf(id) || {}, cov = blobUrl(v.cover || p.cover, v.cover_id || p.cover_id), has = fertig(id);
+    const pf = (v.pruefung || p.pruefung || {}).urteil, dauer = Math.round(+v.dauer || +p.dauer || 0);
+    return `<article class="card" data-id="${esc(id)}"><div class="${has ? 'vc' : ''}">${has ? `<button type="button" class="vth" data-act="video" aria-label="Video ansehen">${cov ? `<img src="${esc(cov)}" alt="">` : ''}<i>${ICON.play}</i></button>` : ''}<div>
+<h3>${esc(vTitle(id))}</h3><div class="badges">${kat}${p.folge ? `<span class="badge">Folge ${esc(txt(p.folge, 3))}</span>` : ''}${dauer ? `<span class="badge">${dauer} s</span>` : ''}${pf ? `<span class="badge ${pf === 'bestanden' ? 'g' : 'y'}">Prüfung ${pf === 'bestanden' ? 'bestanden' : 'mit Hinweisen'}</span>` : ''}</div>
+<p class="hint">${has ? 'Fertig ' + esc(when(v.aktualisiert || p.aktualisiert)) : 'Video aus der Zeit vor der Redaktion, es liegt im Kanal.'}</p></div></div>
+<div class="row act">${has ? `<button class="b gold" type="button" data-act="video">${ICON.play}Ansehen</button>${(v.voll || p.voll) && S.dl ? `<button class="b" type="button" data-act="laden">${ICON.dl}Herunterladen</button>` : ''}` : ''}${docs}</div></article>`;
   }
-  if (p && p.stand === 'fehler') return `<div class="rc vd err">${L}<span>Produktion hat nicht geklappt${p.hinweis ? ': ' + esc(txt(p.hinweis, 90)) : ''} · neuer Versuch ${esc(prWaitTxt().replace(/^kommt /, ''))}</span>${go ? '<button class="b sm" type="button" data-act="prstart">Jetzt neu versuchen</button>' : ''}</div>`;
-  if (!needsProd(t.id, t)) return '';
-  return `<div class="rc vd wait">${L}<span>${p && p.stand === 'wunsch' ? 'Produktion angefragt' : 'Wartet auf Produktion'} · ${esc(prWaitTxt())}</span>${go ? '<button class="b sm" type="button" data-act="prstart">Jetzt produzieren</button>' : ''}</div>`;
+  const head = `<div class="hd">${kat}${t.von === 'du' ? '<span class="badge">von dir</span>' : ''}${scoreHTML(t.score)}</div><h3>${esc(txt(t.titel, 110))}</h3>${t.hook ? `<p class="hook">„${esc(txt(t.hook, 180))}“</p>` : ''}`;
+  if (tab === 'weg') return `<article class="card" data-id="${esc(id)}">${head}<div class="row act"><button class="b" type="button" data-act="neu">${ICON.back}Zurückholen</button></div></article>`;
+  const body = `${t.warum ? `<p class="wh"><b>Warum jetzt:</b> ${esc(txt(t.warum, 260))}</p>` : ''}${arr(t.punkte, 4).length ? `<ul>${arr(t.punkte, 4).map(p => `<li>${esc(txt(p, 140))}</li>`).join('')}</ul>` : ''}${t.evidenz ? `<p class="ev"><b>Evidenz:</b> ${esc(txt(t.evidenz, 180))}</p>` : ''}${quellenHTML(t)}`;
+  const main = tab === 'offen' && prodOf(id) ? 'Weitermachen' : 'Video machen';
+  return `<article class="card" data-id="${esc(id)}">${head}${tab === 'neu' ? body : `<div class="badges">${badges(id)}</div>${statusLine(id)}`}${note}
+<div class="row act"><button class="b ok" type="button" data-act="machen"${dis}>${ICON.film}${main}</button>${tab === 'neu' ? `<button class="b" type="button" data-act="verborgen">${ICON.hide}Verbergen</button>` : `${docs}<button class="b" type="button" data-act="neu">${ICON.back}Zurück</button>`}<button class="b" type="button" data-act="notiz">${ICON.edit}Notiz</button></div></article>`;
 }
-function card(t, i) {
-  const k = col(KAT[t.kategorie], '#9aa0aa'), sc = Math.max(0, Math.min(10, Math.round(+t.score || 0)));
-  const src = (Array.isArray(t.quellen) ? t.quellen : []).slice(0, 4).map(s => { const u = https(s && s.u); return `<li>${u ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(txt(s.t || u, 120))}</a>` : esc(txt(s && s.t, 120))}</li>`; }).join('');
-  const pts = (Array.isArray(t.punkte) ? t.punkte : []).slice(0, 4).map(p => `<li>${esc(txt(p, 160))}</li>`).join('');
-  const von = t.von === 'du' ? 'Eigenes Thema' : t.von === 'folge' ? `Folge ${+t.folge || ''} im Kanal` : ((S.ag.get(t.von) || {}).name || 'Scout');
-  const isOpen = !!S.open[t.id], draft = S.drafts[t.id] ?? t.notiz ?? '';
-  const A = {
-    neu: `<button class="b ok" data-act="freigegeben">${ICON.ok}Freigeben</button><button class="b" data-act="verborgen">${ICON.hide}Verbergen</button>`,
-    freigegeben: `<button class="b" data-act="produziert">${ICON.film}Produziert</button><button class="b" data-act="neu">${ICON.back}Zurück zu Neu</button>`,
-    verborgen: `<button class="b" data-act="neu">${ICON.back}Wiederherstellen</button>`,
-    produziert: `<button class="b" data-act="freigegeben">${ICON.back}Zurück zu Freigegeben</button>`
-  }[t.status];
-  const dz = t._rec && URT[t._rec.urteil] ? `<button class="b dz-b" data-act="dossier">${ICON.doc}Dossier</button>` : '';
-  const tx = t._skr && +t._skr.dauer > 0 ? `<button class="b tx-b" data-act="text">${ICON.mic}Text</button>` : '';
-  const vd = prFertig(t._prod) ? `<button class="b vd-b" data-act="video">${ICON.play}Video</button>` : '';
-  return `<article class="card" data-id="${esc(t.id)}" style="--i:${Math.min(i, 12)}">
-<div class="hd"><span class="kat" style="--k:${k}">${esc(txt(t.kategorie || 'Thema', 24))}</span>${S.tab === 'alle' ? `<span class="stt" style="--c:${SCOL[t.status]}">${esc(STAT[t.status].toUpperCase())}</span>` : ''}${sc ? `<span class="sc" title="Potenzial ${sc} von 10">Potenzial <i>${Array.from({ length: 10 }, (_, j) => `<u class="${j < sc ? 'on' : ''}"></u>`).join('')}</i></span>` : ''}</div>
-<h3>${esc(txt(t.titel || 'Ohne Titel', 110))}</h3>
-${t.hook ? `<p class="hook">„${esc(txt(t.hook, 180))}“</p>` : ''}
-${t.warum ? `<p class="wh"><b>Warum jetzt:</b> ${esc(txt(t.warum, 320))}</p>` : ''}
-${pts ? `<ul>${pts}</ul>` : ''}
-${t.evidenz ? `<p class="ev"><b>Evidenz:</b> ${esc(txt(t.evidenz, 160))}</p>` : ''}
-${src ? `<ol class="src">${src}</ol>` : ''}
-${recBox(t)}
-${skrBox(t)}
-${prodBox(t)}
-${t.notiz && !isOpen ? `<p class="nt"><b>Deine Notiz</b>${esc(txt(t.notiz, 2000))}</p>` : ''}
-${isOpen ? `<div class="ed"><textarea id="notiz-${esc(t.id)}" data-note="${esc(t.id)}" aria-label="Notiz zu ${esc(txt(t.titel, 60))}" placeholder="Was soll rein, welcher Blickwinkel, welche Quelle?">${esc(draft)}</textarea><div class="row"><button class="b gold" data-act="save">Notiz speichern</button><button class="b" data-act="cancel">Abbrechen</button></div></div>` : ''}
-<div class="row act">${vd}${dz}${tx}${A}${isOpen ? '' : `<button class="b" data-act="edit">${ICON.edit}Ergänzen</button>`}</div>
-<div class="meta"><span>${esc(von)}${t.erstellt ? ' · ' + esc(when(t.erstellt)) : ''}</span>${t.status !== 'neu' && t.entschieden ? `<span class="stt" style="--c:${SCOL[t.status]}">${esc(STAT[t.status])} ${esc(when(t.entschieden))}</span>` : ''}</div>
-</article>`;
-}
-function emptyState() {
-  const scout = agents().find(a => a.id === 'scout') || SCOUT_DEF, any = themen().size > 0;
-  if (S.tab === 'neu') {
-    const plan = scout.zeitplan ? ` ${esc(scout.zeitplan)}` : ' jede Nacht';
-    return `<div class="empty">${fig(scout, any ? 'fertig' : 'geplant')}<h3>${any ? 'Alles abgearbeitet' : 'Noch keine Vorschläge'}</h3><p>${any ? 'Neue Vorschläge kommen mit der nächsten Suche des Scouts.' : `Der Scout sucht${plan} und legt dann 10 Themen hier ab.`}${S.q ? ' Die Suche filtert gerade.' : ''}</p></div>`;
-  }
-  return `<div class="empty"><h3>Noch nichts hier</h3><p>${S.q ? 'Keine Treffer für die Suche.' : { freigegeben: 'Freigegebene Themen landen hier und sind die Warteschlange für die nächsten Videos.', verborgen: 'Verborgene Vorschläge bleiben hier, damit der Scout sie nicht erneut vorschlägt.', produziert: 'Themen, aus denen schon ein Video geworden ist.', alle: 'Sobald der Scout gesucht hat, stehen hier alle Themen.' }[S.tab]}</p></div>`;
-}
-const cardKey = new Map();
+let listKey = '';
 function renderList() {
-  renderTabs();
-  const wt = waitTxt() + '|' + skWaitTxt() + '|' + prWaitTxt() + '|' + prRunN() + '|' + (KS.mcp === null ? 0 : 1);
-  const L = $('#liste'), items = list(), act = document.activeElement, lock = act && L.contains(act) && act.tagName === 'TEXTAREA' ? act.closest('.card') : null;
-  if (!items.length) { if (!lock) { L.innerHTML = emptyState(); cardKey.clear(); } return; }
-  const keep = new Map([...L.querySelectorAll('.card')].map(el => [el.dataset.id, el]));
-  const frag = [];
-  items.forEach((t, i) => {
-    const k = JSON.stringify([t, S.open[t.id] || 0, S.tab, wt]), old = keep.get(t.id);
-    if (old && (cardKey.get(t.id) === k || old === lock)) { frag.push(old); old.style.setProperty('--i', 0); old.style.animation = 'none'; }
-    else { const tmp = document.createElement('div'); tmp.innerHTML = card(t, i); const el = tmp.firstElementChild; if (old) el.style.animation = 'none'; cardKey.set(t.id, k); frag.push(el); }
-  });
-  if (lock && !frag.includes(lock)) frag.unshift(lock);
-  [...L.children].forEach(el => { if (!frag.includes(el)) el.remove(); });
-  frag.forEach((el, i) => { if (L.children[i] !== el) { if (el === lock) return; L.insertBefore(el, L.children[i] || null); } });
+  const G = groups();
+  if (!TABS[S.tab]) S.tab = G.neu.length ? 'neu' : G.offen.length ? 'offen' : 'videos';
+  $('#tabs').innerHTML = Object.entries(TABS).map(([k, l]) => `<button type="button" role="tab" class="tab" data-tab="${k}" aria-selected="${S.tab === k}" tabindex="${S.tab === k ? 0 : -1}">${l}<b>${G[k].length}</b></button>`).join('');
+  const q = S.q.trim().toLowerCase();
+  const L = G[S.tab].filter(([id, t]) => !q || [t.titel, t.hook, t.warum, t.kategorie, t.notiz, vTitle(id)].join(' ').toLowerCase().includes(q));
+  const leer = { neu: ['Keine offenen Vorschläge', 'Drück oben auf „Neue Themen suchen“.'], offen: ['Nichts ausgewählt', 'Bei einem Vorschlag auf „Video machen“ drücken.'], videos: ['Noch kein Video', 'Hier liegen die fertigen Videos zum Ansehen und Herunterladen.'], weg: ['Nichts verborgen', 'Verborgene Vorschläge landen hier.'] }[S.tab];
+  const html = L.length ? L.slice(0, 60).map(([id, t]) => card(id, t, S.tab)).join('') : `<div class="empty">${fig({ form: 'eule', farbe: '#f5b83d', accessoire: 'keins' }, 'geplant')}<h3>${q ? 'Nichts gefunden' : leer[0]}</h3><p>${q ? 'Anderes Suchwort probieren.' : leer[1]}</p></div>`;
+  const key = html.replace(/\bid="f\d+[bgl]"|url\(#f\d+[bgl]\)/g, '');
+  if (key !== listKey) { listKey = key; const offen = [...$('#liste').querySelectorAll('details[open]')].map(d => d.closest('.card').dataset.id); $('#liste').innerHTML = html; offen.forEach(id => { const d = $(`#liste .card[data-id="${CSS.escape(id)}"] details`); if (d) d.open = true; }); }
 }
-function renderAll() { kickSync(); skSync(); renderStage(); renderLog(); renderList(); if (S.panel && S.panel.kind === 'dossier' && JSON.stringify(recOf(S.panel.id)) !== S.pk) drawPanel(); if (S.panel && S.panel.kind === 'text' && JSON.stringify(skrOf(S.panel.id)) !== S.tk) drawPanel(); if (S.panel && S.panel.kind === 'video' && JSON.stringify(prodOf(S.panel.id)) !== S.vk) drawPanel(); if (S.panel && S.panel.kind === 'agent' && tlKey(S.panel.id) !== S.tlK) drawPanel(); snap(); }
-
-// ---------- Aktionen ----------
-let undoFn = null, toastT = 0;
-function toast(msg, undo) {
-  $('#toastT').textContent = msg; $('#toastU').hidden = !undo; undoFn = undo || null; $('#toast').hidden = false;
-  clearTimeout(toastT); toastT = setTimeout(() => { $('#toast').hidden = true; undoFn = null; }, undo ? 7000 : 4000);
-}
-$('#toastU').addEventListener('click', async () => { const f = undoFn; $('#toast').hidden = true; undoFn = null; if (f) { try { await f(); } catch (e) { toast('Rückgängig ging nicht.'); } } });
-const VERB = { freigegeben: 'Freigegeben', verborgen: 'Verborgen', produziert: 'Als produziert markiert', neu: 'Zurück zu Neu' };
-async function setStatus(id, st) {
-  const t = themen().get(id); if (!t || !S.db) { toast('Keine Verbindung zur Datenbank.'); return; }
-  const prev = { status: t.status || 'neu', entschieden: t.entschieden ?? null };
-  try {
-    await S.db.doc('themen/' + id).update({ status: st, entschieden: st === 'neu' ? null : now() });
-    toast(`${VERB[st]}: ${txt(t.titel, 48)}`, () => S.db.doc('themen/' + id).update(prev));
-    if (st === 'freigegeben' && prev.status === 'neu') okChip();
-    if (st === 'freigegeben') armKick('freigabe');
-  } catch (e) { toast('Konnte nicht speichern (' + (e && e.code || 'Fehler') + ').'); renderList(); }
-}
-$('#liste').addEventListener('click', e => {
-  const b = e.target.closest('button[data-act]'); if (!b) return;
-  const el = b.closest('.card'), id = el && el.dataset.id, act = b.dataset.act; if (!id) return;
-  if (act === 'dossier') { openPanel('dossier', id); return; }
-  if (act === 'text') { openPanel('text', id); return; }
-  if (act === 'video') { openPanel('video', id); return; }
-  if (act === 'prstart') { b.disabled = true; prWunsch(id, 'karte').then(ok => { if (!ok) b.disabled = false; }); return; }
-  if (act === 'skstart') { b.disabled = true; fireSkript('karte').then(r => { toast(SKMSG[r] || SKMSG.fehler); if (!['ok', 'gerade', 'laeuft'].includes(r)) b.disabled = false; renderList(); }); return; }
-  if (act === 'edit') { S.open[id] = 1; S.drafts[id] = S.drafts[id] ?? (themen().get(id) || {}).notiz ?? ''; renderList(); const ta = document.getElementById('notiz-' + id); if (ta) { ta.focus(); ta.setSelectionRange(ta.value.length, ta.value.length); } snap(); return; }
-  if (act === 'cancel') { delete S.open[id]; delete S.drafts[id]; renderList(); snap(); return; }
-  if (act === 'save') {
-    const v = String(S.drafts[id] ?? '').trim().slice(0, 2000); if (!S.db) { toast('Keine Verbindung zur Datenbank.'); return; }
-    b.disabled = true;
-    S.db.doc('themen/' + id).update({ notiz: v, aktualisiert: now() }).then(() => { delete S.open[id]; delete S.drafts[id]; document.activeElement && document.activeElement.blur(); renderList(); snap(); toast(v ? 'Notiz gespeichert.' : 'Notiz entfernt.'); armKick('notiz'); }).catch(err => { b.disabled = false; toast('Konnte nicht speichern (' + (err && err.code || 'Fehler') + ').'); });
-    return;
-  }
-  if (STAT[act]) {
-    if (act === 'freigegeben' && S.tab === 'neu') { el.classList.add('stamp'); setTimeout(() => setStatus(id, act), 520); }
-    else { el.classList.add('weg'); setTimeout(() => setStatus(id, act), 300); }
-  }
-});
-$('#tabs').addEventListener('click', e => { const b = e.target.closest('[data-tab]'); if (!b) return; S.tab = b.dataset.tab; renderList(); snap(); });
-$('#tabs').addEventListener('keydown', e => { if (!/Arrow(Left|Right)/.test(e.key)) return; const ks = Object.keys(STAT), i = ks.indexOf(S.tab) + (e.key === 'ArrowRight' ? 1 : -1); S.tab = ks[(i + ks.length) % ks.length]; renderList(); snap(); const t = $(`#tabs [data-tab="${S.tab}"]`); t && t.focus(); });
-document.addEventListener('input', e => {
-  const el = e.target;
-  if (el.id === 'q') { S.q = el.value; renderList(); }
-  else if (el.id === 'tx-wunsch') S.tw = el.value;
-  else if (el.dataset.note) S.drafts[el.dataset.note] = el.value;
-  else if (el.id && el.id.startsWith('nt-')) S.neu[el.id.slice(3)] = el.value;
-  else if (el.name === 'ag-farbe' || (el.id && el.id.startsWith('ag-'))) { const k = el.name === 'ag-farbe' ? 'farbe' : el.id.slice(3); S.ag2[k] = el.value; const p = $('#agPrev'); if (p) p.innerHTML = fig({ name: S.ag2.name, form: S.ag2.form, farbe: S.ag2.farbe, accessoire: S.ag2.acc }, 'bereit'); }
-  snap();
-});
-
-// ---------- Panels ----------
-let lastFocus = null;
-function openPanel(kind, id) { lastFocus = document.activeElement; S.panel = { kind, id }; drawPanel(); $('#ov').hidden = false; const f = $('#pn input, #pn textarea, #pn select, #pn .b'); (f || $('#pn .x')).focus(); snap(); }
-// Video speichern: nur über die Fähigkeit „downloads“ (ein normaler Download-Link tut im Artefakt nichts)
-async function saveVideo(u, name) {
-  if (!S.dl || S.dlBusy || !/^\/_blob\/[A-Za-z0-9_-]+$|^https:\/\//.test(u || '')) return;
-  S.dlBusy = true;
-  try {
-    const r = await fetch(u); if (!r.ok) throw new Error('http');
-    const len = +r.headers.get('Content-Length') || 0, rd = r.body && r.body.getReader(); let blob;
-    if (rd) {
-      const parts = []; let got = 0;
-      for (;;) { const { done, value } = await rd.read(); if (done) break; parts.push(value); got += value.length;
-        $('#toastT').textContent = len ? `Video wird geladen … ${Math.round(got / len * 100)} %` : `Video wird geladen … ${(got / 1048576).toFixed(1)} MB`; $('#toastU').hidden = true; $('#toast').hidden = false; clearTimeout(toastT); }
-      blob = new Blob(parts, { type: 'video/mp4' });
-    } else blob = await r.blob();
-    $('#toastT').textContent = 'Bitte das Speichern bestätigen';
-    await S.dl.save({ filename: name, data: blob });
-    toast('Video gespeichert');
-  } catch (e) {
-    const c = e && e.code;
-    toast(c === 'declined' ? 'Download abgebrochen' : c === 'rate_limited' ? 'Es ist schon ein Download offen – bitte kurz warten' : c === 'host_unavailable' ? 'Diese App kann keine Dateien speichern – bitte im Browser öffnen' : 'Das Video konnte nicht geladen werden.');
-  } finally { S.dlBusy = false; }
-}
-function closePanel() { $('#ov').hidden = true; S.panel = null; $('#pn').innerHTML = ''; $('#pn').dataset.k = ''; snap(); lastFocus && lastFocus.focus && lastFocus.focus(); }
-const loading = new Set();
-async function loadDossier(id) {
-  if (!S.db || loading.has(id)) return;
-  loading.add(id);
-  const at = (recOf(id) || {}).aktualisiert || '';
-  try {
-    const s = await S.db.doc('dossiers/' + id).get();
-    const ex = s && (typeof s.exists === 'function' ? s.exists() : s.exists);
-    const data = s && ex !== false && typeof s.data === 'function' ? s.data() : null;
-    S.dos.set(id, data ? { at, data } : { at, miss: 1 });
-  } catch (e) { S.dos.set(id, { at, err: (e && e.code) || 'Fehler' }); }
-  loading.delete(id);
-  if (S.panel && S.panel.kind === 'dossier' && S.panel.id === id) drawPanel();
-}
-async function loadText(id) {
-  if (!S.db || loading.has('t:' + id)) return;
-  loading.add('t:' + id);
-  const at = (skrOf(id) || {}).aktualisiert || '';
-  try {
-    const s = await S.db.doc('sprechertexte/' + id).get();
-    const ex = s && (typeof s.exists === 'function' ? s.exists() : s.exists);
-    const data = s && ex !== false && typeof s.data === 'function' ? s.data() : null;
-    S.txt.set(id, data ? { at, data } : { at, miss: 1 });
-  } catch (e) { S.txt.set(id, { at, err: (e && e.code) || 'Fehler' }); }
-  loading.delete('t:' + id);
-  if (S.panel && S.panel.kind === 'text' && S.panel.id === id) drawPanel();
+function renderLog() {
+  const R = S.runs.slice(0, 10);
+  $('#log').innerHTML = R.length ? R.map(r => { const bad = r.ergebnis === 'fehler'; return `<li><span class="tag" style="--t:${bad ? '#ff6b6b' : r.agent === 'redakteur' ? '#f5b83d' : '#9aa0aa'}">${r.agent === 'redakteur' ? (r.art === 'THEMEN' ? 'Themen' : 'Video') : 'früher'}</span><span class="lt">${esc(txt(r.zusammenfassung || '', 200))}</span><time>${esc(when(r.ende || r.start))}</time></li>`; }).join('') : '<li class="none">Noch keine Einträge.</li>';
 }
 
-async function loadVideo(id) {
-  if (!S.db || loading.has('v:' + id)) return;
-  loading.add('v:' + id);
-  const at = (prodOf(id) || {}).aktualisiert || '';
-  try {
-    const s = await S.db.doc('videos/' + id).get();
-    const ex = s && (typeof s.exists === 'function' ? s.exists() : s.exists);
-    const data = s && ex !== false && typeof s.data === 'function' ? s.data() : null;
-    let pr = null;
-    try { const q = await S.db.doc('pruefungen/' + id).get(); const qx = q && (typeof q.exists === 'function' ? q.exists() : q.exists); pr = q && qx !== false && typeof q.data === 'function' ? q.data() : null; } catch (e) { }
-    S.vid.set(id, data ? { at, data, pr } : { at, miss: 1, pr });
-  } catch (e) { S.vid.set(id, { at, err: (e && e.code) || 'Fehler' }); }
-  loading.delete('v:' + id);
-  if (S.panel && S.panel.kind === 'video' && S.panel.id === id) drawPanel();
-}
-function videoHTML(t, p, c) {
-  const d = (c && c.data) || {}, v = blobUrl(p.vorschau || d.vorschau, p.vorschau_id || d.vorschau_id), cov = blobUrl(p.cover || d.cover, p.cover_id || d.cover_id), voll = blobUrl(d.voll || p.voll, d.voll_id || p.voll_id);
-  const k = d.kanal && typeof d.kanal === 'object' ? d.kanal : {}, st = d.stimme && typeof d.stimme === 'object' ? d.stimme : (p.stimme || {}), an = d.animation && typeof d.animation === 'object' ? d.animation : {}, mx = d.mix && typeof d.mix === 'object' ? d.mix : {};
-  const pct = x => +x > 0 ? (Math.round(+x * 1000) / 10).toLocaleString('de-DE') + ' %' : '';
-  const taf = Array.isArray(an.tafeln) ? an.tafeln.length : +p.tafeln || 0;
-  const rows = [
-    ['Dauer', +p.dauer > 0 ? Math.round(+p.dauer) + ' s' : ''],
-    ['Stimme', +st.mittel_asr > 0 ? `${pct(st.mittel_asr)} verständlich, schwächste Zeile ${pct(st.min_asr)}` : ''],
-    ['Animation', taf ? `${taf} Tafeln${an.grundfassung || p.grundfassung ? ', nur Grundfassung' : ''}` : ''],
-    ['Ton', Number.isFinite(+mx.lufs) && mx.lufs !== null && mx.lufs !== '' ? `${String(mx.lufs).replace('.', ',')} LUFS` + (mx.musik ? ` · Musik: ${String(mx.musik).replace(/^bibliothek:/, 'Bibliothek, ')}` : '') : ''],
-    ['Prüfer', p.pruefung && typeof p.pruefung === 'object' ? (p.pruefung.urteil === 'bestanden' ? 'bestanden' : 'Nacharbeit nötig') + (+p.pruefung.fehler ? ` · ${+p.pruefung.fehler} Fehler` : '') + (+p.pruefung.warnungen ? ` · ${+p.pruefung.warnungen} Hinweise` : '') + (p.pruefung.nacharbeit_erfolgt ? ' · einmal nachgebessert' : '') : ''],
-    ['Fertig', when(p.aktualisiert)],
-    ['Größe', +d.groesse_mb > 0 ? String(d.groesse_mb).replace('.', ',') + ' MB' : '']
-  ].filter(r => r[1]);
-  const hw = arr(an.hinweise, 6).map(h => `<li>${esc(txt(h, 200))}</li>`).join('');
-  const tags = arr(k.tags, 10).map(x => `<span>#${esc(String(x).replace(/^#/, ''))}</span>`).join('');
-  const kap = arr(k.chapters, 10).map(x => `<li>${esc(String(Math.floor((+x.t || 0) / 60)) + ':' + String(Math.round(+x.t || 0) % 60).padStart(2, '0'))} ${esc(txt(x.l, 60))}</li>`).join('');
-  const frei = ['freigegeben', 'produziert'].includes((themen().get(S.panel.id) || {}).status);
-  const name = 'datenblatt-' + String(S.panel.id).replace(/[^a-z0-9-]/gi, '') + '.mp4';
-  const info = c && c.err ? `<p class="hint">Details nicht geladen (${esc(c.err)}). <button class="b sm" type="button" data-p="reload-v">Erneut laden</button></p>` : !c ? '<p class="hint" role="status">Details werden geladen …</p>' : '';
-  return `<div class="dz-k vd-k"><span class="lb">VIDEO</span>${p.abgenommen ? '<span class="ab2">ABGENOMMEN</span>' : ''}${prLive(p) ? '<span class="wn">Neue Fassung in Arbeit</span>' : ''}</div>
-<h2 id="pnH" class="vh">${esc(txt(p.titel || k.title || t.titel || 'Video', 140))}</h2>
-${v ? `<div class="vp"><video controls playsinline preload="metadata"${cov ? ` poster="${esc(cov)}"` : ''} src="${esc(v)}"></video></div>` : '<p class="hint">Für dieses Thema gibt es noch kein Video.</p>'}
-<div class="row" style="margin-top:14px">${frei && !p.abgenommen && v ? `<button class="b ok" type="button" data-p="abnehmen">${ICON.ok}Abnehmen</button>` : ''}${voll && S.dl ? `<button class="b" type="button" data-p="dl-video" data-u="${esc(voll)}" data-n="${esc(name)}">${ICON.dl}Herunterladen</button>` : ''}${!prLive(p) ? `<button class="b" type="button" data-p="prneu">${ICON.redo}Neu produzieren</button>` : ''}</div>
-${p.hinweis ? `<p class="kern"><b>HINWEIS</b>${esc(txt(p.hinweis, 400))}</p>` : ''}
-${rows.length ? `<dl>${rows.map(([a, b]) => `<dt>${a}</dt><dd>${esc(b)}</dd>`).join('')}</dl>` : ''}
-${prfHTML(p, c)}
-${hw ? `<h3 class="tlh">Hinweise von Animation</h3><ul class="pl">${hw}</ul>` : ''}
-${info}
-${k.title || k.desc ? `<section class="kv"><h3>Für den Kanal</h3>${k.title ? `<p><b>${esc(txt(k.title, 140))}</b></p>` : ''}${k.desc ? `<p>${esc(txt(k.desc, 900))}</p>` : ''}${kap ? `<ol class="kap">${kap}</ol>` : ''}${tags ? `<div class="tg">${tags}</div>` : ''}<div class="row" style="margin-top:12px"><button class="b" type="button" data-p="cp-kanal">${ICON.copy}Beschreibung kopieren</button></div></section>` : ''}
-<p class="hint">Privat: Das Video ist nur auf dieser Seite zu sehen. In den öffentlichen Kanal kommt es erst nach deiner Abnahme. Der Agent Kanal ist noch in Planung; bis dahin stellt Claude abgenommene Videos auf deinen Wunsch ein.</p>`;
-}
-// Prüfbericht: Urteil, Fehler mit Korrektur, Hinweise, Kontaktbögen
-function prfHTML(p, c) {
-  const r = (c && c.pr) || null, z = p.pruefung && typeof p.pruefung === 'object' ? p.pruefung : null;
-  if (!r && !z) return '';
-  const sp = r && r.sichtpruefung && typeof r.sichtpruefung === 'object' ? r.sichtpruefung : {};
-  const ok = (r ? r.urteil : z.urteil) === 'bestanden';
-  const F = [...arr(r && r.fehler, 12).map(f => ({ w: f.wo || f.bereich, x: f.was })), ...arr(sp.fehler, 12).map(f => ({ w: [f.zeile, f.t != null ? (String(f.t).replace('.', ',') + ' s') : ''].filter(Boolean).join(' · ') || f.art, x: f.was + (f.korrektur ? ' → ' + f.korrektur : '') }))];
-  const W = [...arr(r && r.warnungen, 8).map(w => w.was), ...arr(sp.warnungen, 6)].filter(Boolean);
-  const B = arr(r && r.boegen, 4).map(b => blobUrl(b && b.url, b && b.id)).filter(Boolean);
-  const zs = sp.zusammenfassung || (z && z.zusammenfassung) || '';
-  return `<section class="pfb ${ok ? 'ok' : 'no'}"><h3>Prüfer: ${ok ? 'bestanden' : 'Nacharbeit nötig'}</h3>${zs ? `<p>${esc(txt(zs, 400))}</p>` : ''}${F.length ? `<ul class="pl">${F.map(f => `<li>${f.w ? `<b>${esc(txt(f.w, 40))}</b> ` : ''}${esc(txt(f.x, 260))}</li>`).join('')}</ul>` : ''}${W.length ? `<details><summary>${W.length} Hinweise</summary><ul class="pl">${W.map(w => `<li>${esc(txt(w, 220))}</li>`).join('')}</ul></details>` : ''}${B.length ? `<div class="pfg">${B.map((u, i) => `<a href="${esc(u)}" target="_blank" rel="noopener"><img src="${esc(u)}" alt="Kontaktbogen ${i + 1}: Standbilder je Zeile" loading="lazy"></a>`).join('')}</div>` : ''}</section>`;
-}
-const PRMSG = { ok: 'Eine Produktion ist gestartet. Ein Video braucht etwa 1,5 bis 2 Stunden.', laeuft: `Es laufen schon ${PR_MAX} Produktionen. Dein Video kommt danach dran.`, gerade: 'Die Produktion wurde gerade schon gestartet.', aus: 'Starten geht hier nicht. Die Produktion startet alle 4 Stunden von selbst.', erlaubnis: 'claude.ai braucht einmal deine Erlaubnis. Tippe noch einmal auf den Knopf.', offen: 'Die Antwort kam nicht an. Schau in ein paar Minuten, ob Stimme arbeitet.', fehler: 'Die Produktion konnte nicht starten. Sie startet alle 4 Stunden von selbst.' };
-// Nur die eigenen Felder schreiben. Welche Produktion woran arbeitet, steht in produktion/<id> (Anmeldung pro Thema).
-async function prCtl(o) { const d = S.db.doc('steuerung/produktion'); try { await d.update(o); } catch (e) { await d.set(o); } }
-async function fireProd(anlass) {
-  const a = prA(); if (!a || !prOn() || !S.db) return 'aus';
-  if (prVoll()) return 'laeuft';
-  const c = S.ctl.get('produktion') || {}, t0 = Date.parse(c.angestossen || '');
-  if (t0 && Date.now() - t0 < LOCK_MS && String(c.g0 ?? '') === String(a.gestartet || '')) return 'gerade';
-  const m = await mcpReady(); if (!m) return 'aus';
-  const g0 = String(a.gestartet || '');
-  try { await prCtl({ angestossen: now(), anlass, g0 }); } catch (e) { }
-  try { await m.callTool(SRV, 'fire_trigger', { trigger_id: a.trigger }); setTimeout(renderList, LOCK_MS + 1000); return 'ok'; }
-  catch (e) {
-    const code = (e && e.code) || 'upstream_error';
-    const offen = ['server_unavailable', 'cancelled'].includes(code) || (code === 'upstream_error' && !e.retryable);
-    if (!offen) prCtl({ angestossen: null, anlass: 'fehler: ' + code, g0 }).catch(() => { });
-    return offen ? 'offen' : ['approval_required', 'consent_required', 'not_in_manifest'].includes(code) ? 'erlaubnis' : 'fehler';
-  }
-}
-async function prWunsch(id, anlass) {
-  const t = themen().get(id) || {}, p = prodOf(id); if (!S.db) { toast('Keine Verbindung zur Datenbank.'); return false; }
-  try {
-    if (p) await S.db.doc('produktion/' + id).update({ stand: 'wunsch', angefragt: now() });
-    else await S.db.doc('produktion/' + id).set({ thema: id, titel: (skrOf(id) || {}).videotitel || t.titel || '', stand: 'wunsch', angefragt: now() });
-  } catch (err) { toast('Konnte nicht speichern (' + (err && err.code || 'Fehler') + ').'); return false; }
-  const r = await fireProd(anlass);
-  toast(r === 'ok' ? PRMSG.ok : r === 'laeuft' ? PRMSG.laeuft : r === 'gerade' ? PRMSG.gerade : r === 'erlaubnis' ? PRMSG.erlaubnis : r === 'offen' ? PRMSG.offen : 'Angefragt. Die Produktion holt das Video im nächsten Lauf, spätestens nachts.');
-  renderList(); return true;
-}
-function prPanel(qn) {
-  if (!prOn()) return '';
-  const can = KS.mcp !== null && qn > 0 && !prVoll() && !prKick();
-  const n = prRunN();
-  const st = KS.mcp === null ? ` Starten geht von hier aus nicht (${esc(KS.why || 'unbekannt')}).` : '';
-  return `<p class="hint" style="margin:14px 0 0">Stimme, Animation, Mix und Prüfer arbeiten als Kette. Sie starten direkt nach Skript mit einem Video. Danach startet die Produktion alle 4 Stunden von selbst und macht jedes Mal bis zu drei Videos, bis alle freigegebenen Texte vertont sind. Du musst nichts drücken. Ein Knopfdruck startet nur zusätzlich eine weitere Produktion, bis zu ${PR_MAX} gleichzeitig, jede an einem anderen Thema. Ein Video braucht etwa 1,5 bis 2 Stunden.${n ? ` Gerade ${n === 1 ? 'läuft 1 Produktion' : 'laufen ' + n + ' Produktionen'}.` : ''}${st}</p>${can ? `<div class="row" style="margin-top:12px"><button class="b ok" type="button" data-p="prstart">Jetzt produzieren (${qn})</button></div>` : ''}`;
-}
 const qref = q => { const a = (Array.isArray(q) ? q : []).map(n => Math.round(+n)).filter(n => n > 0).slice(0, 6); return a.length ? `<span class="qn">[${a.join(', ')}]</span>` : ''; };
 const arr = (x, n) => (Array.isArray(x) ? x : []).filter(v => v != null).slice(0, n);
 function dossierHTML(t, r, d, still) {
@@ -960,7 +656,7 @@ function dossierHTML(t, r, d, still) {
   return `<article class="dz${still ? ' still' : ''}">
 <div class="dz-k"><span class="lb">DOSSIER</span>${t.kategorie ? `<span class="kat" style="--k:${col(KAT[t.kategorie], '#9aa0aa')}">${esc(txt(t.kategorie, 24))}</span>` : ''}${u ? `<span class="stamp2" style="--u:${u[1]}">${u[2]}</span>` : ''}</div>
 <h2 id="pnH">${esc(txt(d.titel || t.titel || 'Dossier', 140))}</h2>
-<p class="meta2">Recherchiert von Fakten${d.aktualisiert || r.aktualisiert ? ' · ' + esc(when(d.aktualisiert || r.aktualisiert)) : ''}${nq ? ` · ${nq} Quellen` : ''}${u ? ` · Evidenz ${u[3]}` : ''}</p>
+<p class="meta2">Recherche${d.aktualisiert || r.aktualisiert ? ' · ' + esc(when(d.aktualisiert || r.aktualisiert)) : ''}${nq ? ` · ${nq} Quellen` : ''}${u ? ` · Evidenz ${u[3]}` : ''}</p>
 ${d.fazit ? `<p class="lead">${esc(txt(d.fazit, 700))}</p>` : ''}
 ${d.kernbotschaft ? `<p class="kern"><b>MERKE</b>${esc(txt(d.kernbotschaft, 220))}</p>` : ''}
 ${sec('Faktencheck des Vorschlags', check && `<ul class="ck">${check}</ul>`)}
@@ -972,7 +668,7 @@ ${sec('Grenzen und Vorsicht', li(d.grenzen, 6, 300) && `<ul class="pl">${li(d.gr
 ${sec('Bildideen', li(d.bildideen, 5, 260) && `<ul class="pl">${li(d.bildideen, 5, 260)}</ul>`)}
 ${sec('Offene Fragen', li(d.offen, 5, 260) && `<ul class="pl">${li(d.offen, 5, 260)}</ul>`)}
 ${sec('Quellen', qs && `<ol class="ql">${qs}</ol>`)}
-<div class="acts">${r.stand === 'wunsch' ? '<span class="b" aria-disabled="true">Neue Recherche angefragt</span>' : `<button class="b" type="button" data-p="nochmal">${ICON.redo}Neu recherchieren</button>`}<button class="b gold" type="button" data-p="close">Schließen</button></div>
+<div class="acts"><button class="b gold" type="button" data-p="close">Schließen</button></div>
 </article>`;
 }
 const emph = s => esc(s).replace(/\*([^*]+)\*/g, '<em>$1</em>');
@@ -994,416 +690,304 @@ function textHTML(t, k, d, still) {
   return `<article class="dz tx${still ? ' still' : ''}">
 <div class="dz-k tx-k"><span class="lb">SPRECHERTEXT</span>${t.kategorie ? `<span class="kat" style="--k:${col(KAT[t.kategorie], '#9aa0aa')}">${esc(txt(t.kategorie, 24))}</span>` : ''}${dauer ? `<span class="stamp2" style="--u:#ff8a65">≈ ${dauer} S</span>` : ''}</div>
 <h2 id="pnH">${esc(txt(d.videotitel || t.titel || 'Sprechertext', 140))}</h2>
-<p class="meta2">Geschrieben von Skript${d.aktualisiert ? ' · ' + esc(when(d.aktualisiert)) : ''}${w ? ` · ${w} Wörter` : ''}${d.dossier ? ' · nach dem Dossier vom ' + esc(when(d.dossier)) : ''}</p>
+<p class="meta2">Sprechertext${d.aktualisiert ? ' · ' + esc(when(d.aktualisiert)) : ''}${w ? ` · ${w} Wörter` : ''}${d.dossier ? ' · nach dem Dossier vom ' + esc(when(d.dossier)) : ''}</p>
 ${d.aenderung ? `<p class="lead">Neu geschrieben: ${esc(txt(d.aenderung, 260))}</p>` : ''}
-${k.stand === 'wunsch' ? '<p class="kern"><b>ANGEFRAGT</b>Skript schreibt diesen Text neu.</p>' : ''}
 ${sz}
 ${sec('Vorsicht beim Texten', vs && `<ul class="pl">${vs}</ul>`)}
 ${sec('Aussprache', au && `<ul class="pl">${au}</ul>`)}
 ${sec('Beschreibung und Tags', (d.beschreibung || tg) ? `${d.beschreibung ? `<p style="margin:0">${esc(txt(d.beschreibung, 900))}</p>` : ''}${tg ? `<div class="tg">${tg}</div>` : ''}` : '')}
 ${sec('Quellen', qs && `<ol class="ql">${qs}</ol>`)}
-<div class="acts"><button class="b gold" type="button" data-p="cp-text">${ICON.copy}Text kopieren</button><button class="b" type="button" data-p="cp-json">${ICON.copy}script.json kopieren</button>${d.beschreibung ? `<button class="b" type="button" data-p="cp-desc">${ICON.copy}Beschreibung kopieren</button>` : ''}<button class="b dz-b" type="button" data-p="to-dossier">${ICON.doc}Dossier</button></div>
-${k.stand === 'wunsch' || (k.stand === 'laeuft' && skRun()) ? '' : `<div class="tx-w"><label for="tx-wunsch">Neu schreiben lassen <span>optional: Was soll anders werden?</span><textarea id="tx-wunsch" rows="2" maxlength="200" placeholder="z. B. kürzer, mehr zum Mechanismus, anderer Hook">${esc(S.tw)}</textarea></label><div class="row" style="margin-top:10px"><button class="b" type="button" data-p="neutext">${ICON.redo}Neu schreiben</button></div></div>`}
+<div class="acts"><button class="b gold" type="button" data-p="cp-text">${ICON.copy}Text kopieren</button>${d.beschreibung ? `<button class="b" type="button" data-p="cp-desc">${ICON.copy}Beschreibung kopieren</button>` : ''}<button class="b dz-b" type="button" data-p="dossier">${ICON.doc}Dossier</button></div>
 </article>`;
 }
+function videoHTML(id, d) {
+  const p = prodOf(id) || {}, t = thema(id);
+  const v = blobUrl(d.vorschau || p.vorschau, d.vorschau_id || p.vorschau_id), cov = blobUrl(d.cover || p.cover, d.cover_id || p.cover_id), voll = blobUrl(d.voll || p.voll, d.voll_id || p.voll_id);
+  const k = d.kanal && typeof d.kanal === 'object' ? d.kanal : {}, z = d.pruefung || p.pruefung || null;
+  const F = arr(z && z.fehlerliste, 12).map(f => ({ w: f.wo || f.bereich, x: f.was })), W = arr(z && z.hinweise, 10).filter(Boolean);
+  const ok = z && z.urteil === 'bestanden';
+  const rows = [['Dauer', +(d.dauer || p.dauer) > 0 ? Math.round(+(d.dauer || p.dauer)) + ' s' : ''], ['Folge', d.folge || p.folge || ''], ['Größe', +d.groesse_mb > 0 ? String(d.groesse_mb).replace('.', ',') + ' MB' : ''], ['Fertig', when(d.aktualisiert || p.aktualisiert)]].filter(r => r[1]);
+  const tags = arr(k.tags, 10).map(x => `<span>#${esc(String(x).replace(/^#/, ''))}</span>`).join('');
+  return `<div class="dz-k vd-k"><span class="lb">VIDEO</span></div>
+<h2 id="pnH" class="vh">${esc(vTitle(id))}</h2>
+${v ? `<div class="vp"><video controls playsinline preload="metadata"${cov ? ` poster="${esc(cov)}"` : ''} src="${esc(v)}"></video></div>` : '<p class="hint">Für dieses Thema gibt es noch kein Video.</p>'}
+<div class="row" style="margin-top:14px">${voll && S.dl ? `<button class="b gold" type="button" data-p="laden">${ICON.dl}Herunterladen</button>` : ''}${dosInfo(id) ? `<button class="b" type="button" data-p="dossier">${ICON.doc}Dossier</button>` : ''}${txtInfo(id) ? `<button class="b" type="button" data-p="text">${ICON.mic}Text</button>` : ''}<button class="b" type="button" data-p="machen"${busy() ? ' disabled' : ''}>${ICON.redo}Neu produzieren</button></div>
+${z ? `<section class="pfb ${ok ? 'ok' : 'no'}"><h3>Prüfung: ${ok ? 'bestanden' : 'mit offenen Punkten'}</h3>${z.zusammenfassung ? `<p>${esc(txt(z.zusammenfassung, 500))}</p>` : ''}${F.length ? `<ul class="pl">${F.map(f => `<li>${f.w ? `<b>${esc(txt(f.w, 40))}</b> ` : ''}${esc(txt(f.x, 260))}</li>`).join('')}</ul>` : ''}${W.length ? `<details><summary>${W.length} ${W.length === 1 ? 'Hinweis' : 'Hinweise'}</summary><ul class="pl">${W.map(w => `<li>${esc(txt(w, 220))}</li>`).join('')}</ul></details>` : ''}</section>` : ''}
+${rows.length ? `<dl>${rows.map(([a, b]) => `<dt>${a}</dt><dd>${esc(b)}</dd>`).join('')}</dl>` : ''}
+${k.title || k.desc ? `<section class="kv"><h3>Zum Hochladen</h3>${k.title ? `<p><b>${esc(txt(k.title, 140))}</b></p>` : ''}${k.desc ? `<p>${esc(txt(k.desc, 900))}</p>` : ''}${tags ? `<div class="tg">${tags}</div>` : ''}<div class="row" style="margin-top:12px"><button class="b" type="button" data-p="cp-kanal">${ICON.copy}Beschreibung kopieren</button></div></section>` : ''}`;
+}
+
 async function copyText(s) {
   try { if (navigator.clipboard && navigator.clipboard.writeText) { await navigator.clipboard.writeText(s); return true; } } catch (e) { }
   try { const ta = document.createElement('textarea'); ta.value = s; ta.setAttribute('readonly', ''); ta.style.cssText = 'position:fixed;left:-9999px;top:0;opacity:0'; document.body.appendChild(ta); ta.select(); const ok = document.execCommand('copy'); ta.remove(); return !!ok; } catch (e) { return false; }
 }
-function drawPanel() {
-  const P = S.panel, pn = $('#pn'); if (!P) return;
-  const pk = P.kind + ':' + P.id, again = pn.dataset.k === pk, top = again ? pn.scrollTop : 0;
-  pn.dataset.k = pk; pn.classList.toggle('wide', P.kind === 'dossier' || P.kind === 'text' || P.kind === 'video');
-  const X = '<button class="x" type="button" data-p="close" aria-label="Schließen"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19" stroke="currentColor" stroke-width="3"/></svg></button>';
-  if (P.kind === 'agent') {
-    const a = S.ag.get(P.id); if (!a) { closePanel(); return; }
-    const st = stateOf(a), [lab, lc] = labOf(a, st), rid = STEP.includes(P.id) ? 'produktion' : P.id, runs = S.runs.filter(r => r.agent === rid).slice(0, 5), qn = a.status === 'aktiv' && QUEUE[P.id] ? QUEUE[P.id]() : null;
-    S.tlK = tlKey(P.id); if (!again) { S.tlA = null; S.tlOut.clear(); S.hand = null; }
-    pn.innerHTML = `${X}<div class="hero">${fig(a, st)}<div><h2 id="pnH">${esc(a.name)}</h2><p style="margin:0;font-weight:800">${esc(a.rolle || '')}</p><p class="stt" style="--c:${lc};margin:6px 0 0">${lab}</p></div></div>
-${a.beschreibung ? `<p>${esc(a.beschreibung)}</p>` : ''}
-<dl>${a.zeitplan ? `<dt>Zeitplan</dt><dd>${esc(a.zeitplan)}</dd>` : ''}${a.zuletzt ? `<dt>Zuletzt</dt><dd>${esc(when(a.zuletzt))}</dd>` : ''}${a.nachricht ? `<dt>Meldung</dt><dd>${esc(a.nachricht)}</dd>` : ''}${qn !== null ? `<dt>Warteschlange</dt><dd>${qn} ${qn === 1 ? 'Thema' : 'Themen'}</dd>` : ''}${P.id === 'fakten' ? `<dt>Dossiers</dt><dd>${[...S.rec.values()].filter(r => URT[r.urteil]).length}</dd>` : ''}${P.id === 'skript' ? `<dt>Texte</dt><dd>${[...S.skr.values()].filter(k => +k.dauer > 0).length}</dd>` : ''}<dt>Art</dt><dd>${a.art === 'mensch' ? 'Du (Freigabe)' : a.status === 'aktiv' ? 'Aktiver Agent' : 'Geplant, arbeitet noch nicht selbst'}</dd></dl>
-${a.status === 'aktiv' ? tlHTML(P.id) : ''}
-${P.id === 'fakten' ? kickPanel(qn) : P.id === 'skript' ? skPanel(qn) : P.id === 'stimme' ? prPanel(qn) : (P.id === 'animation' || P.id === 'mix') && a.status === 'aktiv' ? '<p class="hint" style="margin:14px 0 0">Arbeitet in einer Kette mit Stimme, Animation und Mix. Gestartet wird sie über Stimme oder direkt nach Skript.</p>' : ''}
-${runs.length ? `<h3 class="tlh">Letzte Läufe</h3><ol class="runs">${runs.map(r => `<li>${esc(when(r.ende || r.start))}: ${esc(r.zusammenfassung || `${r.gewaehlt ?? '?'} Themen aus ${r.kandidaten ?? '?'} Kandidaten`)}</li>`).join('')}</ol>` : ''}
-${a.status !== 'aktiv' && a.art !== 'mensch' ? `<p class="hint">Damit ${esc(a.name)} wirklich arbeitet, richtet Claude ihn mit dir ein: Aufgabe, Zeitplan und Zugriff auf diese Seite.</p><div class="row" style="margin-top:12px"><button class="b warn" type="button" data-p="del">Entfernen</button></div>` : ''}`;
-  } else if (P.kind === 'neuer-agent') {
-    const v = S.ag2, F = { rund: 'Rund', eule: 'Eule', tropfen: 'Tropfen', kapsel: 'Kapsel', wuerfel: 'Würfel', geist: 'Geist' }, AC = { lupe: 'Lupe', kolben: 'Kolben', rolle: 'Schriftrolle', mikro: 'Mikrofon', pinsel: 'Pinsel', kopfhoerer: 'Kopfhörer', stempel: 'Stempel', handy: 'Handy', lampe: 'Stirnlampe', keins: 'Nichts' };
-    const SW = ['#2ec4b6', '#ff8a65', '#c86bfa', '#4d9fff', '#ff5fa2', '#8bd450', '#5ad1ff', '#f5b83d', '#ff6b6b', '#eef0f3'];
-    pn.innerHTML = `${X}<h2 id="pnH">Neuer Agent</h2><div class="hero"><div id="agPrev">${fig({ form: v.form, farbe: v.farbe, accessoire: v.acc }, 'bereit')}</div><p class="hint" style="flex:1 1 200px;margin:0">Er startet als geplant und schläft, bis Claude ihn mit Aufgabe und Zeitplan einrichtet.</p></div>
-<form id="agForm"><label for="ag-name">Name<input id="ag-name" type="text" maxlength="14" required value="${esc(v.name)}" placeholder="z. B. Faktencheck"></label>
-<label for="ag-rolle">Aufgabe<input id="ag-rolle" type="text" maxlength="40" value="${esc(v.rolle)}" placeholder="z. B. Prüft Quellen der freigegebenen Themen"></label>
-<div class="two"><label for="ag-form">Körper<select id="ag-form">${Object.entries(F).map(([k, l]) => `<option value="${k}"${v.form === k ? ' selected' : ''}>${l}</option>`).join('')}</select></label>
-<label for="ag-acc">Werkzeug<select id="ag-acc">${Object.entries(AC).map(([k, l]) => `<option value="${k}"${v.acc === k ? ' selected' : ''}>${l}</option>`).join('')}</select></label></div>
-<fieldset style="border:0;padding:0;margin:12px 0 0"><legend style="font-weight:800">Farbe</legend><div class="sw">${SW.map((c, i) => `<label><input type="radio" name="ag-farbe" id="ag-farbe-${i}" value="${c}"${v.farbe === c ? ' checked' : ''}><span style="--c:${c}" title="${c}"></span></label>`).join('')}</div></fieldset>
-<label for="ag-text">Beschreibung<textarea id="ag-text" rows="3" maxlength="400" placeholder="Was soll der Agent tun, wie oft, was legt er hier ab?">${esc(v.text)}</textarea></label>
-<div class="row" style="margin-top:16px"><button class="b gold" type="submit">Agent anlegen</button><button class="b" type="button" data-p="close">Abbrechen</button></div></form>`;
-  } else if (P.kind === 'neues-thema') {
-    const v = S.neu;
-    pn.innerHTML = `${X}<h2 id="pnH">Eigenes Thema</h2><p class="hint" style="margin-top:4px">Landet direkt bei den freigegebenen Themen.</p>
-<form id="ntForm"><label for="nt-titel">Titel<input id="nt-titel" type="text" maxlength="110" required value="${esc(v.titel)}" placeholder="z. B. Wie Schilddrüsenhormone den Grundumsatz steuern"></label>
-<label for="nt-hook">Hook <span>erster Satz im Video, optional</span><input id="nt-hook" type="text" maxlength="180" value="${esc(v.hook)}"></label>
-<label for="nt-kat">Bereich<select id="nt-kat">${Object.keys(KAT).map(k => `<option${v.kat === k ? ' selected' : ''}>${esc(k)}</option>`).join('')}</select></label>
-<label for="nt-notiz">Notiz <span>optional</span><textarea id="nt-notiz" rows="3" maxlength="2000">${esc(v.notiz)}</textarea></label>
-<div class="row" style="margin-top:16px"><button class="b gold" type="submit">Thema speichern</button><button class="b" type="button" data-p="close">Abbrechen</button></div></form>`;
-  } else if (P.kind === 'dossier') {
-    const t = themen().get(P.id) || {}, r = recOf(P.id) || {}, c = S.dos.get(P.id);
-    S.pk = JSON.stringify(recOf(P.id));
-    if (!c || c.at !== (r.aktualisiert || '')) loadDossier(P.id);
-    const d = c && c.data;
-    pn.innerHTML = X + (d ? dossierHTML(t, r, d, again)
-      : c && c.miss ? `<h2 id="pnH">Noch kein Dossier</h2><p>${r.stand === 'laeuft' ? 'Fakten recherchiert dieses Thema gerade. Das Dossier erscheint hier, sobald es fertig ist.' : 'Für dieses Thema gibt es noch keine Recherche. Fakten nimmt freigegebene Themen kurz nach der Freigabe dran, spätestens nachts.'}</p><div class="row" style="margin-top:16px"><button class="b gold" type="button" data-p="close">Schließen</button></div>`
-      : c && c.err ? `<h2 id="pnH">Dossier nicht geladen</h2><p>Die Verbindung hat nicht geklappt (${esc(c.err)}).</p><div class="row" style="margin-top:16px"><button class="b gold" type="button" data-p="reload">Erneut laden</button><button class="b" type="button" data-p="close">Schließen</button></div>`
-      : `<div class="dz-k"><span class="lb">DOSSIER</span></div><h2 id="pnH" style="font:900 24px/1.2 var(--fn);margin:8px 48px 4px 0">${esc(txt(t.titel || 'Dossier', 140))}</h2><p class="hint" role="status">Dossier wird geladen …</p><div class="skel"></div><div class="skel s2"></div><div class="skel s3"></div><div class="skel s2"></div>`);
-  } else if (P.kind === 'text') {
-    const t = themen().get(P.id) || {}, k = skrOf(P.id) || {}, c = S.txt.get(P.id);
-    S.tk = JSON.stringify(skrOf(P.id));
-    if (!c || c.at !== (k.aktualisiert || '')) loadText(P.id);
-    const d = c && c.data;
-    pn.innerHTML = X + (d ? textHTML(t, k, d, again)
-      : c && c.miss ? `<h2 id="pnH">Noch kein Text</h2><p>${k.stand === 'laeuft' ? 'Skript schreibt diesen Text gerade. Er erscheint hier, sobald er fertig ist.' : 'Für dieses Thema gibt es noch keinen Sprechertext. Skript schreibt ihn direkt nach der Recherche von Fakten.'}</p><div class="row" style="margin-top:16px"><button class="b gold" type="button" data-p="close">Schließen</button></div>`
-      : c && c.err ? `<h2 id="pnH">Text nicht geladen</h2><p>Die Verbindung hat nicht geklappt (${esc(c.err)}).</p><div class="row" style="margin-top:16px"><button class="b gold" type="button" data-p="reload-t">Erneut laden</button><button class="b" type="button" data-p="close">Schließen</button></div>`
-      : `<div class="dz-k tx-k"><span class="lb">SPRECHERTEXT</span></div><h2 id="pnH" style="font:900 24px/1.2 var(--fn);margin:8px 48px 4px 0">${esc(txt(t.titel || 'Sprechertext', 140))}</h2><p class="hint" role="status">Text wird geladen …</p><div class="skel"></div><div class="skel s2"></div><div class="skel s3"></div>`);
-  } else if (P.kind === 'video') {
-    const t = themen().get(P.id) || {}, p = prodOf(P.id) || {}, c = S.vid.get(P.id);
-    S.vk = JSON.stringify(prodOf(P.id));
-    if (!c || c.at !== (p.aktualisiert || '')) loadVideo(P.id);
-    const old = again ? pn.querySelector('.vp video') : null;
-    pn.innerHTML = X + videoHTML(t, p, c);
-    if (old) { const nv = pn.querySelector('.vp video'); if (nv && nv.getAttribute('src') === old.getAttribute('src')) nv.replaceWith(old); }
-  }
-  if (top) pn.scrollTop = top;
+
+// ---------- Panels ----------
+let lastFocus = null;
+const loading = new Set();
+function openPanel(kind, id) {
+  if (!S.panel) lastFocus = document.activeElement;
+  S.panel = { kind, id }; drawPanel(); $('#ov').hidden = false;
+  const f = $('#pn textarea, #pn input, #pn .big') || $('#pn .x'); if (f) f.focus({ preventScroll: true }); snap();
 }
+function closePanel() { $('#ov').hidden = true; S.panel = null; $('#pn').innerHTML = ''; snap(); if (lastFocus && lastFocus.focus) lastFocus.focus(); }
+async function lade(map, coll, id, key) {
+  if (!S.db || loading.has(key + id)) return;
+  loading.add(key + id);
+  try {
+    const s = await S.db.doc(coll + '/' + id).get(), ex = s && (typeof s.exists === 'function' ? s.exists() : s.exists);
+    const data = s && ex !== false && typeof s.data === 'function' ? s.data() : null;
+    map.set(id, data ? { data } : { miss: 1 });
+  } catch (e) { map.set(id, { err: (e && e.code) || 'Fehler' }); }
+  loading.delete(key + id);
+  if (S.panel && S.panel.id === id) drawPanel();
+}
+const X = '<button type="button" class="x" data-p="close" aria-label="Schließen">✕</button>';
+const warte = (kopf, c, was) => c && c.err ? `<h2 id="pnH">${was} nicht geladen</h2><p>Die Verbindung hat nicht geklappt (${esc(c.err)}).</p><div class="row"><button class="b gold" type="button" data-p="reload">Erneut laden</button></div>`
+  : c && c.miss ? `<h2 id="pnH">Noch kein Eintrag</h2><p>${was} gibt es für dieses Thema noch nicht.</p>` : `<div class="dz-k"><span class="lb">${kopf}</span></div><h2 id="pnH">${was} wird geladen …</h2><div class="skel"></div><div class="skel s2"></div><div class="skel s3"></div>`;
+function drawPanel() {
+  const P = S.panel; if (!P) return;
+  const pn = $('#pn'), id = P.id; let h = '', wide = false;
+  if (P.kind === 'machen') {
+    const t = thema(id), has = fertig(id), a = lage(), blocked = busy();
+    h = `<h2 id="pnH">${has ? 'Neu produzieren?' : 'Video machen?'}</h2><p style="font-weight:900;font-size:19px;margin:8px 0">${esc(vTitle(id))}</p>${t.hook ? `<p class="hook">„${esc(txt(t.hook, 180))}“</p>` : ''}
+<p>Der Redakteur macht alle Schritte allein: Recherche, Text, Stimme, Animation, Schnitt, Prüfung. Das dauert etwa 45 bis 60 Minuten. Du kannst die Seite schließen.</p>
+${has ? '<p class="state y">Das bisherige Video wird durch die neue Fassung ersetzt.</p>' : badges(id) ? `<p class="hint">Schon fertig und wird nicht neu gemacht:</p><div class="badges">${badges(id)}</div>` : ''}
+<label for="wunsch">Wunsch <span>optional: Was ist dir bei diesem Video wichtig?</span><textarea id="wunsch" maxlength="300" placeholder="z. B. kürzer, mehr Zeichnungen zum Ablauf, anderer Hook">${esc(S.wunsch[id] ?? t.wunsch ?? '')}</textarea></label>
+${blocked ? `<p class="state y">Der Redakteur arbeitet gerade${a.a.thema ? ' an „' + esc(vTitle(a.a.thema)) + '“' : ''}. Starte dieses Video danach.</p>` : ''}
+<div class="row" style="margin-top:14px"><button class="b ok big" type="button" data-p="los"${blocked ? ' disabled' : ''}>Ja, Video machen</button><button class="b" type="button" data-p="close">Abbrechen</button></div>`;
+  } else if (P.kind === 'agent') {
+    const L = lage(), video = L.a.aufgabe === 'VIDEO', n = Math.round(+L.a.schritt) || 1, run = L.k === 'arbeitet';
+    const jetzt = run ? (video ? `Schritt ${n}: ${STEPS[n - 1].name} für „${esc(vTitle(L.a.thema))}“` : 'Neue Themen suchen') : L.k === 'startet' ? 'Startet gerade …' : 'Nichts. Er wartet auf deinen Auftrag.';
+    const next = run && video ? STEPS.slice(n).map(s => `<li>${esc(s.name)}</li>`).join('') : run ? '<li>10 Vorschläge ablegen</li>' : '';
+    const done = S.runs.filter(r => r.agent === 'redakteur').slice(0, 8).map(r => `<li>${esc(txt(r.zusammenfassung, 160))} <span class="hw">${esc(when(r.ende || r.start))}</span></li>`).join('');
+    h = `<div class="hero">${fig({ form: 'eule', farbe: '#f5b83d', accessoire: 'lupe' }, run ? 'sucht' : 'bereit')}<div><h2 id="pnH">Redakteur</h2><p style="margin:0;font-weight:800">Ein Agent für alle Schritte, nacheinander. Er startet nur, wenn du ihn losschickst.</p></div></div>
+<h3>Gerade in Arbeit</h3><p style="margin:0">${jetzt}</p>${next ? `<h3>Als Nächstes</h3><ol class="tasks">${next}</ol>` : ''}<h3>Erledigt</h3>${done ? `<ul class="pl">${done}</ul>` : '<p class="hint">Noch nichts.</p>'}
+<h3>Seine Aufträge</h3><ul class="pl"><li><b>Neue Themen suchen:</b> 10 Vorschläge mit Quellen, etwa 5 Minuten.</li><li><b>Video machen:</b> ein bestätigtes Thema bis zum fertigen Video, etwa 45 bis 60 Minuten.</li></ul>`;
+  } else if (P.kind === 'step') {
+    const k = +id, s = STEPS[k - 1], L = lage(), video = L.a.aufgabe === 'VIDEO' && ['arbeitet', 'unterbrochen', 'fehler', 'fertig'].includes(L.k), n = Math.round(+L.a.schritt) || 1;
+    const stand = !video ? '' : k < n || L.k === 'fertig' ? 'Erledigt' : k === n ? (L.k === 'arbeitet' ? 'Läuft gerade' : 'Hier stehen geblieben') : 'Kommt noch';
+    h = `<h2 id="pnH">${k}. ${esc(s.name)}</h2><p style="font-weight:800">${esc(s.was)}</p>${s.zeit ? `<p class="hint">Dauert ${esc(s.zeit)}.</p>` : ''}${video ? `<p class="state ${stand === 'Erledigt' ? 'g' : stand === 'Kommt noch' ? '' : 'y'}">${stand}: „${esc(vTitle(L.a.thema))}“</p>` : ''}`;
+  } else if (P.kind === 'notiz') {
+    h = `<h2 id="pnH">Notiz</h2><p>${esc(txt(thema(id).titel, 110))}</p><label for="notiz">Was soll rein, welcher Blickwinkel, welche Quelle?<textarea id="notiz" maxlength="2000">${esc(S.notiz[id] ?? thema(id).notiz ?? '')}</textarea></label><div class="row" style="margin-top:12px"><button class="b gold" type="button" data-p="notiz-ok">Speichern</button><button class="b" type="button" data-p="close">Abbrechen</button></div>`;
+  } else if (P.kind === 'neu') {
+    const v = S.neu;
+    h = `<h2 id="pnH">Eigenes Thema</h2><form id="ntForm"><label for="nt-titel">Titel<input id="nt-titel" type="text" maxlength="110" required value="${esc(v.titel)}" placeholder="z. B. Wie Schilddrüsenhormone den Grundumsatz steuern"></label>
+<label for="nt-hook">Erster Satz im Video <span>optional</span><input id="nt-hook" type="text" maxlength="180" value="${esc(v.hook)}"></label>
+<label for="nt-kat">Bereich<select id="nt-kat">${Object.keys(KAT).map(k => `<option${v.kat === k ? ' selected' : ''}>${esc(k)}</option>`).join('')}</select></label>
+<label for="nt-notiz">Notiz <span>optional</span><textarea id="nt-notiz" maxlength="2000">${esc(v.notiz)}</textarea></label>
+<div class="row" style="margin-top:14px"><button class="b gold" type="submit">Speichern</button><button class="b" type="button" data-p="close">Abbrechen</button></div></form>`;
+  } else if (P.kind === 'hand') {
+    h = `<h2 id="pnH">Von Hand starten</h2><p>${esc(P.id.grund)}</p><p>Du kannst den Redakteur auch in Claude starten: Öffne die geplante Aufgabe „Redakteur“, starte sie und schick ihr diesen Text:</p><div class="copybox">${esc(P.id.text)}</div><div class="row" style="margin-top:12px"><button class="b gold" type="button" data-p="cp-hand">${ICON.copy}Text kopieren</button><button class="b" type="button" data-p="close">Schließen</button></div>`;
+  } else if (P.kind === 'dossier' || P.kind === 'text') {
+    wide = true; const dz = P.kind === 'dossier', map = dz ? S.dos : S.txt, c = map.get(id);
+    if (!c) lade(map, dz ? 'dossiers' : 'sprechertexte', id, P.kind);
+    h = c && c.data ? (dz ? dossierHTML(thema(id), dosInfo(id) || {}, c.data) : textHTML(thema(id), txtInfo(id) || {}, c.data)) : warte(dz ? 'DOSSIER' : 'SPRECHERTEXT', c, dz ? 'Das Dossier' : 'Der Text');
+  } else if (P.kind === 'video') {
+    wide = true; let c = S.vids.get(id);
+    h = videoHTML(id, c || {});
+  }
+  const v = pn.querySelector('video'), src = v && v.getAttribute('src');
+  pn.className = 'pn' + (wide ? ' wide' : '');
+  if (P.kind === 'video' && src && h.includes(`src="${esc(src)}"`) && !v.paused) return;       // laufendes Video nicht neu aufbauen
+  pn.innerHTML = X + h;
+}
+
+// ---------- Aktionen ----------
+let undoFn = null, toastT = 0;
+function toast(msg, undo) {
+  $('#toastT').textContent = msg; $('#toastU').hidden = !undo; undoFn = undo || null; $('#toast').hidden = false;
+  clearTimeout(toastT); toastT = setTimeout(() => { $('#toast').hidden = true; undoFn = null; }, undo ? 8000 : 5000);
+}
+const fehlerText = e => (e && e.code) || 'Fehler';
+async function speichern(pfad, daten, ok, undo) {
+  if (!S.db) { toast('Keine Verbindung zur Datenbank.'); return false; }
+  try { await S.db.doc(pfad).update(daten); if (ok) toast(ok, undo); return true; } catch (e) { toast('Konnte nicht speichern (' + fehlerText(e) + ').'); return false; }
+}
+async function setStatus(id, st, msg) {
+  const t = thema(id), prev = { status: t.status || 'neu', entschieden: t.entschieden ?? null };
+  return speichern('themen/' + id, { status: st, entschieden: st === 'neu' ? null : now() }, msg, () => S.db.doc('themen/' + id).update(prev));
+}
+
+// Start des Redakteurs: die Seite löst seine Aufgabe über den Connector „Claude Code Remote“ aus (fire_trigger).
+const SRV = 'Claude Code Remote';
+let mcpP = null;
+function mcpReady() {
+  if (!mcpP) mcpP = (async () => { try { return (await window.claude?.use?.('mcp')) || null; } catch (e) { return null; } })();
+  return mcpP;
+}
+async function starten(aufgabe, id, opt = {}) {
+  if (busy()) { toast('Der Redakteur arbeitet gerade. Warte, bis er fertig ist.'); return false; }
+  const text = (aufgabe === 'THEMEN' ? 'AUFGABE: THEMEN' : `AUFGABE: VIDEO ${id}${opt.neu ? ' NEU' : ''}`) + (opt.wunsch ? `\nWUNSCH: ${opt.wunsch}` : '');
+  const trig = (S.ctl.get('redakteur') || {}).trigger;
+  const hand = grund => openPanel('hand', { text, grund });
+  if (!S.db) { toast('Keine Verbindung zur Datenbank.'); return false; }
+  if (!/^trig_[A-Za-z0-9]{8,}$/.test(String(trig || ''))) { hand('Der Startknopf ist noch nicht eingerichtet.'); return false; }
+  S.busyFire = true; renderAll();
+  try {
+    const m = await mcpReady();
+    if (!m) { hand('Aus dieser Ansicht kann die Seite den Redakteur nicht starten.'); return false; }
+    const stamp = now(), auftrag = S.db.doc('steuerung/auftrag');
+    await auftrag.set({ aufgabe, thema: id || null, angestossen: stamp, neu: !!opt.neu });
+    try { await m.callTool(SRV, 'fire_trigger', { trigger_id: trig, text }); }
+    catch (e) {
+      const code = (e && e.code) || 'upstream_error';
+      if (['approval_required', 'consent_required'].includes(code)) { await auftrag.set({ aufgabe, thema: id || null, angestossen: null }); toast('claude.ai braucht einmal deine Erlaubnis. Tippe danach noch einmal auf den Knopf.'); return false; }
+      if (code === 'server_unavailable' || code === 'cancelled' || (code === 'upstream_error' && !e.retryable)) { toast('Die Antwort kam nicht an. Ich warte, ob sich der Redakteur meldet.'); return true; }   // kann trotzdem gestartet sein
+      await auftrag.set({ aufgabe, thema: id || null, angestossen: null });
+      hand(['server_not_connected', 'needs_reauth', 'server_not_found', 'selection_required'].includes(code) ? '„Claude Code Remote“ ist nicht verbunden (claude.ai, Einstellungen, Connectors).' : 'Der Start wurde abgelehnt (' + code + ').');
+      return false;
+    }
+    toast(aufgabe === 'THEMEN' ? 'Der Redakteur sucht jetzt neue Themen.' : 'Der Redakteur fängt an. Das Video ist in etwa einer Stunde da.');
+    return true;
+  } catch (e) { toast('Konnte nicht starten (' + fehlerText(e) + ').'); return false; }
+  finally { S.busyFire = false; renderAll(); }
+}
+async function videoMachen(id) {
+  const t = thema(id), w = String(S.wunsch[id] ?? t.wunsch ?? '').trim().slice(0, 300), neu = fertig(id);
+  if (busy()) return;
+  if (t.status !== 'freigegeben' || (t.wunsch || '') !== w) { if (!await speichern('themen/' + id, { status: 'freigegeben', wunsch: w || null, entschieden: now() })) return; }
+  closePanel();
+  if (await starten('VIDEO', id, { neu, wunsch: w })) delete S.wunsch[id];
+}
+
+// Video speichern: nur über die Fähigkeit „downloads“ (ein normaler Download-Link tut im Artefakt nichts)
+async function saveVideo(id) {
+  const v = S.vids.get(id) || {}, p = prodOf(id) || {}, u = blobUrl(v.voll || p.voll, v.voll_id || p.voll_id);
+  if (!S.dl || S.dlBusy || !u) return;
+  S.dlBusy = true;
+  const meldung = m => { $('#toastT').textContent = m; $('#toastU').hidden = true; $('#toast').hidden = false; clearTimeout(toastT); };
+  try {
+    meldung('Video wird geladen …');
+    const r = await fetch(u); if (!r.ok) throw new Error('http');
+    const len = +r.headers.get('Content-Length') || 0, rd = r.body && r.body.getReader(); let blob;
+    if (rd) {
+      const parts = []; let got = 0;
+      for (;;) { const { done, value } = await rd.read(); if (done) break; parts.push(value); got += value.length; meldung(len ? `Video wird geladen … ${Math.round(got / len * 100)} %` : `Video wird geladen … ${(got / 1048576).toFixed(1)} MB`); }
+      blob = new Blob(parts, { type: 'video/mp4' });
+    } else blob = await r.blob();
+    meldung('Bitte das Speichern bestätigen');
+    const name = 'datenblatt-' + (p.folge ? 'folge' + String(p.folge).replace(/\D/g, '') + '-' : '') + vTitle(id).toLowerCase().replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/ß/g, 'ss').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 40) + '.mp4';
+    await S.dl.save({ filename: name, data: blob });
+    toast('Video gespeichert');
+  } catch (e) {
+    const c = e && e.code;
+    toast(c === 'declined' ? 'Download abgebrochen' : c === 'rate_limited' ? 'Es ist schon ein Download offen, bitte kurz warten.' : c === 'host_unavailable' ? 'Diese App kann keine Dateien speichern, bitte im Browser öffnen.' : 'Das Video konnte nicht geladen werden.');
+  } finally { S.dlBusy = false; }
+}
+
+// ---------- Bedienung ----------
+$('#toastU').addEventListener('click', async () => { const f = undoFn; $('#toast').hidden = true; undoFn = null; if (f) { try { await f(); } catch (e) { toast('Rückgängig ging nicht.'); } } });
+$('#ag').addEventListener('click', () => openPanel('agent'));
+$('#steps').addEventListener('click', e => { const b = e.target.closest('[data-step]'); if (b) openPanel('step', b.dataset.step); });
+$('#heroBtns').addEventListener('click', e => {
+  const b = e.target.closest('[data-h]'); if (!b) return;
+  if (b.dataset.h === 'suchen') starten('THEMEN');
+  else if (b.dataset.h === 'weiter') { const w = String(thema(b.dataset.id).wunsch || ''); if (busy()) return; starten('VIDEO', b.dataset.id, { wunsch: w }); }
+  else if (b.dataset.h === 'ansehen') openPanel('video', b.dataset.id);
+});
+$('#neuThema').addEventListener('click', () => openPanel('neu'));
+$('#tabs').addEventListener('click', e => { const b = e.target.closest('[data-tab]'); if (!b) return; S.tab = b.dataset.tab; renderList(); snap(); });
+$('#tabs').addEventListener('keydown', e => { if (!/Arrow(Left|Right)/.test(e.key)) return; const ks = Object.keys(TABS), i = ks.indexOf(S.tab) + (e.key === 'ArrowRight' ? 1 : -1); S.tab = ks[(i + ks.length) % ks.length]; renderList(); snap(); const t = $(`#tabs [data-tab="${S.tab}"]`); if (t) t.focus(); });
+$('#liste').addEventListener('click', e => {
+  const b = e.target.closest('button[data-act]'); if (!b) return;
+  const el = b.closest('.card'), id = el && el.dataset.id, act = b.dataset.act; if (!id) return;
+  if (['dossier', 'text', 'video', 'notiz', 'machen'].includes(act)) return openPanel(act, id);
+  if (act === 'laden') return saveVideo(id);
+  if (act === 'verborgen') { el.classList.add('weg'); setTimeout(() => setStatus(id, 'verborgen', 'Verborgen: ' + txt(thema(id).titel, 44)), 300); }
+  if (act === 'neu') setStatus(id, 'neu', 'Zurück zu den Vorschlägen');
+});
+document.addEventListener('input', e => {
+  const el = e.target;
+  if (el.id === 'q') { S.q = el.value; renderList(); }
+  else if (el.id === 'wunsch' && S.panel) S.wunsch[S.panel.id] = el.value;
+  else if (el.id === 'notiz' && S.panel) S.notiz[S.panel.id] = el.value;
+  else if (el.id && el.id.startsWith('nt-')) S.neu[el.id.slice(3)] = el.value;
+  snap();
+});
 $('#ov').addEventListener('click', e => { if (e.target.id === 'ov') closePanel(); });
 document.addEventListener('keydown', e => { if (e.key === 'Escape' && !$('#ov').hidden) closePanel(); });
 $('#pn').addEventListener('click', async e => {
   const b = e.target.closest('[data-p]'); if (!b) return;
-  if (b.dataset.p === 'close') return closePanel();
-  if (b.dataset.p === 'fkstart') { closePanel(); fireKick(true); return; }
-  if (b.dataset.p === 'skstart') { b.disabled = true; const r = await fireSkript('knopf'); closePanel(); toast(SKMSG[r] || SKMSG.fehler); return; }
-  if (b.dataset.p === 'task') { const o = b.dataset.o, id = b.dataset.id; if (id && ['dossier', 'text', 'video'].includes(o)) openPanel(o, id); return; }
-  if (b.dataset.p === 'reload-v') { S.vid.delete(S.panel && S.panel.id); drawPanel(); return; }
-  if (b.dataset.p === 'prstart') { b.disabled = true; const r = await fireProd('knopf'); closePanel(); toast(PRMSG[r] || PRMSG.fehler); return; }
-  if (b.dataset.p === 'prneu') { const id = S.panel && S.panel.id; if (!id) return; b.disabled = true; const ok = await prWunsch(id, 'neu'); if (!ok) b.disabled = false; else drawPanel(); return; }
-  if (b.dataset.p === 'abnehmen') {
-    const id = S.panel && S.panel.id; if (!S.db || !id) return;
-    b.disabled = true;
-    try {
-      await S.db.doc('produktion/' + id).update({ abgenommen: now() });
-      await S.db.doc('themen/' + id).update({ status: 'produziert', entschieden: now() });
-      toast('Abgenommen. Das Thema steht jetzt unter „Produziert“.', async () => { await S.db.doc('produktion/' + id).update({ abgenommen: null }); await S.db.doc('themen/' + id).update({ status: 'freigegeben' }); });
-    } catch (err) { b.disabled = false; toast('Konnte nicht speichern (' + (err && err.code || 'Fehler') + ').'); }
-    return;
-  }
-  if (b.dataset.p === 'dl-video') { saveVideo(b.dataset.u, b.dataset.n); return; }
-  if (b.dataset.p === 'cp-kanal') {
-    const c = S.vid.get(S.panel && S.panel.id), k = c && c.data && c.data.kanal; if (!k) return;
-    const tags = arr(k.tags, 10);
-    const ok = await copyText(String(k.desc || '') + (tags.length ? '\n\n' + tags.map(x => '#' + String(x).replace(/^#/, '')).join(' ') : '')); b.focus();
-    toast(ok ? 'Kopiert.' : 'Kopieren ging nicht. Markiere den Text von Hand.');
-    return;
-  }
-  if (b.dataset.p === 'reload-t') { S.txt.delete(S.panel && S.panel.id); drawPanel(); return; }
-  if (b.dataset.p === 'to-dossier') { const id = S.panel && S.panel.id; if (id) openPanel('dossier', id); return; }
-  if (b.dataset.p === 'cp-text' || b.dataset.p === 'cp-json' || b.dataset.p === 'cp-desc') {
-    const c = S.txt.get(S.panel && S.panel.id), d = c && c.data; if (!d) return;
+  const p = b.dataset.p, id = S.panel && S.panel.id;
+  if (p === 'close') return closePanel();
+  if (p === 'los') { b.disabled = true; return videoMachen(id); }
+  if (p === 'notiz-ok') { b.disabled = true; const v = String(S.notiz[id] ?? thema(id).notiz ?? '').trim().slice(0, 2000); if (await speichern('themen/' + id, { notiz: v, aktualisiert: now() }, v ? 'Notiz gespeichert.' : 'Notiz entfernt.')) { delete S.notiz[id]; closePanel(); } else b.disabled = false; return; }
+  if (p === 'reload') { const k = S.panel.kind; (k === 'dossier' ? S.dos : S.txt).delete(id); return drawPanel(); }
+  if (p === 'dossier' || p === 'text') return openPanel(p, id);
+  if (p === 'laden') return saveVideo(id);
+  if (p === 'machen') return openPanel('machen', id);
+  if (p === 'cp-hand') { const ok = await copyText(S.panel.id.text); return toast(ok ? 'Kopiert.' : 'Kopieren ging nicht. Markiere den Text von Hand.'); }
+  if (p === 'cp-kanal') { const k = (S.vids.get(id) || {}).kanal; if (!k) return; const tags = arr(k.tags, 10); const ok = await copyText(String(k.desc || '') + (tags.length ? '\n\n' + tags.map(x => '#' + String(x).replace(/^#/, '')).join(' ') : '')); return toast(ok ? 'Kopiert.' : 'Kopieren ging nicht. Markiere den Text von Hand.'); }
+  if (p === 'cp-text' || p === 'cp-desc') {
+    const d = (S.txt.get(id) || {}).data; if (!d) return;
     const Z = arr(d.zeilen, 40), tags = arr(d.tags, 8);
-    const out = b.dataset.p === 'cp-text' ? [...new Set(Z.map(z => Math.round(+z.scene) || 0))].sort((x, y) => x - y).map(n => Z.filter(z => (Math.round(+z.scene) || 0) === n).map(z => plainTx(z.text)).join('\n')).join('\n\n')
-      : b.dataset.p === 'cp-json' ? '[\n' + Z.map(z => ' ' + JSON.stringify(Object.assign({ id: String(z.id), scene: Math.round(+z.scene) || 0 }, z.hold ? { hold: +z.hold } : {}, { text: String(z.text || '') }))).join(',\n') + '\n]'
+    const out = p === 'cp-text' ? [...new Set(Z.map(z => Math.round(+z.scene) || 0))].sort((x, y) => x - y).map(n => Z.filter(z => (Math.round(+z.scene) || 0) === n).map(z => plainTx(z.text)).join('\n')).join('\n\n')
       : String(d.beschreibung || '') + (tags.length ? '\n\n' + tags.map(x => '#' + String(x).replace(/^#/, '')).join(' ') : '');
-    const ok = await copyText(out); b.focus();
-    toast(ok ? 'Kopiert.' : 'Kopieren ging nicht. Markiere den Text von Hand.');
-    return;
-  }
-  if (b.dataset.p === 'neutext') {
-    const id = S.panel && S.panel.id; if (!S.db || !id) return;
-    const w = String(S.tw || '').trim().slice(0, 200);
-    b.disabled = true;
-    try {
-      await S.db.doc('skripte/' + id).update({ stand: 'wunsch', gewuenscht: now(), wunsch: w || null });
-      S.tw = '';
-      const r = await fireSkript('wunsch');
-      toast(r === 'ok' ? 'Neuer Text angefragt. Skript legt gleich los.' : r === 'laeuft' ? 'Neuer Text angefragt. Skript schreibt gerade, danach ist er dran.' : 'Neuer Text angefragt. Skript schreibt ihn im nächsten Lauf, spätestens nachts.');
-    } catch (err) { b.disabled = false; toast('Konnte nicht speichern (' + (err && err.code || 'Fehler') + ').'); }
-    return;
-  }
-  if (b.dataset.p === 'reload') { S.dos.delete(S.panel && S.panel.id); drawPanel(); return; }
-  if (b.dataset.p === 'nochmal') {
-    const id = S.panel && S.panel.id; if (!S.db || !id) return;
-    b.disabled = true;
-    try { await S.db.doc('recherchen/' + id).update({ stand: 'wunsch', gewuenscht: now() }); toast(kickOn() && KS.mcp !== null ? 'Neue Recherche angefragt. Fakten legt gleich los.' : 'Fakten recherchiert das Thema in der nächsten Nacht neu.'); armKick('wunsch'); }
-    catch (err) { b.disabled = false; toast('Konnte nicht speichern (' + (err && err.code || 'Fehler') + ').'); }
-    return;
-  }
-  if (b.dataset.p === 'del') {
-    if (!b.dataset.sure) { b.dataset.sure = 1; b.textContent = 'Wirklich entfernen?'; return; }
-    const id = S.panel && S.panel.id; if (!S.db || !id) return;
-    try { await S.db.doc('agenten/' + id).delete(); closePanel(); toast('Agent entfernt.'); } catch (err) { toast('Konnte nicht entfernen (' + (err && err.code || 'Fehler') + ').'); }
+    const ok = await copyText(out); return toast(ok ? 'Kopiert.' : 'Kopieren ging nicht. Markiere den Text von Hand.');
   }
 });
 $('#pn').addEventListener('submit', async e => {
-  e.preventDefault(); if (!S.db) { toast('Keine Verbindung zur Datenbank.'); return; }
+  e.preventDefault(); if (e.target.id !== 'ntForm') return;
+  const v = S.neu, titel = v.titel.trim(); if (!titel) return;
+  if (!S.db) { toast('Keine Verbindung zur Datenbank.'); return; }
   const btn = e.target.querySelector('[type=submit]'); btn.disabled = true;
+  const id = 'u' + Date.now().toString(36), t = now();
+  const doc = { titel: titel.slice(0, 110), hook: v.hook.trim().slice(0, 180), kategorie: v.kat in KAT ? v.kat : 'Eigenes Thema', notiz: v.notiz.trim().slice(0, 2000), status: 'freigegeben', von: 'du', erstellt: t, entschieden: t };
   try {
-    if (e.target.id === 'ntForm') {
-      const v = S.neu, titel = v.titel.trim(); if (!titel) { btn.disabled = false; return; }
-      const t = now();
-      await S.db.collection('themen').doc('u' + Date.now().toString(36)).set({ titel: titel.slice(0, 110), hook: v.hook.trim().slice(0, 180), kategorie: v.kat in KAT ? v.kat : 'Eigenes Thema', notiz: v.notiz.trim().slice(0, 2000), status: 'freigegeben', von: 'du', erstellt: t, entschieden: t });
-      S.neu = { titel: '', hook: '', kat: 'Eigenes Thema', notiz: '' }; closePanel(); S.tab = 'freigegeben'; renderList(); toast('Thema gespeichert.'); okChip(); armKick('freigabe');
-    } else if (e.target.id === 'agForm') {
-      const v = S.ag2, name = v.name.trim(); if (!name) { btn.disabled = false; return; }
-      const id = (name.toLowerCase().normalize('NFKD').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'agent') + '-' + Date.now().toString(36);
-      const max = Math.max(0, ...agents().map(a => +a.reihe || 0));
-      await S.db.collection('agenten').doc(id).set({ name: name.slice(0, 14), rolle: v.rolle.trim().slice(0, 40), form: FORM[v.form] ? v.form : 'rund', farbe: col(v.farbe, '#2ec4b6'), accessoire: ACC[v.acc] ? v.acc : 'keins', beschreibung: v.text.trim().slice(0, 400), art: 'agent', status: 'geplant', reihe: max + 10, zustand: 'bereit', nachricht: '', angelegt: now() });
-      S.ag2 = { name: '', rolle: '', form: 'rund', farbe: '#2ec4b6', acc: 'lupe', text: '' }; closePanel(); toast(`${name} steht jetzt in der Pipeline.`);
-    }
-  } catch (err) { btn.disabled = false; toast('Konnte nicht speichern (' + (err && err.code || 'Fehler') + ').'); }
+    await S.db.collection('themen').doc(id).set(doc);
+    S.tB.set(id, doc); S.neu = { titel: '', hook: '', kat: 'Eigenes Thema', notiz: '' }; S.tab = 'offen'; renderAll(); openPanel('machen', id);
+  } catch (err) { btn.disabled = false; toast('Konnte nicht speichern (' + fehlerText(err) + ').'); }
 });
-$('#rail').addEventListener('click', e => { const s = e.target.closest('.st'); if (!s) return; if (s.id === 'addAg') openPanel('neuer-agent'); else openPanel('agent', s.dataset.ag); });
-$('#neuThema').addEventListener('click', () => openPanel('neues-thema'));
-
-// ---------- Sofortstart: Fakten startet nach Freigaben ----------
-// Die Seite startet die geplante Aufgabe von Fakten über den Connector „Claude Code Remote“ (fire_trigger).
-// Fehlt er, recherchiert Fakten wie bisher nachts.
-const SRV = 'Claude Code Remote', KICK_S = 30, LOCK_MS = 4 * 60e3, RUN_MS = 40 * 60e3, WAIT_MS = 6 * 60e3;
-const fk = () => S.ag.get('fakten');
-const kickOn = () => { const a = fk(); return !!(a && a.status === 'aktiv' && a.ausloeser === 'freigabe' && /^trig_[A-Za-z0-9]{8,}$/.test(String(a.trigger || ''))); };
-const fkRun = () => { const a = fk(); if (!a || a.zustand !== 'sucht') return false; const g = Date.parse(a.gestartet || ''); return !!g && Date.now() - g < RUN_MS; };
-const ctl = () => S.ctl.get('fakten') || {};
-const doneN = () => { let n = 0; for (const r of S.rec.values()) if (r.stand === 'fertig') n++; return n; };
-const kickSecs = () => Math.max(0, Math.ceil((KS.until - Date.now()) / 1000));
-function waitTxt() {
-  if (!kickOn() || KS.mcp === null || KS.hard) return 'kommt nachts';
-  if (KS.phase === 'count') return 'Fakten startet gleich';
-  if (KS.phase === 'start' || KS.phase === 'unterwegs' || fkRun()) return 'kommt bald dran';
-  return 'kommt spätestens nachts dran';
-}
-let mcpP = null;
-function mcpReady() {
-  if (!mcpP) mcpP = (async () => {
-    let m = null;
-    try { m = await window.claude?.use?.('mcp'); } catch (e) { m = null; }
-    if (!m) { KS.mcp = null; KS.why = 'in dieser Ansicht nicht möglich'; return null; }
-    try {
-      const l = await m.listTools(SRV), sv = ((l && l.servers) || []).find(x => x.server === SRV);
-      if (!sv || !(sv.tools || []).some(t => t.name === 'fire_trigger')) { KS.mcp = null; KS.why = 'Claude Code Remote ist nicht verbunden'; return null; }
-    } catch (e) {
-      if (e && ['held_export', 'not_granted', 'capability_disabled', 'capability_removed'].includes(e.code)) { KS.mcp = null; KS.why = 'in dieser Ansicht nicht möglich'; return null; }
-    }
-    KS.mcp = m; return m;
-  })().then(m => { if (!m && KS.phase === 'count') stopKick(); drawKick(); renderList(); return m; });
-  return mcpP;
-}
-function armKick(reason) { KS.want = reason; KS.wantAt = Date.now(); KS.snooze = false; setTimeout(kickSync, 900); setTimeout(kickSync, 2500); }
-function startCount(reason) {
-  KS.phase = 'count'; KS.reason = reason; KS.until = Date.now() + KICK_S * 1000; KS.msg = '';
-  clearInterval(KS.iv); KS.iv = setInterval(kickTick, 250);
-  drawKick(); renderStage(); renderList();
-}
-function kickTick() {
-  if (KS.phase !== 'count') { clearInterval(KS.iv); KS.iv = 0; return; }
-  const sec = kickSecs(), cd = $('#kick .cd'), bub = $('#rail .st[data-ag="fakten"] .bub');
-  if (cd && cd.textContent !== String(sec)) cd.textContent = sec;
-  if (bub) bub.textContent = `Ich lege in ${sec} s los!`;
-  if (sec <= 0) fireKick(false);
-}
-function stopKick(phase) { clearInterval(KS.iv); KS.iv = 0; KS.phase = phase || 'aus'; drawKick(); renderStage(); renderList(); }
-async function fireKick(manual) {
-  clearInterval(KS.iv); KS.iv = 0;
-  const a = fk();
-  if (KS.phase === 'start') return;
-  if (manual) KS.snooze = false;
-  if (!a || !kickOn() || !S.db) { if (KS.phase === 'count') stopKick(); return; }
-  if (!manual && QUEUE.fakten() === 0) return stopKick();
-  if (fkRun()) { KS.nach = true; return stopKick(); }
-  const c = ctl(), t0 = Date.parse(c.angestossen || '');
-  if (t0 && Date.now() - t0 < LOCK_MS && c.angestossen !== KS.freed && String(c.g0 ?? '') === String(a.gestartet || '')) { KS.phase = 'unterwegs'; KS.firedAt = t0; KS.g0 = String(c.g0 ?? ''); KS.msg = 'Fakten wurde gerade schon gestartet.'; drawKick(); renderStage(); renderList(); return; }
-  KS.phase = 'start'; KS.msg = ''; drawKick(); renderStage();
-  const m = await mcpReady();
-  if (!m) { stopKick(); toast('Sofortstart ist hier nicht verfügbar. Fakten recherchiert nachts.'); return; }
-  const g0 = String(a.gestartet || '');
-  KS.stamp = now(); KS.hard = false;
-  try { await S.db.doc('steuerung/fakten').set({ ...ctl(), angestossen: KS.stamp, anlass: manual ? 'knopf' : (KS.reason || 'freigabe'), warteschlange: QUEUE.fakten(), g0 }); } catch (e) { }
-  try {
-    await m.callTool(SRV, 'fire_trigger', { trigger_id: a.trigger });
-    KS.phase = 'unterwegs'; KS.firedAt = Date.now(); KS.g0 = g0; KS.msg = '';
-    toast('Fakten ist gestartet. Die ersten Dossiers kommen in ein paar Minuten.');
-  } catch (e) { kickError(e, g0); }
-  drawKick(); renderStage(); renderList();
-}
-function kickError(e, g0) {
-  const code = (e && e.code) || 'upstream_error';
-  const frei = () => { KS.freed = KS.stamp; if (S.db) S.db.doc('steuerung/fakten').set({ ...ctl(), angestossen: null, anlass: 'fehler: ' + code, g0 }).catch(() => { }); };
-  if (['approval_required', 'consent_required', 'not_in_manifest'].includes(code)) {
-    frei(); KS.phase = 'erlaubnis';
-    KS.msg = code === 'not_in_manifest' ? 'Der Start ist für diese Seite gerade nicht erlaubt.' : 'Fakten braucht einmal deine Erlaubnis, um seine Aufgabe zu starten.';
-    return;
-  }
-  if (code === 'upstream_error' && e.retryable) { frei(); KS.phase = 'fehler'; KS.msg = 'Der Start kam nicht durch. Versuch es gleich nochmal.'; return; }
-  if (['server_not_connected', 'needs_reauth', 'selection_required', 'server_not_found'].includes(code)) {
-    frei(); KS.phase = 'fehler'; KS.hard = true;
-    KS.msg = code === 'needs_reauth' ? 'Claude Code Remote muss in claude.ai neu verbunden werden (Einstellungen, Connectors).' : code === 'selection_required' ? 'Wähle in claude.ai, welche Verbindung „Claude Code Remote“ diese Seite nutzen soll.' : 'Claude Code Remote ist für dich nicht verbunden. Prüfe in claude.ai die Einstellungen unter Connectors.';
-    return;
-  }
-  if (['blocked_by_policy', 'held_export', 'not_granted', 'capability_disabled', 'capability_removed', 'self_only', 'bad_request', 'transform_error'].includes(code)) {
-    frei(); KS.mcp = null; KS.why = 'in dieser Ansicht nicht möglich'; KS.phase = 'fehler';
-    KS.msg = code === 'held_export' && e.message ? String(e.message) : 'Fakten kann von dieser Ansicht aus nicht gestartet werden.';
-    return;
-  }
-  if (code === 'tool_error') { frei(); KS.phase = 'fehler'; KS.hard = true; KS.msg = 'Die Aufgabe hat den Start abgelehnt' + (e.message ? ': ' + txt(String(e.message), 160) : '.'); return; }
-  // Antwort offen (Zeitüberschreitung, Abbruch …): Der Start kann trotzdem geklappt haben. Nicht doppelt starten, sondern warten.
-  KS.phase = 'unterwegs'; KS.firedAt = Date.now(); KS.g0 = g0; KS.msg = 'Die Antwort kam nicht an. Ich warte, ob Fakten sich meldet.';
-}
-function kickSync() {
-  const a = fk();
-  if (!a || !kickOn()) { if (KS.phase === 'count') stopKick(); KS.lastZ = a && a.zustand; drawKick(); return; }
-  const z = a.zustand || 'bereit', g = String(a.gestartet || ''), n = QUEUE.fakten(), run = fkRun();
-  if (KS.phase === 'unterwegs' && g && g !== KS.g0) { KS.phase = 'aus'; KS.msg = ''; }
-  if (KS.phase === 'unterwegs' && Date.now() - KS.firedAt > WAIT_MS) { KS.phase = 'fehler'; KS.msg = 'Fakten hat sich nach dem Start nicht gemeldet.'; }
-  if (z === 'sucht' && KS.lastZ !== 'sucht') { KS.done0 = doneN(); if (KS.phase === 'count') stopKick(); }
-  if (KS.lastZ === 'sucht' && z !== 'sucht') {
-    const vor = KS.done0 < 0 || doneN() > KS.done0;
-    if (z !== 'fehler' && n > 0 && !KS.snooze && !KS.hard && KS.mcp !== null && ((vor && KS.auto < 6) || KS.nach)) { KS.auto++; KS.nach = false; startCount('weiter'); }
-    KS.nach = false; KS.done0 = -1;
-  }
-  KS.lastZ = z;
-  if (KS.want) {
-    if (n > 0) {
-      const r = KS.want; KS.want = '';
-      if (run || KS.phase === 'start' || KS.phase === 'unterwegs') KS.nach = true;
-      else if (KS.mcp !== null && !KS.hard && KS.phase !== 'erlaubnis') startCount(r);
-    } else if (Date.now() - KS.wantAt > 6000) KS.want = '';
-  }
-  if (KS.phase === 'count' && (n === 0 || fkRun())) stopKick();
-  if (KS.first && S.live === 'live') {
-    KS.first = false;
-    const sp = Date.parse(ctl().spaeter || '');
-    if (n > 0 && !run && KS.phase === 'aus' && KS.mcp !== null && !(sp && Date.now() - sp < 6 * 3600e3)) startCount('wartet');
-  }
-  drawKick();
-}
-function drawKick() {
-  const el = $('#kick'); if (!el) return;
-  const n = QUEUE.fakten(), L = '<span class="kl">FAKTEN</span>';
-  let cls = '', h = '';
-  if (kickOn()) {
-    if (KS.phase === 'count') {
-      const sec = kickSecs();
-      const head = { freigabe: 'Neue Freigabe! Fakten legt gleich los.', wunsch: 'Neue Recherche angefragt. Fakten legt gleich los.', notiz: 'Notiz geändert. Fakten prüft das Thema gleich neu.', weiter: 'Fakten macht mit den nächsten Themen weiter.', wartet: `${n} ${n === 1 ? 'Freigabe wartet' : 'Freigaben warten'} auf Fakten.` }[KS.reason] || 'Fakten legt gleich los.';
-      h = `${L}<span class="kt"><span>${esc(head)}</span><small>${n} ${n === 1 ? 'Thema' : 'Themen'} in der Warteschlange · bis zu 5 pro Lauf, etwa 2 Minuten pro Thema</small></span><span class="cd" aria-hidden="true">${sec}</span><span class="row"><button class="b ok" type="button" data-k="jetzt">Jetzt starten</button><button class="b" type="button" data-k="spaeter">Später</button></span><i class="bar" style="--t:${sec}s"></i>`;
-    } else if (KS.phase === 'start') { cls = 'run'; h = `${L}<span class="kt">Starte Fakten<span class="dots" aria-hidden="true"></span></span>`; }
-    else if (KS.phase === 'unterwegs') { cls = 'run'; h = `${L}<span class="kt"><span>Fakten ist gestartet und meldet sich gleich.</span>${KS.msg ? `<small>${esc(KS.msg)}</small>` : ''}</span>`; }
-    else if (KS.phase === 'erlaubnis') { h = `${L}<span class="kt"><span>${esc(KS.msg)}</span><small>Nach dem Klick fragt claude.ai dich einmal, ob diese Seite die Aufgabe von Fakten starten darf.</small></span><span class="row"><button class="b ok" type="button" data-k="jetzt">Erlauben und starten</button><button class="b" type="button" data-k="zu">Nicht jetzt</button></span>`; }
-    else if (KS.phase === 'fehler') { cls = 'err'; h = `${L}<span class="kt"><span>${esc(KS.msg)}</span>${n > 0 ? '<small>Die Freigaben bleiben in der Warteschlange. Spätestens nachts um 03:47 Uhr geht es weiter.</small>' : ''}</span><span class="row">${KS.mcp !== null ? '<button class="b" type="button" data-k="jetzt">Nochmal starten</button>' : ''}<button class="b" type="button" data-k="zu">Schließen</button></span>`; }
-    else if (KS.nach && fkRun()) { cls = 'info'; h = `${L}<span class="kt">Fakten arbeitet noch. Deine neue Freigabe kommt direkt danach dran.</span>`; }
-  }
-  const key = cls + '|' + (KS.phase === 'count' ? KS.until : '') + '|' + h.replace(/<span class="cd" aria-hidden="true">\d+<\/span>/, '').replace(/--t:\d+s/, '');
-  if (el.dataset.k === key) return;
-  el.dataset.k = key; el.className = 'kick' + (cls ? ' ' + cls : ''); el.innerHTML = h; el.hidden = !h;
-  document.body.classList.toggle('kon', !!h); kickH();
-}
-function kickH() { const el = $('#kick'); if (el && !el.hidden) document.body.style.setProperty('--kh', el.offsetHeight + 'px'); }
-if (window.ResizeObserver) new ResizeObserver(kickH).observe($('#kick'));
-function kickPanel(qn) {
-  if (!kickOn()) return '';
-  const can = KS.mcp !== null && qn > 0 && !fkRun() && KS.phase !== 'start' && KS.phase !== 'unterwegs';
-  const st = KS.mcp === null ? `Sofortstart nicht verfügbar (${esc(KS.why || 'unbekannt')}). Fakten arbeitet dann nur nachts.` : KS.mcp === undefined ? 'Der Sofortstart wird gerade geprüft.' : 'Der Sofortstart ist bereit.';
-  return `<p class="hint" style="margin:14px 0 0">Nach jeder Freigabe startet Fakten ${KICK_S} Sekunden später von selbst. Mehrere Freigaben hintereinander landen im selben Lauf. ${st}</p>${can ? `<div class="row" style="margin-top:12px"><button class="b ok" type="button" data-p="fkstart">Jetzt recherchieren (${qn})</button></div>` : ''}`;
-}
-$('#kick').addEventListener('click', e => {
-  const b = e.target.closest('[data-k]'); if (!b) return;
-  const k = b.dataset.k;
-  if (k === 'jetzt') { b.disabled = true; fireKick(true); }
-  else if (k === 'spaeter') {
-    KS.snooze = true; stopKick();
-    if (S.db) S.db.doc('steuerung/fakten').set({ ...ctl(), spaeter: now() }).catch(() => { });
-    toast('Okay, die Freigaben warten. Spätestens nachts recherchiert Fakten sie.');
-  } else if (k === 'zu') { KS.msg = ''; stopKick(); }
-});
-
-// ---------- Skript starten ----------
-// Normal startet Fakten den Agenten Skript am Ende seines Laufs selbst (als Unteragent).
-// Die Seite startet Skript zusätzlich bei „Neu schreiben“, über „Jetzt schreiben“ und wenn Fakten eine Anfrage hinterlassen hat.
-const SKS = { tried: '' };
-const SKMSG = { ok: 'Skript ist gestartet. Die Texte kommen in ein paar Minuten.', laeuft: 'Skript schreibt gerade schon.', gerade: 'Skript wurde gerade schon gestartet.', aus: 'Starten geht hier nicht. Skript schreibt nachts um 05:13 Uhr.', erlaubnis: 'claude.ai braucht einmal deine Erlaubnis. Tippe noch einmal auf den Knopf.', offen: 'Die Antwort kam nicht an. Schau in ein paar Minuten, ob Skript schreibt.', fehler: 'Skript konnte nicht starten. Er schreibt nachts um 05:13 Uhr.' };
-async function fireSkript(anlass) {
-  const a = sk(); if (!a || !skOn() || !S.db) return 'aus';
-  if (skRun()) return 'laeuft';
-  const c = S.ctl.get('skript') || {}, t0 = Date.parse(c.angestossen || '');
-  if (t0 && Date.now() - t0 < LOCK_MS && String(c.g0 ?? '') === String(a.gestartet || '')) return 'gerade';
-  const m = await mcpReady(); if (!m) return 'aus';
-  const g0 = String(a.gestartet || '');
-  try { await S.db.doc('steuerung/skript').set({ ...c, angestossen: now(), anlass, g0 }); } catch (e) { }
-  try { await m.callTool(SRV, 'fire_trigger', { trigger_id: a.trigger }); setTimeout(renderList, LOCK_MS + 1000); return 'ok'; }
-  catch (e) {
-    const code = (e && e.code) || 'upstream_error';
-    const offen = ['server_unavailable', 'cancelled'].includes(code) || (code === 'upstream_error' && !e.retryable);
-    if (!offen) S.db.doc('steuerung/skript').set({ ...(S.ctl.get('skript') || {}), angestossen: null, anlass: 'fehler: ' + code, g0 }).catch(() => { });
-    return offen ? 'offen' : ['approval_required', 'consent_required', 'not_in_manifest'].includes(code) ? 'erlaubnis' : 'fehler';
-  }
-}
-function skSync() {
-  const a = sk(), c = S.ctl.get('skript') || {};
-  if (!a || !skOn() || S.live !== 'live' || KS.mcp === null) return;
-  const an = String(c.anfrage || ''); if (!an || an === SKS.tried) return;
-  const ta = Date.parse(an); if (!ta || Date.now() - ta > 12 * 3600e3) return;
-  if (a.gestartet && String(a.gestartet) > an) return;
-  if (skRun() || QUEUE.skript() === 0) return;
-  SKS.tried = an;
-  fireSkript('fakten').then(r => {
-    if (r === 'ok') toast('Fakten ist fertig. Skript schreibt jetzt die Texte.');
-    else if (r === 'erlaubnis') toast('Skript wartet auf deine Erlaubnis: Tippe bei Skript auf „Jetzt schreiben“.');
-  });
-}
-function skPanel(qn) {
-  if (!skOn()) return '';
-  const can = KS.mcp !== null && qn > 0 && !skRun() && !skKick();
-  const st = KS.mcp === null ? ` Starten geht von hier aus nicht (${esc(KS.why || 'unbekannt')}).` : '';
-  return `<p class="hint" style="margin:14px 0 0">Skript startet direkt nach jedem Lauf von Fakten und schreibt aus den neuen Dossiers die Texte. Nachts um 05:13 Uhr holt er nach, was liegen geblieben ist.${st}</p>${can ? `<div class="row" style="margin-top:12px"><button class="b ok" type="button" data-p="skstart">Jetzt schreiben (${qn})</button></div>` : ''}`;
-}
 
 // ---------- Export ----------
-addEventListener('claude:export', e => e.detail.setRows('#liste', [...themen().entries()].map(([id, t]) => ({ Titel: t.titel || '', Status: STAT[t.status] || 'Neu', Bereich: t.kategorie || '', Hook: t.hook || '', 'Warum jetzt': t.warum || '', Kernpunkte: (t.punkte || []).join(' | '), Evidenz: t.evidenz || '', Quellen: (t.quellen || []).map(s => `${s.t || ''} ${https(s.u)}`.trim()).join(' | '), Notiz: t.notiz || '', Potenzial: t.score ?? '', Recherche: (r => !r ? '' : r.stand === 'laeuft' ? 'läuft' : r.stand === 'fehler' ? 'Fehler' : URT[r.urteil] ? 'Dossier, Evidenz ' + URT[r.urteil][3] : 'angefragt')(recOf(id)), Video: (p => !p ? '' : prFertig(p) ? 'fertig' + (p.abgenommen ? ', abgenommen' : '') : p.stand === 'laeuft' ? 'in Produktion' : p.stand === 'fehler' ? 'Fehler' : 'angefragt')(prodOf(id)), Erstellt: when(t.erstellt) }))));
+addEventListener('claude:export', e => e.detail.setRows('#liste', [...themen().entries()].map(([id, t]) => ({ Titel: t.titel || '', Status: t.status || 'neu', Bereich: t.kategorie || '', Hook: t.hook || '', 'Warum jetzt': t.warum || '', Kernpunkte: (t.punkte || []).join(' | '), Evidenz: t.evidenz || '', Video: fertig(id) ? 'fertig' : '' }))));
 
 // ---------- Live-Daten ----------
+function renderAll() {
+  renderHero(); renderList(); renderLog();
+  if (S.panel && ['agent', 'step', 'video'].includes(S.panel.kind)) drawPanel();
+}
 function setLive(s) { S.live = s; $('#live').dataset.s = s; $('#liveT').textContent = { live: 'LIVE', verbinde: 'VERBINDE', langsam: 'VERZÖGERT', offline: 'OFFLINE' }[s]; }
 async function connect() {
   let db = null;
   try { db = await window.claude?.use?.('db'); } catch (e) { db = null; }
-  if (!db) { setLive('offline'); $('#log').innerHTML = '<li class="none">Die Daten sind in dieser Ansicht nicht erreichbar. Öffne die Seite angemeldet auf claude.ai.</li>'; return; }
-  S.db = db;
-  mcpReady();
-  if (S.panel && S.panel.kind === 'dossier') drawPanel();
-  const fresh = { a: 0, t1: 0, t2: 0, r: 0, rc: 0, st: 0, sk: 0, pr: 0 };
+  if (!db) { setLive('offline'); $('#say').textContent = 'Die Daten sind in dieser Ansicht nicht erreichbar.'; $('#sub').textContent = 'Öffne die Seite angemeldet auf claude.ai.'; $('#agS').textContent = 'OFFLINE'; return; }
+  S.db = db; mcpReady();
+  const fresh = { ag: 0, t1: 0, t2: 0, pr: 0, rc: 0, sk: 0, st: 0, vi: 0, r: 0 };
   const timer = setTimeout(() => { if (S.live !== 'live') setLive('langsam'); }, 10000);
-  const done = k => { fresh[k] = 1; if (Object.values(fresh).every(Boolean)) { clearTimeout(timer); setLive('live'); } };
-  const fail = e => { clearTimeout(timer); setLive('offline'); toast('Verbindung verloren (' + (e && e.code || 'Fehler') + ').'); };
-  let q = 0; const later = () => { if (!q) q = requestAnimationFrame(() => { q = 0; renderAll(); }); };
-  db.collection('agenten').onSnapshot(s => { S.ag = new Map(s.docs.map(d => [d.id, d.data()])); if (!s.metadata.fromCache) done('a'); later(); }, fail);
-  db.collection('themen').where('status', 'in', ['freigegeben', 'produziert']).onSnapshot(s => { S.tA = new Map(s.docs.map(d => [d.id, d.data()])); if (!s.metadata.fromCache) done('t1'); later(); }, fail);
-  db.collection('themen').orderBy('erstellt', 'desc').limit(400).onSnapshot(s => { S.tB = new Map(s.docs.map(d => [d.id, d.data()])); if (!s.metadata.fromCache) done('t2'); later(); }, fail);
-  db.collection('recherchen').onSnapshot(s => { S.rec = new Map(s.docs.map(d => [d.id, d.data()])); if (!s.metadata.fromCache) done('rc'); later(); }, fail);
-  db.collection('steuerung').onSnapshot(s => { S.ctl = new Map(s.docs.map(d => [d.id, d.data()])); if (!s.metadata.fromCache) done('st'); later(); }, () => done('st'));
-  db.collection('skripte').onSnapshot(s => { S.skr = new Map(s.docs.map(d => [d.id, d.data()])); if (!s.metadata.fromCache) done('sk'); later(); }, () => done('sk'));
-  db.collection('produktion').onSnapshot(s => { S.prod = new Map(s.docs.map(d => [d.id, d.data()])); if (!s.metadata.fromCache) done('pr'); later(); }, () => done('pr'));
-  db.collection('laeufe').orderBy('start', 'desc').limit(15).onSnapshot(s => { S.runs = s.docs.map(d => ({ id: d.id, ...d.data() })); if (!s.metadata.fromCache) done('r'); later(); }, fail);
+  let q = 0; const later = () => { if (!q) q = requestAnimationFrame(() => { q = 0; if (Object.values(fresh).every(Boolean)) renderAll(); }); };
+  const done = (k, s) => { if (!s || !s.metadata.fromCache) fresh[k] = 1; if (Object.values(fresh).every(Boolean)) { clearTimeout(timer); setLive('live'); } later(); };
+  const fail = e => { clearTimeout(timer); setLive('offline'); toast('Verbindung verloren (' + fehlerText(e) + ').'); };
+  const map = s => new Map(s.docs.map(d => [d.id, d.data()]));
+  db.collection('agenten').onSnapshot(s => { S.ag = map(s).get('redakteur') || null; done('ag', s); }, fail);
+  db.collection('themen').where('status', 'in', ['freigegeben', 'produziert']).onSnapshot(s => { S.tA = map(s); done('t1', s); }, fail);
+  db.collection('themen').orderBy('erstellt', 'desc').limit(400).onSnapshot(s => { S.tB = map(s); done('t2', s); }, fail);
+  db.collection('produktion').onSnapshot(s => { S.prod = map(s); done('pr', s); }, () => done('pr'));
+  db.collection('recherchen').onSnapshot(s => { S.rec = map(s); done('rc', s); }, () => done('rc'));
+  db.collection('skripte').onSnapshot(s => { S.skr = map(s); done('sk', s); }, () => done('sk'));
+  db.collection('steuerung').onSnapshot(s => { S.ctl = map(s); done('st', s); }, () => done('st'));
+  db.collection('videos').onSnapshot(s => { S.vids = map(s); done('vi', s); }, () => done('vi'));
+  db.collection('laeufe').orderBy('start', 'desc').limit(20).onSnapshot(s => { S.runs = s.docs.map(d => ({ id: d.id, ...d.data() })); done('r', s); }, () => done('r'));
 }
+(async () => { try { S.dl = window.claude && window.claude.use ? await window.claude.use('downloads') : null; } catch (e) { S.dl = null; } if (S.live === 'live') renderAll(); })();
+setInterval(() => { if (S.live === 'live' || S.live === 'langsam') { renderHero(); } }, 30000);
 
-(async () => { try { S.dl = window.claude && window.claude.use ? await window.claude.use('downloads') : null; } catch (e) { S.dl = null; } if (S.dl && S.panel && S.panel.kind === 'video') drawPanel(); })();
 // ---------- Start + Zwischenstand bei neuer Version ----------
 const hot = window.claude?.hot;
-const getState = () => ({ tab: S.tab, q: S.q, drafts: S.drafts, open: S.open, neu: S.neu, ag2: S.ag2, panel: S.panel });
+const getState = () => ({ tab: S.tab, q: S.q, wunsch: S.wunsch, notiz: S.notiz, neu: S.neu, panel: S.panel && S.panel.kind !== 'hand' ? S.panel : null });
 function snap() { try { hot?.snapshot?.(getState); } catch (e) { } }
 function start(d) {
   d = d || {};
-  if (STAT[d.tab]) S.tab = d.tab;
+  if (TABS[d.tab]) S.tab = d.tab;
   if (typeof d.q === 'string') { S.q = d.q; $('#q').value = d.q; }
-  if (d.drafts && typeof d.drafts === 'object') S.drafts = d.drafts;
-  if (d.open && typeof d.open === 'object') S.open = d.open;
+  if (d.wunsch && typeof d.wunsch === 'object') S.wunsch = d.wunsch;
+  if (d.notiz && typeof d.notiz === 'object') S.notiz = d.notiz;
   if (d.neu && typeof d.neu === 'object') Object.assign(S.neu, d.neu);
-  if (d.ag2 && typeof d.ag2 === 'object') Object.assign(S.ag2, d.ag2);
-  renderAll();
-  if (d.panel && d.panel.kind && d.panel.kind !== 'agent') openPanel(d.panel.kind, d.panel.id);
-  connect();
+  $('#figBox').innerHTML = fig({ form: 'eule', farbe: '#f5b83d', accessoire: 'keins' }, 'bereit');
+  if (d.panel && ['neu', 'agent'].includes(d.panel.kind)) openPanel(d.panel.kind, d.panel.id);
+  else if (d.panel && d.panel.kind) S.wiederPanel = d.panel;
+  connect().then(() => { if (S.wiederPanel) setTimeout(() => { if (S.wiederPanel) { openPanel(S.wiederPanel.kind, S.wiederPanel.id); S.wiederPanel = null; } }, 1200); });
 }
 snap();
 if (hot?.ready) hot.ready(start); else start(hot?.data ?? {});

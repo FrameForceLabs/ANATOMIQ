@@ -9,11 +9,14 @@
 import argparse, datetime, difflib, glob, json, os, re, subprocess, sys
 
 import numpy as np
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+import regeln
 
 ap = argparse.ArgumentParser()
 ap.add_argument("--prj", required=True)
 ap.add_argument("--asr", default=os.environ.get("PARAKEET_DIR", ""))
 ap.add_argument("--video", default=None, help="Standard: out/*_tiktok.mp4")
+ap.add_argument("--bilder", type=int, default=0, help="höchstens so viele Bilder in den Kontaktbögen (0 = eins je Zeile)")
 A = ap.parse_args()
 PRJ = os.path.abspath(A.prj); OUT = f"{PRJ}/out"; PR = f"{PRJ}/pruefer"
 os.makedirs(PR, exist_ok=True)
@@ -170,7 +173,7 @@ else:
     if not AB.get("ok"): F("animation", "Animation meldet Probleme: " + "; ".join(map(str, AB.get("hinweise") or []))[:300], an="animation")
 PB = jload(f"{PRJ}/pruefung/bericht.json")
 if PB:
-    mess["tafelpruefung"] = {k: len(PB.get(k) or []) for k in ("seitenfehler", "wort_warnungen", "ueberlauf", "ueberlappung")}
+    mess["tafelpruefung"] = {k: len(PB.get(k) or []) for k in ("seitenfehler", "wort_warnungen", "angeschnitten", "ueberlauf", "leer", "unsichtbar", "ueberlappung")}
     if PB.get("seitenfehler"): F("animation", f"Seitenfehler in der Animation: {PB['seitenfehler'][:2]}", an="animation")
     for u in (PB.get("ueberlauf") or [])[:6]: W("animation", f"Tafel {u.get('tafel')}: „{u.get('was')}“ ragt {u.get('um_px')} px aus dem Bild", wo=f"{u.get('t')} s")
     for u in (PB.get("ueberlappung") or [])[:6]: W("animation", f"Tafel {u.get('tafel')}: Texte überdecken sich („{u.get('a')}“ / „{u.get('b')}“)", wo=f"{u.get('t')} s")
@@ -215,11 +218,13 @@ if video and os.path.exists(video) and dauer:
     # Kontaktbögen: je Zeile ein Bild kurz nach der Zeilenmitte (12 pro Bogen, 6 × 2)
     zeiten = [round(min(s["end"] - 0.05, s["start"] + (s["end"] - s["start"]) * 0.6), 2) for s in SEGS] or [round(dauer * k / 12, 2) for k in range(12)]
     zeiten = [0.6] + [t for t in zeiten if t < dauer - 0.1]
+    zeile_zu = {t: (SEGS[k - 1]["id"] if 0 < k <= len(SEGS) else None) for k, t in enumerate(zeiten)}
+    if A.bilder and len(zeiten) > A.bilder: zeiten = [zeiten[round(i * (len(zeiten) - 1) / (A.bilder - 1))] for i in range(A.bilder)]
     bilder = []
     for k, t in enumerate(zeiten):
         f = f"{PR}/f_{k:03d}.jpg"
         c, _, _ = run(["ffmpeg", "-v", "error", "-y", "-ss", f"{t}", "-i", video, "-frames:v", "1", "-vf", "scale=360:640", "-q:v", "4", f])
-        if c == 0 and os.path.exists(f): bilder.append({"t": t, "datei": os.path.basename(f), "zeile": (SEGS[k - 1]["id"] if 0 < k <= len(SEGS) else None)})
+        if c == 0 and os.path.exists(f): bilder.append({"t": t, "datei": os.path.basename(f), "zeile": zeile_zu.get(t)})
     boegen = []
     for s in range(0, len(bilder), 12):
         b = f"{PR}/bogen_{s // 12 + 1}.jpg"
@@ -228,60 +233,11 @@ if video and os.path.exists(video) and dauer:
         if c == 0: boegen.append({"datei": os.path.basename(b), "zeiten": [x["t"] for x in bilder[s:s + 12]], "zeilen": [x["zeile"] for x in bilder[s:s + 12]]})
     mess["boegen"] = boegen
 
-# ---------------- 7) Inhalt: Anleitungs-Verbot, Bezugsquellen, Zahlen ohne Beleg ----------------
-texte = []  # (wo, text)
-for z in DOC.get("zeilen", []): texte.append((f"Sprechertext {z['id']}", z["text"].replace("*", "")))
-for k in ("videotitel", "hook", "beschreibung"):
-    if DOC.get(k): texte.append((k, str(DOC[k])))
-cells = ""
-if os.path.exists(f"{PRJ}/web/cells.js"):
-    cells = open(f"{PRJ}/web/cells.js", encoding="utf-8").read()
-    def js_strings(src):
-        i, n = 0, len(src)
-        while i < n:
-            c = src[i]
-            if src.startswith("//", i): i = src.find("\n", i); i = n if i < 0 else i; continue
-            if src.startswith("/*", i): i = src.find("*/", i + 2); i = n if i < 0 else i + 2; continue
-            if c in "'\"`":
-                j = i + 1; buf = []
-                while j < n and src[j] != c:
-                    if src[j] == "\\": buf.append(src[j + 1:j + 2]); j += 2; continue
-                    if c != "`" and src[j] == "\n": break
-                    buf.append(src[j]); j += 1
-                yield i, "".join(buf); i = j + 1; continue
-            i += 1
-    for pos, s in js_strings(cells):
-        if len(s) < 2: continue
-        if re.search(r"[A-Za-zÄÖÜäöüß]{2}|\d", s) and not re.fullmatch(r"#?[0-9A-Fa-f]{3,8}|[\w.-]+\.(png|jpg|svg|js)|[a-z_]+|[\d.\s,-]+|rgba?\([\d.,\s]+\)", s.strip()):
-            texte.append((f"Bild cells.js:{cells.count(chr(10), 0, pos) + 1}", s))
-DOSIS = re.compile(r"\d+(?:[.,]\d+)?\s*(?:mg|µg|mcg|g|IE|I\.E\.|IU|ml|mL|Einheiten|Tabletten|Kapseln|Spritzen)\s*(?:/|pro|je|am|täglich|wöchentlich|alle)\s*(?:Tag|Woche|kg|Kilo|Körpergewicht|\d)?", re.I)
-QUELLE = re.compile(r"\b(?:kaufen|bestellen|bestell|Shop|Onlineshop|Rabatt\w*|Gutschein\w*|Darknet|UGL|Underground[- ]?Lab|Bezugsquelle\w*|ohne Rezept)\b", re.I)
-PLAN = re.compile(r"\b(?:Kur(?:plan)?|Stack|Cycle|Zyklusplan|Absetzplan|Dosierungsplan|Einnahmeplan|PCT|Blast|Cruise)\b", re.I)
-for wo, t in texte:
-    for m in DOSIS.finditer(t): F("inhalt", f"Dosierungsangabe „{m.group(0).strip()}“ – verboten (erklären statt anleiten)", wo=wo, an=("animation" if wo.startswith("Bild") else "skript"))
-    for m in QUELLE.finditer(t): F("inhalt", f"Bezugsquelle/Kaufhinweis „{m.group(0)}“ – verboten", wo=wo, an=("animation" if wo.startswith("Bild") else "skript"))
-    for m in PLAN.finditer(t): W("inhalt", f"Wort „{m.group(0)}“ klingt nach Anwendungsplan – im Zusammenhang prüfen", wo=wo)
-# Zahlen: jede Zahl in Bild und Ton muss im Dossier (oder im Sprechertext) vorkommen
-NW = {"drei": 3, "vier": 4, "fünf": 5, "sechs": 6, "sieben": 7, "acht": 8, "neun": 9, "zehn": 10, "elf": 11, "zwölf": 12, "fünfzehn": 15, "zwanzig": 20,
-      "dreißig": 30, "vierzig": 40, "fünfzig": 50, "sechzig": 60, "siebzig": 70, "achtzig": 80, "neunzig": 90, "hundert": 100, "tausend": 1000}
-def zahlen(t):
-    out = set(m.group(0).replace(".", "").replace(" ", "") for m in re.finditer(r"(?<![\w#])\d{1,3}(?:[.\s]\d{3})+(?![\d])|(?<![\w#])\d+(?:,\d+)?(?![\d])", t))
-    for m in re.finditer(r"\b(" + "|".join(NW) + r")\s*(?:Prozent|%|mal|fach|Jahre|Wochen|Monate|Studien|Teilnehmer)", t, re.I): out.add(str(NW[m.group(1).lower()]))
-    return out
-quelle = json.dumps(DOS, ensure_ascii=False) if DOS else ""
-if not DOS: W("inhalt", "dossier.json fehlt – Zahlen konnten nicht gegen das Dossier geprüft werden")
-else:
-    bel = zahlen(quelle) | set(x.replace(",", ".") for x in zahlen(quelle))
-    sprech = set().union(*[zahlen(t) for wo, t in texte if not wo.startswith("Bild")]) if texte else set()
-    offen = []
-    for wo, t in texte:
-        for z in zahlen(t):
-            if z in bel or z.replace(",", ".") in bel: continue
-            if wo.startswith("Bild") and (z in sprech or len(z) == 1 or (z.isdigit() and int(z) <= 12)): continue  # Nummern, Aufzählungen, Werte aus dem Text
-            if not wo.startswith("Bild") and z.isdigit() and int(z) <= 2: continue
-            offen.append({"zahl": z, "wo": wo, "text": t[:80]})
-    mess["zahlen_ohne_beleg"] = offen[:30]
-    for o in offen[:12]: W("inhalt", f"Zahl {o['zahl']} steht nicht im Dossier – belegt? „{o['text']}“", wo=o["wo"])
+# ---------------- 7) Inhalt: Anleitungs-Verbot, Bezugsquellen, Zahlen ohne Beleg (Regeln in ../regeln.py) ----------------
+cells = open(f"{PRJ}/web/cells.js", encoding="utf-8").read() if os.path.exists(f"{PRJ}/web/cells.js") else ""
+f_, w_, offen = regeln.inhalt(DOC, cells, DOS)
+fehler += f_; warn += w_
+if DOS: mess["zahlen_ohne_beleg"] = offen[:30]
 mess["vorsicht"] = DOC.get("vorsicht") or []
 
 # ---------------- Urteil ----------------
