@@ -87,10 +87,10 @@ CELLS.push({ c: 0, r: 2, code: 'C1', title: 'THE RISK', build(g, A) {
   // c2 + c3: Risikokurve
   const tL = vor('c2', 'higher'), tD = vor('c2', 'double'), t5 = vor('c3', '50'), tR = vor('c3', 'raising');
   const X = v => 190 + v * 7, Y = r => 870 - (r - 1) * 270;
-  zeig2(A, g, S('c2') - .2, p => { Box(p, 60, 420, 960, 510, { title: 'LEVEL AND RISK · OBSERVATIONAL DATA', th: 44, tsize: 24 }); el('path', { d: `M190,500 V880 H985`, fill: 'none', stroke: C.ink, 'stroke-width': 5 }, p); T(p, 1000, 500, 'schematic', { size: 20, font: F.mono, anchor: 'end', fill: C.ink3 }); mono(p, 960, 912, 'Lp(a) →', { size: 24 }); lab(p, 132, Y(1) + 8, '1 ×', { size: 34, fill: C.ink2 }); mono(p, 128, 530, 'risk', { size: 24 }); }, 'whoosh', .5);
+  zeig2(A, g, S('c2') - .2, p => { Box(p, 60, 420, 960, 510, { title: 'LEVEL AND RISK · OBSERVATIONAL DATA', th: 44, tsize: 24 }); el('path', { d: `M190,500 V880 H985`, fill: 'none', stroke: C.ink, 'stroke-width': 5 }, p); T(p, 1000, 500, 'schematic', { size: 20, font: F.mono, anchor: 'end', fill: C.ink3 }); mono(p, 860, 912, 'Lp(a) in mg/dL →', { size: 24 }); lab(p, 132, Y(1) + 8, '1 ×', { size: 34, fill: C.ink2 }); mono(p, 128, 530, 'risk', { size: 24 }); }, 'whoosh', .5);
   const c = el('path', { d: `M${X(0)},${Y(1)} C${X(35)},${Y(1.12)} ${X(70)},${Y(1.55)} ${X(100)},${Y(2)}`, fill: 'none', stroke: C.red, 'stroke-width': 11, 'stroke-linecap': 'round' }, g); A.draw(c, tL, 1.5); sfx(tL + .2, 'rise', .7);
   zeig2(A, g, tD, p => { el('path', { d: `M190,${Y(2)} H${X(100)}`, stroke: C.red, 'stroke-width': 4, 'stroke-dasharray': '12 10' }, p); el('circle', { cx: X(100), cy: Y(2), r: 16, fill: C.red, stroke: C.ink, 'stroke-width': 4 }, p); lab(p, 132, Y(2) + 12, '≈ 2 ×', { size: 38, fill: C.red }); }, 'stamp', .9);
-  zeig2(A, g, t5, p => { el('path', { d: `M${X(50)},540 V880`, stroke: C.blue, 'stroke-width': 6, 'stroke-dasharray': '16 10' }, p); lab(p, X(50), 530, '50 mg/dL', { size: 46, fill: C.blue }); }, 'tick', .8);
+  zeig2(A, g, t5, p => { el('path', { d: `M${X(50)},540 V880`, stroke: C.blue, 'stroke-width': 6, 'stroke-dasharray': '16 10' }, p); lab(p, X(50), 530, 'above 50', { size: 46, fill: C.blue }); }, 'tick', .8);
   zeig2(A, g, tR, p => { el('rect', { x: X(50), y: 800, width: 430, height: 78, fill: C.ochreL, opacity: .8 }, p); lab(p, X(50) + 215, 852, 'raises the risk', { size: 38, fill: C.rustD }); }, 'chime', .7);
   shot(S('c1') - .25, 0, 2, 540, 320, 1.06, { d: .5 }); shot(S('c2') - .3, 0, 2, 540, 620, 1.05, { d: .6 });
 }});
