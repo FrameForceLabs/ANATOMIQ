@@ -236,6 +236,12 @@
    "d3": 36
   }
  },
+ "aufbau": {
+  "rows": 5,
+  "nsec": 6,
+  "outro": "f2",
+  "cta": "f2"
+ },
  "quellen": [
   {
    "n": 1,

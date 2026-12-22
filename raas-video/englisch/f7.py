@@ -1,6 +1,7 @@
 ALT="schilddruese"; DBID="umxt82zpy"; FOLGE="07"
 TITEL="Thyroid: How T4 and T3 Set Your Metabolism"; THEMA="Schilddrüse (Englisch)"
-MUSIK={"titel":"two faced · purc","bpm":148,"start":45.41,"einsatz":4,"ruhe":36,"anker":{"a1":4,"d3":36}}
+MUSIK={"titel":"two faced · purc","bpm":148,"start":47.03,"einsatz":3,"ruhe":35,"anker":{"h2":3,"d3":35}}
+AUFBAU={"rows":5,"nsec":6,"outro":"f2","cta":"f2"}
 KAPITEL=["Same, but different","The control loop","T4 turns into T3","What really counts","Why not T3 alone?","Too much hormone","Remember"]
 GRENZEN=["Nicht behaupten, die Schilddrüse erkläre Gewichtsunterschiede zwischen gesunden Menschen.","Vorhofflimmer- und Bruchrisiko nur als Beobachtung bei Älteren, nicht auf junge Sportler übertragen.","Missbrauchsfolgen nur aus Fallberichten; Häufigkeit unbekannt.","Nicht sagen, T3 allein sei nachweislich schädlich; keine Aussagen zu Dosis, Einnahme oder Umstellung."]
 TAGS=["thyroid","metabolism","hormones","bmr","t4","healthfacts"]
@@ -26,7 +27,7 @@ BILD={"direkt":"direct","schematisch":"schematic","bremst":"slows it","kaum":"ha
 "ZU VIEL HORMON":"TOO MUCH HORMONE","05 · ZU VIEL HORMON":"05 · TOO MUCH HORMONE","SCHILDDRÜSENHORMON ALS SCHLANKMACHER?":"THYROID HORMONE FOR WEIGHT LOSS?","weniger Fett":"less fat","z. B. Medici 2023 · 18 Frauen":"e.g. Medici 2023 · 18 women","MISSBRAUCH · FALLBERICHTE":"MISUSE · CASE REPORTS","Häufigkeit unbekannt":"frequency unknown","Herzrasen":"Racing heart","Herzversagen":"Heart failure","Todesfälle":"Deaths","ZU VIEL HORMON ÜBER JAHRE":"TOO MUCH HORMONE FOR YEARS","bei Älteren":"in older people","mehr Vorhofflimmern":"more atrial fibrillation","mehr Brüche":"more fractures","Zusammenhang":"Link","Beweis":"Proof","Beobachtungsstudien":"observational studies",
 "MERKE":"REMEMBER","06 · MERKE":"06 · REMEMBER","MERKE · SCHILDDRÜSE":"REMEMBER · THYROID","Stellt den Grundtakt ein":"Sets the base rhythm","T4 ist der Vorrat, T3 wirkt in der Zelle":"T4 is the reserve, T3 works inside the cell","Selten allein schuld":"Rarely the only cause","wenn jemand zunimmt":"when someone gains weight","Beim Grundumsatz zählt vor allem !{Magermasse}":"For basal metabolism, !{lean mass} counts most","QUELLEN":"SOURCES","„Träge Schilddrüse!“":"“Slow thyroid!”","„Macht schlank!“":"“Makes you slim!”","MYTHOS?":"MYTH?","QUELLEN (AUSWAHL)":"SOURCES (SELECTION)",
 "Jonklaas 2014 · Thyroid (ATA-Leitlinie)":"Jonklaas 2014 · Thyroid (ATA guideline)","Johnstone 2005 · Am J Clin Nutr (Querschnitt)":"Johnstone 2005 · Am J Clin Nutr (cross-sectional)","Bjerkreim 2022 · Front Endocrinol (59 Frauen)":"Bjerkreim 2022 · Front Endocrinol (59 women)","Millan-Alanis 2021 · Thyroid (Meta-Analyse)":"Millan-Alanis 2021 · Thyroid (meta-analysis)","Skrzypiec-Spring 2025 · Pharmaceuticals (Fallberichte)":"Skrzypiec-Spring 2025 · Pharmaceuticals (case reports)"}
-CODE=[]
+CODE=[("'active · 3 × iodine'","'active · 3 × I'"),("1004, 680, 'Johnstone 2005 · cross-sectional'","1004, 655, 'Johnstone 2005\\ncross-sectional'")]
 KOPF=r"""// Folge 7 (English): Thyroid. Zeichnung der deutschen Folge, übersetzt; Zeiten auf dem Takt (148 bpm).
 window.HOOK = { l1: 'BLAME YOUR !{THYROID}?', l2: 'Same food, but one gains weight' };
 window.CTA = { head: 'MYTH CHECK · YOUR TURN', l1: 'Which thyroid myth', l2: 'bugs you? !{↓ Comments}' };

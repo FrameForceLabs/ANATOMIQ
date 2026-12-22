@@ -1,0 +1,520 @@
+{
+ "sprache": "en",
+ "videotitel": "RAAS: Where Blood Pressure Drugs Hit",
+ "zeilen": [
+  {
+   "id": "a1",
+   "scene": 0,
+   "text": "The renin-angiotensin-aldosterone system, or *RAAS*, controls your blood pressure, salt and water.",
+   "q": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "a2",
+   "scene": 0,
+   "text": "And this is exactly where many of the most important blood pressure drugs *act*.",
+   "q": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "b1",
+   "scene": 1,
+   "text": "It all starts in the *kidney*.",
+   "q": [
+    1
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 1,
+   "text": "Three signals make it release *renin*:",
+   "q": [
+    1
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 1,
+   "text": "falling *pressure* in the incoming arteriole, too little *salt* at the macula densa, and *sympathetic* nerve signals via beta-1 receptors.",
+   "q": [
+    1
+   ]
+  },
+  {
+   "id": "b4",
+   "scene": 1,
+   "text": "Then the *juxtaglomerular* cells release the enzyme renin into the blood.",
+   "q": [
+    1
+   ]
+  },
+  {
+   "id": "c1",
+   "scene": 2,
+   "text": "Renin cuts *angiotensinogen*, a protein from the liver, into angiotensin one: ten amino acids long, and barely active.",
+   "q": [
+    1
+   ]
+  },
+  {
+   "id": "c2",
+   "scene": 2,
+   "text": "The angiotensin-converting enzyme, *ACE*, sits mainly on the endothelium of the lung capillaries.",
+   "q": [
+    1
+   ]
+  },
+  {
+   "id": "c3",
+   "scene": 2,
+   "text": "It cuts off two amino acids. That makes *angiotensin two*, the actual active hormone.",
+   "q": [
+    1
+   ]
+  },
+  {
+   "id": "c4",
+   "scene": 2,
+   "text": "On the side, ACE also breaks down *bradykinin*, which widens blood vessels.",
+   "q": [
+    1
+   ]
+  },
+  {
+   "id": "d1",
+   "scene": 3,
+   "text": "Angiotensin two binds to the *AT1* receptor.",
+   "q": [
+    1
+   ]
+  },
+  {
+   "id": "d2",
+   "scene": 3,
+   "text": "The arterioles *narrow*, the adrenal cortex releases *aldosterone*, and thirst and ADH release go up.",
+   "q": [
+    1
+   ]
+  },
+  {
+   "id": "d3",
+   "scene": 3,
+   "text": "In the collecting duct, aldosterone activates *sodium channels* and the sodium-potassium pump.",
+   "q": [
+    1
+   ]
+  },
+  {
+   "id": "d4",
+   "scene": 3,
+   "text": "Sodium and water *stay* in the body. Potassium is *excreted*.",
+   "q": [
+    1
+   ]
+  },
+  {
+   "id": "d5",
+   "scene": 3,
+   "text": "The result: more *volume*, more vessel resistance, higher blood *pressure*.",
+   "q": [
+    1
+   ]
+  },
+  {
+   "id": "d6",
+   "scene": 3,
+   "text": "In the long run, angiotensin two also drives remodeling and *fibrosis* in the heart, vessels and kidneys.",
+   "q": [
+    1
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 4,
+   "text": "And this is where the *drugs* come in.",
+   "q": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "e2",
+   "scene": 4,
+   "text": "*Beta blockers* reduce the release of renin.",
+   "q": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "e3",
+   "scene": 4,
+   "text": "*Aliskiren* blocks renin directly.",
+   "q": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "e4",
+   "scene": 4,
+   "text": "*ACE inhibitors* like ramipril block the converting enzyme: less angiotensin two, less aldosterone.",
+   "q": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "e5",
+   "scene": 4,
+   "text": "Because bradykinin is also broken down more slowly, a dry *cough* can appear, and rarely, angioedema.",
+   "q": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "e6",
+   "scene": 4,
+   "text": "*Sartans* like candesartan block the AT1 receptor.",
+   "q": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "e7",
+   "scene": 4,
+   "text": "Angiotensin two is still there, but it can't *act*.",
+   "q": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "e8",
+   "scene": 4,
+   "text": "Bradykinin isn't affected, so a cough is *rare*.",
+   "q": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "e9",
+   "scene": 4,
+   "text": "Mineralocorticoid receptor antagonists, *MRAs* for short, like spironolactone, block the effect of *aldosterone*.",
+   "q": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "f1",
+   "scene": 5,
+   "text": "*Diuretics* act directly in the nephron, each in a different section.",
+   "q": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "f2",
+   "scene": 5,
+   "text": "*Loop diuretics* like furosemide block the sodium-potassium-chloride cotransporter in the loop of Henle.",
+   "q": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "f3",
+   "scene": 5,
+   "text": "They're the *strongest*.",
+   "q": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "f4",
+   "scene": 5,
+   "text": "*Thiazides* like hydrochlorothiazide block the sodium-chloride cotransporter in the distal tubule.",
+   "q": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "f5",
+   "scene": 5,
+   "text": "*Potassium-sparing* diuretics like amiloride block the epithelial sodium channel in the collecting duct.",
+   "q": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "f6",
+   "scene": 5,
+   "text": "Loop diuretics and thiazides lead to potassium *loss*.",
+   "q": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "f7",
+   "scene": 5,
+   "text": "And: losing volume *activates* the RAAS as a reflex.",
+   "q": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "g1",
+   "scene": 6,
+   "text": "That's why RAS blockers and diuretics work so well *together*.",
+   "q": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "g2",
+   "scene": 6,
+   "text": "The diuretic activates the RAAS. The ACE inhibitor or sartan *blocks* that response, and partly makes up for the potassium loss.",
+   "q": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "g3",
+   "scene": 6,
+   "text": "This combination is one of the *preferred* starting options in the guidelines, ideally in a single pill.",
+   "q": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "g4",
+   "scene": 6,
+   "text": "An ACE inhibitor plus a sartan is different. In the *ONTARGET* study, with over 25,000 patients, the double blockade brought *no* extra benefit.",
+   "q": [
+    3
+   ]
+  },
+  {
+   "id": "g5",
+   "scene": 6,
+   "text": "Instead, there was more *high potassium*, low blood pressure and kidney problems.",
+   "q": [
+    3
+   ]
+  },
+  {
+   "id": "g6",
+   "scene": 6,
+   "text": "It's *not* recommended. Neither is adding *aliskiren* to an ACE inhibitor or sartan.",
+   "q": [
+    1,
+    2,
+    4
+   ]
+  },
+  {
+   "id": "h1",
+   "scene": 7,
+   "text": "In heart failure with reduced pumping function, adding an MRA to the RAS blocker *lowers* mortality.",
+   "q": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "h2",
+   "scene": 7,
+   "text": "But *potassium* and kidney values must be checked closely.",
+   "q": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "h3",
+   "scene": 7,
+   "text": "Be careful with *painkillers* like ibuprofen or diclofenac.",
+   "q": [
+    7
+   ]
+  },
+  {
+   "id": "h4",
+   "scene": 7,
+   "text": "They block *prostaglandins* that widen vessels, so the incoming arteriole narrows.",
+   "q": [
+    7
+   ]
+  },
+  {
+   "id": "h5",
+   "scene": 7,
+   "text": "The RAS blocker widens the *outgoing* one, and the diuretic lowers the volume.",
+   "q": [
+    7
+   ]
+  },
+  {
+   "id": "h6",
+   "scene": 7,
+   "text": "The filtration *pressure* in the glomerulus collapses.",
+   "q": [
+    7
+   ]
+  },
+  {
+   "id": "h7",
+   "scene": 7,
+   "text": "This so-called *triple whammy* can cause acute kidney *failure*.",
+   "q": [
+    7
+   ]
+  },
+  {
+   "id": "i1",
+   "scene": 8,
+   "text": "Here are all the targets at a *glance*.",
+   "q": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "i2",
+   "scene": 8,
+   "text": "Important: this video does *not* replace medical advice.",
+   "q": []
+  }
+ ],
+ "szenen": [
+  {
+   "scene": 0,
+   "kapitel": "What the RAAS is",
+   "bild": "wie in der deutschen Folge"
+  },
+  {
+   "scene": 1,
+   "kapitel": "It starts in the kidney",
+   "bild": "wie in der deutschen Folge"
+  },
+  {
+   "scene": 2,
+   "kapitel": "The cascade",
+   "bild": "wie in der deutschen Folge"
+  },
+  {
+   "scene": 3,
+   "kapitel": "What angiotensin II does",
+   "bild": "wie in der deutschen Folge"
+  },
+  {
+   "scene": 4,
+   "kapitel": "Where the drugs act",
+   "bild": "wie in der deutschen Folge"
+  },
+  {
+   "scene": 5,
+   "kapitel": "Diuretics in the nephron",
+   "bild": "wie in der deutschen Folge"
+  },
+  {
+   "scene": 6,
+   "kapitel": "Why some combinations work",
+   "bild": "wie in der deutschen Folge"
+  },
+  {
+   "scene": 7,
+   "kapitel": "MRAs and the triple whammy",
+   "bild": "wie in der deutschen Folge"
+  },
+  {
+   "scene": 8,
+   "kapitel": "Overview",
+   "bild": "wie in der deutschen Folge"
+  }
+ ],
+ "quellen": [
+  {
+   "n": 1,
+   "t": "ESH guidelines, arterial hypertension, 2023",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/?term=2023+ESH+Guidelines+for+the+management+of+arterial+hypertension"
+  },
+  {
+   "n": 2,
+   "t": "ESC guidelines, elevated blood pressure and hypertension, 2024",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/?term=2024+ESC+Guidelines+for+the+management+of+elevated+blood+pressure+and+hypertension"
+  },
+  {
+   "n": 3,
+   "t": "ONTARGET 2008, N Engl J Med",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/?term=ONTARGET+telmisartan+ramipril+N+Engl+J+Med+2008"
+  },
+  {
+   "n": 4,
+   "t": "ALTITUDE 2012, N Engl J Med",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/?term=ALTITUDE+aliskiren+type+2+diabetes+N+Engl+J+Med+2012"
+  },
+  {
+   "n": 5,
+   "t": "RALES 1999, N Engl J Med",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/?term=RALES+spironolactone+severe+heart+failure+N+Engl+J+Med+1999"
+  },
+  {
+   "n": 6,
+   "t": "EMPHASIS-HF 2011, N Engl J Med",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/?term=EMPHASIS-HF+eplerenone+mild+symptoms+N+Engl+J+Med+2011"
+  },
+  {
+   "n": 7,
+   "t": "Lapi et al. 2013, BMJ (triple whammy)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/?term=Lapi+concurrent+use+diuretics+angiotensin+NSAIDs+acute+kidney+injury+BMJ+2013"
+  }
+ ],
+ "beschreibung": "How the renin-angiotensin-aldosterone system controls blood pressure, salt and water, and where beta blockers, aliskiren, ACE inhibitors, sartans, MRAs and diuretics act. Plus: which combinations help each other and which cause harm.",
+ "hashtags": [
+  "raas",
+  "bloodpressure",
+  "aceinhibitors",
+  "sartans",
+  "diuretics",
+  "pharmacology"
+ ],
+ "vorsicht": [
+  "Keine Therapieempfehlung, keine Dosierungen."
+ ],
+ "aussprache": [],
+ "musik": {
+  "titel": "two faced · purc",
+  "bpm": 148,
+  "start": 42.16,
+  "einsatz": 6,
+  "ruhe": 38,
+  "anker": {
+   "b1": 6,
+   "d6": 38
+  }
+ },
+ "aufbau": {
+  "rows": 5,
+  "nsec": 9,
+  "outro": "i1",
+  "cta": "i2"
+ }
+}

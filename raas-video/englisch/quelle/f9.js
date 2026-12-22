@@ -40,7 +40,7 @@ function AnteilBalken(p, x, y, w, h, anteil, col, rest) {
   const f = el('rect', { x, y, width: 0, height: h, fill: col }, g); el('rect', { x, y, width: w, height: h, fill: 'none', stroke: C.ink, 'stroke-width': 4 }, g);
   g.set = k => f.setAttribute('width', (w * anteil * k).toFixed(1)); return g;
 }
-const teil = (g, A, pfad, n, tempo, an, mach) => { const q = samplePath(pfad, 120), e = []; for (let i = 0; i < n; i++) e.push(mach(g)); A.add(t => e.forEach((o, i) => { const v = an(t), u = ((t * tempo + i / n) % 1 + 1) % 1, r = q[Math.min(q.length - 1, Math.floor(u * (q.length - 1)))]; const x = Array.isArray(r) ? r[0] : r.x, y = Array.isArray(r) ? r[1] : r.y; o.setAttribute('transform', `translate(${x.toFixed(1)},${y.toFixed(1)})`); o.setAttribute('opacity', (v * Math.min(1, u * 8, (1 - u) * 8)).toFixed(2)); })); };
+const teil = (g, A, pfad, n, tempo, an, mach) => { const q = samplePath(pfad, 120), e = []; for (let i = 0; i < n; i++) e.push(mach(g)); A.add(t => e.forEach((o, i) => { const v = an(t), u = ((t * tempo + i / n) % 1 + 1) % 1, r = q.at(u); const x = Array.isArray(r) ? r[0] : r.x, y = Array.isArray(r) ? r[1] : r.y; o.setAttribute('transform', `translate(${x.toFixed(1)},${y.toFixed(1)})`); o.setAttribute('opacity', (v * Math.min(1, u * 8, (1 - u) * 8)).toFixed(2)); })); };
 
 // ---------------- A1: Hook ----------------
 CELLS.push({ c: 0, r: 0, code: 'A1', title: 'AFTER STOPPING', build(g, A) {
@@ -57,10 +57,10 @@ CELLS.push({ c: 0, r: 0, code: 'A1', title: 'AFTER STOPPING', build(g, A) {
   A.add(t => ho.leydig.setAttribute('opacity', (1 - .78 * dim(t)).toFixed(2)));
   T(g, 700, 322, 'your own', { size: 28, font: F.mono, anchor: 'middle', fill: C.ink2 }); T(g, 700, 360, 'testosterone', { size: 34, weight: 700, anchor: 'middle', fill: C.rust });
   const pe = Pegel(g, 700, 384, 800, { v: .74, w: 62 }); A.add(t => pe.set(lerp(.74, .07, dim(t)))); T(g, 742, 500, 'normal', { size: 24, font: F.mono, fill: C.green });
-  zeig(g, A, tH + .25, 860, 700, k => { Trend(k, 790, 700, -1, C.red, 1.7); T(k, 826, 718, 'hardly any', { size: 44, weight: 700, fill: C.red }); }, 'rise', .7);
+  zeig(g, A, tH + .25, 860, 700, k => { Trend(k, 790, 700, -1, C.red, 1.7); T(k, 828, 713, 'hardly', { size: 40, weight: 700, fill: C.red }); }, 'rise', .7);
   zeig(g, A, tJ - .25, 920, 390, k => Calendar(k, 920, 390, 1.1, '?', 'years'), 'tick');
   popStamp(A, Stamp(g, 770, 868, 'FOR SOME: YEARS', C.red, { size: 42, w: 440, rot: -5 }), tJ + .1, 770, 868);
-  shot(0, 0, 0, 480, 560, 1.1, { d: .01 });
+  shot(0, 0, 0, 500, 560, 1.06, { d: .01 });
   shot(S('h2') - .2, 0, 0, 540, 480, 1.0, { d: .6 });
 }});
 
@@ -84,7 +84,7 @@ CELLS.push({ c: 1, r: 0, code: 'A2', title: 'THE CONTROL LOOP', build(g, A) {
   const mo = [[742, 500], [800, 548], [850, 492], [908, 545], [962, 498], [975, 565], [746, 572]].map(([x, y], i) => [TMol(g, x, y, 17, { fill: C.blue }), x, y, i]);
   mo.forEach(([m, , , i], n) => A.fade(m, tO + .15 + n * .06, .2)); A.add(t => mo.forEach(([m, x, y, i]) => m.setAttribute('transform', `translate(${(x + 7 * Math.sin(t * 1.3 + i)).toFixed(1)},${(y + 6 * Math.cos(t * 1.6 + i * 2)).toFixed(1)})`)));
   A.draw(Arrow(g, 'M860,416 C850,270 640,205 416,236', { color: C.blue, sw: 5, len: 22, w: 11 }), tG - .3, .5);
-  zeig(g, A, tG, 735, 205, k => Tag(k, 735, 205, 'ENOUGH HORMONE!', { size: 31, fill: C.blue }), 'stamp', .7);
+  zeig(g, A, tG, 735, 205, k => Tag(k, 735, 205, 'ENOUGH HORMONE!', { size: 31, w: 290, fill: C.blue }), 'stamp', .7);
   zeig(g, A, tD, 118, 620, k => { Trend(k, 118, 590, -1, C.red, 1.4); T(k, 118, 656, 'turned', { size: 30, weight: 700, anchor: 'middle', fill: C.red }); T(k, 118, 688, 'down', { size: 30, weight: 700, anchor: 'middle', fill: C.red }); }, 'rise');
   zeig(g, A, tQ, 470, 806, k => T(k, 476, 816, 'quiet', { size: 36, weight: 700, anchor: 'middle', fill: C.red }), 'tick');
   blend(g, A, tQ, k => Box(k, 700, 662, 320, 236, { title: 'WITHOUT THE SIGNAL', th: 40, tsize: 23 }), 'whoosh');
@@ -121,7 +121,7 @@ CELLS.push({ c: 1, r: 1, code: 'B2', title: 'WHAT STUDIES SHOW', build(g, A) {
   section(S('c1') - .3, 3, '03 · WHAT STUDIES SHOW');
   const t0 = S('c1') - .25, tM = W('c1', '641') - .2, tN = W('c1', 'normal') - .3, tP = W('c1', '48.2') - .25, tX = W('c2', 'not') - .2, tF = W('c2', 'follow-up') - .3, tU = W('c2', 'incomplete') - .2;
   blend(g, A, t0, k => { Box(k, 60, 96, 960, 420, { title: 'CLINIC COHORT · UNITED KINGDOM', th: 42, tsize: 24 }); StudyTag(k, 84, 178, 'Grant 2023 · Eur J Endocrinol', { size: 22 }); }, 'whoosh');
-  zeig(g, A, tM, 220, 280, k => { T(k, 84, 306, '641', { size: 104, weight: 700 }); T(k, 256, 302, 'men', { size: 42, weight: 700 }); T(k, 86, 348, 'one clinic · men seeking help', { size: 24, font: F.mono, fill: C.ink2 }); });
+  zeig(g, A, tM, 220, 280, k => { T(k, 84, 306, '641', { size: 104, weight: 700 }); T(k, 278, 302, 'men', { size: 42, weight: 700 }); T(k, 86, 348, 'one clinic · men seeking help', { size: 24, font: F.mono, fill: C.ink2 }); });
   const n = txt(g, 1000, 296, '', { size: 100, weight: 700, anchor: 'end', fill: C.green }); A.fade(n, tP, .2); counter(A, n, tP, .9, 0, 48.2, v => v.toFixed(1) + '%');
   blend(g, A, tN, k => T(k, 1000, 346, 'hormones back to normal', { size: 29, weight: 700, anchor: 'end', fill: C.green }));
   const ba = AnteilBalken(g, 84, 388, 912, 66, .482, C.green, 'url(#hGrey)'); A.fade(ba, tN, .3); A.add(t => ba.set(eOut(P(t, tP, .9)))); A.fade(ba.rest, tP + .8, .3, null, .4, .6); sfx(tP + .05, 'rise', .7);
@@ -175,7 +175,7 @@ CELLS.push({ c: 0, r: 3, code: 'D1', title: 'WHERE KNOWLEDGE ENDS', build(g, A) 
   blend(g, A, t0, k => { Box(k, 60, 96, 960, 420, { title: 'THE RESTART: HOW LONG?', th: 42, tsize: 24 }); el('path', { d: 'M100,176 L100,462 L640,462', fill: 'none', stroke: C.ink, 'stroke-width': 3.5 }, k); T(k, 114, 180, 'hormones', { size: 26, weight: 700 }); T(k, 640, 494, 'time since stopping →', { size: 22, font: F.mono, anchor: 'end', fill: C.ink2 }); }, 'whoosh');
   for (let i = 0; i < 20; i++) { const x = 140 + R() * 470, y = 278 + R() * 158, d = el('circle', { cx: x, cy: y, r: 10, fill: C.ochreL, stroke: C.ink, 'stroke-width': 2.4 }, g); A.pop(d, t0 + .3 + i * .05, .2, x, y); } sfx(t0 + .35, 'tick', .5);
   blend(g, A, tK, k => { T(k, 640, 206, 'no clear line', { size: 32, weight: 700, anchor: 'end', fill: C.red }); T(k, 640, 238, 'hardly studied systematically', { size: 22, font: F.mono, anchor: 'end', fill: C.ink2 }); });
-  zeig(g, A, tG, 836, 250, k => { el('path', { d: 'M770,164 L872,164 L902,194 L902,336 L770,336Z', fill: WHITE, stroke: C.ink, 'stroke-width': 4, 'stroke-linejoin': 'round' }, k); el('path', { d: 'M872,164 L872,194 L902,194', fill: 'none', stroke: C.ink, 'stroke-width': 3.5 }, k); [206, 232, 258, 284, 310].forEach(y => el('line', { x1: 786, y1: y, x2: 886, y2: y, stroke: C.ink4, 'stroke-width': 3.5, 'stroke-dasharray': '10 8' }, k)); T(k, 836, 288, '?', { size: 108, weight: 700, anchor: 'middle', fill: C.red }); T(k, 836, 454, 'a dedicated guideline', { size: 32, weight: 700, anchor: 'middle' }); T(k, 836, 486, 'for the restart', { size: 23, font: F.mono, anchor: 'middle', fill: C.ink2 }); });
+  zeig(g, A, tG, 836, 250, k => { el('path', { d: 'M770,164 L872,164 L902,194 L902,336 L770,336Z', fill: WHITE, stroke: C.ink, 'stroke-width': 4, 'stroke-linejoin': 'round' }, k); el('path', { d: 'M872,164 L872,194 L902,194', fill: 'none', stroke: C.ink, 'stroke-width': 3.5 }, k); [206, 232, 258, 284, 310].forEach(y => el('line', { x1: 786, y1: y, x2: 886, y2: y, stroke: C.ink4, 'stroke-width': 3.5, 'stroke-dasharray': '10 8' }, k)); T(k, 836, 288, '?', { size: 108, weight: 700, anchor: 'middle', fill: C.red }); T(k, 836, 466, 'a dedicated guideline', { size: 32, weight: 700, anchor: 'middle' }); T(k, 836, 498, 'for the restart', { size: 23, font: F.mono, anchor: 'middle', fill: C.ink2 }); });
   popStamp(A, Stamp(g, 836, 378, 'MISSING', C.red, { size: 46, w: 270, rot: -6 }), tF, 836, 378);
   blend(g, A, t2, k => { Box(k, 60, 552, 960, 348, { title: 'IF YOU HAVE SYMPTOMS', th: 42, tsize: 24 }); Person(k, 160, 726, 1.5); T(k, 160, 822, 'symptoms', { size: 26, font: F.mono, anchor: 'middle', fill: C.ink2 }); }, 'whoosh');
   zeig(g, A, t2 + .5, 480, 740, k => { const l = LabSheet(k, 290, 618, 380, [{ name: 'Testosterone', unit: '' }, { name: 'LH', unit: '' }, { name: 'FSH', unit: '' }], { title: 'VALUES', rh: 62, fs: 32, ux: 240, vx: 50 }); l.rows.forEach(r => { r.val.textContent = '?'; r.val.setAttribute('fill', C.red); }); });
@@ -189,7 +189,7 @@ CELLS.push({ c: 1, r: 3, code: 'D2', title: 'REMEMBER', build(g, A) {
   section(S('f1') - .3, 6, '06 · REMEMBER');
   const t0 = S('f1') - .2, tA = W('f1', 'switches') - .25, tN = W('f1', 'restart') - .3, tJ = W('f1', 'years') - .3;
   blend(g, A, t0, k => Card(k, 70, 100, 940, 790, 'REMEMBER · AFTER STOPPING', { th: 66, tsize: 36 })); sfx(W('f1', 'Remember') - .05, 'stamp', .8);
-  zeig(g, A, tA, 450, 240, k => { Mark(k, 136, 238, false, 1.2); T(k, 200, 258, 'Own production: off', { size: 58, weight: 700, fill: C.red }); T(k, 202, 306, 'outside testosterone turns LH and FSH down', { size: 24, font: F.mono, fill: C.ink2 }); T(k, 202, 340, 'the testicles go quiet', { size: 24, font: F.mono, fill: C.red }); });
+  zeig(g, A, tA, 450, 240, k => { Mark(k, 136, 238, false, 1.2); T(k, 200, 258, 'Own production: off', { size: 58, weight: 700, fill: C.red }); T(k, 202, 306, 'outside hormone turns LH + FSH down', { size: 24, font: F.mono, fill: C.ink2 }); T(k, 202, 340, 'the testicles go quiet', { size: 24, font: F.mono, fill: C.red }); });
   const sw = G(g), ks = Kippschalter(sw, 890, 262, 1.05); A.fade(sw, t0 + .3, .3); A.add(t => ks.set(eIO(P(t, tA + .35, .3)))); sfx(tA + .5, 'tick', .9);
   blend(g, A, t0 + .3, k => [390, 640].forEach(y => el('line', { x1: 100, y1: y, x2: 980, y2: y, stroke: C.ink4, 'stroke-width': 2, 'stroke-dasharray': '8 6' }, k)));
   zeig(g, A, tN, 540, 500, k => { Mark(k, 136, 488, false, 1.2); T(k, 200, 508, 'Restart: months to years', { size: 58, weight: 700, fill: C.red }); T(k, 202, 556, 'normal level ≠ fully recovered', { size: 24, font: F.mono, fill: C.ink2 }); T(k, 202, 590, 'sometimes it stays incomplete', { size: 24, font: F.mono, fill: C.ink2 }); });

@@ -450,7 +450,7 @@ def cmd_text(a):
     if mu:
         if not all(isinstance(mu.get(k), (int, float)) for k in ("bpm", "start", "einsatz", "ruhe")) or not mu.get("titel"): E.append("musik: titel, bpm, start, einsatz, ruhe nötig")
         erste = {next(z["id"] for z in Z if z["scene"] == s) for s in sc}
-        if not mu.get("anker") or not set(mu["anker"]) <= erste: E.append("musik.anker: nur erste Zeilen einer Szene, z. B. {\"a1\": 4}")
+        if not mu.get("anker") or not set(mu["anker"]) <= (erste if not d.get("aufbau") else {z["id"] for z in d["zeilen"]}): E.append("musik.anker: nur erste Zeilen einer Szene, z. B. {\"a1\": 4}")
     if d.get("aufbau"): E = [x for x in E if x.startswith(("musik", "beschreibung", "videotitel")) or "Menge" in x]      # Übersetzung einer Folge 1 bis 6: Aufbau wie im Original, andere Länge und Schlusszeile sind gewollt
     f, hin, _ = regeln.inhalt(d, "", dos); E += [f"{x['wo']}: {x['was']}" for x in f]; W += [f"{x.get('wo', '')}: {x['was']}" for x in hin]
     if E: ende("FEHLER (korrigieren, dann noch einmal prüfen):\n- " + "\n- ".join(E[:20]))

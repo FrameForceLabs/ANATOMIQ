@@ -101,7 +101,7 @@ CELLS.push({ c: 0, r: 0, code: 'A1', title: 'STUDY I · TRAINING × TESTOSTERONE
   const hl = el('rect', { x: 850 - BW / 2 - 12, y: yv(1174) - 60, width: BW + 24, height: 1174 * K + 72, fill: 'none', stroke: C.rust, 'stroke-width': 3, 'stroke-dasharray': '12 8' }, g);
   A.draw(hl, W('d2', 'training') - .1, .6);
   // source
-  T(g, 80, 920, 'Source: Bhasin S. et al., N Engl J Med 1996;335:1–7 · means · testosterone far above natural levels', { size: 17, font: F.mono, fill: C.ink2 });
+  T(g, 80, 920, 'Source: Bhasin S. et al., N Engl J Med 1996;335:1–7 · means · far above natural levels', { size: 16, font: F.mono, fill: C.ink2 });
 
   // camera: hook
   shot(0, 0, 0, 548, 629, 1.0, { d: .01, drift: 0 });
@@ -160,7 +160,7 @@ CELLS.push({ c: 1, r: 0, code: 'A2', title: 'STUDY II · DOSE-RESPONSE', build(g
   const st = Stamp(g, 470, 790, 'HDL ↓', C.red, { w: 210, size: 46, rot: -5 });
   popStamp(A, st, tHDL + .35, 470, 790, .8);
   A.fade(band, tGrow - .6, .4);
-  T(g, 80, 942, 'Source: Bhasin S. et al., Am J Physiol Endocrinol Metab 2001;281:E1172 · n = 54 · 20 weeks · own production suppressed', { size: 16, font: F.mono, fill: C.ink2 });
+  T(g, 80, 942, 'Source: Bhasin S. et al., Am J Physiol Endocrinol Metab 2001;281:E1172 · n = 54 · 20 weeks', { size: 17, font: F.mono, fill: C.ink2 });
   // camera
   shot(S('d3') - .1, 1, 0, 570, 560, .98, { d: 1.0 });
   shot(tHDL - .6, 1, 0, 575, 600, 1.15, { d: .8 });
@@ -226,7 +226,7 @@ CELLS.push({ c: 0, r: 1, code: 'B1', title: 'HORMONE AXIS · HYPOTHALAMUS → TE
   T(tl, 500, 750, '→ testosterone', { size: 26, fill: C.ink2 });
   T(tl, 500, 812, 'Seminiferous tubules', { size: 31, weight: 700, fill: C.rosaD, halo: 6 });
   T(tl, 500, 846, '→ sperm (FSH)', { size: 26, fill: C.ink2 });
-  T(tl, 500, 892, '≈ 5–10 mg testosterone per day', { size: 22, font: F.mono, fill: C.ink2 });
+  T(tl, 500, 892, '≈ 5–10 mg per day', { size: 22, font: F.mono, fill: C.ink2 });
   const tA3 = S('a3');
   A.fade(tl, tA3 + .2, .4, S('f2') + .15, .35);
   A.draw(tes, tA3 - .4, 1.1);
@@ -271,11 +271,11 @@ CELLS.push({ c: 0, r: 1, code: 'B1', title: 'HORMONE AXIS · HYPOTHALAMUS → TE
   const sperm = Tag(g, 500, 852, 'SPERM PRODUCTION ↓', { size: 26, fill: C.red, w: 310, anchor: 'start' });
   A.pop(sperm, W('f2', 'sperm') - .1, .35, 655, 852); sfx(W('f2', 'sperm'), 'pop', .6);
   // camera
-  shot(tA1 - .35, 0, 1, 790, 330, 1.45, { d: 1.1, bump: .15 });
+  shot(tA1 - .35, 0, 1, 770, 330, 1.45, { d: 1.1, bump: .15 });
   shot(tA2 - .3, 0, 1, 330, 300, 1.32, { d: .8 });
   shot(W('a2', 'pituitary') - .3, 0, 1, 320, 440, 1.42, { d: .7 });
   shot(tA3 - .35, 0, 1, 360, 740, 1.3, { d: .8 });
-  shot(tFlow - .25, 0, 1, 500, 620, 1.02, { d: .9 });
+  shot(tFlow - .25, 0, 1, 520, 620, 1.0, { d: .9 });
   shot(tA4 - .1, 0, 1, 470, 560, .9, { d: .9 });
   shot(tF2 - .25, 0, 1, 500, 600, .95, { d: .8 });
   shot(tSh - .3, 0, 1, 470, 760, 1.14, { d: .8 });
@@ -333,9 +333,9 @@ CELLS.push({ c: 1, r: 1, code: 'B2', title: 'THREE WAYS IT WORKS', build(g, A) {
   T(g, 540, 912, 'Anabolic and androgenic effects use the same receptor, so they can’t be cleanly separated.', { size: 18, font: F.mono, fill: C.ink2, anchor: 'middle' });
   // camera
   shot(tB1 - .3, 1, 1, 540, 440, .96, { d: .9 });
-  shot(tCol[0] - .25, 1, 1, 215, 596, 1.2, { d: .75 });
-  shot(tCol[1] - .25, 1, 1, 545, 596, 1.2, { d: .7 });
-  shot(tCol[2] - .25, 1, 1, 860, 596, 1.2, { d: .7 });
+  shot(tCol[0] - .25, 1, 1, 300, 640, 1.08, { d: .75 });
+  shot(tCol[1] - .25, 1, 1, 540, 640, 1.04, { d: .7 });
+  shot(tCol[2] - .25, 1, 1, 800, 640, 1.08, { d: .7 });
   shot(S('b5') - .2, 1, 1, 540, 700, 1.02, { d: .8 });
 }});
 
@@ -426,10 +426,10 @@ CELLS.push({ c: 0, r: 2, code: 'C1', title: 'IN THE MUSCLE FIBER · RECEPTOR →
   const bal = G(g);
   el('rect', { x: 690, y: 318, width: 330, height: 128, fill: 'rgba(243,238,227,.95)', stroke: C.ink, 'stroke-width': 2.5 }, bal);
   T(bal, 706, 352, 'built up', { size: 24, weight: 700, fill: C.green });
-  T(bal, 706, 392, 'broken down', { size: 24, weight: 700, fill: C.ink2 });
+  T(bal, 706, 392, 'lost', { size: 24, weight: 700, fill: C.ink2 });
   const bUp = el('rect', { x: 790, y: 334, width: 110, height: 22, fill: C.green }, bal);
   el('rect', { x: 790, y: 374, width: 110, height: 22, fill: C.ink4 }, bal);
-  T(bal, 706, 432, 'protein synthesis +27% (Griggs 1989)', { size: 16, font: F.mono, fill: C.ink2 });
+  T(bal, 706, 432, 'synthesis +27% (Griggs 1989)', { size: 16, font: F.mono, fill: C.ink2 });
   A.pop(bal, tC3 + .1, .35, 855, 382);
   A.add(t => bUp.setAttribute('width', (110 + 100 * eOut(P(t, W('c3', 'than'), .9))).toFixed(1)));
   // step badges
@@ -591,8 +591,8 @@ CELLS.push({ c: 0, r: 3, code: 'D1', title: 'THE PRICE · HORMONE AXIS & HEART',
   T(g, 80, 932, '86 long-term users vs. 54 non-users · cross-sectional (a link, not proven cause)', { size: 16, font: F.mono, fill: C.ink2 });
   // camera
   shot(tF3 - .5, 0, 3, 500, 330, 1.15, { d: 1.35, bump: .33 });
-  shot(tF4 - .3, 0, 3, 530, 712, 1.2, { d: .9 });
-  shot(tPl - .35, 0, 3, 520, 745, 1.24, { d: .7 });
+  shot(tF4 - .3, 0, 3, 530, 712, 1.06, { d: .9 });
+  shot(tPl - .35, 0, 3, 535, 740, 1.08, { d: .7 });
 }});
 
 // ---------------- D2: risk cards + outro ----------------

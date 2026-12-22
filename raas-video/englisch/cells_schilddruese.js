@@ -150,7 +150,7 @@ CELLS.push({ c: 0, r: 1, code: 'B1', title: 'T4 TURNS INTO T3', build(g, A) {
   sfx(tCut, 'whip', .8); shake(tCut, 4, .25);
   blend(g, A, tCut + .7, k => { T(k, 520, 420, 'iodine off', { size: 30, weight: 700, anchor: 'middle', fill: C.ochre }); T(k, 540, 612, 'Deiodinase', { size: 28, weight: 700, anchor: 'middle', fill: C.green }); T(k, 540, 640, 'enzyme', { size: 22, font: F.mono, anchor: 'middle', fill: C.ink2 }); });
   A.draw(Arrow(g, 'M450,560 L625,560', { sw: 5, len: 20, w: 10 }), tCut + .4, .35);
-  zeig(g, A, tCut + .6, 815, 510, k => { JodHormon(k, 815, 510, 1.05, 3); T(k, 790, 645, 'T3', { size: 48, weight: 700, anchor: 'end', fill: C.blue }); T(k, 806, 643, 'active · 3 × iodine', { size: 22, font: F.mono, fill: C.ink2 }); }, 'chime', .6);
+  zeig(g, A, tCut + .6, 815, 510, k => { JodHormon(k, 815, 510, 1.05, 3); T(k, 790, 645, 'T3', { size: 48, weight: 700, anchor: 'end', fill: C.blue }); T(k, 806, 643, 'active · 3 × I', { size: 22, font: F.mono, fill: C.ink2 }); }, 'chime', .6);
   // Zelle
   const t3 = S('b3') - .2, tGe = W('b3', 'genes') - .25, tMi = W('b3', 'mitochondria') - .35, tWa = W('b3', 'heat') - .3;
   blend(g, A, t3, k => { Box(k, 60, 670, 960, 270, { title: 'INSIDE THE CELL', th: 38, tsize: 22 }); el('circle', { cx: 210, cy: 825, r: 95, fill: '#EDE3EE', stroke: C.ink, 'stroke-width': 3.5 }, k); DNA(k, 175, 825, 140); T(k, 316, 925, 'Nucleus', { size: 24, weight: 700 }); }, 'whoosh');
@@ -186,7 +186,7 @@ CELLS.push({ c: 1, r: 1, code: 'B2', title: 'WHAT REALLY COUNTS', build(g, A) {
   // Studie
   const t2 = S('c2') - .25, t63 = W('c2', '63') - .15, tUn = W('c2', 'differences') - .2, tGr = W('c2', 'basal') - .2;
   blend(g, A, t2, k => { Box(k, 60, 420, 960, 290, { title: 'WHAT EXPLAINS DIFFERENCES IN BASAL METABOLISM?', th: 40, tsize: 22 }); el('line', { x1: 296, y1: 472, x2: 296, y2: 690, stroke: C.ink, 'stroke-width': 3 }, k); }, 'whoosh');
-  blend(g, A, W('c2', 'cross-sectional') - .1, k => StudyTag(k, 1004, 680, 'Johnstone 2005 · cross-sectional', { size: 20, anchor: 'end' }), 'tick');
+  blend(g, A, W('c2', 'cross-sectional') - .1, k => StudyTag(k, 1004, 655, 'Johnstone 2005\ncross-sectional', { size: 20, anchor: 'end' }), 'tick');
   [['Lean mass', 63, C.rust, t63], ['Fat mass', 6, C.ochre, tUn], ['Age', 2, C.ink3, tUn + .25], ['unexplained', 26, C.ink4, tGr]].forEach(([lab, v, col, t], i) => {
     const y = 500 + i * 54, b = el('rect', { x: 298, y: y - 20, width: 0, height: 40, fill: col, stroke: C.ink, 'stroke-width': 2.5, 'stroke-dasharray': i === 3 ? '7 5' : null }, g);
     A.add(q => { const k = eOut(P(q, t, .7)); b.setAttribute('width', (v * 9 * k).toFixed(1)); b.setAttribute('opacity', k > 0 ? 1 : 0); });

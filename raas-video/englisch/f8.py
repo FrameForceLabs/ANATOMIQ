@@ -1,6 +1,7 @@
 ALT="sarms"; DBID="n20261218-0236-01"; FOLGE="08"
 TITEL="SARMs and Your Liver: Why Bile Backs Up"; THEMA="SARMs und Leber (Englisch)"
 MUSIK={"titel":"two faced · purc","bpm":148,"start":45.41,"einsatz":4,"ruhe":36,"anker":{"a1":4,"d3":36}}
+AUFBAU={"rows":5,"nsec":6,"outro":"f2","cta":"f2"}
 KAPITEL=["The gentle alternative?","The backup in the cell","What case reports show","In trials, too","What's in the bottle","Where knowledge ends","Remember"]
 GRENZEN=["Keine Häufigkeit oder Risiko pro Nutzer nennen: Daten stammen fast nur aus Fallberichten.","Den Pumpen-Mechanismus (BSEP) nicht als gesichert darstellen.","Nicht behaupten, SARMs seien milder oder stärker als Anabolika.","Keine Mengenangaben."]
 TAGS=["sarms","liver","cholestasis","jaundice","steroids","healthfacts"]
@@ -22,7 +23,8 @@ BILD={"alle":"all","schematisch":"schematic","SARMS & LEBER":"SARMS & YOUR LIVER
 "WAS IN DER DOSE IST":"WHAT’S IN THE BOTTLE","04 · INHALT":"04 · CONTENTS","Was ist":"What’s","wirklich drin?":"really in it?","ANALYSE · 44 PRODUKTE AUS DEM INTERNET":"ANALYSIS · 44 PRODUCTS BOUGHT ONLINE","!{23} von 44":"!{23} of 44","enthielten überhaupt einen SARM":"contained any SARM at all","WAS IN DER DOSE IST · II":"WHAT’S IN THE BOTTLE · II","FREMDE STOFFE":"OTHER SUBSTANCES","mit anderen Stoffen":"with other substances","FALSCHE MENGE":"WRONG AMOUNT","Etikett":"Label","Inhalt":"Content","Menge passt nicht":"amount is off","ZULASSUNG ALS ARZNEIMITTEL":"APPROVED AS A MEDICINE","Europa":"Europe","KEIN EINZIGER":"NOT A SINGLE ONE","Leciejewska 2024 · Review":"Leciejewska 2024 · review",
 "WO DAS WISSEN ENDET":"WHERE KNOWLEDGE ENDS","05 · GRENZEN":"05 · LIMITS","WAS FALLBERICHTE KÖNNEN":"WHAT CASE REPORTS CAN DO","Muster":"Pattern","keine Häufigkeit":"not how often","WAS WAR DIE URSACHE?":"WHAT WAS THE CAUSE?","Leberschaden":"Liver damage","SARM selbst":"the SARM itself","Beimischung":"Contaminant","OFFEN":"OPEN","MERKE":"REMEMBER","06 · MERKE":"06 · REMEMBER","MERKE · SARMS & LEBER":"REMEMBER · SARMS & LIVER","Kein sanftes Anabolikum":"Not a gentle steroid","Fallberichte zeigen Gallenstau,":"case reports show bile backups,","Erholung über Monate":"recovery takes months","Inhalt oft unklar":"Contents often unclear","Analyse: nur 23 von 44 Produkten":"analysis: only 23 of 44 products","enthielten einen SARM":"contained a SARM",
 "QUELLEN":"SOURCES","Zulassung als":"Approved as","Medikament":"medicine","laut Review 2024":"per 2024 review","QUELLEN (AUSWAHL)":"SOURCES (SELECTION)","Mohamed 2023 · Cureus (Fallbericht + Übersicht)":"Mohamed 2023 · Cureus (case report + overview)","Van Wagoner 2017 · JAMA (Produktanalyse)":"Van Wagoner 2017 · JAMA (product analysis)","Fallberichte = Muster, kein Beweis":"Case reports = a pattern, not proof"}
-CODE=[("fmtDE(v, 1)","v.toFixed(1)")]
+CODE=[("fmtDE(v, 1)","v.toFixed(1)"),("'SARMS & YOUR LIVER', { size: 96, weight: 700, ls: 4 }","'SARMS & YOUR LIVER', { size: 88, weight: 700, ls: 2 }"),
+ ("'7.1% on average', { size: 44","'7.1% on average', { size: 40"),("'NOT A SINGLE ONE', C.red, { size: 46, w: 340","'NOT ONE', C.red, { size: 54, w: 300"),("'the SARM itself', { size: 40","'SARM itself', { size: 40")]
 KOPF=r"""// Folge 8 (English): SARMs and the liver. Zeichnung der deutschen Folge, übersetzt; Zeiten auf dem Takt (148 bpm).
 window.HOOK = { l1: '!{GENTLER} THAN STEROIDS?', l2: 'What SARMs can do to your liver' };
 window.CTA = { head: 'YOUR OPINION COUNTS', l1: 'Did you see', l2: 'that coming? !{↓ Comments}' };

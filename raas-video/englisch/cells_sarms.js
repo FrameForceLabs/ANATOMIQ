@@ -54,7 +54,7 @@ CELLS.push({ c: 0, r: 0, code: 'A1', title: 'SARMS & YOUR LIVER', build(g, A) {
   section(0, 0, 'SARMS & YOUR LIVER');
   sfx(0, 'boom', 1); shake(.03, 7, .45);
   const po = G(g);
-  T(po, 80, 200, 'SARMS & YOUR LIVER', { size: 96, weight: 700, ls: 4 });
+  T(po, 80, 200, 'SARMS & YOUR LIVER', { size: 88, weight: 700, ls: 2 });
   T(po, 84, 250, 'Why bile can back up', { size: 33, font: F.serif, italic: true, fill: C.ink2 });
   T(po, 1000, 120, 'DATA SHEET 08', { size: 26, font: F.mono, weight: 600, anchor: 'end', ls: 3 });
   el('line', { x1: 80, y1: 274, x2: 1000, y2: 274, stroke: C.ink, 'stroke-width': 3 }, po);
@@ -218,7 +218,7 @@ CELLS.push({ c: 1, r: 2, code: 'C2', title: 'IN TRIALS, TOO', build(g, A) {
   A.add(t => ps[9].setCol(t < tT ? C.ink2 : C.red)); sfx(tT + .05, 'stamp', .6);
   const rg = el('circle', { cx: 115 + 2 * 82, cy: 317, r: 54, fill: 'none', stroke: C.red, 'stroke-width': 4 }, g); A.pop(rg, tT, .3, 279, 317);
   const lw = G(g); T(lw, 700, 220, 'Liver value ALT', { size: 38, weight: 700 }); Trend(lw, 982, 207, 1, C.red, 1.3);
-  T(lw, 700, 290, '7.1% on average', { size: 44, weight: 700, fill: C.red }); T(lw, 702, 326, 'of participants', { size: 24, font: F.mono, fill: C.ink2 });
+  T(lw, 700, 290, '7.1% on average', { size: 40, weight: 700, fill: C.red }); T(lw, 702, 326, 'of participants', { size: 24, font: F.mono, fill: C.ink2 });
   A.pop(lw, tL, .3, 850, 260); sfx(tL + .05, 'rise', .7);
   const st = StudyTag(g, 90, 414, 'Vignali 2023 · 33 studies', { size: 20 }); A.fade(st, tS + .3, .3);
   // c2
@@ -280,7 +280,7 @@ CELLS.push({ c: 1, r: 3, code: 'D2', title: 'WHAT’S IN THE BOTTLE · II', buil
   const bx = G(g); Box(bx, 60, 580, 960, 350, { title: 'APPROVED AS A MEDICINE', th: 44, tsize: 24 }); DocIcon(bx, 160, 760, 1.35); A.fade(bx, t4, .3); sfx(t4 + .05, 'whoosh', .6);
   const row = (y, a, c, t, tx) => { const r = G(g); T(r, 270, y, a, { size: 52, weight: 700 }); T(r, 272, y + 34, c, { size: 22, font: F.mono, fill: C.ink2 }); A.fade(r, t, .3); sfx(t, 'tick', .6); const m = Mark(g, 560, y - 8, false, 1.05); A.pop(m, tx, .3, 560, y - 8); };
   row(710, 'FDA', 'USA', tZ, tK); row(830, 'EMA', 'Europe', tR, tK + .12);
-  popStamp(A, Stamp(g, 810, 745, 'NOT A SINGLE ONE', C.red, { size: 46, w: 340, rot: -6 }), tK, 810, 745); sfx(tK + .05, 'stamp', 1); shake(tK + .05, 5, .3);
+  popStamp(A, Stamp(g, 810, 745, 'NOT ONE', C.red, { size: 54, w: 300, rot: -6 }), tK, 810, 745); sfx(tK + .05, 'stamp', 1); shake(tK + .05, 5, .3);
   const st = StudyTag(g, 1000, 895, 'Leciejewska 2024 · review', { size: 20, anchor: 'end' }); A.fade(st, tR, .3);
   shot(S('d3') - .25, 1, 3, 540, 370, 1.07, { d: .8 });
   shot(t4 - .1, 1, 3, 540, 690, 1.07, { d: .7 });
@@ -300,7 +300,7 @@ CELLS.push({ c: 0, r: 4, code: 'E1', title: 'WHERE KNOWLEDGE ENDS', build(g, A) 
   // e2
   const t2 = S('e2') - .25, tO = W('e2', 'open') - .15, tS = W('e2', 'SARM') - .25, tB = W('e2', 'contaminant') - .25, tU = W('e2', 'blame') - .1;
   const bx = G(g); Box(bx, 60, 510, 960, 420, { title: 'WHAT WAS THE CAUSE?', th: 44, tsize: 24 }); Liver(bx, 800, 720, 1.05); T(bx, 800, 850, 'Liver damage', { size: 36, weight: 700, anchor: 'middle' }); A.fade(bx, t2, .3); sfx(t2 + .05, 'whoosh', .6);
-  const s1 = G(g); Pill(s1, 155, 645, 1.05); T(s1, 235, 658, 'the SARM itself', { size: 40, weight: 700, fill: C.blue }); A.pop(s1, tS, .3, 260, 645); sfx(tS + .05, 'pop', .7);
+  const s1 = G(g); Pill(s1, 155, 645, 1.05); T(s1, 235, 658, 'SARM itself', { size: 40, weight: 700, fill: C.blue }); A.pop(s1, tS, .3, 260, 645); sfx(tS + .05, 'pop', .7);
   const s2 = G(g); Pill(s2, 155, 815, 1.05, { c1: C.red }); T(s2, 235, 828, 'Contaminant', { size: 40, weight: 700, fill: C.red }); A.pop(s2, tB, .3, 260, 815); sfx(tB + .05, 'pop', .7);
   const a1 = G(g); Arrow(a1, 'M475,650 L630,690', { sw: 5, dash: '12 10' }); T(a1, 555, 646, '?', { size: 50, weight: 700, anchor: 'middle', fill: C.rust }); A.fade(a1, tS + .2, .3);
   const a2 = G(g); Arrow(a2, 'M475,810 L630,762', { sw: 5, dash: '12 10' }); T(a2, 565, 840, '?', { size: 50, weight: 700, anchor: 'middle', fill: C.rust }); A.fade(a2, tB + .2, .3);

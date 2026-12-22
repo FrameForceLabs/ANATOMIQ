@@ -1,17 +1,17 @@
 # Graph Report - anatomiq  (2026-12-22)
 
 ## Corpus Check
-- 242 files · ~507,811 words
+- 253 files · ~538,976 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 3 file(s) not represented in the graph (top: (none) 2, .bin 1)
 
 ## Summary
-- 2047 nodes · 3693 edges · 142 communities (94 shown, 48 thin omitted)
-- Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 31 edges (avg confidence: 0.84)
+- 2115 nodes · 3809 edges · 148 communities (99 shown, 49 thin omitted)
+- Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 35 edges (avg confidence: 0.82)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `3acaf73e`
+- Built from commit: `ac728673`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -70,7 +70,7 @@
 - main.js
 - engine/render.js
 - shot5.js
-- re
+- os
 - blutwerte/audio/music.py
 - anabolika/web/render.js
 - blutwerte/web/render.js
@@ -96,7 +96,7 @@
 - niere/web/engine.js
 - kreatin/web/engine.js
 - engine/engine.js
-- engine/pruefen.js
+- web_raas/pruefen.js
 - organs.js
 - scenes1.js
 - mitochondrien/web/cells_b.js
@@ -120,27 +120,33 @@
 - pruefen.py
 - McpError
 - sprecher.py
-- os
+- laden.py
 - cells_mitochondrien.js
 - cells_niere.js
 - cells_leber.js
 - cells_schilddruese.js
 - f7.js
-- fix_kreatin.py
+- web_raas/cells.js
 - cells_nachanabolika.js
 - f9.js
 - cells_sarms.js
 - f8.js
 - cells_blutwerte.js
+- web_raas/engine.js
+- ref_path
+- ref_child_process
+- check_dossiers.py
+- Speicher
+- sichern.sh
 
 ## God Nodes (most connected - your core abstractions)
-1. `lies()` - 21 edges
-2. `schreib()` - 18 edges
-3. `build()` - 15 edges
+1. `build()` - 23 edges
+2. `lies()` - 21 edges
+3. `schreib()` - 18 edges
 4. `job_film()` - 15 edges
-5. `ende()` - 14 edges
-6. `cmd_start()` - 14 edges
-7. `el()` - 14 edges
+5. `build()` - 15 edges
+6. `ende()` - 14 edges
+7. `cmd_start()` - 14 edges
 8. `el()` - 14 edges
 9. `el()` - 14 edges
 10. `el()` - 14 edges
@@ -160,7 +166,7 @@
 ## Import Cycles
 - None detected.
 
-## Communities (142 total, 48 thin omitted)
+## Communities (148 total, 49 thin omitted)
 
 ### Community 0 - "main.mjs"
 Cohesion: 0.11
@@ -175,8 +181,8 @@ Cohesion: 0.07
 Nodes (21): build(), build(), iconBone(), iconBrain(), iconBreast(), iconFollicle(), iconLarynx(), iconLiver() (+13 more)
 
 ### Community 3 - "ref_playwright"
-Cohesion: 0.06
-Nodes (25): { chromium }, fs, { chromium }, { chromium }, fs, { chromium }, { chromium }, fs (+17 more)
+Cohesion: 0.07
+Nodes (22): { chromium }, fs, { chromium }, { chromium }, fs, { chromium }, { chromium }, fs (+14 more)
 
 ### Community 4 - "anabolika/web/lib.js"
 Cohesion: 0.14
@@ -243,8 +249,8 @@ Cohesion: 0.14
 Nodes (25): Anim, Arrow(), arrowHead(), Badge(), Box(), C, Callout(), clamp() (+17 more)
 
 ### Community 20 - "numpy"
-Cohesion: 0.14
-Nodes (18): add(), env_adsr(), heart(), ir(), kick(), mtof(), pad(), piano() (+10 more)
+Cohesion: 0.11
+Nodes (23): add(), env_adsr(), heart(), ir(), kick(), mtof(), pad(), piano() (+15 more)
 
 ### Community 26 - "page.js"
 Cohesion: 0.17
@@ -255,20 +261,20 @@ Cohesion: 0.11
 Nodes (22): author, dependencies, @fontsource/ibm-plex-mono@^5.3.2, @fontsource/ibm-plex-sans-condensed@^5.3.1, @fontsource/ibm-plex-serif@^5.3.1, @ibm/plex-mono@^2.5.0, @ibm/plex-sans-condensed@^3.0.0, @ibm/plex-serif@^2.0.0 (+14 more)
 
 ### Community 28 - "json"
-Cohesion: 0.09
-Nodes (13): ausfuehren(), _get(), modelle(), verfuegbar(), check_dossier(), load(), main(), texts() (+5 more)
+Cohesion: 0.11
+Nodes (6): load(), load(), load(), load(), epmc(), load()
 
 ### Community 29 - "stimme.py"
-Cohesion: 0.09
-Nodes (18): norm_en(), ablegen(), asr(), cap_words(), chain(), hint_ok(), klang(), laut() (+10 more)
+Cohesion: 0.05
+Nodes (31): bildtexte(), inhalt(), js_strings(), norm_en(), sichtbar(), zahl_en(), zahlen(), zahlen_en() (+23 more)
 
 ### Community 30 - "re"
-Cohesion: 0.12
-Nodes (10): run(), run(), run(), run(), run(), run(), run(), run() (+2 more)
+Cohesion: 0.14
+Nodes (11): run(), run(), run(), run(), run(), run(), run(), run() (+3 more)
 
 ### Community 31 - "redakteur.py"
-Cohesion: 0.09
-Nodes (54): agent_doc(), alle(), braucht_video(), cmd_dossier(), cmd_fehler(), cmd_fertig(), cmd_film(), cmd__job() (+46 more)
+Cohesion: 0.12
+Nodes (48): agent_doc(), alle(), braucht_video(), cmd_dossier(), cmd_fehler(), cmd_fertig(), cmd_film(), cmd__job() (+40 more)
 
 ### Community 32 - "cells_v6.js"
 Cohesion: 0.16
@@ -283,8 +289,8 @@ Cohesion: 0.15
 Nodes (10): agent(), { chromium }, close(), fs, log, open(), serve, src (+2 more)
 
 ### Community 35 - "scipy_signal"
-Cohesion: 0.11
-Nodes (17): f0(), load(), ltas(), f0(), load(), ltas(), f0(), load() (+9 more)
+Cohesion: 0.16
+Nodes (12): f0(), load(), f0(), load(), f0(), load(), f0(), load() (+4 more)
 
 ### Community 37 - "anabolika/audio/sfx.py"
 Cohesion: 0.29
@@ -315,7 +321,7 @@ Cohesion: 0.29
 Nodes (13): boom(), bp(), chime(), lp(), place(), plot(), pop(), rise() (+5 more)
 
 ### Community 44 - "scipy_signal"
-Cohesion: 0.20
+Cohesion: 0.31
 Nodes (8): add(), env_adsr(), ir(), mtof(), pad(), piano(), sub(), tick()
 
 ### Community 46 - "leber/audio/music.py"
@@ -343,16 +349,16 @@ Cohesion: 0.19
 Nodes (7): chunkWords(), E(), FL, header(), init(), SEG, stage
 
 ### Community 52 - "engine/render.js"
-Cohesion: 0.10
-Nodes (14): { chromium }, path, { chromium }, CRF, fs, os, OUT, path (+6 more)
+Cohesion: 0.15
+Nodes (8): { chromium }, CRF, fs, os, OUT, path, { spawn }, TMP
 
 ### Community 53 - "shot5.js"
 Cohesion: 0.18
 Nodes (7): { chromium }, fs, log, open(), src, tab(), wait()
 
-### Community 54 - "re"
-Cohesion: 0.12
-Nodes (11): lit(), w(), start.sh script, bildtexte(), inhalt(), js_strings(), sichtbar(), zahl_en() (+3 more)
+### Community 54 - "os"
+Cohesion: 0.09
+Nodes (7): uebersetze(), w(), lit(), w(), neu.sh script, probe.sh script, start.sh script
 
 ### Community 55 - "blutwerte/audio/music.py"
 Cohesion: 0.27
@@ -454,9 +460,9 @@ Nodes (5): buildCaptions(), FL, init(), SHAKES, stage
 Cohesion: 0.29
 Nodes (5): buildCaptions(), FL, init(), SHAKES, stage
 
-### Community 80 - "engine/pruefen.js"
-Cohesion: 0.12
-Nodes (9): { chromium }, fs, path, { spawnSync }, { chromium }, crypto, fs, path (+1 more)
+### Community 80 - "web_raas/pruefen.js"
+Cohesion: 0.11
+Nodes (10): { chromium }, crypto, fs, path, { spawnSync }, { chromium }, crypto, fs (+2 more)
 
 ### Community 81 - "organs.js"
 Cohesion: 0.48
@@ -487,16 +493,16 @@ Cohesion: 0.67
 Nodes (3): build(), Marrow(), ROWS8
 
 ### Community 116 - "pruefen.py"
-Cohesion: 0.24
+Cohesion: 0.29
 Nodes (7): bild(), jload(), norm(), probe(), run(), score(), zahl()
 
 ### Community 119 - "sprecher.py"
-Cohesion: 0.10
-Nodes (5): lauf(), sag(), Speicher, Stapel, vorlage()
+Cohesion: 0.11
+Nodes (4): lauf(), sag(), Stapel, vorlage()
 
-### Community 120 - "os"
-Cohesion: 0.15
-Nodes (5): hole(), main(), pruefe(), schreibe(), summe()
+### Community 120 - "laden.py"
+Cohesion: 0.16
+Nodes (9): ausfuehren(), _get(), modelle(), verfuegbar(), hole(), main(), pruefe(), schreibe() (+1 more)
 
 ### Community 121 - "cells_mitochondrien.js"
 Cohesion: 0.24
@@ -518,6 +524,10 @@ Nodes (5): blend(), build(), ekgPfad(), WaageFlach(), zeig()
 Cohesion: 0.29
 Nodes (5): blend(), build(), ekgPfad(), WaageFlach(), zeig()
 
+### Community 127 - "web_raas/cells.js"
+Cohesion: 0.14
+Nodes (26): ACEglyph(), alongPath(), Bead(), build(), Card(), CellDetail(), DrugTag(), Enzyme() (+18 more)
+
 ### Community 128 - "cells_nachanabolika.js"
 Cohesion: 0.42
 Nodes (8): AnteilBalken(), blend(), build(), HodenQuer(), Kippschalter(), Pegel(), teil(), zeig()
@@ -538,25 +548,41 @@ Nodes (5): build(), MiniDose(), PumpeTor(), PumpZelle(), RezeptorAR()
 Cohesion: 0.67
 Nodes (3): build(), Marrow(), ROWS8
 
+### Community 142 - "web_raas/engine.js"
+Cohesion: 0.20
+Nodes (11): AK, chunkWords(), E(), FL, header(), init(), S(), SEG (+3 more)
+
+### Community 143 - "ref_path"
+Cohesion: 0.15
+Nodes (9): { chromium }, fs, { chromium }, path, fs, http, path, TYPES (+1 more)
+
+### Community 144 - "ref_child_process"
+Cohesion: 0.18
+Nodes (7): { chromium }, fs, { spawnSync }, { chromium }, fs, path, { spawnSync }
+
+### Community 145 - "check_dossiers.py"
+Cohesion: 0.27
+Nodes (4): check_dossier(), load(), main(), texts()
+
 ## Knowledge Gaps
 - **1 isolated node(s):** `PATH`
-  These have ≤1 connection - possible missing edges. (Counts symbols only; 877 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **48 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+  These have ≤1 connection - possible missing edges. (Counts symbols only; 900 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **49 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
+- **Why does `Speicher` connect `Speicher` to `sprecher.py`?**
+  _High betweenness centrality (0.004) - this node is a cross-community bridge._
 - **What connects `PATH` to the rest of the system?**
   _1 weakly-connected nodes found - possible missing edges._
 - **Should `main.mjs` be split into smaller, more focused modules?**
   _Cohesion score 0.1054421768707483 - nodes in this community are weakly interconnected._
+- **Why does `texts()` connect `check_dossiers.py` to `json`?**
+  _High betweenness centrality (0.003) - this node is a cross-community bridge._
 - **Should `main_check.mjs` be split into smaller, more focused modules?**
   _Cohesion score 0.1054421768707483 - nodes in this community are weakly interconnected._
 - **Should `anabolika/web/kit.js` be split into smaller, more focused modules?**
   _Cohesion score 0.06747638326585695 - nodes in this community are weakly interconnected._
 - **Should `ref_playwright` be split into smaller, more focused modules?**
-  _Cohesion score 0.059800664451827246 - nodes in this community are weakly interconnected._
-- **Should `anabolika/web/lib.js` be split into smaller, more focused modules?**
-  _Cohesion score 0.1411764705882353 - nodes in this community are weakly interconnected._
-- **Should `blutwerte/web/kit.js` be split into smaller, more focused modules?**
-  _Cohesion score 0.06050420168067227 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.06685633001422475 - nodes in this community are weakly interconnected._
