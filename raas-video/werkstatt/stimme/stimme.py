@@ -39,7 +39,7 @@ KETTE = REF.get("klangkette", "handy")
 HINTS = [h.get("wort", "") for h in DOC.get("aussprache", []) if h.get("wort")]
 import hashlib
 VOICE_ID = hashlib.sha1(open(A.ref, "rb").read() + json.dumps([REF.get("text"), GUIDE] + ([True] if REF.get("z_als_ts") else []), ensure_ascii=False).encode()).hexdigest()[:12]
-LEX = {"T-REx": "T-Rex", "e.g.": "for example", "NAD+": "N-A-D plus", "NMN": "N-M-N", "GGT": "G-G-T", "ApoB": "Apo B", "Lp(a)": "L-P little A", "17α": "seventeen alpha", "PGC-1α": "P-G-C one alpha", "CD38": "C-D thirty-eight", "4PY": "four-P-Y", "NAMPT": "Nampt", "ONTARGET": "On Target", "Aliskiren": "Aliss-kai-ren", "aliskiren": "aliss-kai-ren", "bradykinin": "brady-kye-nin", "Bradykinin": "Brady-kye-nin"} if EN else {k: v for k, v in json.load(open(f"{HERE}/lexikon_tts.json")).items() if not k.startswith("_")}
+LEX = {"NAION": "nay-on", "T-REx": "T-Rex", "e.g.": "for example", "NAD+": "N-A-D plus", "NMN": "N-M-N", "GGT": "G-G-T", "ApoB": "Apo B", "Lp(a)": "L-P little A", "17α": "seventeen alpha", "PGC-1α": "P-G-C one alpha", "CD38": "C-D thirty-eight", "4PY": "four-P-Y", "NAMPT": "Nampt", "ONTARGET": "On Target", "Aliskiren": "Aliss-kai-ren", "aliskiren": "aliss-kai-ren", "bradykinin": "brady-kye-nin", "Bradykinin": "Brady-kye-nin"} if EN else {k: v for k, v in json.load(open(f"{HERE}/lexikon_tts.json")).items() if not k.startswith("_")}
 OUT = A.out.rstrip("/")
 CD = f"{OUT}/tts/cache"
 os.makedirs(CD, exist_ok=True); os.makedirs(f"{OUT}/audio", exist_ok=True)

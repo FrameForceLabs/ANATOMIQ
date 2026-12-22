@@ -53,3 +53,17 @@ Gleich auf Englisch geschrieben, nicht übersetzt. `texte12.py` enthält alle f�
 1. `bash start.sh <nr> <vorher>`: alten Stand sichern, Folge anlegen, Text prüfen, Stimme starten.
 2. `bash probe.sh <nr>`: Zeichnung mit geschätzten Zeiten messen, während die Folge davor noch rechnet.
 3. `bash kette.sh <nr>`: auf die Stimme warten, Tafeln messen, Film rechnen und prüfen.
+
+## Folgen 17 bis 25 (Ordner `folgen17-25/`)
+
+Neue englische Folgen, alle auf den Song-Start 45,41 s gelegt (laut ab 6,5 s, ruhiger ab 58,4 s):
+17 Eisbad · 18 Anabolika und Herz · 19 GLP-1 und NAION · 20 Alkohol nach dem Training · 21 Ferritin ·
+22 Ibuprofen · 23 Finasterid · 24 Training und Immunsystem · 25 Kreatin und Gehirn.
+
+- `texte17.py`: Sprechertexte, Wortanker, Beschreibungen und Quellen aller neun Folgen
+- `helfer.js`, `helfer17.js`: gemeinsame Zeichenbausteine; `<nr>_cells.js`: Zeichnung je Folge
+- `folge.sh <nr>`: Ordner anlegen, Text prüfen, Stimme sprechen
+- `plan.py <nr>` und `probe.sh <nr>`: Zeichnung ohne Stimme mit geschätzten Zeiten messen
+- `warte.sh <nr>` / `film17.sh <nr>`: Tafeln messen und Film starten (`warte.sh` wartet vorher auf die Stimme)
+- `fertig17.sh <nr>`: Film fertig rechnen, messen und mit dem Song probehören
+- `ein.sh <nr> <video-id> <vorschau-id> <cover-id>`: Einträge für die Redaktionsseite erzeugen

@@ -1,0 +1,214 @@
+{
+ "sprache": "en",
+ "videotitel": "Ferritin: Normal Blood Count, Empty Iron Stores?",
+ "zeilen": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "text": "Your blood count looks *normal*. But your iron stores could be almost *empty*.",
+   "q": [
+    3
+   ]
+  },
+  {
+   "id": "h2",
+   "scene": 0,
+   "text": "One value shows it: *ferritin*. But it can *fool* you.",
+   "q": [
+    2,
+    3
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "text": "*Hemoglobin* carries the oxygen in your blood. To build it, your body needs *iron*.",
+   "q": [
+    3
+   ]
+  },
+  {
+   "id": "a2",
+   "scene": 1,
+   "text": "The *reserves* are stored in ferritin, mostly in your liver and bone marrow.",
+   "q": [
+    3
+   ]
+  },
+  {
+   "id": "a3",
+   "scene": 1,
+   "text": "When iron runs short, the body empties these *stores* first. So ferritin *drops*.",
+   "q": [
+    3
+   ]
+  },
+  {
+   "id": "a4",
+   "scene": 1,
+   "text": "Hemoglobin falls *last*. Only then is it called iron deficiency *anemia*.",
+   "q": [
+    3
+   ]
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "text": "That means: the first *two* of three stages happen with a completely *normal* hemoglobin.",
+   "q": [
+    3
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "text": "In studies, about *15 to 35 percent* of female athletes were iron deficient. In male athletes, about *3 to 11*.",
+   "q": [
+    2,
+    3
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "text": "After hard training, a hormone called *hepcidin* also slows iron uptake in the gut for a few *hours*.",
+   "q": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "c1",
+   "scene": 3,
+   "text": "But ferritin can *mislead*. With *inflammation* in the body, it goes up, and the stores look fuller than they are.",
+   "q": [
+    2,
+    4
+   ]
+  },
+  {
+   "id": "c2",
+   "scene": 3,
+   "text": "Hard training can do that too. So one review suggests resting *12 to 24 hours* before the blood test.",
+   "q": [
+    2
+   ]
+  },
+  {
+   "id": "c3",
+   "scene": 3,
+   "text": "And there's no single *cutoff*. Different reviews use *different* limits for athletes.",
+   "q": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "d1",
+   "scene": 4,
+   "text": "In one trial, iron eased *fatigue* a little in women with low ferritin. But the manufacturer *paid* for it.",
+   "q": [
+    5
+   ]
+  },
+  {
+   "id": "d2",
+   "scene": 4,
+   "text": "So take iron just in *case*? No. Without a deficiency, it can even do *harm*.",
+   "q": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "d3",
+   "scene": 4,
+   "text": "Let a *doctor* look at both values together.",
+   "q": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 5,
+   "text": "Remember: Normal hemoglobin does *not* mean full iron stores. *Ferritin* shows them, but inflammation can hide a *shortage*.",
+   "q": [
+    2,
+    3
+   ],
+   "hold": 1.6
+  },
+  {
+   "id": "e2",
+   "scene": 5,
+   "text": "Was ferritin on your *last* blood test?",
+   "q": []
+  }
+ ],
+ "szenen": [
+  {
+   "scene": 0,
+   "kapitel": "Normal, but empty?",
+   "bild": "Laborblatt mit gutem Hämoglobin, daneben fast leerer Eisentank.",
+   "einblendung": "Normal, but empty?"
+  },
+  {
+   "scene": 1,
+   "kapitel": "Stores empty first",
+   "bild": "Rotes Blutkörperchen, Leber und Knochenmark mit Ferritin; Tank leert sich, Hämoglobin fällt zuletzt.",
+   "einblendung": "Stores go first"
+  },
+  {
+   "scene": 2,
+   "kapitel": "Three stages",
+   "bild": "Drei Stufen, zwei mit normalem Hämoglobin; Sportlerinnen und Sportler; Hepcidin am Darm.",
+   "einblendung": "Stage 1 + 2: normal Hb"
+  },
+  {
+   "scene": 3,
+   "kapitel": "When ferritin misleads",
+   "bild": "Entzündung hebt den Pegel; Uhr 12 bis 24 Stunden; verschiedene Grenzlinien.",
+   "einblendung": "Looks fuller than it is"
+  },
+  {
+   "scene": 4,
+   "kapitel": "Just take iron?",
+   "bild": "Studie mit Müdigkeit, Hersteller bezahlt; Verbot ohne Mangel; Arzt.",
+   "einblendung": "No iron without a deficiency"
+  },
+  {
+   "scene": 5,
+   "kapitel": "Remember",
+   "bild": "Hämoglobin und Ferritin nebeneinander.",
+   "einblendung": "Check both"
+  }
+ ],
+ "beschreibung": "Iron deficiency starts in the stores: ferritin falls long before hemoglobin does. In studies, about 15 to 35 percent of female athletes were affected. But inflammation and hard training can push ferritin up and hide a shortage. Iron without a proven deficiency does not help and can do harm. A doctor should look at both values together. For education only: no instructions, no dosing, not medical advice.",
+ "tags": [
+  "ferritin",
+  "irondeficiency",
+  "bloodwork",
+  "athletes",
+  "sciencefacts"
+ ],
+ "aussprache": [],
+ "vorsicht": [
+  "Keine Schwelle als feste Diagnose darstellen, Grenzwerte sind uneinheitlich.",
+  "Normales oder hohes Ferritin schließt einen Mangel bei Entzündung nicht sicher aus.",
+  "Keine Empfehlung zur Selbstbehandlung mit Eisen oder zu Eisenmengen.",
+  "Nutzen gegen Müdigkeit ohne Blutarmut nur bei Frauen, kleiner Effekt, herstellerfinanziert."
+ ],
+ "musik": {
+  "titel": "two faced · purc",
+  "bpm": 148,
+  "start": 45.41,
+  "einsatz": 4,
+  "ruhe": 36,
+  "anker": {
+   "a1": 4,
+   "d1": 36
+  }
+ }
+}

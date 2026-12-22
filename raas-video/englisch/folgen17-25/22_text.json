@@ -1,0 +1,221 @@
+{
+ "sprache": "en",
+ "videotitel": "Ibuprofen After Training: Does It Kill Your Gains?",
+ "zeilen": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "text": "*Ibuprofen* after training. Does it *kill* your gains?",
+   "q": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "h2",
+   "scene": 0,
+   "text": "That seems to depend on *how much*, how long, and even on your *age*.",
+   "q": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "text": "After hard training, your muscle makes small messengers called *prostaglandins*. They trigger *pain* and inflammation.",
+   "q": [
+    6
+   ]
+  },
+  {
+   "id": "a2",
+   "scene": 1,
+   "text": "And they *probably* help wake up muscle *stem cells*.",
+   "q": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "a3",
+   "scene": 1,
+   "text": "Ibuprofen *blocks* the enzymes that make them. That means less pain, but maybe less of a growth *signal* too.",
+   "q": [
+    5
+   ]
+  },
+  {
+   "id": "a4",
+   "scene": 1,
+   "text": "That idea comes mostly from *animal* studies, plus one small study with eight men.",
+   "q": [
+    5
+   ]
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "text": "Now the training test. *Young* adults, eight weeks of leg work, and *a lot* of ibuprofen every day.",
+   "q": [
+    1
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "text": "After that, their thigh muscle had grown by *3.7 percent*. In the comparison group, it was *7.5*.",
+   "q": [
+    1
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "text": "But the comparison group took a little *aspirin*, not a *placebo*. So the effect versus nothing is *unclear*.",
+   "q": [
+    1
+   ]
+  },
+  {
+   "id": "c1",
+   "scene": 3,
+   "text": "In a second study with young adults, a *moderate* amount made *no* difference compared with placebo.",
+   "q": [
+    2
+   ]
+  },
+  {
+   "id": "c2",
+   "scene": 3,
+   "text": "And in *older* adults, the muscle even grew a bit *more* with ibuprofen.",
+   "q": [
+    3
+   ]
+  },
+  {
+   "id": "c3",
+   "scene": 3,
+   "text": "Why? Nobody *knows*. It's one single study, and *not* a recommendation.",
+   "q": [
+    3
+   ]
+  },
+  {
+   "id": "d1",
+   "scene": 4,
+   "text": "Does it at least help with *soreness*? In training studies, *hardly*.",
+   "q": [
+    2,
+    4
+   ]
+  },
+  {
+   "id": "d2",
+   "scene": 4,
+   "text": "Strength and recovery didn't get any *better* either.",
+   "q": [
+    4
+   ]
+  },
+  {
+   "id": "d3",
+   "scene": 4,
+   "text": "And all these studies are *small*, with 15 to 40 people.",
+   "q": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "d4",
+   "scene": 4,
+   "text": "Painkillers also have *risks* for your stomach, kidneys and heart. So ask a *doctor*.",
+   "q": [
+    4
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 5,
+   "text": "Remember: A moderate amount *didn't* slow growth in one study. A lot, every day, did in *young* adults, compared with aspirin.",
+   "q": [
+    1,
+    2
+   ],
+   "hold": 1.6
+  },
+  {
+   "id": "e2",
+   "scene": 5,
+   "text": "Do you take painkillers for *sore* muscles?",
+   "q": []
+  }
+ ],
+ "szenen": [
+  {
+   "scene": 0,
+   "kapitel": "Does it kill gains?",
+   "bild": "Tablette, Hantel, Muskel mit Fragezeichen.",
+   "einblendung": "Kills your gains?"
+  },
+  {
+   "scene": 1,
+   "kapitel": "What it blocks",
+   "bild": "Enzym bildet Prostaglandine; Ibuprofen hemmt; Schmerz und Stammzelle; Tierdaten.",
+   "einblendung": "Less pain, less signal?"
+  },
+  {
+   "scene": 2,
+   "kapitel": "Young adults, a lot",
+   "bild": "Säulen 3,7 gegen 7,5 Prozent; Vergleich war Aspirin.",
+   "einblendung": "3.7% vs. 7.5%"
+  },
+  {
+   "scene": 3,
+   "kapitel": "Two other studies",
+   "bild": "Moderate Menge gleich hoch; Ältere sogar mehr, Fragezeichen.",
+   "einblendung": "Not the same everywhere"
+  },
+  {
+   "scene": 4,
+   "kapitel": "Soreness and risks",
+   "bild": "Muskelkater kaum besser; kleine Studien; Magen, Niere, Herz.",
+   "einblendung": "Hardly helps soreness"
+  },
+  {
+   "scene": 5,
+   "kapitel": "Remember",
+   "bild": "Zwei Karten: moderat und viel.",
+   "einblendung": "Amount matters"
+  }
+ ],
+ "beschreibung": "Does ibuprofen block muscle growth? In one study, young adults taking a lot every day gained about half as much thigh muscle as a comparison group on a little aspirin. With a moderate amount, another study found no difference from placebo. All studies are small. Painkillers carry their own risks, so ask a doctor. For education only: no instructions, no dosing, not medical advice.",
+ "tags": [
+  "ibuprofen",
+  "musclegrowth",
+  "soreness",
+  "painkillers",
+  "sciencefacts"
+ ],
+ "aussprache": [],
+ "vorsicht": [
+  "Keinen absoluten Effekt gegenüber „nichts“ behaupten: Vergleich war niedrig dosiertes ASS.",
+  "Ergebnis bei Älteren nicht als Empfehlung darstellen.",
+  "Satellitenzell- und COX-2-Daten als Tier- bzw. Kleinstudien kennzeichnen.",
+  "Keine individuelle Schmerzbehandlung empfehlen."
+ ],
+ "musik": {
+  "titel": "two faced · purc",
+  "bpm": 148,
+  "start": 45.41,
+  "einsatz": 4,
+  "ruhe": 36,
+  "anker": {
+   "a1": 4,
+   "d1": 36
+  }
+ }
+}

@@ -1,0 +1,218 @@
+{
+ "sprache": "en",
+ "videotitel": "Hard Training: Does It Weaken Your Immune System?",
+ "zeilen": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "text": "After a hard workout, immune cells in your blood *crash*. Are you *unprotected* now?",
+   "q": [
+    1
+   ]
+  },
+  {
+   "id": "h2",
+   "scene": 0,
+   "text": "Scientists still *argue* about that.",
+   "q": [
+    2
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "text": "When you exercise hard, your body releases the stress hormone *adrenaline*.",
+   "q": [
+    1
+   ]
+  },
+  {
+   "id": "a2",
+   "scene": 1,
+   "text": "It pulls immune cells off the vessel *walls* and into your *blood*.",
+   "q": [
+    1
+   ]
+  },
+  {
+   "id": "a3",
+   "scene": 1,
+   "text": "In long, hard sessions, natural *killer cells* can go up as much as *ten times*.",
+   "q": [
+    1
+   ]
+  },
+  {
+   "id": "a4",
+   "scene": 1,
+   "text": "Then comes the *drop*: one to two hours later, *lymphocytes* are 30 to 60 percent below where they started.",
+   "q": [
+    1
+   ]
+  },
+  {
+   "id": "a5",
+   "scene": 1,
+   "text": "After about a *day*, the numbers are back to normal.",
+   "q": [
+    1
+   ]
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "text": "The old idea: this is an *open window* for germs.",
+   "q": [
+    1
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "text": "The new idea: the cells aren't gone. They *move* into the lungs, gut and bone marrow, to stand *guard*.",
+   "q": [
+    1,
+    6
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "text": "But that was shown in *mice*. In humans, it's never been directly *proven*.",
+   "q": [
+    1,
+    6
+   ]
+  },
+  {
+   "id": "c1",
+   "scene": 3,
+   "text": "In the week after a marathon, almost *13 percent* of runners reported an infection. In the comparison group, it was *2.2*.",
+   "q": [
+    3,
+    9
+   ]
+  },
+  {
+   "id": "c2",
+   "scene": 3,
+   "text": "But that's *self-reported*. In another study, lab tests confirmed only *11 of 37* reported infections.",
+   "q": [
+    1
+   ]
+  },
+  {
+   "id": "c3",
+   "scene": 3,
+   "text": "And travel, crowds, stress and too little *sleep* play a role *too*.",
+   "q": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "d1",
+   "scene": 4,
+   "text": "Regular exercise looks *good*: in six studies, active people had a *31 percent* lower risk of infection.",
+   "q": [
+    4
+   ]
+  },
+  {
+   "id": "d2",
+   "scene": 4,
+   "text": "That's a *link*. It doesn't *prove* that exercise protects you.",
+   "q": [
+    4
+   ]
+  },
+  {
+   "id": "d3",
+   "scene": 4,
+   "text": "And the *cold*? One review found no evidence that cold *alone* weakens immune function.",
+   "q": [
+    7
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 5,
+   "text": "Remember: Fewer immune cells in your *blood* doesn't automatically mean less *protection*.",
+   "q": [
+    1,
+    2
+   ],
+   "hold": 1.6
+  },
+  {
+   "id": "e2",
+   "scene": 5,
+   "text": "Do *you* get sick after a race?",
+   "q": []
+  }
+ ],
+ "szenen": [
+  {
+   "scene": 0,
+   "kapitel": "Unprotected now?",
+   "bild": "Gefäß mit Abwehrzellen, danach fast leer, Schild mit Fragezeichen.",
+   "einblendung": "Unprotected?"
+  },
+  {
+   "scene": 1,
+   "kapitel": "Up, then down",
+   "bild": "Adrenalin löst Zellen von der Gefäßwand; Kurve steigt, fällt, normal nach einem Tag.",
+   "einblendung": "30–60% below start"
+  },
+  {
+   "scene": 2,
+   "kapitel": "Two explanations",
+   "bild": "Offenes Fenster mit Keimen gegen Wanderung in Lunge, Darm, Knochenmark; Maus.",
+   "einblendung": "Window or patrol?"
+  },
+  {
+   "scene": 3,
+   "kapitel": "Marathon data",
+   "bild": "Läufer 13 gegen 2,2 Prozent; Labor 11 von 37; Reise, Menge, Schlaf, Stress.",
+   "einblendung": "11 of 37 confirmed"
+  },
+  {
+   "scene": 4,
+   "kapitel": "The bigger picture",
+   "bild": "Risiko 31 Prozent niedriger, Zusammenhang; Thermometer und Schneeflocke.",
+   "einblendung": "31% lower risk"
+  },
+  {
+   "scene": 5,
+   "kapitel": "Remember",
+   "bild": "Blutgefäß und Schild.",
+   "einblendung": "Blood ≠ whole body"
+  }
+ ],
+ "beschreibung": "After long, hard exercise, lymphocytes in the blood drop 30 to 60 percent and recover within about a day. Whether that weakens you is debated: in mice, the cells move into tissue such as the lungs and gut. In observational studies, regularly active people had a 31 percent lower risk of infection. That is a link, not proof. For education only: no instructions, no dosing, not medical advice.",
+ "tags": [
+  "immunesystem",
+  "marathon",
+  "training",
+  "openwindow",
+  "sciencefacts"
+ ],
+ "aussprache": [],
+ "vorsicht": [
+  "Die Wanderung der Zellen in Lunge und Darm ist nur bei Mäusen gezeigt, nicht als Tatsache für Menschen darstellen.",
+  "Marathon-Infekte beruhen auf Selbstauskunft und sind oft nicht laborbestätigt.",
+  "31 Prozent weniger Infektrisiko sind Beobachtungsdaten.",
+  "Der Kälte-Review misst Immunwerte, nicht Erkrankungen."
+ ],
+ "musik": {
+  "titel": "two faced · purc",
+  "bpm": 148,
+  "start": 45.41,
+  "einsatz": 4,
+  "ruhe": 36,
+  "anker": {
+   "a1": 4,
+   "d1": 36
+  }
+ }
+}

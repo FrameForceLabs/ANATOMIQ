@@ -1,0 +1,216 @@
+{
+ "sprache": "en",
+ "videotitel": "Steroids and Your Heart: Does It Recover After Stopping?",
+ "zeilen": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "text": "Steroids can make your heart muscle *thicker*. Does it shrink back when you *stop*?",
+   "q": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "h2",
+   "scene": 0,
+   "text": "There's *hope*. But there are *no* guarantees.",
+   "q": [
+    1
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "text": "Androgens dock *directly* onto heart muscle cells and start growth programs.",
+   "q": [
+    5
+   ]
+  },
+  {
+   "id": "a2",
+   "scene": 1,
+   "text": "Many users also get *high blood pressure*. So the heart has to pump against more *resistance*.",
+   "q": [
+    5
+   ]
+  },
+  {
+   "id": "a3",
+   "scene": 1,
+   "text": "The wall of the left chamber gets *thicker*. And part of that is *scar-like* tissue, not muscle.",
+   "q": [
+    5
+   ]
+  },
+  {
+   "id": "a4",
+   "scene": 1,
+   "text": "And what we know about that scarring comes partly from studies in *rats*.",
+   "q": [
+    5
+   ]
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "text": "Researchers compared *140* experienced lifters, aged 34 to 54. Users had about *44 grams* more heart muscle.",
+   "q": [
+    4
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "text": "With each beat, their left chamber pumped out *52 percent* of its blood. In non-users, it was *63*.",
+   "q": [
+    4
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "text": "It also *relaxed* and filled less well between beats.",
+   "q": [
+    4
+   ]
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "text": "Is that just an *athlete's heart*? No. The non-users were trained lifters *too*, and their hearts pumped better.",
+   "q": [
+    4
+   ]
+  },
+  {
+   "id": "c1",
+   "scene": 3,
+   "text": "Now the good news. In Oslo, users were followed for *16 years*.",
+   "q": [
+    1
+   ]
+  },
+  {
+   "id": "c2",
+   "scene": 3,
+   "text": "In the *15* who quit, heart mass ended up *similar* to non-users.",
+   "q": [
+    1
+   ]
+  },
+  {
+   "id": "c3",
+   "scene": 3,
+   "text": "In those who *kept using*, it stayed *higher*, and the heart still pumped weaker than in non-users.",
+   "q": [
+    1
+   ]
+  },
+  {
+   "id": "d1",
+   "scene": 4,
+   "text": "But these groups are *small*. And some former users still had a slightly *thick* heart.",
+   "q": [
+    1,
+    5
+   ]
+  },
+  {
+   "id": "d2",
+   "scene": 4,
+   "text": "Can the *scar tissue* go away? In humans, nobody *knows*.",
+   "q": [
+    5
+   ]
+  },
+  {
+   "id": "d3",
+   "scene": 4,
+   "text": "Where high blood pressure was *treated*, hearts pumped better. That's a *link*, not proof.",
+   "q": [
+    2
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 5,
+   "text": "Remember: After stopping, a thickened heart can *partly* recover. But that's *not* guaranteed.",
+   "q": [
+    1,
+    5
+   ],
+   "hold": 1.6
+  },
+  {
+   "id": "e2",
+   "scene": 5,
+   "text": "Did you know that part of this growth *isn't* muscle?",
+   "q": []
+  }
+ ],
+ "szenen": [
+  {
+   "scene": 0,
+   "kapitel": "Thick heart, forever?",
+   "bild": "Großes Herz im Schnitt mit dicker Wand, Pfeile nach innen, Fragezeichen.",
+   "einblendung": "Does it shrink back?"
+  },
+  {
+   "scene": 1,
+   "kapitel": "Why it gets thick",
+   "bild": "Androgen dockt an Herzzelle; Blutdruck; Wand mit Bindegewebe; Ratte.",
+   "einblendung": "Muscle + scar tissue"
+  },
+  {
+   "scene": 2,
+   "kapitel": "140 lifters compared",
+   "bild": "44 Gramm mehr; Auswurf 52 gegen 63 Prozent; Füllung; Sportlerherz-Mythos.",
+   "einblendung": "52% vs. 63%"
+  },
+  {
+   "scene": 3,
+   "kapitel": "16 years in Oslo",
+   "bild": "Zeitachse; Aussteiger auf Niveau der Nichtnutzer; weiter Nutzende höher.",
+   "einblendung": "15 who quit"
+  },
+  {
+   "scene": 4,
+   "kapitel": "What stays open",
+   "bild": "Kleine Gruppen, Narbengewebe mit Fragezeichen, Blutdruckmanschette.",
+   "einblendung": "Scar tissue: unknown"
+  },
+  {
+   "scene": 5,
+   "kapitel": "Remember",
+   "bild": "Herz vorher und nachher.",
+   "einblendung": "Partly, not guaranteed"
+  }
+ ],
+ "beschreibung": "Long-term steroid users had thicker, weaker-pumping hearts than trained non-users in a study of 140 lifters. In a small Oslo cohort followed for 16 years, heart mass in the 15 people who quit was similar to non-users. These are observational data from small groups; whether scar tissue disappears in humans is unknown. For education only: no instructions, no dosing, not medical advice.",
+ "tags": [
+  "steroids",
+  "hearthealth",
+  "bodybuilding",
+  "cardiology",
+  "sciencefacts"
+ ],
+ "aussprache": [],
+ "vorsicht": [
+  "Rückbildung nicht als gesichert für jeden darstellen: kleine Beobachtungsstudien.",
+  "Kein Beweis, dass Blutdruckmedikamente die Erholung verursachen.",
+  "Nicht behaupten, Narbengewebe bilde sich beim Menschen zurück.",
+  "Keine Aussagen zu Mengen oder „sicheren“ Kuren."
+ ],
+ "musik": {
+  "titel": "two faced · purc",
+  "bpm": 148,
+  "start": 45.41,
+  "einsatz": 4,
+  "ruhe": 36,
+  "anker": {
+   "a1": 4,
+   "d1": 36
+  }
+ }
+}

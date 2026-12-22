@@ -1,0 +1,220 @@
+{
+ "sprache": "en",
+ "videotitel": "Weight Loss Shots and Sudden Vision Loss: What’s Behind It?",
+ "zeilen": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "text": "A weight loss shot, and suddenly *one* eye sees *worse*?",
+   "q": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "h2",
+   "scene": 0,
+   "text": "It's *very rare*. But health agencies now *warn* about it.",
+   "q": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "text": "It's called *NAION*. Think of it as a *stroke* of the optic nerve.",
+   "q": [
+    3
+   ]
+  },
+  {
+   "id": "a2",
+   "scene": 1,
+   "text": "Where the nerve leaves the eye, its fibers squeeze through a *narrow* opening.",
+   "q": [
+    3
+   ]
+  },
+  {
+   "id": "a3",
+   "scene": 1,
+   "text": "If blood flow *drops*, the fibers swell and press on the tiny vessels. Nerve cells *die*.",
+   "q": [
+    3
+   ]
+  },
+  {
+   "id": "a4",
+   "scene": 1,
+   "text": "The result: *sudden*, usually *painless* vision loss in one eye.",
+   "q": [
+    3
+   ]
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "text": "Europe's drug agency reviewed several large studies on *semaglutide*, the ingredient in well-known weight loss shots.",
+   "q": [
+    1
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "text": "In people with type 2 diabetes who took it, the risk was about *twice* as high.",
+   "q": [
+    1
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "text": "That's roughly *one extra case* for every 10,000 people treated for a year.",
+   "q": [
+    1
+   ]
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "text": "And in November 2026, the US agency required a warning for *all* GLP-1 drugs.",
+   "q": [
+    2
+   ]
+  },
+  {
+   "id": "c1",
+   "scene": 3,
+   "text": "So do these shots make you *blind*? That's the *wrong* conclusion.",
+   "q": [
+    1,
+    5
+   ]
+  },
+  {
+   "id": "c2",
+   "scene": 3,
+   "text": "The *relative* risk goes up. But the absolute risk, for each single person, stays *very small*.",
+   "q": [
+    1
+   ]
+  },
+  {
+   "id": "c3",
+   "scene": 3,
+   "text": "And studies *disagree* on how much: from about *1.3 times* the risk up to *four times*.",
+   "q": [
+    4,
+    5
+   ]
+  },
+  {
+   "id": "d1",
+   "scene": 4,
+   "text": "Diabetes, high blood pressure and sleep apnea raise the risk *too*. That blurs the *picture*.",
+   "q": [
+    3
+   ]
+  },
+  {
+   "id": "d2",
+   "scene": 4,
+   "text": "*How* could the drugs do it? Nobody *knows* yet. And there's no proven treatment.",
+   "q": [
+    2,
+    3
+   ]
+  },
+  {
+   "id": "d3",
+   "scene": 4,
+   "text": "So don't stop on your *own*. But sudden vision loss means: see a doctor *right away*.",
+   "q": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 5,
+   "text": "Remember: This eye condition is *very rare*. But *sudden* vision loss is always an *emergency*.",
+   "q": [
+    1,
+    2
+   ],
+   "hold": 1.6
+  },
+  {
+   "id": "e2",
+   "scene": 5,
+   "text": "Had you ever *heard* of this before?",
+   "q": []
+  }
+ ],
+ "szenen": [
+  {
+   "scene": 0,
+   "kapitel": "One eye, suddenly worse?",
+   "bild": "Spritze und zwei Augen, eines verdunkelt.",
+   "einblendung": "Suddenly worse?"
+  },
+  {
+   "scene": 1,
+   "kapitel": "Optic nerve stroke",
+   "bild": "Auge im Schnitt, Sehnerv durch enge Öffnung, Schwellung drückt Gefäße.",
+   "einblendung": "NAION"
+  },
+  {
+   "scene": 2,
+   "kapitel": "What agencies found",
+   "bild": "Zwei Säulen, etwa doppelt; Raster mit 10.000 Punkten, einer mehr; Warnhinweis.",
+   "einblendung": "+1 in 10,000 per year"
+  },
+  {
+   "scene": 3,
+   "kapitel": "Relative vs. absolute",
+   "bild": "Lupe auf kleine Säulen; Spanne 1,3 bis 4.",
+   "einblendung": "×1.3 to ×4"
+  },
+  {
+   "scene": 4,
+   "kapitel": "What’s unclear",
+   "bild": "Andere Risikofaktoren, Fragezeichen am Mechanismus, Arzt.",
+   "einblendung": "See a doctor right away"
+  },
+  {
+   "scene": 5,
+   "kapitel": "Remember",
+   "bild": "Auge, Uhr.",
+   "einblendung": "Very rare, but urgent"
+  }
+ ],
+ "beschreibung": "NAION is a kind of stroke of the optic nerve. Europe’s drug agency lists it as a very rare side effect of semaglutide, and in November 2026 the FDA required a warning for all GLP-1 drugs. The absolute risk stays very small and the mechanism is unknown. Sudden vision loss needs a doctor right away. Never stop a medicine on your own. For education only: no instructions, no dosing, not medical advice.",
+ "tags": [
+  "glp1",
+  "semaglutide",
+  "eyehealth",
+  "naion",
+  "sciencefacts"
+ ],
+ "aussprache": [],
+ "vorsicht": [
+  "Zusammenhang aus Beobachtungsstudien nicht als bewiesene Ursache darstellen.",
+  "Keine einzelne Risikozahl als gesichert ausgeben, die Schätzungen reichen von etwa 1,3- bis 4-fach.",
+  "Keinen Mechanismus als Tatsache erklären.",
+  "Nicht zum eigenständigen Absetzen raten."
+ ],
+ "musik": {
+  "titel": "two faced · purc",
+  "bpm": 148,
+  "start": 45.41,
+  "einsatz": 4,
+  "ruhe": 36,
+  "anker": {
+   "a1": 4,
+   "d1": 36
+  }
+ }
+}

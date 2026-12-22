@@ -1,0 +1,216 @@
+{
+ "sprache": "en",
+ "videotitel": "Ice Bath After Lifting: Does It Cost You Muscle?",
+ "zeilen": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "text": "An ice bath right after *lifting*. Good for recovery, bad for *muscle*?",
+   "q": [
+    1
+   ]
+  },
+  {
+   "id": "h2",
+   "scene": 0,
+   "text": "It can cost you some *growth*. The question is how *much*.",
+   "q": [
+    1,
+    3
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "text": "Lifting puts *tension* on your muscle. That switches on a growth signal called *mTOR*.",
+   "q": [
+    3
+   ]
+  },
+  {
+   "id": "a2",
+   "scene": 1,
+   "text": "Muscle *stem cells* wake up too. They help the fibers repair and *grow*.",
+   "q": [
+    3
+   ]
+  },
+  {
+   "id": "a3",
+   "scene": 1,
+   "text": "Cold water cools the muscle and *narrows* its vessels. So less *blood* gets through.",
+   "q": [
+    1,
+    3
+   ]
+  },
+  {
+   "id": "a4",
+   "scene": 1,
+   "text": "In muscle samples, the growth signals stayed *weaker*, and the stem cells barely *multiplied*.",
+   "q": [
+    3
+   ]
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "text": "Now the test: *twelve weeks* of leg training, with 21 young men in two groups.",
+   "q": [
+    3
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "text": "One group cooled down on a *bike* after each session. Their thighs gained about *309 grams* of muscle.",
+   "q": [
+    3
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "text": "The other group sat in *cold water* instead. Their thighs gained only *103*.",
+   "q": [
+    3
+   ]
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "text": "In another study, a *cooled* leg built less new muscle protein than the *warm* one.",
+   "q": [
+    5
+   ]
+  },
+  {
+   "id": "c1",
+   "scene": 3,
+   "text": "But when you pool *eight* studies, the disadvantage is *small* and uncertain.",
+   "q": [
+    1
+   ]
+  },
+  {
+   "id": "c2",
+   "scene": 3,
+   "text": "Strength gains were slightly *lower* too, mainly when only the *trained* muscles were cooled.",
+   "q": [
+    2
+   ]
+  },
+  {
+   "id": "c3",
+   "scene": 3,
+   "text": "And the popular reason, less *inflammation*? One small study found *no* difference there.",
+   "q": [
+    6
+   ]
+  },
+  {
+   "id": "d1",
+   "scene": 4,
+   "text": "So are ice baths *bad*? It's not that simple. Muscles still *grow* with cold water.",
+   "q": [
+    1
+   ]
+  },
+  {
+   "id": "d2",
+   "scene": 4,
+   "text": "Almost every study cooled *right after* training. Waiting *longer* has hardly been tested.",
+   "q": [
+    1
+   ]
+  },
+  {
+   "id": "d3",
+   "scene": 4,
+   "text": "And most participants were *young men*, for four to twelve weeks.",
+   "q": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 5,
+   "text": "Remember: Cold water right after lifting may *slightly* slow muscle growth. The effect is *small*, and other timing is *open*.",
+   "q": [
+    1,
+    2
+   ],
+   "hold": 1.6
+  },
+  {
+   "id": "e2",
+   "scene": 5,
+   "text": "Ice bath after training: *yes* or *no*?",
+   "q": []
+  }
+ ],
+ "szenen": [
+  {
+   "scene": 0,
+   "kapitel": "Ice bath after lifting?",
+   "bild": "Person in der Eistonne, Hantel, Oberschenkel mit Fragezeichen.",
+   "einblendung": "Ice bath = less muscle?"
+  },
+  {
+   "scene": 1,
+   "kapitel": "What cold does",
+   "bild": "Spannung, mTOR, Stammzellen; kaltes Wasser verengt Gefäße; Signale gedimmt.",
+   "einblendung": "mTOR signal"
+  },
+  {
+   "scene": 2,
+   "kapitel": "The 12-week test",
+   "bild": "Zwei Gruppen: Rad und Kaltwasser; Säulen 309 und 103 Gramm; zwei Beine.",
+   "einblendung": "309 g vs. 103 g"
+  },
+  {
+   "scene": 3,
+   "kapitel": "All studies together",
+   "bild": "Waage mit kleinem Effekt und breitem Unsicherheitsbalken; Kraft; Entzündung gleich.",
+   "einblendung": "Small and uncertain"
+  },
+  {
+   "scene": 4,
+   "kapitel": "What we don’t know",
+   "bild": "Zeitachse nach dem Training: direkt danach getestet, später offen; junge Männer.",
+   "einblendung": "Later? Hardly tested"
+  },
+  {
+   "scene": 5,
+   "kapitel": "Remember",
+   "bild": "Eistonne, kleiner Effekt, Uhr mit Fragezeichen.",
+   "einblendung": "Small effect"
+  }
+ ],
+ "beschreibung": "Cold water right after lifting can dampen growth signals in the muscle. In a 12-week study, thighs gained 309 g with active recovery and 103 g with cold water. A pooled analysis of eight studies finds only a small, uncertain disadvantage. Almost all studies cooled right after training; later timing has hardly been tested. For education only: no instructions, no dosing, not medical advice.",
+ "tags": [
+  "icebath",
+  "coldplunge",
+  "musclegrowth",
+  "recovery",
+  "sciencefacts"
+ ],
+ "aussprache": [],
+ "vorsicht": [
+  "Nicht behaupten, Kälte verhindere Muskelwachstum oder sei generell schädlich.",
+  "Dass späteres Kühlen unschädlich ist, ist nicht belegt.",
+  "Entzündung als Ursache ist beim Menschen nicht gezeigt."
+ ],
+ "musik": {
+  "titel": "two faced · purc",
+  "bpm": 148,
+  "start": 45.41,
+  "einsatz": 4,
+  "ruhe": 36,
+  "anker": {
+   "a1": 4,
+   "d1": 36
+  }
+ }
+}

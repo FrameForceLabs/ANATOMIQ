@@ -1,0 +1,216 @@
+{
+ "sprache": "en",
+ "videotitel": "Alcohol After Training: What Happens to Your Muscle?",
+ "zeilen": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "text": "Train *hard*, then party *hard*?",
+   "q": [
+    1
+   ]
+  },
+  {
+   "id": "h2",
+   "scene": 0,
+   "text": "One study shows what that does to your *muscle*. And protein only *partly* saves you.",
+   "q": [
+    1
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "text": "After training, a *switch* flips in your muscle cells. It's called *mTOR*.",
+   "q": [
+    3
+   ]
+  },
+  {
+   "id": "a2",
+   "scene": 1,
+   "text": "It gives the go: build *new* muscle protein. That peaks in the first few *hours*.",
+   "q": [
+    3
+   ]
+  },
+  {
+   "id": "a3",
+   "scene": 1,
+   "text": "In lab studies on cells, alcohol *dampens* that switch.",
+   "q": [
+    3
+   ]
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "text": "Now the test in people. *Eight* young men did strength and cardio, then drank as much as on a *binge*.",
+   "q": [
+    1
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "text": "With protein *and* alcohol, the muscle built *24 percent* less new protein than with protein alone.",
+   "q": [
+    1
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "text": "With alcohol and carbs instead of protein, it was even *37 percent* less.",
+   "q": [
+    1
+   ]
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "text": "So protein makes up for it? Only partly. It *softens* the effect, but it doesn't *cancel* it.",
+   "q": [
+    1
+   ]
+  },
+  {
+   "id": "c1",
+   "scene": 3,
+   "text": "A second study looked at the growth *signals* in both men and women, after squats.",
+   "q": [
+    2
+   ]
+  },
+  {
+   "id": "c2",
+   "scene": 3,
+   "text": "In men, they were *weaker* three hours after training. After five hours, the difference was *gone*.",
+   "q": [
+    2
+   ]
+  },
+  {
+   "id": "c3",
+   "scene": 3,
+   "text": "In women, there was *no* clear effect. But that doesn't prove it's *harmless* for them.",
+   "q": [
+    2
+   ]
+  },
+  {
+   "id": "c4",
+   "scene": 3,
+   "text": "And both studies are *tiny*: eight people in one, nineteen in the other.",
+   "q": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "d1",
+   "scene": 4,
+   "text": "Now the catch: they measured *hours*. Not muscle growth over *weeks*.",
+   "q": [
+    1,
+    3
+   ]
+  },
+  {
+   "id": "d2",
+   "scene": 4,
+   "text": "According to one review, there was *no* long-term study in people who lift.",
+   "q": [
+    3
+   ]
+  },
+  {
+   "id": "d3",
+   "scene": 4,
+   "text": "And a *single beer*? These studies can't tell you. They tested *large* amounts.",
+   "q": [
+    1,
+    3
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 5,
+   "text": "Remember: A lot of alcohol after training slowed muscle building for *hours*. What that means *long term* is open.",
+   "q": [
+    1,
+    3
+   ],
+   "hold": 1.6
+  },
+  {
+   "id": "e2",
+   "scene": 5,
+   "text": "Which training *question* should we check next?",
+   "q": []
+  }
+ ],
+ "szenen": [
+  {
+   "scene": 0,
+   "kapitel": "Train hard, party hard?",
+   "bild": "Hantel und Gläser, dazwischen Muskel mit Fragezeichen.",
+   "einblendung": "Party after training?"
+  },
+  {
+   "scene": 1,
+   "kapitel": "The switch",
+   "bild": "Schalter mTOR, Ribosom baut Eiweißkette; Alkohol dämpft (Labor).",
+   "einblendung": "mTOR = build"
+  },
+  {
+   "scene": 2,
+   "kapitel": "The test",
+   "bild": "Acht Männer; Säulen 100, minus 24, minus 37 Prozent.",
+   "einblendung": "−24% and −37%"
+  },
+  {
+   "scene": 3,
+   "kapitel": "Men and women",
+   "bild": "Signalkurven nach 3 und 5 Stunden für Männer; Frauen kein klarer Effekt.",
+   "einblendung": "3 hours vs. 5 hours"
+  },
+  {
+   "scene": 4,
+   "kapitel": "What wasn’t measured",
+   "bild": "Stoppuhr gegen Kalender; leere Akte; ein Bier mit Fragezeichen.",
+   "einblendung": "Hours, not weeks"
+  },
+  {
+   "scene": 5,
+   "kapitel": "Remember",
+   "bild": "Glas, Uhr, offener Kalender.",
+   "einblendung": "Hours, not weeks"
+  }
+ ],
+ "beschreibung": "In a small crossover study with eight young men, binge-level drinking after training cut the building of new muscle protein by 24 percent, even with protein, and by 37 percent with carbs instead. This was measured over hours, not weeks. Long-term studies in people who lift were missing, and a single beer was not tested. For education only: no instructions, no dosing, not medical advice.",
+ "tags": [
+  "alcohol",
+  "musclegrowth",
+  "protein",
+  "training",
+  "sciencefacts"
+ ],
+ "aussprache": [],
+ "vorsicht": [
+  "Nicht behaupten, Alkohol bremse nachweislich den Muskelzuwachs über Wochen.",
+  "Keine Aussage über mäßige Mengen, auch nicht, dass ein Bier unbedenklich oder schädlich sei.",
+  "Fehlenden Effekt bei Frauen nicht als Unbedenklichkeit darstellen."
+ ],
+ "musik": {
+  "titel": "two faced · purc",
+  "bpm": 148,
+  "start": 45.41,
+  "einsatz": 4,
+  "ruhe": 36,
+  "anker": {
+   "a1": 4,
+   "d1": 36
+  }
+ }
+}
