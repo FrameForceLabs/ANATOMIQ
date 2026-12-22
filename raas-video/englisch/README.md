@@ -9,8 +9,13 @@ Die Zeichnungen sind dieselben wie in den deutschen Folgen.
 - `start.sh f4 blutwerte f3`: sichert die vorige Folge, legt die neue an und startet die Stimme
 - `probe.sh f4 blutwerte`: misst die Zeichnung mit geschätzten Zeiten, ohne das laufende Projekt anzufassen
 - `takte.py f4`: probiert nach dem Sprechen alle Taktlagen durch und nennt die besten Startsekunden für den Song
+- `takte_lang.py f2 20 48`: dasselbe für lange Folgen, in denen der Song mehrmals wechselt
 - `neu.sh f4 blutwerte`: nach einer Text- oder Taktänderung neu bauen, Stimme neu legen, Tafeln messen und den Film starten
 - `f1.py`, `bau1.py`, `web_raas/`: Folge 1 (RAAS) hat eine eigene, ältere Zeichenmaschine und deshalb einen eigenen Bauer
+- `start1.sh f2`: legt Folge 1 an und startet ihre Stimme (`f2` = vorige Folge, die gesichert wird)
+- `film.sh f4`: nur Tafeln messen und Film starten
+- `warn.js <web-ordner>`: nennt Wortanker, die im gesprochenen Text fehlen
+- `fertig.sh <projektordner> <songstart> <wechsel1,wechsel2>`: mischt den Song nur zur Probe darunter und misst Verständlichkeit und Wechsel
 - `schau.js <web-ordner> <ziel.jpg> <spalten> a2,b4`: zieht Standbilder zu einzelnen Zeilen oder Sekunden
 - `sichern.sh "Nachricht"`: kopiert den Arbeitsordner hierher, erneuert den Graphen, committet und pusht
 - `texte.py <cells.js>`: listet alle Bildtexte einer Zeichnung auf
@@ -19,4 +24,18 @@ Danach läuft alles wie bei jeder Folge: `redakteur.py tafeln`, `film`, `fertig`
 Wichtig: `redakteur.py text` leert die Zeichnung im Projekt, danach `cells_<folge>.js` wieder nach `web/cells.js` kopieren.
 Die Pfade in `bauen.py` und `start.sh` zeigen auf den Arbeitsordner `/home/user/film/en`.
 
+| Folge | Song starten bei | Song im Video |
+|---|---|---|
+| 1 RAAS | 42,16 s | laut 9,7 s, ruhig 61,6 s, mittel 113,5 s, ruhig 165,4 s, laut 178,4 s |
+| 2 Anabolika | 64,86 s | laut ab 0, ruhig 38,9 s, mittel 90,8 s |
+| 3 Mitochondrien | 51,90 s | laut ab 0, ruhig 51,9 s, mittel 103,8 s |
+| 4 Blutwerte | 45,41 s | laut 6,5 s, ruhig 58,4 s |
+| 5 Leber | 45,41 s | laut 6,5 s, ruhig 58,4 s |
+| 6 Niere | 50,27 s | laut 1,6 s, ruhig 53,5 s |
+| 7 Schilddrüse | 47,03 s | laut 4,9 s, ruhig 56,8 s |
+| 8 SARMs | 45,41 s | laut 6,5 s, ruhig 58,4 s |
+| 9 Testosteron nach Anabolika | 47,03 s | laut 4,9 s, ruhig 56,8 s |
+| 11 | 45,41 s | laut 6,5 s, ruhig 58,4 s |
+
+Folge 10 ist englisch, liegt aber nicht auf dem Song-Takt.
 Der Song „two faced“ ist nicht im Repository und nicht in den Videos. Startsekunde und Wechsel stehen im Feld `musik`.

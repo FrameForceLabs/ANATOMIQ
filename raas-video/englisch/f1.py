@@ -1,6 +1,6 @@
 # Folge 1 (RAAS) auf Englisch. Eigene alte Engine (raas-video/web), gebaut mit bau1.py
 TITEL="RAAS: Where Blood Pressure Drugs Hit"; THEMA="RAAS: wo Blutdruckmedikamente angreifen (Englisch)"
-MUSIK={"titel":"two faced · purc","bpm":148,"start":42.16,"einsatz":6,"ruhe":38,"anker":{"b1":6,"d6":38}}
+MUSIK={"titel":"two faced · purc","bpm":148,"start":42.16,"einsatz":6,"ruhe":38,"anker":{"b1":6,"d5":38,"f3":70,"h1":102,"h4":110}}
 KAPITEL=["What the RAAS is","It starts in the kidney","The cascade","What angiotensin II does","Where the drugs act","Diuretics in the nephron","Why some combinations work","MRAs and the triple whammy","Overview"]
 TAGS=["raas","bloodpressure","aceinhibitors","sartans","diuretics","pharmacology"]
 TEXT="How the renin-angiotensin-aldosterone system controls blood pressure, salt and water, and where beta blockers, aliskiren, ACE inhibitors, sartans, MRAs and diuretics act. Plus: which combinations help each other and which cause harm. For education only: no instructions, no dosing, not medical advice."

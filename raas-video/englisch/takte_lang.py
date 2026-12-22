@@ -12,7 +12,7 @@ for K in range(A,B+1):
     W=[w-K for w in (32,64,96,128,136) if 0<w-K and (w-K)*T<ende0-4]
     nah=[]
     for w in W:   # Zeilen, die ohne Anker höchstens 7 s vom Wechsel entfernt anfangen
-        c=[i for i,s in enumerate(s0) if i and abs(s-w*T)<7]; nah.append([(ids[i],w) for i in c]+[None])
+        c=[i for i,s in enumerate(s0) if i and abs(s-w*T)<float(sys.argv[4] if len(sys.argv)>4 else 7)]; nah.append([(ids[i],w) for i in c]+[None])
     for wahl in itertools.product(*nah):
         an=dict(x for x in wahl if x)
         if len(an)<len([x for x in wahl if x]) or not an or list(an)!=sorted(an,key=ids.index): continue
