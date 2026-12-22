@@ -98,6 +98,7 @@ if video and os.path.exists(video) and dauer:
     stille = [(round(s, 1), round(en[i] if i < len(en) else dauer, 1)) for i, s in enumerate(st)]
     stille = [x for x in stille if x[0] < dauer - 2.5 and x[1] > 0.5]
     mess["stille"] = stille
+    if DOC.get("musik"): stille = [x for x in stille if x[1] - x[0] > 3]     # Pausen auf dem Takt: dort klingt später der Song des Nutzers
     for s0, s1 in stille: F("ton", f"Stille von {s0} bis {s1} s", wo=f"{s0} s", an="mix")
 
 # ---------------- 3) Verständlichkeit im fertigen Mix (Musik darf die Stimme nicht verdecken) ----------------

@@ -95,6 +95,8 @@ Bei Suizidgedanken, Selbstverletzung oder Essstörungen: sachlich und ruhig, kei
 - Feste Elemente: Hook-Box oben, Abschnittsanzeige, große Untertitel unten, Merke-Tafel mit ✓/✗, Quellen-Tafel am Ende, Hinweiszeile.
 
 ### Ton
+- **Sprache:** neue Folgen sind englisch, Themen und Recherche deutsch.
+- **Eigener Song:** Soll später ein bestimmter Song darunter, zuerst Tempo und laute/leise Stellen messen, dann Zeilen und Schnitte auf den Takt legen (`stimme/takt.py`) und das Video ohne Musik liefern, dazu die Startsekunde im Song. Beispiel: Folge 11.
 - Stimme klar im Vordergrund, Musik leise darunter (synthetisch erzeugt oder per Musikmodell), kurze Soundeffekte an den Stellen, die die Animation markiert.
 
 ---

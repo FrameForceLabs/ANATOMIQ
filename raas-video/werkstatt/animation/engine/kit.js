@@ -7,7 +7,9 @@ function WE(id, word, occ = 0) { const s = SEG[id]; let c = 0; for (const w of s
 
 // ---------- registries: sound effects, camera shots, sections ----------
 const SFX = []; window.SFX = SFX;
-const sfx = (t, type, gain = 1, dur = null) => { SFX.push({ t: +(+t).toFixed(3), type, gain, dur }); return t; };
+// Takt eines Songs (nur wenn der Text ein Feld „musik“ hat): Geräusche auf Sechzehntel, Schnitte auf Schläge
+const TAKT = TM.takt || null, aufTakt = (t, teile = 1) => { const r = TAKT.schlag / teile; return Math.round(t / r) * r; };
+const sfx = (t, type, gain = 1, dur = null) => { if (TAKT) t = Math.max(0, aufTakt(t, 4)); SFX.push({ t: +(+t).toFixed(3), type, gain, dur }); return t; };
 const CW = 1080, CH = 960, WORLD_W = 2160, WORLD_H = (window.ROWS || 5) * 960;
 const VX = 540, VY = 725;                       // centre of the camera window on screen
 const SHOTS = [];
@@ -19,7 +21,13 @@ function shot(t, c, r, x, y, s, o = {}) {
   }
   return wshot(t, c * CW + x, r * CH + y, s, o);
 }
-function wshot(t, cx, cy, s, o = {}) { SHOTS.push({ t, d: o.d || .85, to: { cx, cy, s }, bump: o.bump || 0, ease: o.ease || eIO, drift: o.drift == null ? .006 : o.drift, quiet: o.quiet }); }
+// Mit Takt: Eine Fahrt zu Beginn einer Szene kommt genau mit der ersten Silbe an, jede andere auf dem nächsten Schlag.
+const SZENENSTART = TM.segments.filter((s, i, a) => !i || a[i - 1].scene !== s.scene).map(s => s.start + .04);
+function imTakt(t, d) {
+  const z = SZENENSTART.find(s => t < s && s - t < .65); if (z != null) return [z - .85 * Math.min(d, .5), Math.min(d, .5)];
+  return [aufTakt(t + .75 * d) - .75 * d, d];
+}
+function wshot(t, cx, cy, s, o = {}) { let d = o.d || .85; if (TAKT && t > .1) [t, d] = imTakt(t, d); SHOTS.push({ t, d, to: { cx, cy, s }, bump: o.bump || 0, ease: o.ease || eIO, drift: o.drift == null ? .006 : o.drift, quiet: o.quiet }); }
 const SECTIONS = [];
 const section = (t, n, label) => SECTIONS.push({ t, n, label });
 

@@ -8,6 +8,7 @@
 # gleiche Stimme in jeder Folge) → Klangschritte wie im VoiceStudio-Server → Ränder kürzen → Parakeet-Spracherkennung → bei schlechter
 # Verständlichkeit neuer Versuch mit anderem Seed → bester Versuch. Danach: Tempo angleichen, Wortzeiten (für Untertitel und
 # Bild-Takt), Klangkette, Zusammensetzen.
+# Hat der Text ein Feld „musik“, liegen alle Zeilen auf dem Taktraster dieses Songs (takt.py).
 # Schreibt <out>/tts/script.json, <out>/tts/cache/<id>.wav|.json, <out>/audio/voice.wav (48 kHz mono),
 # <out>/tts/timing.json, <out>/web/timing.js (falls <out>/web existiert) und <out>/tts/stimme_bericht.json.
 import argparse, difflib, json, os, re, subprocess, sys, time
@@ -275,18 +276,27 @@ if __name__ == "__main__":
     nw = sum(len(cap_words(z["text"])) for z in ZEILEN); sp = sum(len(takes[z["id"]][0]) for z in ZEILEN) / SR
     wpm = nw / sp * 60; f = float(np.clip(ZIEL_WPM / wpm, 1.0, 1.12))
     print(f"Sprechtempo {wpm:.0f} W/min → Faktor {f:.3f}", flush=True)
+    musik = DOC.get("musik")
+    if musik:                                                 # Zeilen auf das Taktraster des Songs legen
+        import takt
+        starts, tempi, gesamt, hin = takt.legen(ZEILEN, [len(takes[z["id"]][0]) / SR / f for z in ZEILEN], musik)
+        for h in hin: print("TAKT " + h, flush=True)
     # Zusammensetzen
     out, audio, t, prev = [], [np.zeros(int(0.12 * SR), np.float32)], 0.12, None
     for i, z in enumerate(ZEILEN):
         y, meta = takes[z["id"]]
-        y = atempo(y, f)
-        if i:
+        fz = f * tempi[i] if musik else f; y = atempo(y, fz)
+        if musik:
+            gap = starts[i] - (t if i else .12)
+            if i: audio.append(np.zeros(max(0, int(gap * SR)), np.float32)); t += gap
+            else: audio = [np.zeros(int(starts[0] * SR), np.float32)]; t = starts[0]
+        elif i:
             if z["scene"] != prev: gap = 0.30
             else: gap = 0.10 if ZEILEN[i - 1]["text"].rstrip().endswith((".", "!", "?", ":")) else 0.05
             gap += float(ZEILEN[i - 1].get("hold", 0))
             audio.append(np.zeros(int(gap * SR), np.float32)); t += gap
         prev = z["scene"]
-        chars = meta.get("zeichen") if abs(f - 1) < 0.01 else None
+        chars = meta.get("zeichen") if abs(fz - 1) < 0.01 else None
         if not chars: _, chars = asr(y)          # Wortzeiten auf der endgültigen (getempoten) Fassung
         d = len(y) / SR
         wt = word_times(cap_words(z["text"]), chars, d)
@@ -294,16 +304,19 @@ if __name__ == "__main__":
                         start=round(t, 3), end=round(t + d, 3), words=[[w, round(t + a, 3), round(t + b, 3)] for w, (a, b) in zip(cap_words(z["text"]), wt)]))
         audio.append(y.astype(np.float32)); t += d
         print(f"{z['id']} {d:5.2f}s @{out[-1]['start']:6.2f}  asr {meta['score']:.3f}  | {meta['asr']}", flush=True)
-    audio.append(np.zeros(int(2.6 * SR), np.float32)); t += 2.6
+    rest = gesamt - t if musik else 2.6
+    audio.append(np.zeros(int(rest * SR), np.float32)); t += rest
     full = chain(np.concatenate(audio))
     pk = float(np.max(np.abs(full))); full = full * (0.89 / pk) if pk > 0.89 else full
     sf.write(f"{OUT}/audio/voice.wav", np.clip(full, -1, 1), SR, subtype="PCM_16")
     T = dict(total=round(t, 3), segments=out)
+    if musik: T["takt"] = takt.fuer_timing(musik)
     json.dump(T, open(f"{OUT}/tts/timing.json", "w"), ensure_ascii=False, indent=1)
     if os.path.isdir(f"{OUT}/web"): open(f"{OUT}/web/timing.js", "w").write("window.TIMING=" + json.dumps(T, ensure_ascii=False) + ";\n")
     bad = [o["id"] for o in out if o["score"] < 0.85]
     rep = dict(dauer=round(t, 2), zeilen=len(out), min_asr=min(o["score"] for o in out), mittel_asr=round(float(np.mean([o["score"] for o in out])), 3),
                wpm_roh=round(wpm, 1), tempo_faktor=round(f, 3), schwach=bad, rechenzeit_s=round(time.time() - t_start),
+               **({"takt": dict(tempo=sorted({round(x, 2) for x in tempi}), hinweise=hin)} if musik else {}),
                stimme=REF.get("name"), klangkette=KETTE, engine="VoxCPM2 (VoiceStudio)")
     json.dump(rep, open(f"{OUT}/tts/stimme_bericht.json", "w"), ensure_ascii=False, indent=1)
     print("BERICHT", json.dumps(rep, ensure_ascii=False))

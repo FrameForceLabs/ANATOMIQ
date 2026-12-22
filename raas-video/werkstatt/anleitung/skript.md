@@ -55,5 +55,12 @@ Stimmt jede Zahl genau mit dem Dossier überein? Ist jede Aussage durch `q` gede
 
 Danach: `redakteur.py text`.
 
-## Englische Folgen
-Meldet `start` „SPRACHE: Englisch“, schreibst du Zeilen, `kapitel`, `einblendung`, `videotitel`, `beschreibung` und `tags` auf Englisch (US, gesprochen, einfache Wörter). `bild` und `vorsicht` bleiben deutsch. Alle Regeln gelten gleich, mit drei Unterschieden: die Merke-Zeile beginnt mit „Remember: “, Zahlen haben einen Dezimalpunkt, und die Beschreibung endet mit „For education only: no instructions, no dosing, not medical advice.“
+## Sprache: Englisch
+Alle neuen Folgen sind englisch. Meldet `start` „SPRACHE: Englisch“ (der Normalfall), schreibst du Zeilen, `kapitel`, `einblendung`, `videotitel`, `beschreibung` und `tags` auf Englisch (US, gesprochen, einfache Wörter). `bild` und `vorsicht` bleiben deutsch. Alle Regeln gelten gleich, mit drei Unterschieden: die Merke-Zeile beginnt mit „Remember: “, Zahlen haben einen Dezimalpunkt, und die Beschreibung endet mit „For education only: no instructions, no dosing, not medical advice.“
+
+## Song des Nutzers
+Druckt `start` eine Zeile „MUSIK“, legt der Nutzer das Video später selbst über einen Song. Das Video entsteht dann ohne Hintergrundmusik, Stimme und Schnitte liegen aber auf dem Takt. Du übernimmst das Feld `musik` und ergänzt `anker`: welche Zeile auf welchem Takt beginnt.
+- `einsatz` = Takt, auf dem der Song laut wird: dort beginnt Szene 1 (`"a1"`). Der Hook muss davor passen.
+- `ruhe` = Takt, auf dem der Song wieder leise wird: dort beginnt die Szene mit der wichtigsten offenen Frage oder „Remember“. Davor muss so viel Text stehen, dass er die Takte füllt.
+- Rechne mit 3,4 englischen Wörtern je Sekunde und 240 / bpm Sekunden je Takt. Beispiel 148 bpm: 4 Takte Hook ≈ 19 Wörter, 32 Takte ≈ 165 Wörter.
+Meldet `text` oder `stimme` „TAKT zu lang“ oder „zu kurz“, kürzt oder ergänzt du dort.

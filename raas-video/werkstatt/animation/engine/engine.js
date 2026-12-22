@@ -151,6 +151,7 @@ function init() {
     const mag = dist / 600 + zr * 1.6 + sh.bump * 2;
     if (mag > .35) sfx(sh.t, 'whoosh', clamp(.35 + mag * .35, .3, 1), sh.d);
   });
+  if (TAKT && TAKT.einsatz) { sfx(TAKT.einsatz, 'boom', .8); SHAKES.push({ t: TAKT.einsatz, amp: 9, dur: .5 }); }
   const camAt = t => { let k = 0; for (let i = 0; i < SHOTS.length; i++) if (SHOTS[i].t <= t) k = i; return evalShot(k, t); };
   window.camAt = camAt; window.KAMERA = SHOTS.map(s => s.t);
 
@@ -209,7 +210,12 @@ function init() {
   const hk0 = t => 1 - sstep(P(t, S('h2') + .25, .35));
   window.renderFrame = function (t) {
     const cam = camAt(t);
-    let sx = 0, sy = 0;
+    let sx = 0, sy = 0, puls = 0;
+    if (TAKT) {                            // kurzer Ruck beim Einsatz des Songs, danach ein kaum sichtbarer Puls auf jedem halben Takt, bis der Song ruhig wird
+      if (TAKT.einsatz != null && t >= TAKT.einsatz) cam.s *= 1 + .05 * Math.exp(-(t - TAKT.einsatz) * 6);
+      if (TAKT.einsatz != null && t >= TAKT.einsatz && t < (TAKT.ruhe || 1e9)) { puls = Math.exp(-((t % (2 * TAKT.schlag)) * 7)); cam.s *= 1 + .006 * puls; }
+    }
+    labSq.setAttribute('transform', `translate(75,208) scale(${(1 + .45 * puls).toFixed(3)}) translate(-75,-208)`);
     for (const k of SHAKES) { const d = t - k.t; if (d >= 0 && d < k.dur) { const a = k.amp * Math.exp(-d * 7); sx += a * Math.sin(d * 71); sy += a * Math.cos(d * 59); } }
     shakeG.setAttribute('transform', `translate(${sx.toFixed(2)},${sy.toFixed(2)})`);
     world.setAttribute('transform', `translate(${VX},${VY}) scale(${cam.s.toFixed(5)}) translate(${(-cam.cx).toFixed(2)},${(-cam.cy).toFixed(2)})`);

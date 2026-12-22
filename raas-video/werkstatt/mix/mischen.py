@@ -54,15 +54,15 @@ def ton():
         json.dump(cfg, open(f"{AU}/cfg.json", "w"), ensure_ascii=False)
     cfg = json.load(open(f"{AU}/cfg.json")); rep["musik_dramaturgie"] = cfg
 
-    # 3) Musik
-    quelle = "synth"
-    if A.musik == "ace":
+    # 3) Musik. Legt der Nutzer später selbst einen Song darunter (Feld „musik“ im Sprechertext), bleibt das Video ohne Hintergrundmusik.
+    quelle = "eigener Song kommt später" if DOC.get("musik") else "synth"
+    if A.musik == "ace" and quelle == "synth":
         r = subprocess.run([sys.executable, os.path.join(os.path.dirname(HERE), "comfy", "musik_ace.py"), "--dauer", f"{TM['total'] + 1.5:.1f}",
                             "--out", f"{AU}/music_ace.wav"], capture_output=True, text=True)
         print(r.stdout[-800:], r.stderr[-800:])
         if r.returncode == 0 and os.path.exists(f"{AU}/music_ace.wav"): quelle = "ace"
         else: rep["schritte"].append("ComfyUI/ACE nicht verfügbar → eingebaute Synth-Musik")
-    if A.musik == "bibliothek":
+    if A.musik == "bibliothek" and quelle == "synth":
         lib = sorted(f for f in os.listdir(f"{HERE}/bibliothek") if f.endswith((".ogg", ".wav", ".flac", ".mp3"))) if os.path.isdir(f"{HERE}/bibliothek") else []
         if lib:
             pick = lib[sum(map(ord, VID)) % len(lib)]
@@ -70,7 +70,9 @@ def ton():
                  "-ar", "44100", "-ac", "2", f"{AU}/music_ace.wav"])
             quelle = "bibliothek:" + pick
         else: rep["schritte"].append("Musik-Bibliothek leer → eingebaute Synth-Musik")
-    if quelle == "synth":
+    if DOC.get("musik"):
+        run(["ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i", "anullsrc=r=44100:cl=stereo", "-t", f"{TM['total'] + .5:.2f}", f"{AU}/music.wav"])
+    elif quelle == "synth":
         print(run([A.py, f"{AU}/music.py"]).strip())
     else:
         # KI-Musik als Bett: Einblenden, kurzer Stopp vor dem „drop“ wie in den Folgen 1–6, langes Ausblenden

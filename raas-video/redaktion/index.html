@@ -500,12 +500,13 @@ const ARCH = {   // Folgen 1 bis 6 aus der Zeit vor der Redaktion, Dateien liege
 const kcol = t => col(KAT[t.kategorie], '#9aa0aa');
 const nameVon = id => (txtInfo(id) || {}).videotitel || thema(id).titel || vTitle(id);
 const zeit = s => { s = Math.max(0, Math.round(+s || 0)); return Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0'); };
+const songZeit = s => { s = Math.round((+s || 0) * 10); return Math.floor(s / 600) + ':' + String(Math.floor(s / 10) % 60).padStart(2, '0') + ',' + s % 10; };
 function film(id) {
   const x = ARCH[id]; if (x) return { id, ...x, kat: thema(id).kategorie || x.kat };
   const v = S.vids.get(id) || {}, p = prodOf(id) || {}, t = thema(id), k = v.kanal && typeof v.kanal === 'object' ? v.kanal : {};
   return { id, nr: +String(v.folge || p.folge || t.folge || '').replace(/\D/g, '') || 0, titel: vTitle(id), hook: k.hook || t.hook || '', desc: k.desc || '', tags: arr(k.tags, 10), quellen: arr(k.sources, 14), kat: t.kategorie || '', en: (v.sprache || t.sprache) === 'en',
     src: blobUrl(v.vorschau || p.vorschau, v.vorschau_id || p.vorschau_id), voll: blobUrl(v.voll || p.voll, v.voll_id || p.voll_id), cover: blobUrl(v.cover || p.cover, v.cover_id || p.cover_id),
-    dauer: +v.dauer || +p.dauer || 0, mb: +v.groesse_mb || 0, datum: v.aktualisiert || p.aktualisiert || '', pruef: v.pruefung || p.pruefung || null };
+    dauer: +v.dauer || +p.dauer || 0, mb: +v.groesse_mb || 0, datum: v.aktualisiert || p.aktualisiert || '', pruef: v.pruefung || p.pruefung || null, musik: v.musik && typeof v.musik === 'object' ? v.musik : null };
 }
 const filme = () => [...Object.keys(ARCH), ...groups().videos.map(x => x[0]).filter(id => fertig(id) && !ARCH[id])].map(film).sort((a, b) => b.nr - a.nr || String(b.datum).localeCompare(a.datum));
 const folge = f => (f.nr ? 'Folge ' + f.nr : 'Video') + (f.en ? ' · Englisch' : '');
@@ -674,7 +675,7 @@ function filmHTML(id) {
   const f = film(id), z = f.pruef, ok = z && z.urteil === 'bestanden';
   const F = arr(z && z.fehlerliste, 12).map(x => ({ w: x.wo || x.bereich, x: x.was })), W = arr(z && z.hinweise, 10).filter(Boolean);
   const qs = f.quellen.map((s, j) => { const h = https(s.u); return `<li><span class="nr">${j + 1}</span><span>${h ? `<a href="${esc(h)}" target="_blank" rel="noopener">${esc(txt(s.t || h, 220))}</a>` : esc(txt(s.t, 220))}</span></li>`; }).join('');
-  const rows = [['Dauer', zeit(f.dauer) + ' min'], ['Größe', f.mb ? String(f.mb).replace('.', ',') + ' MB' : ''], ['Fertig', ARCH[id] ? f.datum.slice(0, 10).split('-').reverse().join('.') : when(f.datum)], ['Prüfung', z ? (ok ? 'bestanden' : 'mit offenen Punkten') : '']].filter(r => r[1]);
+  const rows = [['Dauer', zeit(f.dauer) + ' min'], ['Größe', f.mb ? String(f.mb).replace('.', ',') + ' MB' : ''], ['Fertig', ARCH[id] ? f.datum.slice(0, 10).split('-').reverse().join('.') : when(f.datum)], ['Prüfung', z ? (ok ? 'bestanden' : 'mit offenen Punkten') : ''], ['Dein Song', f.musik && f.musik.titel ? `${txt(f.musik.titel, 80)}: ab ${songZeit(f.musik.start)} starten, genau mit dem Videobeginn. Er ist noch nicht im Video.` : '']].filter(r => r[1]);
   return `<p class="fo"><span class="nr">${esc(folge(f))}</span></p><h2 id="pnH">${esc(f.titel)}</h2>
 <div class="row" style="margin-top:14px">${f.voll && S.dl ? `<button class="b gold" type="button" data-p="laden">${ICON.dl}Herunterladen</button>` : ''}${dosInfo(id) ? `<button class="b" type="button" data-p="dossier">${ICON.doc}Recherche</button>` : ''}${txtInfo(id) ? `<button class="b" type="button" data-p="text">${ICON.mic}Sprechertext</button>` : ''}${ARCH[id] ? '' : `<button class="b" type="button" data-p="machen">${ICON.redo}Neu machen</button>`}</div>
 <dl>${rows.map(([a, b]) => `<dt>${a}</dt><dd>${esc(b)}</dd>`).join('')}</dl>

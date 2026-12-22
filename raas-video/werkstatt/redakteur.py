@@ -22,8 +22,8 @@ HIER = os.path.dirname(os.path.abspath(__file__))
 FILM = os.environ.get("FILM") or os.path.dirname(HIER)
 WERK = os.environ.get("WERK") or os.path.expanduser("~/werk")
 DB, JOBS, STAND = f"{FILM}/db", f"{FILM}/jobs", f"{FILM}/stand.json"
-sys.path.insert(0, HIER)
-import regeln
+sys.path[:0] = [HIER, f"{HIER}/stimme"]
+import regeln, takt
 
 SPERRE_MIN = 40          # so lange gilt ein Lauf ohne Lebenszeichen noch als aktiv
 WARTEN_S = 565           # ein Bash-Aufruf darf höchstens 10 Minuten dauern
@@ -170,6 +170,12 @@ def geschaetzt(doc):
         for w, k in zip(ws, g): e = d * k / sum(g); wt.append([w, round(x, 3), round(x + e * .95, 3)]); x += e
         seg.append({"id": z["id"], "scene": z["scene"], "cap": " ".join(ws), "say": " ".join(ws), "score": 1, "emph": [w.replace("*", "") for w in z["text"].split() if "*" in w],
                     "start": round(t, 3), "end": round(t + d, 3), "words": wt}); t += d
+    if doc.get("musik"):                                              # Song des Nutzers: dieselbe Verteilung auf die Takte wie bei der echten Stimme
+        starts, tempi, gesamt, hin = takt.legen(doc["zeilen"], [s["end"] - s["start"] for s in seg], doc["musik"])
+        for s, a, f in zip(seg, starts, tempi):
+            s0 = s["start"]; um = lambda x: round(a + (x - s0) / f, 3); s["words"] = [[w, um(x), um(y)] for w, x, y in s["words"]]; s["end"] = um(s["end"]); s["start"] = round(a, 3)
+        for h in hin: print("TAKT (geschätzt) " + h)
+        return {"total": round(gesamt, 3), "segments": seg, "takt": takt.fuer_timing(doc["musik"]), "geschaetzt": True}
     return {"total": round(t + 2.6, 3), "segments": seg, "geschaetzt": True}
 def vorbereiten():
     """Sobald der Text steht: Stimme im Hintergrund sprechen lassen und sofort den Tafelplan drucken (mit geschätzten Zeiten)."""
@@ -278,7 +284,7 @@ def kurzname(titel):
     for a, b in (("ä", "ae"), ("ö", "oe"), ("ü", "ue"), ("ß", "ss")): t = t.replace(a, b)
     fuell = {"dein", "deine", "deinen", "deiner", "warum", "wieso", "wirklich", "eine", "einer", "einen", "oder", "nach", "beim", "gegen", "durch", "macht", "sind", "wird", "kann", "ohne", "mehr", "viel", "wenn", "dich", "diese", "dieser", "fuers", "ueber", "unter", "welche", "wann"}
     return next((w for w in re.findall(r"[a-z0-9]+", t) if len(w) >= 4 and w not in fuell), "video")
-def text_hash(doc): return sha(*[f"{z['id']}|{z['scene']}|{z['text']}|{z.get('hold', '')}" for z in doc["zeilen"]])
+def text_hash(doc): return sha(*[f"{z['id']}|{z['scene']}|{z['text']}|{z.get('hold', '')}" for z in doc["zeilen"]], *([json.dumps(doc["musik"], sort_keys=True)] if doc.get("musik") else []))
 def cmd_start(a):
     global ST
     art = (a[0] if a else "").upper(); ordner = a[-1] if len(a) > 1 else ""
@@ -303,13 +309,17 @@ def cmd_start(a):
     if prod.get("stand") == "fertig" and not neu: ende(f"„{t.get('titel')}“ hat schon ein fertiges Video. Nichts tun.")
     folge = prod.get("folge") or t.get("folge") or f"{max([6] + [int(p['folge']) for p in alle(ordner, 'produktion').values() if str(p.get('folge', '')).isdigit()]) + 1:02d}"
     dos, spr, zei = dok(ordner, "dossiers", tid), dok(ordner, "sprechertexte", tid), dok(ordner, "zeichnungen", tid)
+    # Alle Videos sind englisch (Wunsch des Nutzers, 22.12.2026). Alte deutsche Texte dienen als Vorlage; nur die Überarbeitung eines fertigen deutschen Videos bleibt deutsch.
+    war = (spr or {}).get("sprache") or "de"; sprache = t.get("sprache") or (war if spr and prod.get("stand") == "fertig" else "en"); alt = spr if spr and (neu or war != sprache) else None
+    if war != sprache: spr = zei = None
     kurz = f"folge{folge}_{kurzname((spr or {}).get('videotitel') or t.get('titel') or tid)}"; prj = f"{FILM}/{kurz}"
-    ST.update(id=tid, titel=(spr or {}).get("videotitel") or t.get("titel"), folge=str(folge), sprache=(spr or {}).get("sprache") or t.get("sprache") or "de", kurz=kurz, prj=prj, neu=neu)
-    ST["vorhanden"] += [f"{s}/{tid}" for s, d in (("produktion", prod), ("dossiers", dos), ("sprechertexte", spr), ("zeichnungen", zei), ("videos", dok(ordner, "videos", tid))) if d]
+    ST.update(id=tid, titel=(spr or {}).get("videotitel") or t.get("titel"), folge=str(folge), sprache=sprache, kurz=kurz, prj=prj, neu=neu)
+    ST["vorhanden"] += [f"{s}/{tid}" for s, d in (("produktion", prod), ("dossiers", dos), ("sprechertexte", spr or alt), ("zeichnungen", dok(ordner, "zeichnungen", tid)), ("videos", dok(ordner, "videos", tid))) if d]
     ST["prod"] = {**{k: v for k, v in prod.items() if k not in ("angefragt", "text", "grundfassung")}, "thema": tid, "titel": ST["titel"], "stand": "laeuft", "folge": str(folge), "lauf": ST["lauf"], "gestartet": ST["start"], "hinweis": None}
     os.makedirs(prj, exist_ok=True)
     if dos: schreib(f"{prj}/dossier.json", dos)
-    if spr: schreib(f"{prj}/{'sprechertext_alt' if neu else 'sprechertext'}.json", spr)
+    if alt: schreib(f"{prj}/sprechertext_alt.json", alt)
+    elif spr: schreib(f"{prj}/sprechertext.json", spr)
     if zei and spr and not neu and zei.get("text") == text_hash(spr):
         with open(f"{prj}/zeichnung.js", "w", encoding="utf-8") as f: f.write(zei["cells"])
     if job_stand("einrichten").get("stand") not in ("laeuft", "fertig"): job_starten("einrichten", "1")
@@ -321,9 +331,10 @@ def cmd_start(a):
             if t.get(k): print(f"{w}: {t[k]}")
         for p in t.get("punkte") or []: print(f"- {p}")
         for q in t.get("quellen") or []: print(f"Quelle: {q.get('t')} {q.get('u')}")
+    if t.get("musik"): print("MUSIK: Der Nutzer legt später selbst einen Song darunter. Als Feld „musik“ in sprechertext.json übernehmen und „anker“ ergänzen (skript.md, „Song des Nutzers“): " + json.dumps(t["musik"], ensure_ascii=False))
     if t.get("notiz"): print(f"Notiz des Nutzers: {t['notiz'][:600]}")
     print("Fertig: " + (", ".join([n for n, d in (("Recherche", dos), ("Text", spr and not neu), ("Zeichnung", os.path.exists(f"{prj}/zeichnung.js"))) if d]) or "noch nichts"))
-    print({1: f"WEITER mit Schritt 1 (Recherche): {HIER}/anleitung/recherche.md lesen.", 2: f"WEITER mit Schritt 2 (Text): {HIER}/anleitung/skript.md und {prj}/dossier.json lesen" + (f", dazu den alten Text {prj}/sprechertext_alt.json." if neu and spr else "."),
+    print({1: f"WEITER mit Schritt 1 (Recherche): {HIER}/anleitung/recherche.md lesen.", 2: f"WEITER mit Schritt 2 (Text): {HIER}/anleitung/skript.md und {prj}/dossier.json lesen" + (f", dazu den alten Text {prj}/sprechertext_alt.json." + (" Er ist deutsch und geprüft: gleiche Aussagen und Quellen, auf Englisch neu geschrieben." if war != sprache else "") if alt else "."),
            3: "Text ist fertig."}[schritt])
     merken()
     if schritt == 3: vorbereiten(); schritt = 4
@@ -435,12 +446,19 @@ def cmd_text(a):
     if len(d.setdefault("aussprache", [])) > 8: E.append("aussprache: höchstens 8 Einträge")
     d["hook"] = " ".join(roh(z["text"]) for z in Z if z["scene"] == 0)
     if len(d["hook"]) > 160: E.append(f"Hook (Szene 0) hat {len(d['hook'])} statt höchstens 160 Zeichen")
+    mu = d.get("musik")
+    if mu:
+        if not all(isinstance(mu.get(k), (int, float)) for k in ("bpm", "start", "einsatz", "ruhe")) or not mu.get("titel"): E.append("musik: titel, bpm, start, einsatz, ruhe nötig")
+        erste = {next(z["id"] for z in Z if z["scene"] == s) for s in sc}
+        if not mu.get("anker") or not set(mu["anker"]) <= erste: E.append("musik.anker: nur erste Zeilen einer Szene, z. B. {\"a1\": 4}")
     f, hin, _ = regeln.inhalt(d, "", dos); E += [f"{x['wo']}: {x['was']}" for x in f]; W += [f"{x.get('wo', '')}: {x['was']}" for x in hin]
     if E: ende("FEHLER (korrigieren, dann noch einmal prüfen):\n- " + "\n- ".join(E[:20]))
     for x in W[:10]: print("HINWEIS " + x)
     benutzt = sorted({n for z in Z for n in z.get("q") or []})
     d.update(thema=ST["id"], titel=lies(f"{ST['ordner']}/themen/{ST['id']}.json", {}).get("titel") or ST["titel"], lauf=ST["lauf"], aktualisiert=iso(), dossier=dos.get("aktualisiert"),
              quellen=[{"n": n, "t": Q[n]["t"], "u": Q[n]["u"]} for n in benutzt], woerter=w, dauer=round(w / 3.05 + sum(z.get("hold", 0) for z in Z)))
+    vorher = lies(f"{ST['prj']}/sprechertext_alt.json") or {}
+    if en and vorher.get("zeilen") and vorher.get("sprache") != "en": d["deutsch"] = {k: vorher.get(k) for k in ("videotitel", "beschreibung", "zeilen")}      # deutsche Fassung aufheben
     schreib(p, d); ST["titel"] = d["videotitel"]; merken()
     print(f"OK · Text: {len(Z)} Zeilen, {w} Wörter, etwa {d['dauer']} s"); vorbereiten()
     speichern(("sprechertexte", ST["id"], p), agent_doc(4), produktion_doc(4, titel=d["videotitel"], skript={"videotitel": d["videotitel"], "hook": d["hook"], "dauer": d["dauer"], "woerter": w, "aktualisiert": d["aktualisiert"]}))
@@ -494,7 +512,7 @@ def cmd_fertig(a):
     if "verstaendlichkeit" in m2: m2["verstaendlichkeit"] = {k: v for k, v in m2["verstaendlichkeit"].items() if k != "zeilen"}
     spec.pop("src", None)
     video = {"thema": ST["id"], **({"sprache": "en"} if ST.get("sprache") == "en" else {}), "titel": ST["titel"], "folge": ST["folge"], "lauf": ST["lauf"], "aktualisiert": iso(), "dauer": m["video"]["dauer"], "groesse_mb": m["video"]["mb"], **assets, "kanal": spec,
-             "stimme": lies(f"{prj}/tts/stimme_bericht.json"), "animation": lies(f"{prj}/animation_bericht.json"), "mix": {k: v for k, v in (lies(f"{prj}/mix_bericht.json") or {}).items() if k not in ("datei", "vorschau", "cover")},
+             **({"musik": {**doc["musik"], "drin": False}} if doc.get("musik") else {}), "stimme": lies(f"{prj}/tts/stimme_bericht.json"), "animation": lies(f"{prj}/animation_bericht.json"), "mix": {k: v for k, v in (lies(f"{prj}/mix_bericht.json") or {}).items() if k not in ("datei", "vorschau", "cover")},
              "pruefung": {**kurz, "fehlerliste": r["fehler"], "hinweise": [f"{x.get('wo', '')} {x['was']}".strip() for x in r["warnungen"][:10]], "messwerte": m2}, "vorsicht": doc.get("vorsicht")}
     ST["prod"].update(assets, stand="fertig", dauer=m["video"]["dauer"], tafeln=len((video["animation"] or {}).get("tafeln") or []), pruefung=kurz, hinweis=None if urteil == "bestanden" else o["text"][:240])
     satz = f"Video fertig: „{ST['titel']}“ ({m['video']['dauer']:.0f} s, Prüfung: {'bestanden' if urteil == 'bestanden' else 'mit offenen Punkten'})"

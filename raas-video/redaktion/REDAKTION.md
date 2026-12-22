@@ -35,12 +35,18 @@ Claude und die Seite müssen dafür nicht offen bleiben. Beim ersten Knopfdruck 
 
 Ein abgebrochener Lauf setzt beim ersten fehlenden Schritt an. Die Zeichnung wird nur übernommen, wenn der Sprechertext derselbe ist.
 
+## Sprache und eigener Song
+
+- Neue Folgen sind immer **englisch** (Stimme, Bilder, Titel, Beschreibung). Themen, Recherche und die Seite bleiben deutsch.
+- Hat der Nutzer einen eigenen Song, steht er im Thema als `musik`: `titel`, `bpm`, `start` (Sekunde im Song, die auf den Videobeginn fällt), `einsatz` und `ruhe` (Takt im Video, auf dem der Song laut bzw. leise wird). `stimme/takt.py` legt jede Zeile auf das Taktraster, die Kamera kommt auf dem Schlag an, und das Video entsteht ohne Hintergrundmusik. Den Song legt der Nutzer selbst darunter; die Audiodatei kommt nie ins Repo oder in ein Artefakt.
+- Das Tempo genau messen (Abstand zwischen zwei weit entfernten Wechseln im Song), nicht nur die gerundete Schätzung eines Programms nehmen, sonst läuft der Takt über 80 Sekunden weg.
+
 ## Datenbank
 
 | Sammlung | Felder | Schreibt |
 |---|---|---|
 | `agenten/redakteur` | `zustand` arbeitet/fertig/fehler, `aufgabe` THEMEN/VIDEO, `thema`, `titel`, `schritt` 1–7, `nachricht`, `gestartet`, `aktualisiert`, `lauf`, `zuletzt` | Agent |
-| `themen/<id>` | `titel`, `hook`, `warum`, `punkte`, `kategorie`, `evidenz`, `quellen`, `score`, `status` neu/freigegeben/produziert/verborgen, `von`, `notiz`, `wunsch`, `erstellt`, `entschieden` | Agent (neue), Seite |
+| `themen/<id>` | `titel`, `hook`, `warum`, `punkte`, `kategorie`, `evidenz`, `quellen`, `score`, `musik`, `status` neu/freigegeben/produziert/verborgen, `von`, `notiz`, `wunsch`, `erstellt`, `entschieden` | Agent (neue), Seite |
 | `dossiers`, `sprechertexte`, `zeichnungen`, `videos` | Ergebnisse je Thema | Agent |
 | `produktion/<id>` | `stand` laeuft/fertig/fehler, `schritt`, `recherche`, `skript`, `voll`/`vorschau`/`cover`, `pruefung`, `hinweis`, `folge` | Agent |
 | `steuerung/redakteur` | `trigger` (ID der geplanten Aufgabe) | Einrichtung |

@@ -7,7 +7,7 @@ import glob, hashlib, os, re, subprocess, sys, tempfile, zipfile
 H = os.path.dirname(os.path.abspath(__file__)); ziel = os.path.abspath(sys.argv[1] if len(sys.argv) > 1 else "paket"); os.makedirs(ziel, exist_ok=True)
 GROSS = ["animation/engine/paper.png", "stimme/kanalstimme.wav"]
 WEG = {"animation/engine/make_bg.py", "animation/engine/katalog.html", "animation/engine/katalog.js", "animation/engine/katalog_draw.js", "animation/engine/still.js"} | set(GROSS)
-MUSTER = ["redakteur.py", "regeln.py", "einrichten.sh", "laden.py", "anleitung/*", "stimme/stimme.py", "stimme/sprecher.py", "stimme/kanalstimme_vorlage.bin", "stimme/kanalstimme.json", "stimme/lexikon_tts.json", "animation/geruest.py", "animation/engine/*", "animation/engine/fonts/*",
+MUSTER = ["redakteur.py", "regeln.py", "einrichten.sh", "laden.py", "anleitung/*", "stimme/stimme.py", "stimme/sprecher.py", "stimme/takt.py", "stimme/kanalstimme_vorlage.bin", "stimme/kanalstimme.json", "stimme/lexikon_tts.json", "animation/geruest.py", "animation/engine/*", "animation/engine/fonts/*",
           "mix/*.py", "pruefer/pruefen.py"]
 klein = sorted({os.path.relpath(p, H) for m in MUSTER for p in glob.glob(f"{H}/{m}") if os.path.isfile(p)} - WEG)
 for name, dateien in (("werkstatt-1.zip", klein), ("werkstatt-2.zip", GROSS)):
