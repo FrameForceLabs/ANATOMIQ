@@ -223,8 +223,8 @@ if video and os.path.exists(video) and dauer:
         for a_, b_ in still: W("bild", f"Bild steht still von {a_} bis {b_} s", wo=f"{a_} s")
     # Kontaktbögen: je Zeile ein Bild kurz nach der Zeilenmitte (12 pro Bogen, 6 × 2)
     zeiten = [round(min(s["end"] - 0.05, s["start"] + (s["end"] - s["start"]) * 0.6), 2) for s in SEGS] or [round(dauer * k / 12, 2) for k in range(12)]
-    zeiten = [0.6] + [t for t in zeiten if t < dauer - 0.1]
-    zeile_zu = {t: (SEGS[k - 1]["id"] if 0 < k <= len(SEGS) else None) for k, t in enumerate(zeiten)}
+    zeiten = [1.9 if dauer > 4 else 0.6] + [t for t in zeiten if 2.6 < t < dauer - 0.1]                # Bild 1 = Titelbild (cover_t in mischen.py)
+    zeile_zu = {t: next((s["id"] for s in SEGS if s["start"] <= t <= s["end"] + .3), None) for t in zeiten}
     if A.bilder and len(zeiten) > A.bilder: zeiten = [zeiten[round(i * (len(zeiten) - 1) / (A.bilder - 1))] for i in range(A.bilder)]
     bilder = []
     def bild(k): return run(["ffmpeg", "-v", "error", "-y", "-ss", f"{zeiten[k]}", "-i", video, "-frames:v", "1", "-vf", "scale=360:640", "-q:v", "4", f"{PR}/f_{k:03d}.jpg"])[0]

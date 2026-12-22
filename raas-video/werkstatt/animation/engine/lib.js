@@ -171,7 +171,7 @@ function Detail(p, sx, sy, sr, cx, cy, r, label, o = {}) {
   const lines = el('path', { d: `M${sx + sr * Math.cos(t1)},${sy + sr * Math.sin(t1)} L${cx + r * Math.cos(t1)},${cy + r * Math.sin(t1)} M${sx + sr * Math.cos(t2)},${sy + sr * Math.sin(t2)} L${cx + r * Math.cos(t2)},${cy + r * Math.sin(t2)}`, stroke: C.ink2, 'stroke-width': 1.2, 'stroke-dasharray': '6 5', fill: 'none' }, g);
   const src = el('circle', { cx: sx, cy: sy, r: sr, fill: 'none', stroke: C.ink, 'stroke-width': 2 }, g);
   const bg = el('circle', { cx, cy, r, fill: o.fill || C.paper, stroke: 'none' }, g);
-  const clipId = 'clip' + Math.random().toString(36).slice(2, 8);
+  const clipId = 'clip_' + (Detail.nr = (Detail.nr || 0) + 1);
   const cp = el('clipPath', { id: clipId }, g); el('circle', { cx, cy, r }, cp);
   const inner = G(g, { 'clip-path': `url(#${clipId})` });
   const ring = el('circle', { cx, cy, r, fill: 'none', stroke: C.ink, 'stroke-width': 3 }, g);

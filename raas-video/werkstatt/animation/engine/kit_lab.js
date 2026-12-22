@@ -21,7 +21,7 @@ function RBCside(p, x, y, w = 160, o = {}) {
 function Tube(p, x, y, w, h, o = {}) {
   const g = G(p);
   const x0 = x - w / 2, top = y - h / 2, bot = y + h / 2, rB = w / 2;
-  const id = 'tc' + Math.random().toString(36).slice(2, 7);
+  const id = 'clip_t' + (Tube.nr = (Tube.nr || 0) + 1);
   const cp = el('clipPath', { id }, g);
   const inner = `M${x0 + 4},${top + 10} L${x0 + 4},${bot - rB} A${rB - 4},${rB - 4} 0 0 0 ${x0 + w - 4},${bot - rB} L${x0 + w - 4},${top + 10}Z`;
   el('path', { d: inner }, cp);

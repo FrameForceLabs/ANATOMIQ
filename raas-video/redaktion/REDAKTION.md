@@ -4,7 +4,7 @@ Stand 22.12.2026. Ein Agent, der **Redakteur**, macht alle Schritte nacheinander
 
 ## So benutzt man sie
 
-1. Seite öffnen: <https://claude.ai/artifact/7vvw5eHg4pp4tLHy9Djyzr> (privat).
+1. Seite öffnen: <https://claude.ai/artifact/7vvw5eHg4pp4tLHy9Djyzr>.
 2. **Themen:** einen Vorschlag ansehen und **Video machen** drücken. Keine da? Unter **Ablauf** auf **Themen suchen** drücken (etwa 5 Minuten, 10 Vorschläge) oder eine eigene Idee eintragen.
 3. **Ablauf:** Thema prüfen, wenn gewünscht einen Wunsch eintragen, **Video starten** drücken. Oben laufen die sieben Schritte mit. Mit fertigem Text dauert es etwa 10 Minuten, sonst etwa 20.
 4. **Videos:** alle Folgen im Hochformat durchblättern (wischen, Mausrad, Pfeiltasten) oder als Übersicht ansehen, **Herunterladen**, Text kopieren, unter Details Prüfung und Quellen.
@@ -34,6 +34,17 @@ Claude und die Seite müssen dafür nicht offen bleiben. Beim ersten Knopfdruck 
 | 7 | Fertig | `videos/<id>`, Dateien auf der Seite |
 
 Ein abgebrochener Lauf setzt beim ersten fehlenden Schritt an. Die Zeichnung wird nur übernommen, wenn der Sprechertext derselbe ist.
+
+## Was Zeit und Kontingent spart
+
+- **Bausteine statt Programmcode:** `anleitung/bausteine.md` nennt jeden Baustein mit Parametern, Maßen und Optionen (rund 6.000 Zeichen, `packen.py` erzeugt sie aus dem Code neu). Der Agent liest die Bibliothek nicht mehr.
+- **`auf(…)`** in `kit.js` ersetzt Auftritt, Mitte und Ton durch einen Aufruf: weniger Code je Tafel.
+- **Vorab rechnen:** `tafeln` startet den Film im Hintergrund, während der Agent die Bögen ansieht.
+- **Stück-Speicher:** `render.js --speicher` behält jedes 5-Sekunden-Stück mit einer Prüfsumme des Bildinhalts. Nach einer Korrektur werden nur die betroffenen Stücke neu gerechnet, der Ton nur bei anderen Tönen.
+- **Bögen:** nach einer Korrektur nur die geänderten Tafeln. `redakteur.py bild 12.3 45` zeigt einzelne Sekunden groß.
+- **Abschluss gebündelt:** Bogen ansehen, hochladen und speichern in einer Antwort.
+
+Gemessen an Folge 10 (79 s, 4 Kerne): ganzer Film 111 bis 119 s, nach einer Korrektur an einer frühen Tafel 58 s.
 
 ## Sprache und eigener Song
 

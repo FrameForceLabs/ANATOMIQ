@@ -6,6 +6,7 @@
 #   python3 werkstatt/redakteur.py start VIDEO <id> [NEU] <ordner>    Video beginnen oder weitermachen
 #   python3 werkstatt/redakteur.py dossier | text                     dossier.json / sprechertext.json im Projektordner prüfen
 #   python3 werkstatt/redakteur.py tafeln | film                      Zeichnung prüfen, Film rechnen (jeder Aufruf wartet höchstens 9,5 Minuten)
+#   python3 werkstatt/redakteur.py bild <sek> [<sek> …]               Einzelbilder ansehen (höchstens 6, auf einem Blatt)
 #   python3 werkstatt/redakteur.py stimme                             nur bei Bedarf: auf die Stimme warten und ihren Bericht zeigen
 #   python3 werkstatt/redakteur.py fertig --video ID --vorschau ID --cover ID --urteil bestanden|nacharbeit --text "…"
 #   python3 werkstatt/redakteur.py fehler "<Grund>"                   Abbruch sauber eintragen
@@ -100,18 +101,34 @@ def job_starten(name, key, *args):
     with open(f"{JOBS}/{name}.log", "w") as log:
         p = subprocess.Popen([sys.executable, os.path.abspath(__file__), "_job", name, *args], stdout=log, stderr=log, stdin=subprocess.DEVNULL, start_new_session=True)
     schreib(f"{JOBS}/{name}.json", {"stand": "laeuft", "pid": p.pid, "key": key, "t0": time.time()})
+def job_stoppen(name):
+    """Beendet einen eigenen Rechenschritt samt seinen Unterprogrammen (sie laufen alle in seiner Prozessgruppe)."""
+    s = lies(f"{JOBS}/{name}.json", {}) or {}
+    if s.get("stand") != "laeuft" or not lebt(s.get("pid")): return
+    for sig, sek in ((15, 6), (9, 2)):                            # Nachzügler der Gruppe bekommen noch das harte Signal
+        try: os.killpg(s["pid"], sig)
+        except OSError: break
+        t0 = time.time()
+        while time.time() - t0 < sek:
+            try: os.killpg(s["pid"], 0)
+            except OSError: break
+            if not lebt(s["pid"]) and time.time() - t0 > 1.5: break
+            time.sleep(.1)
+    schreib(f"{JOBS}/{name}.json", dict(s, stand="gestoppt"))
 def fortschritt(name, text): schreib(f"{JOBS}/{name}.fortschritt.json", {"t": text})
 def job(name, key, *args):
     """Startet den Schritt oder hängt sich an einen laufenden an; wartet bis zum Ende oder WARTEN_S."""
     s = job_stand(name)
-    if s.get("stand") != "laeuft" and not (s.get("stand") == "fertig" and s.get("key") == key): job_starten(name, key, *args)
+    if s.get("stand") == "laeuft" and s.get("key") != key: job_stoppen(name); s = {}      # rechnet noch an einer alten Fassung
+    neu = s.get("stand") == "fehler" and s.get("key") == key and not s.get("gemeldet")     # im Hintergrund gescheitert: erst melden, nicht noch einmal rechnen
+    if not neu and s.get("stand") != "laeuft" and not (s.get("stand") == "fertig" and s.get("key") == key): job_starten(name, key, *args)
     t0 = time.time()
     while time.time() - t0 < WARTEN_S:
         s = job_stand(name)
         if s.get("stand") in ("fertig", "fehler"): break
         time.sleep(1.5)
     if s.get("stand") == "laeuft": ende(f"LÄUFT NOCH: {(lies(f'{JOBS}/{name}.fortschritt.json') or {}).get('t', name)}. Denselben Befehl noch einmal ausführen (er wartet weiter).", 0)
-    if s.get("stand") != "fertig": ende(f"FEHLER im Schritt {name}:\n{s.get('text', '')}\nVolles Protokoll: {JOBS}/{name}.log. Derselbe Befehl startet den Schritt neu.")
+    if s.get("stand") != "fertig": schreib(f"{JOBS}/{name}.json", dict(s, gemeldet=True)); ende(f"FEHLER im Schritt {name}:\n{s.get('text', '')}\nVolles Protokoll: {JOBS}/{name}.log. Derselbe Befehl startet den Schritt neu.")
     return s.get("daten") or {}
 def lauf(cmd, **kw):
     # Ausgabe in eine Datei statt in eine Pipe: Dienste, die ein Skript im Hintergrund startet, halten eine Pipe sonst endlos offen.
@@ -215,24 +232,32 @@ def pruefe_tafeln():
     aus += [f"- FEHLER {x['wo']}: {x['was']}" for x in f] + [f"- Hinweis {x['wo']}: {x['was']}" for x in {(x['wo'], x['was']): x for x in w}.values()]
     ok = bool(rep.get("ok")) and not f; rep.update(inhalt=[x["was"] for x in f], ok=ok, zeiten=zeiten); schreib(f"{prj}/pruefung/bericht.json", rep)
     return ok, "\n".join(aus)
-def job_film(trotzdem=False):
-    """Alles, was nicht aufeinander wartet, läuft gleichzeitig: Bilder rechnen, Ton mischen, Tafeln mit den echten Zeiten nachprüfen."""
+def job_film(trotzdem=False, vorab=False):
+    """Alles, was nicht aufeinander wartet, läuft gleichzeitig: Bilder rechnen, Ton mischen, Tafeln mit den echten Zeiten nachprüfen.
+    „tafeln“ startet diesen Schritt schon im Hintergrund, während der Redakteur noch die Bögen ansieht. vorab = die Tafeln haben noch Fehler:
+    nur Bilder rechnen; was sich danach nicht ändert, liegt dann schon im Stück-Speicher."""
     prj = ST["prj"]; web = f"{prj}/web"; schritt = lambda t: fortschritt("film", t); t0 = time.time()
     warte_auf("stimme", "film"); e = umgebung(); zeiten = echte_zeiten(); uhr = {"warten": round(time.time() - t0)}; os.makedirs(f"{prj}/out", exist_ok=True)
     src = open(f"{web}/cells.js", encoding="utf-8").read(); bild = sha(src, zeiten, open(f"{web}/config.js", encoding="utf-8").read()); rep = lies(f"{prj}/pruefung/bericht.json", {}) or {}
     musik = "bibliothek" if glob.glob(f"{HIER}/mix/bibliothek/*.*") else "synth"
     def mischen(nur, pegel=.5): lauf([sys.executable, f"{HIER}/mix/mischen.py", "--prj", prj, "--id", ST["kurz"], "--py", e["PY"], "--musik", musik, "--musik-pegel", str(pegel), "--nur", nur], env=e)
-    def ton(): lauf(["node", "export_sfx.js"], cwd=web); mischen("ton"); uhr["ton"] = round(time.time() - t0)
+    def ton():
+        lauf(["node", "export_sfx.js"], cwd=web); lies_b = lambda f: open(f, "rb").read()
+        k = hashlib.sha1(b"|".join([lies_b(f) for f in [f"{prj}/audio/sfx_cues.json", f"{prj}/audio/voice.wav", f"{prj}/tts/timing.json", *sorted(glob.glob(f"{HIER}/mix/*.py"))]]
+                                   + [json.dumps((lies(f"{prj}/sprechertext.json") or {}).get("musik"), sort_keys=True).encode(), musik.encode()])).hexdigest()
+        if (lies(f"{prj}/audio/ton_stand.json") or {}).get("sha") != k or not os.path.exists(f"{prj}/audio/mix.m4a"):      # gleiche Töne, gleiche Stimme: nicht neu mischen
+            mischen("ton"); schreib(f"{prj}/audio/ton_stand.json", {"sha": k})
+        uhr["ton"] = round(time.time() - t0)
     def tafeln():
         if rep.get("zeiten") == zeiten: return
         ok, text = pruefe_tafeln(); uhr["tafeln"] = round(time.time() - t0)
         if not ok and not trotzdem: raise RuntimeError("Mit den echten Sprechzeiten stimmt die Zeichnung noch nicht ganz:\n" + text + "\nIn cells.js beheben, dann „tafeln“ und „film“.")
     p = None
     with ThreadPoolExecutor(2) as P:
-        neben = [P.submit(ton), P.submit(tafeln)]
+        neben = [] if vorab else [P.submit(ton), P.submit(tafeln)]
         try:
             if (lies(f"{prj}/out/bild.json") or {}).get("sha") != bild:    # gleiche Zeichnung, gleiche Zeiten: Bilder nicht noch einmal rechnen
-                p = subprocess.Popen(["node", "render.js", "--out", "../out/video_noaudio.mp4", "--klein", "../out/klein_noaudio.mp4"], cwd=web, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, start_new_session=True)
+                p = subprocess.Popen(["node", "render.js", "--out", "../out/video_noaudio.mp4", "--klein", "../out/klein_noaudio.mp4", "--speicher", "../out/stuecke"], cwd=web, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
                 schritt("Bilder werden gerechnet")
                 for z in p.stdout:
                     print(z, end="", flush=True); m = re.match(r"(\d+)/(\d+) ", z)
@@ -243,8 +268,9 @@ def job_film(trotzdem=False):
                 schreib(f"{prj}/out/bild.json", {"sha": bild}); uhr["bild"] = round(time.time() - t0)
             for n in neben: n.result()
         except BaseException:
-            if p and p.poll() is None: os.killpg(p.pid, 15)
+            if p and p.poll() is None: p.terminate()
             raise
+    if vorab: return {"vorab": True}
     rep = lies(f"{prj}/pruefung/bericht.json", {}) or {}
     schreib(f"{prj}/animation_bericht.json", {"ok": True, "tafeln": [{"code": c, "titel": t} for c, t in re.findall(r"code:\s*'([^']+)',\s*title:\s*['\"]([^'\"]*)", src)],
             "hinweise": ["trotz gemeldeter Tafelfehler übernommen"] if trotzdem and not rep.get("ok") else [], "pruefung": {k: v for k, v in rep.items() if k not in ("boegen", "sha", "zeiten")}})
@@ -253,7 +279,7 @@ def job_film(trotzdem=False):
         lauf([e["PY"], f"{HIER}/pruefer/pruefen.py", "--prj", prj, "--asr", e["PARAKEET_DIR"], "--video", f"{prj}/out/{ST['kurz']}_tiktok.mp4", "--bilder", "12"], env=e)
         return lies(f"{prj}/pruefer/pruefer_bericht.json")
     schritt("Bild und Ton werden zusammengefügt"); r = messen()
-    if any(f.get("an") == "mix" and "verständlich" in f["was"] for f in r["fehler"]): schritt("Musik wird leiser gemischt"); mischen("ton", .32); r = messen()
+    if any(f.get("an") == "mix" and "verständlich" in f["was"] for f in r["fehler"]): schritt("Musik wird leiser gemischt"); mischen("ton", .32); os.remove(f"{prj}/audio/ton_stand.json"); r = messen()
     uhr["gesamt"] = round(time.time() - t0)
     return {"urteil": r["urteil"], "zeiten": uhr}
 def cmd__job(a):
@@ -262,7 +288,7 @@ def cmd__job(a):
         if s.get("pid") == os.getpid(): break
         time.sleep(.1); s = lies(f"{JOBS}/{name}.json", {}) or {}
     try:
-        d = {"einrichten": job_einrichten, "stimme": job_stimme, "film": lambda: job_film("trotzdem" in a[1:])}[name]()
+        d = {"einrichten": job_einrichten, "stimme": job_stimme, "film": lambda: job_film("trotzdem" in a[1:], "vorab" in a[1:])}[name]()
         s.update(stand="fertig", daten=d)
     except Exception as ex: s.update(stand="fehler", text=f"{ex}"[:1800])
     s["dauer"] = round(time.time() - t0)
@@ -475,10 +501,18 @@ def cmd_stimme(a):
 def cmd_tafeln(a):
     braucht_video(); prj = ST["prj"]; cells = f"{prj}/web/cells.js"
     if not os.path.exists(cells): ende(f"{cells} fehlt. Zuerst zeichnen.")
-    ok, text = pruefe_tafeln(); print(text)
-    if not ok: print("Noch nicht in Ordnung: beheben und „tafeln“ noch einmal ausführen."); sys.exit(1)
-    print("Bögen ansehen. Passt alles, WEITER mit Schritt 5: redakteur.py film.")
+    job_stoppen("film"); ok, text = pruefe_tafeln(); print(text); rep = lies(f"{prj}/pruefung/bericht.json", {}) or {}
+    if not rep.get("seitenfehler") and job_stand("einrichten").get("stand") in ("laeuft", "fertig"): job_starten("film", film_key() if ok else "vorab", *([] if ok else ["vorab"]))
+    if not ok: print("Noch nicht in Ordnung: alle Fehler gesammelt beheben, dann „tafeln“ noch einmal."); sys.exit(1)
+    print("Der Film wird schon im Hintergrund gerechnet. Bögen ansehen. Passt alles: WEITER mit Schritt 5, redakteur.py film. Sonst alles gesammelt in cells.js ändern und „tafeln“ (nur geänderte Sekunden werden neu gerechnet).")
     speichern(("zeichnungen", ST["id"], schreib(f"{DB}/zeichnung.json", {"thema": ST["id"], "titel": ST["titel"], "cells": open(cells, encoding="utf-8").read(), "text": text_hash(lies(f"{prj}/sprechertext.json")), "aktualisiert": iso()})), agent_doc(5), produktion_doc(5))
+def cmd_bild(a):
+    braucht_video(); z = ",".join(x for x in re.split(r"[ ,]+", " ".join(a)) if re.fullmatch(r"\d+(\.\d+)?", x))
+    if not z: ende("Aufruf: bild <Sekunde> [<Sekunde> …], höchstens 6")
+    r = subprocess.run(["node", "pruefen.js", "--bild", z], cwd=f"{ST['prj']}/web", capture_output=True, text=True, timeout=200); print((r.stdout + r.stderr[-600:]).strip())
+def film_key(trotz=False):
+    rep = lies(f"{ST['prj']}/pruefung/bericht.json", {}) or {}; s = job_stand("stimme")
+    return sha(rep["sha"], text_hash(lies(f"{ST['prj']}/sprechertext.json")), str(s.get("t0") or ""), "trotzdem" if trotz else "")
 def cmd_film(a):
     braucht_video(); prj = ST["prj"]; cells = f"{prj}/web/cells.js"; trotz = "trotzdem" in a
     rep = lies(f"{prj}/pruefung/bericht.json", {}) or {}
@@ -489,13 +523,14 @@ def cmd_film(a):
     if not rep.get("ok") and not trotz: ende("Die Tafelprüfung meldet noch Fehler. Beheben, oder „film trotzdem“, wenn die Meldung nachweislich falsch ist.")
     doc = lies(f"{prj}/sprechertext.json"); s = job_stand("stimme")
     if s.get("key") != text_hash(doc): vorbereiten(); ende("Der Text hat sich geändert, die Stimme spricht ihn gerade neu ein. Zeichnung anpassen, „tafeln“, dann „film“.")
-    job("film", sha(rep["sha"], text_hash(doc), str(s.get("t0") or ""), "trotzdem" if trotz else ""), *(["trotzdem"] if trotz else []))
+    job("film", film_key(trotz), *(["trotzdem"] if trotz else []))
     print(stimme_bericht(job("stimme", text_hash(doc))))
     r = lies(f"{prj}/pruefer/pruefer_bericht.json"); m = r["messwerte"]; v = m.get("verstaendlichkeit") or {}
     print(f"FILM fertig · {m['video']['dauer']} s · {m['video']['mb']} MB · {m.get('lufs')} LUFS · Verständlichkeit im Mix {v.get('mittel')} (schwächste Zeile {v.get('min')})\nMessung: {r['urteil']}")
     for x in r["fehler"]: print(f"- FEHLER {x.get('wo', '')} {x['was']}" + (f" → {x['an']}" if x.get("an") else ""))
     for x in r["warnungen"][:8]: print(f"- Hinweis {x.get('wo', '')} {x['was']}")
-    print("Bogen: " + " ".join(f"{prj}/pruefer/{b['datei']}" for b in m.get("boegen", [])))
+    print("Bogen (Bild 1 = Titelbild): " + " ".join(f"{prj}/pruefer/{b['datei']}" for b in m.get("boegen", [])))
+    print("WEITER, alles in einer Antwort: Bogen ansehen, diese drei Dateien hochladen, Liste speichern. Zeigt der Bogen doch einen Fehler, wird nach der Korrektur neu hochgeladen.")
     print(f"Hochladen: video {prj}/out/{ST['kurz']}_tiktok.mp4 · vorschau {prj}/out/vorschau.mp4 · cover {prj}/out/cover.jpg")
     speichern(agent_doc(6))
 
@@ -518,6 +553,7 @@ def cmd_fertig(a):
     ST["prod"].update(assets, stand="fertig", dauer=m["video"]["dauer"], tafeln=len((video["animation"] or {}).get("tafeln") or []), pruefung=kurz, hinweis=None if urteil == "bestanden" else o["text"][:240])
     satz = f"Video fertig: „{ST['titel']}“ ({m['video']['dauer']:.0f} s, Prüfung: {'bestanden' if urteil == 'bestanden' else 'mit offenen Punkten'})"
     print(f"OK · {satz}")
+    print("Liste speichern und PushNotification in derselben Antwort schicken, danach nur noch der Schlusssatz.")
     speichern(("videos", ST["id"], schreib(f"{DB}/video.json", video)), produktion_doc(7), lauf_doc("fertig", satz, dauer=m["video"]["dauer"]), agent_doc(7, "fertig", f"„{ST['titel']}“ ist fertig!", zuletzt=iso()))
 def cmd_fehler(a):
     if not ST.get("aufgabe"): ende("Kein Lauf begonnen.")
@@ -531,5 +567,5 @@ def cmd_status(a):
 if __name__ == "__main__":
     b = sys.argv[1] if len(sys.argv) > 1 else ""
     f = globals().get("cmd_" + b.replace("-", "_"))
-    if not f: ende("Befehle: start, themen, dossier, text, stimme, tafeln, film, fertig, fehler, status")
+    if not f: ende("Befehle: start, themen, dossier, text, stimme, tafeln, bild, film, fertig, fehler, status")
     f(sys.argv[2:])

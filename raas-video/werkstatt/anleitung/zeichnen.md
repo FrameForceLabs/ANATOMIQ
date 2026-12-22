@@ -1,6 +1,7 @@
 # Schritt 4: Animation → `web/cells.js`
 
-Du zeichnest alle Tafeln als SVG-Code, im Stil der Folgen 1–6. Dafür liest du in **einer** Antwort gleichzeitig: diese Datei, `vorbild.js` (fünf fertige Tafeln), `stil.jpg` (so sieht es fertig aus) und `katalog.jpg` (alle Bausteine mit Name und Größe bei s = 1).
+Du zeichnest alle Tafeln als SVG-Code, im Stil der Folgen 1–6. Dafür liest du in **einer** Antwort gleichzeitig: diese Datei, `bausteine.md` (alle Bausteine mit Parametern, Maßen, Optionen), `vorbild.js` (fünf fertige Tafeln), `stil.jpg` (so sieht es fertig aus) und `katalog.jpg` (alle Bausteine im Bild).
+**Das ist alles, was du brauchst.** Den Programmcode (`lib.js`, `kit*.js`, `engine.js`, `pruefen.js`, alte `cells.js`) liest und durchsuchst du nicht: Er steht vollständig in `bausteine.md`, kostet dort aber nur ein Zwanzigstel. Schreib keine eigenen Bildschirmfoto-Skripte; dafür gibt es `redakteur.py bild 12.3 45` (bis zu 6 Sekunden auf einem Blatt).
 Dann schreibst du `web/cells.js` in **einem** Zug, alle Tafeln aus dem Tafelplan. Danach `redakteur.py tafeln`.
 Während du zeichnest, wird der Text noch eingesprochen. Die Sekunden im Tafelplan sind geschätzt und verschieben sich um bis zu 2 s. Deshalb hängt alles an `S`, `E`, `W` und `WE`.
 
@@ -14,7 +15,7 @@ Während du zeichnest, wird der Text noch eingesprochen. Die Sekunden im Tafelpl
 
 ## Leinwand und Kamera
 - Tafel = 1080 × 960, Ursprung oben links. Inhalt nur in **x 60–1020, y 100–940**. Das Etikett (Code + Titel) zeichnet die Engine.
-- `shot(t, c, r, x, y, zoom, { d })`: Kamera zur Stelle (x, y) der Tafel (c, r). Sichtbar sind 1080/zoom px Breite und 858/zoom px Höhe.
+- `shot(t, c, r, x, y, zoom, { d })`: Kamera zur Stelle (x, y) der Tafel (c, r). Sichtbar ist x ± 534/zoom und von y − 439/zoom bis y + 431/zoom (bei 1,0 also 870 px Höhe, bei 1,08 noch 805, bei 1,2 noch 725). Darüber liegt der Kopf, darunter der Untertitel.
   - Erste Einstellung einer Tafel bei `S(erste Zeile) - .25`, `d: .8`; danach meist eine pro Zeile, von y ≈ 300 nach y ≈ 700, `d: .5–.7`.
   - **Zoom höchstens 1,08, wenn Kästen über die ganze Breite (x 60–1020) gehen.** 1,12–1,22 nur, wenn alles Wichtige in x 110–970 liegt. `540, 521, 1.0` zeigt die ganze Tafel.
   - Letzte Tafel: `shot(S(zeile) - .45, c, r, 540, 521, 1.0, { d: .6 })`, sonst liegt die CTA-Karte über der alten Tafel.
@@ -35,17 +36,17 @@ window.KW   = { phys: /^(Gehirn|Muskeln)$/, drug: /^(Kreatin)$/, warn: /^(kein|u
 CELLS.push({ c: 1, r: 0, code: 'A2', title: 'ENERGIEPUFFER', build(g, A) {      // c, r, code, title, section(…) aus dem Tafelplan
   const t0 = S('a1') - .2;
   section(S('a1') - .3, 1, '01 · ENERGIEPUFFER');
-  { const t = W('a1', 'Nervenzellen') - .2, n = Neuron(g, 330, 330, .9); A.pop(n, t, .4, 330, 330); sfx(t + .05, 'pop', .7); }
+  auf(A, Neuron(g, 330, 330, .9), vor('a1', 'Nervenzellen'));
   shot(S('a1') - .25, 1, 0, 540, 300, 1.08, { d: .8 });
 }});
 ```
 **Zeit:** `S(id)`, `E(id)` Zeilenanfang/-ende; `W(id, 'Wort', n = 0)` Start des n-ten Worts, das „Wort“ enthält (Schreibweise wie im Tafelplan, ohne Sternchen), `WE(…)` sein Ende. Nie feste Sekunden. Objekte 0,2–0,3 s vor dem Wort, Text 0,1 s.
-**Bewegung:** `A.fade(e, t, d, [tAus, dAus, maxDeckkraft])` · `A.pop(e, t, d, cx, cy, [tAus])` (cx, cy = Mitte, immer angeben) · `A.draw(e, t, d)` zeichnet Linien nach · `A.slide(e, t, d, dx, dy)` · `A.add(t => {…})` eigene Bewegung pro Bild (gleiches t = gleiches Bild; Zufall nur über `RNG(seed)` außerhalb) · `counter(A, txt(p, x, y, '', o), t, d, von, bis, v => fmtDE(v, 0))` · `riseBar(A, p, xMitte, breite, yUnten, yOben, farbe, t, d)` · `popStamp(A, Stamp(g, x, y, 'TEXT', C.red, { size, w, rot }), t, x, y)` dazu `shake(t, 5, .3)`.
-**Ton zu jedem Auftritt:** `sfx(t + .05, typ, 0.4–1)`: `pop` Objekt · `whoosh` Kasten/Wechsel · `tick` Wert/Liste · `chime` gut/✓ · `stamp` · `boom` großer Titel · `rise` steigt · `whip` Riss/Fehler.
+**Auftritt mit Ton (der Normalfall, spart Code):** `auf(A, e, t, ton = 'pop', laut = .6, { art, d, aus })` lässt e auftreten und spielt den Ton dazu. `pop, stamp, chime, boom` springen auf (Mitte wird selbst gemessen), `whoosh, tick, rise, whip` blenden ein; `art: 'draw'` zeichnet nach, `aus` = Zeit zum Ausblenden. Rückgabe e. `vor(id, 'Wort', n = 0, s = .22)` = kurz vor dem Wort. Beispiel: `auf(A, Neuron(g, 330, 330, .9), vor('a1', 'Nervenzellen'))`.
+**Weitere Bewegung:** `A.fade(e, t, d, [tAus, dAus, maxDeckkraft])` · `A.pop(e, t, d, cx, cy, [tAus])` (cx, cy = Mitte, immer angeben) · `A.draw(e, t, d)` zeichnet Linien nach · `A.slide(e, t, d, dx, dy)` · `A.add(t => {…})` eigene Bewegung pro Bild (gleiches t = gleiches Bild; Zufall nur über `RNG(seed)` außerhalb) · `counter(A, txt(p, x, y, '', o), t, d, von, bis, v => fmtDE(v, 0))` · `riseBar(A, p, xMitte, breite, yUnten, yOben, farbe, t, d)` · `popStamp(A, Stamp(g, x, y, 'TEXT', C.red, { size, w, rot }), t, x, y)` dazu `shake(t, 5, .3)`.
+**Ton zu jedem Auftritt** (in `auf` enthalten, sonst `sfx(t + .05, typ, 0.4–1)`): `pop` Objekt · `whoosh` Kasten/Wechsel · `tick` Wert/Liste · `chime` gut/✓ · `stamp` · `boom` großer Titel · `rise` steigt · `whip` Riss/Fehler.
 **Grundformen:** `G(p, attrs)` Gruppe · `el('path', { d, fill, stroke, … }, p)` · `T(p, x, y, 'Text', { size, weight, font, fill, anchor: 'start|middle|end', italic, ls, lh })` mit `!{Akzent}`, `^{hoch}`, `_{tief}`, `\n` · `Arrow(p, 'M… L…', { sw, col, dash, both })` · `Inhib(p, d, { col })` Hemmung ⊣ · `Callout(p, zielX, zielY, textX, textY, 'Text')` · `Dim(p, x1, y1, x2, y2, 'Maß')` · `Badge(p, x, y, n, { r, fill })` · `crPath([[x, y], …])` glatte Kurve als d · `samplePath(d, n)` Punkte für Teilchen · `clamp, lerp, sstep, eOut, P(t, t0, d)` · `pol(cx, cy, grad, r)`.
-**Kästen (x, y = oben links):** `Box(p, x, y, w, h, { title, th, tsize, tfill })` hell mit Kopfleiste · `Card(p, x, y, w, h, titel, { th, tsize, num })` · `LabSheet(p, x, y, w, [{ name, unit }], { title, rh, fs })` mit `.rows[i].val.textContent`, `.rows[i].y` · `StudyTag(p, x, y, 'Autor Jahr · Art', { size, anchor })` (y = Mitte) · `Vessel(p, x, yMitte, w, h)`.
-**Pillen, Marken (x, y = Mitte):** `Token(p, x, y, 'ATP', { size, fill, color })` · `Tag(p, x, y, 'Text', { size, fill, color })` · `Mark(p, x, y, true|false, s)` · `Trend(p, x, y, 1|-1|0, farbe, s)`.
-**Organe, Zellen, Dinge:** Form `Name(p, x, y, s, …)`, x/y = Mitte, s = Maßstab. Namen und Größen stehen im Katalogbild. Mit Zusatz: `Kidney(p, x, y, s, { vessels: true })` · `Glomerulus(p, x, y, r, { scar })` · `Body(p, x, y, s, muskeln 0..1, farbe)` mit `.setCol(c)` · `BodyCell(p, x, y, 'blut|leber|muskel|nerv|haut|fett', s)` · `Lipo(p, x, y, r, 'LDL|VLDL|IDL|HDL|Lpa')` · `Tube(p, x, y, w, h)` mit `.set(anteil)` · `Gauge(p, x, yOben, yUnten, min, max, { step, major, unit, zone })` mit `.yOf(v)` · `Counter(p, x, y, { label })` mit `.num` · `Enzyme(p, x, y, r, 'CK', farbe)` mit `.setMouth(grad)` · `Calendar(p, x, y, s, '7', 'Tage')` · `PowderTub/Can(p, x, y, s, 'Label')` · `WaterGlass(p, x, y, s, pegel)` · `Mito(p, x, y, rx, ry)` · `RespChain(p, x, y, breite)` · `DNA(p, x, y, höhe)` · `Hepato(p, x, y, r)` · `Cardiomyocyte(p, x, y, w, h)` · `Tubeway(p, d, farbe, w)` Schlauch · `TMol(p, x, y, r, { label })` · `Ion(p, x, y, 'na|k|cl')`.
+**Bausteine:** vollständig in `bausteine.md`. Kästen (`Box, Card, LabSheet`) haben x, y oben links; alles andere (Organe, Pillen, Marken) die Mitte, die Klammer dort zeigt den genauen Platz. Bedienung, die man den Namen nicht ansieht:
+`LabSheet(p, x, y, w, [{ name, unit }], …)`, dann `.rows[i].val.textContent = …`, `.rows[i].y` · `Tube(…).set(anteil)` · `Gauge(…).yOf(wert)` · `Counter(…).num` mit `counter(…)` · `Enzyme(…).setMouth(grad)` · `Body(…, muskeln 0..1, farbe).setCol(c)` · `BodyCell(p, x, y, 'blut|leber|muskel|nerv|haut|fett', s)` · `Lipo(p, x, y, r, 'LDL|VLDL|IDL|HDL|Lpa')` · `Ion(p, x, y, 'na|k|cl|h2o|ca')` · `Trend(p, x, y, 1|-1|0, farbe, s)` ↑ ↓ ~ · `Tubeway(p, d, farbe, w)` Schlauch · `Detail(p, zielX, zielY, zielR, cx, cy, r, 'TEXT')` Lupe, hinein zeichnen mit `.inner`.
 Fehlt ein Bild: als eigene Funktion oben in der Datei, um (0, 0) gezeichnet, mit Parameter `s`, und mit **neuem Namen** (z. B. `HirnTor`). Vorhandene Namen nie neu vergeben.
 
 ## Inhalt (geht vor Optik)
@@ -55,5 +56,10 @@ Fehlt ein Bild: als eigene Funktion oben in der Datei, um (0, 0) gezeichnet, mit
 - Unsicheres sieht unsicher aus: Fragezeichen, gestrichelt, `Trend(…, 0)`, Stempel „OFFEN“. Kein grüner Haken für Offenes. Nichts zeigen, was `vorsicht` ausschließt.
 - Keine Dosierungen, Einnahme- oder Zyklusschemata, Spritzanleitungen, Marken, Bezugsquellen.
 
+## Was `tafeln` misst (Fehler = muss weg, Hinweis = ansehen)
+Fehler: Wort in `W/WE/vor` nicht gefunden · Inhalt ragt über x 36–1044, y 36–924 hinaus · frisch erschienener Text links, rechts, oben oder unten vom Kamerabild abgeschnitten · etwas erscheint außerhalb des Kamerabilds · Tafel länger als 1 s leer.
+Hinweis: zwei Texte überlappen · Text liegt hinter einer Fläche (Fläche vor dem Text zeichnen) · Schrift im Bild unter 16 px · über 5 s nichts Neues.
+Gibt es keine Fehler, rechnet der Film schon im Hintergrund. Nach einer Korrektur zeigen die Bögen nur die geänderten Tafeln, und nur deren Sekunden werden neu gerechnet. Deshalb: gesammelt ändern, mit `Edit` nur die betroffenen Stellen, nie die ganze Datei neu schreiben.
+
 ## Häufige Fehler
-Mitte bei `A.pop` vergessen (Bild fliegt) · Text breiter als sein Kasten · zwei Texte auf derselben Höhe · Zoom 1,15 bei vollen Kästen · Wort im `W(…)` anders geschrieben als im Text · Deutsch mit ae/ue statt Umlauten · einfaches Anführungszeichen im Text, das den JS-String beendet („geht's“ → Backticks nehmen).
+bei `A.pop` die Mitte vergessen (Bild fliegt; `auf` misst sie selbst) · Text breiter als sein Kasten · zwei Texte auf derselben Höhe · Zoom 1,15 bei vollen Kästen · Wort im `W(…)` anders geschrieben als im Text · Deutsch mit ae/ue statt Umlauten · einfaches Anführungszeichen im Text, das den JS-String beendet („geht's“ → Backticks nehmen).

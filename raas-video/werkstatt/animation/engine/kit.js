@@ -32,6 +32,17 @@ const SECTIONS = [];
 const section = (t, n, label) => SECTIONS.push({ t, n, label });
 
 // ---------- small drawing kit ----------
+// Auftritt mit Ton in einem Aufruf: auf(A, e, t, ton, laut, { art, d, aus }). pop/stamp/chime/boom springen auf, alles andere blendet ein.
+// Die Mitte für das Aufspringen wird selbst gemessen. vor('a1', 'Wort') = kurz vor dem Wort.
+const vor = (id, wort, n = 0, v = .22) => W(id, wort, n) - v;
+function mitte(e) { const b = e.getBBox(), k = e.transform.baseVal.consolidate(), m = k ? k.matrix : { a: 1, b: 0, c: 0, d: 1, e: 0, f: 0 }, x = b.x + b.width / 2, y = b.y + b.height / 2; return [m.a * x + m.c * y + m.e, m.b * x + m.d * y + m.f]; }
+function auf(A, e, t, ton = 'pop', laut = .6, o = {}) {
+  const art = o.art || (/^(pop|stamp|chime|boom)$/.test(ton) ? 'pop' : 'fade'), d = o.d || .3;
+  if (art === 'pop') { const [x, y] = mitte(e); A.pop(e, t, d, +x.toFixed(1), +y.toFixed(1), o.aus == null ? null : o.aus); }
+  else if (art === 'draw') A.draw(e, t, o.d || .5); else A.fade(e, t, d, o.aus == null ? null : o.aus);
+  if (ton) sfx(t + .05, ton, laut);
+  return e;
+}
 function txt(p, x, y, s, o = {}) { // plain single text node (for counters)
   const e = el('text', { x, y, 'font-size': o.size || 30, 'font-family': o.font || F.cond, 'font-weight': o.weight || 400, fill: o.fill || C.ink, 'text-anchor': o.anchor || 'start', 'letter-spacing': o.ls }, p);
   if (o.halo) { e.setAttribute('stroke', C.paper); e.setAttribute('stroke-width', o.halo); e.setAttribute('paint-order', 'stroke'); e.setAttribute('stroke-linejoin', 'round'); }
