@@ -172,7 +172,7 @@ CELLS.push({ c: 0, r: 1, code: 'B1', title: 'HORMONE AXIS · HYPOTHALAMUS → TE
   // ---- molecule block (top right)
   T(g, 590, 158, 'TESTOSTERONE', { size: 44, weight: 700, fill: C.rust, ls: 2 });
   const mol = Testosterone(g, 690, 336, 46);
-  T(g, 590, 440, 'C_{19}H_{28}O_{2} · 288.4 g/mol', { size: 26, font: F.mono });
+  T(g, 590, 440, 'C_{19}H_{28}O_{2} · steroid', { size: 26, font: F.mono });
   T(g, 590, 478, 'steroid hormone · from cholesterol', { size: 29, fill: C.ink2 });
   const tA1 = S('a1');
   A.draw(mol, tA1 + .1, 1.4); sfx(tA1 + .1, 'plot', .6, 1.4);
@@ -226,7 +226,7 @@ CELLS.push({ c: 0, r: 1, code: 'B1', title: 'HORMONE AXIS · HYPOTHALAMUS → TE
   T(tl, 500, 750, '→ testosterone', { size: 26, fill: C.ink2 });
   T(tl, 500, 812, 'Seminiferous tubules', { size: 31, weight: 700, fill: C.rosaD, halo: 6 });
   T(tl, 500, 846, '→ sperm (FSH)', { size: 26, fill: C.ink2 });
-  T(tl, 500, 892, '≈ 5–10 mg per day', { size: 22, font: F.mono, fill: C.ink2 });
+  T(tl, 500, 892, 'the body’s own supply', { size: 22, font: F.mono, fill: C.ink2 });
   const tA3 = S('a3');
   A.fade(tl, tA3 + .2, .4, S('f2') + .15, .35);
   A.draw(tes, tA3 - .4, 1.1);

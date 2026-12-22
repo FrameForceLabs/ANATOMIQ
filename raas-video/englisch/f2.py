@@ -1,6 +1,6 @@
 ALT="anabolika"; FOLGE="02"; CELLS=["cells_a.js","cells_b.js","cells_c.js"]; KAT="Hormone & Steroide"
 TITEL="Steroids: How They Work and What They Cost"; THEMA="Anabolika: wie sie wirken und was sie kosten (Englisch)"
-MUSIK={"titel":"two faced · purc","bpm":148,"start":60.00,"einsatz":0,"ruhe":27,"anker":{"c1":27,"f1":59}}
+MUSIK={"titel":"two faced · purc","bpm":148,"start":64.86,"einsatz":0,"ruhe":24,"anker":{"b4":24,"f1":56}}
 AUFBAU={"rows":4,"nsec":7,"outro":"g1","cta":"g2"}
 KAPITEL=["The study","The hormone axis","Three ways it works","Inside the muscle fiber","The evidence","Muscle memory","The price","Bottom line"]
 URTEIL="solide"; KERN="Anabolika wirken, aber dieselben Mechanismen, die Muskeln bauen, erklären auch viele der Schäden."
@@ -38,7 +38,8 @@ CODE=[(".toFixed(1).replace('.', ',')",".toFixed(1)"),("fmtDE(v, 1)","v.toFixed(
  ("shot(tFlow - .25, 0, 1, 500, 620, 1.02,","shot(tFlow - .25, 0, 1, 520, 620, 1.0,"),("tA1 - .35, 0, 1, 790, 330, 1.45","tA1 - .35, 0, 1, 770, 330, 1.45"),
  ("shot(tCol[1] - .25, 1, 1, 545, 596, 1.2","shot(tCol[1] - .25, 1, 1, 540, 640, 1.04"),("shot(tCol[2] - .25, 1, 1, 860, 596, 1.2","shot(tCol[2] - .25, 1, 1, 800, 640, 1.08"),("shot(tCol[0] - .25, 1, 1, 215, 596, 1.2","shot(tCol[0] - .25, 1, 1, 300, 640, 1.08"),
  ("shot(tF4 - .3, 0, 3, 530, 712, 1.2","shot(tF4 - .3, 0, 3, 530, 712, 1.06"),("shot(tPl - .35, 0, 3, 520, 745, 1.24","shot(tPl - .35, 0, 3, 535, 740, 1.08"),
- ("'≈ 5–10 mg testosterone per day'","'≈ 5–10 mg per day'"),
+ ("'≈ 5–10 mg testosterone per day'","'the body’s own supply'"),
+ ("· 288.4 g/mol', { size: 26","· steroid', { size: 26"),
  ("T(bal, 706, 392, 'broken down', { size: 24","T(bal, 706, 392, 'lost', { size: 24"),
  ("'protein synthesis +27% (Griggs 1989)'","'synthesis +27% (Griggs 1989)'")]
 KOPF=r"""// Folge 2 (English): Steroids. Zeichnung der deutschen Folge, übersetzt; Zeiten auf dem Takt (148 bpm).

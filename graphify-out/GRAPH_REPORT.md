@@ -1,17 +1,17 @@
 # Graph Report - anatomiq  (2026-12-22)
 
 ## Corpus Check
-- 257 files · ~539,261 words
+- 258 files · ~539,495 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 3 file(s) not represented in the graph (top: (none) 2, .bin 1)
 
 ## Summary
-- 2123 nodes · 3816 edges · 149 communities (99 shown, 50 thin omitted)
+- 2125 nodes · 3823 edges · 150 communities (100 shown, 50 thin omitted)
 - Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 36 edges (avg confidence: 0.81)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `3f967d2c`
+- Built from commit: `f6572ff9`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -139,6 +139,7 @@
 - fertig.sh
 - sichern.sh
 - film.sh
+- englisch/bauen.py
 
 ## God Nodes (most connected - your core abstractions)
 1. `build()` - 23 edges
@@ -167,7 +168,7 @@
 ## Import Cycles
 - None detected.
 
-## Communities (149 total, 50 thin omitted)
+## Communities (150 total, 50 thin omitted)
 
 ### Community 0 - "main.mjs"
 Cohesion: 0.11
@@ -267,11 +268,11 @@ Nodes (6): load(), load(), load(), load(), epmc(), load()
 
 ### Community 29 - "stimme.py"
 Cohesion: 0.07
-Nodes (25): norm_en(), zahl_en(), ablegen(), asr(), cap_words(), chain(), hint_ok(), klang() (+17 more)
+Nodes (24): norm_en(), ablegen(), asr(), cap_words(), chain(), hint_ok(), klang(), laut() (+16 more)
 
 ### Community 30 - "re"
-Cohesion: 0.15
-Nodes (10): run(), run(), run(), run(), run(), run(), run(), run() (+2 more)
+Cohesion: 0.14
+Nodes (11): run(), run(), run(), run(), run(), run(), run(), run() (+3 more)
 
 ### Community 31 - "redakteur.py"
 Cohesion: 0.12
@@ -358,8 +359,8 @@ Cohesion: 0.18
 Nodes (7): { chromium }, fs, log, open(), src, tab(), wait()
 
 ### Community 54 - "os"
-Cohesion: 0.09
-Nodes (8): uebersetze(), w(), lit(), w(), neu.sh script, probe.sh script, start1.sh script, start.sh script
+Cohesion: 0.11
+Nodes (3): uebersetze(), w(), start1.sh script
 
 ### Community 55 - "blutwerte/audio/music.py"
 Cohesion: 0.27
@@ -494,7 +495,7 @@ Cohesion: 0.67
 Nodes (3): build(), Marrow(), ROWS8
 
 ### Community 116 - "pruefen.py"
-Cohesion: 0.24
+Cohesion: 0.25
 Nodes (7): bild(), jload(), norm(), probe(), run(), score(), zahl()
 
 ### Community 119 - "sprecher.py"
@@ -502,7 +503,7 @@ Cohesion: 0.08
 Nodes (5): lauf(), sag(), Speicher, Stapel, vorlage()
 
 ### Community 120 - "laden.py"
-Cohesion: 0.16
+Cohesion: 0.20
 Nodes (9): ausfuehren(), _get(), modelle(), verfuegbar(), hole(), main(), pruefe(), schreibe() (+1 more)
 
 ### Community 121 - "cells_mitochondrien.js"
@@ -558,16 +559,20 @@ Cohesion: 0.12
 Nodes (12): { chromium }, fs, { chromium }, path, fs, http, path, TYPES (+4 more)
 
 ### Community 144 - "re"
-Cohesion: 0.18
-Nodes (7): bildtexte(), inhalt(), js_strings(), sichtbar(), zahlen(), zahlen_en(), norm()
+Cohesion: 0.21
+Nodes (7): bildtexte(), inhalt(), js_strings(), sichtbar(), zahl_en(), zahlen(), zahlen_en()
 
 ### Community 145 - "check_dossiers.py"
 Cohesion: 0.27
 Nodes (4): check_dossier(), load(), main(), texts()
 
+### Community 149 - "englisch/bauen.py"
+Cohesion: 0.20
+Nodes (5): lit(), w(), neu.sh script, probe.sh script, start.sh script
+
 ## Knowledge Gaps
 - **1 isolated node(s):** `PATH`
-  These have ≤1 connection - possible missing edges. (Counts symbols only; 906 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+  These have ≤1 connection - possible missing edges. (Counts symbols only; 907 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
 - **50 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions

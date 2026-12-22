@@ -860,7 +860,7 @@ defScene({
     T(p2t, px[1] + 18, PY + 460, 'Aldosterone ↑', { size: 29, weight: 700, fill: C.rust });
     T(p2t, px[1] + 18, PY + 494, 'from the zona glomerulosa', { size: 21, weight: 500 });
     Steroid(p2t, px[1] + 62, PY + 600, 1.25);
-    T(p2t, px[1] + 18, PY + 680, 'C_{21}H_{28}O_{5} · 360.4 g/mol', { size: 17, font: F.mono, fill: C.ink2 });
+    T(p2t, px[1] + 18, PY + 680, 'C_{21}H_{28}O_{5} · steroid', { size: 17, font: F.mono, fill: C.ink2 });
     A.fade(p2t, tAl, .5);
     // 3: hypothalamus / pituitary
     const p3 = Panel(g, px[2], PY, PW, PH, 3, 'HYPOTHALAMUS');

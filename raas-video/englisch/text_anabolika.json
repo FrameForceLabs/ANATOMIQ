@@ -276,12 +276,12 @@
  "musik": {
   "titel": "two faced · purc",
   "bpm": 148,
-  "start": 60.0,
+  "start": 64.86,
   "einsatz": 0,
-  "ruhe": 27,
+  "ruhe": 24,
   "anker": {
-   "c1": 27,
-   "f1": 59
+   "b4": 24,
+   "f1": 56
   }
  },
  "aufbau": {
