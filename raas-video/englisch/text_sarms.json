@@ -1,0 +1,271 @@
+{
+ "sprache": "en",
+ "videotitel": "SARMs and Your Liver: Why Bile Backs Up",
+ "zeilen": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "text": "SARMs are seen as the *gentle* alternative to steroids.",
+   "q": [
+    1
+   ]
+  },
+  {
+   "id": "h2",
+   "scene": 0,
+   "text": "Still, young men end up in the hospital with *yellow* skin.",
+   "q": [
+    2
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "text": "SARMs dock onto the *androgen receptor*, the same spot *testosterone* uses.",
+   "q": [
+    5
+   ]
+  },
+  {
+   "id": "a2",
+   "scene": 1,
+   "text": "Your liver has to actively *pump* bile salts out of its cells.",
+   "q": [
+    6
+   ]
+  },
+  {
+   "id": "a3",
+   "scene": 1,
+   "text": "The *suspicion*: these substances disrupt those pumps. In humans, that's *not* proven.",
+   "q": [
+    1,
+    6
+   ]
+  },
+  {
+   "id": "a4",
+   "scene": 1,
+   "text": "Bile backs up. Doctors call it *cholestasis*, a bile jam.",
+   "q": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "text": "One review collected suspected cases: *twelve* of 19 liver cases were pure bile jams.",
+   "q": [
+    1
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "text": "What follows: *yellow* skin and eyes, itching, dark urine, pale stool.",
+   "q": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "text": "In one overview of cases, everyone affected was *male*, aged 19 to 40.",
+   "q": [
+    2
+   ]
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "text": "After stopping, it took *three* to *twelve* months until the liver values were normal again.",
+   "q": [
+    2
+   ]
+  },
+  {
+   "id": "c1",
+   "scene": 3,
+   "text": "In clinical trials, too, liver values went up in *some* of the participants.",
+   "q": [
+    3
+   ]
+  },
+  {
+   "id": "c2",
+   "scene": 3,
+   "text": "In one trial, it was *62.9 percent* on a SARM, versus 13.3 percent on placebo.",
+   "q": [
+    3
+   ]
+  },
+  {
+   "id": "d1",
+   "scene": 4,
+   "text": "Then there's a whole different question: What's even in the *bottle*?",
+   "q": []
+  },
+  {
+   "id": "d2",
+   "scene": 4,
+   "text": "One analysis tested 44 products bought online. Only *23* contained any SARM at all.",
+   "q": [
+    4
+   ]
+  },
+  {
+   "id": "d3",
+   "scene": 4,
+   "text": "Many contained *other* substances, and often the amount didn't match the *label*.",
+   "q": [
+    4
+   ]
+  },
+  {
+   "id": "d4",
+   "scene": 4,
+   "text": "And according to the review, *not a single* SARM is approved as a medicine.",
+   "q": [
+    1
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 5,
+   "text": "Important: case reports show a *pattern*, but not how *often* it happens.",
+   "q": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "e2",
+   "scene": 5,
+   "text": "And it often stays open whether the SARM itself or a *contaminant* was to blame.",
+   "q": [
+    1
+   ]
+  },
+  {
+   "id": "f1",
+   "scene": 6,
+   "text": "Remember: SARMs are no *gentle* version of steroids. And often, nobody knows what was *really* in the bottle.",
+   "q": [
+    1,
+    4
+   ],
+   "hold": 1.6
+  },
+  {
+   "id": "f2",
+   "scene": 6,
+   "text": "Would you have guessed that no SARM is approved as a medicine? Tell me in the *comments*!",
+   "q": []
+  }
+ ],
+ "szenen": [
+  {
+   "bild": "Technische Illustration: Kapseldose mit Etikett „SARM“ neben einer Leber im Querschnitt, die Leber leicht gelblich eingefärbt, nüchterner Laborhintergrund.",
+   "einblendung": "",
+   "kapitel": "The gentle alternative?",
+   "scene": 0
+  },
+  {
+   "bild": "Querschnitt einer Leberzelle mit Gallenkanälchen; Exportpumpen als Membrankanäle, teilweise blockiert, Gallensalze stauen sich als gelbe Partikel in der Zelle.",
+   "einblendung": "",
+   "kapitel": "The backup in the cell",
+   "scene": 1
+  },
+  {
+   "bild": "Biopsie-Stil: Leberläppchen mit grün-gelben Gallepfröpfen in den Kanälchen, beschriftet „blande Cholestase“; daneben Zeitachse mit fallender Bilirubin-Kurve.",
+   "einblendung": "",
+   "kapitel": "What case reports show",
+   "scene": 2
+  },
+  {
+   "bild": "Zwei Balken im Datenblatt-Stil: ALT-Erhöhung unter SARM gegenüber Placebo in einer klinischen Studie, sauber beschriftet.",
+   "einblendung": "",
+   "kapitel": "In trials, too",
+   "scene": 3
+  },
+  {
+   "bild": "Röntgenblick in eine Dose mit Etikett „SARM“: Analysebalken zeigen nur gut die Hälfte mit SARM, der Rest andere Stoffe oder abweichende Menge.",
+   "einblendung": "",
+   "kapitel": "What's in the bottle",
+   "scene": 4
+  },
+  {
+   "bild": "Aktenstapel mit Fallberichten, darüber ein Fragezeichen; Lupe zeigt eine Kapsel mit unbekanntem Inhalt.",
+   "einblendung": "",
+   "kapitel": "Where knowledge ends",
+   "scene": 5
+  },
+  {
+   "bild": "Leber im technischen Schnitt, daneben eine geschlossene Dose mit Fragezeichen auf dem Etikett.",
+   "einblendung": "",
+   "kapitel": "Remember",
+   "scene": 6
+  }
+ ],
+ "beschreibung": "SARMs are seen as the liver-friendly alternative to steroids. But case reports mostly show a bile backup (cholestasis) with jaundice and itching, usually in young men, with recovery over months. In clinical trials, too, liver values rose in some participants. And one analysis found that only 23 of 44 products bought online contained any SARM at all. The mechanism is still a hypothesis, and case reports can't tell you how often this happens. Sources: Eur J Clin Pharmacol 2024, Cureus 2023, J Xenobiot 2023, JAMA 2017. For education only: no instructions, no dosing, not medical advice.",
+ "tags": [
+  "sarms",
+  "liver",
+  "cholestasis",
+  "jaundice",
+  "steroids",
+  "healthfacts"
+ ],
+ "aussprache": [],
+ "vorsicht": [
+  "Keine Häufigkeit oder Risiko pro Nutzer nennen: Daten stammen fast nur aus Fallberichten.",
+  "Den Pumpen-Mechanismus (BSEP) nicht als gesichert darstellen.",
+  "Nicht behaupten, SARMs seien milder oder stärker als Anabolika.",
+  "Keine Mengenangaben."
+ ],
+ "musik": {
+  "titel": "two faced · purc",
+  "bpm": 148,
+  "start": 45.41,
+  "einsatz": 4,
+  "ruhe": 36,
+  "anker": {
+   "a1": 4,
+   "d3": 36
+  }
+ },
+ "quellen": [
+  {
+   "n": 1,
+   "t": "Leciejewska et al., SARM use and related adverse events including DILI: analysis of suspected cases, Eur J Clin Pharmacol 2024",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10847181/"
+  },
+  {
+   "n": 2,
+   "t": "Mohamed et al., SARMs-induced liver injury: case report and review of literature, Cureus 2023",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10024817/"
+  },
+  {
+   "n": 3,
+   "t": "Vignali et al., Systematic review of safety of SARMs in healthy adults, J Xenobiot 2023",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10204391/"
+  },
+  {
+   "n": 4,
+   "t": "Van Wagoner et al., Chemical composition and labeling of substances marketed as SARMs sold via the internet, JAMA 2017",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/29183075/"
+  },
+  {
+   "n": 5,
+   "t": "Selective androgen receptor modulators: a critical appraisal, Front Endocrinol 2025",
+   "u": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12510846/"
+  },
+  {
+   "n": 6,
+   "t": "LiverTox: Androgenic Steroids, NIDDK/NCBI Bookshelf",
+   "u": "https://www.ncbi.nlm.nih.gov/books/NBK548931/"
+  }
+ ]
+}

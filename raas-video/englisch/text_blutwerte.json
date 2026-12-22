@@ -1,0 +1,224 @@
+{
+ "sprache": "en",
+ "videotitel": "Blood Work 1/3: Blood, Fats and Steroids",
+ "zeilen": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "text": "Anabolic steroids *thicken* your blood. And your good cholesterol *crashes*.",
+   "q": [
+    2,
+    5
+   ]
+  },
+  {
+   "id": "h2",
+   "scene": 0,
+   "text": "*Eight* blood markers every lifter should know.",
+   "q": []
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "text": "*Erythrocytes* are your red blood cells. They carry *hemoglobin*, which binds *oxygen*.",
+   "q": []
+  },
+  {
+   "id": "a2",
+   "scene": 1,
+   "text": "*Hematocrit* tells you what *percentage* of your blood is made of these cells.",
+   "q": []
+  },
+  {
+   "id": "a3",
+   "scene": 1,
+   "text": "Testosterone boosts the hormone *EPO* and lowers *hepcidin*. More *iron*, more red cells.",
+   "q": [
+    1
+   ]
+  },
+  {
+   "id": "a4",
+   "scene": 1,
+   "text": "The *higher* the dose, the higher the hematocrit. Your blood gets *thicker*.",
+   "q": [
+    2
+   ]
+  },
+  {
+   "id": "a5",
+   "scene": 1,
+   "text": "In testosterone therapy, above *54 percent*, doctors pause treatment. High values are linked to blood *clots* and heart *attacks*.",
+   "q": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "text": "Now the *blood fats*. LDL carries cholesterol into your tissues. Too much of it ends up in your *artery walls*.",
+   "q": [
+    9
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "text": "*HDL* brings it back to the liver. That's why it's called the *good* one.",
+   "q": []
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "text": "*Triglycerides* are fats for energy. They rise mostly with *sugar* and *alcohol*.",
+   "q": [
+    9
+   ]
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "text": "And steroids? For triglycerides: *mixed* results. For HDL: *crystal clear*.",
+   "q": [
+    6,
+    7
+   ]
+  },
+  {
+   "id": "b5",
+   "scene": 2,
+   "text": "On oral *stanozolol*, HDL fell by a *third* in six weeks. LDL rose by almost *30 percent*.",
+   "q": [
+    5
+   ]
+  },
+  {
+   "id": "b6",
+   "scene": 2,
+   "text": "With testosterone *injections*, HDL fell far *less*.",
+   "q": [
+    5
+   ]
+  },
+  {
+   "id": "b7",
+   "scene": 2,
+   "text": "Because *pills* go through the liver first. There, they ramp up an *enzyme* that breaks down HDL.",
+   "q": [
+    5
+   ]
+  },
+  {
+   "id": "c1",
+   "scene": 3,
+   "text": "Even more precise: *ApoB*. Every particle that can get stuck in your artery wall carries exactly *one* ApoB.",
+   "q": [
+    9
+   ]
+  },
+  {
+   "id": "c2",
+   "scene": 3,
+   "text": "So ApoB *counts* the dangerous particles. And on steroids, it goes *up*.",
+   "q": [
+    6,
+    7
+   ]
+  },
+  {
+   "id": "c3",
+   "scene": 3,
+   "text": "Lp(a) is over *90 percent* genetic. Testing it *once* in your life is usually enough.",
+   "q": [
+    8
+   ]
+  },
+  {
+   "id": "c4",
+   "scene": 3,
+   "text": "Steroids even *lower* it. But the overall profile still counts as *harmful* to your arteries.",
+   "q": [
+    6
+   ]
+  },
+  {
+   "id": "d1",
+   "scene": 4,
+   "text": "The good news: after stopping, the values usually *recover*.",
+   "q": [
+    7
+   ]
+  },
+  {
+   "id": "d2",
+   "scene": 4,
+   "text": "But high LDL and thick blood don't *hurt*. You only see them in a *lab* test.",
+   "q": []
+  },
+  {
+   "id": "d3",
+   "scene": 4,
+   "text": "Next up, part two: the *liver*.",
+   "q": []
+  }
+ ],
+ "szenen": [
+  {
+   "scene": 0,
+   "kapitel": "Thick blood, low HDL",
+   "bild": "wie in der deutschen Folge"
+  },
+  {
+   "scene": 1,
+   "kapitel": "Red blood cells",
+   "bild": "wie in der deutschen Folge"
+  },
+  {
+   "scene": 2,
+   "kapitel": "Blood fats",
+   "bild": "wie in der deutschen Folge"
+  },
+  {
+   "scene": 3,
+   "kapitel": "ApoB and Lp(a)",
+   "bild": "wie in der deutschen Folge"
+  },
+  {
+   "scene": 4,
+   "kapitel": "Bottom line",
+   "bild": "wie in der deutschen Folge"
+  }
+ ],
+ "beschreibung": "Eight blood markers every lifter should know: red blood cells, hemoglobin and hematocrit, plus LDL, HDL, triglycerides, ApoB and Lp(a). How testosterone thickens the blood through EPO and hepcidin, why pills lower HDL far more than injections, and why ApoB counts the dangerous particles. Human studies; database studies are marked as a link, not proof. For education only: no instructions, no dosing, not medical advice.",
+ "tags": [
+  "bloodwork",
+  "hematocrit",
+  "cholesterol",
+  "apob",
+  "steroids",
+  "healthfacts"
+ ],
+ "aussprache": [],
+ "vorsicht": [
+  "Thrombosen und Herzinfarkte: Zusammenhang aus Datenbankstudie, kein Beweis",
+  "Grenzwert 54 Prozent gilt für die Testosterontherapie, keine Empfehlung"
+ ],
+ "musik": {
+  "titel": "two faced · purc",
+  "bpm": 148,
+  "start": 45.41,
+  "einsatz": 4,
+  "ruhe": 36,
+  "anker": {
+   "a1": 4,
+   "c1": 36
+  }
+ },
+ "aufbau": {
+  "rows": 4,
+  "nsec": 4,
+  "outro": "d3",
+  "cta": "d3"
+ }
+}

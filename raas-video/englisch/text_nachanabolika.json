@@ -1,0 +1,275 @@
+{
+ "sprache": "en",
+ "videotitel": "After Steroids: Does Your Testosterone Come Back?",
+ "zeilen": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "text": "You come off steroids, and your body makes *hardly any* testosterone of its own.",
+   "q": [
+    2,
+    6
+   ]
+  },
+  {
+   "id": "h2",
+   "scene": 0,
+   "text": "For some, it stays that way for *years*.",
+   "q": [
+    4
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "text": "Normally, it's a control loop: the brain sends the messengers *LH* and *FSH* to the testicles.",
+   "q": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "a2",
+   "scene": 1,
+   "text": "Outside androgens tell the brain: there's *enough* hormone. So it turns those signals *down*.",
+   "q": [
+    5,
+    2
+   ]
+  },
+  {
+   "id": "a3",
+   "scene": 1,
+   "text": "Without the signal, the testicles go *quiet*. They make less testosterone and sperm, and they *shrink*.",
+   "q": [
+    2,
+    6
+   ]
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "text": "After stopping, the outside hormone disappears. But your own system is still *turned down*.",
+   "q": [
+    2,
+    6
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "text": "That leaves a *gap*, with little testosterone.",
+   "q": [
+    2,
+    6
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "text": "For some, the restart takes months. For others, *years*, or it stays incomplete.",
+   "q": [
+    2,
+    4
+   ]
+  },
+  {
+   "id": "c1",
+   "scene": 3,
+   "text": "In a British clinic with 641 men, hormones went back to normal in *48.2 percent*.",
+   "q": [
+    1
+   ]
+  },
+  {
+   "id": "c2",
+   "scene": 3,
+   "text": "That does *not* mean the rest never recover. The follow-up was incomplete.",
+   "q": [
+    1,
+    7
+   ]
+  },
+  {
+   "id": "c3",
+   "scene": 3,
+   "text": "In Copenhagen, *27.2 percent* of ex-users still had low testosterone years later.",
+   "q": [
+    4
+   ]
+  },
+  {
+   "id": "c4",
+   "scene": 3,
+   "text": "That's a *link*. Nobody knows if their levels were already low *before*.",
+   "q": [
+    4
+   ]
+  },
+  {
+   "id": "d1",
+   "scene": 4,
+   "text": "Many believe: once testosterone is *normal*, everything has recovered.",
+   "q": [
+    2
+   ]
+  },
+  {
+   "id": "d2",
+   "scene": 4,
+   "text": "But sperm, testicle size and *mental health* sometimes recover more slowly.",
+   "q": [
+    2
+   ]
+  },
+  {
+   "id": "d3",
+   "scene": 4,
+   "text": "In one small survey, *29 percent* had a depressive episode during withdrawal.",
+   "q": [
+    3
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 5,
+   "text": "How long the restart takes has *hardly* been studied systematically. A dedicated guideline is *missing*.",
+   "q": [
+    2
+   ]
+  },
+  {
+   "id": "e2",
+   "scene": 5,
+   "text": "If you have symptoms, let a *doctor* interpret your values.",
+   "q": [
+    5
+   ]
+  },
+  {
+   "id": "f1",
+   "scene": 6,
+   "text": "Remember: outside testosterone *switches off* your own production. The restart can take *years*.",
+   "q": [
+    2,
+    4
+   ],
+   "hold": 1.6
+  },
+  {
+   "id": "f2",
+   "scene": 6,
+   "text": "Did you know that mental health can take *longer* than the hormone level? Tell me in the *comments*!",
+   "q": [
+    2
+   ]
+  }
+ ],
+ "szenen": [
+  {
+   "bild": "Technische Illustration eines Hodens im Querschnitt mit gedimmten Leydig-Zellen, daneben ein fallender Testosteron-Pegel.",
+   "einblendung": "",
+   "kapitel": "After stopping",
+   "scene": 0
+  },
+  {
+   "bild": "Schaltplan Hypothalamus – Hypophyse – Hoden mit Pfeilen für GnRH, LH und FSH; fremdes Androgen im Blut sendet Rückmeldung, Signale werden blass.",
+   "einblendung": "",
+   "kapitel": "The control loop",
+   "scene": 1
+  },
+  {
+   "bild": "Diagramm: Kurve des Fremdhormons fällt steil, eigene Produktion steigt nur langsam; dazwischen eine rot markierte Lücke.",
+   "einblendung": "",
+   "kapitel": "The gap",
+   "scene": 2
+  },
+  {
+   "bild": "Datenblatt mit zwei Kennzahlen: Klinikkohorte mit 641 Männern, knapp die Hälfte normalisiert; Ex-Nutzer-Gruppe mit niedrigen Werten Jahre später.",
+   "einblendung": "",
+   "kapitel": "What studies show",
+   "scene": 3
+  },
+  {
+   "bild": "Vier Anzeigen nebeneinander: Testosteron im grünen Bereich, Spermien, Hodenvolumen und Stimmung noch im gelben Bereich.",
+   "einblendung": "",
+   "kapitel": "Normal level, all good?",
+   "scene": 4
+  },
+  {
+   "bild": "Leeres Leitlinien-Dokument mit Fragezeichen, daneben verstreute Studienpunkte ohne klare Linie.",
+   "einblendung": "",
+   "kapitel": "Where knowledge ends",
+   "scene": 5
+  },
+  {
+   "bild": "Regelkreis Gehirn – Hoden mit einem Schalter auf „aus“ und einem langsam füllenden Fortschrittsbalken für den Neustart.",
+   "einblendung": "",
+   "kapitel": "Remember",
+   "scene": 6
+  }
+ ],
+ "beschreibung": "Outside testosterone tells the brain there is enough hormone. The signals LH and FSH are turned down, and your own production goes quiet. After stopping, that leaves a gap. In a British clinic cohort, hormones returned to normal in 48.2 percent. In Copenhagen, 27.2 percent of ex-users still had low levels years later. These are observational data, and sperm and mental health sometimes recover more slowly. Sources: Eur J Endocrinol 2023, Endocr Connect 2023, PLoS One 2016, Addiction 2015. For education only: no instructions, no dosing, not medical advice.",
+ "tags": [
+  "testosterone",
+  "steroids",
+  "hormones",
+  "menshealth",
+  "recovery",
+  "healthfacts"
+ ],
+ "aussprache": [],
+ "vorsicht": [
+  "Die 48,2 Prozent nicht auf alle Nutzer übertragen: Einzelklinik, behandlungssuchende Männer.",
+  "Nicht behaupten, Anabolika hätten niedrige Werte sicher verursacht: Querschnittsdaten.",
+  "Keine Medikamente oder Schemata für einen „Neustart“ nennen."
+ ],
+ "musik": {
+  "titel": "two faced · purc",
+  "bpm": 148,
+  "start": 45.41,
+  "einsatz": 4,
+  "ruhe": 36,
+  "anker": {
+   "a1": 4,
+   "d1": 36
+  }
+ },
+ "quellen": [
+  {
+   "n": 1,
+   "t": "Grant et al., Recovery of reproductive hormones after AAS cessation, Eur J Endocrinol 2023",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/38102386/"
+  },
+  {
+   "n": 2,
+   "t": "Solanki et al., Recovery from anabolic steroid-induced hypogonadism: a scoping review, Endocr Connect 2023",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10620455/"
+  },
+  {
+   "n": 3,
+   "t": "Kanayama et al., Prolonged hypogonadism in males following withdrawal from AAS, Addiction 2015",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/25598171/"
+  },
+  {
+   "n": 4,
+   "t": "Rasmussen et al., Former abusers of AAS exhibit decreased testosterone years after cessation, PLoS One 2016",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4988681/"
+  },
+  {
+   "n": 5,
+   "t": "Bhasin et al., Testosterone therapy in men with hypogonadism, Endocrine Society Guideline, J Clin Endocrinol Metab 2018",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/29562364/"
+  },
+  {
+   "n": 6,
+   "t": "Rahnema et al., Anabolic steroid-induced hypogonadism: diagnosis and treatment, Fertil Steril 2014",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/24636400/"
+  },
+  {
+   "n": 7,
+   "t": "Endocrine Society, ENDO 2023 press release (Jayasena)",
+   "u": "https://www.endocrine.org/news-and-advocacy/news-room/2023/endo-2023-press-jayasena"
+  }
+ ]
+}

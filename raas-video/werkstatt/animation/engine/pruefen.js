@@ -64,6 +64,7 @@ function messen() {
     if (!isFinite(k.t0)) continue;
     zeiten.push(k.t0);
     if (k.t0 < .2) continue;
+    if (k.e.tagName === 'g' && !k.e.childNodes.length) continue;      // leere Gruppe: nichts zu sehen
     let ok = false, rand = false;
     for (const dt of [.2, .7, 1.3, 2, 2.8]) {
       const t = k.t0 + k.d + dt; if (t > TOTAL - .05 || (k.t1 != null && t > k.t1)) { ok = ok || dt > .2; break; }
@@ -74,6 +75,7 @@ function messen() {
       // frisch erschienene Texte müssen ganz im Bild sein
       rand = true;
       for (const e of (k.e.tagName === 'text' ? [k.e] : k.e.querySelectorAll('text'))) {
+        if (!e.textContent.trim()) continue;      // noch leeres Textfeld
         const n = name(e); if (n.length < 2 || eff(e) < .5) continue;
         const m = e.getCTM(), fs = parseFloat(e.getAttribute('font-size') || 0) * Math.hypot(m.a, m.b), q = e.getBoundingClientRect();
         const um = { links: X0 - q.left, rechts: q.right - X1, oben: Y0 - (q.top + .3 * fs), unten: q.bottom - .26 * fs - Y1 }, seite = Object.keys(um).reduce((a, b) => um[a] > um[b] ? a : b);

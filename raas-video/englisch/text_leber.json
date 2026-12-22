@@ -1,0 +1,236 @@
+{
+ "sprache": "en",
+ "videotitel": "Blood Work 2/3: Liver Enzymes and Pills",
+ "zeilen": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "text": "Your liver enzymes are *high*, even though you barely drink *alcohol*?",
+   "q": [
+    1
+   ]
+  },
+  {
+   "id": "h2",
+   "scene": 0,
+   "text": "It could be your *training*. Or *pills*.",
+   "q": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "text": "*ALT* sits mostly in liver cells. When they *break* down, it leaks into your blood.",
+   "q": [
+    2
+   ]
+  },
+  {
+   "id": "a2",
+   "scene": 1,
+   "text": "*AST* is also found in your *muscles* and your heart.",
+   "q": [
+    1
+   ]
+  },
+  {
+   "id": "a3",
+   "scene": 1,
+   "text": "So both *rise* after hard training. In one study, they were still up a *week* later.",
+   "q": [
+    1
+   ]
+  },
+  {
+   "id": "a4",
+   "scene": 1,
+   "text": "*GGT* sits in the liver and bile ducts, *not* in muscle. It rises with alcohol, or when bile *backs up*.",
+   "q": [
+    1
+   ]
+  },
+  {
+   "id": "a5",
+   "scene": 1,
+   "text": "That's why doctors often check *CK* too, the muscle marker.",
+   "q": [
+    1
+   ]
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "text": "So why *pills*? Because of the *first pass*.",
+   "q": []
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "text": "Everything you *swallow* flows from your gut through the portal vein, and goes to your *liver* first.",
+   "q": []
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "text": "And the liver breaks down normal testosterone almost *completely*, before it can do anything.",
+   "q": [
+    2
+   ]
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "text": "The trick: a *methyl group* at position 17. That's called *17α* alkylation.",
+   "q": [
+    2
+   ]
+  },
+  {
+   "id": "b5",
+   "scene": 2,
+   "text": "It *blocks* the breakdown. The drug *survives* the liver and works as a pill.",
+   "q": [
+    2
+   ]
+  },
+  {
+   "id": "b6",
+   "scene": 2,
+   "text": "The *price*: your liver takes the *full* load.",
+   "q": [
+    2
+   ]
+  },
+  {
+   "id": "b7",
+   "scene": 2,
+   "text": "Testosterone undecanoate takes a *detour*: packed in fat droplets, through the *lymph*, past the liver.",
+   "q": [
+    4
+   ]
+  },
+  {
+   "id": "c1",
+   "scene": 3,
+   "text": "17α alkylated steroids are linked to *four* kinds of liver damage.",
+   "q": [
+    2
+   ]
+  },
+  {
+   "id": "c2",
+   "scene": 3,
+   "text": "*Mildly* raised enzymes. *Blocked* bile flow with jaundice. *Blood-filled* cavities. And *tumors*, mostly benign, rarely cancer.",
+   "q": [
+    2
+   ]
+  },
+  {
+   "id": "c3",
+   "scene": 3,
+   "text": "Blocked bile flow is *sneaky*: GGT often stays almost normal. *Bilirubin* shoots up.",
+   "q": [
+    2,
+    3
+   ]
+  },
+  {
+   "id": "c4",
+   "scene": 3,
+   "text": "In *Spain*, steroids went from under one percent of all drug-induced liver injuries to *eight percent*.",
+   "q": [
+    3
+   ]
+  },
+  {
+   "id": "c5",
+   "scene": 3,
+   "text": "Mostly *young* men around 30. With extreme bilirubin, there was even a risk of *kidney* failure.",
+   "q": [
+    3
+   ]
+  },
+  {
+   "id": "d1",
+   "scene": 4,
+   "text": "Injections and gels *bypass* the first pass. Liver damage is *rare* there. But your blood markers and your heart can still take a hit.",
+   "q": [
+    2
+   ]
+  },
+  {
+   "id": "d2",
+   "scene": 4,
+   "text": "*Yellow* eyes, dark urine, severe itching? See a *doctor* right away.",
+   "q": [
+    2
+   ]
+  },
+  {
+   "id": "d3",
+   "scene": 4,
+   "text": "Part three: the *kidneys*. And why creatinine can lie if you lift.",
+   "q": []
+  }
+ ],
+ "szenen": [
+  {
+   "scene": 0,
+   "kapitel": "Liver enzymes high?",
+   "bild": "wie in der deutschen Folge"
+  },
+  {
+   "scene": 1,
+   "kapitel": "ALT, AST, GGT, CK",
+   "bild": "wie in der deutschen Folge"
+  },
+  {
+   "scene": 2,
+   "kapitel": "First pass",
+   "bild": "wie in der deutschen Folge"
+  },
+  {
+   "scene": 3,
+   "kapitel": "Four kinds of damage",
+   "bild": "wie in der deutschen Folge"
+  },
+  {
+   "scene": 4,
+   "kapitel": "Warning signs",
+   "bild": "wie in der deutschen Folge"
+  }
+ ],
+ "beschreibung": "ALT, AST and GGT made simple: why hard lifting raises liver enzymes for a week, and how GGT and CK tell muscle from liver. Then the first pass: why 17α-alkylated pills survive the liver, which four kinds of liver damage they are linked to, and how testosterone undecanoate gets past the liver through the lymph. With data from the Spanish liver injury registry and the warning signs of blocked bile flow. For education only: no instructions, no dosing, not medical advice.",
+ "tags": [
+  "liverenzymes",
+  "bloodwork",
+  "firstpass",
+  "steroids",
+  "alt",
+  "healthfacts"
+ ],
+ "aussprache": [],
+ "vorsicht": [
+  "Register und Fallserien zeigen einen Zusammenhang, keinen Beweis",
+  "Der Lymph-Weg von Testosteron-Undecanoat stammt aus einem Tiermodell"
+ ],
+ "musik": {
+  "titel": "two faced · purc",
+  "bpm": 148,
+  "start": 45.41,
+  "einsatz": 4,
+  "ruhe": 36,
+  "anker": {
+   "a1": 4,
+   "c1": 36
+  }
+ },
+ "aufbau": {
+  "rows": 5,
+  "nsec": 4,
+  "outro": "d3",
+  "cta": "d3"
+ }
+}

@@ -114,6 +114,8 @@ phys = sorted({e for e in emph if (e[:1].isupper() or EN and len(e) > 4) and e n
 drug = sorted({h.get("wort", "") for h in DOC.get("aussprache", []) if h.get("wort") and h["wort"] not in evid and h["wort"] not in phys})
 rx = lambda xs: "/^(" + "|".join(re.escape(x).replace("\\-", "-") for x in xs if x) + ")$/"
 last_id = ZEILEN[-1]["id"]
+AU = DOC.get("aufbau") or {}                             # Übersetzung einer alten Folge: Reihen, Abschnitte und Schluss wie im Original
+ROWS, NSEC, OUTRO, CTAID = AU.get("rows", ROWS), AU.get("nsec", NSEC), AU.get("outro", last_id), AU.get("cta", last_id)
 cta_q = (cta_line or ZEILEN[-1])["text"].replace("*", "")
 cw = cta_q.split()
 cta_l1 = cta_q if len(cta_q) <= 22 else TX["meinung"]   # Agent: kurze Frage passend zur letzten Zeile (≤ 22 Zeichen)
@@ -121,7 +123,7 @@ cta_l2 = TX["komm"]
 config = f"""// {DOC.get('titel', '')} — Einstellungen für Engine/HUD (erzeugt von geruest.py; Agent Animation darf alles anpassen)
 window.ROWS = {ROWS};
 window.NSEC = {NSEC};
-window.OUTRO_ID = {js(last_id)}; window.CTA_ID = {js(last_id)};
+window.OUTRO_ID = {js(OUTRO)}; window.CTA_ID = {js(CTAID)};
 window.HOOK = {{ l1: {js(hook_l1)}, l2: {js(h2)} }};   // l1 ≤ 24 Zeichen, l2 ≤ 34 Zeichen (sonst s1/s2 kleiner setzen)
 window.CTA = {{ head: {js(TX['cta'])}, l1: {js(cta_l1)}, l2: {js(cta_l2.strip())} }};
 window.DISC = {js(TX['disc'])};{chr(10) + "window.LANG = 'en';" if EN else ''}

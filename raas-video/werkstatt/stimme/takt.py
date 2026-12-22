@@ -52,8 +52,8 @@ def legen(zeilen, dauern, musik):
         for i, p in zip(range(a, b), P): pos[i], tempo[i] = p, f
     starts = [p * achtel - VOR for p in pos]
     ende = starts[-1] + dauern[-1] / tempo[-1] + 2.4
-    return starts, tempo, math.ceil(ende / takt - .15) * takt, hin
+    halb = takt / 2; return starts, tempo, math.ceil(ende / halb - .15) * halb, hin      # Schluss auf einem halben Takt: sonst bis zu 4 s Stille am Ende
 
 def fuer_timing(musik):
     """Angaben für die Animation (timing.js → TIMING.takt)."""
-    schlag, takt, _ = raster(musik); return {"schlag": round(schlag, 6), "einsatz": round(musik["einsatz"] * takt, 4) if musik.get("einsatz") else None, "ruhe": round(musik["ruhe"] * takt, 4) if musik.get("ruhe") else None}
+    schlag, takt, _ = raster(musik); return {"schlag": round(schlag, 6), "einsatz": round(musik["einsatz"] * takt, 4) if musik.get("einsatz") is not None else None, "ruhe": round(musik["ruhe"] * takt, 4) if musik.get("ruhe") else None}

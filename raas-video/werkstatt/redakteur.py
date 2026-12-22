@@ -451,6 +451,7 @@ def cmd_text(a):
         if not all(isinstance(mu.get(k), (int, float)) for k in ("bpm", "start", "einsatz", "ruhe")) or not mu.get("titel"): E.append("musik: titel, bpm, start, einsatz, ruhe nötig")
         erste = {next(z["id"] for z in Z if z["scene"] == s) for s in sc}
         if not mu.get("anker") or not set(mu["anker"]) <= erste: E.append("musik.anker: nur erste Zeilen einer Szene, z. B. {\"a1\": 4}")
+    if d.get("aufbau"): E = [x for x in E if x.startswith(("musik", "beschreibung", "videotitel")) or "Menge" in x]      # Übersetzung einer Folge 1 bis 6: Aufbau wie im Original, andere Länge und Schlusszeile sind gewollt
     f, hin, _ = regeln.inhalt(d, "", dos); E += [f"{x['wo']}: {x['was']}" for x in f]; W += [f"{x.get('wo', '')}: {x['was']}" for x in hin]
     if E: ende("FEHLER (korrigieren, dann noch einmal prüfen):\n- " + "\n- ".join(E[:20]))
     for x in W[:10]: print("HINWEIS " + x)
@@ -488,7 +489,7 @@ def cmd_film(a):
     if not rep.get("ok") and not trotz: ende("Die Tafelprüfung meldet noch Fehler. Beheben, oder „film trotzdem“, wenn die Meldung nachweislich falsch ist.")
     doc = lies(f"{prj}/sprechertext.json"); s = job_stand("stimme")
     if s.get("key") != text_hash(doc): vorbereiten(); ende("Der Text hat sich geändert, die Stimme spricht ihn gerade neu ein. Zeichnung anpassen, „tafeln“, dann „film“.")
-    job("film", sha(rep["sha"], text_hash(doc), "trotzdem" if trotz else ""), *(["trotzdem"] if trotz else []))
+    job("film", sha(rep["sha"], text_hash(doc), str(s.get("t0") or ""), "trotzdem" if trotz else ""), *(["trotzdem"] if trotz else []))
     print(stimme_bericht(job("stimme", text_hash(doc))))
     r = lies(f"{prj}/pruefer/pruefer_bericht.json"); m = r["messwerte"]; v = m.get("verstaendlichkeit") or {}
     print(f"FILM fertig · {m['video']['dauer']} s · {m['video']['mb']} MB · {m.get('lufs')} LUFS · Verständlichkeit im Mix {v.get('mittel')} (schwächste Zeile {v.get('min')})\nMessung: {r['urteil']}")

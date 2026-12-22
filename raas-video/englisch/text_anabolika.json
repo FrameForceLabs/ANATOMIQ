@@ -1,0 +1,293 @@
+{
+ "sprache": "en",
+ "videotitel": "Steroids: How They Work and What They Cost",
+ "zeilen": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "text": "Zero *training*. And still *more* thigh muscle than men who trained!",
+   "q": [
+    1
+   ]
+  },
+  {
+   "id": "h2",
+   "scene": 0,
+   "text": "The difference: high-dose *testosterone* instead of placebo.",
+   "q": [
+    1
+   ]
+  },
+  {
+   "id": "h3",
+   "scene": 0,
+   "text": "How does that work in your body, and what *price* does it pay?",
+   "q": []
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "text": "Testosterone is a steroid hormone, built from *cholesterol*.",
+   "q": []
+  },
+  {
+   "id": "a2",
+   "scene": 1,
+   "text": "Your *brain* controls it: the hypothalamus sends GnRH, and the pituitary releases *LH* and FSH.",
+   "q": []
+  },
+  {
+   "id": "a3",
+   "scene": 1,
+   "text": "LH gets the Leydig cells in the testicles to make *testosterone*.",
+   "q": []
+  },
+  {
+   "id": "a4",
+   "scene": 1,
+   "text": "When the level rises, the brain slows production down. Remember this *brake*.",
+   "q": []
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "text": "In your body, testosterone works in *three* ways.",
+   "q": []
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "text": "Directly at the *androgen receptor*: in muscle, bone, and blood formation.",
+   "q": []
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "text": "As *DHT*, made by an enzyme called 5-alpha reductase: in skin, hair roots and prostate.",
+   "q": []
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "text": "And the enzyme *aromatase* turns it into estrogen.",
+   "q": []
+  },
+  {
+   "id": "b5",
+   "scene": 2,
+   "text": "At high levels, that explains *acne*, hair loss and *breast growth*.",
+   "q": []
+  },
+  {
+   "id": "c1",
+   "scene": 3,
+   "text": "In the muscle fiber, testosterone binds to the *androgen receptor*.",
+   "q": []
+  },
+  {
+   "id": "c2",
+   "scene": 3,
+   "text": "The pair moves into the *cell nucleus*, docks onto DNA and switches genes *on*.",
+   "q": []
+  },
+  {
+   "id": "c3",
+   "scene": 3,
+   "text": "The fiber builds *more* muscle protein than it breaks down.",
+   "q": [
+    3
+   ]
+  },
+  {
+   "id": "c4",
+   "scene": 3,
+   "text": "At the same time, muscle stem cells, called *satellite cells*, fuse with the fiber and deliver extra nuclei.",
+   "q": [
+    4,
+    5
+   ]
+  },
+  {
+   "id": "c5",
+   "scene": 3,
+   "text": "More nuclei, more protein: the fiber gets *thicker*.",
+   "q": [
+    4,
+    6
+   ]
+  },
+  {
+   "id": "d1",
+   "scene": 4,
+   "text": "In the study, *43 men* got testosterone or placebo for ten weeks, with or without *training*.",
+   "q": [
+    1
+   ]
+  },
+  {
+   "id": "d2",
+   "scene": 4,
+   "text": "Testosterone *plus* training did the most: just over *six* kilos of fat-free mass.",
+   "q": [
+    1
+   ]
+  },
+  {
+   "id": "d3",
+   "scene": 4,
+   "text": "A follow-up study showed: the higher the *level*, the more muscle. But the *lower* the protective HDL cholesterol.",
+   "q": [
+    2
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 5,
+   "text": "Here's the twist: those nuclei *stay*! In mice, they lasted for *months*, even though the muscles had shrunk again.",
+   "q": [
+    7
+   ]
+  },
+  {
+   "id": "e2",
+   "scene": 5,
+   "text": "When loaded again, the muscles grew *faster*, a kind of muscle memory. Whether that's true in *humans* is still open.",
+   "q": [
+    7
+   ]
+  },
+  {
+   "id": "f1",
+   "scene": 6,
+   "text": "And now, the *price*.",
+   "q": []
+  },
+  {
+   "id": "f2",
+   "scene": 6,
+   "text": "The *brake* kicks in: LH and FSH drop, the testicles shrink, sperm production *collapses*.",
+   "q": [
+    8
+   ]
+  },
+  {
+   "id": "f3",
+   "scene": 6,
+   "text": "Even two and a half *years* after stopping, about *one in four* ex-users still had too little testosterone.",
+   "q": [
+    8
+   ]
+  },
+  {
+   "id": "f4",
+   "scene": 6,
+   "text": "The *heart*: in long-term users, it pumped *weaker*, and they had more plaque in the coronary arteries.",
+   "q": [
+    9
+   ]
+  },
+  {
+   "id": "f5",
+   "scene": 6,
+   "text": "Add thicker blood, *liver damage* from oral steroids, and in women, a permanently *deeper* voice.",
+   "q": [
+    13
+   ]
+  },
+  {
+   "id": "f6",
+   "scene": 6,
+   "text": "About *one in three* users becomes dependent. And in a *Danish* study, the risk of death was about three times as high.",
+   "q": [
+    10,
+    12
+   ]
+  },
+  {
+   "id": "g1",
+   "scene": 7,
+   "text": "Steroids *work*! But the same mechanisms that build muscle also explain much of the *damage*.",
+   "q": []
+  },
+  {
+   "id": "g2",
+   "scene": 7,
+   "text": "Which drug should I break down *next*? Tell me in the *comments*!",
+   "q": []
+  }
+ ],
+ "szenen": [
+  {
+   "scene": 0,
+   "kapitel": "The study",
+   "bild": "wie in der deutschen Folge"
+  },
+  {
+   "scene": 1,
+   "kapitel": "The hormone axis",
+   "bild": "wie in der deutschen Folge"
+  },
+  {
+   "scene": 2,
+   "kapitel": "Three ways it works",
+   "bild": "wie in der deutschen Folge"
+  },
+  {
+   "scene": 3,
+   "kapitel": "Inside the muscle fiber",
+   "bild": "wie in der deutschen Folge"
+  },
+  {
+   "scene": 4,
+   "kapitel": "The evidence",
+   "bild": "wie in der deutschen Folge"
+  },
+  {
+   "scene": 5,
+   "kapitel": "Muscle memory",
+   "bild": "wie in der deutschen Folge"
+  },
+  {
+   "scene": 6,
+   "kapitel": "The price",
+   "bild": "wie in der deutschen Folge"
+  },
+  {
+   "scene": 7,
+   "kapitel": "Bottom line",
+   "bild": "wie in der deutschen Folge"
+  }
+ ],
+ "beschreibung": "What testosterone and anabolic steroids do in your body: the hormone axis with its brake, three ways they act, from receptor to gene to protein in the muscle fiber, satellite cells and muscle memory. Then the price: testicles, heart, blood, liver, mind and mortality. Many of the risk data come from observational studies, which show a link, not proof. For education only: no instructions, no dosing, not medical advice.",
+ "tags": [
+  "steroids",
+  "testosterone",
+  "musclegrowth",
+  "hormones",
+  "musclememory",
+  "healthfacts"
+ ],
+ "aussprache": [],
+ "vorsicht": [
+  "Viele Risikodaten sind Beobachtungsdaten: Zusammenhang, kein Beweis",
+  "Muskelgedächtnis nur bei Mäusen gezeigt, beim Menschen offen",
+  "Keine Dosierungen, keine Kurpläne, keine Bezugsquellen"
+ ],
+ "musik": {
+  "titel": "two faced · purc",
+  "bpm": 148,
+  "start": 60.0,
+  "einsatz": 0,
+  "ruhe": 27,
+  "anker": {
+   "c1": 27,
+   "f1": 59
+  }
+ },
+ "aufbau": {
+  "rows": 4,
+  "nsec": 7,
+  "outro": "g1",
+  "cta": "g2"
+ }
+}

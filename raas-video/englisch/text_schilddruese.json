@@ -1,0 +1,307 @@
+{
+ "sprache": "en",
+ "videotitel": "Thyroid: How T4 and T3 Set Your Metabolism",
+ "zeilen": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "text": "Same weight, same *food*. One gains weight, the other doesn't. Is it the *thyroid*?",
+   "q": [
+    4
+   ]
+  },
+  {
+   "id": "h2",
+   "scene": 0,
+   "text": "Usually, it's something *else*.",
+   "q": [
+    4
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "text": "Your *pituitary gland* sends *TSH*, a control hormone, to your thyroid.",
+   "q": [
+    2
+   ]
+  },
+  {
+   "id": "a2",
+   "scene": 1,
+   "text": "The thyroid mostly makes *T4*, a hormone with *four* iodine atoms.",
+   "q": [
+    2
+   ]
+  },
+  {
+   "id": "a3",
+   "scene": 1,
+   "text": "When that hormone rises in your blood, it *slows* TSH down.",
+   "q": [
+    2
+   ]
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "text": "About *80 percent* of your active T3 is only made in your *tissues*, out of T4.",
+   "q": [
+    2,
+    3
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "text": "To do that, *enzymes* cut off one iodine atom.",
+   "q": [
+    2,
+    3
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "text": "In your cells, T3 switches on genes: more mitochondria, more *heat*.",
+   "q": [
+    1
+   ]
+  },
+  {
+   "id": "c1",
+   "scene": 3,
+   "text": "But in healthy people of the same weight, what counts most is *lean mass*: everything except fat.",
+   "q": [
+    4
+   ]
+  },
+  {
+   "id": "c2",
+   "scene": 3,
+   "text": "In one cross-sectional study, it explained *63 percent* of the differences in basal metabolism.",
+   "q": [
+    4
+   ]
+  },
+  {
+   "id": "c3",
+   "scene": 3,
+   "text": "An underactive thyroid usually adds just a few *kilos*, and much of that is *water*.",
+   "q": [
+    7
+   ]
+  },
+  {
+   "id": "d1",
+   "scene": 4,
+   "text": "For an underactive thyroid, the American guideline makes T4 the *treatment of choice*.",
+   "q": [
+    3
+   ]
+  },
+  {
+   "id": "d2",
+   "scene": 4,
+   "text": "It works like a *reserve*: it takes about eight days until *half* of it is gone.",
+   "q": [
+    2
+   ]
+  },
+  {
+   "id": "d3",
+   "scene": 4,
+   "text": "And T3 *alone*? That's gone much faster. Levels easily swing between *peaks* and valleys.",
+   "q": [
+    3
+   ]
+  },
+  {
+   "id": "d4",
+   "scene": 4,
+   "text": "In one short study, women felt less tired on it, but they *knew* what they were taking. Long-term data on heart and bones are *missing*.",
+   "q": [
+    3,
+    12
+   ]
+  },
+  {
+   "id": "d5",
+   "scene": 4,
+   "text": "Adding T3 *on top* of T4 didn't work better against fatigue, across 18 studies.",
+   "q": [
+    10
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 5,
+   "text": "And for *weight loss*? In studies of T4 treatment, *hardly* any fat melted away.",
+   "q": [
+    5
+   ]
+  },
+  {
+   "id": "e2",
+   "scene": 5,
+   "text": "With misuse, case reports show a racing heart, heart failure, and a few *deaths*.",
+   "q": [
+    11
+   ]
+  },
+  {
+   "id": "e3",
+   "scene": 5,
+   "text": "In older people, too much hormone for years goes along with more *atrial fibrillation* and fractures. That's a link, *not* proof.",
+   "q": [
+    8,
+    9
+   ]
+  },
+  {
+   "id": "f1",
+   "scene": 6,
+   "text": "Remember: your thyroid sets the *base rhythm* of your metabolism. But it *rarely* explains on its own why someone gains weight.",
+   "q": [
+    1,
+    4,
+    7
+   ],
+   "hold": 1.6
+  },
+  {
+   "id": "f2",
+   "scene": 6,
+   "text": "Which thyroid *myth* have you heard? Tell me in the *comments*!",
+   "q": []
+  }
+ ],
+ "szenen": [
+  {
+   "bild": "Zwei Personen-Silhouetten mit gleichem Gewicht als Datenblatt, Waage dazwischen, Schilddrüse als Fragezeichen markiert.",
+   "einblendung": "",
+   "kapitel": "Same, but different",
+   "scene": 0
+  },
+  {
+   "bild": "Regelkreis als technisches Schaltbild: Hirnanhangdrüse, Schilddrüse, Blutgefäß; Rückkopplungsleitung von T4 mit Bremssymbol.",
+   "einblendung": "",
+   "kapitel": "The control loop",
+   "scene": 1
+  },
+  {
+   "bild": "Molekül-Explosionszeichnung: T4 mit vier Jod-Atomen, Dejodase-Schere trennt eines ab; daneben Zelle, T3 am Kernrezeptor, Zahnräder und Wärmepfeile.",
+   "einblendung": "",
+   "kapitel": "T4 turns into T3",
+   "scene": 2
+  },
+  {
+   "bild": "Balkendiagramm im Datenblatt-Stil: Magermasse, Fettmasse, Alter, Schilddrüse als Anteile am Grundumsatz; Magermasse dominiert.",
+   "einblendung": "",
+   "kapitel": "What really counts",
+   "scene": 3
+  },
+  {
+   "bild": "Zwei Tanks im Querschnitt: T4 als großer Vorrat mit ruhiger Linie, T3 als kleiner, schnell leerer Tank mit Zickzack-Kurve aus Spitzen und Tälern. Daneben Herz und Knochen mit Fragezeichen „Langzeitdaten fehlen“.",
+   "einblendung": "",
+   "kapitel": "Why not T3 alone?",
+   "scene": 4
+  },
+  {
+   "bild": "Tablette als Schlankmacher durchgestrichen, Waage bewegt sich kaum; daneben Herz mit unruhigem EKG und Knochen mit Bruchlinie, halbtransparent, Hinweis Zusammenhang ist kein Beweis.",
+   "einblendung": "",
+   "kapitel": "Too much hormone",
+   "scene": 5
+  },
+  {
+   "bild": "Schilddrüse als Taktgeber-Uhrwerk vor einem Körperumriss, daneben kleinere Zahnräder Magermasse und Essen.",
+   "einblendung": "",
+   "kapitel": "Remember",
+   "scene": 6
+  }
+ ],
+ "beschreibung": "How does your thyroid work? TSH drives it, it mostly makes T4, and about 80 percent of your active T3 is only made in your tissues. For an underactive thyroid, the American guideline makes T4 the treatment of choice. T3 alone is not standard: it breaks down fast, levels swing, and long-term data are missing. As a weight loss drug, thyroid hormone does not deliver. Have a doctor interpret your values. Sources: ATA guideline 2014, meta-analysis in Thyroid 2021, Front Endocrinol 2022, Am J Clin Nutr 2005 and others. For education only: no instructions, no dosing, not medical advice.",
+ "tags": [
+  "thyroid",
+  "metabolism",
+  "hormones",
+  "bmr",
+  "t4",
+  "healthfacts"
+ ],
+ "aussprache": [],
+ "vorsicht": [
+  "Nicht behaupten, die Schilddrüse erkläre Gewichtsunterschiede zwischen gesunden Menschen.",
+  "Vorhofflimmer- und Bruchrisiko nur als Beobachtung bei Älteren, nicht auf junge Sportler übertragen.",
+  "Missbrauchsfolgen nur aus Fallberichten; Häufigkeit unbekannt.",
+  "Nicht sagen, T3 allein sei nachweislich schädlich; keine Aussagen zu Dosis, Einnahme oder Umstellung."
+ ],
+ "musik": {
+  "titel": "two faced · purc",
+  "bpm": 148,
+  "start": 45.41,
+  "einsatz": 4,
+  "ruhe": 36,
+  "anker": {
+   "a1": 4,
+   "d3": 36
+  }
+ },
+ "quellen": [
+  {
+   "n": 1,
+   "t": "Yavuz, Salgado Nunez del Prado, Celi, Thyroid Hormone Action and Energy Expenditure, J Endocr Soc 2019",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6608565"
+  },
+  {
+   "n": 2,
+   "t": "Boucai, Overview of thyroid function, MSD Manual Professional Edition 2026",
+   "u": "https://www.msdmanuals.com/de/profi/endokrine-und-metabolische-krankheiten/schilddrüsenerkrankungen/darstellung-der-schilddrüsenfunktion"
+  },
+  {
+   "n": 3,
+   "t": "Jonklaas et al., Guidelines for the Treatment of Hypothyroidism (ATA Task Force), Thyroid 2014",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4267409"
+  },
+  {
+   "n": 4,
+   "t": "Johnstone et al., Factors influencing variation in basal metabolic rate include fat-free mass, fat mass, age, and circulating thyroxine, Am J Clin Nutr 2005",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/16280423/"
+  },
+  {
+   "n": 5,
+   "t": "Medici et al., Effects of levothyroxine substitution therapy on hunger and food intake in individuals with hypothyroidism, Endocr Connect 2023",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10563635/"
+  },
+  {
+   "n": 7,
+   "t": "American Thyroid Association, Thyroid and Weight (patient information)",
+   "u": "https://www.thyroid.org/thyroid-and-weight/"
+  },
+  {
+   "n": 8,
+   "t": "Sawin et al., Low serum thyrotropin concentrations as a risk factor for atrial fibrillation in older persons, N Engl J Med 1994",
+   "u": "https://www.qxmd.com/r/7935681"
+  },
+  {
+   "n": 9,
+   "t": "Turner et al., Levothyroxine dose and risk of fractures in older adults: nested case-control study, BMJ 2011",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3084377"
+  },
+  {
+   "n": 10,
+   "t": "Millan-Alanis et al., Benefits and Harms of Levothyroxine/L-Triiodothyronine Versus Levothyroxine Monotherapy, Thyroid 2021",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8917901"
+  },
+  {
+   "n": 11,
+   "t": "Skrzypiec-Spring et al., Poisoning with Thyroid Hormones Used Illegally: Systematic Review, Pharmaceuticals 2025",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12736065/"
+  },
+  {
+   "n": 12,
+   "t": "Bjerkreim et al., Effect of Liothyronine Treatment on Quality of Life in Female Hypothyroid Patients, Front Endocrinol 2022",
+   "u": "https://www.frontiersin.org/journals/endocrinology/articles/10.3389/fendo.2022.816566/full"
+  }
+ ]
+}
