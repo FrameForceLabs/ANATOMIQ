@@ -1,17 +1,17 @@
 # Graph Report - anatomiq  (2026-12-22)
 
 ## Corpus Check
-- 209 files · ~408,660 words
+- 211 files · ~410,772 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 3 file(s) not represented in the graph (top: (none) 2, .bin 1)
 
 ## Summary
-- 1912 nodes · 3501 edges · 121 communities (84 shown, 37 thin omitted)
+- 1919 nodes · 3509 edges · 123 communities (83 shown, 40 thin omitted)
 - Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 30 edges (avg confidence: 0.85)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `5710d3a3`
+- Built from commit: `f9332544`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -70,7 +70,7 @@
 - main.js
 - engine/render.js
 - shot5.js
-- check_pubmed.py
+- re
 - blutwerte/audio/music.py
 - anabolika/web/render.js
 - blutwerte/web/render.js
@@ -86,7 +86,7 @@
 - einrichten.sh
 - shot7.js
 - shot4.js
-- check_dossiers.py
+- fix_kreatin.py
 - mitochondrien/web/cells_a.js
 - scenes2.js
 - anabolika/web/engine.js
@@ -120,19 +120,20 @@
 - pruefen.py
 - McpError
 - sprecher.py
-- os
+- sprecher.py
+- Sprecher
 
 ## God Nodes (most connected - your core abstractions)
 1. `lies()` - 21 edges
 2. `schreib()` - 18 edges
 3. `job_film()` - 15 edges
-4. `ende()` - 14 edges
-5. `cmd_start()` - 14 edges
+4. `el()` - 14 edges
+5. `el()` - 14 edges
 6. `el()` - 14 edges
 7. `el()` - 14 edges
 8. `el()` - 14 edges
-9. `el()` - 14 edges
-10. `el()` - 14 edges
+9. `cmd_start()` - 14 edges
+10. `ende()` - 14 edges
 
 ## Surprising Connections (you probably didn't know these)
 - `build()` --indirect_call--> `iconBone()`  [INFERRED]
@@ -149,7 +150,7 @@
 ## Import Cycles
 - None detected.
 
-## Communities (121 total, 37 thin omitted)
+## Communities (123 total, 40 thin omitted)
 
 ### Community 0 - "main.mjs"
 Cohesion: 0.11
@@ -232,8 +233,8 @@ Cohesion: 0.14
 Nodes (25): Anim, Arrow(), arrowHead(), Badge(), Box(), C, Callout(), clamp() (+17 more)
 
 ### Community 20 - "numpy"
-Cohesion: 0.14
-Nodes (18): add(), env_adsr(), heart(), ir(), kick(), mtof(), pad(), piano() (+10 more)
+Cohesion: 0.11
+Nodes (23): add(), env_adsr(), heart(), ir(), kick(), mtof(), pad(), piano() (+15 more)
 
 ### Community 26 - "page.js"
 Cohesion: 0.17
@@ -244,15 +245,15 @@ Cohesion: 0.11
 Nodes (22): author, dependencies, @fontsource/ibm-plex-mono@^5.3.2, @fontsource/ibm-plex-sans-condensed@^5.3.1, @fontsource/ibm-plex-serif@^5.3.1, @ibm/plex-mono@^2.5.0, @ibm/plex-sans-condensed@^3.0.0, @ibm/plex-serif@^2.0.0 (+14 more)
 
 ### Community 28 - "json"
-Cohesion: 0.11
-Nodes (6): load(), load(), load(), load(), epmc(), load()
+Cohesion: 0.09
+Nodes (13): ausfuehren(), _get(), modelle(), verfuegbar(), check_dossier(), load(), main(), texts() (+5 more)
 
 ### Community 29 - "stimme.py"
-Cohesion: 0.07
-Nodes (25): bildtexte(), inhalt(), js_strings(), norm_en(), sichtbar(), zahl_en(), zahlen(), zahlen_en() (+17 more)
+Cohesion: 0.11
+Nodes (18): norm_en(), zahl_en(), ablegen(), asr(), cap_words(), chain(), hint_ok(), klang() (+10 more)
 
 ### Community 30 - "re"
-Cohesion: 0.12
+Cohesion: 0.11
 Nodes (10): run(), run(), run(), run(), run(), run(), run(), run() (+2 more)
 
 ### Community 31 - "redakteur.py"
@@ -272,8 +273,8 @@ Cohesion: 0.15
 Nodes (10): agent(), { chromium }, close(), fs, log, open(), serve, src (+2 more)
 
 ### Community 35 - "scipy_signal"
-Cohesion: 0.11
-Nodes (17): f0(), load(), ltas(), f0(), load(), ltas(), f0(), load() (+9 more)
+Cohesion: 0.16
+Nodes (12): f0(), load(), f0(), load(), f0(), load(), f0(), load() (+4 more)
 
 ### Community 37 - "anabolika/audio/sfx.py"
 Cohesion: 0.29
@@ -304,8 +305,8 @@ Cohesion: 0.29
 Nodes (13): boom(), bp(), chime(), lp(), place(), plot(), pop(), rise() (+5 more)
 
 ### Community 44 - "scipy_signal"
-Cohesion: 0.22
-Nodes (9): add(), env_adsr(), ir(), mtof(), pad(), piano(), sub(), tick() (+1 more)
+Cohesion: 0.31
+Nodes (8): add(), env_adsr(), ir(), mtof(), pad(), piano(), sub(), tick()
 
 ### Community 46 - "leber/audio/music.py"
 Cohesion: 0.27
@@ -339,9 +340,9 @@ Nodes (14): { chromium }, path, { chromium }, CRF, fs, os, OUT, path (+6 more)
 Cohesion: 0.18
 Nodes (7): { chromium }, fs, log, open(), src, tab(), wait()
 
-### Community 54 - "check_pubmed.py"
-Cohesion: 0.27
-Nodes (6): load(), main(), norm(), page_title(), fetch(), load()
+### Community 54 - "re"
+Cohesion: 0.13
+Nodes (13): bildtexte(), inhalt(), js_strings(), sichtbar(), zahlen(), zahlen_en(), load(), main() (+5 more)
 
 ### Community 55 - "blutwerte/audio/music.py"
 Cohesion: 0.27
@@ -384,8 +385,8 @@ Cohesion: 0.26
 Nodes (8): BileDuct(), build(), crPath(), ENZ, Enz(), Eye(), Gut(), Tubeway()
 
 ### Community 65 - "web/_server.js"
-Cohesion: 0.18
-Nodes (7): { chromium }, fs, fs, http, path, TYPES, { chromium }
+Cohesion: 0.12
+Nodes (11): { chromium }, fs, fs, http, path, TYPES, { chromium }, {chromium} (+3 more)
 
 ### Community 66 - "scenes3.js"
 Cohesion: 0.35
@@ -402,10 +403,6 @@ Nodes (12): { chromium }, fs, log, serve, src, { chromium }, fs, log (+4 more)
 ### Community 69 - "shot4.js"
 Cohesion: 0.22
 Nodes (7): approveOne(), { chromium }, fs, log, open(), src, wait()
-
-### Community 70 - "check_dossiers.py"
-Cohesion: 0.27
-Nodes (4): check_dossier(), load(), main(), texts()
 
 ### Community 71 - "mitochondrien/web/cells_a.js"
 Cohesion: 0.39
@@ -476,36 +473,36 @@ Cohesion: 0.67
 Nodes (3): build(), Marrow(), ROWS8
 
 ### Community 116 - "pruefen.py"
-Cohesion: 0.24
+Cohesion: 0.27
 Nodes (7): bild(), jload(), norm(), probe(), run(), score(), zahl()
 
 ### Community 119 - "sprecher.py"
-Cohesion: 0.08
+Cohesion: 0.10
 Nodes (5): lauf(), sag(), Speicher, Stapel, vorlage()
 
-### Community 120 - "os"
-Cohesion: 0.16
-Nodes (9): ausfuehren(), _get(), modelle(), verfuegbar(), hole(), main(), pruefe(), schreibe() (+1 more)
+### Community 120 - "sprecher.py"
+Cohesion: 0.15
+Nodes (5): hole(), main(), pruefe(), schreibe(), summe()
 
 ## Knowledge Gaps
 - **1 isolated node(s):** `PATH`
-  These have ≤1 connection - possible missing edges. (Counts symbols only; 833 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **37 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+  These have ≤1 connection - possible missing edges. (Counts symbols only; 839 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **40 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `zahlen_en()` connect `stimme.py` to `re`?**
-  _High betweenness centrality (0.003) - this node is a cross-community bridge._
+- **Why does `Speicher` connect `sprecher.py` to `sprecher.py`?**
+  _High betweenness centrality (0.004) - this node is a cross-community bridge._
 - **What connects `PATH` to the rest of the system?**
   _1 weakly-connected nodes found - possible missing edges._
 - **Should `main.mjs` be split into smaller, more focused modules?**
   _Cohesion score 0.1054421768707483 - nodes in this community are weakly interconnected._
+- **Why does `vorlage()` connect `sprecher.py` to `sprecher.py`?**
+  _High betweenness centrality (0.003) - this node is a cross-community bridge._
 - **Should `main_check.mjs` be split into smaller, more focused modules?**
   _Cohesion score 0.1054421768707483 - nodes in this community are weakly interconnected._
+- **Why does `Stapel` connect `sprecher.py` to `sprecher.py`?**
+  _High betweenness centrality (0.001) - this node is a cross-community bridge._
 - **Should `anabolika/web/kit.js` be split into smaller, more focused modules?**
   _Cohesion score 0.06747638326585695 - nodes in this community are weakly interconnected._
-- **Should `ref_playwright` be split into smaller, more focused modules?**
-  _Cohesion score 0.059800664451827246 - nodes in this community are weakly interconnected._
-- **Should `anabolika/web/lib.js` be split into smaller, more focused modules?**
-  _Cohesion score 0.1411764705882353 - nodes in this community are weakly interconnected._

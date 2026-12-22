@@ -104,7 +104,7 @@ Bei Suizidgedanken, Selbstverletzung oder Essstörungen: sachlich und ruhig, kei
 ```
    Redaktionsseite (Webseite mit Datenbank)
    ├─ ein Agent „Redakteur“ mit Sprechblase und Schritten 1–7
-   ├─ Themen und Videos: Vorschläge / Ausgewählt / Videos / Verborgen
+   ├─ drei Bereiche: Videos (Durchblättern) / Themen (Vorschläge, Ausgewählt, Verborgen) / Ablauf (Start, 7 Schritte)
    └─ Knöpfe: Neue Themen suchen, Video machen, Weitermachen, Herunterladen
 
    Knopf ──► geplante Aufgabe „Redakteur“ (eine Cloud-Sitzung je Auftrag)
@@ -231,7 +231,7 @@ Die ID eines Themas (`<id>`) ist in allen Sammlungen dieselbe. So hängt alles z
 
 ### Phase 3: Redaktionsseite mit Datenbank
 **Auftrag an die KI:**
-> Baue eine Webseite mit Datenbank nach Teil 6: oben ein Agent mit Sprechblase und den Schritten 1–7, darunter Themen und Videos (Vorschläge, Ausgewählt, Videos, Verborgen) mit „Video machen“, Notiz, eigenem Thema, Dossier, Text, Video mit Prüfbericht und Herunterladen.
+> Baue eine Webseite mit Datenbank nach Teil 6: mit drei Bereichen. Videos: Hochformat zum Durchblättern, mit Herunterladen. Themen: Vorschläge, Ausgewählt, Verborgen. Ablauf: ein Agent mit den Schritten 1–7 und dem Startknopf. Dazu „Video machen“, Notiz, eigenem Thema, Dossier, Text, Video mit Prüfbericht und Herunterladen.
 
 **Fertig, wenn:** du Themen anlegen und verbergen kannst und die Seite Änderungen sofort zeigt. Vorlage: `raas-video/redaktion/index.html` (für andere Plattformen Datenbank und Startknopf austauschen).
 

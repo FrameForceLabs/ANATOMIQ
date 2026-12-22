@@ -5,9 +5,9 @@ Stand 22.12.2026. Ein Agent, der **Redakteur**, macht alle Schritte nacheinander
 ## So benutzt man sie
 
 1. Seite öffnen: <https://claude.ai/artifact/7vvw5eHg4pp4tLHy9Djyzr> (privat).
-2. **Neue Themen suchen** drücken. Nach etwa 5 Minuten liegen 10 Vorschläge mit Quellen da.
-3. Bei einem Thema **Video machen** drücken, wenn gewünscht mit einem Wunsch. Das ist die einzige Bestätigung.
-4. Voraussichtlich 15 bis 20 Minuten später liegt das Video unter **Videos**: ansehen, **Herunterladen**, Titel und Beschreibung kopieren.
+2. **Themen:** einen Vorschlag ansehen und **Video machen** drücken. Keine da? Unter **Ablauf** auf **Themen suchen** drücken (etwa 5 Minuten, 10 Vorschläge) oder eine eigene Idee eintragen.
+3. **Ablauf:** Thema prüfen, wenn gewünscht einen Wunsch eintragen, **Video starten** drücken. Oben laufen die sieben Schritte mit. Mit fertigem Text dauert es etwa 10 Minuten, sonst etwa 20.
+4. **Videos:** alle Folgen im Hochformat durchblättern (wischen, Mausrad, Pfeiltasten) oder als Übersicht ansehen, **Herunterladen**, Text kopieren, unter Details Prüfung und Quellen.
 
 Claude und die Seite müssen dafür nicht offen bleiben. Beim ersten Knopfdruck fragt claude.ai einmal, ob die Seite den Agenten starten darf.
 
@@ -15,7 +15,7 @@ Claude und die Seite müssen dafür nicht offen bleiben. Beim ersten Knopfdruck 
 
 | Teil | Wo |
 |---|---|
-| Seite | `index.html` (Claude-Artefakt mit Datenbank; Fähigkeiten: `db`, `downloads`, `mcp` mit `fire_trigger` von „Claude Code Remote“) |
+| Seite | `index.html` mit den Bereichen Videos, Themen, Ablauf (Folgen 1 bis 6 liegen als `v/` und `c/` aus `../kanal` daneben; Claude-Artefakt mit Datenbank; Fähigkeiten: `db`, `downloads`, `mcp` mit `fire_trigger` von „Claude Code Remote“) |
 | Auftrag des Agenten | `redakteur-auftrag.md` (steht als Text in der geplanten Aufgabe „Redakteur“, ohne Zeitplan) |
 | Hilfsskript | `../werkstatt/redakteur.py` |
 | Anleitungen je Schritt | `../werkstatt/anleitung/` |
