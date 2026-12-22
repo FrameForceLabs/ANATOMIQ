@@ -1,1 +1,1335 @@
-window.TIMING={"total": 83.90000000000005, "segments": [{"id": "h1", "scene": 0, "text": "Zwei Zahnbürsten im Becher. Er wohnt seit drei Jahren allein.", "start": 0.1, "end": 4.220000000000001, "words": [["Zwei", 0.1, 0.41], ["Zahnbürsten", 0.41, 1.105], ["im", 1.105, 1.305], ["Becher.", 1.305, 1.78], ["Er", 1.96, 2.16], ["wohnt", 2.16, 2.525], ["seit", 2.525, 2.835], ["drei", 2.835, 3.145], ["Jahren", 3.145, 3.565], ["allein.", 3.565, 4.04]]}, {"id": "a1", "scene": 1, "text": "Jeden Samstag putzt er das Bad.", "start": 4.640000000000001, "end": 6.790000000000001, "words": [["Jeden", 4.64, 5.005], ["Samstag", 5.005, 5.48], ["putzt", 5.48, 5.845], ["er", 5.845, 6.045], ["das", 6.045, 6.3], ["Bad.", 6.3, 6.61]]}, {"id": "a2", "scene": 1, "text": "Er hebt ihre Bürste hoch, wischt darunter und stellt sie zurück.", "start": 7.010000000000001, "end": 11.15, "words": [["Er", 7.01, 7.21], ["hebt", 7.21, 7.52], ["ihre", 7.52, 7.83], ["Bürste", 7.83, 8.25], ["hoch,", 8.25, 8.615], ["wischt", 8.615, 9.035], ["darunter", 9.035, 9.565], ["und", 9.565, 9.82], ["stellt", 9.82, 10.24], ["sie", 10.24, 10.495], ["zurück.", 10.495, 10.97]]}, {"id": "b1", "scene": 2, "text": "Er vermisst sie wohl noch.", "start": 11.57, "end": 13.41, "words": [["Er", 11.57, 11.77], ["vermisst", 11.77, 12.3], ["sie", 12.3, 12.555], ["wohl", 12.555, 12.865], ["noch.", 12.865, 13.23]]}, {"id": "b2", "scene": 2, "text": "Im Frühling wollte sie es noch einmal versuchen.", "start": 13.63, "end": 16.785, "words": [["Im", 13.63, 13.83], ["Frühling", 13.83, 14.36], ["wollte", 14.36, 14.78], ["sie", 14.78, 15.035], ["es", 15.035, 15.235], ["noch", 15.235, 15.545], ["einmal", 15.545, 15.965], ["versuchen.", 15.965, 16.605]]}, {"id": "b3", "scene": 2, "text": "Er hat Nein gesagt.", "start": 17.005, "end": 18.424999999999997, "words": [["Er", 17.005, 17.205], ["hat", 17.205, 17.46], ["Nein", 17.46, 17.77], ["gesagt.", 17.77, 18.245]]}, {"id": "c1", "scene": 3, "text": "Damals hatte sie den Koffer gepackt.", "start": 18.994999999999997, "end": 21.419999999999998, "words": [["Damals", 18.995, 19.415], ["hatte", 19.415, 19.78], ["sie", 19.78, 20.035], ["den", 20.035, 20.29], ["Koffer", 20.29, 20.71], ["gepackt.", 20.71, 21.24]]}, {"id": "c2", "scene": 3, "text": "Er stand nur in der Tür und sah zu.", "start": 21.639999999999997, "end": 24.114999999999988, "words": [["Er", 21.64, 21.84], ["stand", 21.84, 22.205], ["nur", 22.205, 22.46], ["in", 22.46, 22.66], ["der", 22.66, 22.915], ["Tür", 22.915, 23.17], ["und", 23.17, 23.425], ["sah", 23.425, 23.68], ["zu.", 23.68, 23.935]]}, {"id": "c3", "scene": 3, "text": "Die Bürste wäre das Erste, was er selbst beendet.", "start": 24.334999999999987, "end": 27.579999999999988, "words": [["Die", 24.335, 24.59], ["Bürste", 24.59, 25.01], ["wäre", 25.01, 25.32], ["das", 25.32, 25.575], ["Erste,", 25.575, 25.995], ["was", 25.995, 26.25], ["er", 26.25, 26.45], ["selbst", 26.45, 26.87], ["beendet.", 26.87, 27.4]]}, {"id": "c4", "scene": 3, "text": "Solange sie dasteht, ist es ihm nur passiert.", "start": 27.799999999999986, "end": 30.789999999999985, "words": [["Solange", 27.8, 28.275], ["sie", 28.275, 28.53], ["dasteht,", 28.53, 29.06], ["ist", 29.06, 29.315], ["es", 29.315, 29.515], ["ihm", 29.515, 29.77], ["nur", 29.77, 30.025], ["passiert.", 30.025, 30.61]]}, {"id": "d1", "scene": 4, "text": "Eine Frau gratuliert ihrer besten Freundin zum Geburtstag.", "start": 31.259999999999984, "end": 34.96499999999999, "words": [["Eine", 31.26, 31.57], ["Frau", 31.57, 31.88], ["gratuliert", 31.88, 32.52], ["ihrer", 32.52, 32.885], ["besten", 32.885, 33.305], ["Freundin", 33.305, 33.835], ["zum", 33.835, 34.09], ["Geburtstag.", 34.09, 34.785]]}, {"id": "d2", "scene": 4, "text": "Zurück kommt ein Daumen, so wie letztes Jahr.", "start": 35.18499999999999, "end": 38.175000000000004, "words": [["Zurück", 35.185, 35.605], ["kommt", 35.605, 35.97], ["ein", 35.97, 36.225], ["Daumen,", 36.225, 36.7], ["so", 36.7, 36.9], ["wie", 36.9, 37.155], ["letztes", 37.155, 37.63], ["Jahr.", 37.63, 37.995]]}, {"id": "d3", "scene": 4, "text": "Gesehen haben sie sich seit vier Jahren nicht.", "start": 38.395, "end": 41.44000000000002, "words": [["Gesehen", 38.395, 38.87], ["haben", 38.87, 39.235], ["sie", 39.235, 39.49], ["sich", 39.49, 39.8], ["seit", 39.8, 40.11], ["vier", 40.11, 40.42], ["Jahren", 40.42, 40.84], ["nicht.", 40.84, 41.26]]}, {"id": "d4", "scene": 4, "text": "Eine Kollegin fragt sie jeden Monat, ob sie mitkommt.", "start": 41.66000000000002, "end": 45.125000000000036, "words": [["Eine", 41.66, 41.97], ["Kollegin", 41.97, 42.5], ["fragt", 42.5, 42.865], ["sie", 42.865, 43.12], ["jeden", 43.12, 43.485], ["Monat,", 43.485, 43.905], ["ob", 43.905, 44.105], ["sie", 44.105, 44.36], ["mitkommt.", 44.36, 44.945]]}, {"id": "d5", "scene": 4, "text": "Sie sagt ab, denn eine beste Freundin hat sie ja schon.", "start": 45.345000000000034, "end": 48.99000000000006, "words": [["Sie", 45.345, 45.6], ["sagt", 45.6, 45.91], ["ab,", 45.91, 46.165], ["denn", 46.165, 46.475], ["eine", 46.475, 46.785], ["beste", 46.785, 47.15], ["Freundin", 47.15, 47.68], ["hat", 47.68, 47.935], ["sie", 47.935, 48.19], ["ja", 48.19, 48.39], ["schon.", 48.39, 48.81]]}, {"id": "e1", "scene": 5, "text": "Nichtstun fühlt sich harmloser an als ein Ende.", "start": 49.41000000000006, "end": 52.510000000000076, "words": [["Nichtstun", 49.41, 49.995], ["fühlt", 49.995, 50.36], ["sich", 50.36, 50.67], ["harmloser", 50.67, 51.255], ["an", 51.255, 51.455], ["als", 51.455, 51.71], ["ein", 51.71, 51.965], ["Ende.", 51.965, 52.33]]}, {"id": "e2", "scene": 5, "text": "Das hat sogar einen Namen: Unterlassungseffekt.", "start": 52.730000000000075, "end": 55.76000000000008, "words": [["Das", 52.73, 52.985], ["hat", 52.985, 53.24], ["sogar", 53.24, 53.605], ["einen", 53.605, 53.97], ["Namen:", 53.97, 54.39], ["Unterlassungseffekt.", 54.39, 55.58]]}, {"id": "e3", "scene": 5, "text": "Die Rechnung kommt trotzdem, nur ohne Datum.", "start": 55.98000000000008, "end": 58.880000000000095, "words": [["Die", 55.98, 56.235], ["Rechnung", 56.235, 56.765], ["kommt", 56.765, 57.13], ["trotzdem,", 57.13, 57.715], ["nur", 57.715, 57.97], ["ohne", 57.97, 58.28], ["Datum.", 58.28, 58.7]]}, {"id": "f1", "scene": 6, "text": "In deinem Handy liegt ein Chat ganz weit unten.", "start": 59.3000000000001, "end": 62.435000000000116, "words": [["In", 59.3, 59.5], ["deinem", 59.5, 59.92], ["Handy", 59.92, 60.285], ["liegt", 60.285, 60.65], ["ein", 60.65, 60.905], ["Chat", 60.905, 61.215], ["ganz", 61.215, 61.525], ["weit", 61.525, 61.835], ["unten.", 61.835, 62.255]]}, {"id": "f2", "scene": 6, "text": "Du liest ihn nicht, und du löschst ihn nicht.", "start": 62.655000000000115, "end": 65.6800000000001, "words": [["Du", 62.655, 62.855], ["liest", 62.855, 63.22], ["ihn", 63.22, 63.475], ["nicht,", 63.475, 63.895], ["und", 63.895, 64.15], ["du", 64.15, 64.35], ["löschst", 64.35, 64.825], ["ihn", 64.825, 65.08], ["nicht.", 65.08, 65.5]]}, {"id": "f3", "scene": 6, "text": "Er ist schon auf dein drittes Handy mit umgezogen.", "start": 65.9000000000001, "end": 69.20000000000007, "words": [["Er", 65.9, 66.1], ["ist", 66.1, 66.355], ["schon", 66.355, 66.72], ["auf", 66.72, 66.975], ["dein", 66.975, 67.285], ["drittes", 67.285, 67.76], ["Handy", 67.76, 68.125], ["mit", 68.125, 68.38], ["umgezogen.", 68.38, 69.02]]}, {"id": "g1", "scene": 7, "text": "Heute ist Samstag, und er hebt die Bürste wieder hoch.", "start": 69.62000000000008, "end": 73.17500000000007, "words": [["Heute", 69.62, 69.985], ["ist", 69.985, 70.24], ["Samstag,", 70.24, 70.77], ["und", 70.77, 71.025], ["er", 71.025, 71.225], ["hebt", 71.225, 71.535], ["die", 71.535, 71.79], ["Bürste", 71.79, 72.21], ["wieder", 72.21, 72.63], ["hoch.", 72.63, 72.995]]}, {"id": "g2", "scene": 7, "text": "Eigentlich haltet ihr beide niemanden mehr fest.", "start": 73.59500000000007, "end": 76.71500000000006, "words": [["Eigentlich", 73.595, 74.235], ["haltet", 74.235, 74.655], ["ihr", 74.655, 74.91], ["beide", 74.91, 75.275], ["niemanden", 75.275, 75.86], ["mehr", 75.86, 76.17], ["fest.", 76.17, 76.535]]}, {"id": "g3", "scene": 7, "text": "Ihr wartet darauf, dass es ohne euch aufhört.", "start": 76.93500000000006, "end": 79.92500000000005, "words": [["Ihr", 76.935, 77.19], ["wartet", 77.19, 77.61], ["darauf,", 77.61, 78.085], ["dass", 78.085, 78.395], ["es", 78.395, 78.595], ["ohne", 78.595, 78.905], ["euch", 78.905, 79.215], ["aufhört.", 79.215, 79.745]]}, {"id": "k1", "scene": 8, "text": "Wem gehört das, was du immer wieder zurückstellst?", "start": 80.59500000000006, "end": 83.68000000000005, "words": [["Wem", 80.595, 80.85], ["gehört", 80.85, 81.27], ["das,", 81.27, 81.58], ["was", 81.58, 81.835], ["du", 81.835, 82.035], ["immer", 82.035, 82.4], ["wieder", 82.4, 82.82], ["zurückstellst?", 82.82, 83.68]]}]};
+window.TIMING={
+ "total": 74.703,
+ "segments": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "cap": "Zwei Zahnbürsten im Becher. Er wohnt seit drei Jahren allein.",
+   "say": "Zwei Zahnbürsten im Becher. Er wohnt seit drei Jahren allein.",
+   "score": 1.0,
+   "asr": "Zwei Zahnbürsten im Becher, er wohnt seit drei Jahren allein.",
+   "emph": [],
+   "start": 0.12,
+   "end": 3.602,
+   "words": [
+    [
+     "Zwei",
+     0.12,
+     0.34
+    ],
+    [
+     "Zahnbürsten",
+     0.35,
+     1.23
+    ],
+    [
+     "im",
+     1.23,
+     1.38
+    ],
+    [
+     "Becher.",
+     1.39,
+     1.76
+    ],
+    [
+     "Er",
+     1.87,
+     2.02
+    ],
+    [
+     "wohnt",
+     2.03,
+     2.34
+    ],
+    [
+     "seit",
+     2.35,
+     2.58
+    ],
+    [
+     "drei",
+     2.59,
+     2.83
+    ],
+    [
+     "Jahren",
+     2.83,
+     3.15
+    ],
+    [
+     "allein.",
+     3.15,
+     3.58
+    ]
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "cap": "Jeden Samstag putzt er das Bad.",
+   "say": "Jeden Samstag putzt er das Bad.",
+   "score": 1.0,
+   "asr": "Jeden Samstag putzt er das Bad.",
+   "emph": [],
+   "start": 4.102,
+   "end": 6.207,
+   "words": [
+    [
+     "Jeden",
+     4.102,
+     4.412
+    ],
+    [
+     "Samstag",
+     4.412,
+     4.962
+    ],
+    [
+     "putzt",
+     5.052,
+     5.482
+    ],
+    [
+     "er",
+     5.532,
+     5.682
+    ],
+    [
+     "das",
+     5.692,
+     5.852
+    ],
+    [
+     "Bad.",
+     5.852,
+     6.207
+    ]
+   ]
+  },
+  {
+   "id": "a2",
+   "scene": 1,
+   "cap": "Er hebt ihre Bürste hoch, wischt darunter und stellt sie zurück.",
+   "say": "Er hebt ihre Bürste hoch, wischt darunter und stellt sie zurück.",
+   "score": 1.0,
+   "asr": "Er hebt ihre Bürste hoch, wischt darunter und stellt sie zurück.",
+   "emph": [],
+   "start": 6.307,
+   "end": 9.731,
+   "words": [
+    [
+     "Er",
+     6.307,
+     6.367
+    ],
+    [
+     "hebt",
+     6.377,
+     6.687
+    ],
+    [
+     "ihre",
+     6.777,
+     7.017
+    ],
+    [
+     "Bürste",
+     7.017,
+     7.497
+    ],
+    [
+     "hoch,",
+     7.497,
+     7.687
+    ],
+    [
+     "wischt",
+     7.817,
+     8.297
+    ],
+    [
+     "darunter",
+     8.297,
+     8.697
+    ],
+    [
+     "und",
+     8.697,
+     8.857
+    ],
+    [
+     "stellt",
+     8.857,
+     9.167
+    ],
+    [
+     "sie",
+     9.257,
+     9.417
+    ],
+    [
+     "zurück.",
+     9.417,
+     9.73
+    ]
+   ]
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "cap": "Er vermisst sie wohl noch.",
+   "say": "Er vermisst sie wohl noch.",
+   "score": 1.0,
+   "asr": "Er vermisst sie wohl noch.",
+   "emph": [],
+   "start": 10.231,
+   "end": 11.542,
+   "words": [
+    [
+     "Er",
+     10.231,
+     10.291
+    ],
+    [
+     "vermisst",
+     10.301,
+     10.851
+    ],
+    [
+     "sie",
+     10.861,
+     11.021
+    ],
+    [
+     "wohl",
+     11.021,
+     11.331
+    ],
+    [
+     "noch.",
+     11.341,
+     11.542
+    ]
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "cap": "Im Frühling wollte sie es noch einmal versuchen.",
+   "say": "Im Frühling wollte sie es noch einmal versuchen.",
+   "score": 1.0,
+   "asr": "Im Frühling wollte sie es noch einmal versuchen.",
+   "emph": [],
+   "start": 11.642,
+   "end": 13.957,
+   "words": [
+    [
+     "Im",
+     11.642,
+     11.702
+    ],
+    [
+     "Frühling",
+     11.712,
+     12.342
+    ],
+    [
+     "wollte",
+     12.352,
+     12.592
+    ],
+    [
+     "sie",
+     12.592,
+     12.752
+    ],
+    [
+     "es",
+     12.752,
+     12.902
+    ],
+    [
+     "noch",
+     12.912,
+     13.072
+    ],
+    [
+     "einmal",
+     13.072,
+     13.392
+    ],
+    [
+     "versuchen.",
+     13.392,
+     13.958
+    ]
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "cap": "Er hat Nein gesagt.",
+   "say": "Er hat Nein gesagt.",
+   "score": 1.0,
+   "asr": "Er hat Nein gesagt.",
+   "emph": [],
+   "start": 14.057,
+   "end": 15.353,
+   "words": [
+    [
+     "Er",
+     14.057,
+     14.117
+    ],
+    [
+     "hat",
+     14.127,
+     14.41
+    ],
+    [
+     "Nein",
+     14.447,
+     14.797
+    ],
+    [
+     "gesagt.",
+     14.847,
+     15.317
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "scene": 3,
+   "cap": "Damals hatte sie den Koffer gepackt.",
+   "say": "Damals hatte sie den Koffer gepackt.",
+   "score": 1.0,
+   "asr": "Damals hatte sie den Koffer gepackt.",
+   "emph": [],
+   "start": 16.003,
+   "end": 17.967,
+   "words": [
+    [
+     "Damals",
+     16.003,
+     16.463
+    ],
+    [
+     "hatte",
+     16.473,
+     16.713
+    ],
+    [
+     "sie",
+     16.713,
+     16.943
+    ],
+    [
+     "den",
+     16.953,
+     17.113
+    ],
+    [
+     "Koffer",
+     17.113,
+     17.503
+    ],
+    [
+     "gepackt.",
+     17.513,
+     17.967
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "scene": 3,
+   "cap": "Er stand nur in der Tür und sah zu.",
+   "say": "Er stand nur in der Tür und sah zu.",
+   "score": 1.0,
+   "asr": "Er stand nur in der Tür und sah zu.",
+   "emph": [],
+   "start": 18.067,
+   "end": 20.397,
+   "words": [
+    [
+     "Er",
+     18.067,
+     18.127
+    ],
+    [
+     "stand",
+     18.137,
+     18.591
+    ],
+    [
+     "nur",
+     18.617,
+     18.777
+    ],
+    [
+     "in",
+     18.777,
+     18.857
+    ],
+    [
+     "der",
+     18.857,
+     19.017
+    ],
+    [
+     "Tür",
+     19.017,
+     19.367
+    ],
+    [
+     "und",
+     19.417,
+     19.647
+    ],
+    [
+     "sah",
+     19.657,
+     19.967
+    ],
+    [
+     "zu.",
+     20.137,
+     20.367
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "scene": 3,
+   "cap": "Die Bürste wäre das Erste, was er selbst beendet.",
+   "say": "Die Bürste wäre das Erste, was er selbst beendet.",
+   "score": 1.0,
+   "asr": "Die Bürste wäre das erste, was er selbst beendet.",
+   "emph": [],
+   "start": 20.497,
+   "end": 23.422,
+   "words": [
+    [
+     "Die",
+     20.497,
+     20.557
+    ],
+    [
+     "Bürste",
+     20.567,
+     21.197
+    ],
+    [
+     "wäre",
+     21.207,
+     21.447
+    ],
+    [
+     "das",
+     21.447,
+     21.607
+    ],
+    [
+     "Erste,",
+     21.607,
+     21.944
+    ],
+    [
+     "was",
+     22.007,
+     22.237
+    ],
+    [
+     "er",
+     22.247,
+     22.397
+    ],
+    [
+     "selbst",
+     22.407,
+     22.717
+    ],
+    [
+     "beendet.",
+     22.727,
+     23.397
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "scene": 3,
+   "cap": "Solange sie dasteht, ist es ihm nur passiert.",
+   "say": "Solange sie dasteht, ist es ihm nur passiert.",
+   "score": 1.0,
+   "asr": "Solange sie dasteht, ist es ihm nur passiert.",
+   "emph": [],
+   "start": 23.522,
+   "end": 26.338,
+   "words": [
+    [
+     "Solange",
+     23.522,
+     23.912
+    ],
+    [
+     "sie",
+     23.912,
+     24.142
+    ],
+    [
+     "dasteht,",
+     24.152,
+     24.702
+    ],
+    [
+     "ist",
+     24.872,
+     25.032
+    ],
+    [
+     "es",
+     25.032,
+     25.222
+    ],
+    [
+     "ihm",
+     25.272,
+     25.502
+    ],
+    [
+     "nur",
+     25.512,
+     25.795
+    ],
+    [
+     "passiert.",
+     25.832,
+     26.338
+    ]
+   ]
+  },
+  {
+   "id": "d1",
+   "scene": 4,
+   "cap": "Eine Frau gratuliert ihrer besten Freundin zum Geburtstag.",
+   "say": "Eine Frau gratuliert ihrer besten Freundin zum Geburtstag.",
+   "score": 1.0,
+   "asr": "Eine Frau gratuliert ihrer besten Freundin zum Geburtstag.",
+   "emph": [],
+   "start": 26.888,
+   "end": 30.012,
+   "words": [
+    [
+     "Eine",
+     26.888,
+     27.038
+    ],
+    [
+     "Frau",
+     27.038,
+     27.358
+    ],
+    [
+     "gratuliert",
+     27.358,
+     27.998
+    ],
+    [
+     "ihrer",
+     27.998,
+     28.308
+    ],
+    [
+     "besten",
+     28.318,
+     28.628
+    ],
+    [
+     "Freundin",
+     28.638,
+     29.108
+    ],
+    [
+     "zum",
+     29.118,
+     29.348
+    ],
+    [
+     "Geburtstag.",
+     29.358,
+     30.012
+    ]
+   ]
+  },
+  {
+   "id": "d2",
+   "scene": 4,
+   "cap": "Zurück kommt ein Daumen, so wie letztes Jahr.",
+   "say": "Zurück kommt ein Daumen, so wie letztes Jahr.",
+   "score": 1.0,
+   "asr": "Zurück kommt ein Daumen, so wie letztes Jahr.",
+   "emph": [],
+   "start": 30.112,
+   "end": 32.909,
+   "words": [
+    [
+     "Zurück",
+     30.112,
+     30.422
+    ],
+    [
+     "kommt",
+     30.422,
+     30.732
+    ],
+    [
+     "ein",
+     30.742,
+     30.972
+    ],
+    [
+     "Daumen,",
+     30.982,
+     31.532
+    ],
+    [
+     "so",
+     31.702,
+     31.852
+    ],
+    [
+     "wie",
+     31.862,
+     32.092
+    ],
+    [
+     "letztes",
+     32.102,
+     32.572
+    ],
+    [
+     "Jahr.",
+     32.582,
+     32.909
+    ]
+   ]
+  },
+  {
+   "id": "d3",
+   "scene": 4,
+   "cap": "Gesehen haben sie sich seit vier Jahren nicht.",
+   "say": "Gesehen haben sie sich seit vier Jahren nicht.",
+   "score": 1.0,
+   "asr": "Gesehen haben sie sich seit vier Jahren nicht.",
+   "emph": [],
+   "start": 33.009,
+   "end": 35.499,
+   "words": [
+    [
+     "Gesehen",
+     33.009,
+     33.602
+    ],
+    [
+     "haben",
+     33.639,
+     33.799
+    ],
+    [
+     "sie",
+     33.799,
+     34.029
+    ],
+    [
+     "sich",
+     34.039,
+     34.199
+    ],
+    [
+     "seit",
+     34.199,
+     34.429
+    ],
+    [
+     "vier",
+     34.439,
+     34.749
+    ],
+    [
+     "Jahren",
+     34.759,
+     35.239
+    ],
+    [
+     "nicht.",
+     35.239,
+     35.498
+    ]
+   ]
+  },
+  {
+   "id": "d4",
+   "scene": 4,
+   "cap": "Eine Kollegin fragt sie jeden Monat, ob sie mitkommt.",
+   "say": "Eine Kollegin fragt sie jeden Monat, ob sie mitkommt.",
+   "score": 1.0,
+   "asr": "Eine Kollegin fragt sie jeden Monat, ob sie mitkommt.",
+   "emph": [],
+   "start": 35.599,
+   "end": 38.252,
+   "words": [
+    [
+     "Eine",
+     35.599,
+     35.749
+    ],
+    [
+     "Kollegin",
+     35.749,
+     36.219
+    ],
+    [
+     "fragt",
+     36.229,
+     36.619
+    ],
+    [
+     "sie",
+     36.629,
+     36.789
+    ],
+    [
+     "jeden",
+     36.789,
+     37.029
+    ],
+    [
+     "Monat,",
+     37.029,
+     37.299
+    ],
+    [
+     "ob",
+     37.349,
+     37.499
+    ],
+    [
+     "sie",
+     37.509,
+     37.739
+    ],
+    [
+     "mitkommt.",
+     37.749,
+     38.253
+    ]
+   ]
+  },
+  {
+   "id": "d5",
+   "scene": 4,
+   "cap": "Sie sagt ab, denn eine beste Freundin hat sie ja schon.",
+   "say": "Sie sagt ab, denn eine beste Freundin hat sie ja schon.",
+   "score": 1.0,
+   "asr": "Sie sagt ab, denn eine beste Freundin hat sie ja schon.",
+   "emph": [],
+   "start": 38.352,
+   "end": 41.694,
+   "words": [
+    [
+     "Sie",
+     38.352,
+     38.572
+    ],
+    [
+     "sagt",
+     38.582,
+     38.892
+    ],
+    [
+     "ab,",
+     38.982,
+     39.172
+    ],
+    [
+     "denn",
+     39.382,
+     39.612
+    ],
+    [
+     "eine",
+     39.702,
+     39.942
+    ],
+    [
+     "beste",
+     39.942,
+     40.342
+    ],
+    [
+     "Freundin",
+     40.342,
+     40.812
+    ],
+    [
+     "hat",
+     40.822,
+     40.982
+    ],
+    [
+     "sie",
+     40.982,
+     41.212
+    ],
+    [
+     "ja",
+     41.222,
+     41.372
+    ],
+    [
+     "schon.",
+     41.382,
+     41.652
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 5,
+   "cap": "Nichtstun fühlt sich harmloser an als ein Ende.",
+   "say": "Nichtstun fühlt sich harmloser an als ein Ende.",
+   "score": 1.0,
+   "asr": "Nichtstun fühlt sich harmloser an als ein Ende.",
+   "emph": [],
+   "start": 42.194,
+   "end": 45.196,
+   "words": [
+    [
+     "Nichtstun",
+     42.194,
+     42.894
+    ],
+    [
+     "fühlt",
+     42.984,
+     43.294
+    ],
+    [
+     "sich",
+     43.304,
+     43.464
+    ],
+    [
+     "harmloser",
+     43.464,
+     44.174
+    ],
+    [
+     "an",
+     44.184,
+     44.374
+    ],
+    [
+     "als",
+     44.424,
+     44.654
+    ],
+    [
+     "ein",
+     44.664,
+     44.824
+    ],
+    [
+     "Ende.",
+     44.824,
+     45.196
+    ]
+   ]
+  },
+  {
+   "id": "e2",
+   "scene": 5,
+   "cap": "Das hat sogar einen Namen: Unterlassungseffekt.",
+   "say": "Das hat sogar einen Namen: Unterlassungseffekt.",
+   "score": 1.0,
+   "asr": "Das hat sogar einen Namen, Unterlassungseffekt.",
+   "emph": [],
+   "start": 45.296,
+   "end": 48.201,
+   "words": [
+    [
+     "Das",
+     45.296,
+     45.356
+    ],
+    [
+     "hat",
+     45.366,
+     45.596
+    ],
+    [
+     "sogar",
+     45.606,
+     45.916
+    ],
+    [
+     "einen",
+     45.926,
+     46.166
+    ],
+    [
+     "Namen:",
+     46.166,
+     46.516
+    ],
+    [
+     "Unterlassungseffekt.",
+     46.806,
+     48.201
+    ]
+   ]
+  },
+  {
+   "id": "e3",
+   "scene": 5,
+   "cap": "Die Rechnung kommt trotzdem, nur ohne Datum.",
+   "say": "Die Rechnung kommt trotzdem, nur ohne Datum.",
+   "score": 1.0,
+   "asr": "Die Rechnung kommt trotzdem nur ohne Datum.",
+   "emph": [],
+   "start": 48.301,
+   "end": 50.97,
+   "words": [
+    [
+     "Die",
+     48.301,
+     48.361
+    ],
+    [
+     "Rechnung",
+     48.371,
+     49.011
+    ],
+    [
+     "kommt",
+     49.011,
+     49.241
+    ],
+    [
+     "trotzdem,",
+     49.251,
+     49.801
+    ],
+    [
+     "nur",
+     49.891,
+     50.051
+    ],
+    [
+     "ohne",
+     50.051,
+     50.401
+    ],
+    [
+     "Datum.",
+     50.451,
+     50.961
+    ]
+   ]
+  },
+  {
+   "id": "f1",
+   "scene": 6,
+   "cap": "In deinem Handy liegt ein Chat ganz weit unten.",
+   "say": "In deinem Handy liegt ein Chat ganz weit unten.",
+   "score": 1.0,
+   "asr": "In deinem Handy liegt ein Chat ganz weit unten.",
+   "emph": [],
+   "start": 51.47,
+   "end": 54.171,
+   "words": [
+    [
+     "In",
+     51.47,
+     51.53
+    ],
+    [
+     "deinem",
+     51.54,
+     52.01
+    ],
+    [
+     "Handy",
+     52.02,
+     52.33
+    ],
+    [
+     "liegt",
+     52.42,
+     52.73
+    ],
+    [
+     "ein",
+     52.74,
+     52.9
+    ],
+    [
+     "Chat",
+     52.9,
+     53.29
+    ],
+    [
+     "ganz",
+     53.3,
+     53.45
+    ],
+    [
+     "weit",
+     53.54,
+     53.77
+    ],
+    [
+     "unten.",
+     53.78,
+     54.172
+    ]
+   ]
+  },
+  {
+   "id": "f2",
+   "scene": 6,
+   "cap": "Du liest ihn nicht, und du löschst ihn nicht.",
+   "say": "Du liest ihn nicht, und du löschst ihn nicht.",
+   "score": 0.955,
+   "asr": "Du liest ihn nicht und du löst ihn nicht.",
+   "emph": [],
+   "start": 54.271,
+   "end": 56.486,
+   "words": [
+    [
+     "Du",
+     54.271,
+     54.331
+    ],
+    [
+     "liest",
+     54.341,
+     54.731
+    ],
+    [
+     "ihn",
+     54.741,
+     54.971
+    ],
+    [
+     "nicht,",
+     54.981,
+     55.221
+    ],
+    [
+     "und",
+     55.221,
+     55.381
+    ],
+    [
+     "du",
+     55.381,
+     55.531
+    ],
+    [
+     "löschst",
+     55.541,
+     55.971
+    ],
+    [
+     "ihn",
+     56.021,
+     56.251
+    ],
+    [
+     "nicht.",
+     56.261,
+     56.486
+    ]
+   ]
+  },
+  {
+   "id": "f3",
+   "scene": 6,
+   "cap": "Er ist schon auf dein drittes Handy mit umgezogen.",
+   "say": "Er ist schon auf dein drittes Handy mit umgezogen.",
+   "score": 1.0,
+   "asr": "Er ist schon auf dein drittes Handy mit umgezogen.",
+   "emph": [],
+   "start": 56.586,
+   "end": 59.308,
+   "words": [
+    [
+     "Er",
+     56.586,
+     56.646
+    ],
+    [
+     "ist",
+     56.816,
+     56.976
+    ],
+    [
+     "schon",
+     56.976,
+     57.206
+    ],
+    [
+     "auf",
+     57.216,
+     57.376
+    ],
+    [
+     "dein",
+     57.376,
+     57.616
+    ],
+    [
+     "drittes",
+     57.616,
+     58.016
+    ],
+    [
+     "Handy",
+     58.016,
+     58.326
+    ],
+    [
+     "mit",
+     58.416,
+     58.646
+    ],
+    [
+     "umgezogen.",
+     58.656,
+     59.308
+    ]
+   ]
+  },
+  {
+   "id": "g1",
+   "scene": 7,
+   "cap": "Heute ist Samstag, und er hebt die Bürste wieder hoch.",
+   "say": "Heute ist Samstag, und er hebt die Bürste wieder hoch.",
+   "score": 1.0,
+   "asr": "Heute ist Samstag und er hebt die Bürste wieder hoch.",
+   "emph": [],
+   "start": 59.808,
+   "end": 63.541,
+   "words": [
+    [
+     "Heute",
+     59.808,
+     60.161
+    ],
+    [
+     "ist",
+     60.198,
+     60.481
+    ],
+    [
+     "Samstag,",
+     60.518,
+     61.148
+    ],
+    [
+     "und",
+     61.398,
+     61.681
+    ],
+    [
+     "er",
+     61.718,
+     61.908
+    ],
+    [
+     "hebt",
+     61.958,
+     62.268
+    ],
+    [
+     "die",
+     62.358,
+     62.438
+    ],
+    [
+     "Bürste",
+     62.438,
+     62.918
+    ],
+    [
+     "wieder",
+     62.918,
+     63.238
+    ],
+    [
+     "hoch.",
+     63.238,
+     63.508
+    ]
+   ]
+  },
+  {
+   "id": "g2",
+   "scene": 7,
+   "cap": "Eigentlich haltet ihr beide niemanden mehr fest.",
+   "say": "Eigentlich haltet ihr beide niemanden mehr fest.",
+   "score": 1.0,
+   "asr": "Eigentlich haltet ihr beide niemanden mehr fest.",
+   "emph": [],
+   "start": 63.841,
+   "end": 66.237,
+   "words": [
+    [
+     "Eigentlich",
+     63.841,
+     64.231
+    ],
+    [
+     "haltet",
+     64.231,
+     64.701
+    ],
+    [
+     "ihr",
+     64.711,
+     64.871
+    ],
+    [
+     "beide",
+     64.871,
+     65.191
+    ],
+    [
+     "niemanden",
+     65.191,
+     65.671
+    ],
+    [
+     "mehr",
+     65.671,
+     65.911
+    ],
+    [
+     "fest.",
+     65.911,
+     66.237
+    ]
+   ]
+  },
+  {
+   "id": "g3",
+   "scene": 7,
+   "cap": "Ihr wartet darauf, dass es ohne euch aufhört.",
+   "say": "Ihr wartet darauf, dass es ohne euch aufhört.",
+   "score": 1.0,
+   "asr": "Ihr wartet darauf, dass es ohne euch aufhört.",
+   "emph": [],
+   "start": 66.337,
+   "end": 68.808,
+   "words": [
+    [
+     "Ihr",
+     66.337,
+     66.477
+    ],
+    [
+     "wartet",
+     66.487,
+     66.877
+    ],
+    [
+     "darauf,",
+     66.887,
+     67.197
+    ],
+    [
+     "dass",
+     67.287,
+     67.527
+    ],
+    [
+     "es",
+     67.527,
+     67.677
+    ],
+    [
+     "ohne",
+     67.687,
+     67.997
+    ],
+    [
+     "euch",
+     68.007,
+     68.237
+    ],
+    [
+     "aufhört.",
+     68.247,
+     68.808
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "scene": 8,
+   "cap": "Wem gehört das, was du immer wieder zurückstellst?",
+   "say": "Wem gehört das, was du immer wieder zurückstellst?",
+   "score": 1.0,
+   "asr": "Wem gehört das, was du immer wieder zurückstellst?",
+   "emph": [],
+   "start": 69.558,
+   "end": 72.103,
+   "words": [
+    [
+     "Wem",
+     69.558,
+     69.818
+    ],
+    [
+     "gehört",
+     69.868,
+     70.268
+    ],
+    [
+     "das,",
+     70.268,
+     70.445
+    ],
+    [
+     "was",
+     70.508,
+     70.668
+    ],
+    [
+     "du",
+     70.668,
+     70.818
+    ],
+    [
+     "immer",
+     70.828,
+     71.068
+    ],
+    [
+     "wieder",
+     71.068,
+     71.308
+    ],
+    [
+     "zurückstellst?",
+     71.308,
+     72.103
+    ]
+   ]
+  }
+ ]
+};
