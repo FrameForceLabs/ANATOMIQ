@@ -71,7 +71,7 @@ const AKZENT = '#FFB53D';
 // Untertitel Wort für Wort; das Signaturwort „Eigentlich“ leuchtet in der Akzentfarbe
 function untertitel(w) {
   if (!w) return ''; const sig = /^eigentlich/i.test(w);
-  return (sig ? licht('uGlow', 540, 868, 420, 150) : '') + `<text x="540" y="894" text-anchor="middle" font-size="${sig ? 108 : 84}" font-weight="800" letter-spacing="-1" fill="${sig ? AKZENT : '#fff'}" stroke="#120E14" stroke-width="18" stroke-linejoin="round" paint-order="stroke">${w}</text>`;
+  return (sig ? licht('uGlow', 540, 868, 420, 150) : '') + `<text x="540" y="894" text-anchor="middle" font-size="${sig ? 108 : w.length > 15 ? Math.round(1260 / w.length) : 84}" font-weight="800" letter-spacing="-1" fill="${sig ? AKZENT : '#fff'}" stroke="#120E14" stroke-width="18" stroke-linejoin="round" paint-order="stroke">${w}</text>`;
 }
 const marke = () => `<text x="547" y="1668" text-anchor="middle" font-size="34" font-weight="600" letter-spacing="14" fill="#fff" opacity=".34">EIGENTLICH</text>`;
 const rahmen = `<rect width="1080" height="1920" fill="url(#vig)"/>`;

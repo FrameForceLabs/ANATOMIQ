@@ -1,17 +1,17 @@
 # Graph Report - ANATOMIQ  (2026-12-22)
 
 ## Corpus Check
-- 241 files · ~419,692 words
+- 249 files · ~431,801 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 4 file(s) not represented in the graph (top: (none) 2, .otf 2)
 
 ## Summary
-- 2167 nodes · 3562 edges · 155 communities (117 shown, 38 thin omitted)
+- 2209 nodes · 3601 edges · 161 communities (120 shown, 41 thin omitted)
 - Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 26 edges (avg confidence: 0.85)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `3fcfcb80`
+- Built from commit: `04b7c4d0`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -156,6 +156,12 @@
 - szenen.js
 - film.js
 - schnitt.js
+- requisiten.js
+- folge03/szenen.js
+- folge02/szenen.js
+- fertig.sh
+- folge02/schnitt.js
+- folge03/schnitt.js
 
 ## God Nodes (most connected - your core abstractions)
 1. `el()` - 14 edges
@@ -184,7 +190,7 @@
 ## Import Cycles
 - None detected.
 
-## Communities (155 total, 38 thin omitted)
+## Communities (161 total, 41 thin omitted)
 
 ### Community 0 - "main.mjs"
 Cohesion: 0.11
@@ -279,16 +285,16 @@ Cohesion: 0.11
 Nodes (22): author, dependencies, @fontsource/ibm-plex-mono@^5.3.2, @fontsource/ibm-plex-sans-condensed@^5.3.1, @fontsource/ibm-plex-serif@^5.3.1, @ibm/plex-mono@^2.5.0, @ibm/plex-sans-condensed@^3.0.0, @ibm/plex-serif@^2.0.0 (+14 more)
 
 ### Community 28 - "json"
-Cohesion: 0.11
-Nodes (6): load(), load(), load(), load(), epmc(), load()
+Cohesion: 0.12
+Nodes (9): ausfuehren(), _get(), modelle(), verfuegbar(), load(), load(), load(), epmc() (+1 more)
 
 ### Community 29 - "stimme.py"
 Cohesion: 0.16
 Nodes (13): asr(), cap_words(), chain(), hint_ok(), line(), norm(), recognizer(), score() (+5 more)
 
 ### Community 30 - "re"
-Cohesion: 0.14
-Nodes (10): lufs(), run(), run(), run(), run(), run(), run(), run() (+2 more)
+Cohesion: 0.15
+Nodes (9): run(), run(), run(), run(), run(), run(), run(), run() (+1 more)
 
 ### Community 31 - "ref_path"
 Cohesion: 0.11
@@ -379,7 +385,7 @@ Cohesion: 0.18
 Nodes (7): { chromium }, fs, log, open(), src, tab(), wait()
 
 ### Community 54 - "geruest.py"
-Cohesion: 0.18
+Cohesion: 0.17
 Nodes (3): fit(), word_vars(), run()
 
 ### Community 55 - "check_pubmed.py"
@@ -542,10 +548,6 @@ Nodes (15): 1. Werkzeuge und Orte, 2. Start, Warteschlange und Anmeldung pro The
 Cohesion: 0.12
 Nodes (15): 1. Werkzeuge und Orte, 2. Start, Warteschlange und Anmeldung pro Thema, 3. Werkstatt laden (einmal pro Sitzung), 4. Pro Thema: anmelden und Projekt anlegen, 5. Pro Thema: die Schritte, 6. Abschluss (immer, auch nach Fehlern), a) Stimme, b) Übergabe (+7 more)
 
-### Community 124 - "os"
-Cohesion: 0.19
-Nodes (5): ausfuehren(), _get(), modelle(), verfuegbar(), pause_at()
-
 ### Community 125 - "Format „Eigentlich“: Themen, Hook und Spannungskette"
 Cohesion: 0.13
 Nodes (14): 1. Themenfeld, 2. Hook, 3. Spannungskette: Jeder Satz öffnet eine neue Frage, 4. Drei Nähe Stufen, 5. Satzprüfung (vor jedem finalen Skript), Die sechs Säulen, Format „Eigentlich“: Themen, Hook und Spannungskette, Grenzen (+6 more)
@@ -595,8 +597,8 @@ Cohesion: 0.25
 Nodes (7): Account „Eigentlich“, Bedeutung der Marke, Das Wort „eigentlich“, Endfrage und Markensatz, Identität, Produktion, Stimme
 
 ### Community 137 - "ton.py"
-Cohesion: 0.32
-Nodes (16): bp(), flt(), glocke(), herz(), klick(), klopf(), ns(), plus() (+8 more)
+Cohesion: 0.29
+Nodes (17): bp(), flt(), glocke(), herz(), klick(), klopf(), lufs(), ns() (+9 more)
 
 ### Community 138 - "fakten-prompt.v-before-kritik.md"
 Cohesion: 0.25
@@ -642,6 +644,10 @@ Nodes (3): Ergebnis, Stimmtest: neue Kanalstimme mit dem Kreatin-Text, Was hier 
 Cohesion: 0.50
 Nodes (3): Agent Animation – Arbeitsanleitung, Regeln, Schritte
 
+### Community 149 - "Ablauf für „Eigentlich“"
+Cohesion: 0.50
+Nodes (3): Ablage der fertigen Videos, Ablauf für „Eigentlich“, Stil
+
 ### Community 151 - "eigentlich/web/render.js"
 Cohesion: 0.20
 Nodes (6): { chromium }, fs, [ordner, was, ziel, ...rest], os, path, { spawn }
@@ -654,22 +660,34 @@ Nodes (5): BLASS, BRAUN, HELL, MANN, SZENEN
 Cohesion: 0.40
 Nodes (4): SCHNITT, SEG, WORTE, zeit()
 
+### Community 155 - "requisiten.js"
+Cohesion: 0.19
+Nodes (5): chatKopf(), datumChip(), schild(), text(), TON
+
+### Community 156 - "folge03/szenen.js"
+Cohesion: 0.17
+Nodes (7): falten, MUTTER, NACHBAR, SOHN, SZENEN, TOCHTER, VATER
+
+### Community 157 - "folge02/szenen.js"
+Cohesion: 0.20
+Nodes (4): ER, JULE, SIE, SZENEN
+
 ## Knowledge Gaps
 - **9 isolated node(s):** `HF_HOME`, `OMNIVOICE_ANALYTICS_DISABLED`, `OMNIVOICE_DATA_DIR`, `OMNIVOICE_DEVICE`, `OMNIVOICE_DIAGNOSTICS_DISABLED` (+4 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 1091 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **38 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 1126 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **41 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `verfuegbar()` connect `os` to `json`?**
-  _High betweenness centrality (0.002) - this node is a cross-community bridge._
+- **Why does `boom()` connect `mitochondrien/audio/sfx.py` to `numpy`?**
+  _High betweenness centrality (0.001) - this node is a cross-community bridge._
 - **What connects `HF_HOME`, `OMNIVOICE_ANALYTICS_DISABLED`, `OMNIVOICE_DATA_DIR` to the rest of the system?**
   _9 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `main.mjs` be split into smaller, more focused modules?**
   _Cohesion score 0.1054421768707483 - nodes in this community are weakly interconnected._
-- **Why does `boom()` connect `leber/audio/sfx.py` to `numpy`?**
-  _High betweenness centrality (0.001) - this node is a cross-community bridge._
+- **Why does `check_dossier()` connect `check_dossiers.py` to `re`?**
+  _High betweenness centrality (0.000) - this node is a cross-community bridge._
 - **Should `main_check.mjs` be split into smaller, more focused modules?**
   _Cohesion score 0.1054421768707483 - nodes in this community are weakly interconnected._
 - **Should `anabolika/web/kit.js` be split into smaller, more focused modules?**

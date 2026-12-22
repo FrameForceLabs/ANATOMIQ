@@ -47,18 +47,25 @@ E = {
  "nachricht": lambda: reihe(.9, [0], lambda: glocke(988)) + reihe(.9, [.1], lambda: glocke(1319)), "tippen": lambda: reihe(2.0, np.cumsum(rng.uniform(.06, .13, 19)), taste), "tippenkurz": lambda: reihe(.5, np.arange(0, .42, .07), taste),
  "loeschen": lambda: reihe(1.1, np.arange(0, 1, .045), lambda: klick(2900, .004)), "scrollen": lambda: reihe(2.8, np.cumsum(np.linspace(.03, .2, 23))[:23], lambda: klick(3400, .003)),
  "schalter": lambda: reihe(.3, [0, .045], lambda: plus(klick(2000, .008), .4 * klopf(150, .1, .02, 0))), "dunkel": lambda: weich(ton(70 - 22 * tt(1.6) / 1.6, tt(1.6)) + .5 * flt(ns(1.6 * SR), 160, "low"), .5, .8),
+ "klirr": lambda: reihe(.8, [0, .03], lambda: glocke(rng.uniform(2500, 3300), .7, .11) + .4 * glocke(rng.uniform(4200, 5200), .7, .06)), "schrubben": lambda: reihe(1.3, np.arange(0, 1.1, .2), lambda: wisch(.2, 1200, 6500)), "tropfen": lambda: reihe(.9, [0], lambda: weich(ton(900 + 900 * tt(.09) / .09, tt(.09)), .002, .05)) + reihe(.9, [.04], lambda: glocke(1500, .6, .08) * .3),
+ "vogel": lambda: reihe(1.5, [0, .16, .32, .8, .95], lambda: weich(ton(3000 + 900 * np.sin(2 * np.pi * 14 * tt(.12)), tt(.12)), .02, .05)), "rollen": lambda: weich(bp(ns(2.4 * SR), 120, 900) * (.65 + .35 * np.sign(np.sin(tt(2.4) * 2 * np.pi * 9))), .2, .9), "zaehlen": lambda: reihe(1.5, np.arange(0, 1.3, .32), lambda: plus(klick(2300, .01), .5 * klopf(210, .12, .02, 0))),
+ "knarren": lambda: weich(flt(np.sign(ton(62 + 40 * tt(.8), tt(.8))), [300, 1400], "band"), .1, .3), "seilfall": lambda: plus(wisch(.4, 400, 2500), np.pad(klopf(95, .3, .06, .7), (int(.2 * SR), 0))),
+ "vibrieren": lambda: reihe(2.2, [0, .75, 1.5], lambda: weich((ton(155, tt(.5)) + .5 * ton(310, tt(.5)) + .3 * ton(465, tt(.5))) * (.7 + .3 * np.sin(tt(.5) * 2 * np.pi * 26)), .03, .06)), "vibkurz": lambda: weich((ton(155, tt(.55)) + .5 * ton(310, tt(.55)) + .3 * ton(465, tt(.55))) * (.7 + .3 * np.sin(tt(.55) * 2 * np.pi * 26)), .03, .06),
+ "platsch": lambda: plus(wisch(.5, 500, 4000), np.pad(reihe(.5, [0, .09, .2], lambda: weich(ton(500 + 700 * tt(.08) / .08, tt(.08)), .005, .04) * .5), (int(.1 * SR), 0))), "ticken": lambda: reihe(1.7, np.arange(0, 1.6, .11), lambda: klick(2600, .008)), "stille": lambda: weich(ton(110 * np.exp(-tt(.9) * 1.4), tt(.9)), .02, .5),
  "herz": herz, "schritt": lambda: reihe(.8, [0, .36], lambda: klopf(88, .2, .04, .7)),
 }
 # Spitzenpegel je Geräusch in dB, dazu überall +4; die Stimme liegt bei -3 dB
-DB = dict(knack=-12, wisch=-22, plopp=-17, flackern=-18, treffer=-10, zettel=-17, laufen=-15, fenster=-18, kette=-22, bremse=-19, sturz=-8, seufzer=-12, schlag=-9, aermel=-20, piep=-23, tuerauf=-17, tuerzu=-9, senden=-20, frost=-21, stempel=-10, papier=-20, stift=-18, nachricht=-16, tippen=-17, tippenkurz=-17, loeschen=-19, scrollen=-21, schalter=-13, dunkel=-15, herz=-9, schritt=-15)
+DB = dict(knack=-12, wisch=-22, plopp=-17, flackern=-18, treffer=-10, zettel=-17, laufen=-15, fenster=-18, kette=-22, bremse=-19, sturz=-8, seufzer=-12, schlag=-9, aermel=-20, piep=-23, tuerauf=-17, tuerzu=-9, senden=-20, frost=-21, stempel=-10, papier=-20, stift=-18, nachricht=-16, tippen=-17, tippenkurz=-17, loeschen=-19, scrollen=-21, schalter=-13, dunkel=-15, herz=-9, schritt=-15, klirr=-15, schrubben=-19, tropfen=-15, vogel=-22, rollen=-19, zaehlen=-16, knarren=-20, seilfall=-13, vibrieren=-13, vibkurz=-13, platsch=-16, ticken=-17, stille=-14)
 spur = np.zeros((N, 2)); raum = np.zeros((N, 2))
 for c in K["effekte"]:
     g = E[c["art"]](); g = g / np.abs(g).max() * 10 ** ((DB[c["art"]] + 4) / 20) * c["laut"]; i = int(c["t"] * SR); g = g[:max(0, N - i)]; p = rng.uniform(-.2, .2)
     spur[i:i + len(g)] += np.stack([g * (1 - max(0, p)), g * (1 + min(0, p))], 1)
 def raumton(art, n):                                        # leise Umgebung je Szene (RMS in dB)
-    t = np.arange(n) / SR; w = [ns(n), ns(n)]; f = {"strasse": (90, 500, -42), "roentgen": (100, 240, -46), "praxis": (200, 900, -50), "nacht": (150, 700, -47), "abend": (300, 2500, -47), "kueche": (120, 700, -46), "laptop": (400, 1600, -48), "kopf": (50, 170, -40), "lampe": (90, 260, -46), "still": (150, 700, -54)}[art]
+    t = np.arange(n) / SR; w = [ns(n), ns(n)]; f = {"strasse": (90, 500, -42), "roentgen": (100, 240, -46), "praxis": (200, 900, -50), "nacht": (150, 700, -47), "abend": (300, 2500, -47), "kueche": (120, 700, -46), "laptop": (400, 1600, -48), "kopf": (50, 170, -40), "lampe": (90, 260, -46), "still": (150, 700, -54), "bad": (300, 1400, -50), "garten": (400, 2600, -46), "uhr": (150, 700, -52), "see": (200, 1100, -42), "wohnzimmer": (100, 500, -48)}[art]
     o = np.stack([bp(x, f[0], f[1]) for x in w], 1); o *= 10 ** (f[2] / 20) / np.sqrt((o ** 2).mean() + 1e-12)
     if art == "strasse": o += (.011 * flt(np.sign(ton(np.where((t % 1.5) < .75, 440, 585), t)), 900, "low"))[:, None]      # Martinshorn, weit weg
+    if art == "see": o *= (.6 + .4 * np.sin(2 * np.pi * t / 3.4))[:, None]                                                     # Wellen
+    if art in ("uhr", "wohnzimmer"): o += reihe(n / SR + 1, np.arange(.1, n / SR, .5), lambda: klick(2100, .006))[:n, None] * (.03 if art == "uhr" else .012)
     if art == "kueche": o += reihe(n / SR + 1, np.arange(.2, n / SR, 1.0), lambda: klick(2400, .006))[:n, None] * .02          # Küchenuhr
     if art in ("lampe", "roentgen"): o += (.0025 * (ton(100., t) + .5 * ton(200., t)))[:, None]
     return o

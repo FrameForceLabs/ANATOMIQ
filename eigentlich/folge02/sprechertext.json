@@ -1,0 +1,144 @@
+{
+ "titel": "Die zweite Zahnbürste",
+ "zeilen": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "text": "Zwei Zahnbürsten im Becher. Er wohnt seit drei Jahren allein.",
+   "hold": 0.2
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "text": "Jeden Samstag putzt er das Bad."
+  },
+  {
+   "id": "a2",
+   "scene": 1,
+   "text": "Er hebt ihre Bürste hoch, wischt darunter und stellt sie zurück.",
+   "hold": 0.2
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "text": "Er vermisst sie wohl noch."
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "text": "Im Frühling wollte sie es noch einmal versuchen."
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "text": "Er hat Nein gesagt.",
+   "hold": 0.35
+  },
+  {
+   "id": "c1",
+   "scene": 3,
+   "text": "Damals hatte sie den Koffer gepackt."
+  },
+  {
+   "id": "c2",
+   "scene": 3,
+   "text": "Er stand nur in der Tür und sah zu."
+  },
+  {
+   "id": "c3",
+   "scene": 3,
+   "text": "Die Bürste wäre das Erste, was er selbst beendet."
+  },
+  {
+   "id": "c4",
+   "scene": 3,
+   "text": "Solange sie dasteht, ist es ihm nur passiert.",
+   "hold": 0.25
+  },
+  {
+   "id": "d1",
+   "scene": 4,
+   "text": "Eine Frau gratuliert ihrer besten Freundin zum Geburtstag."
+  },
+  {
+   "id": "d2",
+   "scene": 4,
+   "text": "Zurück kommt ein Daumen, so wie letztes Jahr."
+  },
+  {
+   "id": "d3",
+   "scene": 4,
+   "text": "Gesehen haben sie sich seit vier Jahren nicht."
+  },
+  {
+   "id": "d4",
+   "scene": 4,
+   "text": "Eine Kollegin fragt sie jeden Monat, ob sie mitkommt."
+  },
+  {
+   "id": "d5",
+   "scene": 4,
+   "text": "Sie sagt ab, denn eine beste Freundin hat sie ja schon.",
+   "hold": 0.2
+  },
+  {
+   "id": "e1",
+   "scene": 5,
+   "text": "Nichtstun fühlt sich harmloser an als ein Ende."
+  },
+  {
+   "id": "e2",
+   "scene": 5,
+   "text": "Das hat sogar einen Namen: Unterlassungseffekt."
+  },
+  {
+   "id": "e3",
+   "scene": 5,
+   "text": "Die Rechnung kommt trotzdem, nur ohne Datum.",
+   "hold": 0.2
+  },
+  {
+   "id": "f1",
+   "scene": 6,
+   "text": "In deinem Handy liegt ein Chat ganz weit unten."
+  },
+  {
+   "id": "f2",
+   "scene": 6,
+   "text": "Du liest ihn nicht, und du löschst ihn nicht."
+  },
+  {
+   "id": "f3",
+   "scene": 6,
+   "text": "Er ist schon auf dein drittes Handy mit umgezogen.",
+   "hold": 0.2
+  },
+  {
+   "id": "g1",
+   "scene": 7,
+   "text": "Heute ist Samstag, und er hebt die Bürste wieder hoch.",
+   "hold": 0.2
+  },
+  {
+   "id": "g2",
+   "scene": 7,
+   "text": "Eigentlich haltet ihr beide niemanden mehr fest."
+  },
+  {
+   "id": "g3",
+   "scene": 7,
+   "text": "Ihr wartet darauf, dass es ohne euch aufhört.",
+   "hold": 0.45
+  },
+  {
+   "id": "k1",
+   "scene": 8,
+   "text": "Wem gehört das, was du immer wieder zurückstellst?"
+  }
+ ],
+ "aussprache": [
+  {
+   "wort": "Unterlassungseffekt"
+  }
+ ]
+}
