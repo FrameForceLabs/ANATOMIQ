@@ -42,5 +42,5 @@ Der Markensatz darf danach nur stehen, wenn er wirklich passt. Nicht in jedem Vi
 
 Diese Notizen ändern nichts an Bild, Stimme, Animation, Rendering oder Veröffentlichung.
 
-- **Stimme:** Der Account soll eine eigene Stimme bekommen, nicht die Kanalstimme von „Datenblatt Körper“. Vorlage ist die KI-Stimme des Nutzers aus einem Video, das er noch schickt. Musik und Geräusche werden daraus entfernt. Danach gilt diese Stimme für alle Videos des Accounts.
+- **Stimme:** Der Account soll eine eigene Stimme bekommen, die dann für alle seine Videos gilt, nicht die Kanalstimme von „Datenblatt Körper“. Sie ist noch nicht festgelegt. Bis der Nutzer eine Stimme freigibt, kein Video vertonen. Nie die Stimme eines fremden Accounts klonen.
 - **Bildstil:** Der Nutzer hat am 22.12.2026 Referenzbilder geschickt. Sie zeigen flache Vektorfiguren mit dünner Kontur, groß im Bild, meist von der Seite. Dazu kommen Hintergründe mit Farbverlauf und Lichtstimmung, einzelne leuchtende Akzente und Untertitel Wort für Wort in der Bildmitte, weiß mit dunkler Kontur. Selten steht eine große Zahl oder ein kurzes Schild im Bild. Nur den Stil als Richtung nehmen, keine Figuren, Szenen oder Logos daraus.
