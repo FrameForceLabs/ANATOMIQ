@@ -38,9 +38,19 @@ Gute Beispiele:
 Die Endfrage jedes Videos ist individuell und persönlich.
 Der Markensatz darf danach nur stehen, wenn er wirklich passt. Nicht in jedem Video erzwingen.
 
+## Stimme
+
+Alle Videos des Accounts sprechen mit der eigenen KI-Stimme des Nutzers: `raas-video/werkstatt/stimme/eigentlich.wav` mit den Einstellungen in `eigentlich.json`.
+Die Kanalstimme von „Datenblatt Körper“ hier nicht benutzen. Aufruf des Stimm-Werkzeugs:
+
+```
+python stimme.py --text <sprechertext.json> --out <projektordner> --ref eigentlich.wav --ref-json eigentlich.json
+```
+
+Der Befehl gilt für `raas-video/werkstatt/stimme/stimme.py`. Der Video-Skill `erklaer-video` nimmt von allein die andere Kanalstimme. Sein Sprecher kann außerdem keine Vorlage mit Text, `eigentlich.json` läuft dort also nicht unverändert. Das vor dem ersten Video lösen.
+
 ## Wünsche für die Produktion (noch nicht umgesetzt)
 
-Diese Notizen ändern nichts an Bild, Stimme, Animation, Rendering oder Veröffentlichung.
+Diese Notiz ändert nichts an Bild, Animation, Rendering oder Veröffentlichung.
 
-- **Stimme:** Der Account soll eine eigene Stimme bekommen, die dann für alle seine Videos gilt, nicht die Kanalstimme von „Datenblatt Körper“. Sie ist noch nicht festgelegt. Bis der Nutzer eine Stimme freigibt, kein Video vertonen. Nie die Stimme eines fremden Accounts klonen.
 - **Bildstil:** Der Nutzer hat am 22.12.2026 Referenzbilder geschickt. Sie zeigen flache Vektorfiguren mit dünner Kontur, groß im Bild, meist von der Seite. Dazu kommen Hintergründe mit Farbverlauf und Lichtstimmung, einzelne leuchtende Akzente und Untertitel Wort für Wort in der Bildmitte, weiß mit dunkler Kontur. Selten steht eine große Zahl oder ein kurzes Schild im Bild. Nur den Stil als Richtung nehmen, keine Figuren, Szenen oder Logos daraus.

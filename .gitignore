@@ -40,6 +40,7 @@ _gross.mp4
 # --- Audio-Zwischendateien; erlaubt sind nur Kanalstimme und Stimmvarianten ---
 *.wav
 !raas-video/werkstatt/stimme/kanalstimme.wav
+!raas-video/werkstatt/stimme/eigentlich.wav
 !raas-video/werkstatt/stimme/varianten/
 !raas-video/werkstatt/stimme/varianten/*.wav
 
