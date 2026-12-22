@@ -37,6 +37,19 @@ Die Pfade in `bauen.py` und `start.sh` zeigen auf den Arbeitsordner `/home/user/
 | 9 Testosteron nach Anabolika | 47,03 s | laut 4,9 s, ruhig 56,8 s |
 | 10 Abnehmspritze | 45,41 s | laut 6,5 s, ruhig 58,4 s |
 | 11 | 45,41 s | laut 6,5 s, ruhig 58,4 s |
+| 12 Gynäkomastie | 45,41 s | laut 6,5 s, ruhig 58,4 s |
+| 13 CK-Wert | 45,41 s | laut 6,5 s, ruhig 58,4 s |
+| 14 Lipoprotein(a) | 45,41 s | laut 6,5 s, ruhig 58,4 s |
+| 15 Muskelkater | 45,41 s | laut 6,5 s, ruhig 58,4 s |
+| 16 Ashwagandha | 45,41 s | laut 6,5 s, ruhig 58,4 s |
 
 Folge 10 war schon englisch; `f10.py` (statt `bauen.py`) setzt die richtige Schlussfrage und den Song-Takt.
 Der Song „two faced“ ist nicht im Repository und nicht in den Videos. Startsekunde und Wechsel stehen im Feld `musik`.
+
+## Folgen 12 bis 16 (Ordner `folgen12-16/`)
+
+Gleich auf Englisch geschrieben, nicht übersetzt. `texte12.py` enthält alle fünf Texte und erzeugt daraus die Themen- und Sprechtext-Dateien, `helfer.js` die gemeinsamen Zeichenhelfer, `<nr>_cells.js` die Zeichnung je Folge.
+
+1. `bash start.sh <nr> <vorher>`: alten Stand sichern, Folge anlegen, Text prüfen, Stimme starten.
+2. `bash probe.sh <nr>`: Zeichnung mit geschätzten Zeiten messen, während die Folge davor noch rechnet.
+3. `bash kette.sh <nr>`: auf die Stimme warten, Tafeln messen, Film rechnen und prüfen.

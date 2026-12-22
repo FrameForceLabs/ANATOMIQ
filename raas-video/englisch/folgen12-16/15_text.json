@@ -1,0 +1,246 @@
+{
+ "sprache": "en",
+ "videotitel": "Muscle Soreness: It’s Not Lactic Acid",
+ "zeilen": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "text": "Leg day was *two days* ago. So why does it hurt *now*?",
+   "q": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "h2",
+   "scene": 0,
+   "text": "One thing it's *not*: lactic acid.",
+   "q": [
+    3
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "text": "The myth: lactic acid gets *stuck* in your muscles and makes them sore.",
+   "q": [
+    3
+   ]
+  },
+  {
+   "id": "a2",
+   "scene": 1,
+   "text": "But lactate is long *gone* before the pain even starts.",
+   "q": [
+    3
+   ]
+  },
+  {
+   "id": "a3",
+   "scene": 1,
+   "text": "In a 1983 experiment, people ran *downhill*. Their lactate didn't rise, and they still got sore.",
+   "q": [
+    3,
+    7
+   ]
+  },
+  {
+   "id": "a4",
+   "scene": 1,
+   "text": "Running on the *flat* did raise lactate, but it didn't cause the soreness.",
+   "q": [
+    3,
+    7
+   ]
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "text": "The real trigger is *braking* work: the muscle works while it's being stretched.",
+   "q": [
+    1,
+    7
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "text": "Its tiniest building blocks, the sarcomeres, get stretched *unevenly*.",
+   "q": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "text": "*Unfamiliar* moves do it most, like running downhill.",
+   "q": [
+    1,
+    7
+   ]
+  },
+  {
+   "id": "c1",
+   "scene": 3,
+   "text": "And the pain? In rats, irritated muscle cells release *nerve growth factors*.",
+   "q": [
+    2
+   ]
+  },
+  {
+   "id": "c2",
+   "scene": 3,
+   "text": "They make pain fibers *oversensitive*. Pressure and movement hurt, but rest barely does.",
+   "q": [
+    2
+   ]
+  },
+  {
+   "id": "c3",
+   "scene": 3,
+   "text": "In humans too, one of these factors rises in the muscle after about a *day*.",
+   "q": [
+    2
+   ]
+  },
+  {
+   "id": "d1",
+   "scene": 4,
+   "text": "So is it *thousands* of tiny tears? Small damage does happen.",
+   "q": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "d2",
+   "scene": 4,
+   "text": "But in rats, soreness showed up even *without* visible damage.",
+   "q": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "d3",
+   "scene": 4,
+   "text": "How much is *nerves* and how much is *damage* in humans? Still unclear.",
+   "q": [
+    2
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 5,
+   "text": "What we *do* know is the timing: 12 to 24 hours without pain, then the *peak* after one to three days.",
+   "q": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "e2",
+   "scene": 5,
+   "text": "After about a *week*, it's usually gone.",
+   "q": [
+    2
+   ]
+  },
+  {
+   "id": "e3",
+   "scene": 5,
+   "text": "And when you repeat the same workout, it hurts *less*. That's the repeated bout effect.",
+   "q": [
+    4,
+    5
+   ]
+  },
+  {
+   "id": "f1",
+   "scene": 6,
+   "text": "Remember: Soreness is *not* lactic acid. And the second time, the same workout usually hurts *less*.",
+   "q": [
+    3,
+    4,
+    5
+   ],
+   "hold": 1.6
+  },
+  {
+   "id": "f2",
+   "scene": 6,
+   "text": "Which exercise makes you the *sorest*?",
+   "q": []
+  }
+ ],
+ "szenen": [
+  {
+   "scene": 0,
+   "kapitel": "Two days later",
+   "bild": "Oberschenkelmuskel, Kalender mit Trainingstag und Schmerztag.",
+   "einblendung": "Day 2: ouch"
+  },
+  {
+   "scene": 1,
+   "kapitel": "The lactic acid myth",
+   "bild": "Zeitachse: Laktat fällt früh, Schmerz kommt später; Läufer bergab und flach.",
+   "einblendung": "Lactic acid? No."
+  },
+  {
+   "scene": 2,
+   "kapitel": "Braking work",
+   "bild": "Hantel senken, Sarkomer-Kette ungleich gedehnt.",
+   "einblendung": "eccentric"
+  },
+  {
+   "scene": 3,
+   "kapitel": "Oversensitive nerves",
+   "bild": "Muskelzelle schickt Botenstoffe an Schmerzfaser; Etikett Ratte.",
+   "einblendung": "NGF & GDNF"
+  },
+  {
+   "scene": 4,
+   "kapitel": "Tiny tears?",
+   "bild": "Faser mit kleinen Schäden gegen intakte Faser mit gereiztem Nerv.",
+   "einblendung": "Not just tears"
+  },
+  {
+   "scene": 5,
+   "kapitel": "The timeline",
+   "bild": "Kurve über sieben Tage; erstes und zweites Mal.",
+   "einblendung": "Peak: 1 to 3 days"
+  },
+  {
+   "scene": 6,
+   "kapitel": "Remember",
+   "bild": "Laktat durchgestrichen, zweites Mal weniger.",
+   "einblendung": "Not lactic acid"
+  }
+ ],
+ "beschreibung": "Sore two days after leg day? Lactic acid is not the reason: in a 1983 experiment, downhill running caused soreness without a rise in lactate. Overstretched muscle fibers and oversensitive nerve endings are the better explanation, though the nerve part rests mostly on animal data. Repeat the workout and it usually hurts less. For education only: no instructions, no dosing, not medical advice.",
+ "tags": [
+  "doms",
+  "musclesoreness",
+  "legday",
+  "training",
+  "sciencefacts"
+ ],
+ "aussprache": [],
+ "vorsicht": [
+  "Die Nerven-Erklärung stützt sich vor allem auf Ratten- und Mausversuche.",
+  "Kein Satz, dass starker Muskelkater ein Zeichen für gutes Training ist.",
+  "Keine genaue Laktat-Abbauzeit nennen."
+ ],
+ "musik": {
+  "titel": "two faced · purc",
+  "bpm": 148,
+  "start": 45.41,
+  "einsatz": 4,
+  "ruhe": 36,
+  "anker": {
+   "a1": 4,
+   "e1": 36
+  }
+ }
+}

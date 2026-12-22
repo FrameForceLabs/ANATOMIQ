@@ -1,0 +1,219 @@
+{
+ "sprache": "en",
+ "videotitel": "Gyno: Why Steroids Can Grow Breast Tissue in Men",
+ "zeilen": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "text": "A *male* hormone, and a man grows *breast tissue*?",
+   "q": [
+    1
+   ]
+  },
+  {
+   "id": "h2",
+   "scene": 0,
+   "text": "It's called gynecomastia. And the key is a *ratio*.",
+   "q": [
+    1,
+    5
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "text": "Men make estrogen too. And most of it is made from *testosterone*.",
+   "q": [
+    1
+   ]
+  },
+  {
+   "id": "a2",
+   "scene": 1,
+   "text": "An enzyme called *aromatase* does that, mainly in fat, muscle and skin.",
+   "q": [
+    1,
+    5
+   ]
+  },
+  {
+   "id": "a3",
+   "scene": 1,
+   "text": "Normally, the body makes about *100 times* more androgen than estrogen.",
+   "q": [
+    1
+   ]
+  },
+  {
+   "id": "a4",
+   "scene": 1,
+   "text": "Add a lot of androgen from *outside*, and aromatase turns part of it into estrogen. So estrogen climbs too.",
+   "q": [
+    1
+   ]
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "text": "In breast tissue, it works like a *scale*: androgens hold growth back, estrogen drives it.",
+   "q": [
+    1,
+    5
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "text": "If the scale tips toward *estrogen*, a firm disc of gland tissue grows under the nipple.",
+   "q": [
+    1,
+    5
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "text": "That's *not* fat. Fat without extra gland tissue is called *pseudogynecomastia*.",
+   "q": [
+    1,
+    5
+   ]
+  },
+  {
+   "id": "c1",
+   "scene": 3,
+   "text": "Researchers surveyed 90 Norwegian men with at least a year of steroid use. *32* reported breast growth.",
+   "q": [
+    3
+   ]
+  },
+  {
+   "id": "c2",
+   "scene": 3,
+   "text": "But that's *self-reported*. It doesn't tell us how common it really is.",
+   "q": [
+    3
+   ]
+  },
+  {
+   "id": "c3",
+   "scene": 3,
+   "text": "In one Indian clinic, steroid use often stayed *hidden*: four percent in routine records, 39 percent after targeted questions.",
+   "q": [
+    4
+   ]
+  },
+  {
+   "id": "d1",
+   "scene": 4,
+   "text": "So does it go away when the steroids *stop*? Not always.",
+   "q": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "d2",
+   "scene": 4,
+   "text": "Fresh tissue can shrink back. But after about a *year*, it often scars, and then it rarely shrinks much.",
+   "q": [
+    1
+   ]
+  },
+  {
+   "id": "d3",
+   "scene": 4,
+   "text": "How often it stays after *steroids*? There are no solid numbers.",
+   "q": [
+    2
+   ]
+  },
+  {
+   "id": "d4",
+   "scene": 4,
+   "text": "And there can be *other* causes. So get it checked by a doctor.",
+   "q": [
+    1,
+    6
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 5,
+   "text": "Remember: It's the *ratio* that counts. And after about a year, breast tissue *rarely* goes away on its own.",
+   "q": [
+    1
+   ],
+   "hold": 1.6
+  },
+  {
+   "id": "e2",
+   "scene": 5,
+   "text": "Did you know the difference between *gland* and *fat*?",
+   "q": []
+  }
+ ],
+ "szenen": [
+  {
+   "scene": 0,
+   "kapitel": "Male, but breast tissue?",
+   "bild": "Oberkörper im Schnitt mit Drüsenkörper unter der Brustwarze, Testosteron daneben.",
+   "einblendung": "Testosterone → breast?"
+  },
+  {
+   "scene": 1,
+   "kapitel": "Aromatase",
+   "bild": "Testosteron geht in die Aromatase, Östradiol kommt heraus; Fett, Muskel, Haut; 100 zu 1.",
+   "einblendung": "Aromatase"
+  },
+  {
+   "scene": 2,
+   "kapitel": "The scale",
+   "bild": "Waage Androgen gegen Östrogen; Brust im Schnitt: Drüse gegen Fett.",
+   "einblendung": "Gland, not fat"
+  },
+  {
+   "scene": 3,
+   "kapitel": "What surveys show",
+   "bild": "90 Figuren, 32 hervorgehoben; zwei Säulen 4 und 39 Prozent.",
+   "einblendung": "32 of 90"
+  },
+  {
+   "scene": 4,
+   "kapitel": "Does it go away?",
+   "bild": "Zeitachse: frisches Gewebe, nach etwa einem Jahr Narbe; offene Akte, andere Ursachen.",
+   "einblendung": "After ~1 year: scar"
+  },
+  {
+   "scene": 5,
+   "kapitel": "Remember",
+   "bild": "Waage und Zeitachse.",
+   "einblendung": "Ratio + time"
+  }
+ ],
+ "beschreibung": "Why can a male hormone lead to breast tissue? The enzyme aromatase turns part of testosterone into estrogen. If estrogen outweighs androgen at the breast, gland tissue grows. In a survey, 32 of 90 long-term steroid users reported it (self-reported, not representative). After about a year the tissue often scars and rarely shrinks back. For education only: no instructions, no dosing, not medical advice.",
+ "tags": [
+  "gynecomastia",
+  "steroids",
+  "aromatase",
+  "hormones",
+  "sciencefacts"
+ ],
+ "aussprache": [],
+ "vorsicht": [
+  "Keine Häufigkeit bei Anabolika-Nutzern als repräsentativ darstellen.",
+  "Keine Rückbildungsrate nach Anabolika behaupten.",
+  "Keine Behandlungsempfehlungen; Abklärung gehört in ärztliche Hand."
+ ],
+ "musik": {
+  "titel": "two faced · purc",
+  "bpm": 148,
+  "start": 45.41,
+  "einsatz": 4,
+  "ruhe": 36,
+  "anker": {
+   "a1": 4,
+   "d1": 36
+  }
+ }
+}
