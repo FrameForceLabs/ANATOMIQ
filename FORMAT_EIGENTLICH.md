@@ -34,7 +34,7 @@ Jedes Thema gehört zu genau einer Säule.
 - Listen wie „5 Zeichen“
 - Diagnosen und Therapieversprechen
 - reine Wissensfragen
-- kopierte Tiergeschichten
+- kopierte Tiergeschichten (Ausnahme: Abschnitt 6)
 
 Ein psychologischer Begriff darf erst nach der Szene kommen und ist niemals das Thema selbst.
 
@@ -128,7 +128,7 @@ Kein Satz darf nur wiederholen, zusammenfassen oder überleiten.
 Nach der ersten Auflösung nicht zusammenfassen, sondern sofort die nächste Stufe mit einer neuen Szene öffnen.
 Jede Stufe beantwortet das Muster, erhöht aber Nähe und Kosten.
 
-Nur neue menschliche oder gegenständliche Szenen. Verboten sind die Schlange mit der Säge, das Wildpferd, der gekochte Frosch,
+Nur neue menschliche oder gegenständliche Szenen. Außerhalb der fünf Geschichten aus Abschnitt 6 sind verboten: die Schlange mit der Säge, das Wildpferd, der gekochte Frosch,
 der Elefant am Pflock, der Hecht an der Glasscheibe und alle anderen kopierten Geschichten von Kernwerte oder ähnlichen Accounts.
 
 ## 5. Satzprüfung (vor jedem finalen Skript)
@@ -141,3 +141,15 @@ Für jeden Satz ausfüllen:
 
 Steht bei „Öffnet“ nichts, den Satz löschen oder neu schreiben.
 Nur die Erkenntnis darf die Hauptfrage schließen. Die Endfrage öffnet danach eine persönliche Frage.
+
+## 6. Geschichten (ab Folge 4)
+
+Der Nutzer fand Folge 2 und 3 etwas langweilig und ohne roten Faden. Er hat danach fünf Geschichten ausdrücklich gewünscht:
+Frosch im Topf, Adler mit vierzig, zwei Bäume im Sturm, Python misst die Frau, Schlange gegen Säge mit Wildpferd.
+Skripte und Prüfungen stehen in `IDEEN_GESCHICHTEN.md`. Text und Zeichnungen sind eigene, nichts wird aus fremden Videos übernommen.
+
+- **Eine Geschichte je Video:** eine Hauptfigur, ein Problem, das mit jedem Satz größer wird. Sie ersetzt die Stufen 1 und 2 aus Abschnitt 4.
+- **Ein roter Faden im Bild:** ein Wert, der von Anfang bis Ende mitläuft (Grad, Tag, Monat, Meter, Kraft).
+- **Der Sprung zum Zuschauer:** Im letzten Drittel bekommt der Mensch denselben Wert, dieselbe Sprechblase oder denselben Gegenstand wie das Tier.
+- **Ein stiller Moment** vor der Wende. Danach darf es laut werden.
+- **Ehrlich bleiben:** Frosch, Adler, Python und Schlange sind Fabeln. Im Tierteil steht klein „Eine Fabel, keine Biologie“. Nie als Tatsache oder Studie ausgeben.

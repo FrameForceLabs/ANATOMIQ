@@ -9,7 +9,10 @@ Nur für den Account @eigentlich.gedacht. „Datenblatt Körper“ und der Skill
 5. **Film und Ton:** `./fertig.sh NN <arbeitsordner> "NN-Kurztitel"`. Der Arbeitsordner ist der `--out`-Ordner der Stimme. Das Skript rechnet Bild, Geräusche (`ton.py`, selbst erzeugt, **keine Musik**), das Original und die kleine Fassung für Drive. Mit `NUR_TON=1` bleibt das Bild, wie es ist.
 6. **Prüfen:** Stimme, Lautheit und Bögen ansehen, dann dem Nutzer schicken und in Drive ablegen.
 
-`web/figuren.js` enthält Figuren, Licht und Untertitel, `web/requisiten.js` Handy, Hände, Uhr und Schilder, `web/film.js` den Ablauf. Fertige Videos kommen nicht ins Repository.
+`web/figuren.js` enthält Figuren, Licht und Untertitel, `web/requisiten.js` Handy, Hände, Uhr und Schilder, `web/tiere.js` Tiere, Bäume und Wetter, `web/film.js` den Ablauf. Fertige Videos kommen nicht ins Repository.
+
+Für Geschichten (`FORMAT_EIGENTLICH.md`, Abschnitt 6) kennt `schnitt.js` drei weitere Felder, Muster ist `folge04/`:
+`faden` (Wert, der über den ganzen Film läuft; `ohne: 1` blendet ihn in einem Schnitt aus), `beben` (Bildwackeln auf einem Wort) und `fabel: 1` (kleine Zeile „Eine Fabel, keine Biologie“).
 
 ## Ablage der fertigen Videos
 

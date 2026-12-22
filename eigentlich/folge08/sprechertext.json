@@ -1,0 +1,125 @@
+{
+ "titel": "Die Schlange und die Säge",
+ "zeilen": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "text": "Die Säge hat sich nie bewegt. Trotzdem ist die Schlange tot.",
+   "hold": 0.4
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "text": "Es beginnt mit einem winzigen Schnitt.",
+   "hold": 0.1
+  },
+  {
+   "id": "a2",
+   "scene": 1,
+   "text": "Ein Tropfen Blut. Die Tür steht offen.",
+   "hold": 0.2
+  },
+  {
+   "id": "a3",
+   "scene": 1,
+   "text": "Sie könnte weiterkriechen. Sie dreht um.",
+   "hold": 0.4
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "text": "Sie beißt in das Blatt. Jetzt blutet auch ihr Maul.",
+   "hold": 0.2
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "text": "Für sie heißt das: Die Säge wehrt sich.",
+   "hold": 0.3
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "text": "Also wickelt sie sich darum und drückt zu.",
+   "hold": 0.25
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "text": "Je fester sie drückt, desto tiefer schneidet es.",
+   "hold": 0.1
+  },
+  {
+   "id": "b5",
+   "scene": 2,
+   "text": "Je tiefer es schneidet, desto fester drückt sie.",
+   "hold": 0.5
+  },
+  {
+   "id": "b6",
+   "scene": 2,
+   "text": "Die Säge liegt einfach nur da.",
+   "hold": 0.9
+  },
+  {
+   "id": "c1",
+   "scene": 3,
+   "text": "Ein Wildpferd tritt in einen Dorn und rennt los.",
+   "hold": 0.1
+  },
+  {
+   "id": "c2",
+   "scene": 3,
+   "text": "Es rennt vor dem Schmerz davon, bis es zusammenbricht.",
+   "hold": 0.3
+  },
+  {
+   "id": "c3",
+   "scene": 3,
+   "text": "Der Dorn war klein. Das Rennen hat es umgebracht.",
+   "hold": 0.4
+  },
+  {
+   "id": "d1",
+   "scene": 4,
+   "text": "Dreiundzwanzig Uhr. Unter deinem Bild steht ein Kommentar.",
+   "hold": 0.1
+  },
+  {
+   "id": "d2",
+   "scene": 4,
+   "text": "Vier Wörter, von einem Fremden.",
+   "hold": 0.2
+  },
+  {
+   "id": "d3",
+   "scene": 4,
+   "text": "Du könntest das Handy weglegen. Du antwortest.",
+   "hold": 0.35
+  },
+  {
+   "id": "d4",
+   "scene": 4,
+   "text": "Ein Uhr. Du liest seine Antwort zum neunten Mal.",
+   "hold": 0.15
+  },
+  {
+   "id": "d5",
+   "scene": 4,
+   "text": "Drei Uhr. Er schläft längst. Du drückst noch zu.",
+   "hold": 0.5
+  },
+  {
+   "id": "e1",
+   "scene": 5,
+   "text": "Eigentlich hat er dich nur einmal geschnitten.",
+   "hold": 0.6
+  },
+  {
+   "id": "k1",
+   "scene": 7,
+   "text": "Welche Säge hältst du gerade fest?"
+  }
+ ],
+ "aussprache": []
+}

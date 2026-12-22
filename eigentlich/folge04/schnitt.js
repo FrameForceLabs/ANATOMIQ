@@ -1,0 +1,37 @@
+// Folge 4 „Der Frosch im Topf“. Aufbau siehe folge01/schnitt.js; faden = Temperatur, die über den ganzen Film mitläuft.
+const thermo = (g, z) => { const h = 470 * Math.max(0, Math.min(1, (g - 15) / 32)); return `<g>${kasten(84, 196, 56, 520, 28, '#120E14CC', 0)}${kasten(98, 706 - h, 28, h + 10, 14, GF(g), 0)}<circle cx="112" cy="736" r="46" fill="#120E14CC"/><circle cx="112" cy="736" r="34" fill="${GF(g)}"/></g>` + zahl(z || Math.round(g) + '°', '', GF(g), 190 + 70 * HEISS(g), 350); };
+const FOLGE = {
+  anzeige: {}, ende: ['k1', 'ende', 1.5],
+  faden: { stellen: [[null, 20], [['a2', 0], 25], [['a3', 0], 30], [['b1', 0], 35], [['b2', 0], 40], [['b4', 0], 45], [['d1', 0], 20, .5], [['d2', 0], 25], [['d3', 0], 30], [['d4', 0], 35], [['d5', 0], 40], [['e1', 0], 43]], zeige: (g, t, s) => s.s === 'leer' ? thermo(31 + 9 * Math.sin(t * 1.7), '?°') : thermo(g) },
+  beben: [[['a2', 0], 7], [['a3', 0], 9], [['b1', 0], 12], [['b2', 0], 15], [['b4', 0], 24], [['c1', 0, .4], 16], [['c2', 0, .05], 12], [['d2', 0], 7], [['d3', 0], 9], [['d4', 0], 12], [['d5', 0], 15]],
+  schnitt: [
+    { s: 'topf', raum: 'kochen1', fabel: 1, kam: [[540, 960, 1.0], [540, 975, 1.16]], c: { rand: ['h1', 0, -9] } },
+    { ab: ['h1', 5], s: 'topf', raum: 'kochen1', fabel: 1, kam: [[540, 1160, 1.75], [540, 1165, 1.9]] },
+    { ab: ['a1', 0], s: 'topf', raum: 'kochen1', fabel: 1, kam: [[540, 960, 1.0], [540, 1000, 1.06]] },
+    { ab: ['a2', 0], s: 'topf', raum: 'kochen1', fabel: 1, kam: [[540, 985, 1.14], [540, 985, 1.24]] },
+    { ab: ['a3', 0], s: 'topf', raum: 'kochen2', fabel: 1, kam: [[540, 985, 1.28], [540, 985, 1.42]] },
+    { ab: ['a4', 0], s: 'topf', raum: 'kochen2', fabel: 1, kam: [[540, 975, 1.3], [540, 975, 1.36]], c: { denkt: ['a4', 0] } },
+    { ab: ['b1', 0], s: 'topf', raum: 'kochen2', fabel: 1, kam: [[540, 1000, 1.05], [560, 980, 1.02]], c: { rand: ['b1', 1] } },
+    { ab: ['b2', 0], s: 'topf', raum: 'kochen3', fabel: 1, kam: [[540, 985, 1.4], [540, 985, 1.55]], c: { will: ['b2', 3, .1] } },
+    { ab: ['b3', 0], s: 'topf', raum: 'kochen3', fabel: 1, kam: [[540, 1200, 1.6], [540, 1220, 1.75]], c: { will: ['b3', 0, -3] } },
+    { ab: ['b4', 0], s: 'topf', raum: 'kochen3', fabel: 1, kam: [[540, 985, 1.5], [540, 960, 1.0]], c: { tot: ['b4', 0, .1] } },
+    { ab: ['c1', 0], s: 'zweiter', raum: 'kochen3', fabel: 1, kam: [[540, 960, 1.0], [540, 1040, 1.1]], c: { faellt: ['c1', 3] } },
+    { ab: ['c2', 0], s: 'zweiter', raum: 'kochen3', fabel: 1, kam: [[540, 1000, 1.05], [560, 960, 1.0]], c: { faellt: ['c1', 3], raus: ['c2', 0, .25] } },
+    { ab: ['c3', 0], s: 'vergleich', raum: 'still', ohne: 1, fabel: 1, c: { sofort: ['c3', 4] } },
+    { ab: ['d1', 0], s: 'mensch', raum: 'kochen1', kam: [[500, 945, 1.3], [520, 945, 1.12]], c: { ding: 'miete', da: ['d1', 3] } },
+    { ab: ['d2', 0], s: 'mensch', raum: 'kochen1', kam: [[520, 945, 1.14], [520, 945, 1.22]], c: { ding: 'einkauf', da: ['d2', 3] } },
+    { ab: ['d3', 0], s: 'mensch', raum: 'kochen2', kam: [[520, 945, 1.24], [520, 945, 1.32]], c: { ding: 'gehalt', da: ['d3', 2] } },
+    { ab: ['d4', 0], s: 'mensch', raum: 'kochen2', kam: [[510, 945, 1.32], [510, 945, 1.4]], c: { ding: 'urlaub', da: ['d4', 2] } },
+    { ab: ['d5', 0], s: 'mensch', raum: 'kochen3', kam: [[510, 945, 1.4], [500, 945, 1.5]], c: { ding: 'kasse', da: ['d5', 2] } },
+    { ab: ['e1', 0], s: 'mensch', raum: 'kochen3', kam: [[500, 925, 2.1], [500, 925, 2.3]], c: { denkt: ['e1', 3] } },
+    { ab: ['e2', 0], s: 'skala', raum: 'still', ohne: 1, c: { steigt: ['e2', 1] } },
+    { ab: ['k1', 0], s: 'leer', raum: 'kochen2', kam: [[540, 1100, 1.2], [500, 1120, 1.4]] },
+  ],
+  klang: [
+    [['h1', 5], 'blubb', .8], [['a1', 0], 'tropfen', .7], [['a2', 0], 'treffer', .7], [['a2', 0, .1], 'blubb', .7], [['a3', 0], 'treffer', .85], [['a4', 0], 'plopp', .7],
+    [['b1', 0], 'treffer', 1], [['b1', 1], 'wisch', .6], [['b1', 6], 'zug', .6], [['b2', 0], 'treffer', 1.1], [['b2', 3, .1], 'sprung', .8], [['b2', 3, .3], 'platsch', 1], [['b2', 3, .75], 'platsch', .6], [['b3', 1], 'herz', .8],
+    [['b4', 0], 'schlag', 1.1], [['b4', 0, .5], 'dunkel', 1], [['c1', 3], 'wisch', .8], [['c1', 3, .4], 'platsch', 1.3], [['c1', 3, .42], 'zisch', 1], [['c2', 0, .25], 'sprung', 1.3], [['c2', 0, .3], 'platsch', .9], [['c3', 4], 'stempel', .9],
+    [['d1', 0], 'schalter', .8], [['d1', 3], 'papier', 1], [['d2', 0], 'treffer', .7], [['d2', 3], 'papier', 1], [['d3', 0], 'treffer', .85], [['d3', 2], 'stempel', .7], [['d4', 0], 'treffer', 1], [['d4', 2], 'stempel', .8], [['d5', 0], 'treffer', 1.1], [['d5', 2], 'piep', .8], [['d5', 2, .95], 'wisch', .8],
+    [['e1', 3], 'plopp', .8], [['e2', 1], 'zaehlen', 1], [['e2', 1, 1.4], 'treffer', .8], [['k1', 1], 'blubb', .8], [['k1', 'ende', .5], 'zisch', .7],
+  ],
+};

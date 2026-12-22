@@ -36,7 +36,7 @@ const HAAR = {
 // Kopf im Profil, Ursprung = Halsansatz
 function kopf(o) {
   const h = o.haut, m = o.mono, H = 'M-52,14 C-92,-24 -112,-86 -106,-134 C-98,-208 -44,-242 10,-240 C66,-238 100,-206 102,-160 C102,-142 104,-128 112,-114 L134,-82 C137,-74 130,-69 114,-69 L112,-58 C119,-54 119,-47 109,-43 C117,-38 116,-30 107,-25 C108,2 88,18 58,18 C40,18 28,16 18,26 Z';
-  if (m) return form(H + (o.haar ? HAAR[o.haar] : ''), m);
+  if (m) return form(H, m) + (o.haar ? form(HAAR[o.haar], m) : '');
   const mund = { ernst: strich('M108,-42 C98,-44 88,-42 80,-38', '#4A1F1A', 5), auf: oval(98, -42, 13, 11, '#4A1512'), traurig: strich('M108,-38 C98,-48 88,-46 82,-36', '#4A1F1A', 5), laecheln: strich('M108,-46 C100,-34 86,-34 76,-42', '#4A1F1A', 5) }[o.mund || 'ernst'];
   const zu = o.auge === 'zu', auge = zu ? strich('M54,-118 C64,-108 78,-108 88,-116', '#2A1512', 6)
     : oval(72, -118, 17, o.auge === 'muede' ? 13 : 19, '#FFF9F0') + oval(79 + (o.blick || 0), -116, 9.5, 11, '#2A1512') + oval(82 + (o.blick || 0), -121, 3, 3, '#fff') + (o.auge === 'muede' ? form('M50,-120 C56,-142 90,-142 94,-120 Z', h.d) : '') + strich('M53,-124 C62,-140 84,-140 92,-124', '#2A1512', 5);
