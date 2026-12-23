@@ -1,1 +1,845 @@
-window.TIMING={"total": 59.51500000000011, "segments": [{"id": "h1", "scene": 0, "text": "Er konnte perfekt laufen. Bis ihn jemand fragte, wie.", "start": 0.1, "end": 3.745, "words": [["Er", 0.1, 0.3], ["konnte", 0.3, 0.72], ["perfekt", 0.72, 1.195], ["laufen.", 1.195, 1.67], ["Bis", 1.85, 2.105], ["ihn", 2.105, 2.36], ["jemand", 2.36, 2.78], ["fragte,", 2.78, 3.255], ["wie.", 3.255, 3.565]]}, {"id": "a1", "scene": 1, "text": "Ein Tausendfüßler tanzt über den Waldboden.", "start": 4.315, "end": 7.125, "words": [["Ein", 4.315, 4.57], ["Tausendfüßler", 4.57, 5.375], ["tanzt", 5.375, 5.74], ["über", 5.74, 6.05], ["den", 6.05, 6.305], ["Waldboden.", 6.305, 6.945]]}, {"id": "a2", "scene": 1, "text": "Alle Beine im Takt. Er denkt keine Sekunde nach.", "start": 7.545, "end": 10.914999999999997, "words": [["Alle", 7.545, 7.855], ["Beine", 7.855, 8.22], ["im", 8.22, 8.42], ["Takt.", 8.42, 8.785], ["Er", 8.965, 9.165], ["denkt", 9.165, 9.53], ["keine", 9.53, 9.895], ["Sekunde", 9.895, 10.37], ["nach.", 10.37, 10.735]]}, {"id": "a3", "scene": 1, "text": "Dann hockt da ein Frosch.", "start": 11.484999999999998, "end": 13.269999999999998, "words": [["Dann", 11.485, 11.795], ["hockt", 11.795, 12.16], ["da", 12.16, 12.36], ["ein", 12.36, 12.615], ["Frosch.", 12.615, 13.09]]}, {"id": "a4", "scene": 1, "text": "„Welches Bein setzt du eigentlich zuerst?“", "start": 13.739999999999998, "end": 16.494999999999997, "words": [["„Welches", 13.74, 14.27], ["Bein", 14.27, 14.58], ["setzt", 14.58, 14.945], ["du", 14.945, 15.145], ["eigentlich", 15.145, 15.785], ["zuerst?“", 15.785, 16.315]]}, {"id": "b1", "scene": 2, "text": "Er überlegt. Das linke? Das siebte?", "start": 17.214999999999996, "end": 19.584999999999997, "words": [["Er", 17.215, 17.415], ["überlegt.", 17.415, 18.0], ["Das", 18.18, 18.435], ["linke?", 18.435, 18.855], ["Das", 18.855, 19.11], ["siebte?", 19.11, 19.585]]}, {"id": "b2", "scene": 2, "text": "Er zählt mit. Beim zehnten Schritt stolpert er.", "start": 20.054999999999996, "end": 23.334999999999994, "words": [["Er", 20.055, 20.255], ["zählt", 20.255, 20.62], ["mit.", 20.62, 20.93], ["Beim", 21.11, 21.42], ["zehnten", 21.42, 21.895], ["Schritt", 21.895, 22.37], ["stolpert", 22.37, 22.9], ["er.", 22.9, 23.155]]}, {"id": "b3", "scene": 2, "text": "Er fängt von vorne an. Jetzt verknoten sich zwei.", "start": 23.804999999999993, "end": 27.229999999999983, "words": [["Er", 23.805, 24.005], ["fängt", 24.005, 24.37], ["von", 24.37, 24.625], ["vorne", 24.625, 24.99], ["an.", 24.99, 25.245], ["Jetzt", 25.425, 25.79], ["verknoten", 25.79, 26.375], ["sich", 26.375, 26.685], ["zwei.", 26.685, 27.05]]}, {"id": "b4", "scene": 2, "text": "Er schaut noch genauer hin. Und keines bewegt sich mehr.", "start": 27.749999999999982, "end": 31.594999999999985, "words": [["Er", 27.75, 27.95], ["schaut", 27.95, 28.37], ["noch", 28.37, 28.68], ["genauer", 28.68, 29.155], ["hin.", 29.155, 29.465], ["Und", 29.645, 29.9], ["keines", 29.9, 30.32], ["bewegt", 30.32, 30.74], ["sich", 30.74, 31.05], ["mehr.", 31.05, 31.415]]}, {"id": "d1", "scene": 3, "text": "Das heißt Overthinking. Dein Kopf übernimmt, was du längst kannst.", "start": 32.414999999999985, "end": 36.81, "words": [["Das", 32.415, 32.67], ["heißt", 32.67, 33.035], ["Overthinking.", 33.035, 33.84], ["Dein", 34.02, 34.33], ["Kopf", 34.33, 34.64], ["übernimmt,", 34.64, 35.28], ["was", 35.28, 35.535], ["du", 35.535, 35.735], ["längst", 35.735, 36.155], ["kannst.", 36.155, 36.63]]}, {"id": "c1", "scene": 4, "text": "Du tippst eine Nachricht an jemanden, den du magst. Und löschst sie zum fünften Mal.", "start": 37.43, "end": 42.99000000000003, "words": [["Du", 37.43, 37.63], ["tippst", 37.63, 38.05], ["eine", 38.05, 38.36], ["Nachricht", 38.36, 38.945], ["an", 38.945, 39.145], ["jemanden,", 39.145, 39.73], ["den", 39.73, 39.985], ["du", 39.985, 40.185], ["magst.", 40.185, 40.605], ["Und", 40.785, 41.04], ["löschst", 41.04, 41.515], ["sie", 41.515, 41.77], ["zum", 41.77, 42.025], ["fünften", 42.025, 42.5], ["Mal.", 42.5, 42.81]]}, {"id": "c2", "scene": 4, "text": "Als Kind bist du einfach Rad gefahren. Bis jemand rief: Pass auf!", "start": 43.51000000000003, "end": 47.74000000000006, "words": [["Als", 43.51, 43.765], ["Kind", 43.765, 44.075], ["bist", 44.075, 44.385], ["du", 44.385, 44.585], ["einfach", 44.585, 45.06], ["Rad", 45.06, 45.315], ["gefahren.", 45.315, 45.9], ["Bis", 46.08, 46.335], ["jemand", 46.335, 46.755], ["rief:", 46.755, 47.12], ["Pass", 47.12, 47.43], ["auf!", 47.43, 47.74]]}, {"id": "c3", "scene": 4, "text": "Nachts willst du unbedingt einschlafen. Und bist so wach wie nie.", "start": 48.26000000000006, "end": 52.63500000000008, "words": [["Nachts", 48.26, 48.68], ["willst", 48.68, 49.1], ["du", 49.1, 49.3], ["unbedingt", 49.3, 49.885], ["einschlafen.", 49.885, 50.635], ["Und", 50.815, 51.07], ["bist", 51.07, 51.38], ["so", 51.38, 51.58], ["wach", 51.58, 51.89], ["wie", 51.89, 52.145], ["nie.", 52.145, 52.455]]}, {"id": "e1", "scene": 5, "text": "Eigentlich weißt du längst, wie es geht.", "start": 53.305000000000085, "end": 55.9850000000001, "words": [["Eigentlich", 53.305, 53.945], ["weißt", 53.945, 54.31], ["du", 54.31, 54.51], ["längst,", 54.51, 54.985], ["wie", 54.985, 55.24], ["es", 55.24, 55.44], ["geht.", 55.44, 55.805]]}, {"id": "k1", "scene": 6, "text": "Warum zählst du noch jeden Schritt?", "start": 56.605000000000096, "end": 58.79500000000011, "words": [["Warum", 56.605, 56.97], ["zählst", 56.97, 57.39], ["du", 57.39, 57.59], ["noch", 57.59, 57.9], ["jeden", 57.9, 58.265], ["Schritt?", 58.265, 58.795]]}]};
+window.TIMING={
+ "total": 57.151,
+ "segments": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "cap": "Er konnte perfekt laufen. Bis ihn jemand fragte, wie.",
+   "say": "Er konnte perfekt laufen. Bis ihn jemand fragte, wie.",
+   "score": 1.0,
+   "asr": "Er konnte perfekt laufen. Bis ihn jemand fragte, wie?",
+   "emph": [],
+   "start": 0.12,
+   "end": 3.879,
+   "words": [
+    [
+     "Er",
+     0.12,
+     0.18
+    ],
+    [
+     "konnte",
+     0.19,
+     0.66
+    ],
+    [
+     "perfekt",
+     0.67,
+     1.15
+    ],
+    [
+     "laufen.",
+     1.15,
+     1.7
+    ],
+    [
+     "Bis",
+     1.95,
+     2.22
+    ],
+    [
+     "ihn",
+     2.27,
+     2.43
+    ],
+    [
+     "jemand",
+     2.43,
+     2.75
+    ],
+    [
+     "fragte,",
+     2.75,
+     3.22
+    ],
+    [
+     "wie.",
+     3.39,
+     3.62
+    ]
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "cap": "Ein Tausendfüßler tanzt über den Waldboden.",
+   "say": "Ein Tausendfüßler tanzt über den Waldboden.",
+   "score": 1.0,
+   "asr": "Ein Tausendfüßler tanzt über den Waldboden.",
+   "emph": [],
+   "start": 4.529,
+   "end": 7.211,
+   "words": [
+    [
+     "Ein",
+     4.529,
+     4.589
+    ],
+    [
+     "Tausendfüßler",
+     4.599,
+     5.719
+    ],
+    [
+     "tanzt",
+     5.719,
+     6.109
+    ],
+    [
+     "über",
+     6.119,
+     6.279
+    ],
+    [
+     "den",
+     6.279,
+     6.439
+    ],
+    [
+     "Waldboden.",
+     6.439,
+     7.211
+    ]
+   ]
+  },
+  {
+   "id": "a2",
+   "scene": 1,
+   "cap": "Alle Beine im Takt. Er denkt keine Sekunde nach.",
+   "say": "Alle Beine im Takt. Er denkt keine Sekunde nach.",
+   "score": 1.0,
+   "asr": "Alle Beine im Takt, er denkt keine Sekunde nach.",
+   "emph": [],
+   "start": 7.511,
+   "end": 10.702,
+   "words": [
+    [
+     "Alle",
+     7.511,
+     7.731
+    ],
+    [
+     "Beine",
+     7.741,
+     8.211
+    ],
+    [
+     "im",
+     8.221,
+     8.371
+    ],
+    [
+     "Takt.",
+     8.381,
+     8.691
+    ],
+    [
+     "Er",
+     8.941,
+     9.091
+    ],
+    [
+     "denkt",
+     9.101,
+     9.531
+    ],
+    [
+     "keine",
+     9.581,
+     9.821
+    ],
+    [
+     "Sekunde",
+     9.821,
+     10.381
+    ],
+    [
+     "nach.",
+     10.381,
+     10.691
+    ]
+   ]
+  },
+  {
+   "id": "a3",
+   "scene": 1,
+   "cap": "Dann hockt da ein Frosch.",
+   "say": "Dann hockt da ein Frosch.",
+   "score": 1.0,
+   "asr": "Dann hockt da ein Frosch.",
+   "emph": [],
+   "start": 11.152,
+   "end": 12.615,
+   "words": [
+    [
+     "Dann",
+     11.152,
+     11.372
+    ],
+    [
+     "hockt",
+     11.382,
+     11.772
+    ],
+    [
+     "da",
+     11.782,
+     11.932
+    ],
+    [
+     "ein",
+     11.942,
+     12.102
+    ],
+    [
+     "Frosch.",
+     12.102,
+     12.615
+    ]
+   ]
+  },
+  {
+   "id": "a4",
+   "scene": 1,
+   "cap": "„Welches Bein setzt du eigentlich zuerst?“",
+   "say": "„Welches Bein setzt du eigentlich zuerst?“",
+   "score": 1.0,
+   "asr": "Welches Bein setzt du eigentlich zuerst?",
+   "emph": [],
+   "start": 12.965,
+   "end": 15.237,
+   "words": [
+    [
+     "„Welches",
+     12.965,
+     13.355
+    ],
+    [
+     "Bein",
+     13.355,
+     13.745
+    ],
+    [
+     "setzt",
+     13.755,
+     13.995
+    ],
+    [
+     "du",
+     13.995,
+     14.185
+    ],
+    [
+     "eigentlich",
+     14.235,
+     14.635
+    ],
+    [
+     "zuerst?“",
+     14.635,
+     15.237
+    ]
+   ]
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "cap": "Er überlegt. Das linke? Das siebte?",
+   "say": "Er überlegt. Das linke? Das siebte?",
+   "score": 1.0,
+   "asr": "Er überlegt. Das linke, das siebte.",
+   "emph": [],
+   "start": 16.037,
+   "end": 20.102,
+   "words": [
+    [
+     "Er",
+     16.037,
+     16.097
+    ],
+    [
+     "überlegt.",
+     16.267,
+     17.297
+    ],
+    [
+     "Das",
+     17.867,
+     18.15
+    ],
+    [
+     "linke?",
+     18.187,
+     18.737
+    ],
+    [
+     "Das",
+     19.227,
+     19.457
+    ],
+    [
+     "siebte?",
+     19.467,
+     19.937
+    ]
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "cap": "Er zählt mit. Beim zehnten Schritt stolpert er.",
+   "say": "Er zählt mit. Beim zehnten Schritt stolpert er.",
+   "score": 1.0,
+   "asr": "Er zählt mit. Beim zehnten Schritt stolpert er.",
+   "emph": [],
+   "start": 20.452,
+   "end": 23.51,
+   "words": [
+    [
+     "Er",
+     20.452,
+     20.512
+    ],
+    [
+     "zählt",
+     20.602,
+     21.072
+    ],
+    [
+     "mit.",
+     21.082,
+     21.312
+    ],
+    [
+     "Beim",
+     21.482,
+     21.792
+    ],
+    [
+     "zehnten",
+     21.802,
+     22.202
+    ],
+    [
+     "Schritt",
+     22.202,
+     22.512
+    ],
+    [
+     "stolpert",
+     22.682,
+     23.232
+    ],
+    [
+     "er.",
+     23.322,
+     23.509
+    ]
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "cap": "Er fängt von vorne an. Jetzt verknoten sich zwei.",
+   "say": "Er fängt von vorne an. Jetzt verknoten sich zwei.",
+   "score": 1.0,
+   "asr": "Er fängt von vorne an, jetzt verknoten sich zwei.",
+   "emph": [],
+   "start": 23.86,
+   "end": 26.943,
+   "words": [
+    [
+     "Er",
+     23.86,
+     23.92
+    ],
+    [
+     "fängt",
+     23.93,
+     24.4
+    ],
+    [
+     "von",
+     24.41,
+     24.57
+    ],
+    [
+     "vorne",
+     24.57,
+     24.92
+    ],
+    [
+     "an.",
+     24.97,
+     25.12
+    ],
+    [
+     "Jetzt",
+     25.29,
+     25.53
+    ],
+    [
+     "verknoten",
+     25.53,
+     26.4
+    ],
+    [
+     "sich",
+     26.41,
+     26.57
+    ],
+    [
+     "zwei.",
+     26.57,
+     26.8
+    ]
+   ]
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "cap": "Er schaut noch genauer hin. Und keines bewegt sich mehr.",
+   "say": "Er schaut noch genauer hin. Und keines bewegt sich mehr.",
+   "score": 1.0,
+   "asr": "Er schaut noch genauer hin, und keines bewegt sich mehr.",
+   "emph": [],
+   "start": 27.343,
+   "end": 30.495,
+   "words": [
+    [
+     "Er",
+     27.343,
+     27.403
+    ],
+    [
+     "schaut",
+     27.493,
+     27.883
+    ],
+    [
+     "noch",
+     27.893,
+     28.053
+    ],
+    [
+     "genauer",
+     28.053,
+     28.563
+    ],
+    [
+     "hin.",
+     28.613,
+     28.79
+    ],
+    [
+     "Und",
+     28.853,
+     29.083
+    ],
+    [
+     "keines",
+     29.093,
+     29.493
+    ],
+    [
+     "bewegt",
+     29.493,
+     30.043
+    ],
+    [
+     "sich",
+     30.053,
+     30.293
+    ],
+    [
+     "mehr.",
+     30.293,
+     30.495
+    ]
+   ]
+  },
+  {
+   "id": "d1",
+   "scene": 3,
+   "cap": "Das heißt Overthinking. Dein Kopf übernimmt, was du längst kannst.",
+   "say": "Das heißt Overthinking. Dein Kopf übernimmt, was du längst kannst.",
+   "score": 1.0,
+   "asr": "Das heißt Overthinking. Dein Kopf übernimmt, was du längst kannst.",
+   "emph": [],
+   "start": 31.395,
+   "end": 34.96,
+   "words": [
+    [
+     "Das",
+     31.395,
+     31.455
+    ],
+    [
+     "heißt",
+     31.465,
+     31.775
+    ],
+    [
+     "Overthinking.",
+     31.945,
+     32.682
+    ],
+    [
+     "Dein",
+     32.825,
+     33.065
+    ],
+    [
+     "Kopf",
+     33.065,
+     33.295
+    ],
+    [
+     "übernimmt,",
+     33.385,
+     33.815
+    ],
+    [
+     "was",
+     33.865,
+     34.025
+    ],
+    [
+     "du",
+     34.025,
+     34.175
+    ],
+    [
+     "längst",
+     34.185,
+     34.575
+    ],
+    [
+     "kannst.",
+     34.585,
+     34.96
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "scene": 4,
+   "cap": "Du tippst eine Nachricht an jemanden, den du magst. Und löschst sie zum fünften Mal.",
+   "say": "Du tippst eine Nachricht an jemanden, den du magst. Und löschst sie zum fünften Mal.",
+   "score": 0.992,
+   "asr": "Du tippst eine Nachricht an jemanden, den du magst, und löscht sie zum fünften Mal.",
+   "emph": [],
+   "start": 35.66,
+   "end": 40.547,
+   "words": [
+    [
+     "Du",
+     35.66,
+     35.72
+    ],
+    [
+     "tippst",
+     35.89,
+     36.44
+    ],
+    [
+     "eine",
+     36.45,
+     36.61
+    ],
+    [
+     "Nachricht",
+     36.61,
+     37.09
+    ],
+    [
+     "an",
+     37.09,
+     37.24
+    ],
+    [
+     "jemanden,",
+     37.25,
+     37.624
+    ],
+    [
+     "den",
+     37.73,
+     37.89
+    ],
+    [
+     "du",
+     37.89,
+     38.08
+    ],
+    [
+     "magst.",
+     38.13,
+     38.44
+    ],
+    [
+     "Und",
+     38.53,
+     38.69
+    ],
+    [
+     "löschst",
+     38.69,
+     39.24
+    ],
+    [
+     "sie",
+     39.25,
+     39.48
+    ],
+    [
+     "zum",
+     39.49,
+     39.72
+    ],
+    [
+     "fünften",
+     39.73,
+     40.28
+    ],
+    [
+     "Mal.",
+     40.29,
+     40.547
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "scene": 4,
+   "cap": "Als Kind bist du einfach Rad gefahren. Bis jemand rief: Pass auf!",
+   "say": "Als Kind bist du einfach Rad gefahren. Bis jemand rief: Pass auf!",
+   "score": 0.98,
+   "asr": "Als Kind bist du einfach Rat gefahren, bis jemand rief, pass auf!",
+   "emph": [],
+   "start": 40.947,
+   "end": 44.773,
+   "words": [
+    [
+     "Als",
+     40.947,
+     41.087
+    ],
+    [
+     "Kind",
+     41.177,
+     41.487
+    ],
+    [
+     "bist",
+     41.497,
+     41.817
+    ],
+    [
+     "du",
+     41.817,
+     41.967
+    ],
+    [
+     "einfach",
+     41.977,
+     42.297
+    ],
+    [
+     "Rad",
+     42.297,
+     42.527
+    ],
+    [
+     "gefahren.",
+     42.617,
+     43.067
+    ],
+    [
+     "Bis",
+     43.097,
+     43.327
+    ],
+    [
+     "jemand",
+     43.337,
+     43.657
+    ],
+    [
+     "rief:",
+     43.657,
+     43.967
+    ],
+    [
+     "Pass",
+     44.137,
+     44.447
+    ],
+    [
+     "auf!",
+     44.457,
+     44.687
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "scene": 4,
+   "cap": "Nachts willst du unbedingt einschlafen. Und bist so wach wie nie.",
+   "say": "Nachts willst du unbedingt einschlafen. Und bist so wach wie nie.",
+   "score": 1.0,
+   "asr": "Nachts willst du unbedingt einschlafen und bist so wach wie nie.",
+   "emph": [],
+   "start": 45.173,
+   "end": 49.341,
+   "words": [
+    [
+     "Nachts",
+     45.173,
+     45.633
+    ],
+    [
+     "willst",
+     45.723,
+     46.113
+    ],
+    [
+     "du",
+     46.123,
+     46.273
+    ],
+    [
+     "unbedingt",
+     46.283,
+     46.753
+    ],
+    [
+     "einschlafen.",
+     46.843,
+     47.686
+    ],
+    [
+     "Und",
+     47.723,
+     47.883
+    ],
+    [
+     "bist",
+     47.883,
+     48.273
+    ],
+    [
+     "so",
+     48.283,
+     48.433
+    ],
+    [
+     "wach",
+     48.443,
+     48.833
+    ],
+    [
+     "wie",
+     48.843,
+     49.073
+    ],
+    [
+     "nie.",
+     49.083,
+     49.341
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 5,
+   "cap": "Eigentlich weißt du längst, wie es geht.",
+   "say": "Eigentlich weißt du längst, wie es geht.",
+   "score": 1.0,
+   "asr": "Eigentlich weißt du längst, wie es geht.",
+   "emph": [],
+   "start": 50.091,
+   "end": 52.23,
+   "words": [
+    [
+     "Eigentlich",
+     50.091,
+     50.561
+    ],
+    [
+     "weißt",
+     50.561,
+     50.791
+    ],
+    [
+     "du",
+     50.881,
+     51.031
+    ],
+    [
+     "längst,",
+     51.041,
+     51.471
+    ],
+    [
+     "wie",
+     51.521,
+     51.751
+    ],
+    [
+     "es",
+     51.761,
+     51.911
+    ],
+    [
+     "geht.",
+     51.921,
+     52.23
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "scene": 6,
+   "cap": "Warum zählst du noch jeden Schritt?",
+   "say": "Warum zählst du noch jeden Schritt?",
+   "score": 1.0,
+   "asr": "Warum zählst du noch jeden Schritt?",
+   "emph": [],
+   "start": 52.93,
+   "end": 54.551,
+   "words": [
+    [
+     "Warum",
+     52.93,
+     53.23
+    ],
+    [
+     "zählst",
+     53.24,
+     53.71
+    ],
+    [
+     "du",
+     53.72,
+     53.8
+    ],
+    [
+     "noch",
+     53.8,
+     53.96
+    ],
+    [
+     "jeden",
+     53.96,
+     54.28
+    ],
+    [
+     "Schritt?",
+     54.28,
+     54.51
+    ]
+   ]
+  }
+ ]
+};

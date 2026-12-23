@@ -1,0 +1,20 @@
+{
+ "titel": "Die Python im Bett",
+ "zeilen": [
+  {"id":"h1","scene":0,"text":"Jede Nacht lag sie neben ihr. Aber nicht aus Liebe.","hold":0.35},
+  {"id":"a1","scene":1,"text":"Eine Frau lässt ihre Python im Bett schlafen.","hold":0.2},
+  {"id":"a2","scene":1,"text":"Das Tier frisst nichts mehr. Es liegt nur da, ganz gerade.","hold":0.25},
+  {"id":"a3","scene":1,"text":"Der Tierarzt wird blass. „Sie misst, ob du hineinpasst.“","hold":0.5},
+  {"id":"b1","scene":2,"text":"Vielleicht kennst du diese Geschichte. Sie ist erfunden.","hold":0.35},
+  {"id":"b2","scene":2,"text":"Schlangen messen niemanden. Menschen schon.","hold":0.5},
+  {"id":"b3","scene":3,"text":"Zuerst will er nur wissen, ob du gut angekommen bist.","hold":0.25},
+  {"id":"b4","scene":3,"text":"Dann fragt er, mit wem du dort bist.","hold":0.25},
+  {"id":"b5","scene":3,"text":"Dann sagt er: „Bleib heute lieber bei mir.“","hold":0.5},
+  {"id":"d1","scene":4,"text":"Das ist falsche Nähe. Jeder Schritt klingt nach Liebe. Und jeder macht es enger.","hold":0.4},
+  {"id":"c1","scene":5,"text":"Deine Freunde fragen irgendwann nicht mehr.","hold":0.3},
+  {"id":"c2","scene":5,"text":"Als Kind hieß es: Wer mich lieb hat, bleibt hier.","hold":0.3},
+  {"id":"c3","scene":5,"text":"Heute fragst du um Erlaubnis, bevor du ausgehst.","hold":0.45},
+  {"id":"e1","scene":6,"text":"Eigentlich fühlt es sich wie Nähe an.","hold":0.4},
+  {"id":"k1","scene":7,"text":"Warum musst du dich dafür immer kleiner machen?","hold":0.5}
+ ]
+}

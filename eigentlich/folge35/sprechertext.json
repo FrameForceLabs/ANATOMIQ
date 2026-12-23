@@ -1,0 +1,20 @@
+{
+ "titel": "Zwei Mütter",
+ "zeilen": [
+  {"id":"h1","scene":0,"text":"Es hatte die Wahl zwischen Milch und Wärme. Es wählte die Wärme.","hold":0.35},
+  {"id":"a1","scene":1,"text":"Ein Forscher trennt Affenbabys von ihren Müttern.","hold":0.25},
+  {"id":"a2","scene":1,"text":"Im Käfig stehen jetzt zwei Puppen.","hold":0.2},
+  {"id":"a3","scene":1,"text":"Die eine ist aus Draht. Sie gibt Milch.","hold":0.25},
+  {"id":"a4","scene":1,"text":"Die andere ist aus weichem Stoff. Sie gibt nichts.","hold":0.35},
+  {"id":"b1","scene":2,"text":"Das Baby trinkt kurz beim Draht. Dann klettert es sofort zurück.","hold":0.3},
+  {"id":"b2","scene":2,"text":"Es klammert sich an den Stoff. Fast den ganzen Tag.","hold":0.35},
+  {"id":"b3","scene":2,"text":"Dann rollt etwas Lautes in den Käfig. Es hat Todesangst.","hold":0.3},
+  {"id":"b4","scene":2,"text":"Und es rennt nicht zur Milch.","hold":0.8},
+  {"id":"d1","scene":3,"text":"Das ist Bindung. Ein Kind braucht nicht nur Essen. Es braucht jemanden, der es hält.","hold":0.4},
+  {"id":"c1","scene":4,"text":"Dein Teller war immer voll. Aber niemand fragte, wie dein Tag war.","hold":0.3},
+  {"id":"c2","scene":4,"text":"Du hattest ein eigenes Zimmer. Und hast dort leise geweint.","hold":0.3},
+  {"id":"c3","scene":4,"text":"Heute sagst du: Mir hat doch nichts gefehlt.","hold":0.45},
+  {"id":"e1","scene":5,"text":"Eigentlich hattest du alles.","hold":0.4},
+  {"id":"k1","scene":6,"text":"Warum fühlt es sich trotzdem leer an?","hold":0.5}
+ ]
+}

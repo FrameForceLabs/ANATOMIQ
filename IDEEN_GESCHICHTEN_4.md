@@ -56,3 +56,31 @@ Er wusste, dass er sterben würde. Und nahm ihn trotzdem mit.
 Wen wolltest du mit Liebe zu einem anderen Menschen machen?
 
 #eigentlich #psychologie #beziehung #loslassen #selbstliebe
+
+### 35 Zwei Mütter
+Es hatte die Wahl zwischen Milch und Wärme. Es wählte die Wärme.
+
+Wer hat dich gefragt, wie dein Tag war?
+
+#eigentlich #psychologie #bindung #kindheit #nähe
+
+### 36 Der Hecht und die Glaswand
+Die Wand war weg. Trotzdem schwamm er nie wieder los.
+
+Was hast du nach dem dritten Versuch aufgegeben?
+
+#eigentlich #psychologie #erlerntehilflosigkeit #mut #neuanfang
+
+### 37 Der Rabe, der schwieg
+Er hat sie nie angeschrien. Er hat etwas Schlimmeres getan.
+
+Wofür hast du dich zuletzt entschuldigt, ohne es getan zu haben?
+
+#eigentlich #psychologie #silenttreatment #beziehung #grenzensetzen
+
+### 38 Die Python im Bett
+Jede Nacht lag sie neben ihr. Aber nicht aus Liebe.
+
+Wann ist dir aufgefallen, dass es enger wurde?
+
+#eigentlich #psychologie #toxischebeziehung #kontrolle #grenzensetzen
