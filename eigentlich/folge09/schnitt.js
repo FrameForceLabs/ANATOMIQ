@@ -6,7 +6,7 @@ const FOLGE = {
   faden: { stellen: [[null, 90], [['a2', 0], 3, .05], [['b1', 0], 8, 1], [['b2', 0], 18, 1.2], [['b3', 0], 30, .5], [['b4', 0], 60, .5], [['b5', 0], 90, .5], [['c1', 0], 3, .05], [['c2', 0], 30, .5], [['c3', 0], 60, .5], [['c4', 0], 90, .5], [['d1', 4], 91, .3]], zeige: wert },
   beben: [[['h1', 6], 16], [['a2', 1], 8], [['a3', 3], 12], [['a3', 7], 14], [['b1', 7], 12], [['b3', 0], 14], [['b4', 0], 18], [['b5', 0], 22], [['b6', 7], 14], [['c4', 0], 12], [['c5', 3], 18], [['e1', 7], 20]],
   schnitt: [
-    { s: 'nest', raum: 'garten', ohne: 1, kam: [[540, 908, 1.06], [550, 893, 1.13]], c: { gramm: 90, mutter: 'ruecken' } },
+    { s: 'nest', raum: 'garten', ohne: 1, kam: [[540, 953, 1.06], [550, 945, 1.13]], c: { gramm: 90, mutter: 'ruecken' } },
     { ab: ['h1', 6], s: 'nest', raum: 'garten', ohne: 1, kam: [[600, 765, 1.6], [610, 760, 1.75]], c: { gramm: 90, mutter: 'ruecken', ruft: 1 } },
     { ab: ['a1', 0], s: 'nest', raum: 'garten', ohne: 1, kam: [[560, 1240, 1.25], [580, 1290, 1.7]], c: { eier: 3, fremd: 1, mutter: 'rand' } },
     { ab: ['a1', 6], s: 'nest', raum: 'garten', ohne: 1, kam: [[720, 1200, 1.5], [760, 1180, 1.6]], c: { eier: 3, fremd: 1, mutter: 'rand', schaut: 1 } },
@@ -16,7 +16,7 @@ const FOLGE = {
     { ab: ['b2', 0], s: 'nest', raum: 'garten', kam: [[620, 1010, 1.2], [620, 990, 1.12]], c: { kind: 1, ruft: 1, mutter: 'flug', tempo: 1.1 } },
     { ab: ['b3', 0], s: 'nest', raum: 'garten', kam: [[580, 960, 1.15], [580, 940, 1.2]], c: { kind: 1, mutter: 'rand', futter: 1 } },
     { ab: ['b4', 0], s: 'nest', raum: 'garten', kam: [[580, 880, 1.1], [580, 850, 1.13]], c: { kind: 1, mutter: 'flug', tempo: 1.3 } },
-    { ab: ['b5', 0], s: 'nest', raum: 'garten', kam: [[540, 908, 1.06], [540, 893, 1.14]], c: { kind: 1, mutter: 'ruecken' } },
+    { ab: ['b5', 0], s: 'nest', raum: 'garten', kam: [[540, 953, 1.06], [540, 945, 1.14]], c: { kind: 1, mutter: 'ruecken' } },
     { ab: ['b6', 0], s: 'hoert', raum: 'kopf', ohne: 1, kam: [[540, 1060, 1.0], [600, 1040, 1.12]] },
     { ab: ['b6', 5], s: 'hoert', raum: 'kopf', ohne: 1, kam: [[620, 1090, 1.3], [640, 1090, 1.45]], c: { zu: 1 } },
     { ...H, ab: ['c1', 0], s: 'leitung', raum: 'nacht', kam: [[540, 960, 1.0], [540, 950, 1.05]] },

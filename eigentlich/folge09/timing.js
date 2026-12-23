@@ -1,1 +1,1024 @@
-window.TIMING={"total": 68.8600000000001, "segments": [{"id": "h1", "scene": 0, "text": "Sie füttert ihn bis zur Erschöpfung. Er ist nicht ihr Kind.", "start": 0.1, "end": 4.145, "words": [["Sie", 0.1, 0.355], ["füttert", 0.355, 0.83], ["ihn", 0.83, 1.085], ["bis", 1.085, 1.34], ["zur", 1.34, 1.595], ["Erschöpfung.", 1.595, 2.345], ["Er", 2.525, 2.725], ["ist", 2.725, 2.98], ["nicht", 2.98, 3.345], ["ihr", 3.345, 3.6], ["Kind.", 3.6, 3.965]]}, {"id": "a1", "scene": 1, "text": "Ein fremdes Ei liegt in ihrem Nest. Sie merkt es nicht.", "start": 4.715, "end": 8.540000000000001, "words": [["Ein", 4.715, 4.97], ["fremdes", 4.97, 5.445], ["Ei", 5.445, 5.645], ["liegt", 5.645, 6.01], ["in", 6.01, 6.21], ["ihrem", 6.21, 6.575], ["Nest.", 6.575, 6.94], ["Sie", 7.12, 7.375], ["merkt", 7.375, 7.74], ["es", 7.74, 7.94], ["nicht.", 7.94, 8.36]]}, {"id": "a2", "scene": 1, "text": "Er schlüpft, nackt und blind. Drei Gramm.", "start": 8.860000000000001, "end": 11.775, "words": [["Er", 8.86, 9.06], ["schlüpft,", 9.06, 9.645], ["nackt", 9.645, 10.01], ["und", 10.01, 10.265], ["blind.", 10.265, 10.685], ["Drei", 10.865, 11.175], ["Gramm.", 11.175, 11.595]]}, {"id": "a3", "scene": 1, "text": "Dann schiebt er ihre Eier über den Rand. Eins nach dem anderen.", "start": 12.095, "end": 16.395000000000003, "words": [["Dann", 12.095, 12.405], ["schiebt", 12.405, 12.88], ["er", 12.88, 13.08], ["ihre", 13.08, 13.39], ["Eier", 13.39, 13.7], ["über", 13.7, 14.01], ["den", 14.01, 14.265], ["Rand.", 14.265, 14.63], ["Eins", 14.81, 15.12], ["nach", 15.12, 15.43], ["dem", 15.43, 15.685], ["anderen.", 15.685, 16.215]]}, {"id": "b1", "scene": 2, "text": "Jetzt gibt es nur noch einen Schnabel. Der schreit für vier.", "start": 17.215000000000003, "end": 21.314999999999998, "words": [["Jetzt", 17.215, 17.58], ["gibt", 17.58, 17.89], ["es", 17.89, 18.09], ["nur", 18.09, 18.345], ["noch", 18.345, 18.655], ["einen", 18.655, 19.02], ["Schnabel.", 19.02, 19.605], ["Der", 19.785, 20.04], ["schreit", 20.04, 20.515], ["für", 20.515, 20.77], ["vier.", 20.77, 21.135]]}, {"id": "b2", "scene": 2, "text": "Also fliegt sie schneller.", "start": 21.634999999999998, "end": 23.439999999999998, "words": [["Also", 21.635, 21.945], ["fliegt", 21.945, 22.365], ["sie", 22.365, 22.62], ["schneller.", 22.62, 23.26]]}, {"id": "b3", "scene": 2, "text": "Dreißig Gramm. Er ist längst größer als sie.", "start": 23.81, "end": 26.925, "words": [["Dreißig", 23.81, 24.285], ["Gramm.", 24.285, 24.705], ["Er", 24.885, 25.085], ["ist", 25.085, 25.34], ["längst", 25.34, 25.76], ["größer", 25.76, 26.18], ["als", 26.18, 26.435], ["sie.", 26.435, 26.745]]}, {"id": "b4", "scene": 2, "text": "Sechzig. Das Nest passt ihm nicht mehr.", "start": 27.245, "end": 30.049999999999997, "words": [["Sechzig.", 27.245, 27.775], ["Das", 27.955, 28.21], ["Nest", 28.21, 28.52], ["passt", 28.52, 28.885], ["ihm", 28.885, 29.14], ["nicht", 29.14, 29.505], ["mehr.", 29.505, 29.87]]}, {"id": "b5", "scene": 2, "text": "Neunzig. Sie steht auf seinem Rücken, um ihn zu füttern.", "start": 30.369999999999997, "end": 34.215, "words": [["Neunzig.", 30.37, 30.9], ["Sie", 31.08, 31.335], ["steht", 31.335, 31.7], ["auf", 31.7, 31.955], ["seinem", 31.955, 32.375], ["Rücken,", 32.375, 32.85], ["um", 32.85, 33.05], ["ihn", 33.05, 33.305], ["zu", 33.305, 33.505], ["füttern.", 33.505, 34.035]]}, {"id": "b6", "scene": 2, "text": "Sie hört einen Hilferuf. Sie schaut nie, wer da ruft.", "start": 34.935, "end": 38.61500000000002, "words": [["Sie", 34.935, 35.19], ["hört", 35.19, 35.5], ["einen", 35.5, 35.865], ["Hilferuf.", 35.865, 36.45], ["Sie", 36.63, 36.885], ["schaut", 36.885, 37.305], ["nie,", 37.305, 37.615], ["wer", 37.615, 37.87], ["da", 37.87, 38.07], ["ruft.", 38.07, 38.435]]}, {"id": "c1", "scene": 3, "text": "Drei Stunden. So lange weint eine Freundin bei dir am Telefon.", "start": 39.33500000000002, "end": 43.545000000000044, "words": [["Drei", 39.335, 39.645], ["Stunden.", 39.645, 40.175], ["So", 40.355, 40.555], ["lange", 40.555, 40.92], ["weint", 40.92, 41.285], ["eine", 41.285, 41.595], ["Freundin", 41.595, 42.125], ["bei", 42.125, 42.38], ["dir", 42.38, 42.635], ["am", 42.635, 42.835], ["Telefon.", 42.835, 43.365]]}, {"id": "c2", "scene": 3, "text": "Dreißig. Sie ruft immer an, wenn es bei ihr brennt.", "start": 43.865000000000045, "end": 47.435000000000066, "words": [["Dreißig.", 43.865, 44.395], ["Sie", 44.575, 44.83], ["ruft", 44.83, 45.14], ["immer", 45.14, 45.505], ["an,", 45.505, 45.76], ["wenn", 45.76, 46.07], ["es", 46.07, 46.27], ["bei", 46.27, 46.525], ["ihr", 46.525, 46.78], ["brennt.", 46.78, 47.255]]}, {"id": "c3", "scene": 3, "text": "Sechzig. Deinen Geburtstag hat sie vergessen.", "start": 47.75500000000007, "end": 50.855000000000075, "words": [["Sechzig.", 47.755, 48.285], ["Deinen", 48.465, 48.885], ["Geburtstag", 48.885, 49.525], ["hat", 49.525, 49.78], ["sie", 49.78, 50.035], ["vergessen.", 50.035, 50.675]]}, {"id": "c4", "scene": 3, "text": "Neunzig Stunden. Dann geht es dir einmal schlecht.", "start": 51.27500000000008, "end": 54.72000000000009, "words": [["Neunzig", 51.275, 51.75], ["Stunden.", 51.75, 52.28], ["Dann", 52.46, 52.77], ["geht", 52.77, 53.08], ["es", 53.08, 53.28], ["dir", 53.28, 53.535], ["einmal", 53.535, 53.955], ["schlecht.", 53.955, 54.54]]}, {"id": "c5", "scene": 3, "text": "„Du, ich muss gleich los“, sagt sie.", "start": 55.09000000000009, "end": 57.550000000000104, "words": [["„Du,", 55.09, 55.4], ["ich", 55.4, 55.655], ["muss", 55.655, 55.965], ["gleich", 55.965, 56.385], ["los“,", 56.385, 56.75], ["sagt", 56.75, 57.06], ["sie.", 57.06, 57.37]]}, {"id": "d1", "scene": 4, "text": "Am nächsten Abend klingelt es. Du gehst wieder ran.", "start": 58.2700000000001, "end": 61.80500000000012, "words": [["Am", 58.27, 58.47], ["nächsten", 58.47, 59.0], ["Abend", 59.0, 59.365], ["klingelt", 59.365, 59.895], ["es.", 59.895, 60.15], ["Du", 60.33, 60.53], ["gehst", 60.53, 60.895], ["wieder", 60.895, 61.315], ["ran.", 61.315, 61.625]]}, {"id": "e1", "scene": 5, "text": "Eigentlich weißt du längst, wer in diesem Nest fehlt.", "start": 62.37500000000012, "end": 65.84000000000012, "words": [["Eigentlich", 62.375, 63.015], ["weißt", 63.015, 63.38], ["du", 63.38, 63.58], ["längst,", 63.58, 64.055], ["wer", 64.055, 64.31], ["in", 64.31, 64.51], ["diesem", 64.51, 64.93], ["Nest", 64.93, 65.24], ["fehlt.", 65.24, 65.66]]}, {"id": "k1", "scene": 7, "text": "Wer schreit bei dir am lautesten?", "start": 66.56000000000012, "end": 68.6400000000001, "words": [["Wer", 66.56, 66.815], ["schreit", 66.815, 67.29], ["bei", 67.29, 67.545], ["dir", 67.545, 67.8], ["am", 67.8, 68.0], ["lautesten?", 68.0, 68.64]]}]};
+window.TIMING={
+ "total": 61.87,
+ "segments": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "cap": "Sie füttert ihn bis zur Erschöpfung. Er ist nicht ihr Kind.",
+   "say": "Sie füttert ihn bis zur Erschöpfung. Er ist nicht ihr Kind.",
+   "score": 1.0,
+   "asr": "Sie füttert ihn bis zur Erschöpfung, er ist nicht ihr Kind.",
+   "emph": [],
+   "start": 0.12,
+   "end": 3.8,
+   "words": [
+    [
+     "Sie",
+     0.12,
+     0.26
+    ],
+    [
+     "füttert",
+     0.27,
+     0.82
+    ],
+    [
+     "ihn",
+     0.83,
+     1.06
+    ],
+    [
+     "bis",
+     1.07,
+     1.3
+    ],
+    [
+     "zur",
+     1.31,
+     1.47
+    ],
+    [
+     "Erschöpfung.",
+     1.47,
+     2.127
+    ],
+    [
+     "Er",
+     2.27,
+     2.46
+    ],
+    [
+     "ist",
+     2.51,
+     2.793
+    ],
+    [
+     "nicht",
+     2.83,
+     3.07
+    ],
+    [
+     "ihr",
+     3.07,
+     3.353
+    ],
+    [
+     "Kind.",
+     3.39,
+     3.8
+    ]
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "cap": "Ein fremdes Ei liegt in ihrem Nest. Sie merkt es nicht.",
+   "say": "Ein fremdes Ei liegt in ihrem Nest. Sie merkt es nicht.",
+   "score": 1.0,
+   "asr": "Ein fremdes Ei liegt in ihrem Nest. Sie merkt es nicht.",
+   "emph": [],
+   "start": 4.45,
+   "end": 8.12,
+   "words": [
+    [
+     "Ein",
+     4.45,
+     4.51
+    ],
+    [
+     "fremdes",
+     4.52,
+     5.23
+    ],
+    [
+     "Ei",
+     5.24,
+     5.47
+    ],
+    [
+     "liegt",
+     5.56,
+     5.87
+    ],
+    [
+     "in",
+     5.88,
+     5.96
+    ],
+    [
+     "ihrem",
+     5.96,
+     6.28
+    ],
+    [
+     "Nest.",
+     6.28,
+     6.697
+    ],
+    [
+     "Sie",
+     7.0,
+     7.23
+    ],
+    [
+     "merkt",
+     7.24,
+     7.59
+    ],
+    [
+     "es",
+     7.64,
+     7.83
+    ],
+    [
+     "nicht.",
+     7.88,
+     8.12
+    ]
+   ]
+  },
+  {
+   "id": "a2",
+   "scene": 1,
+   "cap": "Er schlüpft, nackt und blind. Drei Gramm.",
+   "say": "Er schlüpft, nackt und blind. Drei Gramm.",
+   "score": 1.0,
+   "asr": "Er schlüpft, nackt und blind. 3 Gramm.",
+   "emph": [],
+   "start": 8.32,
+   "end": 11.248,
+   "words": [
+    [
+     "Er",
+     8.32,
+     8.38
+    ],
+    [
+     "schlüpft,",
+     8.39,
+     9.02
+    ],
+    [
+     "nackt",
+     9.11,
+     9.58
+    ],
+    [
+     "und",
+     9.59,
+     9.75
+    ],
+    [
+     "blind.",
+     9.75,
+     10.22
+    ],
+    [
+     "Drei",
+     10.55,
+     10.79
+    ],
+    [
+     "Gramm.",
+     10.79,
+     11.18
+    ]
+   ]
+  },
+  {
+   "id": "a3",
+   "scene": 1,
+   "cap": "Dann schiebt er ihre Eier über den Rand. Eins nach dem anderen.",
+   "say": "Dann schiebt er ihre Eier über den Rand. Eins nach dem anderen.",
+   "score": 1.0,
+   "asr": "Dann schiebt er ihre Eier über den Rand, eins nach dem anderen.",
+   "emph": [],
+   "start": 11.448,
+   "end": 14.667,
+   "words": [
+    [
+     "Dann",
+     11.448,
+     11.588
+    ],
+    [
+     "schiebt",
+     11.598,
+     11.998
+    ],
+    [
+     "er",
+     11.998,
+     12.148
+    ],
+    [
+     "ihre",
+     12.158,
+     12.318
+    ],
+    [
+     "Eier",
+     12.318,
+     12.718
+    ],
+    [
+     "über",
+     12.718,
+     12.878
+    ],
+    [
+     "den",
+     12.878,
+     13.038
+    ],
+    [
+     "Rand.",
+     13.038,
+     13.401
+    ],
+    [
+     "Eins",
+     13.598,
+     13.828
+    ],
+    [
+     "nach",
+     13.918,
+     14.078
+    ],
+    [
+     "dem",
+     14.078,
+     14.238
+    ],
+    [
+     "anderen.",
+     14.238,
+     14.582
+    ]
+   ]
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "cap": "Jetzt gibt es nur noch einen Schnabel. Der schreit für vier.",
+   "say": "Jetzt gibt es nur noch einen Schnabel. Der schreit für vier.",
+   "score": 1.0,
+   "asr": "Jetzt gibt es nur noch einen Schnabel, der schreit für vier.",
+   "emph": [],
+   "start": 15.567,
+   "end": 18.523,
+   "words": [
+    [
+     "Jetzt",
+     15.567,
+     15.717
+    ],
+    [
+     "gibt",
+     15.717,
+     15.957
+    ],
+    [
+     "es",
+     15.957,
+     16.107
+    ],
+    [
+     "nur",
+     16.117,
+     16.277
+    ],
+    [
+     "noch",
+     16.277,
+     16.437
+    ],
+    [
+     "einen",
+     16.437,
+     16.677
+    ],
+    [
+     "Schnabel.",
+     16.677,
+     17.307
+    ],
+    [
+     "Der",
+     17.397,
+     17.557
+    ],
+    [
+     "schreit",
+     17.557,
+     17.947
+    ],
+    [
+     "für",
+     17.957,
+     18.187
+    ],
+    [
+     "vier.",
+     18.197,
+     18.447
+    ]
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "cap": "Also fliegt sie schneller.",
+   "say": "Also fliegt sie schneller.",
+   "score": 1.0,
+   "asr": "Also fliegt sie schneller.",
+   "emph": [],
+   "start": 18.723,
+   "end": 20.213,
+   "words": [
+    [
+     "Also",
+     18.723,
+     18.983
+    ],
+    [
+     "fliegt",
+     19.033,
+     19.543
+    ],
+    [
+     "sie",
+     19.593,
+     19.753
+    ],
+    [
+     "schneller.",
+     19.753,
+     20.213
+    ]
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "cap": "Dreißig Gramm. Er ist längst größer als sie.",
+   "say": "Dreißig Gramm. Er ist längst größer als sie.",
+   "score": 1.0,
+   "asr": "30 Gramm, er ist längst größer als Sie.",
+   "emph": [],
+   "start": 20.463,
+   "end": 22.931,
+   "words": [
+    [
+     "Dreißig",
+     20.463,
+     20.703
+    ],
+    [
+     "Gramm.",
+     20.853,
+     21.243
+    ],
+    [
+     "Er",
+     21.413,
+     21.563
+    ],
+    [
+     "ist",
+     21.573,
+     21.733
+    ],
+    [
+     "längst",
+     21.733,
+     22.123
+    ],
+    [
+     "größer",
+     22.133,
+     22.523
+    ],
+    [
+     "als",
+     22.533,
+     22.763
+    ],
+    [
+     "sie.",
+     22.773,
+     22.931
+    ]
+   ]
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "cap": "Sechzig. Das Nest passt ihm nicht mehr.",
+   "say": "Sechzig. Das Nest passt ihm nicht mehr.",
+   "score": 1.0,
+   "asr": "60. Das Nest passt ihm nicht mehr.",
+   "emph": [],
+   "start": 23.131,
+   "end": 25.631,
+   "words": [
+    [
+     "Sechzig.",
+     23.201,
+     23.415
+    ],
+    [
+     "Das",
+     23.921,
+     24.151
+    ],
+    [
+     "Nest",
+     24.161,
+     24.631
+    ],
+    [
+     "passt",
+     24.641,
+     24.991
+    ],
+    [
+     "ihm",
+     25.041,
+     25.201
+    ],
+    [
+     "nicht",
+     25.201,
+     25.361
+    ],
+    [
+     "mehr.",
+     25.361,
+     25.631
+    ]
+   ]
+  },
+  {
+   "id": "b5",
+   "scene": 2,
+   "cap": "Neunzig. Sie steht auf seinem Rücken, um ihn zu füttern.",
+   "say": "Neunzig. Sie steht auf seinem Rücken, um ihn zu füttern.",
+   "score": 1.0,
+   "asr": "90. Sie steht auf seinem Rücken, um ihn zu füttern.",
+   "emph": [],
+   "start": 25.831,
+   "end": 29.048,
+   "words": [
+    [
+     "Neunzig.",
+     26.061,
+     26.251
+    ],
+    [
+     "Sie",
+     26.781,
+     26.941
+    ],
+    [
+     "steht",
+     26.941,
+     27.251
+    ],
+    [
+     "auf",
+     27.261,
+     27.421
+    ],
+    [
+     "seinem",
+     27.421,
+     27.731
+    ],
+    [
+     "Rücken,",
+     27.741,
+     28.011
+    ],
+    [
+     "um",
+     28.061,
+     28.211
+    ],
+    [
+     "ihn",
+     28.221,
+     28.381
+    ],
+    [
+     "zu",
+     28.381,
+     28.531
+    ],
+    [
+     "füttern.",
+     28.541,
+     29.048
+    ]
+   ]
+  },
+  {
+   "id": "b6",
+   "scene": 2,
+   "cap": "Sie hört einen Hilferuf. Sie schaut nie, wer da ruft.",
+   "say": "Sie hört einen Hilferuf. Sie schaut nie, wer da ruft.",
+   "score": 1.0,
+   "asr": "Sie hört einen Hilferuf, sie schaut nie, wer da ruft.",
+   "emph": [],
+   "start": 29.648,
+   "end": 32.934,
+   "words": [
+    [
+     "Sie",
+     29.648,
+     29.708
+    ],
+    [
+     "hört",
+     29.718,
+     30.188
+    ],
+    [
+     "einen",
+     30.198,
+     30.438
+    ],
+    [
+     "Hilferuf.",
+     30.438,
+     31.108
+    ],
+    [
+     "Sie",
+     31.318,
+     31.478
+    ],
+    [
+     "schaut",
+     31.478,
+     31.788
+    ],
+    [
+     "nie,",
+     31.798,
+     31.975
+    ],
+    [
+     "wer",
+     32.118,
+     32.348
+    ],
+    [
+     "da",
+     32.358,
+     32.508
+    ],
+    [
+     "ruft.",
+     32.518,
+     32.935
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "scene": 3,
+   "cap": "Drei Stunden. So lange weint eine Freundin bei dir am Telefon.",
+   "say": "Drei Stunden. So lange weint eine Freundin bei dir am Telefon.",
+   "score": 1.0,
+   "asr": "3 Stunden. So lange weint eine Freundin bei dir am Telefon.",
+   "emph": [],
+   "start": 33.734,
+   "end": 37.796,
+   "words": [
+    [
+     "Drei",
+     33.884,
+     34.124
+    ],
+    [
+     "Stunden.",
+     34.124,
+     34.546
+    ],
+    [
+     "So",
+     34.684,
+     34.874
+    ],
+    [
+     "lange",
+     34.924,
+     35.234
+    ],
+    [
+     "weint",
+     35.244,
+     35.714
+    ],
+    [
+     "eine",
+     35.724,
+     35.964
+    ],
+    [
+     "Freundin",
+     35.964,
+     36.434
+    ],
+    [
+     "bei",
+     36.444,
+     36.674
+    ],
+    [
+     "dir",
+     36.684,
+     36.967
+    ],
+    [
+     "am",
+     37.004,
+     37.154
+    ],
+    [
+     "Telefon.",
+     37.164,
+     37.794
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "scene": 3,
+   "cap": "Dreißig. Sie ruft immer an, wenn es bei ihr brennt.",
+   "say": "Dreißig. Sie ruft immer an, wenn es bei ihr brennt.",
+   "score": 1.0,
+   "asr": "30. Sie ruft immer an, wenn es bei ihr brennt.",
+   "emph": [],
+   "start": 37.996,
+   "end": 40.752,
+   "words": [
+    [
+     "Dreißig.",
+     38.066,
+     38.316
+    ],
+    [
+     "Sie",
+     38.786,
+     38.946
+    ],
+    [
+     "ruft",
+     38.946,
+     39.296
+    ],
+    [
+     "immer",
+     39.346,
+     39.506
+    ],
+    [
+     "an,",
+     39.506,
+     39.616
+    ],
+    [
+     "wenn",
+     39.666,
+     39.826
+    ],
+    [
+     "es",
+     39.826,
+     39.976
+    ],
+    [
+     "bei",
+     39.986,
+     40.146
+    ],
+    [
+     "ihr",
+     40.146,
+     40.306
+    ],
+    [
+     "brennt.",
+     40.306,
+     40.696
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "scene": 3,
+   "cap": "Sechzig. Deinen Geburtstag hat sie vergessen.",
+   "say": "Sechzig. Deinen Geburtstag hat sie vergessen.",
+   "score": 1.0,
+   "asr": "60. Deinen Geburtstag hat sie vergessen.",
+   "emph": [],
+   "start": 40.952,
+   "end": 43.919,
+   "words": [
+    [
+     "Sechzig.",
+     41.102,
+     41.316
+    ],
+    [
+     "Deinen",
+     41.982,
+     42.382
+    ],
+    [
+     "Geburtstag",
+     42.382,
+     43.092
+    ],
+    [
+     "hat",
+     43.102,
+     43.262
+    ],
+    [
+     "sie",
+     43.262,
+     43.422
+    ],
+    [
+     "vergessen.",
+     43.422,
+     43.92
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "scene": 3,
+   "cap": "Neunzig Stunden. Dann geht es dir einmal schlecht.",
+   "say": "Neunzig Stunden. Dann geht es dir einmal schlecht.",
+   "score": 1.0,
+   "asr": "90 Stunden, dann geht es dir einmal schlecht.",
+   "emph": [],
+   "start": 44.219,
+   "end": 47.224,
+   "words": [
+    [
+     "Neunzig",
+     44.369,
+     44.619
+    ],
+    [
+     "Stunden.",
+     44.849,
+     45.351
+    ],
+    [
+     "Dann",
+     45.489,
+     45.729
+    ],
+    [
+     "geht",
+     45.729,
+     45.969
+    ],
+    [
+     "es",
+     45.969,
+     46.119
+    ],
+    [
+     "dir",
+     46.129,
+     46.359
+    ],
+    [
+     "einmal",
+     46.369,
+     46.769
+    ],
+    [
+     "schlecht.",
+     46.769,
+     47.223
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "scene": 3,
+   "cap": "„Du, ich muss gleich los“, sagt sie.",
+   "say": "„Du, ich muss gleich los“, sagt sie.",
+   "score": 1.0,
+   "asr": "Du, ich muss gleich los, sagt sie.",
+   "emph": [],
+   "start": 47.474,
+   "end": 49.222,
+   "words": [
+    [
+     "„Du,",
+     47.474,
+     47.614
+    ],
+    [
+     "ich",
+     47.784,
+     47.864
+    ],
+    [
+     "muss",
+     47.864,
+     48.014
+    ],
+    [
+     "gleich",
+     48.104,
+     48.344
+    ],
+    [
+     "los“,",
+     48.344,
+     48.574
+    ],
+    [
+     "sagt",
+     48.744,
+     48.974
+    ],
+    [
+     "sie.",
+     49.064,
+     49.222
+    ]
+   ]
+  },
+  {
+   "id": "d1",
+   "scene": 4,
+   "cap": "Am nächsten Abend klingelt es. Du gehst wieder ran.",
+   "say": "Am nächsten Abend klingelt es. Du gehst wieder ran.",
+   "score": 1.0,
+   "asr": "Am nächsten Abend klingelt es. Du gehst wieder ran.",
+   "emph": [],
+   "start": 50.022,
+   "end": 53.125,
+   "words": [
+    [
+     "Am",
+     50.022,
+     50.082
+    ],
+    [
+     "nächsten",
+     50.172,
+     50.652
+    ],
+    [
+     "Abend",
+     50.652,
+     50.972
+    ],
+    [
+     "klingelt",
+     50.972,
+     51.532
+    ],
+    [
+     "es.",
+     51.532,
+     51.722
+    ],
+    [
+     "Du",
+     51.932,
+     52.122
+    ],
+    [
+     "gehst",
+     52.172,
+     52.572
+    ],
+    [
+     "wieder",
+     52.572,
+     52.882
+    ],
+    [
+     "ran.",
+     52.892,
+     53.069
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 5,
+   "cap": "Eigentlich weißt du längst, wer in diesem Nest fehlt.",
+   "say": "Eigentlich weißt du längst, wer in diesem Nest fehlt.",
+   "score": 1.0,
+   "asr": "Eigentlich weißt du längst, wer in diesem Nest fehlt.",
+   "emph": [],
+   "start": 53.775,
+   "end": 56.347,
+   "words": [
+    [
+     "Eigentlich",
+     53.775,
+     54.165
+    ],
+    [
+     "weißt",
+     54.165,
+     54.395
+    ],
+    [
+     "du",
+     54.405,
+     54.555
+    ],
+    [
+     "längst,",
+     54.565,
+     54.915
+    ],
+    [
+     "wer",
+     55.045,
+     55.205
+    ],
+    [
+     "in",
+     55.205,
+     55.355
+    ],
+    [
+     "diesem",
+     55.365,
+     55.605
+    ],
+    [
+     "Nest",
+     55.605,
+     55.925
+    ],
+    [
+     "fehlt.",
+     55.925,
+     56.315
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "scene": 7,
+   "cap": "Wer schreit bei dir am lautesten?",
+   "say": "Wer schreit bei dir am lautesten?",
+   "score": 1.0,
+   "asr": "Wer schreit bei dir am lautesten?",
+   "emph": [],
+   "start": 57.147,
+   "end": 59.27,
+   "words": [
+    [
+     "Wer",
+     57.147,
+     57.367
+    ],
+    [
+     "schreit",
+     57.377,
+     57.927
+    ],
+    [
+     "bei",
+     57.937,
+     58.097
+    ],
+    [
+     "dir",
+     58.097,
+     58.327
+    ],
+    [
+     "am",
+     58.337,
+     58.487
+    ],
+    [
+     "lautesten?",
+     58.497,
+     59.27
+    ]
+   ]
+  }
+ ]
+};
