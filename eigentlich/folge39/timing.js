@@ -1,1 +1,882 @@
-window.TIMING={"total": 59.72500000000011, "segments": [{"id": "h1", "scene": 0, "text": "Er nahm ihm alles. Danach folgte es ihm freiwillig.", "start": 0.1, "end": 3.6350000000000002, "words": [["Er", 0.1, 0.3], ["nahm", 0.3, 0.61], ["ihm", 0.61, 0.865], ["alles.", 0.865, 1.285], ["Danach", 1.465, 1.885], ["folgte", 1.885, 2.305], ["es", 2.305, 2.505], ["ihm", 2.505, 2.76], ["freiwillig.", 2.76, 3.455]]}, {"id": "a1", "scene": 1, "text": "Ein König will zeigen, wie man Macht bekommt. Er holt ein Huhn.", "start": 4.205, "end": 8.504999999999999, "words": [["Ein", 4.205, 4.46], ["König", 4.46, 4.825], ["will", 4.825, 5.135], ["zeigen,", 5.135, 5.61], ["wie", 5.61, 5.865], ["man", 5.865, 6.12], ["Macht", 6.12, 6.485], ["bekommt.", 6.485, 7.015], ["Er", 7.195, 7.395], ["holt", 7.395, 7.705], ["ein", 7.705, 7.96], ["Huhn.", 7.96, 8.325]]}, {"id": "a2", "scene": 1, "text": "Er reißt ihm eine Feder aus. Das Huhn schreit.", "start": 8.975, "end": 12.235000000000003, "words": [["Er", 8.975, 9.175], ["reißt", 9.175, 9.54], ["ihm", 9.54, 9.795], ["eine", 9.795, 10.105], ["Feder", 10.105, 10.47], ["aus.", 10.47, 10.78], ["Das", 10.96, 11.215], ["Huhn", 11.215, 11.525], ["schreit.", 11.525, 12.055]]}, {"id": "b1", "scene": 2, "text": "Noch eine. Und noch eine. Bis keine mehr da ist.", "start": 12.805000000000003, "end": 16.390000000000004, "words": [["Noch", 12.805, 13.115], ["eine.", 13.115, 13.48], ["Und", 13.66, 13.915], ["noch", 13.915, 14.225], ["eine.", 14.225, 14.59], ["Bis", 14.77, 15.025], ["keine", 15.025, 15.39], ["mehr", 15.39, 15.7], ["da", 15.7, 15.9], ["ist.", 15.9, 16.21]]}, {"id": "b2", "scene": 2, "text": "Nackt steht es auf dem kalten Boden und zittert.", "start": 16.960000000000004, "end": 20.15, "words": [["Nackt", 16.96, 17.325], ["steht", 17.325, 17.69], ["es", 17.69, 17.89], ["auf", 17.89, 18.145], ["dem", 18.145, 18.4], ["kalten", 18.4, 18.82], ["Boden", 18.82, 19.185], ["und", 19.185, 19.44], ["zittert.", 19.44, 19.97]]}, {"id": "b3", "scene": 2, "text": "Dann wirft der König ihm drei Körner hin.", "start": 20.77, "end": 23.539999999999992, "words": [["Dann", 20.77, 21.08], ["wirft", 21.08, 21.445], ["der", 21.445, 21.7], ["König", 21.7, 22.065], ["ihm", 22.065, 22.32], ["drei", 22.32, 22.63], ["Körner", 22.63, 23.05], ["hin.", 23.05, 23.36]]}, {"id": "b4", "scene": 2, "text": "Und das Huhn drückt sich an sein Bein.", "start": 24.109999999999992, "end": 26.71499999999999, "words": [["Und", 24.11, 24.365], ["das", 24.365, 24.62], ["Huhn", 24.62, 24.93], ["drückt", 24.93, 25.35], ["sich", 25.35, 25.66], ["an", 25.66, 25.86], ["sein", 25.86, 26.17], ["Bein.", 26.17, 26.535]]}, {"id": "b5", "scene": 2, "text": "Er geht durch den ganzen Saal. Es läuft ihm nach.", "start": 27.28499999999999, "end": 30.744999999999983, "words": [["Er", 27.285, 27.485], ["geht", 27.485, 27.795], ["durch", 27.795, 28.16], ["den", 28.16, 28.415], ["ganzen", 28.415, 28.835], ["Saal.", 28.835, 29.2], ["Es", 29.38, 29.58], ["läuft", 29.58, 29.945], ["ihm", 29.945, 30.2], ["nach.", 30.2, 30.565]]}, {"id": "d1", "scene": 3, "text": "So entsteht Abhängigkeit. Erst nimmt dir jemand alles. Dann gibt er dir ein bisschen zurück.", "start": 31.664999999999985, "end": 37.845000000000006, "words": [["So", 31.665, 31.865], ["entsteht", 31.865, 32.395], ["Abhängigkeit.", 32.395, 33.2], ["Erst", 33.38, 33.69], ["nimmt", 33.69, 34.055], ["dir", 34.055, 34.31], ["jemand", 34.31, 34.73], ["alles.", 34.73, 35.15], ["Dann", 35.33, 35.64], ["gibt", 35.64, 35.95], ["er", 35.95, 36.15], ["dir", 36.15, 36.405], ["ein", 36.405, 36.66], ["bisschen", 36.66, 37.19], ["zurück.", 37.19, 37.665]]}, {"id": "c1", "scene": 4, "text": "Er macht dich tagelang klein. Dann bringt er Blumen mit.", "start": 38.465, "end": 42.310000000000024, "words": [["Er", 38.465, 38.665], ["macht", 38.665, 39.03], ["dich", 39.03, 39.34], ["tagelang", 39.34, 39.87], ["klein.", 39.87, 40.29], ["Dann", 40.47, 40.78], ["bringt", 40.78, 41.2], ["er", 41.2, 41.4], ["Blumen", 41.4, 41.82], ["mit.", 41.82, 42.13]]}, {"id": "c2", "scene": 4, "text": "Als Kind wurdest du nur angeschrien. Bis es plötzlich ein Eis gab.", "start": 42.83000000000003, "end": 47.29500000000005, "words": [["Als", 42.83, 43.085], ["Kind", 43.085, 43.395], ["wurdest", 43.395, 43.87], ["du", 43.87, 44.07], ["nur", 44.07, 44.325], ["angeschrien.", 44.325, 45.075], ["Bis", 45.255, 45.51], ["es", 45.51, 45.71], ["plötzlich", 45.71, 46.295], ["ein", 46.295, 46.55], ["Eis", 46.55, 46.805], ["gab.", 46.805, 47.115]]}, {"id": "c3", "scene": 4, "text": "Dein Chef streicht dir den Urlaub. Und du freust dich über ein Danke.", "start": 47.815000000000055, "end": 52.48000000000008, "words": [["Dein", 47.815, 48.125], ["Chef", 48.125, 48.435], ["streicht", 48.435, 48.965], ["dir", 48.965, 49.22], ["den", 49.22, 49.475], ["Urlaub.", 49.475, 49.95], ["Und", 50.13, 50.385], ["du", 50.385, 50.585], ["freust", 50.585, 51.005], ["dich", 51.005, 51.315], ["über", 51.315, 51.625], ["ein", 51.625, 51.88], ["Danke.", 51.88, 52.3]]}, {"id": "e1", "scene": 5, "text": "Eigentlich bist du dankbar für Krümel.", "start": 53.150000000000084, "end": 55.685000000000095, "words": [["Eigentlich", 53.15, 53.79], ["bist", 53.79, 54.1], ["du", 54.1, 54.3], ["dankbar", 54.3, 54.775], ["für", 54.775, 55.03], ["Krümel.", 55.03, 55.505]]}, {"id": "k1", "scene": 6, "text": "Wer hat dir vorher das ganze Brot genommen?", "start": 56.30500000000009, "end": 59.00500000000011, "words": [["Wer", 56.305, 56.56], ["hat", 56.56, 56.815], ["dir", 56.815, 57.07], ["vorher", 57.07, 57.49], ["das", 57.49, 57.745], ["ganze", 57.745, 58.11], ["Brot", 58.11, 58.42], ["genommen?", 58.42, 59.005]]}]};
+window.TIMING={
+ "total": 54.743,
+ "segments": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "cap": "Er nahm ihm alles. Danach folgte es ihm freiwillig.",
+   "say": "Er nahm ihm alles. Danach folgte es ihm freiwillig.",
+   "score": 1.0,
+   "asr": "Er nahm ihm alles. Danach folgte es ihm freiwillig.",
+   "emph": [],
+   "start": 0.12,
+   "end": 3.493,
+   "words": [
+    [
+     "Er",
+     0.12,
+     0.18
+    ],
+    [
+     "nahm",
+     0.19,
+     0.54
+    ],
+    [
+     "ihm",
+     0.59,
+     0.82
+    ],
+    [
+     "alles.",
+     0.83,
+     1.156
+    ],
+    [
+     "Danach",
+     1.31,
+     1.94
+    ],
+    [
+     "folgte",
+     2.03,
+     2.5
+    ],
+    [
+     "es",
+     2.51,
+     2.7
+    ],
+    [
+     "ihm",
+     2.75,
+     2.91
+    ],
+    [
+     "freiwillig.",
+     2.91,
+     3.493
+    ]
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "cap": "Ein König will zeigen, wie man Macht bekommt. Er holt ein Huhn.",
+   "say": "Ein König will zeigen, wie man Macht bekommt. Er holt ein Huhn.",
+   "score": 1.0,
+   "asr": "Ein König will zeigen, wie man Macht bekommt. Er holt ein Huhn.",
+   "emph": [],
+   "start": 4.143,
+   "end": 7.697,
+   "words": [
+    [
+     "Ein",
+     4.143,
+     4.23
+    ],
+    [
+     "König",
+     4.293,
+     4.803
+    ],
+    [
+     "will",
+     4.853,
+     5.013
+    ],
+    [
+     "zeigen,",
+     5.013,
+     5.303
+    ],
+    [
+     "wie",
+     5.333,
+     5.493
+    ],
+    [
+     "man",
+     5.493,
+     5.723
+    ],
+    [
+     "Macht",
+     5.733,
+     6.053
+    ],
+    [
+     "bekommt.",
+     6.053,
+     6.443
+    ],
+    [
+     "Er",
+     6.693,
+     6.843
+    ],
+    [
+     "holt",
+     6.853,
+     7.083
+    ],
+    [
+     "ein",
+     7.173,
+     7.333
+    ],
+    [
+     "Huhn.",
+     7.333,
+     7.697
+    ]
+   ]
+  },
+  {
+   "id": "a2",
+   "scene": 1,
+   "cap": "Er reißt ihm eine Feder aus. Das Huhn schreit.",
+   "say": "Er reißt ihm eine Feder aus. Das Huhn schreit.",
+   "score": 1.0,
+   "asr": "Er reißt ihm eine Feder aus, das Huhn schreit.",
+   "emph": [],
+   "start": 8.047,
+   "end": 10.935,
+   "words": [
+    [
+     "Er",
+     8.047,
+     8.107
+    ],
+    [
+     "reißt",
+     8.117,
+     8.587
+    ],
+    [
+     "ihm",
+     8.677,
+     8.837
+    ],
+    [
+     "eine",
+     8.837,
+     9.077
+    ],
+    [
+     "Feder",
+     9.077,
+     9.477
+    ],
+    [
+     "aus.",
+     9.477,
+     9.707
+    ],
+    [
+     "Das",
+     9.877,
+     10.107
+    ],
+    [
+     "Huhn",
+     10.117,
+     10.507
+    ],
+    [
+     "schreit.",
+     10.517,
+     10.935
+    ]
+   ]
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "cap": "Noch eine. Und noch eine. Bis keine mehr da ist.",
+   "say": "Noch eine. Und noch eine. Bis keine mehr da ist.",
+   "score": 1.0,
+   "asr": "Noch eine und noch eine, bis keine mehr da ist.",
+   "emph": [],
+   "start": 11.585,
+   "end": 15.735,
+   "words": [
+    [
+     "Noch",
+     11.655,
+     12.045
+    ],
+    [
+     "eine.",
+     12.135,
+     12.625
+    ],
+    [
+     "Und",
+     12.695,
+     12.978
+    ],
+    [
+     "noch",
+     13.015,
+     13.325
+    ],
+    [
+     "eine.",
+     13.335,
+     13.765
+    ],
+    [
+     "Bis",
+     14.055,
+     14.392
+    ],
+    [
+     "keine",
+     14.455,
+     14.845
+    ],
+    [
+     "mehr",
+     14.855,
+     15.165
+    ],
+    [
+     "da",
+     15.175,
+     15.405
+    ],
+    [
+     "ist.",
+     15.495,
+     15.735
+    ]
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "cap": "Nackt steht es auf dem kalten Boden und zittert.",
+   "say": "Nackt steht es auf dem kalten Boden und zittert.",
+   "score": 1.0,
+   "asr": "Nackt steht es auf dem kalten Boden und zittert.",
+   "emph": [],
+   "start": 16.185,
+   "end": 18.891,
+   "words": [
+    [
+     "Nackt",
+     16.185,
+     16.645
+    ],
+    [
+     "steht",
+     16.655,
+     16.895
+    ],
+    [
+     "es",
+     16.895,
+     17.045
+    ],
+    [
+     "auf",
+     17.055,
+     17.215
+    ],
+    [
+     "dem",
+     17.215,
+     17.375
+    ],
+    [
+     "kalten",
+     17.375,
+     17.775
+    ],
+    [
+     "Boden",
+     17.775,
+     18.175
+    ],
+    [
+     "und",
+     18.175,
+     18.335
+    ],
+    [
+     "zittert.",
+     18.335,
+     18.885
+    ]
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "cap": "Dann wirft der König ihm drei Körner hin.",
+   "say": "Dann wirft der König ihm drei Körner hin.",
+   "score": 1.0,
+   "asr": "Dann wirft der König ihm drei Körner hin.",
+   "emph": [],
+   "start": 19.391,
+   "end": 21.598,
+   "words": [
+    [
+     "Dann",
+     19.391,
+     19.531
+    ],
+    [
+     "wirft",
+     19.541,
+     19.861
+    ],
+    [
+     "der",
+     19.861,
+     20.021
+    ],
+    [
+     "König",
+     20.021,
+     20.331
+    ],
+    [
+     "ihm",
+     20.341,
+     20.501
+    ],
+    [
+     "drei",
+     20.501,
+     20.741
+    ],
+    [
+     "Körner",
+     20.741,
+     21.371
+    ],
+    [
+     "hin.",
+     21.381,
+     21.598
+    ]
+   ]
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "cap": "Und das Huhn drückt sich an sein Bein.",
+   "say": "Und das Huhn drückt sich an sein Bein.",
+   "score": 1.0,
+   "asr": "Und das Huhn drückt sich an sein Bein.",
+   "emph": [],
+   "start": 22.048,
+   "end": 24.764,
+   "words": [
+    [
+     "Und",
+     22.048,
+     22.161
+    ],
+    [
+     "das",
+     22.198,
+     22.428
+    ],
+    [
+     "Huhn",
+     22.438,
+     22.988
+    ],
+    [
+     "drückt",
+     23.078,
+     23.548
+    ],
+    [
+     "sich",
+     23.558,
+     23.798
+    ],
+    [
+     "an",
+     23.798,
+     23.988
+    ],
+    [
+     "sein",
+     24.038,
+     24.348
+    ],
+    [
+     "Bein.",
+     24.358,
+     24.764
+    ]
+   ]
+  },
+  {
+   "id": "b5",
+   "scene": 2,
+   "cap": "Er geht durch den ganzen Saal. Es läuft ihm nach.",
+   "say": "Er geht durch den ganzen Saal. Es läuft ihm nach.",
+   "score": 1.0,
+   "asr": "Er geht durch den ganzen Saal, es läuft ihm nach.",
+   "emph": [],
+   "start": 25.214,
+   "end": 28.019,
+   "words": [
+    [
+     "Er",
+     25.214,
+     25.274
+    ],
+    [
+     "geht",
+     25.364,
+     25.754
+    ],
+    [
+     "durch",
+     25.764,
+     25.924
+    ],
+    [
+     "den",
+     25.924,
+     26.084
+    ],
+    [
+     "ganzen",
+     26.084,
+     26.484
+    ],
+    [
+     "Saal.",
+     26.484,
+     26.874
+    ],
+    [
+     "Es",
+     27.044,
+     27.194
+    ],
+    [
+     "läuft",
+     27.204,
+     27.594
+    ],
+    [
+     "ihm",
+     27.604,
+     27.764
+    ],
+    [
+     "nach.",
+     27.764,
+     28.019
+    ]
+   ]
+  },
+  {
+   "id": "d1",
+   "scene": 3,
+   "cap": "So entsteht Abhängigkeit. Erst nimmt dir jemand alles. Dann gibt er dir ein bisschen zurück.",
+   "say": "So entsteht Abhängigkeit. Erst nimmt dir jemand alles. Dann gibt er dir ein bisschen zurück.",
+   "score": 1.0,
+   "asr": "So entsteht Abhängigkeit. Erst nimmt dir jemand alles, dann gibt er dir ein bisschen zurück.",
+   "emph": [],
+   "start": 29.019,
+   "end": 34.348,
+   "words": [
+    [
+     "So",
+     29.019,
+     29.079
+    ],
+    [
+     "entsteht",
+     29.249,
+     29.799
+    ],
+    [
+     "Abhängigkeit.",
+     29.809,
+     30.639
+    ],
+    [
+     "Erst",
+     30.849,
+     31.159
+    ],
+    [
+     "nimmt",
+     31.169,
+     31.479
+    ],
+    [
+     "dir",
+     31.489,
+     31.649
+    ],
+    [
+     "jemand",
+     31.649,
+     32.049
+    ],
+    [
+     "alles.",
+     32.049,
+     32.375
+    ],
+    [
+     "Dann",
+     32.609,
+     32.769
+    ],
+    [
+     "gibt",
+     32.769,
+     33.009
+    ],
+    [
+     "er",
+     33.009,
+     33.199
+    ],
+    [
+     "dir",
+     33.249,
+     33.409
+    ],
+    [
+     "ein",
+     33.409,
+     33.569
+    ],
+    [
+     "bisschen",
+     33.569,
+     33.889
+    ],
+    [
+     "zurück.",
+     33.889,
+     34.349
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "scene": 4,
+   "cap": "Er macht dich tagelang klein. Dann bringt er Blumen mit.",
+   "say": "Er macht dich tagelang klein. Dann bringt er Blumen mit.",
+   "score": 1.0,
+   "asr": "Er macht dich tagelang klein, dann bringt er Blumen mit.",
+   "emph": [],
+   "start": 35.048,
+   "end": 37.95,
+   "words": [
+    [
+     "Er",
+     35.048,
+     35.108
+    ],
+    [
+     "macht",
+     35.118,
+     35.428
+    ],
+    [
+     "dich",
+     35.438,
+     35.598
+    ],
+    [
+     "tagelang",
+     35.598,
+     36.158
+    ],
+    [
+     "klein.",
+     36.158,
+     36.468
+    ],
+    [
+     "Dann",
+     36.638,
+     36.798
+    ],
+    [
+     "bringt",
+     36.798,
+     37.028
+    ],
+    [
+     "er",
+     37.118,
+     37.268
+    ],
+    [
+     "Blumen",
+     37.278,
+     37.748
+    ],
+    [
+     "mit.",
+     37.758,
+     37.95
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "scene": 4,
+   "cap": "Als Kind wurdest du nur angeschrien. Bis es plötzlich ein Eis gab.",
+   "say": "Als Kind wurdest du nur angeschrien. Bis es plötzlich ein Eis gab.",
+   "score": 1.0,
+   "asr": "Als Kind wurdest du nur angeschrien, bis es plötzlich ein Eis gab.",
+   "emph": [],
+   "start": 38.35,
+   "end": 42.104,
+   "words": [
+    [
+     "Als",
+     38.35,
+     38.437
+    ],
+    [
+     "Kind",
+     38.5,
+     38.89
+    ],
+    [
+     "wurdest",
+     38.9,
+     39.3
+    ],
+    [
+     "du",
+     39.3,
+     39.45
+    ],
+    [
+     "nur",
+     39.46,
+     39.62
+    ],
+    [
+     "angeschrien.",
+     39.62,
+     40.33
+    ],
+    [
+     "Bis",
+     40.42,
+     40.65
+    ],
+    [
+     "es",
+     40.66,
+     40.81
+    ],
+    [
+     "plötzlich",
+     40.82,
+     41.22
+    ],
+    [
+     "ein",
+     41.22,
+     41.45
+    ],
+    [
+     "Eis",
+     41.46,
+     41.81
+    ],
+    [
+     "gab.",
+     41.86,
+     42.103
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "scene": 4,
+   "cap": "Dein Chef streicht dir den Urlaub. Und du freust dich über ein Danke.",
+   "say": "Dein Chef streicht dir den Urlaub. Und du freust dich über ein Danke.",
+   "score": 1.0,
+   "asr": "Dein Chef streicht dir den Urlaub, und du freust dich über ein Danke.",
+   "emph": [],
+   "start": 42.504,
+   "end": 46.274,
+   "words": [
+    [
+     "Dein",
+     42.504,
+     42.724
+    ],
+    [
+     "Chef",
+     42.734,
+     43.044
+    ],
+    [
+     "streicht",
+     43.134,
+     43.614
+    ],
+    [
+     "dir",
+     43.614,
+     43.774
+    ],
+    [
+     "den",
+     43.774,
+     43.934
+    ],
+    [
+     "Urlaub.",
+     43.934,
+     44.404
+    ],
+    [
+     "Und",
+     44.494,
+     44.654
+    ],
+    [
+     "du",
+     44.654,
+     44.804
+    ],
+    [
+     "freust",
+     44.814,
+     45.284
+    ],
+    [
+     "dich",
+     45.294,
+     45.454
+    ],
+    [
+     "über",
+     45.454,
+     45.614
+    ],
+    [
+     "ein",
+     45.614,
+     45.844
+    ],
+    [
+     "Danke.",
+     45.854,
+     46.274
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 5,
+   "cap": "Eigentlich bist du dankbar für Krümel.",
+   "say": "Eigentlich bist du dankbar für Krümel.",
+   "score": 1.0,
+   "asr": "Eigentlich bist du dankbar für Krümel.",
+   "emph": [],
+   "start": 47.024,
+   "end": 49.052,
+   "words": [
+    [
+     "Eigentlich",
+     47.024,
+     47.494
+    ],
+    [
+     "bist",
+     47.494,
+     47.734
+    ],
+    [
+     "du",
+     47.734,
+     47.884
+    ],
+    [
+     "dankbar",
+     47.894,
+     48.294
+    ],
+    [
+     "für",
+     48.294,
+     48.454
+    ],
+    [
+     "Krümel.",
+     48.454,
+     49.052
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "scene": 6,
+   "cap": "Wer hat dir vorher das ganze Brot genommen?",
+   "say": "Wer hat dir vorher das ganze Brot genommen?",
+   "score": 1.0,
+   "asr": "Wer hat dir vorher das ganze Brot genommen?",
+   "emph": [],
+   "start": 49.752,
+   "end": 52.143,
+   "words": [
+    [
+     "Wer",
+     49.752,
+     49.972
+    ],
+    [
+     "hat",
+     49.982,
+     50.212
+    ],
+    [
+     "dir",
+     50.222,
+     50.382
+    ],
+    [
+     "vorher",
+     50.382,
+     50.772
+    ],
+    [
+     "das",
+     50.782,
+     50.942
+    ],
+    [
+     "ganze",
+     50.942,
+     51.252
+    ],
+    [
+     "Brot",
+     51.262,
+     51.662
+    ],
+    [
+     "genommen?",
+     51.662,
+     52.132
+    ]
+   ]
+  }
+ ]
+};

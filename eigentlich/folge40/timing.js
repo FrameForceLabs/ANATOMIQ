@@ -1,1 +1,817 @@
-window.TIMING={"total": 60.86000000000011, "segments": [{"id": "h1", "scene": 0, "text": "Diese Maus hat nie etwas Schlimmes erlebt. Trotzdem erschrickt sie.", "start": 0.1, "end": 4.55, "words": [["Diese", 0.1, 0.465], ["Maus", 0.465, 0.775], ["hat", 0.775, 1.03], ["nie", 1.03, 1.285], ["etwas", 1.285, 1.65], ["Schlimmes", 1.65, 2.235], ["erlebt.", 2.235, 2.71], ["Trotzdem", 2.89, 3.42], ["erschrickt", 3.42, 4.06], ["sie.", 4.06, 4.37]]}, {"id": "a1", "scene": 1, "text": "Ein Mäusevater riecht Kirschblüten. Dann bekommt er einen Stromschlag.", "start": 5.12, "end": 9.7, "words": [["Ein", 5.12, 5.375], ["Mäusevater", 5.375, 6.015], ["riecht", 6.015, 6.435], ["Kirschblüten.", 6.435, 7.24], ["Dann", 7.42, 7.73], ["bekommt", 7.73, 8.205], ["er", 8.205, 8.405], ["einen", 8.405, 8.77], ["Stromschlag.", 8.77, 9.52]]}, {"id": "a2", "scene": 1, "text": "Wieder der Duft. Wieder der Schlag.", "start": 10.219999999999999, "end": 12.77, "words": [["Wieder", 10.22, 10.64], ["der", 10.64, 10.895], ["Duft.", 10.895, 11.26], ["Wieder", 11.44, 11.86], ["der", 11.86, 12.115], ["Schlag.", 12.115, 12.59]]}, {"id": "a3", "scene": 1, "text": "Bald reicht der Duft allein. Und er zittert.", "start": 13.29, "end": 16.405, "words": [["Bald", 13.29, 13.6], ["reicht", 13.6, 14.02], ["der", 14.02, 14.275], ["Duft", 14.275, 14.585], ["allein.", 14.585, 15.06], ["Und", 15.24, 15.495], ["er", 15.495, 15.695], ["zittert.", 15.695, 16.225]]}, {"id": "b1", "scene": 2, "text": "Dann bekommt er Kinder. Sie haben nie einen Schlag gespürt.", "start": 17.025000000000002, "end": 21.035, "words": [["Dann", 17.025, 17.335], ["bekommt", 17.335, 17.81], ["er", 17.81, 18.01], ["Kinder.", 18.01, 18.485], ["Sie", 18.665, 18.92], ["haben", 18.92, 19.285], ["nie", 19.285, 19.54], ["einen", 19.54, 19.905], ["Schlag", 19.905, 20.325], ["gespürt.", 20.325, 20.855]]}, {"id": "b2", "scene": 2, "text": "Ein Hauch von Kirschblüten. Sie zucken stärker zusammen als andere Mäuse.", "start": 21.555, "end": 26.37, "words": [["Ein", 21.555, 21.81], ["Hauch", 21.81, 22.175], ["von", 22.175, 22.43], ["Kirschblüten.", 22.43, 23.235], ["Sie", 23.415, 23.67], ["zucken", 23.67, 24.09], ["stärker", 24.09, 24.565], ["zusammen", 24.565, 25.095], ["als", 25.095, 25.35], ["andere", 25.35, 25.77], ["Mäuse.", 25.77, 26.19]]}, {"id": "b3", "scene": 2, "text": "Und dann die Enkel. Auch sie zucken noch.", "start": 26.94, "end": 29.89, "words": [["Und", 26.94, 27.195], ["dann", 27.195, 27.505], ["die", 27.505, 27.76], ["Enkel.", 27.76, 28.18], ["Auch", 28.36, 28.67], ["sie", 28.67, 28.925], ["zucken", 28.925, 29.345], ["noch.", 29.345, 29.71]]}, {"id": "d1", "scene": 3, "text": "Man nennt es vererbte Angst. Wie das geht, ist umstritten. Beim Menschen ist es nicht bewiesen.", "start": 30.71, "end": 37.09000000000002, "words": [["Man", 30.71, 30.965], ["nennt", 30.965, 31.33], ["es", 31.33, 31.53], ["vererbte", 31.53, 32.06], ["Angst.", 32.06, 32.48], ["Wie", 32.66, 32.915], ["das", 32.915, 33.17], ["geht,", 33.17, 33.535], ["ist", 33.535, 33.79], ["umstritten.", 33.79, 34.485], ["Beim", 34.665, 34.975], ["Menschen", 34.975, 35.505], ["ist", 35.505, 35.76], ["es", 35.76, 35.96], ["nicht", 35.96, 36.325], ["bewiesen.", 36.325, 36.91]]}, {"id": "d2", "scene": 3, "text": "Aber Angst kann auch anders weiterwandern. Am Küchentisch.", "start": 37.66000000000002, "end": 41.54500000000003, "words": [["Aber", 37.66, 37.97], ["Angst", 37.97, 38.335], ["kann", 38.335, 38.645], ["auch", 38.645, 38.955], ["anders", 38.955, 39.375], ["weiterwandern.", 39.375, 40.235], ["Am", 40.415, 40.615], ["Küchentisch.", 40.615, 41.365]]}, {"id": "c1", "scene": 4, "text": "Oma hat gehungert. Bei euch wird nie ein Brot weggeworfen.", "start": 42.11500000000003, "end": 46.07000000000005, "words": [["Oma", 42.115, 42.37], ["hat", 42.37, 42.625], ["gehungert.", 42.625, 43.265], ["Bei", 43.445, 43.7], ["euch", 43.7, 44.01], ["wird", 44.01, 44.32], ["nie", 44.32, 44.575], ["ein", 44.575, 44.83], ["Brot", 44.83, 45.14], ["weggeworfen.", 45.14, 45.89]]}, {"id": "c2", "scene": 4, "text": "Mama wurde betrogen. Und du liest heimlich sein Handy.", "start": 46.59000000000005, "end": 50.29000000000007, "words": [["Mama", 46.59, 46.9], ["wurde", 46.9, 47.265], ["betrogen.", 47.265, 47.85], ["Und", 48.03, 48.285], ["du", 48.285, 48.485], ["liest", 48.485, 48.85], ["heimlich", 48.85, 49.38], ["sein", 49.38, 49.69], ["Handy.", 49.69, 50.11]]}, {"id": "c3", "scene": 4, "text": "Papa sagte immer: Trau keinem. Also fragst du nie um Hilfe.", "start": 50.81000000000007, "end": 54.855000000000096, "words": [["Papa", 50.81, 51.12], ["sagte", 51.12, 51.485], ["immer:", 51.485, 51.905], ["Trau", 51.905, 52.215], ["keinem.", 52.215, 52.69], ["Also", 52.87, 53.18], ["fragst", 53.18, 53.6], ["du", 53.6, 53.8], ["nie", 53.8, 54.055], ["um", 54.055, 54.255], ["Hilfe.", 54.255, 54.675]]}, {"id": "e1", "scene": 5, "text": "Eigentlich ist dir nichts passiert.", "start": 55.5250000000001, "end": 57.860000000000106, "words": [["Eigentlich", 55.525, 56.165], ["ist", 56.165, 56.42], ["dir", 56.42, 56.675], ["nichts", 56.675, 57.095], ["passiert.", 57.095, 57.68]]}, {"id": "k1", "scene": 6, "text": "Wessen Angst trägst du da?", "start": 58.4800000000001, "end": 60.140000000000114, "words": [["Wessen", 58.48, 58.9], ["Angst", 58.9, 59.265], ["trägst", 59.265, 59.685], ["du", 59.685, 59.885], ["da?", 59.885, 60.14]]}]};
+window.TIMING={
+ "total": 58.882,
+ "segments": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "cap": "Diese Maus hat nie etwas Schlimmes erlebt. Trotzdem erschrickt sie.",
+   "say": "Diese Maus hat nie etwas Schlimmes erlebt. Trotzdem erschrickt sie.",
+   "score": 1.0,
+   "asr": "Diese Maus hat nie etwas Schlimmes erlebt, trotzdem erschrickt sie.",
+   "emph": [],
+   "start": 0.12,
+   "end": 3.899,
+   "words": [
+    [
+     "Diese",
+     0.12,
+     0.26
+    ],
+    [
+     "Maus",
+     0.43,
+     0.82
+    ],
+    [
+     "hat",
+     0.83,
+     0.99
+    ],
+    [
+     "nie",
+     0.99,
+     1.22
+    ],
+    [
+     "etwas",
+     1.23,
+     1.55
+    ],
+    [
+     "Schlimmes",
+     1.55,
+     2.02
+    ],
+    [
+     "erlebt.",
+     2.03,
+     2.42
+    ],
+    [
+     "Trotzdem",
+     2.59,
+     2.98
+    ],
+    [
+     "erschrickt",
+     2.99,
+     3.7
+    ],
+    [
+     "sie.",
+     3.79,
+     3.899
+    ]
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "cap": "Ein Mäusevater riecht Kirschblüten. Dann bekommt er einen Stromschlag.",
+   "say": "Ein Mäusevater riecht Kirschblüten. Dann bekommt er einen Stromschlag.",
+   "score": 1.0,
+   "asr": "Ein Mäusevater riecht Kirschblüten, dann bekommt er einen Stromschlag.",
+   "emph": [],
+   "start": 4.549,
+   "end": 8.831,
+   "words": [
+    [
+     "Ein",
+     4.549,
+     4.609
+    ],
+    [
+     "Mäusevater",
+     4.619,
+     5.489
+    ],
+    [
+     "riecht",
+     5.499,
+     5.899
+    ],
+    [
+     "Kirschblüten.",
+     5.899,
+     6.796
+    ],
+    [
+     "Dann",
+     6.939,
+     7.179
+    ],
+    [
+     "bekommt",
+     7.179,
+     7.499
+    ],
+    [
+     "er",
+     7.499,
+     7.689
+    ],
+    [
+     "einen",
+     7.739,
+     7.899
+    ],
+    [
+     "Stromschlag.",
+     7.899,
+     8.831
+    ]
+   ]
+  },
+  {
+   "id": "a2",
+   "scene": 1,
+   "cap": "Wieder der Duft. Wieder der Schlag.",
+   "say": "Wieder der Duft. Wieder der Schlag.",
+   "score": 1.0,
+   "asr": "Wieder der Duft. Wieder der Schlag.",
+   "emph": [],
+   "start": 9.231,
+   "end": 13.074,
+   "words": [
+    [
+     "Wieder",
+     9.301,
+     9.904
+    ],
+    [
+     "der",
+     9.941,
+     10.224
+    ],
+    [
+     "Duft.",
+     10.261,
+     11.051
+    ],
+    [
+     "Wieder",
+     11.701,
+     12.251
+    ],
+    [
+     "der",
+     12.261,
+     12.491
+    ],
+    [
+     "Schlag.",
+     12.501,
+     13.075
+    ]
+   ]
+  },
+  {
+   "id": "a3",
+   "scene": 1,
+   "cap": "Bald reicht der Duft allein. Und er zittert.",
+   "say": "Bald reicht der Duft allein. Und er zittert.",
+   "score": 1.0,
+   "asr": "Bald reicht der Duft allein, und er zittert.",
+   "emph": [],
+   "start": 13.474,
+   "end": 16.189,
+   "words": [
+    [
+     "Bald",
+     13.474,
+     13.694
+    ],
+    [
+     "reicht",
+     13.704,
+     14.024
+    ],
+    [
+     "der",
+     14.024,
+     14.184
+    ],
+    [
+     "Duft",
+     14.184,
+     14.494
+    ],
+    [
+     "allein.",
+     14.504,
+     14.894
+    ],
+    [
+     "Und",
+     15.064,
+     15.294
+    ],
+    [
+     "er",
+     15.304,
+     15.494
+    ],
+    [
+     "zittert.",
+     15.544,
+     16.174
+    ]
+   ]
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "cap": "Dann bekommt er Kinder. Sie haben nie einen Schlag gespürt.",
+   "say": "Dann bekommt er Kinder. Sie haben nie einen Schlag gespürt.",
+   "score": 0.99,
+   "asr": "Dann bekommt der Kinder, sie haben nie einen Schlag gespürt.",
+   "emph": [],
+   "start": 16.889,
+   "end": 20.241,
+   "words": [
+    [
+     "Dann",
+     16.889,
+     17.039
+    ],
+    [
+     "bekommt",
+     17.039,
+     17.429
+    ],
+    [
+     "er",
+     17.492,
+     17.599
+    ],
+    [
+     "Kinder.",
+     17.599,
+     17.957
+    ],
+    [
+     "Sie",
+     18.159,
+     18.389
+    ],
+    [
+     "haben",
+     18.399,
+     18.639
+    ],
+    [
+     "nie",
+     18.639,
+     18.922
+    ],
+    [
+     "einen",
+     18.959,
+     19.199
+    ],
+    [
+     "Schlag",
+     19.199,
+     19.669
+    ],
+    [
+     "gespürt.",
+     19.679,
+     20.229
+    ]
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "cap": "Ein Hauch von Kirschblüten. Sie zucken stärker zusammen als andere Mäuse.",
+   "say": "Ein Hauch von Kirschblüten. Sie zucken stärker zusammen als andere Mäuse.",
+   "score": 1.0,
+   "asr": "Ein Hauch von Kirschblüten, sie zucken stärker zusammen als andere Mäuse.",
+   "emph": [],
+   "start": 20.641,
+   "end": 24.986,
+   "words": [
+    [
+     "Ein",
+     20.641,
+     20.781
+    ],
+    [
+     "Hauch",
+     20.791,
+     21.191
+    ],
+    [
+     "von",
+     21.191,
+     21.351
+    ],
+    [
+     "Kirschblüten.",
+     21.351,
+     22.248
+    ],
+    [
+     "Sie",
+     22.391,
+     22.551
+    ],
+    [
+     "zucken",
+     22.551,
+     23.021
+    ],
+    [
+     "stärker",
+     23.031,
+     23.431
+    ],
+    [
+     "zusammen",
+     23.431,
+     23.901
+    ],
+    [
+     "als",
+     23.911,
+     24.071
+    ],
+    [
+     "andere",
+     24.071,
+     24.391
+    ],
+    [
+     "Mäuse.",
+     24.391,
+     24.986
+    ]
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "cap": "Und dann die Enkel. Auch sie zucken noch.",
+   "say": "Und dann die Enkel. Auch sie zucken noch.",
+   "score": 1.0,
+   "asr": "Und dann die Enkel, auch sie zucken noch.",
+   "emph": [],
+   "start": 25.436,
+   "end": 27.778,
+   "words": [
+    [
+     "Und",
+     25.436,
+     25.549
+    ],
+    [
+     "dann",
+     25.586,
+     25.746
+    ],
+    [
+     "die",
+     25.746,
+     25.976
+    ],
+    [
+     "Enkel.",
+     25.986,
+     26.403
+    ],
+    [
+     "Auch",
+     26.546,
+     26.706
+    ],
+    [
+     "sie",
+     26.706,
+     26.936
+    ],
+    [
+     "zucken",
+     26.946,
+     27.496
+    ],
+    [
+     "noch.",
+     27.506,
+     27.778
+    ]
+   ]
+  },
+  {
+   "id": "d1",
+   "scene": 3,
+   "cap": "Man nennt es vererbte Angst. Wie das geht, ist umstritten. Beim Menschen ist es nicht bewiesen.",
+   "say": "Man nennt es vererbte Angst. Wie das geht, ist umstritten. Beim Menschen ist es nicht bewiesen.",
+   "score": 1.0,
+   "asr": "Man nennt es vererbte Angst. Wie das geht, ist umstritten. Beim Menschen ist es nicht bewiesen.",
+   "emph": [],
+   "start": 28.678,
+   "end": 34.73,
+   "words": [
+    [
+     "Man",
+     28.678,
+     28.898
+    ],
+    [
+     "nennt",
+     28.908,
+     29.218
+    ],
+    [
+     "es",
+     29.308,
+     29.458
+    ],
+    [
+     "vererbte",
+     29.468,
+     30.098
+    ],
+    [
+     "Angst.",
+     30.108,
+     30.418
+    ],
+    [
+     "Wie",
+     30.668,
+     30.898
+    ],
+    [
+     "das",
+     30.908,
+     31.068
+    ],
+    [
+     "geht,",
+     31.068,
+     31.378
+    ],
+    [
+     "ist",
+     31.628,
+     31.858
+    ],
+    [
+     "umstritten.",
+     31.868,
+     32.578
+    ],
+    [
+     "Beim",
+     32.748,
+     32.988
+    ],
+    [
+     "Menschen",
+     32.988,
+     33.388
+    ],
+    [
+     "ist",
+     33.388,
+     33.618
+    ],
+    [
+     "es",
+     33.628,
+     33.818
+    ],
+    [
+     "nicht",
+     33.868,
+     34.108
+    ],
+    [
+     "bewiesen.",
+     34.108,
+     34.73
+    ]
+   ]
+  },
+  {
+   "id": "d2",
+   "scene": 3,
+   "cap": "Aber Angst kann auch anders weiterwandern. Am Küchentisch.",
+   "say": "Aber Angst kann auch anders weiterwandern. Am Küchentisch.",
+   "score": 1.0,
+   "asr": "Aber Angst kann auch anders weiter wandern, am Küchentisch.",
+   "emph": [],
+   "start": 35.18,
+   "end": 38.349,
+   "words": [
+    [
+     "Aber",
+     35.18,
+     35.36
+    ],
+    [
+     "Angst",
+     35.41,
+     35.8
+    ],
+    [
+     "kann",
+     35.81,
+     36.05
+    ],
+    [
+     "auch",
+     36.05,
+     36.21
+    ],
+    [
+     "anders",
+     36.21,
+     36.53
+    ],
+    [
+     "weiterwandern.",
+     36.53,
+     37.267
+    ],
+    [
+     "Am",
+     37.41,
+     37.56
+    ],
+    [
+     "Küchentisch.",
+     37.57,
+     38.349
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "scene": 4,
+   "cap": "Oma hat gehungert. Bei euch wird nie ein Brot weggeworfen.",
+   "say": "Oma hat gehungert. Bei euch wird nie ein Brot weggeworfen.",
+   "score": 1.0,
+   "asr": "Oma hat gehungert, bei euch wird nie ein Brot weggeworfen.",
+   "emph": [],
+   "start": 38.999,
+   "end": 42.77,
+   "words": [
+    [
+     "Oma",
+     38.999,
+     39.299
+    ],
+    [
+     "hat",
+     39.389,
+     39.549
+    ],
+    [
+     "gehungert.",
+     39.549,
+     40.126
+    ],
+    [
+     "Bei",
+     40.349,
+     40.509
+    ],
+    [
+     "euch",
+     40.509,
+     40.859
+    ],
+    [
+     "wird",
+     40.909,
+     41.149
+    ],
+    [
+     "nie",
+     41.149,
+     41.379
+    ],
+    [
+     "ein",
+     41.389,
+     41.619
+    ],
+    [
+     "Brot",
+     41.629,
+     42.019
+    ],
+    [
+     "weggeworfen.",
+     42.029,
+     42.77
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "scene": 4,
+   "cap": "Mama wurde betrogen. Und du liest heimlich sein Handy.",
+   "say": "Mama wurde betrogen. Und du liest heimlich sein Handy.",
+   "score": 1.0,
+   "asr": "Mama wurde betrogen und du liest heimlich sein Handy.",
+   "emph": [],
+   "start": 43.17,
+   "end": 46.968,
+   "words": [
+    [
+     "Mama",
+     43.17,
+     43.763
+    ],
+    [
+     "wurde",
+     43.8,
+     44.04
+    ],
+    [
+     "betrogen.",
+     44.04,
+     44.857
+    ],
+    [
+     "Und",
+     44.92,
+     45.15
+    ],
+    [
+     "du",
+     45.16,
+     45.31
+    ],
+    [
+     "liest",
+     45.32,
+     45.72
+    ],
+    [
+     "heimlich",
+     45.72,
+     46.28
+    ],
+    [
+     "sein",
+     46.28,
+     46.52
+    ],
+    [
+     "Handy.",
+     46.52,
+     46.83
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "scene": 4,
+   "cap": "Papa sagte immer: Trau keinem. Also fragst du nie um Hilfe.",
+   "say": "Papa sagte immer: Trau keinem. Also fragst du nie um Hilfe.",
+   "score": 1.0,
+   "asr": "Papa sagte immer, trau keinem, also fragst du nie um Hilfe.",
+   "emph": [],
+   "start": 47.368,
+   "end": 51.557,
+   "words": [
+    [
+     "Papa",
+     47.368,
+     47.668
+    ],
+    [
+     "sagte",
+     47.678,
+     48.068
+    ],
+    [
+     "immer:",
+     48.078,
+     48.34
+    ],
+    [
+     "Trau",
+     48.558,
+     48.948
+    ],
+    [
+     "keinem.",
+     49.118,
+     49.508
+    ],
+    [
+     "Also",
+     49.758,
+     49.998
+    ],
+    [
+     "fragst",
+     49.998,
+     50.548
+    ],
+    [
+     "du",
+     50.558,
+     50.708
+    ],
+    [
+     "nie",
+     50.718,
+     50.948
+    ],
+    [
+     "um",
+     50.958,
+     51.108
+    ],
+    [
+     "Hilfe.",
+     51.118,
+     51.548
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 5,
+   "cap": "Eigentlich ist dir nichts passiert.",
+   "say": "Eigentlich ist dir nichts passiert.",
+   "score": 1.0,
+   "asr": "Eigentlich ist dir nichts passiert.",
+   "emph": [],
+   "start": 52.307,
+   "end": 53.995,
+   "words": [
+    [
+     "Eigentlich",
+     52.307,
+     52.777
+    ],
+    [
+     "ist",
+     52.777,
+     53.007
+    ],
+    [
+     "dir",
+     53.017,
+     53.247
+    ],
+    [
+     "nichts",
+     53.257,
+     53.487
+    ],
+    [
+     "passiert.",
+     53.577,
+     53.995
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "scene": 6,
+   "cap": "Wessen Angst trägst du da?",
+   "say": "Wessen Angst trägst du da?",
+   "score": 1.0,
+   "asr": "Wessen Angst trägst du da?",
+   "emph": [],
+   "start": 54.695,
+   "end": 56.282,
+   "words": [
+    [
+     "Wessen",
+     54.695,
+     55.115
+    ],
+    [
+     "Angst",
+     55.165,
+     55.475
+    ],
+    [
+     "trägst",
+     55.485,
+     55.885
+    ],
+    [
+     "du",
+     55.885,
+     56.075
+    ],
+    [
+     "da?",
+     56.125,
+     56.275
+    ]
+   ]
+  }
+ ]
+};
