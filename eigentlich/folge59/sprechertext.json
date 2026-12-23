@@ -1,0 +1,19 @@
+{
+ "titel": "Der Fisch und der goldene Köder",
+ "zeilen": [
+  {"id":"h1","scene":0,"text":"Der Haken war derselbe. Nur der Köder glänzte neu.","hold":0.4},
+  {"id":"a1","scene":1,"text":"Ein Fisch hängt am Haken. Er kämpft. Er reißt sich los.","hold":0.3},
+  {"id":"a2","scene":1,"text":"In seinem Maul bleibt eine Wunde. Er taucht ab. Dahin, wo es still ist.","hold":0.35},
+  {"id":"b1","scene":2,"text":"Tag eins. Es brennt. Er schwört: Nie wieder.","hold":0.3},
+  {"id":"b2","scene":2,"text":"Tag sechs. Die Wunde schließt sich.","hold":0.3},
+  {"id":"b3","scene":2,"text":"Tag neun. Über ihm glitzert etwas.","hold":0.35},
+  {"id":"b4","scene":2,"text":"Er kennt die Schnur. Er kennt die Form. Aber diesmal ist es Gold.","hold":0.35},
+  {"id":"b5","scene":2,"text":"Er denkt: Vielleicht ist es diesmal anders. Und beißt zu.","hold":0.7},
+  {"id":"d1","scene":3,"text":"So funktioniert eine On-Off-Beziehung. Du vermisst nicht den Haken. Du vermisst das Glitzern.","hold":0.4},
+  {"id":"c1","scene":4,"text":"Drei Wochen Ruhe. Dann schreibt er: Ich hab mich geändert.","hold":0.3},
+  {"id":"c2","scene":4,"text":"Als Kind hat Papa es versprochen. Am Samstag. Ganz sicher. Du saßt wieder am Fenster.","hold":0.3},
+  {"id":"c3","scene":4,"text":"Du willst kündigen. Da gibt es Blumen vom Chef. Du bleibst.","hold":0.45},
+  {"id":"e1","scene":5,"text":"Eigentlich hat er sich gar nicht verändert.","hold":0.4},
+  {"id":"k1","scene":6,"text":"Warum beißt du wieder zu, wenn du gerade heilst?","hold":0.5}
+ ]
+}

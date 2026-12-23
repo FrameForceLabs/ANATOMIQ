@@ -40,19 +40,20 @@ function schlange(f, w, o = {}) {
 
 // Adler im Profil, Ursprung = Füße, etwa 640 hoch. schnabel 0–1 (alt: überlang und krumm), krallen 0–1, federn 0–1, nick = Kopfdrehung
 const feder = (x, y, w, s = 1, f = '#6B4A34') => gruppe(`translate(${x},${y}) rotate(${w}) scale(${s})`, pfad('M0,-60 C26,-40 26,20 0,50 C-26,20 -26,-40 0,-60Z', f) + strich('M0,-50V74', K, 4));
-function adlerkopf({ alt = 0, sa = alt, schnabel = 1, federn = 1, auge = 'offen', jung = 0 }) {
+const adlerkopf = o => adlerkopf0(o) + (o.band || '');
+function adlerkopf0({ alt = 0, sa = alt, schnabel = 1, federn = 1, auge = 'offen', jung = 0 }) {
   const w = federn > .5 ? (alt ? '#D9D2C4' : '#FFF9EA') : '#E8B49A', g = sa ? '#C99A3A' : '#FFC02E';
   const sb = schnabel <= 0 ? pfad('M96,-104 L120,-96 L112,-78 L122,-64 L98,-52Z', '#B98A3E') : pfad(sa ? 'M92,-112 C160,-126 214,-86 206,14 C204,34 184,30 180,8 C174,-36 150,-48 98,-48Z' : `M92,-112 C${misch(110, 160, schnabel)},-118 ${misch(130, 204, schnabel)},-84 ${misch(128, 196, schnabel)},-22 C${misch(120, 168, schnabel)},-46 ${misch(112, 150, schnabel)},-50 98,-48Z`, g) + strich('M100,-78 C126,-82 146,-76 158,-66', '#7A5A1E', 6);
   const kamm = federn > .5 ? 'M-60,40 C-130,-20 -128,-110 -90,-150 L-124,-176 L-62,-178 L-84,-214 L-22,-198 C40,-206 96,-170 104,-112 C112,-70 100,-40 78,-20 C70,20 60,50 50,70Z' : 'M-46,60 C-76,-10 -96,-60 -84,-120 C-70,-180 20,-196 70,-160 C104,-134 110,-80 86,-36 C74,0 56,40 50,70Z';
   return sb + pfad(kamm, w) + (federn > .5 ? strich('M-70,-60 q20,16 34,-4 M-60,-14 q20,16 36,-4', '#B8AC98', 6) : strich('M-40,-110 l0,8 M-60,-70 l0,8 M-30,-40 l0,8', '#B57F66', 7)) + (auge === 'zu' ? strich('M34,-104 q18,14 38,0', '#2A1A14', 8) : kreis(54, -106, 20, '#FFC94A') + oval(58, -106, 10, 11, '#1C1420') + oval(62, -111, 3.5, 3.5, '#fff') + (auge === 'muede' ? form('M32,-108 C36,-132 74,-132 78,-108Z', w) : '')) + strich(auge === 'muede' ? 'M22,-128 L82,-118' : 'M20,-140 L86,-116', alt ? '#8A7F6E' : '#5A4632', 12);
 }
-function adler({ x, y, s = 1, dir = 1, alt = 0, sa = alt, schnabel = 1, krallen = 1, federn = 1, auge = 'offen', nick = 0, kx = 0, ky = 0, lehne = 0, t = 0, zitter = 0 }) {
+function adler({ x, y, s = 1, dir = 1, alt = 0, sa = alt, schnabel = 1, krallen = 1, federn = 1, auge = 'offen', nick = 0, kx = 0, ky = 0, lehne = 0, t = 0, zitter = 0, band = '' }) {
   const b = alt ? '#7A6656' : '#7A4A2C', d = alt ? '#5E4E44' : '#54301C', nackt = federn < .5, hz = zitter * Math.sin(t * 38) * 4, g = alt ? '#C99A3A' : '#FFC02E';
   const fuss = X => glied([[X, -130], [X + 6, -34]], 34, nackt ? '#E0A07E' : g) + [-34, 6, 46].map(v => glied([[X + 6, -26], [X + v + 6, -10]], 22, g) + (krallen > 0 ? pfad(`M${X + v},-22 q${34 * krallen},0 ${36 * krallen},${30 * krallen} q${-20 * krallen},${-10 * krallen} ${-38 * krallen},${-8 * krallen}Z`, alt ? '#8A8272' : '#2A2028') : '')).join('');
   const rumpf = nackt ? 'M-30,-480 C-120,-420 -150,-260 -96,-160 C-40,-100 60,-100 96,-170 C130,-260 100,-420 56,-490Z' : 'M-40,-500 C-150,-430 -190,-250 -150,-130 L-190,20 L-120,-30 L-96,24 L-50,-90 C20,-80 96,-120 120,-210 C140,-320 110,-430 60,-500Z';
   const fl = nackt ? pfad('M-70,-400 C-130,-340 -120,-240 -60,-210 C-20,-240 -10,-330 -30,-390Z', '#D99A7C') : pfad('M-70,-440 C-170,-360 -210,-180 -170,-20 L-130,-70 L-110,-10 L-76,-80 L-50,-40 C0,-140 10,-330 -10,-430Z', d) + [0, 1, 2].map(i => strich(`M${-130 + i * 34},${-300 + i * 26} C${-140 + i * 34},-220 ${-136 + i * 36},-160 ${-120 + i * 36},-120`, K, 4, 'opacity=".6"')).join('');
   const stoppeln = nackt ? [...Array(14)].map((_, i) => strich(`M${-70 + zufall(i) * 130},${-430 + zufall(i * 3) * 260} l-5,12`, '#B57F66', 6)).join('') : [...Array(6)].map((_, i) => strich(`M${20 + (i % 3) * 30},${-380 + Math.floor(i / 3) * 90 + (i % 3) * 20} q14,18 28,0`, d, 6)).join('');
-  return gruppe(`translate(${x + hz},${y}) scale(${s * dir},${s}) rotate(${lehne})`, fuss(-24) + fuss(44) + pfad(rumpf, nackt ? '#E8B49A' : b) + stoppeln + fl + gruppe(`translate(${16 + kx},${-500 + ky}) rotate(${nick})`, adlerkopf({ alt, sa, schnabel, federn, auge })));
+  return gruppe(`translate(${x + hz},${y}) scale(${s * dir},${s}) rotate(${lehne})`, fuss(-24) + fuss(44) + pfad(rumpf, nackt ? '#E8B49A' : b) + stoppeln + fl + gruppe(`translate(${16 + kx},${-500 + ky}) rotate(${nick})`, adlerkopf({ band, alt, sa, schnabel, federn, auge })));
 }
 // Adler im Flug, von der Seite; schlag –1 (Flügel unten) bis 1 (oben)
 function adlerflug({ x, y, s = 1, dir = 1, schlag = 0, w = 0, alt = 0, last = '', gold = 0 }) {

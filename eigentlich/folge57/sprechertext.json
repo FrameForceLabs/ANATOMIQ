@@ -1,0 +1,19 @@
+{
+ "titel": "Die Schafe mit dem roten Halsband",
+ "zeilen": [
+  {"id":"h1","scene":0,"text":"Sie wurden nicht schwächer geboren. Man sagte es ihnen nur jeden Tag.","hold":0.35},
+  {"id":"a1","scene":1,"text":"Ein Hirte hat eine Herde. Einigen Schafen bindet er ein rotes Halsband um.","hold":0.25},
+  {"id":"a2","scene":1,"text":"Er sagt: „Die hier sind schwach.“ Dabei hat er sie nur ausgelost.","hold":0.35},
+  {"id":"b1","scene":2,"text":"Alle glauben ihm. Die Roten dürfen nicht mehr klettern.","hold":0.3},
+  {"id":"b2","scene":2,"text":"Man bringt ihnen das Gras. Man redet leise mit ihnen.","hold":0.3},
+  {"id":"b3","scene":2,"text":"Nach einer Woche laufen sie langsamer.","hold":0.3},
+  {"id":"b4","scene":2,"text":"Nach einem Monat hängen ihre Köpfe.","hold":0.35},
+  {"id":"b5","scene":2,"text":"Und der Hirte sagt: „Seht ihr? Ich hab es gewusst.“","hold":0.7},
+  {"id":"d1","scene":3,"text":"Das ist eine selbsterfüllende Prophezeiung. Erst ist es nur ein Satz. Dann lebst du danach.","hold":0.4},
+  {"id":"c1","scene":4,"text":"Er sagt: Du bist zu empfindlich. Seitdem sagst du gar nichts mehr.","hold":0.3},
+  {"id":"c2","scene":4,"text":"Papa sagte: Mathe kann sie nicht. Du hast dich nie wieder gemeldet.","hold":0.3},
+  {"id":"c3","scene":4,"text":"Im Meeting beginnst du mit: Das ist vielleicht eine dumme Frage.","hold":0.45},
+  {"id":"e1","scene":5,"text":"Eigentlich trägst du gar kein Halsband.","hold":0.4},
+  {"id":"k1","scene":6,"text":"Wessen Satz hängt noch an deinem Hals?","hold":0.5}
+ ]
+}

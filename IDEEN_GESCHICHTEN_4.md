@@ -186,3 +186,66 @@ Er wärmte sie die ganze Nacht. Am Morgen biss sie ihn.
 Bei wem dachtest du, du bist die Ausnahme?
 
 #eigentlich #rettersyndrom #psychologie #redflags #beziehung
+
+### 53 Der Adler und der Jäger
+Der Jäger sperrte ihn ins Dunkle.
+Danach brachte der Adler ihm Futter.
+
+Wer gibt dir das Licht zurück, das er dir vorher genommen hat?
+
+#eigentlich #traumabonding #psychologie #toxischebeziehung #heilung
+
+### 54 Der Fuchs und die Henne
+Er griff sie an.
+Zehn Minuten später entschuldigte sie sich bei ihm.
+
+Wofür entschuldigst du dich, obwohl es dir wehgetan hat?
+
+#eigentlich #darvo #gaslighting #psychologie #grenzensetzen
+
+### 55 Shirley und Jenny
+22 Jahre getrennt.
+Und sie erkannten sich noch am selben Abend.
+
+Wen würdest du sofort wiedererkennen?
+
+#eigentlich #elefanten #wahregeschichte #psychologie #liebe
+
+### 56 Der Wolf am Messer
+Er leckte sein eigenes Blut. Und merkte es nicht.
+Eine Legende über das Wollen, das keinen Spaß mehr macht.
+
+Womit kannst du gerade nicht aufhören?
+
+#eigentlich #psychologie #dopamin #gewohnheiten #loslassen
+
+### 57 Die Schafe mit dem roten Halsband
+Sie wurden nicht schwächer geboren.
+Man sagte es ihnen nur jeden Tag.
+
+Welchen Satz über dich glaubst du bis heute?
+
+#eigentlich #psychologie #selbstwert #glaubenssätze #kindheit
+
+### 58 Zwei Schlangen, eine Säge
+Zwei Schlangen. Dieselbe Säge.
+Nur eine hat überlebt.
+
+Was hast du zuletzt persönlich genommen, das gar nicht dir galt?
+
+#eigentlich #psychologie #loslassen #gedanken #gelassenheit
+
+### 59 Der Fisch und der goldene Köder
+Der Haken war derselbe.
+Nur der Köder glänzte neu.
+
+Wem gibst du gerade die nächste letzte Chance?
+
+#eigentlich #onoffbeziehung #psychologie #toxischeliebe #heilung
+
+### 60 Der Hase, der nie satt wurde
+Er gewann jedes Rennen. Und wurde nie satt.
+
+Was machst du nur für dich, ganz ohne Publikum?
+
+#eigentlich #psychologie #erfolg #selbstwert #tretmühle

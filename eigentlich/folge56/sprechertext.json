@@ -1,0 +1,19 @@
+{
+ "titel": "Der Wolf am Messer",
+ "zeilen": [
+  {"id":"h1","scene":0,"text":"Er leckte sein eigenes Blut. Und merkte es nicht.","hold":0.4},
+  {"id":"a1","scene":1,"text":"Eine alte Legende: Im Schnee steckt ein Messer. Um die Klinge ist Blut. Gefroren.","hold":0.3},
+  {"id":"a2","scene":1,"text":"Nachts kommt ein Wolf. Er riecht es. Er leckt.","hold":0.35},
+  {"id":"b1","scene":2,"text":"Es schmeckt gut. Aber das Eis macht seine Zunge taub.","hold":0.35},
+  {"id":"b2","scene":2,"text":"Er leckt schneller. Das Eis wird dünner.","hold":0.3},
+  {"id":"b3","scene":2,"text":"Dann kommt die Klinge. Er spürt sie nicht.","hold":0.35},
+  {"id":"b4","scene":2,"text":"Auf einmal schmeckt es warm. Er will noch mehr.","hold":0.35},
+  {"id":"b5","scene":2,"text":"Er denkt, er frisst. Dabei wird er immer schwächer.","hold":0.7},
+  {"id":"d1","scene":3,"text":"Das heißt Wollen ohne Mögen. Dein Kopf schreit noch: Mehr. Aber schön ist es schon lange nicht.","hold":0.4},
+  {"id":"c1","scene":4,"text":"Nachts um zwei liest du seine alten Nachrichten. Danach geht es dir schlechter.","hold":0.3},
+  {"id":"c2","scene":4,"text":"Als Kind gab es Kekse gegen Traurigsein. Heute ist die Packung leer. Und du bist es auch.","hold":0.3},
+  {"id":"c3","scene":4,"text":"Nur noch ein Video. Gelacht hast du vor zwei Stunden.","hold":0.45},
+  {"id":"e1","scene":5,"text":"Eigentlich macht es dir gar keinen Spaß mehr.","hold":0.4},
+  {"id":"k1","scene":6,"text":"Warum kannst du nicht aufhören zu wollen?","hold":0.5}
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "titel": "Zwei Schlangen, eine Säge",
+ "zeilen": [
+  {"id":"h1","scene":0,"text":"Zwei Schlangen. Dieselbe Säge. Nur eine hat überlebt.","hold":0.4},
+  {"id":"a1","scene":1,"text":"Die erste kriecht über das Blatt. Ein kleiner Schnitt. Sie zuckt.","hold":0.25},
+  {"id":"a2","scene":1,"text":"Sie denkt: Autsch. Und kriecht weiter.","hold":0.4},
+  {"id":"b1","scene":2,"text":"Dann kommt die zweite. Dieselbe Säge. Derselbe Schnitt.","hold":0.3},
+  {"id":"b2","scene":2,"text":"Aber sie denkt: Das war Absicht.","hold":0.35},
+  {"id":"b3","scene":2,"text":"Sie beißt zu. Jetzt tut es noch mehr weh. Also hat sie recht, denkt sie.","hold":0.35},
+  {"id":"b4","scene":2,"text":"Sie wickelt sich darum. Und drückt. Immer fester.","hold":0.35},
+  {"id":"b5","scene":2,"text":"Am Morgen liegt die Säge noch da. Sie hat sich nie bewegt.","hold":0.7},
+  {"id":"d1","scene":3,"text":"Das nennt man feindselige Zuschreibung. Es tut weh. Also muss es böse gemeint sein.","hold":0.4},
+  {"id":"c1","scene":4,"text":"Er schreibt nur: Ok. Und du planst schon die Trennung.","hold":0.3},
+  {"id":"c2","scene":4,"text":"Als Kind hat Mama geseufzt. Und du dachtest: Wegen mir.","hold":0.3},
+  {"id":"c3","scene":4,"text":"Die Kollegin grüßt nicht. Du bist sauer bis Freitag. Sie hatte Kopfhörer drin.","hold":0.45},
+  {"id":"e1","scene":5,"text":"Eigentlich hat er dich nur gestreift.","hold":0.4},
+  {"id":"k1","scene":6,"text":"Warum hältst du die Säge noch fest?","hold":0.5}
+ ]
+}

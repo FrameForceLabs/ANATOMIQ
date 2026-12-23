@@ -1,0 +1,19 @@
+{
+ "titel": "Die Ratte und die Katze",
+ "zeilen": [
+  {"id":"h1","scene":0,"text":"Die Ratte verliebte sich in ihren Feind. Zumindest sah es so aus.","hold":0.35},
+  {"id":"a1","scene":1,"text":"Normalerweise riecht eine Ratte Katze. Und rennt.","hold":0.25},
+  {"id":"a2","scene":1,"text":"Aber diese hier hat einen Parasiten. Er heißt Toxoplasma. Den gibt es wirklich.","hold":0.35},
+  {"id":"b1","scene":2,"text":"Er sitzt in ihrem Gehirn. Und dreht etwas um.","hold":0.3},
+  {"id":"b2","scene":2,"text":"Sie riecht Katze. Und bleibt stehen.","hold":0.35},
+  {"id":"b3","scene":2,"text":"Sie riecht Katze. Und geht näher.","hold":0.35},
+  {"id":"b4","scene":2,"text":"Es zieht sie hin. Nur die Angst fehlt.","hold":0.35},
+  {"id":"b5","scene":2,"text":"Genau das braucht der Parasit. Denn er will in die Katze.","hold":0.7},
+  {"id":"d1","scene":3,"text":"Wir brauchen dafür keinen Parasiten. Wir verwechseln Alarm mit Liebe.","hold":0.4},
+  {"id":"c1","scene":4,"text":"Er antwortet nicht. Dein Herz rast. Du nennst es Schmetterlinge.","hold":0.3},
+  {"id":"c2","scene":4,"text":"Als Kind war es zu Hause laut. Ruhe fühlt sich heute verdächtig an.","hold":0.3},
+  {"id":"c3","scene":4,"text":"Der Nette schreibt sofort zurück. Du sagst: Da ist kein Funke.","hold":0.45},
+  {"id":"e1","scene":5,"text":"Eigentlich schlägt dein Herz nur schneller.","hold":0.45},
+  {"id":"k1","scene":6,"text":"Ist das Liebe? Oder Alarm?","hold":0.6}
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "titel": "Der Rattenpark",
+ "zeilen": [
+  {"id":"h1","scene":0,"text":"Im Käfig trank sie die Droge. Im Park ließ sie sie fast immer stehen.","hold":0.35},
+  {"id":"a1","scene":1,"text":"Das ist ein echter Versuch. Eine Ratte sitzt allein im Käfig. Zwei Flaschen. Wasser. Und Wasser mit Morphin.","hold":0.25},
+  {"id":"a2","scene":1,"text":"Sie trinkt viel davon. Also heißt es: Die Droge ist schuld.","hold":0.35},
+  {"id":"b1","scene":2,"text":"Dann baut ein Forscher einen Park. Mit Platz. Spielzeug. Und anderen Ratten.","hold":0.3},
+  {"id":"b2","scene":2,"text":"Dieselben zwei Flaschen stehen auch dort.","hold":0.35},
+  {"id":"b3","scene":2,"text":"Aber im Park trinken sie deutlich weniger davon.","hold":0.35},
+  {"id":"b4","scene":2,"text":"Sie rennen. Sie spielen. Sie schlafen aneinander.","hold":0.35},
+  {"id":"b5","scene":2,"text":"Spätere Versuche waren nicht so eindeutig. Aber die Frage blieb.","hold":0.7},
+  {"id":"d1","scene":3,"text":"Sucht und Einsamkeit. Oft wohnen sie im selben Käfig.","hold":0.4},
+  {"id":"c1","scene":4,"text":"Seit der Trennung trinkst du abends allein. Nicht weil es schmeckt. Weil es still ist.","hold":0.3},
+  {"id":"c2","scene":4,"text":"Als Kind war niemand da. Nur der Fernseher.","hold":0.3},
+  {"id":"c3","scene":4,"text":"Fünfhundert Kontakte. Und du bestellst wieder für eine Person.","hold":0.45},
+  {"id":"e1","scene":5,"text":"Eigentlich bist du nicht schwach.","hold":0.45},
+  {"id":"k1","scene":6,"text":"Wie lange bist du schon allein in deinem Käfig?","hold":0.6}
+ ]
+}

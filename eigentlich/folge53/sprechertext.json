@@ -1,0 +1,19 @@
+{
+ "titel": "Der Adler und der Jäger",
+ "zeilen": [
+  {"id":"h1","scene":0,"text":"Der Jäger sperrte ihn ins Dunkle. Danach brachte der Adler ihm Futter.","hold":0.35},
+  {"id":"a1","scene":1,"text":"Ein Jäger fängt einen wilden Adler. Er zieht ihm eine Kappe über die Augen.","hold":0.25},
+  {"id":"a2","scene":1,"text":"Dunkel. Hunger. Und wenn er einschläft, rüttelt er am Käfig.","hold":0.35},
+  {"id":"b1","scene":2,"text":"Dann nimmt er die Kappe ab. Licht. Und in seiner Hand: Fleisch.","hold":0.3},
+  {"id":"b2","scene":2,"text":"Der Adler frisst. Er denkt: Er hat mich gerettet.","hold":0.35},
+  {"id":"b3","scene":2,"text":"Kappe drauf. Kappe ab. Dunkel. Licht. Immer wieder.","hold":0.35},
+  {"id":"b4","scene":2,"text":"Eines Tages ist die Tür offen. Der Himmel ist frei.","hold":0.35},
+  {"id":"b5","scene":2,"text":"Er fliegt los. Er jagt. Und bringt dem Jäger die Beute.","hold":0.7},
+  {"id":"d1","scene":3,"text":"Das heißt Trauma-Bindung. Du klammerst dich an den, der dir wehtut. Weil nur er es wieder gut macht.","hold":0.4},
+  {"id":"c1","scene":4,"text":"Erst schreit er dich an. Dann hält er dich im Arm. Und du sagst danke.","hold":0.3},
+  {"id":"c2","scene":4,"text":"Als Kind gab es nach dem Schreien ein Eis. Du erzählst heute nur vom Eis.","hold":0.3},
+  {"id":"c3","scene":4,"text":"Der Chef macht dich klein. Dann lobt er dich. Du bleibst bis neun.","hold":0.45},
+  {"id":"e1","scene":5,"text":"Eigentlich bringt er dir doch Licht.","hold":0.4},
+  {"id":"k1","scene":6,"text":"Aber wer hat vorher den Käfig gebaut?","hold":0.5}
+ ]
+}

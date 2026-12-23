@@ -1,0 +1,19 @@
+{
+ "titel": "Der Hase, der nie satt wurde",
+ "zeilen": [
+  {"id":"h1","scene":0,"text":"Er gewann jedes Rennen. Und wurde nie satt.","hold":0.4},
+  {"id":"a1","scene":1,"text":"Der Hase schlägt die Schildkröte. Alle klatschen. Er schwebt.","hold":0.25},
+  {"id":"a2","scene":1,"text":"Genau bis zum Abend.","hold":0.4},
+  {"id":"b1","scene":2,"text":"Also läuft er gegen das Reh. Gewonnen. Das Gefühl hält eine Stunde.","hold":0.3},
+  {"id":"b2","scene":2,"text":"Dann gegen den Leoparden. Gewonnen. Das Gefühl hält eine Minute.","hold":0.35},
+  {"id":"b3","scene":2,"text":"Siebenundvierzig Pokale. Er schaut keinen davon an.","hold":0.35},
+  {"id":"b4","scene":2,"text":"Eines Abends trifft er die Schildkröte. Sie läuft immer noch.","hold":0.35},
+  {"id":"b5","scene":2,"text":"Er fragt: „Gegen wen?“ Sie lächelt. „Gegen niemanden.“","hold":0.7},
+  {"id":"d1","scene":3,"text":"Das heißt hedonische Tretmühle. Jeder Sieg wird normal. Also brauchst du den nächsten.","hold":0.4},
+  {"id":"c1","scene":4,"text":"Vierhundert Likes. Und du suchst den einen Namen, der fehlt.","hold":0.3},
+  {"id":"c2","scene":4,"text":"Als Kind gab es für die Eins ein Lächeln. Für die Zwei gab es Stille.","hold":0.3},
+  {"id":"c3","scene":4,"text":"Endlich befördert. Zwei Tage später suchst du die nächste Stelle.","hold":0.45},
+  {"id":"e1","scene":5,"text":"Eigentlich läufst du gar nicht für dich.","hold":0.4},
+  {"id":"k1","scene":6,"text":"Wer soll da endlich klatschen?","hold":0.5}
+ ]
+}

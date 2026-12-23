@@ -1,0 +1,19 @@
+{
+ "titel": "Der Fuchs und die Henne",
+ "zeilen": [
+  {"id":"h1","scene":0,"text":"Er griff sie an. Zehn Minuten später entschuldigte sie sich bei ihm.","hold":0.35},
+  {"id":"a1","scene":1,"text":"Im Hühnerhof schnappt der Fuchs nach der kleinsten Henne.","hold":0.25},
+  {"id":"a2","scene":1,"text":"Sie wehrt sich. Einmal. Auf die Nase.","hold":0.35},
+  {"id":"b1","scene":2,"text":"Der Fuchs fängt an zu weinen. „Ich hab doch gar nichts gemacht!“","hold":0.35},
+  {"id":"b2","scene":2,"text":"Er zeigt allen seine blutige Nase. „Seht ihr, wie aggressiv sie ist?“","hold":0.35},
+  {"id":"b3","scene":2,"text":"Die Hühner schauen zu ihm. Dann schauen sie zu ihr.","hold":0.35},
+  {"id":"b4","scene":2,"text":"Niemand fragt, wo ihre Federn sind.","hold":0.4},
+  {"id":"b5","scene":2,"text":"Und dann sagt sie: „Es tut mir leid.“","hold":0.7},
+  {"id":"d1","scene":3,"text":"Das Muster heißt Darvo. Leugnen. Angreifen. Und dann das Opfer spielen.","hold":0.4},
+  {"id":"c1","scene":4,"text":"Du sagst: Das hat mir wehgetan. Er sagt: Wie redest du mit mir?","hold":0.3},
+  {"id":"c2","scene":4,"text":"Als Kind hast du geweint. Und danach Mama getröstet.","hold":0.3},
+  {"id":"c3","scene":4,"text":"Der Kollege klaut deine Idee. Du sprichst es an. Jetzt bist du schwierig.","hold":0.45},
+  {"id":"e1","scene":5,"text":"Eigentlich wolltest du nur sagen, dass es wehtut.","hold":0.4},
+  {"id":"k1","scene":6,"text":"Warum erklärst du jetzt deinen Ton?","hold":0.5}
+ ]
+}
