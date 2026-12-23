@@ -1,0 +1,20 @@
+{
+ "titel": "Der Skorpion und der Frosch",
+ "zeilen": [
+  {"id":"h1","scene":0,"text":"Er wusste, dass er sterben würde. Und nahm ihn trotzdem mit.","hold":0.35},
+  {"id":"a1","scene":1,"text":"„Bring mich ans andere Ufer“, sagt der Skorpion.","hold":0.2},
+  {"id":"a2","scene":1,"text":"Der Frosch weicht zurück. „Du wirst mich stechen.“","hold":0.25},
+  {"id":"a3","scene":1,"text":"„Dann ertrinken wir doch beide.“ Das klingt logisch.","hold":0.35},
+  {"id":"b1","scene":2,"text":"Kurz nach dem Ufer zuckt der Stachel. „Aus Versehen“, sagt er.","hold":0.25},
+  {"id":"b2","scene":2,"text":"Weiter draußen ritzt er ihm den Rücken auf. „Kommt nie wieder vor.“","hold":0.3},
+  {"id":"b3","scene":2,"text":"Der Frosch schwimmt weiter. Bei mir wird er anders, denkt er.","hold":0.35},
+  {"id":"b4","scene":2,"text":"In der Mitte sticht er richtig zu.","hold":0.6},
+  {"id":"b5","scene":2,"text":"„Warum?“, fragt der Frosch. „So bin ich eben.“","hold":0.7},
+  {"id":"d1","scene":3,"text":"Das ist die Retterfantasie. Du glaubst, genug Liebe macht aus ihm einen anderen.","hold":0.4},
+  {"id":"c1","scene":4,"text":"Er lügt dich an. Und du sagst: Er hatte es schwer.","hold":0.3},
+  {"id":"c2","scene":4,"text":"Als Kind hast du versucht, Mama wieder fröhlich zu machen.","hold":0.3},
+  {"id":"c3","scene":4,"text":"Heute erklärst du allen, warum sein Stuhl wieder leer bleibt.","hold":0.45},
+  {"id":"e1","scene":5,"text":"Eigentlich hat er dir längst gezeigt, wer er ist.","hold":0.4},
+  {"id":"k1","scene":6,"text":"Warum sitzt du wieder im Fluss?","hold":0.5}
+ ]
+}

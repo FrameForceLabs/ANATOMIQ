@@ -1,0 +1,20 @@
+{
+ "titel": "Der Tausendfüßler",
+ "zeilen": [
+  {"id":"h1","scene":0,"text":"Er konnte perfekt laufen. Bis ihn jemand fragte, wie.","hold":0.35},
+  {"id":"a1","scene":1,"text":"Ein Tausendfüßler tanzt über den Waldboden.","hold":0.2},
+  {"id":"a2","scene":1,"text":"Alle Beine im Takt. Er denkt keine Sekunde nach.","hold":0.35},
+  {"id":"a3","scene":1,"text":"Dann hockt da ein Frosch.","hold":0.25},
+  {"id":"a4","scene":1,"text":"„Welches Bein setzt du eigentlich zuerst?“","hold":0.5},
+  {"id":"b1","scene":2,"text":"Er überlegt. Das linke? Das siebte?","hold":0.25},
+  {"id":"b2","scene":2,"text":"Er zählt mit. Beim zehnten Schritt stolpert er.","hold":0.25},
+  {"id":"b3","scene":2,"text":"Er fängt von vorne an. Jetzt verknoten sich zwei.","hold":0.3},
+  {"id":"b4","scene":2,"text":"Er schaut noch genauer hin. Und keines bewegt sich mehr.","hold":0.6},
+  {"id":"d1","scene":3,"text":"Das heißt Overthinking. Dein Kopf übernimmt, was du längst kannst.","hold":0.4},
+  {"id":"c1","scene":4,"text":"Du tippst eine Nachricht an jemanden, den du magst. Und löschst sie zum fünften Mal.","hold":0.3},
+  {"id":"c2","scene":4,"text":"Als Kind bist du einfach Rad gefahren. Bis jemand rief: Pass auf!","hold":0.3},
+  {"id":"c3","scene":4,"text":"Nachts willst du unbedingt einschlafen. Und bist so wach wie nie.","hold":0.45},
+  {"id":"e1","scene":5,"text":"Eigentlich weißt du längst, wie es geht.","hold":0.4},
+  {"id":"k1","scene":6,"text":"Warum zählst du noch jeden Schritt?","hold":0.5}
+ ]
+}
