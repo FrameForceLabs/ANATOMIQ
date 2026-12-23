@@ -1,0 +1,124 @@
+{
+ "titel": "Der Soldat, der nicht aufhört",
+ "zeilen": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "text": "Der Krieg ist vorbei. Er kämpft noch neunundzwanzig Jahre weiter.",
+   "hold": 0.35
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "text": "Das ist wirklich passiert. Hiroo Onoda, Soldat, auf einer philippinischen Insel.",
+   "hold": 0.1
+  },
+  {
+   "id": "a2",
+   "scene": 1,
+   "text": "Sein Befehl lautet: Gib niemals auf.",
+   "hold": 0.15
+  },
+  {
+   "id": "a3",
+   "scene": 1,
+   "text": "Nach ein paar Monaten fallen Flugblätter vom Himmel. Der Krieg ist aus.",
+   "hold": 0.2
+  },
+  {
+   "id": "a4",
+   "scene": 1,
+   "text": "Er prüft jedes Wort. „Eine Falle“, sagt er.",
+   "hold": 0.4
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "text": "Jahr fünf. Er putzt jeden Tag sein Gewehr.",
+   "hold": 0.1
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "text": "Jahr zehn. Menschen rufen im Wald seinen Namen. Er versteckt sich tiefer.",
+   "hold": 0.1
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "text": "Bauern sterben in einem Krieg, den nur er noch führt.",
+   "hold": 0.6
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "text": "Jahr neunundzwanzig. Sein alter Vorgesetzter kommt und liest den letzten Befehl vor.",
+   "hold": 0.3
+  },
+  {
+   "id": "b5",
+   "scene": 2,
+   "text": "Er legt das Gewehr hin. Dann weint er.",
+   "hold": 0.7
+  },
+  {
+   "id": "c1",
+   "scene": 3,
+   "text": "Wäre es wahr gewesen, waren all die Jahre umsonst.",
+   "hold": 0.2
+  },
+  {
+   "id": "c2",
+   "scene": 3,
+   "text": "Also musste es eine Falle sein.",
+   "hold": 0.4
+  },
+  {
+   "id": "d1",
+   "scene": 4,
+   "text": "Eine Frau räumt abends die Spülmaschine ein."
+  },
+  {
+   "id": "d2",
+   "scene": 4,
+   "text": "„Lass, ich mach das“, sagt ihr Mann freundlich.",
+   "hold": 0.2
+  },
+  {
+   "id": "d3",
+   "scene": 4,
+   "text": "Sie hört: „Nicht mal das kannst du.“",
+   "hold": 0.35
+  },
+  {
+   "id": "d4",
+   "scene": 4,
+   "text": "Sie schreit ihn an. Er steht da, mit einem Teller.",
+   "hold": 0.3
+  },
+  {
+   "id": "d5",
+   "scene": 4,
+   "text": "Der Satz ist von ihrem Vater. Er ist seit elf Jahren tot.",
+   "hold": 0.7
+  },
+  {
+   "id": "e1",
+   "scene": 5,
+   "text": "Eigentlich ist auch dein Krieg längst vorbei.",
+   "hold": 0.3
+  },
+  {
+   "id": "e2",
+   "scene": 5,
+   "text": "Dir hat nur niemand den letzten Befehl vorgelesen.",
+   "hold": 0.35
+  },
+  {
+   "id": "k1",
+   "scene": 7,
+   "text": "Gegen wen kämpfst du noch, obwohl er längst weg ist?"
+  }
+ ],
+ "aussprache": []
+}

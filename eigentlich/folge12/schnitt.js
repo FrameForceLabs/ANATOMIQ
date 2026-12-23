@@ -1,0 +1,38 @@
+// Folge 12 „Der Vogel am Fenster“. faden = Zahl der Kämpfe, danach wie oft du davon erzählst.
+const kampf = (v, t, s) => zahl(Math.round(v), s.wer || (Math.round(v) === 1 ? 'KAMPF' : 'KÄMPFE'), '#FFE27A', 180, 300);
+const FOLGE = {
+  anzeige: {}, ende: ['k1', 'ende', 1.8],
+  faden: { stellen: [[null, 0], [['a4', 0], 1, .05], [['b1', 0], 10, .5], [['b2', 0], 100, .8], [['b3', 0], 500, .8], [['b4', 0], 501, .1], [['c1', 0], 1, .05], [['c3', 0], 50, 1.4]], zeige: kampf },
+  beben: [[['h1', 1], 14], [['a4', 1, .4], 26], [['b1', 0], 10], [['b1', 4], 14], [['b2', 0], 14], [['b3', 0], 18], [['b5', 1], 14], [['b6', 5], 10], [['c2', 4], 12], [['c4', 'ende', -.55], 28], [['e1', 5], 16]],
+  schnitt: [
+    { s: 'fenster', raum: 'garten', ohne: 1, kam: [[540, 1020, 1.05], [560, 1080, 1.15]], c: { art: 'kaempft' } },
+    { ab: ['h1', 4], s: 'fenster', raum: 'garten', ohne: 1, kam: [[700, 1100, 1.3], [760, 1110, 1.45]], c: { art: 'kaempft' } },
+    { ab: ['a1', 0], s: 'fenster', raum: 'garten', ohne: 1, kam: [[430, 1060, 1.15], [420, 1050, 1.2]], c: { nest: 'schlaeft', luft: 'frueh' } },
+    { ab: ['a2', 0], s: 'fenster', raum: 'still', ohne: 1, kam: [[660, 1100, 1.3], [760, 1100, 1.5]], c: {} },
+    { ab: ['a3', 0], s: 'fenster', raum: 'garten', ohne: 1, kam: [[560, 1060, 1.1], [600, 1070, 1.2]], c: { art: 'droht' } },
+    { ab: ['a4', 0], s: 'fenster', raum: 'garten', kam: [[540, 1060, 1.12], [600, 1070, 1.25]], c: { art: 'kaempft' } },
+    { ab: ['b1', 0], s: 'fenster', raum: 'garten', kam: [[540, 1020, 1.05], [580, 1050, 1.15]], c: { art: 'kaempft', wund: .15 } },
+    { ab: ['b2', 0], s: 'fenster', raum: 'garten', kam: [[540, 1000, 1.02], [560, 1020, 1.08]], c: { art: 'kaempft', wund: .35, luft: 'frueh' } },
+    { ab: ['b2', 5], s: 'fenster', raum: 'garten', kam: [[720, 1080, 1.25], [780, 1090, 1.4]], c: { wund: .4, luft: 'frueh' } },
+    { ab: ['b3', 0], s: 'fenster', raum: 'garten', kam: [[400, 1100, 1.35], [380, 1090, 1.5]], c: { wund: .9, muede: 1, luft: 'abend' } },
+    { ab: ['b3', 4], s: 'fenster', raum: 'garten', kam: [[400, 1060, 1.16], [390, 1050, 1.22]], c: { wund: .9, muede: 1, nest: 'ruft', luft: 'abend' } },
+    { ab: ['b4', 0], s: 'fenster', raum: 'still', kam: [[700, 1090, 1.3], [780, 1090, 1.5]], c: { wund: .9, muede: 1, luft: 'abend' } },
+    { ab: ['b5', 0], s: 'fenster', raum: 'garten', ohne: 1, kam: [[560, 980, 1.0], [580, 1000, 1.06]], c: { wund: .8, luft: 'tag', papier: ['b5', 2] } },
+    { ab: ['b6', 0], s: 'fenster', raum: 'still', ohne: 1, kam: [[640, 1000, 1.05], [760, 1020, 1.2]], c: { wund: .8, nurglas: 1 } },
+    { ab: ['c1', 0], s: 'buero', raum: 'buero', ohne: 1, kam: [[540, 960, 1.0], [540, 980, 1.05]], c: { lacht: ['c1', 5] } },
+    { ab: ['c2', 0], s: 'laut', raum: 'buero', ohne: 1, kam: [[540, 960, 1.0], [560, 980, 1.05]], c: {} },
+    { ab: ['c2', 3], s: 'laut', raum: 'buero', ohne: 1, kam: [[560, 980, 1.04], [560, 980, 1.08]], c: { lacht: ['c2', 3], fragt: ['c2', 6] } },
+    { ab: ['c3', 0], s: 'sofa', raum: 'wohnzimmer', wer: 'MAL ERZÄHLT', kam: [[540, 960, 1.0], [560, 960, 1.05]], c: { sagt: ['c3', 1] } },
+    { ab: ['c4', 0], s: 'kind', raum: 'kueche', ohne: 1, kam: [[480, 980, 1.02], [440, 1000, 1.1]], c: { wort: ['c4', 'ende', -.55] } },
+    { ab: ['d1', 0], s: 'buero', raum: 'still', ohne: 1, kam: [[400, 1080, 1.2], [360, 1100, 1.3]], c: { still: 1 } },
+    { ab: ['d1', 4], s: 'buero', raum: 'buero', ohne: 1, kam: [[640, 980, 1.05], [700, 980, 1.12]], c: { still: 1, lacht: ['d1', 4] } },
+    { ab: ['e1', 0], s: 'scheibe', raum: 'still', ohne: 1, kam: [[540, 1000, 1.02], [640, 1040, 1.12]], c: { klar: ['e1', 3] } },
+    { ab: ['k1', 0], s: 'scheibe', raum: 'garten', ohne: 1, kam: [[600, 1020, 1.08], [540, 980, 1.0]], c: { frage: 1 } },
+  ],
+  klang: [
+    [['h1', 1], 'fluegel', .9], [['h1', 1, .3], 'treffer', .8], [['h1', 6], 'fluegel', .7], [['a1', 0], 'vogel', 1], [['a2', 2], 'stille', .8], [['a3', 1], 'vogel', .8], [['a3', 4], 'vogel', .6], [['a4', 0], 'fluegel', 1], [['a4', 1, .4], 'treffer', 1.1], [['a4', 1, 1.3], 'treffer', .9],
+    [['b1', 0], 'treffer', .8], [['b1', 4], 'treffer', .8], [['b1', 4], 'fluegel', .7], [['b2', 0], 'treffer', .9], [['b2', 3], 'fluegel', .8], [['b3', 0], 'treffer', 1], [['b3', 3], 'tropfen', .8], [['b3', 4], 'vogel', 1], [['b4', 2], 'seufzer', .7], [['b5', 2], 'papier', 1], [['b5', 2, .35], 'stempel', .6], [['b5', 'ende', .05], 'stille', .8], [['b6', 5], 'klirr', .8],
+    [['c1', 5], 'plopp', .7], [['c1', 5, .2], 'plopp', .7], [['c2', 0], 'schlag', .5], [['c2', 3], 'plopp', .8], [['c2', 3, .2], 'plopp', .8], [['c3', 0], 'plopp', .6], [['c3', 4], 'zaehlen', .6], [['c4', 0], 'plopp', .6], [['c4', 'ende', -.55], 'schlag', 1.3], [['c4', 'ende', .05], 'stille', .9],
+    [['d1', 0], 'dunkel', .5], [['d1', 4], 'plopp', .8], [['e1', 3], 'frost', .8], [['e1', 5], 'herz', .8], [['k1', 0], 'vogel', .6], [['k1', 'ende', .4], 'treffer', .6],
+  ],
+};

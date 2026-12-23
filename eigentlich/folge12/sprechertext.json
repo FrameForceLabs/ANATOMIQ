@@ -1,0 +1,113 @@
+{
+ "titel": "Der Vogel am Fenster",
+ "zeilen": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "text": "Dieser Vogel kämpft gegen einen Feind, den es nicht gibt.",
+   "hold": 0.35
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "text": "Frühling. Er hat ein Nest und einen Garten.",
+   "hold": 0.05
+  },
+  {
+   "id": "a2",
+   "scene": 1,
+   "text": "Dann sieht er ihn. Einen Fremden, genauso groß.",
+   "hold": 0.25
+  },
+  {
+   "id": "a3",
+   "scene": 1,
+   "text": "Er droht. Der Fremde droht zurück.",
+   "hold": 0.2
+  },
+  {
+   "id": "a4",
+   "scene": 1,
+   "text": "Er greift an.",
+   "hold": 0.6
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "text": "Zehn Kämpfe. Der andere weicht keinen Zentimeter.",
+   "hold": 0.1
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "text": "Hundert. Egal wie früh er kommt, der Fremde ist schon da.",
+   "hold": 0.15
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "text": "Fünfhundert. Sein Schnabel blutet. Hinter ihm rufen seine Jungen.",
+   "hold": 0.45
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "text": "Der Fremde sieht genauso müde aus wie er.",
+   "hold": 0.5
+  },
+  {
+   "id": "b5",
+   "scene": 2,
+   "text": "Dann hängt jemand Papier vor die Scheibe. Der Feind ist weg.",
+   "hold": 0.4
+  },
+  {
+   "id": "b6",
+   "scene": 2,
+   "text": "Da war nie einer. Nur Glas.",
+   "hold": 0.9
+  },
+  {
+   "id": "c1",
+   "scene": 3,
+   "text": "Im Büro sitzt eine Kollegin, die dich wahnsinnig macht.",
+   "hold": 0.05
+  },
+  {
+   "id": "c2",
+   "scene": 3,
+   "text": "Sie redet laut. Sie lacht laut. Sie fragt nicht.",
+   "hold": 0.15
+  },
+  {
+   "id": "c3",
+   "scene": 3,
+   "text": "Abends erzählst du davon. Zum fünfzigsten Mal.",
+   "hold": 0.25
+  },
+  {
+   "id": "c4",
+   "scene": 3,
+   "text": "Mit acht warst du auch laut. Bis jemand sagte: „Peinlich.“",
+   "hold": 0.5
+  },
+  {
+   "id": "d1",
+   "scene": 4,
+   "text": "Seitdem sitzt du still. Und sie darf einfach.",
+   "hold": 0.5
+  },
+  {
+   "id": "e1",
+   "scene": 5,
+   "text": "Eigentlich kämpfst du gegen das Kind, das du verstecken musstest.",
+   "hold": 0.5
+  },
+  {
+   "id": "k1",
+   "scene": 7,
+   "text": "Wer macht dich wütend? Und was darf dieser Mensch?"
+  }
+ ],
+ "aussprache": []
+}

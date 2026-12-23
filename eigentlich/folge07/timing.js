@@ -1,1 +1,1096 @@
-window.TIMING={"total": 72.96500000000007, "segments": [{"id": "h1", "scene": 0, "text": "Jede Nacht legt sich die Schlange neben sie. Kopf an Kopf.", "start": 0.1, "end": 4.09, "words": [["Jede", 0.1, 0.41], ["Nacht", 0.41, 0.775], ["legt", 0.775, 1.085], ["sich", 1.085, 1.395], ["die", 1.395, 1.65], ["Schlange", 1.65, 2.18], ["neben", 2.18, 2.545], ["sie.", 2.545, 2.855], ["Kopf", 3.035, 3.345], ["an", 3.345, 3.545], ["Kopf.", 3.545, 3.91]]}, {"id": "a1", "scene": 1, "text": "Früher passte sie in eine Hand.", "start": 4.66, "end": 6.81, "words": [["Früher", 4.66, 5.08], ["passte", 5.08, 5.5], ["sie", 5.5, 5.755], ["in", 5.755, 5.955], ["eine", 5.955, 6.265], ["Hand.", 6.265, 6.63]]}, {"id": "a2", "scene": 1, "text": "Heute ist sie zwei Meter achtzig lang.", "start": 7.13, "end": 9.700000000000001, "words": [["Heute", 7.13, 7.495], ["ist", 7.495, 7.75], ["sie", 7.75, 8.005], ["zwei", 8.005, 8.315], ["Meter", 8.315, 8.68], ["achtzig", 8.68, 9.155], ["lang.", 9.155, 9.52]]}, {"id": "a3", "scene": 1, "text": "Seit drei Wochen frisst sie nichts mehr.", "start": 10.120000000000001, "end": 12.800000000000002, "words": [["Seit", 10.12, 10.43], ["drei", 10.43, 10.74], ["Wochen", 10.74, 11.16], ["frisst", 11.16, 11.58], ["sie", 11.58, 11.835], ["nichts", 11.835, 12.255], ["mehr.", 12.255, 12.62]]}, {"id": "b1", "scene": 2, "text": "„Sie ist einsam“, denkt die Frau und holt sie ins Bett.", "start": 13.270000000000003, "end": 16.915000000000006, "words": [["„Sie", 13.27, 13.58], ["ist", 13.58, 13.835], ["einsam“,", 13.835, 14.365], ["denkt", 14.365, 14.73], ["die", 14.73, 14.985], ["Frau", 14.985, 15.295], ["und", 15.295, 15.55], ["holt", 15.55, 15.86], ["sie", 15.86, 16.115], ["ins", 16.115, 16.37], ["Bett.", 16.37, 16.735]]}, {"id": "b2", "scene": 2, "text": "Nachts streckt sich die Schlange ganz gerade aus.", "start": 17.285000000000007, "end": 20.495000000000008, "words": [["Nachts", 17.285, 17.705], ["streckt", 17.705, 18.18], ["sich", 18.18, 18.49], ["die", 18.49, 18.745], ["Schlange", 18.745, 19.275], ["ganz", 19.275, 19.585], ["gerade", 19.585, 20.005], ["aus.", 20.005, 20.315]]}, {"id": "b3", "scene": 2, "text": "Der Kopf an ihrem Kopf, der Schwanz an ihren Füßen.", "start": 20.86500000000001, "end": 24.255000000000003, "words": [["Der", 20.865, 21.12], ["Kopf", 21.12, 21.43], ["an", 21.43, 21.63], ["ihrem", 21.63, 21.995], ["Kopf,", 21.995, 22.36], ["der", 22.36, 22.615], ["Schwanz", 22.615, 23.09], ["an", 23.09, 23.29], ["ihren", 23.29, 23.655], ["Füßen.", 23.655, 24.075]]}, {"id": "b4", "scene": 2, "text": "Die Frau lächelt und zieht sie noch näher.", "start": 24.725, "end": 27.549999999999997, "words": [["Die", 24.725, 24.98], ["Frau", 24.98, 25.29], ["lächelt", 25.29, 25.765], ["und", 25.765, 26.02], ["zieht", 26.02, 26.385], ["sie", 26.385, 26.64], ["noch", 26.64, 26.95], ["näher.", 26.95, 27.37]]}, {"id": "c1", "scene": 3, "text": "Am Morgen erzählt sie es dem Tierarzt.", "start": 28.169999999999998, "end": 30.74, "words": [["Am", 28.17, 28.37], ["Morgen", 28.37, 28.79], ["erzählt", 28.79, 29.265], ["sie", 29.265, 29.52], ["es", 29.52, 29.72], ["dem", 29.72, 29.975], ["Tierarzt.", 29.975, 30.56]]}, {"id": "c2", "scene": 3, "text": "Er lächelt nicht. „Liegt sie dabei gerade?“, fragt er.", "start": 31.11, "end": 34.81000000000001, "words": [["Er", 31.11, 31.31], ["lächelt", 31.31, 31.785], ["nicht.", 31.785, 32.205], ["„Liegt", 32.385, 32.805], ["sie", 32.805, 33.06], ["dabei", 33.06, 33.425], ["gerade?“,", 33.425, 34.01], ["fragt", 34.01, 34.375], ["er.", 34.375, 34.63]]}, {"id": "c3", "scene": 3, "text": "Sie nickt.", "start": 35.33000000000001, "end": 36.18500000000002, "words": [["Sie", 35.33, 35.585], ["nickt.", 35.585, 36.005]]}, {"id": "c4", "scene": 3, "text": "„Dann kuschelt sie nicht. Sie misst.“", "start": 37.00500000000002, "end": 39.66500000000003, "words": [["„Dann", 37.005, 37.37], ["kuschelt", 37.37, 37.9], ["sie", 37.9, 38.155], ["nicht.", 38.155, 38.575], ["Sie", 38.755, 39.01], ["misst.“", 39.01, 39.485]]}, {"id": "c5", "scene": 3, "text": "„Ob Sie hineinpassen.“", "start": 40.58500000000003, "end": 42.13500000000003, "words": [["„Ob", 40.585, 40.84], ["Sie", 40.84, 41.095], ["hineinpassen.“", 41.095, 41.955]]}, {"id": "c6", "scene": 3, "text": "Deshalb frisst sie nichts. Sie macht Platz.", "start": 43.455000000000034, "end": 46.48000000000005, "words": [["Deshalb", 43.455, 43.93], ["frisst", 43.93, 44.35], ["sie", 44.35, 44.605], ["nichts.", 44.605, 45.08], ["Sie", 45.26, 45.515], ["macht", 45.515, 45.88], ["Platz.", 45.88, 46.3]]}, {"id": "d1", "scene": 4, "text": "Auch Menschen messen so.", "start": 47.30000000000005, "end": 48.995000000000054, "words": [["Auch", 47.3, 47.61], ["Menschen", 47.61, 48.14], ["messen", 48.14, 48.56], ["so.", 48.56, 48.815]]}, {"id": "d2", "scene": 4, "text": "Er schreibt dir jeden Abend und merkt sich alles.", "start": 49.415000000000056, "end": 52.660000000000075, "words": [["Er", 49.415, 49.615], ["schreibt", 49.615, 50.145], ["dir", 50.145, 50.4], ["jeden", 50.4, 50.765], ["Abend", 50.765, 51.13], ["und", 51.13, 51.385], ["merkt", 51.385, 51.75], ["sich", 51.75, 52.06], ["alles.", 52.06, 52.48]]}, {"id": "d3", "scene": 4, "text": "Er fragt, wovor du Angst hast.", "start": 52.980000000000075, "end": 55.07500000000009, "words": [["Er", 52.98, 53.18], ["fragt,", 53.18, 53.6], ["wovor", 53.6, 53.965], ["du", 53.965, 54.165], ["Angst", 54.165, 54.53], ["hast.", 54.53, 54.895]]}, {"id": "d4", "scene": 4, "text": "Dann sagt er, deine Freunde tun dir nicht gut.", "start": 55.445000000000086, "end": 58.525000000000105, "words": [["Dann", 55.445, 55.755], ["sagt", 55.755, 56.065], ["er,", 56.065, 56.32], ["deine", 56.32, 56.685], ["Freunde", 56.685, 57.16], ["tun", 57.16, 57.415], ["dir", 57.415, 57.67], ["nicht", 57.67, 58.035], ["gut.", 58.035, 58.345]]}, {"id": "d5", "scene": 4, "text": "Das heißt Grooming. Vertrauen aufbauen, um es auszunutzen.", "start": 58.995000000000104, "end": 62.880000000000116, "words": [["Das", 58.995, 59.25], ["heißt", 59.25, 59.615], ["Grooming.", 59.615, 60.2], ["Vertrauen", 60.38, 60.965], ["aufbauen,", 60.965, 61.55], ["um", 61.55, 61.75], ["es", 61.75, 61.95], ["auszunutzen.", 61.95, 62.7]]}, {"id": "e1", "scene": 5, "text": "Echte Nähe lässt dir Platz zum Bewegen.", "start": 63.40000000000012, "end": 66.02500000000009, "words": [["Echte", 63.4, 63.765], ["Nähe", 63.765, 64.075], ["lässt", 64.075, 64.44], ["dir", 64.44, 64.695], ["Platz", 64.695, 65.06], ["zum", 65.06, 65.315], ["Bewegen.", 65.315, 65.845]]}, {"id": "e2", "scene": 5, "text": "Eigentlich hast du gemerkt, wie es enger wurde.", "start": 66.54500000000009, "end": 69.64500000000008, "words": [["Eigentlich", 66.545, 67.185], ["hast", 67.185, 67.495], ["du", 67.495, 67.695], ["gemerkt,", 67.695, 68.225], ["wie", 68.225, 68.48], ["es", 68.48, 68.68], ["enger", 68.68, 69.045], ["wurde.", 69.045, 69.465]]}, {"id": "k1", "scene": 7, "text": "Wer kommt dir gerade so nah? Und wofür?", "start": 70.26500000000009, "end": 72.74500000000008, "words": [["Wer", 70.265, 70.52], ["kommt", 70.52, 70.885], ["dir", 70.885, 71.14], ["gerade", 71.14, 71.56], ["so", 71.56, 71.76], ["nah?", 71.76, 72.07], ["Und", 72.07, 72.325], ["wofür?", 72.325, 72.745]]}]};
+window.TIMING={
+ "total": 65.159,
+ "segments": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "cap": "Jede Nacht legt sich die Schlange neben sie. Kopf an Kopf.",
+   "say": "Jede Nacht legt sich die Schlange neben sie. Kopf an Kopf.",
+   "score": 1.0,
+   "asr": "Jede Nacht legt sich die Schlange neben sie, Kopf an Kopf.",
+   "emph": [],
+   "start": 0.12,
+   "end": 3.526,
+   "words": [
+    [
+     "Jede",
+     0.12,
+     0.42
+    ],
+    [
+     "Nacht",
+     0.43,
+     0.82
+    ],
+    [
+     "legt",
+     0.83,
+     1.14
+    ],
+    [
+     "sich",
+     1.15,
+     1.31
+    ],
+    [
+     "die",
+     1.31,
+     1.39
+    ],
+    [
+     "Schlange",
+     1.39,
+     1.94
+    ],
+    [
+     "neben",
+     1.95,
+     2.19
+    ],
+    [
+     "sie.",
+     2.19,
+     2.367
+    ],
+    [
+     "Kopf",
+     2.51,
+     2.9
+    ],
+    [
+     "an",
+     2.99,
+     3.14
+    ],
+    [
+     "Kopf.",
+     3.15,
+     3.46
+    ]
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "cap": "Früher passte sie in eine Hand.",
+   "say": "Früher passte sie in eine Hand.",
+   "score": 1.0,
+   "asr": "Früher passte sie in eine Hand.",
+   "emph": [],
+   "start": 4.176,
+   "end": 6.019,
+   "words": [
+    [
+     "Früher",
+     4.176,
+     4.636
+    ],
+    [
+     "passte",
+     4.646,
+     5.116
+    ],
+    [
+     "sie",
+     5.126,
+     5.286
+    ],
+    [
+     "in",
+     5.286,
+     5.476
+    ],
+    [
+     "eine",
+     5.526,
+     5.686
+    ],
+    [
+     "Hand.",
+     5.686,
+     6.019
+    ]
+   ]
+  },
+  {
+   "id": "a2",
+   "scene": 1,
+   "cap": "Heute ist sie zwei Meter achtzig lang.",
+   "say": "Heute ist sie zwei Meter achtzig lang.",
+   "score": 0.897,
+   "asr": "Heute ist sie 2,80 m lang.",
+   "emph": [],
+   "start": 6.219,
+   "end": 8.301,
+   "words": [
+    [
+     "Heute",
+     6.219,
+     6.449
+    ],
+    [
+     "ist",
+     6.449,
+     6.679
+    ],
+    [
+     "sie",
+     6.689,
+     6.919
+    ],
+    [
+     "zwei",
+     7.009,
+     7.199
+    ],
+    [
+     "Meter",
+     7.199,
+     7.569
+    ],
+    [
+     "achtzig",
+     7.569,
+     7.759
+    ],
+    [
+     "lang.",
+     8.049,
+     8.301
+    ]
+   ]
+  },
+  {
+   "id": "a3",
+   "scene": 1,
+   "cap": "Seit drei Wochen frisst sie nichts mehr.",
+   "say": "Seit drei Wochen frisst sie nichts mehr.",
+   "score": 1.0,
+   "asr": "Seit drei Wochen frisst sie nichts mehr.",
+   "emph": [],
+   "start": 8.601,
+   "end": 10.818,
+   "words": [
+    [
+     "Seit",
+     8.601,
+     8.861
+    ],
+    [
+     "drei",
+     8.911,
+     9.151
+    ],
+    [
+     "Wochen",
+     9.151,
+     9.551
+    ],
+    [
+     "frisst",
+     9.551,
+     9.981
+    ],
+    [
+     "sie",
+     10.031,
+     10.261
+    ],
+    [
+     "nichts",
+     10.271,
+     10.501
+    ],
+    [
+     "mehr.",
+     10.591,
+     10.818
+    ]
+   ]
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "cap": "„Sie ist einsam“, denkt die Frau und holt sie ins Bett.",
+   "say": "„Sie ist einsam“, denkt die Frau und holt sie ins Bett.",
+   "score": 1.0,
+   "asr": "Sie ist einsam, denkt die Frau und holt sie ins Bett.",
+   "emph": [],
+   "start": 11.368,
+   "end": 14.559,
+   "words": [
+    [
+     "„Sie",
+     11.368,
+     11.508
+    ],
+    [
+     "ist",
+     11.598,
+     11.758
+    ],
+    [
+     "einsam“,",
+     11.758,
+     12.308
+    ],
+    [
+     "denkt",
+     12.558,
+     12.868
+    ],
+    [
+     "die",
+     12.878,
+     12.958
+    ],
+    [
+     "Frau",
+     12.958,
+     13.278
+    ],
+    [
+     "und",
+     13.278,
+     13.508
+    ],
+    [
+     "holt",
+     13.518,
+     13.828
+    ],
+    [
+     "sie",
+     13.918,
+     14.078
+    ],
+    [
+     "ins",
+     14.078,
+     14.238
+    ],
+    [
+     "Bett.",
+     14.238,
+     14.558
+    ]
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "cap": "Nachts streckt sich die Schlange ganz gerade aus.",
+   "say": "Nachts streckt sich die Schlange ganz gerade aus.",
+   "score": 1.0,
+   "asr": "Nachts streckt sich die Schlange ganz geradeaus.",
+   "emph": [],
+   "start": 14.809,
+   "end": 17.367,
+   "words": [
+    [
+     "Nachts",
+     14.809,
+     15.109
+    ],
+    [
+     "streckt",
+     15.199,
+     15.679
+    ],
+    [
+     "sich",
+     15.679,
+     15.839
+    ],
+    [
+     "die",
+     15.839,
+     15.919
+    ],
+    [
+     "Schlange",
+     15.919,
+     16.389
+    ],
+    [
+     "ganz",
+     16.399,
+     16.549
+    ],
+    [
+     "gerade",
+     16.639,
+     17.029
+    ],
+    [
+     "aus.",
+     17.039,
+     17.367
+    ]
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "cap": "Der Kopf an ihrem Kopf, der Schwanz an ihren Füßen.",
+   "say": "Der Kopf an ihrem Kopf, der Schwanz an ihren Füßen.",
+   "score": 1.0,
+   "asr": "Der Kopf an ihrem Kopf, der Schwanz an ihren Füßen.",
+   "emph": [],
+   "start": 17.617,
+   "end": 20.709,
+   "words": [
+    [
+     "Der",
+     17.617,
+     17.677
+    ],
+    [
+     "Kopf",
+     17.687,
+     17.997
+    ],
+    [
+     "an",
+     18.087,
+     18.237
+    ],
+    [
+     "ihrem",
+     18.247,
+     18.567
+    ],
+    [
+     "Kopf,",
+     18.567,
+     18.877
+    ],
+    [
+     "der",
+     19.047,
+     19.207
+    ],
+    [
+     "Schwanz",
+     19.207,
+     19.757
+    ],
+    [
+     "an",
+     19.767,
+     19.917
+    ],
+    [
+     "ihren",
+     19.927,
+     20.167
+    ],
+    [
+     "Füßen.",
+     20.167,
+     20.69
+    ]
+   ]
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "cap": "Die Frau lächelt und zieht sie noch näher.",
+   "say": "Die Frau lächelt und zieht sie noch näher.",
+   "score": 1.0,
+   "asr": "Die Frau lächelt und zieht sie noch näher.",
+   "emph": [],
+   "start": 21.059,
+   "end": 23.395,
+   "words": [
+    [
+     "Die",
+     21.059,
+     21.119
+    ],
+    [
+     "Frau",
+     21.129,
+     21.449
+    ],
+    [
+     "lächelt",
+     21.449,
+     22.159
+    ],
+    [
+     "und",
+     22.169,
+     22.329
+    ],
+    [
+     "zieht",
+     22.329,
+     22.729
+    ],
+    [
+     "sie",
+     22.729,
+     22.889
+    ],
+    [
+     "noch",
+     22.889,
+     23.049
+    ],
+    [
+     "näher.",
+     23.049,
+     23.395
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "scene": 3,
+   "cap": "Am Morgen erzählt sie es dem Tierarzt.",
+   "say": "Am Morgen erzählt sie es dem Tierarzt.",
+   "score": 1.0,
+   "asr": "Am Morgen erzählt sie es dem Tierarzt.",
+   "emph": [],
+   "start": 24.095,
+   "end": 26.441,
+   "words": [
+    [
+     "Am",
+     24.095,
+     24.155
+    ],
+    [
+     "Morgen",
+     24.165,
+     24.635
+    ],
+    [
+     "erzählt",
+     24.645,
+     25.125
+    ],
+    [
+     "sie",
+     25.125,
+     25.285
+    ],
+    [
+     "es",
+     25.285,
+     25.475
+    ],
+    [
+     "dem",
+     25.525,
+     25.685
+    ],
+    [
+     "Tierarzt.",
+     25.685,
+     26.435
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "scene": 3,
+   "cap": "Er lächelt nicht. „Liegt sie dabei gerade?“, fragt er.",
+   "say": "Er lächelt nicht. „Liegt sie dabei gerade?“, fragt er.",
+   "score": 1.0,
+   "asr": "Er lächelt nicht. Liegt sie dabei gerade? fragt er.",
+   "emph": [],
+   "start": 26.691,
+   "end": 29.662,
+   "words": [
+    [
+     "Er",
+     26.691,
+     26.751
+    ],
+    [
+     "lächelt",
+     26.761,
+     27.321
+    ],
+    [
+     "nicht.",
+     27.321,
+     27.519
+    ],
+    [
+     "„Liegt",
+     27.641,
+     28.111
+    ],
+    [
+     "sie",
+     28.121,
+     28.281
+    ],
+    [
+     "dabei",
+     28.281,
+     28.511
+    ],
+    [
+     "gerade?“,",
+     28.521,
+     28.858
+    ],
+    [
+     "fragt",
+     29.081,
+     29.391
+    ],
+    [
+     "er.",
+     29.401,
+     29.591
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "scene": 3,
+   "cap": "Sie nickt.",
+   "say": "Sie nickt.",
+   "score": 1.0,
+   "asr": "Sie nickt.",
+   "emph": [],
+   "start": 30.061,
+   "end": 30.746,
+   "words": [
+    [
+     "Sie",
+     30.061,
+     30.255
+    ],
+    [
+     "nickt.",
+     30.291,
+     30.745
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "scene": 3,
+   "cap": "„Dann kuschelt sie nicht. Sie misst.“",
+   "say": "„Dann kuschelt sie nicht. Sie misst.“",
+   "score": 1.0,
+   "asr": "Dann kuschelt sie nicht. Sie misst.",
+   "emph": [],
+   "start": 31.446,
+   "end": 33.426,
+   "words": [
+    [
+     "„Dann",
+     31.446,
+     31.666
+    ],
+    [
+     "kuschelt",
+     31.676,
+     32.236
+    ],
+    [
+     "sie",
+     32.236,
+     32.396
+    ],
+    [
+     "nicht.",
+     32.396,
+     32.658
+    ],
+    [
+     "Sie",
+     32.796,
+     32.956
+    ],
+    [
+     "misst.“",
+     32.956,
+     33.386
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "scene": 3,
+   "cap": "„Ob Sie hineinpassen.“",
+   "say": "„Ob Sie hineinpassen.“",
+   "score": 1.0,
+   "asr": "Ob Sie hineinpassen.",
+   "emph": [],
+   "start": 34.176,
+   "end": 35.463,
+   "words": [
+    [
+     "„Ob",
+     34.176,
+     34.396
+    ],
+    [
+     "Sie",
+     34.486,
+     34.646
+    ],
+    [
+     "hineinpassen.“",
+     34.646,
+     35.463
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "scene": 3,
+   "cap": "Deshalb frisst sie nichts. Sie macht Platz.",
+   "say": "Deshalb frisst sie nichts. Sie macht Platz.",
+   "score": 1.0,
+   "asr": "Deshalb frisst sie nichts, sie macht Platz.",
+   "emph": [],
+   "start": 36.613,
+   "end": 38.868,
+   "words": [
+    [
+     "Deshalb",
+     36.613,
+     36.753
+    ],
+    [
+     "frisst",
+     36.843,
+     37.353
+    ],
+    [
+     "sie",
+     37.403,
+     37.563
+    ],
+    [
+     "nichts.",
+     37.563,
+     37.793
+    ],
+    [
+     "Sie",
+     37.963,
+     38.123
+    ],
+    [
+     "macht",
+     38.123,
+     38.443
+    ],
+    [
+     "Platz.",
+     38.443,
+     38.833
+    ]
+   ]
+  },
+  {
+   "id": "d1",
+   "scene": 4,
+   "cap": "Auch Menschen messen so.",
+   "say": "Auch Menschen messen so.",
+   "score": 1.0,
+   "asr": "Auch Menschen messen so.",
+   "emph": [],
+   "start": 39.768,
+   "end": 41.148,
+   "words": [
+    [
+     "Auch",
+     39.768,
+     39.948
+    ],
+    [
+     "Menschen",
+     39.998,
+     40.478
+    ],
+    [
+     "messen",
+     40.478,
+     40.908
+    ],
+    [
+     "so.",
+     40.958,
+     41.148
+    ]
+   ]
+  },
+  {
+   "id": "d2",
+   "scene": 4,
+   "cap": "Er schreibt dir jeden Abend und merkt sich alles.",
+   "say": "Er schreibt dir jeden Abend und merkt sich alles.",
+   "score": 0.975,
+   "asr": "Er schreibt ihr jeden Abend und merkt sich alles.",
+   "emph": [],
+   "start": 41.448,
+   "end": 43.999,
+   "words": [
+    [
+     "Er",
+     41.448,
+     41.508
+    ],
+    [
+     "schreibt",
+     41.518,
+     41.998
+    ],
+    [
+     "dir",
+     41.998,
+     42.158
+    ],
+    [
+     "jeden",
+     42.158,
+     42.398
+    ],
+    [
+     "Abend",
+     42.398,
+     42.798
+    ],
+    [
+     "und",
+     42.798,
+     43.028
+    ],
+    [
+     "merkt",
+     43.038,
+     43.388
+    ],
+    [
+     "sich",
+     43.438,
+     43.678
+    ],
+    [
+     "alles.",
+     43.678,
+     43.999
+    ]
+   ]
+  },
+  {
+   "id": "d3",
+   "scene": 4,
+   "cap": "Er fragt, wovor du Angst hast.",
+   "say": "Er fragt, wovor du Angst hast.",
+   "score": 1.0,
+   "asr": "Er fragt, wovor du Angst hast.",
+   "emph": [],
+   "start": 44.199,
+   "end": 46.274,
+   "words": [
+    [
+     "Er",
+     44.199,
+     44.259
+    ],
+    [
+     "fragt,",
+     44.269,
+     44.659
+    ],
+    [
+     "wovor",
+     44.909,
+     45.439
+    ],
+    [
+     "du",
+     45.469,
+     45.619
+    ],
+    [
+     "Angst",
+     45.629,
+     46.019
+    ],
+    [
+     "hast.",
+     46.029,
+     46.274
+    ]
+   ]
+  },
+  {
+   "id": "d4",
+   "scene": 4,
+   "cap": "Dann sagt er, deine Freunde tun dir nicht gut.",
+   "say": "Dann sagt er, deine Freunde tun dir nicht gut.",
+   "score": 1.0,
+   "asr": "Dann sagt er, deine Freunde tun dir nicht gut.",
+   "emph": [],
+   "start": 46.524,
+   "end": 49.025,
+   "words": [
+    [
+     "Dann",
+     46.524,
+     46.664
+    ],
+    [
+     "sagt",
+     46.674,
+     46.904
+    ],
+    [
+     "er,",
+     46.994,
+     47.144
+    ],
+    [
+     "deine",
+     47.314,
+     47.634
+    ],
+    [
+     "Freunde",
+     47.634,
+     48.114
+    ],
+    [
+     "tun",
+     48.114,
+     48.344
+    ],
+    [
+     "dir",
+     48.354,
+     48.584
+    ],
+    [
+     "nicht",
+     48.594,
+     48.834
+    ],
+    [
+     "gut.",
+     48.834,
+     49.024
+    ]
+   ]
+  },
+  {
+   "id": "d5",
+   "scene": 4,
+   "cap": "Das heißt Grooming. Vertrauen aufbauen, um es auszunutzen.",
+   "say": "Das heißt Grooming. Vertrauen aufbauen, um es auszunutzen.",
+   "score": 1.0,
+   "asr": "Das heißt Grooming. Vertrauen aufbauen, um es auszunutzen.",
+   "emph": [],
+   "start": 49.375,
+   "end": 53.452,
+   "words": [
+    [
+     "Das",
+     49.375,
+     49.435
+    ],
+    [
+     "heißt",
+     49.445,
+     49.755
+    ],
+    [
+     "Grooming.",
+     49.925,
+     50.715
+    ],
+    [
+     "Vertrauen",
+     50.885,
+     51.475
+    ],
+    [
+     "aufbauen,",
+     51.525,
+     52.155
+    ],
+    [
+     "um",
+     52.245,
+     52.395
+    ],
+    [
+     "es",
+     52.405,
+     52.595
+    ],
+    [
+     "auszunutzen.",
+     52.645,
+     53.452
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 5,
+   "cap": "Echte Nähe lässt dir Platz zum Bewegen.",
+   "say": "Echte Nähe lässt dir Platz zum Bewegen.",
+   "score": 1.0,
+   "asr": "Echte Nähe lässt dir Platz zum Bewegen.",
+   "emph": [],
+   "start": 54.052,
+   "end": 56.365,
+   "words": [
+    [
+     "Echte",
+     54.052,
+     54.432
+    ],
+    [
+     "Nähe",
+     54.442,
+     54.832
+    ],
+    [
+     "lässt",
+     54.842,
+     55.152
+    ],
+    [
+     "dir",
+     55.162,
+     55.322
+    ],
+    [
+     "Platz",
+     55.322,
+     55.632
+    ],
+    [
+     "zum",
+     55.722,
+     55.882
+    ],
+    [
+     "Bewegen.",
+     55.882,
+     56.366
+    ]
+   ]
+  },
+  {
+   "id": "e2",
+   "scene": 5,
+   "cap": "Eigentlich hast du gemerkt, wie es enger wurde.",
+   "say": "Eigentlich hast du gemerkt, wie es enger wurde.",
+   "score": 1.0,
+   "asr": "Eigentlich hast du gemerkt, wie es enger wurde.",
+   "emph": [],
+   "start": 56.765,
+   "end": 59.139,
+   "words": [
+    [
+     "Eigentlich",
+     56.765,
+     57.235
+    ],
+    [
+     "hast",
+     57.235,
+     57.475
+    ],
+    [
+     "du",
+     57.475,
+     57.625
+    ],
+    [
+     "gemerkt,",
+     57.635,
+     57.985
+    ],
+    [
+     "wie",
+     58.035,
+     58.195
+    ],
+    [
+     "es",
+     58.195,
+     58.385
+    ],
+    [
+     "enger",
+     58.435,
+     58.905
+    ],
+    [
+     "wurde.",
+     58.915,
+     59.138
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "scene": 7,
+   "cap": "Wer kommt dir gerade so nah? Und wofür?",
+   "say": "Wer kommt dir gerade so nah? Und wofür?",
+   "score": 1.0,
+   "asr": "Wer kommt dir gerade so nah und wofür?",
+   "emph": [],
+   "start": 59.839,
+   "end": 62.559,
+   "words": [
+    [
+     "Wer",
+     59.839,
+     60.059
+    ],
+    [
+     "kommt",
+     60.069,
+     60.419
+    ],
+    [
+     "dir",
+     60.469,
+     60.629
+    ],
+    [
+     "gerade",
+     60.629,
+     60.949
+    ],
+    [
+     "so",
+     60.949,
+     61.139
+    ],
+    [
+     "nah?",
+     61.189,
+     61.419
+    ],
+    [
+     "Und",
+     61.589,
+     61.872
+    ],
+    [
+     "wofür?",
+     61.909,
+     62.499
+    ]
+   ]
+  }
+ ]
+};

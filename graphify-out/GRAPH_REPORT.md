@@ -1,17 +1,17 @@
-# Graph Report - ANATOMIQ  (2026-12-22)
+# Graph Report - ANATOMIQ  (2026-12-23)
 
 ## Corpus Check
-- 266 files · ~458,345 words
+- 285 files · ~483,423 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 4 file(s) not represented in the graph (top: (none) 2, .otf 2)
 
 ## Summary
-- 2337 nodes · 3734 edges · 171 communities (126 shown, 45 thin omitted)
-- Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 31 edges (avg confidence: 0.85)
+- 2463 nodes · 3855 edges · 183 communities (132 shown, 51 thin omitted)
+- Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 36 edges (avg confidence: 0.85)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `94f039c1`
+- Built from commit: `96a44c1f`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -172,6 +172,17 @@
 - folge07/schnitt.js
 - folge04/schnitt.js
 - folge06/schnitt.js
+- Sieben Geschichten (Folge 9 bis 15)
+- folge10/szenen.js
+- folge13/szenen.js
+- folge12/szenen.js
+- folge11/szenen.js
+- folge09/szenen.js
+- folge09/schnitt.js
+- folge10/schnitt.js
+- folge11/schnitt.js
+- folge12/schnitt.js
+- folge13/schnitt.js
 
 ## God Nodes (most connected - your core abstractions)
 1. `el()` - 14 edges
@@ -200,7 +211,7 @@
 ## Import Cycles
 - None detected.
 
-## Communities (171 total, 45 thin omitted)
+## Communities (183 total, 51 thin omitted)
 
 ### Community 0 - "main.mjs"
 Cohesion: 0.11
@@ -307,8 +318,8 @@ Cohesion: 0.11
 Nodes (14): lufs(), run(), run(), run(), run(), run(), run(), run() (+6 more)
 
 ### Community 31 - "ref_path"
-Cohesion: 0.11
-Nodes (13): { chromium }, fs, { chromium }, path, { chromium }, fs, path, { spawnSync } (+5 more)
+Cohesion: 0.15
+Nodes (9): { chromium }, fs, { chromium }, path, fs, http, path, TYPES (+1 more)
 
 ### Community 32 - "cells_v6.js"
 Cohesion: 0.16
@@ -499,8 +510,8 @@ Cohesion: 0.29
 Nodes (5): buildCaptions(), FL, init(), SHAKES, stage
 
 ### Community 80 - "web/pruefen.js"
-Cohesion: 0.29
-Nodes (4): { chromium }, fs, path, { spawnSync }
+Cohesion: 0.15
+Nodes (8): { chromium }, fs, path, { spawnSync }, { chromium }, fs, path, { spawnSync }
 
 ### Community 81 - "organs.js"
 Cohesion: 0.48
@@ -706,25 +717,49 @@ Nodes (5): ARZT, ER, FRAU, PY, SZENEN
 Cohesion: 0.50
 Nodes (4): akku(), FA, FK(), FOLGE
 
+### Community 171 - "Sieben Geschichten (Folge 9 bis 15)"
+Cohesion: 0.05
+Nodes (41): Bildunterschrift, Bildunterschrift, Bildunterschrift, Bildunterschrift, Bildunterschrift, Bildunterschrift, Bildunterschrift, Folge 10: Der Soldat, der nicht aufhört (+33 more)
+
+### Community 172 - "folge10/szenen.js"
+Cohesion: 0.13
+Nodes (16): ALT, blattpapier(), blattwerk(), CHEF, dDefs(), FRAU, gewehr(), himmel() (+8 more)
+
+### Community 173 - "folge13/szenen.js"
+Cohesion: 0.14
+Nodes (6): DUNKEL, ER, ER2, SIE, SIE2, SZENEN
+
+### Community 174 - "folge12/szenen.js"
+Cohesion: 0.17
+Nodes (9): AMSEL, busch(), DU, garten(), KIND, KOLL, PART, SZENEN (+1 more)
+
+### Community 175 - "folge11/szenen.js"
+Cohesion: 0.25
+Nodes (4): ER, LUFT, SIE, SZENEN
+
+### Community 176 - "folge09/szenen.js"
+Cohesion: 0.29
+Nodes (4): DU, raupe, SIE, SZENEN
+
 ## Knowledge Gaps
 - **9 isolated node(s):** `HF_HOME`, `OMNIVOICE_ANALYTICS_DISABLED`, `OMNIVOICE_DATA_DIR`, `OMNIVOICE_DEVICE`, `OMNIVOICE_DIAGNOSTICS_DISABLED` (+4 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 1217 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **45 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 1313 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **51 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `pad()` connect `mitochondrien/audio/music.py` to `numpy`?**
-  _High betweenness centrality (0.000) - this node is a cross-community bridge._
+- **Why does `boom()` connect `mitochondrien/audio/sfx.py` to `numpy`?**
+  _High betweenness centrality (0.001) - this node is a cross-community bridge._
 - **What connects `HF_HOME`, `OMNIVOICE_ANALYTICS_DISABLED`, `OMNIVOICE_DATA_DIR` to the rest of the system?**
   _9 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `main.mjs` be split into smaller, more focused modules?**
   _Cohesion score 0.1054421768707483 - nodes in this community are weakly interconnected._
-- **Why does `sub()` connect `mitochondrien/audio/music.py` to `numpy`?**
-  _High betweenness centrality (0.000) - this node is a cross-community bridge._
 - **Should `main_check.mjs` be split into smaller, more focused modules?**
   _Cohesion score 0.1054421768707483 - nodes in this community are weakly interconnected._
-- **Why does `piano()` connect `mitochondrien/audio/music.py` to `numpy`?**
-  _High betweenness centrality (0.000) - this node is a cross-community bridge._
 - **Should `anabolika/web/kit.js` be split into smaller, more focused modules?**
   _Cohesion score 0.06747638326585695 - nodes in this community are weakly interconnected._
+- **Should `ref_playwright` be split into smaller, more focused modules?**
+  _Cohesion score 0.06685633001422475 - nodes in this community are weakly interconnected._
+- **Should `anabolika/web/lib.js` be split into smaller, more focused modules?**
+  _Cohesion score 0.1411764705882353 - nodes in this community are weakly interconnected._

@@ -1,0 +1,35 @@
+// Folge 13 „Die Retterin“. faden = Sekunden Luft, die ihr bleiben. In der Wohnung läuft dieselbe Uhr weiter.
+const luft = (v, t, s) => { const n = Math.max(0, Math.round(v)); return zahl(n, 'SEKUNDEN LUFT', n > 30 ? '#BFEFFF' : n > 12 ? '#FFD54A' : '#FF6A55', 190, 300); };
+const FOLGE = {
+  anzeige: {}, ende: ['k1', 'ende', 1.8],
+  faden: { stellen: [[null, 60], [['a2', 3], 55, 1], [['a3', 0], 48, 2], [['a4', 0], 42, 1], [['b1', 0], 40, .4], [['b1', 2], 30, 2], [['b2', 0], 20, .5], [['b3', 0], 10, .5], [['b4', 0], 6, 2], [['c1', 0], 60, .05], [['c1', 6], 45, 1], [['c2', 0], 34, 1], [['c2', 4], 26, 1], [['c3', 0], 18, 1.5], [['c4', 0], 10, 2], [['d1', 0], 5, 1.5], [['e1', 0], 4, .5]], zeige: luft },
+  beben: [[['h1', 4], 20], [['a1', 8], 22], [['a2', 5], 24], [['b1', 2], 10], [['b2', 1], 14], [['b3', 0], 14], [['b4', 'ende', -.2], 14], [['c3', 6], 8], [['c4', 4], 12], [['e1', 8], 16]],
+  schnitt: [
+    { s: 'see', raum: 'see', ohne: 1, kam: [[560, 960, 1.0], [560, 1000, 1.1]], c: { not: .3 } },
+    { ab: ['h1', 4], s: 'see', raum: 'kopf', ohne: 1, kam: [[560, 1080, 1.25], [560, 1120, 1.45]], c: { not: .5 } },
+    { ab: ['a1', 0], s: 'steg', raum: 'see', ohne: 1, kam: [[600, 1040, 1.05], [560, 1060, 1.12]], c: { ruft: ['a1', 2], springt: ['a1', 7] } },
+    { ab: ['a2', 0], s: 'see', raum: 'see', kam: [[540, 940, 1.0], [540, 900, 1.12]], c: { art: 'greift', kommt: ['a2', 0], greift: ['a2', 5] } },
+    { ab: ['a3', 0], s: 'see', raum: 'see', kam: [[560, 900, 1.06], [580, 860, 1.12]], c: { not: .1 } },
+    { ab: ['a4', 0], s: 'see', raum: 'kopf', kam: [[560, 960, 1.12], [560, 960, 1.2]], c: { not: .2 } },
+    { ab: ['b1', 0], s: 'see', raum: 'kopf', kam: [[560, 960, 1.0], [560, 970, 1.06]], c: { not: .35 } },
+    { ab: ['b2', 0], s: 'see', raum: 'kopf', kam: [[560, 970, 1.2], [560, 960, 1.26]], c: { not: .7 } },
+    { ab: ['b2', 4], s: 'see', raum: 'see', kam: [[570, 850, 1.13], [580, 860, 1.12]], c: { not: .8 } },
+    { ab: ['b3', 0], s: 'see', raum: 'kopf', kam: [[560, 1000, 1.05], [560, 1040, 1.15]], c: { not: 1, luft: 'trueb' } },
+    { ab: ['b4', 0], s: 'see', raum: 'kopf', kam: [[540, 1000, 1.04], [540, 1020, 1.08]], c: { art: 'taucht', not: .8, ab: ['b4', 1] } },
+    { ab: ['b5', 0], s: 'see', raum: 'see', ohne: 1, kam: [[500, 900, 1.06], [540, 900, 1.1]], c: { art: 'ring', ring: ['b5', 1] } },
+    { ab: ['c1', 0], s: 'wohnung', raum: 'wohnzimmer', kam: [[540, 960, 1.0], [520, 960, 1.04]], c: { art: 'chef', w: 1600, sagt: ['c1', 6] } },
+    { ab: ['c2', 0], s: 'wohnung', raum: 'wohnzimmer', kam: [[520, 960, 1.0], [500, 960, 1.04]], c: { art: 'miete', w: 1470, zahlt: ['c2', 0], absagt: ['c2', 4] } },
+    { ab: ['c3', 0], s: 'wohnung', raum: 'wohnzimmer', kam: [[540, 960, 1.0], [540, 950, 1.05]], c: { art: 'haengt', w: 1290, sagt: ['c3', 0] } },
+    { ab: ['c4', 0], s: 'wohnung', raum: 'kopf', kam: [[540, 960, 1.0], [540, 980, 1.08]], c: { art: 'turm', w: 960, perlen: 1 } },
+    { ab: ['d1', 0], s: 'nacht', raum: 'nacht', kam: [[540, 960, 1.0], [520, 980, 1.06]] },
+    { ab: ['e1', 0], s: 'see', raum: 'see', ohne: 1, kam: [[570, 870, 1.1], [570, 860, 1.12]], c: { du: 1, not: .3 } },
+    { ab: ['e1', 5], s: 'see', raum: 'kopf', ohne: 1, kam: [[560, 1090, 1.35], [560, 1110, 1.55]], c: { du: 1, not: .9 } },
+    { ab: ['k1', 0], s: 'see', raum: 'see', ohne: 1, kam: [[560, 980, 1.08], [540, 960, 1.0]], c: { frage: 1, not: .4 } },
+  ],
+  klang: [
+    [['h1', 0], 'platsch', .8], [['h1', 4], 'blubb', 1], [['a1', 2], 'plopp', .7], [['a1', 7], 'sprung', .8], [['a1', 7, .75], 'platsch', 1.2], [['a2', 0], 'platsch', .7], [['a2', 5], 'druck', 1], [['a3', 4], 'platsch', .6], [['a4', 3], 'blubb', .9],
+    [['b1', 0], 'herz', .8], [['b1', 3], 'druck', .8], [['b2', 0], 'blubb', 1], [['b2', 5], 'seufzer', .8], [['b3', 0], 'herz', 1], [['b4', 1], 'blubb', 1.1], [['b4', 'ende', -.1], 'stille', .9], [['b5', 1], 'platsch', .8], [['b5', 5], 'schrubben', .5],
+    [['c1', 3], 'klirr', .5], [['c1', 6], 'plopp', .6], [['c2', 0], 'zettel', .8], [['c2', 4], 'senden', .8], [['c3', 0], 'plopp', .5], [['c3', 5], 'aermel', .7], [['c4', 4], 'druck', .9], [['c4', 5], 'blubb', .8], [['d1', 0], 'ticken', .6], [['d1', 4], 'blubb', .6], [['e1', 0], 'platsch', .6], [['e1', 6], 'blubb', 1],
+    [['k1', 0], 'herz', .8], [['k1', 'ende', .3], 'blubb', .9],
+  ],
+};

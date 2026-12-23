@@ -1,0 +1,113 @@
+{
+ "titel": "Das letzte Mal",
+ "zeilen": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "text": "Eines Abends trug er sie zum letzten Mal. Keiner merkte es.",
+   "hold": 0.4
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "text": "Drei Kilo. Er hält sie, als wäre sie aus Glas.",
+   "hold": 0.15
+  },
+  {
+   "id": "a2",
+   "scene": 1,
+   "text": "Neun Kilo. Sie schläft auf seiner Schulter ein.",
+   "hold": 0.15
+  },
+  {
+   "id": "a3",
+   "scene": 1,
+   "text": "Vierzehn. „Papa, Huckepack!“ Den ganzen Weg vom Strand.",
+   "hold": 0.15
+  },
+  {
+   "id": "a4",
+   "scene": 1,
+   "text": "Zwanzig. „Du wirst langsam schwer“, sagt er. Er trägt sie trotzdem.",
+   "hold": 0.35
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "text": "Sechsundzwanzig Kilo. Sie schläft im Auto. Er trägt sie hoch.",
+   "hold": 0.25
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "text": "Er legt sie ins Bett und macht das Licht aus.",
+   "hold": 0.7
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "text": "Das war es.",
+   "hold": 1.1
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "text": "Kein Abschied. Am nächsten Tag lief sie einfach selbst.",
+   "hold": 0.4
+  },
+  {
+   "id": "c1",
+   "scene": 3,
+   "text": "Später ruft sie an, wenn sie gerade im Zug sitzt.",
+   "hold": 0.15
+  },
+  {
+   "id": "c2",
+   "scene": 3,
+   "text": "„Alles gut hier“, sagt er. Den Rücken erwähnt er nicht.",
+   "hold": 0.35
+  },
+  {
+   "id": "c3",
+   "scene": 3,
+   "text": "Dreißig Jahre später sitzt er auf einem Krankenhausbett.",
+   "hold": 0.3
+  },
+  {
+   "id": "c4",
+   "scene": 3,
+   "text": "Zweiundfünfzig Kilo. Sie hebt ihn vorsichtig hoch.",
+   "hold": 0.35
+  },
+  {
+   "id": "c5",
+   "scene": 3,
+   "text": "„Du wirst langsam schwer“, sagt sie. Er lacht.",
+   "hold": 0.8
+  },
+  {
+   "id": "d1",
+   "scene": 4,
+   "text": "Auch bei dir gab es diesen Abend. Du hast geschlafen.",
+   "hold": 0.4
+  },
+  {
+   "id": "d2",
+   "scene": 4,
+   "text": "Irgendwo wartet noch ein letztes Mal. Da bist du wach.",
+   "hold": 0.45
+  },
+  {
+   "id": "e1",
+   "scene": 5,
+   "text": "Eigentlich erkennt man es immer erst am Tag danach.",
+   "hold": 0.5
+  },
+  {
+   "id": "k1",
+   "scene": 7,
+   "text": "Was tust du gerade vielleicht zum letzten Mal?"
+  }
+ ],
+ "aussprache": []
+}

@@ -1,0 +1,38 @@
+// Folge 10 „Der Soldat, der nicht aufhört“. faden = Jahre nach Kriegsende, danach die Jahre seit dem Tod des Vaters.
+const jahr = (v, t, s) => zahl(s.z || 'Jahr ' + Math.round(v), s.zu || '', '#FFE27A', 160, 300);
+const FOLGE = {
+  anzeige: {}, ende: ['k1', 'ende', 1.8],
+  faden: { stellen: [[null, 0], [['h1', 4], 29, 2.4], [['a1', 0], 0, .05], [['b1', 0], 5, .8], [['b2', 0], 10, .8], [['b3', 0], 17, 1.4], [['b4', 0], 29, 1], [['d5', 0], 11, .05]], zeige: jahr },
+  beben: [[['a4', 5], 24], [['b1', 0], 8], [['b3', 1], 26], [['b3', 1, .5], 20], [['b4', 0], 14], [['b5', 1, .8], 18], [['c2', 5], 16], [['d3', 2], 18], [['d4', 1], 18], [['d5', 8], 18]],
+  schnitt: [
+    { s: 'wald', raum: 'garten', ohne: 1, kam: [[540, 960, 1.0], [520, 900, 1.08]], c: { falter: 1 } },
+    { ab: ['h1', 4], s: 'wald', raum: 'garten', kam: [[500, 960, 1.02], [440, 950, 1.1]], c: {} },
+    { ab: ['a1', 0], s: 'insel', raum: 'see', ohne: 1, kam: [[540, 960, 1.0], [540, 1090, 1.3]] },
+    { ab: ['a2', 0], s: 'befehl', raum: 'garten', ohne: 1, kam: [[540, 960, 1.0], [520, 930, 1.05]], c: { redet: ['a2', 0], sagt: ['a2', 3] } },
+    { ab: ['a3', 0], s: 'wald', raum: 'wind', ohne: 1, kam: [[540, 960, 1.0], [480, 910, 1.1]], c: { tut: 'schaut', zettel: ['a3', 0, -1], jahr: 1 } },
+    { ab: ['a3', 7], s: 'blatt', raum: 'still', ohne: 1, kam: [[540, 900, 1.1], [540, 860, 1.2]] },
+    { ab: ['a4', 0], s: 'blatt', raum: 'still', ohne: 1, kam: [[540, 1020, 1.15], [540, 1060, 1.3]], c: { liest: ['a4', 0], stempel: ['a4', 5] } },
+    { ab: ['b1', 0], s: 'wald', raum: 'garten', kam: [[500, 960, 1.0], [470, 940, 1.08]], c: { tut: 'putzt', luft: 'abend' } },
+    { ab: ['b2', 0], s: 'wald', raum: 'nacht', kam: [[540, 960, 1.0], [520, 940, 1.05]], c: { tut: 'lauscht', luft: 'nacht', sucht: ['b2', 2] } },
+    { ab: ['b3', 0], s: 'feld', raum: 'wind', kam: [[540, 1060, 1.0], [540, 1140, 1.12]], c: { faellt: ['b3', 1] } },
+    { ab: ['b4', 0], s: 'befehl', raum: 'wind', kam: [[540, 960, 1.0], [500, 940, 1.06]], c: { art: 'letzter', redet: ['b4', 5] } },
+    { ab: ['b5', 0], s: 'befehl', raum: 'still', ohne: 1, kam: [[640, 960, 1.05], [760, 920, 1.25]], c: { art: 'letzter', legt: ['b5', 1] } },
+    { ab: ['c1', 0], s: 'kerben', raum: 'still', ohne: 1, kam: [[540, 960, 1.0], [520, 1000, 1.12]], c: { fade: ['c1', 4] } },
+    { ab: ['c2', 0], s: 'kerben', raum: 'still', ohne: 1, kam: [[540, 1060, 1.1], [540, 1080, 1.2]], c: { zettel: ['c2', 4] } },
+    { ab: ['d1', 0], s: 'kueche', raum: 'kueche', ohne: 1, kam: [[480, 960, 1.0], [440, 960, 1.05]], c: { raeumt: 1 } },
+    { ab: ['d2', 0], s: 'kueche', raum: 'kueche', ohne: 1, kam: [[580, 940, 1.04], [600, 940, 1.02]], c: { raeumt: 1, sagt: ['d2', 0] } },
+    { ab: ['d3', 0], s: 'kueche', raum: 'kopf', ohne: 1, kam: [[560, 940, 1.04], [600, 920, 1.08]], c: { raeumt: 1, sagt: ['d2', 0], hoert: ['d3', 2] } },
+    { ab: ['d4', 0], s: 'kueche', raum: 'still', ohne: 1, kam: [[540, 960, 1.0], [620, 940, 1.08]], c: { schreit: ['d4', 0] } },
+    { ab: ['d5', 0], s: 'kueche', raum: 'still', ohne: 1, kam: [[620, 940, 1.05], [680, 930, 1.1]], c: { vater: ['d5', 0] } },
+    { ab: ['d5', 5], s: 'kueche', raum: 'still', kam: [[680, 940, 1.05], [720, 930, 1.12]], c: { vater: ['d5', 0], tot: ['d5', 9] } },
+    { ab: ['e1', 0], s: 'kueche', raum: 'garten', kam: [[500, 960, 1.0], [440, 950, 1.06]], z: 'Jahr ?', c: { krieg: ['e1', 0] } },
+    { ab: ['e2', 0], s: 'kueche', raum: 'still', ohne: 1, kam: [[540, 960, 1.0], [560, 960, 1.05]], c: { krieg: 1, blatt: ['e2', 1] } },
+    { ab: ['k1', 0], s: 'kueche', raum: 'still', ohne: 1, kam: [[540, 940, 1.06], [540, 960, 1.0]], c: { frage: 1 } },
+  ],
+  klang: [
+    [['h1', 0], 'vogel', .7], [['h1', 4], 'metall', .6], [['h1', 7], 'zaehlen', .7], [['a1', 0], 'platsch', .6], [['a2', 3], 'schlag', .7], [['a3', 0], 'boe', .6], [['a3', 4], 'papier', .8], [['a3', 7], 'zettel', .9], [['a4', 1], 'stift', .6], [['a4', 5], 'stempel', 1.2],
+    [['b1', 0], 'metall', .7], [['b1', 3], 'schrubben', .7], [['b2', 0], 'dunkel', .6], [['b2', 'ende', -.6], 'aermel', .8], [['b3', 1], 'donner', .8], [['b3', 1, .5], 'schlag', .9], [['b3', 'ende', .1], 'stille', 1], [['b4', 3], 'schritt', .8], [['b4', 7], 'papier', .8],
+    [['b5', 1, .8], 'sturz', .6], [['b5', 5], 'seufzer', .9], [['c1', 1], 'stein', .6], [['c1', 5], 'dunkel', .6], [['c2', 4], 'stempel', 1], [['d1', 3], 'klirr', .6], [['d2', 0], 'plopp', .7], [['d3', 2], 'schlag', 1], [['d3', 3], 'dunkel', .8], [['d4', 1], 'klirr', .7], [['d4', 'ende', .05], 'stille', .8],
+    [['d5', 4], 'dunkel', .7], [['d5', 9], 'plopp', .7], [['e1', 0], 'boe', .5], [['e1', 5], 'metall', .6], [['e2', 1], 'papier', .8], [['k1', 1], 'metall', .5], [['k1', 'ende', .3], 'stille', .9],
+  ],
+};

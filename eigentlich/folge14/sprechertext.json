@@ -1,0 +1,113 @@
+{
+ "titel": "Der Krebs im engen Haus",
+ "zeilen": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "text": "Dieser Krebs macht sich klein. Damit sein Haus noch passt.",
+   "hold": 0.35
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "text": "Ein Einsiedlerkrebs baut kein Haus. Er zieht in ein leeres.",
+   "hold": 0.1
+  },
+  {
+   "id": "a2",
+   "scene": 1,
+   "text": "Am Anfang war viel Platz. Er konnte sich darin umdrehen.",
+   "hold": 0.15
+  },
+  {
+   "id": "a3",
+   "scene": 1,
+   "text": "Dann wuchs er. Das Haus nicht.",
+   "hold": 0.4
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "text": "Er zieht den Bauch ein. Eine Schere bleibt draußen.",
+   "hold": 0.15
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "text": "Forscher haben nachgemessen: In engen Häusern wachsen Krebse langsamer.",
+   "hold": 0.15
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "text": "Er frisst genauso viel. Es kommt nur nichts mehr an.",
+   "hold": 0.5
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "text": "Zwei Schritte weiter liegt ein größeres Haus.",
+   "hold": 0.25
+  },
+  {
+   "id": "b5",
+   "scene": 2,
+   "text": "Dafür müsste er nackt über den Sand.",
+   "hold": 0.6
+  },
+  {
+   "id": "b6",
+   "scene": 2,
+   "text": "Also bleibt er. Und nennt es Zuhause.",
+   "hold": 0.7
+  },
+  {
+   "id": "c1",
+   "scene": 3,
+   "text": "Auf Partys hat sie früher am lautesten gelacht.",
+   "hold": 0.1
+  },
+  {
+   "id": "c2",
+   "scene": 3,
+   "text": "„Muss das sein?“, fragte er einmal im Auto.",
+   "hold": 0.5
+  },
+  {
+   "id": "c3",
+   "scene": 3,
+   "text": "Jetzt lacht sie mit der Hand vor dem Mund.",
+   "hold": 0.25
+  },
+  {
+   "id": "c4",
+   "scene": 3,
+   "text": "Sie erzählt weniger. Das rote Kleid hängt hinten im Schrank.",
+   "hold": 0.2
+  },
+  {
+   "id": "c5",
+   "scene": 3,
+   "text": "„Wir streiten nie“, sagt sie stolz.",
+   "hold": 0.5
+  },
+  {
+   "id": "d1",
+   "scene": 4,
+   "text": "Ihre Schwester fragt am Telefon: „Bist du noch da?“",
+   "hold": 0.8
+  },
+  {
+   "id": "e1",
+   "scene": 5,
+   "text": "Eigentlich passt du da schon lange nicht mehr hinein.",
+   "hold": 0.45
+  },
+  {
+   "id": "k1",
+   "scene": 7,
+   "text": "Was an dir ist leiser geworden, seit du dort bist?"
+  }
+ ],
+ "aussprache": []
+}
