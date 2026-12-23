@@ -22,7 +22,7 @@ const FOLGE = {
     { ab: ['d2', 0], s: 'zuhause', raum: 'wohnzimmer', kam: [[520, 960, 1.02], [460, 1010, 1.14]], c: { n1: 9, n2: 9, n3: 9 } },
     { ab: ['d2', 4], s: 'rolle', raum: 'still', ohne: 1, kam: [[540, 960, 1.05], [560, 980, 1.25]], c: { fehlt: ['d2', 'ende', -.4] } },
     { ab: ['d3', 0], s: 'zuhause', raum: 'wohnzimmer', ohne: 1, kam: [[600, 960, 1.0], [640, 950, 1.06]], c: { n1: 9, n2: 9, n3: 9, sagt: ['d3', 0] } },
-    { ab: ['d4', 0], s: 'zuhause', raum: 'still', kam: [[500, 980, 1.05], [460, 990, 1.12]], c: { n1: 9, n2: 9, n3: 9, vier: ['d4', 1] } },
+    { ab: ['d4', 0], s: 'zuhause', raum: 'still', kam: [[500, 890, 1.05], [460, 885, 1.12]], c: { n1: 9, n2: 9, n3: 9, vier: ['d4', 1] } },
     { ab: ['e1', 0], s: 'boot', raum: 'see', ohne: 1, kam: [[540, 1080, 1.1], [380, 1230, 1.5]], c: { luft: 'nacht', ermuedet: 1, schoepft: 1, tempo: .6, w: .42, erSchlaeft: 1 } },
     { ab: ['k1', 0], s: 'boot', raum: 'see', ohne: 1, kam: [[540, 1060, 1.12], [540, 960, 1.0]], c: { luft: 'abend', frage: 1, schoepft: 1, tempo: .8 } },
   ],
