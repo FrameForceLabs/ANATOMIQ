@@ -1,1 +1,949 @@
-window.TIMING={"total": 65.21000000000014, "segments": [{"id": "h1", "scene": 0, "text": "Elf Menschen loben sie. Sie weint wegen des zwölften.", "start": 0.1, "end": 3.745, "words": [["Elf", 0.1, 0.355], ["Menschen", 0.355, 0.885], ["loben", 0.885, 1.25], ["sie.", 1.25, 1.56], ["Sie", 1.74, 1.995], ["weint", 1.995, 2.36], ["wegen", 2.36, 2.725], ["des", 2.725, 2.98], ["zwölften.", 2.98, 3.565]]}, {"id": "a1", "scene": 1, "text": "Sie leitet einen Kurs. Am Ende liegen zwölf Zettel da.", "start": 4.315, "end": 8.05, "words": [["Sie", 4.315, 4.57], ["leitet", 4.57, 4.99], ["einen", 4.99, 5.355], ["Kurs.", 5.355, 5.72], ["Am", 5.9, 6.1], ["Ende", 6.1, 6.41], ["liegen", 6.41, 6.83], ["zwölf", 6.83, 7.195], ["Zettel", 7.195, 7.615], ["da.", 7.615, 7.87]]}, {"id": "a2", "scene": 1, "text": "Eins. „Danke, du hast mir Mut gemacht.“", "start": 8.370000000000001, "end": 11.175000000000002, "words": [["Eins.", 8.37, 8.735], ["„Danke,", 8.915, 9.39], ["du", 9.39, 9.59], ["hast", 9.59, 9.9], ["mir", 9.9, 10.155], ["Mut", 10.155, 10.41], ["gemacht.“", 10.41, 10.995]]}, {"id": "a3", "scene": 1, "text": "Vier. „Der beste Kurs seit Jahren.“", "start": 11.495000000000003, "end": 14.045000000000005, "words": [["Vier.", 11.495, 11.86], ["„Der", 12.04, 12.35], ["beste", 12.35, 12.715], ["Kurs", 12.715, 13.025], ["seit", 13.025, 13.335], ["Jahren.“", 13.335, 13.865]]}, {"id": "a4", "scene": 1, "text": "Sie blättert schnell weiter. Das sagen die nur so.", "start": 14.365000000000006, "end": 17.845, "words": [["Sie", 14.365, 14.62], ["blättert", 14.62, 15.15], ["schnell", 15.15, 15.625], ["weiter.", 15.625, 16.1], ["Das", 16.28, 16.535], ["sagen", 16.535, 16.9], ["die", 16.9, 17.155], ["nur", 17.155, 17.41], ["so.", 17.41, 17.665]]}, {"id": "b1", "scene": 2, "text": "Elf. Elfmal Danke. Sie spürt fast nichts.", "start": 18.314999999999998, "end": 21.409999999999997, "words": [["Elf.", 18.315, 18.625], ["Elfmal", 18.805, 19.225], ["Danke.", 19.225, 19.645], ["Sie", 19.825, 20.08], ["spürt", 20.08, 20.445], ["fast", 20.445, 20.755], ["nichts.", 20.755, 21.23]]}, {"id": "b2", "scene": 2, "text": "Zwölf. „Manchmal etwas langweilig.“", "start": 21.83, "end": 24.31, "words": [["Zwölf.", 21.83, 22.25], ["„Manchmal", 22.43, 23.015], ["etwas", 23.015, 23.38], ["langweilig.“", 23.38, 24.13]]}, {"id": "b3", "scene": 2, "text": "Drei Wörter. Und der Raum wird ganz still.", "start": 25.13, "end": 28.134999999999994, "words": [["Drei", 25.13, 25.44], ["Wörter.", 25.44, 25.915], ["Und", 26.095, 26.35], ["der", 26.35, 26.605], ["Raum", 26.605, 26.915], ["wird", 26.915, 27.225], ["ganz", 27.225, 27.535], ["still.", 27.535, 27.955]]}, {"id": "b4", "scene": 2, "text": "Diesen Zettel liest sie siebenmal.", "start": 28.654999999999994, "end": 30.934999999999995, "words": [["Diesen", 28.655, 29.075], ["Zettel", 29.075, 29.495], ["liest", 29.495, 29.86], ["sie", 29.86, 30.115], ["siebenmal.", 30.115, 30.755]]}, {"id": "b5", "scene": 2, "text": "Sie vergleicht die Handschrift. Sie will wissen, wer es war.", "start": 31.304999999999996, "end": 35.37000000000001, "words": [["Sie", 31.305, 31.56], ["vergleicht", 31.56, 32.2], ["die", 32.2, 32.455], ["Handschrift.", 32.455, 33.205], ["Sie", 33.385, 33.64], ["will", 33.64, 33.95], ["wissen,", 33.95, 34.425], ["wer", 34.425, 34.68], ["es", 34.68, 34.88], ["war.", 34.88, 35.19]]}, {"id": "b6", "scene": 2, "text": "Die elf wirft sie weg. Den zwölften steckt sie ein.", "start": 35.79000000000001, "end": 39.360000000000035, "words": [["Die", 35.79, 36.045], ["elf", 36.045, 36.3], ["wirft", 36.3, 36.665], ["sie", 36.665, 36.92], ["weg.", 36.92, 37.23], ["Den", 37.41, 37.665], ["zwölften", 37.665, 38.195], ["steckt", 38.195, 38.615], ["sie", 38.615, 38.87], ["ein.", 38.87, 39.18]]}, {"id": "c1", "scene": 3, "text": "Zu Hause fragt ihr Freund: „Und, wie war dein Kurs?“", "start": 40.03000000000004, "end": 43.47500000000006, "words": [["Zu", 40.03, 40.23], ["Hause", 40.23, 40.595], ["fragt", 40.595, 40.96], ["ihr", 40.96, 41.215], ["Freund:", 41.215, 41.69], ["„Und,", 41.69, 42.055], ["wie", 42.055, 42.31], ["war", 42.31, 42.565], ["dein", 42.565, 42.875], ["Kurs?“", 42.875, 43.295]]}, {"id": "c2", "scene": 3, "text": "„Langweilig“, sagt sie.", "start": 43.845000000000056, "end": 45.45000000000006, "words": [["„Langweilig“,", 43.845, 44.65], ["sagt", 44.65, 44.96], ["sie.", 44.96, 45.27]]}, {"id": "d1", "scene": 4, "text": "Mit neun brachte sie eine Zwei nach Hause.", "start": 46.17000000000006, "end": 48.995000000000076, "words": [["Mit", 46.17, 46.425], ["neun", 46.425, 46.735], ["brachte", 46.735, 47.21], ["sie", 47.21, 47.465], ["eine", 47.465, 47.775], ["Zwei", 47.775, 48.085], ["nach", 48.085, 48.395], ["Hause.", 48.395, 48.815]]}, {"id": "d2", "scene": 4, "text": "„Und wer hatte die Eins?“, fragte ihr Vater.", "start": 49.315000000000076, "end": 52.25000000000009, "words": [["„Und", 49.315, 49.625], ["wer", 49.625, 49.88], ["hatte", 49.88, 50.245], ["die", 50.245, 50.5], ["Eins?“,", 50.5, 50.975], ["fragte", 50.975, 51.395], ["ihr", 51.395, 51.65], ["Vater.", 51.65, 52.07]]}, {"id": "d3", "scene": 4, "text": "Seitdem sucht sie in jedem Lob den Haken.", "start": 52.97000000000009, "end": 55.74000000000011, "words": [["Seitdem", 52.97, 53.445], ["sucht", 53.445, 53.81], ["sie", 53.81, 54.065], ["in", 54.065, 54.265], ["jedem", 54.265, 54.63], ["Lob", 54.63, 54.885], ["den", 54.885, 55.14], ["Haken.", 55.14, 55.56]]}, {"id": "e1", "scene": 5, "text": "Eigentlich ist der zwölfte Zettel uralt. Nur die Handschrift ist neu.", "start": 56.26000000000011, "end": 60.85500000000013, "words": [["Eigentlich", 56.26, 56.9], ["ist", 56.9, 57.155], ["der", 57.155, 57.41], ["zwölfte", 57.41, 57.885], ["Zettel", 57.885, 58.305], ["uralt.", 58.305, 58.725], ["Nur", 58.905, 59.16], ["die", 59.16, 59.415], ["Handschrift", 59.415, 60.11], ["ist", 60.11, 60.365], ["neu.", 60.365, 60.675]]}, {"id": "k1", "scene": 6, "text": "Welchen Satz trägst du seit Jahren in der Tasche?", "start": 61.42500000000013, "end": 64.49000000000014, "words": [["Welchen", 61.425, 61.9], ["Satz", 61.9, 62.21], ["trägst", 62.21, 62.63], ["du", 62.63, 62.83], ["seit", 62.83, 63.14], ["Jahren", 63.14, 63.56], ["in", 63.56, 63.76], ["der", 63.76, 64.015], ["Tasche?", 64.015, 64.49]]}]};
+window.TIMING={
+ "total": 64.179,
+ "segments": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "cap": "Elf Menschen loben sie. Sie weint wegen des zwölften.",
+   "say": "Elf Menschen loben sie. Sie weint wegen des zwölften.",
+   "score": 1.0,
+   "asr": "Elf Menschen loben sie, sie weint wegen des zwölften.",
+   "emph": [],
+   "start": 0.12,
+   "end": 3.739,
+   "words": [
+    [
+     "Elf",
+     0.12,
+     0.42
+    ],
+    [
+     "Menschen",
+     0.51,
+     0.99
+    ],
+    [
+     "loben",
+     0.99,
+     1.38
+    ],
+    [
+     "sie.",
+     1.39,
+     1.62
+    ],
+    [
+     "Sie",
+     1.79,
+     1.95
+    ],
+    [
+     "weint",
+     1.95,
+     2.527
+    ],
+    [
+     "wegen",
+     2.59,
+     2.83
+    ],
+    [
+     "des",
+     2.83,
+     3.06
+    ],
+    [
+     "zwölften.",
+     3.07,
+     3.739
+    ]
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "cap": "Sie leitet einen Kurs. Am Ende liegen zwölf Zettel da.",
+   "say": "Sie leitet einen Kurs. Am Ende liegen zwölf Zettel da.",
+   "score": 1.0,
+   "asr": "Sie leitet einen Kurs, am Ende liegen zwölf Zettel da.",
+   "emph": [],
+   "start": 4.389,
+   "end": 8.216,
+   "words": [
+    [
+     "Sie",
+     4.389,
+     4.476
+    ],
+    [
+     "leitet",
+     4.539,
+     5.019
+    ],
+    [
+     "einen",
+     5.019,
+     5.259
+    ],
+    [
+     "Kurs.",
+     5.259,
+     5.649
+    ],
+    [
+     "Am",
+     5.899,
+     6.089
+    ],
+    [
+     "Ende",
+     6.139,
+     6.489
+    ],
+    [
+     "liegen",
+     6.539,
+     7.009
+    ],
+    [
+     "zwölf",
+     7.019,
+     7.329
+    ],
+    [
+     "Zettel",
+     7.499,
+     8.049
+    ],
+    [
+     "da.",
+     8.059,
+     8.217
+    ]
+   ]
+  },
+  {
+   "id": "a2",
+   "scene": 1,
+   "cap": "Eins. „Danke, du hast mir Mut gemacht.“",
+   "say": "Eins. „Danke, du hast mir Mut gemacht.“",
+   "score": 1.0,
+   "asr": "1. Danke, du hast mir Mut gemacht.",
+   "emph": [],
+   "start": 8.416,
+   "end": 11.952,
+   "words": [
+    [
+     "Eins.",
+     8.646,
+     9.196
+    ],
+    [
+     "„Danke,",
+     9.766,
+     10.276
+    ],
+    [
+     "du",
+     10.486,
+     10.676
+    ],
+    [
+     "hast",
+     10.726,
+     10.966
+    ],
+    [
+     "mir",
+     10.966,
+     11.196
+    ],
+    [
+     "Mut",
+     11.206,
+     11.516
+    ],
+    [
+     "gemacht.“",
+     11.526,
+     11.951
+    ]
+   ]
+  },
+  {
+   "id": "a3",
+   "scene": 1,
+   "cap": "Vier. „Der beste Kurs seit Jahren.“",
+   "say": "Vier. „Der beste Kurs seit Jahren.“",
+   "score": 1.0,
+   "asr": "4. Der beste Kurs seit Jahren",
+   "emph": [],
+   "start": 12.102,
+   "end": 14.718,
+   "words": [
+    [
+     "Vier.",
+     12.332,
+     12.582
+    ],
+    [
+     "„Der",
+     12.812,
+     13.042
+    ],
+    [
+     "beste",
+     13.052,
+     13.452
+    ],
+    [
+     "Kurs",
+     13.452,
+     13.949
+    ],
+    [
+     "seit",
+     14.012,
+     14.322
+    ],
+    [
+     "Jahren.“",
+     14.332,
+     14.719
+    ]
+   ]
+  },
+  {
+   "id": "a4",
+   "scene": 1,
+   "cap": "Sie blättert schnell weiter. Das sagen die nur so.",
+   "say": "Sie blättert schnell weiter. Das sagen die nur so.",
+   "score": 1.0,
+   "asr": "Sie blättert schnell weiter. Das sagen die nur so.",
+   "emph": [],
+   "start": 14.868,
+   "end": 17.875,
+   "words": [
+    [
+     "Sie",
+     14.868,
+     15.008
+    ],
+    [
+     "blättert",
+     15.018,
+     15.648
+    ],
+    [
+     "schnell",
+     15.738,
+     16.058
+    ],
+    [
+     "weiter.",
+     16.058,
+     16.408
+    ],
+    [
+     "Das",
+     16.618,
+     16.848
+    ],
+    [
+     "sagen",
+     16.858,
+     17.208
+    ],
+    [
+     "die",
+     17.258,
+     17.418
+    ],
+    [
+     "nur",
+     17.418,
+     17.648
+    ],
+    [
+     "so.",
+     17.658,
+     17.848
+    ]
+   ]
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "cap": "Elf. Elfmal Danke. Sie spürt fast nichts.",
+   "say": "Elf. Elfmal Danke. Sie spürt fast nichts.",
+   "score": 1.0,
+   "asr": "Elf? Elfmal Danke, sie spürt fast nichts.",
+   "emph": [],
+   "start": 18.425,
+   "end": 22.718,
+   "words": [
+    [
+     "Elf.",
+     18.425,
+     18.805
+    ],
+    [
+     "Elfmal",
+     19.455,
+     20.298
+    ],
+    [
+     "Danke.",
+     20.335,
+     20.765
+    ],
+    [
+     "Sie",
+     21.135,
+     21.295
+    ],
+    [
+     "spürt",
+     21.295,
+     21.765
+    ],
+    [
+     "fast",
+     21.935,
+     22.245
+    ],
+    [
+     "nichts.",
+     22.255,
+     22.565
+    ]
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "cap": "Zwölf. „Manchmal etwas langweilig.“",
+   "say": "Zwölf. „Manchmal etwas langweilig.“",
+   "score": 1.0,
+   "asr": "12. Manchmal etwas langweilig.",
+   "emph": [],
+   "start": 23.018,
+   "end": 25.371,
+   "words": [
+    [
+     "Zwölf.",
+     23.248,
+     23.398
+    ],
+    [
+     "„Manchmal",
+     23.728,
+     24.358
+    ],
+    [
+     "etwas",
+     24.368,
+     24.608
+    ],
+    [
+     "langweilig.“",
+     24.608,
+     25.358
+    ]
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "cap": "Drei Wörter. Und der Raum wird ganz still.",
+   "say": "Drei Wörter. Und der Raum wird ganz still.",
+   "score": 1.0,
+   "asr": "Drei Wörter, und der Raum wird ganz still.",
+   "emph": [],
+   "start": 26.021,
+   "end": 28.55,
+   "words": [
+    [
+     "Drei",
+     26.021,
+     26.321
+    ],
+    [
+     "Wörter.",
+     26.331,
+     26.854
+    ],
+    [
+     "Und",
+     26.971,
+     27.131
+    ],
+    [
+     "der",
+     27.131,
+     27.291
+    ],
+    [
+     "Raum",
+     27.291,
+     27.641
+    ],
+    [
+     "wird",
+     27.691,
+     27.931
+    ],
+    [
+     "ganz",
+     27.931,
+     28.081
+    ],
+    [
+     "still.",
+     28.171,
+     28.55
+    ]
+   ]
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "cap": "Diesen Zettel liest sie siebenmal.",
+   "say": "Diesen Zettel liest sie siebenmal.",
+   "score": 1.0,
+   "asr": "Diesen Zettel liest sie siebenmal.",
+   "emph": [],
+   "start": 28.95,
+   "end": 31.282,
+   "words": [
+    [
+     "Diesen",
+     28.95,
+     29.17
+    ],
+    [
+     "Zettel",
+     29.18,
+     29.85
+    ],
+    [
+     "liest",
+     29.9,
+     30.29
+    ],
+    [
+     "sie",
+     30.3,
+     30.53
+    ],
+    [
+     "siebenmal.",
+     30.54,
+     31.223
+    ]
+   ]
+  },
+  {
+   "id": "b5",
+   "scene": 2,
+   "cap": "Sie vergleicht die Handschrift. Sie will wissen, wer es war.",
+   "say": "Sie vergleicht die Handschrift. Sie will wissen, wer es war.",
+   "score": 1.0,
+   "asr": "Sie vergleicht die Handschrift. Sie will wissen, wer es war.",
+   "emph": [],
+   "start": 31.532,
+   "end": 34.791,
+   "words": [
+    [
+     "Sie",
+     31.532,
+     31.672
+    ],
+    [
+     "vergleicht",
+     31.762,
+     32.402
+    ],
+    [
+     "die",
+     32.402,
+     32.562
+    ],
+    [
+     "Handschrift.",
+     32.562,
+     33.112
+    ],
+    [
+     "Sie",
+     33.362,
+     33.522
+    ],
+    [
+     "will",
+     33.522,
+     33.762
+    ],
+    [
+     "wissen,",
+     33.762,
+     34.032
+    ],
+    [
+     "wer",
+     34.082,
+     34.312
+    ],
+    [
+     "es",
+     34.322,
+     34.512
+    ],
+    [
+     "war.",
+     34.562,
+     34.791
+    ]
+   ]
+  },
+  {
+   "id": "b6",
+   "scene": 2,
+   "cap": "Die elf wirft sie weg. Den zwölften steckt sie ein.",
+   "say": "Die elf wirft sie weg. Den zwölften steckt sie ein.",
+   "score": 1.0,
+   "asr": "Die Elf wirft sie weg, den zwölften steckt sie ein.",
+   "emph": [],
+   "start": 35.091,
+   "end": 38.344,
+   "words": [
+    [
+     "Die",
+     35.091,
+     35.151
+    ],
+    [
+     "elf",
+     35.161,
+     35.391
+    ],
+    [
+     "wirft",
+     35.641,
+     36.031
+    ],
+    [
+     "sie",
+     36.041,
+     36.201
+    ],
+    [
+     "weg.",
+     36.201,
+     36.378
+    ],
+    [
+     "Den",
+     36.601,
+     36.831
+    ],
+    [
+     "zwölften",
+     36.841,
+     37.481
+    ],
+    [
+     "steckt",
+     37.481,
+     37.881
+    ],
+    [
+     "sie",
+     37.881,
+     38.111
+    ],
+    [
+     "ein.",
+     38.121,
+     38.345
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "scene": 3,
+   "cap": "Zu Hause fragt ihr Freund: „Und, wie war dein Kurs?“",
+   "say": "Zu Hause fragt ihr Freund: „Und, wie war dein Kurs?“",
+   "score": 1.0,
+   "asr": "Zu Hause fragt ihr Freund, Und, wie war dein Kurs?",
+   "emph": [],
+   "start": 39.094,
+   "end": 42.344,
+   "words": [
+    [
+     "Zu",
+     39.094,
+     39.154
+    ],
+    [
+     "Hause",
+     39.244,
+     39.564
+    ],
+    [
+     "fragt",
+     39.564,
+     39.804
+    ],
+    [
+     "ihr",
+     39.804,
+     40.034
+    ],
+    [
+     "Freund:",
+     40.044,
+     40.434
+    ],
+    [
+     "„Und,",
+     40.604,
+     40.887
+    ],
+    [
+     "wie",
+     41.164,
+     41.394
+    ],
+    [
+     "war",
+     41.404,
+     41.564
+    ],
+    [
+     "dein",
+     41.564,
+     41.794
+    ],
+    [
+     "Kurs?“",
+     41.804,
+     42.194
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "scene": 3,
+   "cap": "„Langweilig“, sagt sie.",
+   "say": "„Langweilig“, sagt sie.",
+   "score": 1.0,
+   "asr": "Langweilig, sagt sie.",
+   "emph": [],
+   "start": 42.544,
+   "end": 44.111,
+   "words": [
+    [
+     "„Langweilig“,",
+     42.544,
+     43.324
+    ],
+    [
+     "sagt",
+     43.574,
+     43.884
+    ],
+    [
+     "sie.",
+     43.974,
+     44.111
+    ]
+   ]
+  },
+  {
+   "id": "d1",
+   "scene": 4,
+   "cap": "Mit neun brachte sie eine Zwei nach Hause.",
+   "say": "Mit neun brachte sie eine Zwei nach Hause.",
+   "score": 1.0,
+   "asr": "Mit neun brachte sie eine zwei nach Hause.",
+   "emph": [],
+   "start": 44.911,
+   "end": 47.363,
+   "words": [
+    [
+     "Mit",
+     44.911,
+     45.104
+    ],
+    [
+     "neun",
+     45.141,
+     45.531
+    ],
+    [
+     "brachte",
+     45.621,
+     46.021
+    ],
+    [
+     "sie",
+     46.021,
+     46.251
+    ],
+    [
+     "eine",
+     46.261,
+     46.421
+    ],
+    [
+     "Zwei",
+     46.421,
+     46.731
+    ],
+    [
+     "nach",
+     46.821,
+     46.981
+    ],
+    [
+     "Hause.",
+     46.981,
+     47.363
+    ]
+   ]
+  },
+  {
+   "id": "d2",
+   "scene": 4,
+   "cap": "„Und wer hatte die Eins?“, fragte ihr Vater.",
+   "say": "„Und wer hatte die Eins?“, fragte ihr Vater.",
+   "score": 1.0,
+   "asr": "Und wer hatte die Eins? fragte ihr Vater.",
+   "emph": [],
+   "start": 47.563,
+   "end": 50.134,
+   "words": [
+    [
+     "„Und",
+     47.563,
+     47.703
+    ],
+    [
+     "wer",
+     47.713,
+     47.996
+    ],
+    [
+     "hatte",
+     48.033,
+     48.273
+    ],
+    [
+     "die",
+     48.273,
+     48.433
+    ],
+    [
+     "Eins?“,",
+     48.433,
+     48.823
+    ],
+    [
+     "fragte",
+     49.073,
+     49.463
+    ],
+    [
+     "ihr",
+     49.473,
+     49.703
+    ],
+    [
+     "Vater.",
+     49.713,
+     50.123
+    ]
+   ]
+  },
+  {
+   "id": "d3",
+   "scene": 4,
+   "cap": "Seitdem sucht sie in jedem Lob den Haken.",
+   "say": "Seitdem sucht sie in jedem Lob den Haken.",
+   "score": 1.0,
+   "asr": "Seitdem sucht sie in jedem Lob den Haken.",
+   "emph": [],
+   "start": 50.734,
+   "end": 53.381,
+   "words": [
+    [
+     "Seitdem",
+     50.734,
+     51.354
+    ],
+    [
+     "sucht",
+     51.364,
+     51.684
+    ],
+    [
+     "sie",
+     51.684,
+     51.844
+    ],
+    [
+     "in",
+     51.844,
+     51.994
+    ],
+    [
+     "jedem",
+     52.004,
+     52.314
+    ],
+    [
+     "Lob",
+     52.324,
+     52.674
+    ],
+    [
+     "den",
+     52.724,
+     52.954
+    ],
+    [
+     "Haken.",
+     52.964,
+     53.381
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 5,
+   "cap": "Eigentlich ist der zwölfte Zettel uralt. Nur die Handschrift ist neu.",
+   "say": "Eigentlich ist der zwölfte Zettel uralt. Nur die Handschrift ist neu.",
+   "score": 1.0,
+   "asr": "Eigentlich ist der zwölfte Zettel uralt, nur die Handschrift ist neu.",
+   "emph": [],
+   "start": 53.981,
+   "end": 58.233,
+   "words": [
+    [
+     "Eigentlich",
+     53.981,
+     54.451
+    ],
+    [
+     "ist",
+     54.451,
+     54.611
+    ],
+    [
+     "der",
+     54.611,
+     54.771
+    ],
+    [
+     "zwölfte",
+     54.771,
+     55.294
+    ],
+    [
+     "Zettel",
+     55.331,
+     55.801
+    ],
+    [
+     "uralt.",
+     55.811,
+     56.334
+    ],
+    [
+     "Nur",
+     56.531,
+     56.761
+    ],
+    [
+     "die",
+     56.771,
+     57.001
+    ],
+    [
+     "Handschrift",
+     57.011,
+     57.641
+    ],
+    [
+     "ist",
+     57.651,
+     57.881
+    ],
+    [
+     "neu.",
+     57.891,
+     58.121
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "scene": 6,
+   "cap": "Welchen Satz trägst du seit Jahren in der Tasche?",
+   "say": "Welchen Satz trägst du seit Jahren in der Tasche?",
+   "score": 1.0,
+   "asr": "Welchen Satz trägst du seit Jahren in der Tasche?",
+   "emph": [],
+   "start": 58.883,
+   "end": 61.579,
+   "words": [
+    [
+     "Welchen",
+     58.883,
+     59.273
+    ],
+    [
+     "Satz",
+     59.273,
+     59.503
+    ],
+    [
+     "trägst",
+     59.593,
+     59.993
+    ],
+    [
+     "du",
+     59.993,
+     60.143
+    ],
+    [
+     "seit",
+     60.153,
+     60.423
+    ],
+    [
+     "Jahren",
+     60.473,
+     60.793
+    ],
+    [
+     "in",
+     60.793,
+     60.943
+    ],
+    [
+     "der",
+     60.953,
+     61.113
+    ],
+    [
+     "Tasche?",
+     61.113,
+     61.58
+    ]
+   ]
+  }
+ ]
+};
