@@ -1,0 +1,95 @@
+{
+ "titel": "Der Wal, der anders klingt",
+ "zeilen": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "text": "Er ruft seit Jahren. Kein anderer Wal klingt wie er.",
+   "hold": 0.35
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "text": "Unter dem Pazifik hängen Mikrofone. Sie suchen U-Boote.",
+   "hold": 0.15
+  },
+  {
+   "id": "a2",
+   "scene": 1,
+   "text": "Neunzehnhundertneunundachtzig hören sie plötzlich ein Lied.",
+   "hold": 0.3
+  },
+  {
+   "id": "a3",
+   "scene": 1,
+   "text": "Blauwale singen tief. Dieser hier singt viel zu hoch.",
+   "hold": 0.35
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "text": "Forscher folgen ihm zwölf Jahre lang, nur am Ton.",
+   "hold": 0.2
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "text": "Tausende Kilometer. Und immer singt nur einer.",
+   "hold": 0.5
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "text": "Die Welt nennt ihn den einsamsten Wal der Erde.",
+   "hold": 0.2
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "text": "Menschen schreiben ihm Lieder. Sie weinen um ihn.",
+   "hold": 0.3
+  },
+  {
+   "id": "b5",
+   "scene": 2,
+   "text": "Dann sagt ein Forscher: Die anderen Wale sind nicht taub.",
+   "hold": 0.3
+  },
+  {
+   "id": "b6",
+   "scene": 2,
+   "text": "Sie können ihn hören. Wahrscheinlich die ganze Zeit.",
+   "hold": 0.8
+  },
+  {
+   "id": "c1",
+   "scene": 3,
+   "text": "Du sitzt am Tisch. Alle lachen. Du sagst etwas.",
+   "hold": 0.2
+  },
+  {
+   "id": "c2",
+   "scene": 3,
+   "text": "Kurz ist es still. Dann reden sie weiter.",
+   "hold": 0.4
+  },
+  {
+   "id": "c3",
+   "scene": 3,
+   "text": "Ich bin zu anders, denkst du. Seitdem sagst du nichts.",
+   "hold": 0.4
+  },
+  {
+   "id": "e1",
+   "scene": 4,
+   "text": "Eigentlich bist du nicht zu anders. Du bist nur still geworden.",
+   "hold": 0.35
+  },
+  {
+   "id": "k1",
+   "scene": 5,
+   "text": "Wann hast du aufgehört zu rufen?",
+   "hold": 0.5
+  }
+ ]
+}

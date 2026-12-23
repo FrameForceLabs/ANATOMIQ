@@ -1,17 +1,17 @@
 # Graph Report - ANATOMIQ  (2026-12-23)
 
 ## Corpus Check
-- 325 files · ~534,190 words
+- 331 files · ~541,204 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 4 file(s) not represented in the graph (top: (none) 2, .otf 2)
 
 ## Summary
-- 2711 nodes · 4080 edges · 221 communities (156 shown, 65 thin omitted)
-- Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 49 edges (avg confidence: 0.85)
+- 2749 nodes · 4115 edges · 228 communities (160 shown, 68 thin omitted)
+- Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 51 edges (avg confidence: 0.85)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `f2eea261`
+- Built from commit: `a0909980`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -221,9 +221,16 @@
 - folge26/szenen.js
 - folge25/schnitt.js
 - folge26/schnitt.js
+- folge28/szenen.js
+- check_dossiers.py
+- folge27/szenen.js
+- Folge 27: Der Wal, der anders klingt
+- Folge 28: Zwei Teller
+- folge27/schnitt.js
+- folge28/schnitt.js
 
 ## God Nodes (most connected - your core abstractions)
-1. `el()` - 14 edges
+1. `Weitere Geschichten (ab Folge 16)` - 14 edges
 2. `el()` - 14 edges
 3. `el()` - 14 edges
 4. `el()` - 14 edges
@@ -231,8 +238,8 @@
 6. `el()` - 14 edges
 7. `el()` - 14 edges
 8. `el()` - 14 edges
-9. `Datenblatt Körper: das ganze Projekt und wie man es nachbaut` - 14 edges
-10. `drawPanel()` - 13 edges
+9. `el()` - 14 edges
+10. `Datenblatt Körper: das ganze Projekt und wie man es nachbaut` - 14 edges
 
 ## Surprising Connections (you probably didn't know these)
 - `Ablauf für „Eigentlich“` --references--> `beben()`  [INFERRED]
@@ -249,7 +256,7 @@
 ## Import Cycles
 - None detected.
 
-## Communities (221 total, 65 thin omitted)
+## Communities (228 total, 68 thin omitted)
 
 ### Community 0 - "main.mjs"
 Cohesion: 0.11
@@ -332,8 +339,8 @@ Cohesion: 0.14
 Nodes (25): Anim, Arrow(), arrowHead(), Badge(), Box(), C, Callout(), clamp() (+17 more)
 
 ### Community 20 - "numpy"
-Cohesion: 0.14
-Nodes (18): add(), env_adsr(), heart(), ir(), kick(), mtof(), pad(), piano() (+10 more)
+Cohesion: 0.11
+Nodes (23): add(), env_adsr(), heart(), ir(), kick(), mtof(), pad(), piano() (+15 more)
 
 ### Community 26 - "page.js"
 Cohesion: 0.17
@@ -344,8 +351,8 @@ Cohesion: 0.11
 Nodes (22): author, dependencies, @fontsource/ibm-plex-mono@^5.3.2, @fontsource/ibm-plex-sans-condensed@^5.3.1, @fontsource/ibm-plex-serif@^5.3.1, @ibm/plex-mono@^2.5.0, @ibm/plex-sans-condensed@^3.0.0, @ibm/plex-serif@^2.0.0 (+14 more)
 
 ### Community 28 - "json"
-Cohesion: 0.09
-Nodes (13): ausfuehren(), _get(), modelle(), verfuegbar(), check_dossier(), load(), main(), texts() (+5 more)
+Cohesion: 0.12
+Nodes (9): ausfuehren(), _get(), modelle(), verfuegbar(), load(), load(), load(), epmc() (+1 more)
 
 ### Community 29 - "stimme.py"
 Cohesion: 0.16
@@ -372,8 +379,8 @@ Cohesion: 0.15
 Nodes (10): agent(), { chromium }, close(), fs, log, open(), serve, src (+2 more)
 
 ### Community 35 - "soundfile"
-Cohesion: 0.11
-Nodes (17): f0(), load(), ltas(), f0(), load(), ltas(), f0(), load() (+9 more)
+Cohesion: 0.15
+Nodes (12): f0(), load(), f0(), load(), f0(), load(), f0(), load() (+4 more)
 
 ### Community 37 - "anabolika/audio/sfx.py"
 Cohesion: 0.29
@@ -404,7 +411,7 @@ Cohesion: 0.29
 Nodes (13): boom(), bp(), chime(), lp(), place(), plot(), pop(), rise() (+5 more)
 
 ### Community 44 - "scipy_signal"
-Cohesion: 0.20
+Cohesion: 0.31
 Nodes (8): add(), env_adsr(), ir(), mtof(), pad(), piano(), sub(), tick()
 
 ### Community 45 - "Datenblatt Körper: das ganze Projekt und wie man es nachbaut"
@@ -444,7 +451,7 @@ Cohesion: 0.18
 Nodes (7): { chromium }, fs, log, open(), src, tab(), wait()
 
 ### Community 54 - "geruest.py"
-Cohesion: 0.17
+Cohesion: 0.18
 Nodes (3): fit(), word_vars(), run()
 
 ### Community 55 - "Fünf Geschichten (Folge 4 bis 8)"
@@ -580,7 +587,7 @@ Cohesion: 0.67
 Nodes (3): build(), Marrow(), ROWS8
 
 ### Community 116 - "pruefen.py"
-Cohesion: 0.24
+Cohesion: 0.21
 Nodes (7): jload(), norm(), probe(), run(), score(), zahl(), zahlen()
 
 ### Community 118 - "Datenbank"
@@ -832,8 +839,8 @@ Cohesion: 0.29
 Nodes (4): DU, ERM, SIE, SZENEN
 
 ### Community 198 - "Weitere Geschichten (ab Folge 16)"
-Cohesion: 0.29
-Nodes (6): Bildunterschrift, Folge 17: Der zwölfte Zettel, Hooks, Skript mit Satzprüfung, Themenprüfung, Weitere Geschichten (ab Folge 16)
+Cohesion: 0.40
+Nodes (5): Bildunterschrift, Folge 17: Der zwölfte Zettel, Hooks, Skript mit Satzprüfung, Themenprüfung
 
 ### Community 199 - "Folge 16: Die Stimme am Gleis"
 Cohesion: 0.33
@@ -868,32 +875,48 @@ Cohesion: 0.40
 Nodes (5): Bildunterschrift, Folge 19: Der Rauchmelder, Hooks, Skript mit Satzprüfung, Themenprüfung
 
 ### Community 207 - "Folge 20: Entschuldigung"
-Cohesion: 0.40
-Nodes (5): Bildunterschrift, Folge 20: Entschuldigung, Hooks, Skript mit Satzprüfung, Themenprüfung
+Cohesion: 0.29
+Nodes (6): Bildunterschrift, Folge 20: Entschuldigung, Hooks, Skript mit Satzprüfung, Themenprüfung, Weitere Geschichten (ab Folge 16)
 
 ### Community 208 - "Folge 23: Der Brief in der Schublade"
 Cohesion: 0.40
 Nodes (5): Bildunterschrift, Folge 23: Der Brief in der Schublade, Hooks, Skript mit Satzprüfung, Themenprüfung
 
+### Community 221 - "folge28/szenen.js"
+Cohesion: 0.18
+Nodes (6): DU, OMA, SZENEN, teller(), tischklein(), TOCHTER
+
+### Community 222 - "check_dossiers.py"
+Cohesion: 0.27
+Nodes (4): check_dossier(), load(), main(), texts()
+
+### Community 224 - "Folge 27: Der Wal, der anders klingt"
+Cohesion: 0.33
+Nodes (6): Bildunterschrift, Folge 27: Der Wal, der anders klingt, Hooks, Quellen, Skript mit Satzprüfung, Themenprüfung
+
+### Community 225 - "Folge 28: Zwei Teller"
+Cohesion: 0.40
+Nodes (5): Bildunterschrift, Folge 28: Zwei Teller, Hooks, Skript mit Satzprüfung, Themenprüfung
+
 ## Knowledge Gaps
 - **9 isolated node(s):** `HF_HOME`, `OMNIVOICE_ANALYTICS_DISABLED`, `OMNIVOICE_DATA_DIR`, `OMNIVOICE_DEVICE`, `OMNIVOICE_DIAGNOSTICS_DISABLED` (+4 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 1518 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **65 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 1548 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **68 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `Weitere Geschichten (ab Folge 16)` connect `Weitere Geschichten (ab Folge 16)` to `Folge 16: Die Stimme am Gleis`, `Folge 18: Die Mutter im Dunkeln`, `Folge 21: Im All`, `Folge 22: Der Kompass`, `Folge 24: Der längste Lauf`, `Folge 25: Der Arzt mit der Schüssel`, `Folge 26: Elf Tage Luft`, `Folge 19: Der Rauchmelder`, `Folge 20: Entschuldigung`, `Folge 23: Der Brief in der Schublade`?**
-  _High betweenness centrality (0.001) - this node is a cross-community bridge._
+- **Why does `check_dossier()` connect `check_dossiers.py` to `re`?**
+  _High betweenness centrality (0.000) - this node is a cross-community bridge._
 - **What connects `HF_HOME`, `OMNIVOICE_ANALYTICS_DISABLED`, `OMNIVOICE_DATA_DIR` to the rest of the system?**
   _9 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `main.mjs` be split into smaller, more focused modules?**
   _Cohesion score 0.1054421768707483 - nodes in this community are weakly interconnected._
-- **Why does `boom()` connect `leber/audio/sfx.py` to `numpy`?**
-  _High betweenness centrality (0.000) - this node is a cross-community bridge._
 - **Should `main_check.mjs` be split into smaller, more focused modules?**
   _Cohesion score 0.1054421768707483 - nodes in this community are weakly interconnected._
 - **Should `anabolika/web/kit.js` be split into smaller, more focused modules?**
   _Cohesion score 0.06747638326585695 - nodes in this community are weakly interconnected._
 - **Should `ref_playwright` be split into smaller, more focused modules?**
   _Cohesion score 0.06685633001422475 - nodes in this community are weakly interconnected._
+- **Should `anabolika/web/lib.js` be split into smaller, more focused modules?**
+  _Cohesion score 0.1411764705882353 - nodes in this community are weakly interconnected._

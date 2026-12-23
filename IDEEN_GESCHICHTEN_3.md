@@ -252,7 +252,7 @@ Welche Frage nervt dich, weil sie stimmt?
 
 ## Folge 20: Entschuldigung
 
-**Säule:** 3 (Fremde Stimme gegen eigene Stimme)  
+**Säule:** 3 (Fremde Stimme im eigenen Kopf)  
 **Roter Faden im Bild:** Zahl der Entschuldigungen an einem Tag, 1 bis 23, am Ende die erste im Leben
 
 ### Themenprüfung
@@ -375,7 +375,7 @@ Wann warst du das letzte Mal dort, wo du aufgewachsen bist?
 
 ## Folge 22: Der Kompass
 
-**Säule:** 3 (Fremde Stimme gegen eigene Stimme)  
+**Säule:** 3 (Fremde Stimme im eigenen Kopf)  
 **Roter Faden im Bild:** Grad daneben, 0 bis 40, am Ende wieder 0
 
 ### Themenprüfung
@@ -684,3 +684,125 @@ Vor ihm liegt nur Meer, und er kann nicht schwimmen. Also macht er sich leicht.
 Was würdest du zuerst zurücklassen?
 
 `#eigentlich #psychologie #loslassen #neuanfang #zugvogel`
+
+## Folge 27: Der Wal, der anders klingt
+
+**Säule:** 2 (Nähe gegen Schutz)  
+**Roter Faden im Bild:** Der Ton als Welle, 52 Hertz, immer über den anderen
+
+### Themenprüfung
+
+1. **Sichtbare Szene:** Ein Wal singt im Pazifik, nur seine Welle steht allein auf dem Papier.
+2. **Widerspruch:** Alle halten ihn für ungehört, dabei hören ihn die anderen vermutlich.
+3. **Falsche Erklärung:** Wer anders klingt, ist allein.
+4. **Verborgene Wahrheit:** Er ist nicht falsch, er klingt nur anders. Falsch wäre das Schweigen.
+5. **Alltagsspiegel:** Am Tisch sagst du etwas, keiner reagiert, danach sagst du nichts mehr.
+6. **Endfrage:** Wann hast du aufgehört zu reden?
+
+### Quellen
+
+- Ruf auf 52 Hertz, zwölf Jahre verfolgt mit Mikrofonen der Marine, nie zwei solche Rufe zugleich, Spuren bis 11.062 Kilometer: [Watkins und andere 2004](https://marineinfo.org/doc/publication/225404)
+- 1989 zuerst bemerkt, Mikrofone gegen U-Boote, üblich sind 15 bis 25 Hertz: [WHOI](https://www.whoi.edu/?p=20291)
+- Andere Wale können ihn wohl hören (Christopher Clark, Cornell): [Smithsonian Magazine](https://www.smithsonianmag.com/smart-news/maybe-worlds-loneliest-whale-isnt-so-isolated-after-all-180955005/)
+
+### Hooks
+
+| Hook | Bild | Widerspruch | Betroffenheit | Warum | Kürze | Summe |
+|---|---|---|---|---|---|---|
+| **Er ruft seit Jahren. Kein anderer Wal klingt wie er.** | 5 | 5 | 4 | 4 | 4 | 22 |
+| Sie suchen U-Boote. Sie finden den einsamsten Wal. | 5 | 4 | 3 | 4 | 4 | 20 |
+| Ein Wal singt zu hoch. Die ganze Welt weint. | 4 | 4 | 3 | 4 | 4 | 19 |
+| Zweiundfünfzig Hertz. So klingt sonst niemand. | 4 | 4 | 3 | 4 | 5 | 20 |
+| Zwölf Jahre lang hören sie immer nur ihn. | 4 | 4 | 3 | 4 | 5 | 20 |
+| Alle nennen ihn einsam. Keiner fragt die anderen Wale. | 3 | 5 | 4 | 4 | 4 | 20 |
+| Er singt anders. Deshalb kennt ihn die ganze Welt. | 4 | 5 | 4 | 3 | 4 | 20 |
+| Niemand hat ihn je gesehen. Alle haben Mitleid. | 3 | 5 | 4 | 4 | 4 | 20 |
+| Sein Lied passt zu keinem. Er singt weiter. | 4 | 4 | 4 | 4 | 4 | 20 |
+| Die Marine hört ein Lied, das es nicht gibt. | 5 | 4 | 2 | 4 | 4 | 19 |
+
+### Skript mit Satzprüfung
+
+| Satz | Beantwortet | Öffnet |
+|---|---|---|
+| Er ruft seit Jahren. Kein anderer Wal klingt wie er. | Ein Wal ruft. | Warum klingt er anders? |
+| Unter dem Pazifik hängen Mikrofone. Sie suchen U-Boote. | Jemand hört mit. | Was hören sie? |
+| Neunzehnhundertneunundachtzig hören sie plötzlich ein Lied. | Keinen Motor, ein Lied. | Wer singt da? |
+| Blauwale singen tief. Dieser hier singt viel zu hoch. | Ein Wal, der falsch klingt. | Gibt es noch so einen? |
+| Forscher folgen ihm zwölf Jahre lang, nur am Ton. | Sie suchen danach. | Was finden sie? |
+| Tausende Kilometer. Und immer singt nur einer. | Nur ihn. | Was macht das mit den Leuten? |
+| Die Welt nennt ihn den einsamsten Wal der Erde. | Sie haben Mitleid. | Stimmt das überhaupt? |
+| Menschen schreiben ihm Lieder. Sie weinen um ihn. | Alle glauben es. | Was sagen die Forscher? |
+| Dann sagt ein Forscher: Die anderen Wale sind nicht taub. | Etwas ganz anderes. | Was heißt das? |
+| Sie können ihn hören. Wahrscheinlich die ganze Zeit. | Er wird gehört. | Und was hat das mit mir zu tun? |
+| Du sitzt am Tisch. Alle lachen. Du sagst etwas. | Ich kenne das. | Wie reagieren sie? |
+| Kurz ist es still. Dann reden sie weiter. | Gar nicht. | Was denke ich dann? |
+| Ich bin zu anders, denkst du. Seitdem sagst du nichts. | Mit mir stimmt etwas nicht. | Ist das wahr? |
+| Eigentlich bist du nicht zu anders. Du bist nur still geworden. | Nein, ich habe nur aufgehört. | Wann war das? |
+| Wann hast du aufgehört zu rufen? | – | Persönliche Endfrage |
+
+### Bildunterschrift
+
+Er singt auf einer Höhe, auf der sonst kein Wal singt. Alle nennen ihn einsam.
+
+In welcher Runde sagst du lieber nichts?
+
+`#eigentlich #psychologie #wahregeschichte #wal #anderssein`
+
+## Folge 28: Zwei Teller
+
+**Säule:** 4 (Festhalten gegen Loslassen)  
+**Roter Faden im Bild:** Teller auf dem Tisch: zwei, einer, keiner, wieder zwei
+
+### Themenprüfung
+
+1. **Sichtbare Szene:** Eine alte Frau deckt jeden Abend zwei Teller, obwohl sie allein lebt.
+2. **Widerspruch:** Die Tochter will helfen und macht es schlimmer.
+3. **Falsche Erklärung:** Sie muss endlich loslassen.
+4. **Verborgene Wahrheit:** Nicht der Teller fehlte ihr, sondern jemand, der fragt.
+5. **Alltagsspiegel:** Wir reden nicht über Tote, um niemandem wehzutun.
+6. **Endfrage:** Wer deckt bei dir noch für zwei?
+
+### Hooks
+
+| Hook | Bild | Widerspruch | Betroffenheit | Warum | Kürze | Summe |
+|---|---|---|---|---|---|---|
+| **Jeden Abend deckt sie für zwei. Sie lebt allein.** | 5 | 5 | 4 | 4 | 5 | 23 |
+| Zwei Teller. Zwei Gläser. Ein Mensch. | 5 | 3 | 3 | 4 | 5 | 20 |
+| Sein Teller steht da. Er ist seit drei Jahren tot. | 5 | 5 | 4 | 4 | 4 | 22 |
+| Die Tochter räumt den Teller weg. Danach isst sie nicht mehr. | 5 | 5 | 4 | 4 | 3 | 21 |
+| Sie wartet nicht auf ihn. Sie deckt trotzdem. | 4 | 5 | 4 | 4 | 4 | 21 |
+| Der Kühlschrank ist leer. Der Tisch auch. | 5 | 3 | 3 | 4 | 4 | 19 |
+| Sie isst im Stehen. Seit der Teller weg ist. | 5 | 4 | 3 | 4 | 4 | 20 |
+| Ein leerer Stuhl. Keiner spricht darüber. | 5 | 3 | 4 | 4 | 5 | 21 |
+| Alle sagen: Lass los. Keiner fragt nach ihm. | 4 | 5 | 4 | 4 | 4 | 21 |
+| Mama, das musst du jetzt lassen. | 3 | 3 | 4 | 3 | 5 | 18 |
+
+### Skript mit Satzprüfung
+
+| Satz | Beantwortet | Öffnet |
+|---|---|---|
+| Jeden Abend deckt sie für zwei. Sie lebt allein. | Was tut sie? | Für wen ist der zweite Teller? |
+| Zwei Teller, zwei Gläser. Sein Stuhl bleibt frei. | Für jemanden, der fehlt. | Wo ist er? |
+| Seit drei Jahren ist ihr Mann tot. | Er ist gestorben. | Was sagen die anderen dazu? |
+| Die Tochter sagt: „Mama, das musst du lassen.“ | Sie soll aufhören. | Hört sie auf? |
+| Sie nickt. Und stellt den zweiten Teller weg. | Ja, sofort. | Hilft das? |
+| Am nächsten Abend isst sie im Stehen. | Nein. | Und danach? |
+| Nach einer Woche kocht sie gar nicht mehr. | Es wird schlimmer. | Merkt es jemand? |
+| Die Tochter öffnet den Kühlschrank. Er ist leer. | Ja, die Tochter. | Was macht sie jetzt? |
+| Sie sagt nichts. Sie holt den Teller zurück. | Sie macht es rückgängig. | Wieder ein leerer Platz? |
+| Und dann setzt sie sich selbst davor. | Nein, sie bleibt. | Was sagt sie? |
+| „Erzähl mir von Papa.“ | Sie fragt nach ihm. | Was passiert dann? |
+| Sie reden bis Mitternacht. Der Topf ist leer. | Sie isst wieder. | Und bei mir? |
+| Auch neben dir vermisst jemand einen Menschen. | Ich kenne so jemanden. | Spreche ich es an? |
+| Du sagst nichts. Du willst nicht daran rühren. | Nein, aus Rücksicht. | Ist das Rücksicht? |
+| Dabei denkt er sowieso jeden Abend daran. | Es tut längst weh. | Was fehlt ihm dann? |
+| Der Teller war nie das Problem. Eigentlich fehlte nur jemand, der fragt. | Eine einzige Frage. | Wen könnte ich fragen? |
+| Wer deckt bei dir noch für zwei? | – | Persönliche Endfrage |
+
+### Bildunterschrift
+
+Drei Jahre lang deckt sie abends zwei Teller. Dann räumt sie einen weg.
+
+Nach wem hat dich lange niemand mehr gefragt?
+
+`#eigentlich #psychologie #trauer #familie #vermissen`

@@ -1,0 +1,58 @@
+// Folge 27 „Der Wal, der anders klingt“. Roter Faden: seine gelbe Welle, die allein über den anderen liegt.
+const ab = (c, k) => c[k] === undefined ? -1 : c[k], SZENEN = {};
+const DU = { haut: TON.hell, haar: 'junge', haarfarbe: '#5A3A28', top: '#E8B23E', topD: '#BD8A20', kragen: '#BD8A20', hose: '#33406B', hoseD: '#26305A', schuh: '#F0E8DA' };
+const S = '#171B33', GELB = '#FFD95A';
+function wal({ x, y, s = 1, dir = 1, t = 0, w = 0, f = '#4E7FA6', d = '#38617F', b = '#A9C6D4', auge = 'offen', maul = 0 }) {
+  const a = 16 * Math.sin(t * 1.6);
+  return gruppe(`translate(${x},${y + 14 * Math.sin(t * .9)}) rotate(${w}) scale(${s * dir},${s})`, pfad(`M-330,-10 C-420,${-20 + a} -470,${-90 + a} -520,${-110 + a} C-500,${-40 + a} -500,${-20 + a} -480,${0 + a} C-510,${30 + a} -510,${60 + a} -520,${100 + a} C-460,${80 + a} -400,${30 + a} -330,30Z`, d)
+    + pfad('M-380,0 C-250,-110 60,-190 300,-120 C410,-86 440,-20 420,20 C390,110 180,160 -20,120 C-190,86 -300,50 -380,0Z', f) + form('M416,24 C388,110 180,158 -20,118 C-120,98 -200,76 -270,48 C-60,66 240,70 416,24Z', b) + [0, 1, 2, 3].map(i => strich(`M${380 - i * 14},${48 + i * 18} C${240 - i * 10},${84 + i * 16} ${120 - i * 20},${86 + i * 14} ${20 - i * 30},${82 + i * 11}`, '#7FA3B6', 5)).join('')
+    + strich(`M420,16 C330,${44 + maul * 20} 260,46 214,22`, d, 9) + (auge === 'zu' ? strich('M214,-10 q16,10 34,0', '#141A2A', 8) : kreis(232, -12, 13, '#141A2A', 0) + kreis(236, -17, 5, '#fff', 0)) + pfad(`M60,96 C40,170 ${-20 + a},220 ${-90 + a},238 C${-70 + a},180 -40,130 -20,100Z`, d) + pfad('M-210,-62 L-262,-112 L-262,-44Z', d));
+}
+const tiefsee = (o = '#2E6E92', u = '#0B1E3C') => ({ d: verlauf('tu', [[0, o], [1, u]]) + schein('tl', '#BFEFFF', .5), b: `<rect width="1080" height="1920" fill="url(#tu)"/>${licht('tl', 620, 260, 700)}` });
+const plankton = (t, n = 26) => [...Array(n)].map((_, i) => `<circle cx="${(zufall(i * 3) * 1100 + 20 * Math.sin(t * .6 + i)) % 1080}" cy="${(zufall(i * 7) * 1900 + 1920 - t * 26 % 1920) % 1920}" r="${2 + 4 * zufall(i)}" fill="#DFF6FF" opacity="${.2 + .4 * zufall(i * 5)}"/>`).join('');
+const ringe = (t, x, y, n, f, gr = 700, dr = 1) => [...Array(n)].map((_, i) => { const u = (t * .32 + i / n) % 1, r = 60 + gr * u; return `<path d="M${x + dr * r * .5},${y - r * .8} A${r},${r} 0 0 ${dr > 0 ? 1 : 0} ${x + dr * r * .5},${y + r * .8}" fill="none" stroke="${f}" stroke-width="${16 - 10 * u}" stroke-linecap="round" opacity="${.9 * (1 - u)}"/>`; }).join('');
+const wellenzug = (y, a, k, t, f, w = 9, x0 = 0, x1 = 1080, sp = 3) => strich('M' + [...Array(121)].map((_, i) => { const x = x0 + (x1 - x0) * i / 120, h = Math.min(1, i / 8, (120 - i) / 8); return `${x.toFixed(0)},${(y + a * h * Math.sin(x * k - t * sp)).toFixed(1)}`; }).join(' L'), f, w);
+// Er ruft; ringe = sein Ton. allein / andere fern / antwort
+SZENEN.ruf = (t, c) => {
+  const m = c.frage; kontur(m ? S : '#14233A'); const q = tiefsee(m ? '#4A3E78' : undefined, m ? '#E89A7A' : undefined), h = ab(c, 'hoeren');
+  const an = c.andere || h > 0 ? [[860, 640, .34, -1, 5], [890, 1430, .4, -1, 4], [180, 1560, .3, 1, -4]] : [];
+  return { defs: q.d, bild: q.b + (m ? '' : plankton(t)) + ringe(t, m ? 640 : 700, m ? 1090 : 1050, 4, GELB, m ? 420 : 620)
+    + an.map(([x, y, s, d, w], i) => (h > 0 ? licht('tl', x, y, 260 * weich(0, .8, h - i * .3)) : '') + wal({ x, y, s, dir: d, t: t + i * 2, w, f: '#3E6A8E', d: '#2C4E6C', b: '#8FB0C0', auge: 'offen' })).join('') + wal({ x: m ? 400 : 420, y: 1080, s: m ? .8 : .86, t, maul: Math.max(0, Math.sin(t * 2)), auge: blinzelt(t) ? 'zu' : 'offen', ...(m ? { f: S, d: S, b: S } : {}) }) + (m ? `<rect y="1500" width="1080" height="420" fill="${S}"/>` : '') };
+};
+// Mikrofone am Meeresboden, U-Boot; lied = gelbe Ringe
+SZENEN.mikro = (t, c) => {
+  kontur('#0E1A2E'); const q = tiefsee('#1E4E70', '#081428'), l = ab(c, 'lied'), ub = 1260 - ((t * 60) % 1700);
+  return { defs: q.d, bild: q.b + plankton(t, 18) + form('M0,1560 C300,1500 700,1590 1080,1530 V1920 H0Z', '#1A2A3E') + [170, 540, 910].map((x, i) => strich(`M${x},1560 V${1160 + i % 2 * 60}`, '#6A7A90', 9) + gruppe(`translate(${x},${1130 + i % 2 * 60})`, kasten(-40, -90, 80, 130, 34, '#9AA8BC') + [0, 1, 2].map(k => strich(`M-24,${-62 + k * 26}H24`, '#3A4660', 8)).join('') + kreis(0, 62, 14, Math.sin(t * 6 + i) > 0 ? '#FF6A5A' : '#6A2A2A', 0))).join('') + strich('M-20,1600 C300,1560 740,1640 1100,1590', '#6A7A90', 12)
+    + (l < 0 ? gruppe(`translate(${ub},640)`, pfad('M-280,0 C-280,-80 -160,-90 0,-90 C180,-90 280,-60 290,0 C280,60 180,90 0,90 C-160,90 -280,80 -280,0Z', '#5A6474') + pfad('M-60,-86 V-170 H70 V-86Z', '#48525F') + strich('M20,-170V-230h40', '#48525F', 14) + [0, 1, 2].map(i => kreis(-160 + i * 90, -6, 20, '#FFE9A0')).join('') + pfad(`M286,-60 l40,${-20 + 30 * Math.sin(t * 20)} v80 l-40,20Z`, '#48525F')) : wal({ x: 250, y: 660, s: .55, t, maul: 1 }) + ringe(t, 440, 640, 4, GELB, 760)) };
+};
+// Papierstreifen mit Wellen: tiefe unten, seine oben
+SZENEN.papier = (t, c) => {
+  kontur('#2A2036'); const o = ab(c, 'hoch'), u = ab(c, 'los') < 0 ? 9 : ab(c, 'los'), lg = 250 + 620 * weich(0, 2, u), z = (y, l, f) => text(130, y, l, 40, f, 'text-anchor="start"');
+  return { defs: verlauf('ph', [[0, '#3E5A78'], [1, '#22344E']]), bild: `<rect width="1080" height="1920" fill="url(#ph)"/>${gruppe('rotate(-1.5 540 960)', kasten(70, 420, 940, 1100, 14, '#F7F1DD') + [...Array(10)].map((_, i) => strich(`M90,${500 + i * 104}H990`, '#DCD2B4', 3)).join('') + z(1050, 'Blauwale', '#4A6A88') + [1140, 1260, 1390].map((y, i) => wellenzug(y, 38, .016, t + i, '#4E7FA6', 10, 130, 100 + lg)).join('') + (o > 0 ? z(520, 'er', '#C08A10') + wellenzug(650, 74, .075, t, '#E8A81E', 12, 130, 130 + (300 + 520 * weich(0, 1.2, o)), 6) + (c.zahl ? ploppen(ab(c, 'zahl'), 780, 510, text(780, 530, '52 Hertz', 84, '#C08A10', mitte)) : '') : ''))}` };
+};
+// Karte: seine Spur, dazu Forscherin mit Kopfhörer
+SZENEN.karte = (t, c) => {
+  kontur('#2A2036'); const u = c.weit ? Math.min(1, ab(c, 'weit') / 3 + .3) : Math.min(.35, Math.max(0, ab(c, 'los')) / 8), P = v => [560 + 330 * Math.sin(v * 7), 560 + 640 * v + 60 * Math.sin(v * 15)], [x, y] = P(u);
+  return { defs: verlauf('kk', [[0, '#5AA8CC'], [1, '#235C86']]), bild: `<rect width="1080" height="1920" fill="url(#kk)"/>${[...Array(18)].map((_, i) => strich(`M${zufall(i) * 1000},${420 + zufall(i * 3) * 1300} q20,-14 40,0 t40,0`, '#ffffff3a', 6)).join('')}${pfad('M620,-20 H1100 V1960 H980 C1040,1500 960,1200 1000,900 C1010,640 900,500 700,420 C620,380 600,200 620,-20Z', '#A9BE8E')}${pfad('M-20,-20 H240 C200,120 90,220 60,420 C40,520 -20,560 -20,560Z', '#A9BE8E')}<path d="M${[...Array(70)].map((_, i) => P(u * i / 69).map(q => q.toFixed(0)).join(',')).join(' L')}" fill="none" stroke="${GELB}" stroke-width="14" stroke-linecap="round" stroke-dasharray="4 26"/>${ringe(t, x, y, 3, GELB, 170)}${wal({ x, y, s: .3, t })}` };
+};
+SZENEN.forscher = (t, c) => {
+  kontur('#C9D2EC', 4); const sag = ab(c, 'sagt'), z = zimmer({ oben: '#26304E', unten: '#3E4468', boden: '#2A2C44', by: 1440, l: [760, 760, 520], lf: '#8FE0D0', la: .5 }, kasten(520, 520, 500, 560, 24, '#16203A') + [...Array(5)].map((_, i) => strich(`M540,${600 + i * 100}H1000`, '#24425A', 3)).join('') + (c.allein ? [940, 1000].map((y, i) => wellenzug(y, 14, .04, t + i, '#4E8FA6', 5, 550, 990)).join('') : '') + wellenzug(720, 60, .09, t, GELB, 10, 550, 990, 6));
+  return { defs: z.defs, bild: z.bild + kasten(470, 1180, 600, 40, 10, '#6A5A7A') + kasten(520, 1216, 34, 350, 6, '#4A3E5A') + kasten(980, 1216, 34, 350, 6, '#4A3E5A') + person({ haut: TON.braun || TON.hell, haar: 'kurz', haarfarbe: c.alt ? '#C9C2BC' : '#2A2028', top: '#E9EDF2', topD: '#B9C2CC', kragen: '#5A8A8A', hose: '#3A4660', hoseD: '#2A3448', schuh: '#1A1C28', x: 260, y: 1590, s: 1.0, nick: 6, auge: blinzelt(t) ? 'zu' : 'offen', mund: redet(t, sag > 0 && sag < 3) ? 'auf' : sag > 0 ? 'laecheln' : 'ernst', armVorn: sag > 0 ? { p: [[-8, -350], [90, -330], [190, -440]], w: 72 } : HALTUNG.reicht }) + (sag > 0 ? sprech(sag, { x: 60, y: 385, w: 440, z: ['Die sind', 'nicht taub.'], tx: 300 }) : '') };
+};
+// Leute weinen um ihn: Handy mit Wal, Tränen, Noten
+SZENEN.welt = (t, c) => {
+  kontur('#C9D2EC', 4); const z = zimmer({ oben: '#2A2E56', unten: '#5A4A78', boden: '#33304E', by: 1450, l: [540, 700, 620], lf: '#A9D8F2', la: .5 }), n = ab(c, 'weint') > 0, L = [[210, 0, 1, '#C7604E', 'lang', '#5A3424', TON.hell], [540, 1, 1, '#4FA37A', 'kurz', '#1E1A20', TON.dunkel || TON.hell], [880, 2, -1, '#8A6AA0', 'lang', '#D9A850', TON.blass]];
+  return { defs: z.defs, bild: z.bild + gruppe('translate(540,520)', kasten(-300, -130, 600, 320, 26, '#12304E') + wal({ x: 0, y: 60, s: .5, t }) + (n ? '' : text(0, -60, 'Einsamster Wal', 52, '#fff', mitte))) + L.map(([x, i, d, f, h, hf, ht]) => person({ haut: ht, haar: h, haarfarbe: hf, top: f, topD: farbmisch(f, '#1A1428', .25), kragen: '#F4EAD8', hose: '#3A3E5E', hoseD: '#2A2E48', schuh: '#1A1C28', x, y: 1600, s: .8, dir: d, nick: -8, auge: n && Math.sin(t * 2 + i) > 0 ? 'zu' : 'offen', braue: 'sorge', mund: 'traurig', armVorn: HALTUNG.brust }) + (n ? [0, 1].map(k => { const u = (t * .7 + k / 2 + i * .3) % 1; return `<g opacity="${1 - u}">${form(`M${x + d * 60},${990 + 220 * u} q15,22 0,32 q-15,-10 0,-32Z`, '#9CD8F2')}</g>`; }).join('') : '')).join('') };
+};
+// Du am Tisch mit drei anderen; still = Ringe verschwinden
+SZENEN.tisch = (t, c) => {
+  kontur('#2A2036'); const s = ab(c, 'sagt'), r = ab(c, 'weiter') > 0, z = zimmer({ oben: '#F0C890', unten: '#D99A68', boden: '#8A5A3E', by: 1440, l: [640, 540, 600], lf: '#FFF0C0' }, strich('M700,0V350', K, 8) + form('M590,440 C600,360 650,340 700,340 C750,340 800,360 810,440Z', '#4E8A8A')), still = s > 0 && !r;
+  const F = [[700, '#4E8AB4', 'kurz', '#2A2028', TON.dunkel || TON.hell, 1], [1020, '#C7604E', 'lang', '#7A4A2A', TON.hell, -1]];
+  return { defs: z.defs, bild: z.bild + F.map(([x, f, h, hf, ht, d], i) => person({ haut: ht, haar: h, haarfarbe: hf, top: f, topD: farbmisch(f, '#1A1428', .25), kragen: '#F4EAD8', hose: '#3A3E5E', hoseD: '#2A2E48', schuh: '#1A1C28', x, y: 1570, s: .92, dir: still ? -1 : d, nick: still ? 0 : -8 + 5 * Math.sin(t * 9 + i * 2), auge: still ? (blinzelt(t, i) ? 'zu' : 'offen') : Math.sin(t * 3 + i) > .2 ? 'zu' : 'offen', mund: still ? 'ernst' : Math.sin(t * 9 + i * 2) > -.3 ? 'auf' : 'laecheln', armVorn: HALTUNG.ruht })).join('') + kasten(410, 1230, 760, 44, 12, '#A8703E') + kasten(520, 1270, 40, 330, 8, '#7E4E28') + [560, 740, 930].map(x => kasten(x, 1150, 60, 80, 8, '#CFE6EE')).join('')
+    + (s > 0 && s < 1.4 ? ringe(t, 330, 800, 3, GELB, 300) : '') + person({ ...DU, x: 230, y: 1590, s: 1.0, nick: c.stumm ? 18 : r ? 16 : 0, auge: c.stumm ? 'muede' : blinzelt(t) ? 'zu' : 'offen', braue: r || c.stumm ? 'sorge' : '', mund: c.stumm ? 'traurig' : redet(t, s > 0 && s < 1.4) ? 'auf' : r ? 'traurig' : 'laecheln', armVorn: c.stumm ? HALTUNG.haengt : s > 0 && s < 1.6 ? HALTUNG.reicht : HALTUNG.ruht }) + (c.denkt ? sprech(ab(c, 'denkt'), { x: 60, y: 385, w: 470, z: ['Ich bin', 'zu anders.'], tx: 250, f: '#E9E2F6' }) : '') };
+};
+// Du allein; deine Welle ist flach, dann kommt sie zurück
+SZENEN.innen = (t, c) => {
+  kontur('#C9D2EC', 4); const g = weich(0, 1.8, ab(c, 'klingt'));
+  return { defs: verlauf('ih', [[0, '#1E2A4E'], [1, '#5A4A78']]) + schein('il', GELB, .2 + .5 * g), bild: `<rect width="1080" height="1920" fill="url(#ih)"/>${licht('il', 400, 1000, 620)}${wellenzug(400, 6 + 74 * g, .05, t, GELB, 12, 60, 1020, 5)}${person({ ...DU, x: 420, y: 1590, s: 1.02, nick: 18 - 24 * g, auge: g < .4 ? 'muede' : blinzelt(t) ? 'zu' : 'offen', braue: g < .5 ? 'sorge' : '', mund: g > .6 ? (Math.sin(t * 6) > 0 ? 'auf' : 'laecheln') : 'ernst', armVorn: HALTUNG.brust })}` };
+};
