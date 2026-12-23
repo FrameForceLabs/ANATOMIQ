@@ -1,0 +1,34 @@
+# videos.json aus Texten, fertigen Dateien und assets.json (nr -> url) bauen
+import json,re,glob,os,subprocess,base64
+S='/tmp/claude-0/s/915389414794/scratchpad';G=S+'/galerie';R='/home/user/ANATOMIQ'
+texte={};titel={}
+caps=open(S+'/caps.txt').read()
+for m in re.finditer(r'\*\*Video (\d+): (.+?)\*\*\n```\n(.*?)\n```',caps,re.S):
+    texte[int(m[1])]=m[3].strip();titel[int(m[1])]=m[2]
+for f in ['IDEEN_GESCHICHTEN_2.md','IDEEN_GESCHICHTEN_3.md']:
+    for block in re.split(r'\n(?=## Folge \d)',open(R+'/'+f).read()):
+        h=re.match(r'## Folge (\d+): (.+)',block)
+        if not h or '### Bildunterschrift' not in block: continue
+        n=int(h[1]);titel[n]=h[2].strip()
+        b=block.split('### Bildunterschrift',1)[1].split('\n## ')[0].split('\n### ')[0]
+        z=[re.sub(r'^>\s?','',l).replace('`','').strip() for l in b.strip().split('\n') if l.strip() not in('```','---')]
+        texte[n]=re.sub(r'\n{3,}','\n\n','\n'.join(z)).strip()
+assets=json.load(open(G+'/assets.json')) if os.path.exists(G+'/assets.json') else {}
+def datei(n):
+    if n==1:
+        for p in [S+'/Eigentlich_01_Der_gebrochene_Arm.mp4',S+'/drive/01-gebrochener arm.mp4']:
+            if os.path.exists(p): return p
+    g=[p for p in glob.glob('/root/werk/folge%02d/*.mp4'%n) if re.match(r'%02d-'%n,os.path.basename(p))]
+    return g[0] if g else None
+out=[]
+for n in range(1,33):
+    p=datei(n);e={'nr':n,'titel':titel.get(n,'Video %d'%n),'text':texte.get(n,''),'url':assets.get(str(n)),
+      'datei':('%02d-%s.mp4'%(n,titel.get(n,'video'))).replace('/','-')}
+    if p:
+        j=subprocess.run(['ffmpeg','-v','error','-ss','2','-i',p,'-frames:v','1','-vf','scale=180:320','-f','mjpeg','-q:v','6','-'],capture_output=True).stdout
+        e['bild']='data:image/jpeg;base64,'+base64.b64encode(j).decode()
+    out.append(e)
+json.dump(out,open(G+'/videos.json','w'),ensure_ascii=False,indent=0)
+print('ohne Text:',[x['nr'] for x in out if not x['text']]);print('Dateien:')
+for n in range(1,33):
+    if datei(n) and str(n) not in assets: print(n,datei(n),os.path.getsize(datei(n)))
