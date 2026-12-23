@@ -1,1 +1,848 @@
-window.TIMING={"total": 60.9000000000001, "segments": [{"id": "h1", "scene": 0, "text": "Vier Wörter. Sie schickt sie siebzehn Jahre nicht ab.", "start": 0.1, "end": 3.7450000000000006, "words": [["Vier", 0.1, 0.41], ["Wörter.", 0.41, 0.885], ["Sie", 1.065, 1.32], ["schickt", 1.32, 1.795], ["sie", 1.795, 2.05], ["siebzehn", 2.05, 2.58], ["Jahre", 2.58, 2.945], ["nicht", 2.945, 3.31], ["ab.", 3.31, 3.565]]}, {"id": "a1", "scene": 1, "text": "„Es tut mir leid.“ Mehr steht nicht drin.", "start": 4.315, "end": 7.265, "words": [["„Es", 4.315, 4.57], ["tut", 4.57, 4.825], ["mir", 4.825, 5.08], ["leid.“", 5.08, 5.5], ["Mehr", 5.68, 5.99], ["steht", 5.99, 6.355], ["nicht", 6.355, 6.72], ["drin.", 6.72, 7.085]]}, {"id": "a2", "scene": 1, "text": "Der Brief ist für ihren Bruder. Die Marke klebt schon.", "start": 7.685, "end": 11.420000000000002, "words": [["Der", 7.685, 7.94], ["Brief", 7.94, 8.305], ["ist", 8.305, 8.56], ["für", 8.56, 8.815], ["ihren", 8.815, 9.18], ["Bruder.", 9.18, 9.655], ["Die", 9.835, 10.09], ["Marke", 10.09, 10.455], ["klebt", 10.455, 10.82], ["schon.", 10.82, 11.24]]}, {"id": "a3", "scene": 1, "text": "„Morgen“, sagt sie. Und legt ihn in die Schublade.", "start": 11.790000000000001, "end": 15.270000000000003, "words": [["„Morgen“,", 11.79, 12.375], ["sagt", 12.375, 12.685], ["sie.", 12.685, 12.995], ["Und", 13.175, 13.43], ["legt", 13.43, 13.74], ["ihn", 13.74, 13.995], ["in", 13.995, 14.195], ["die", 14.195, 14.45], ["Schublade.", 14.45, 15.09]]}, {"id": "b1", "scene": 2, "text": "Jahr eins. Sein Geburtstag. Sie holt den Brief heraus.", "start": 15.790000000000003, "end": 19.669999999999998, "words": [["Jahr", 15.79, 16.1], ["eins.", 16.1, 16.465], ["Sein", 16.645, 16.955], ["Geburtstag.", 16.955, 17.65], ["Sie", 17.83, 18.085], ["holt", 18.085, 18.395], ["den", 18.395, 18.65], ["Brief", 18.65, 19.015], ["heraus.", 19.015, 19.49]]}, {"id": "b2", "scene": 2, "text": "„Er meldet sich ja auch nicht.“ Schublade zu.", "start": 20.04, "end": 23.209999999999997, "words": [["„Er", 20.04, 20.295], ["meldet", 20.295, 20.715], ["sich", 20.715, 21.025], ["ja", 21.025, 21.225], ["auch", 21.225, 21.535], ["nicht.“", 21.535, 22.01], ["Schublade", 22.19, 22.775], ["zu.", 22.775, 23.03]]}, {"id": "b3", "scene": 2, "text": "Jahr elf. Sie zieht um. Der Brief zieht mit.", "start": 23.729999999999997, "end": 27.059999999999985, "words": [["Jahr", 23.73, 24.04], ["elf.", 24.04, 24.35], ["Sie", 24.53, 24.785], ["zieht", 24.785, 25.15], ["um.", 25.15, 25.405], ["Der", 25.585, 25.84], ["Brief", 25.84, 26.205], ["zieht", 26.205, 26.57], ["mit.", 26.57, 26.88]]}, {"id": "b4", "scene": 2, "text": "Jahr siebzehn. Das Telefon klingelt. Ihr Bruder ist tot.", "start": 27.479999999999986, "end": 31.469999999999985, "words": [["Jahr", 27.48, 27.79], ["siebzehn.", 27.79, 28.375], ["Das", 28.555, 28.81], ["Telefon", 28.81, 29.285], ["klingelt.", 29.285, 29.87], ["Ihr", 30.05, 30.305], ["Bruder", 30.305, 30.725], ["ist", 30.725, 30.98], ["tot.", 30.98, 31.29]]}, {"id": "b5", "scene": 2, "text": "Sie räumt seine Wohnung aus. Sie öffnet seine Schublade.", "start": 32.389999999999986, "end": 36.2, "words": [["Sie", 32.39, 32.645], ["räumt", 32.645, 33.01], ["seine", 33.01, 33.375], ["Wohnung", 33.375, 33.85], ["aus.", 33.85, 34.16], ["Sie", 34.34, 34.595], ["öffnet", 34.595, 35.015], ["seine", 35.015, 35.38], ["Schublade.", 35.38, 36.02]]}, {"id": "b6", "scene": 2, "text": "Da liegt ein Umschlag. Mit ihrem Namen.", "start": 36.720000000000006, "end": 39.52500000000002, "words": [["Da", 36.72, 36.92], ["liegt", 36.92, 37.285], ["ein", 37.285, 37.54], ["Umschlag.", 37.54, 38.125], ["Mit", 38.305, 38.56], ["ihrem", 38.56, 38.925], ["Namen.", 38.925, 39.345]]}, {"id": "b7", "scene": 2, "text": "„Es tut mir leid.“ Nie abgeschickt.", "start": 40.54500000000002, "end": 43.095000000000034, "words": [["„Es", 40.545, 40.8], ["tut", 40.8, 41.055], ["mir", 41.055, 41.31], ["leid.“", 41.31, 41.73], ["Nie", 41.91, 42.165], ["abgeschickt.", 42.165, 42.915]]}, {"id": "c1", "scene": 3, "text": "Beide haben gewartet. Jeder auf den anderen.", "start": 43.915000000000035, "end": 46.99500000000005, "words": [["Beide", 43.915, 44.28], ["haben", 44.28, 44.645], ["gewartet.", 44.645, 45.23], ["Jeder", 45.41, 45.775], ["auf", 45.775, 46.03], ["den", 46.03, 46.285], ["anderen.", 46.285, 46.815]]}, {"id": "c2", "scene": 3, "text": "In deinem Handy steht auch so ein Satz.", "start": 47.51500000000005, "end": 50.17500000000007, "words": [["In", 47.515, 47.715], ["deinem", 47.715, 48.135], ["Handy", 48.135, 48.5], ["steht", 48.5, 48.865], ["auch", 48.865, 49.175], ["so", 49.175, 49.375], ["ein", 49.375, 49.63], ["Satz.", 49.63, 49.995]]}, {"id": "c3", "scene": 3, "text": "Getippt. Gelöscht. Wieder getippt.", "start": 50.49500000000007, "end": 53.10000000000007, "words": [["Getippt.", 50.495, 51.025], ["Gelöscht.", 51.205, 51.79], ["Wieder", 51.97, 52.39], ["getippt.", 52.39, 52.92]]}, {"id": "e1", "scene": 4, "text": "Eigentlich wart ihr euch längst einig. Es wusste nur keiner.", "start": 53.72000000000007, "end": 57.78500000000009, "words": [["Eigentlich", 53.72, 54.36], ["wart", 54.36, 54.67], ["ihr", 54.67, 54.925], ["euch", 54.925, 55.235], ["längst", 55.235, 55.655], ["einig.", 55.655, 56.075], ["Es", 56.255, 56.455], ["wusste", 56.455, 56.875], ["nur", 56.875, 57.13], ["keiner.", 57.13, 57.605]]}, {"id": "k1", "scene": 5, "text": "Wem schuldest du vier Wörter?", "start": 58.35500000000009, "end": 60.1800000000001, "words": [["Wem", 58.355, 58.61], ["schuldest", 58.61, 59.195], ["du", 59.195, 59.395], ["vier", 59.395, 59.705], ["Wörter?", 59.705, 60.18]]}]};
+window.TIMING={
+ "total": 58.02,
+ "segments": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "cap": "Vier Wörter. Sie schickt sie siebzehn Jahre nicht ab.",
+   "say": "Vier Wörter. Sie schickt sie siebzehn Jahre nicht ab.",
+   "score": 1.0,
+   "asr": "Vier Wörter. Sie schickt sie 17 Jahre nicht ab.",
+   "emph": [],
+   "start": 0.12,
+   "end": 3.344,
+   "words": [
+    [
+     "Vier",
+     0.12,
+     0.5
+    ],
+    [
+     "Wörter.",
+     0.51,
+     1.06
+    ],
+    [
+     "Sie",
+     1.23,
+     1.46
+    ],
+    [
+     "schickt",
+     1.47,
+     1.79
+    ],
+    [
+     "sie",
+     1.79,
+     2.02
+    ],
+    [
+     "siebzehn",
+     2.27,
+     2.51
+    ],
+    [
+     "Jahre",
+     2.51,
+     2.86
+    ],
+    [
+     "nicht",
+     2.91,
+     3.15
+    ],
+    [
+     "ab.",
+     3.15,
+     3.34
+    ]
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "cap": "„Es tut mir leid.“ Mehr steht nicht drin.",
+   "say": "„Es tut mir leid.“ Mehr steht nicht drin.",
+   "score": 1.0,
+   "asr": "Es tut mir leid. Mehr steht nicht drin.",
+   "emph": [],
+   "start": 3.994,
+   "end": 6.525,
+   "words": [
+    [
+     "„Es",
+     3.994,
+     4.054
+    ],
+    [
+     "tut",
+     4.064,
+     4.347
+    ],
+    [
+     "mir",
+     4.384,
+     4.614
+    ],
+    [
+     "leid.“",
+     4.624,
+     4.994
+    ],
+    [
+     "Mehr",
+     5.264,
+     5.654
+    ],
+    [
+     "steht",
+     5.664,
+     5.974
+    ],
+    [
+     "nicht",
+     5.984,
+     6.224
+    ],
+    [
+     "drin.",
+     6.224,
+     6.526
+    ]
+   ]
+  },
+  {
+   "id": "a2",
+   "scene": 1,
+   "cap": "Der Brief ist für ihren Bruder. Die Marke klebt schon.",
+   "say": "Der Brief ist für ihren Bruder. Die Marke klebt schon.",
+   "score": 1.0,
+   "asr": "Der Brief ist für ihren Bruder. Die Marke klebt schon.",
+   "emph": [],
+   "start": 6.825,
+   "end": 9.972,
+   "words": [
+    [
+     "Der",
+     6.825,
+     6.885
+    ],
+    [
+     "Brief",
+     6.895,
+     7.285
+    ],
+    [
+     "ist",
+     7.455,
+     7.615
+    ],
+    [
+     "für",
+     7.615,
+     7.845
+    ],
+    [
+     "ihren",
+     7.855,
+     8.095
+    ],
+    [
+     "Bruder.",
+     8.095,
+     8.485
+    ],
+    [
+     "Die",
+     8.655,
+     8.815
+    ],
+    [
+     "Marke",
+     8.815,
+     9.205
+    ],
+    [
+     "klebt",
+     9.215,
+     9.725
+    ],
+    [
+     "schon.",
+     9.775,
+     9.972
+    ]
+   ]
+  },
+  {
+   "id": "a3",
+   "scene": 1,
+   "cap": "„Morgen“, sagt sie. Und legt ihn in die Schublade.",
+   "say": "„Morgen“, sagt sie. Und legt ihn in die Schublade.",
+   "score": 1.0,
+   "asr": "Morgen, sagt sie und legt ihn in die Schublade.",
+   "emph": [],
+   "start": 10.222,
+   "end": 13.492,
+   "words": [
+    [
+     "„Morgen“,",
+     10.222,
+     10.869
+    ],
+    [
+     "sagt",
+     11.172,
+     11.402
+    ],
+    [
+     "sie.",
+     11.572,
+     11.802
+    ],
+    [
+     "Und",
+     11.812,
+     12.042
+    ],
+    [
+     "legt",
+     12.052,
+     12.362
+    ],
+    [
+     "ihn",
+     12.372,
+     12.532
+    ],
+    [
+     "in",
+     12.532,
+     12.612
+    ],
+    [
+     "die",
+     12.612,
+     12.692
+    ],
+    [
+     "Schublade.",
+     12.692,
+     13.492
+    ]
+   ]
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "cap": "Jahr eins. Sein Geburtstag. Sie holt den Brief heraus.",
+   "say": "Jahr eins. Sein Geburtstag. Sie holt den Brief heraus.",
+   "score": 0.976,
+   "asr": "Ja 1. Sein Geburtstag. Sie holt den Brief heraus.",
+   "emph": [],
+   "start": 14.092,
+   "end": 17.589,
+   "words": [
+    [
+     "Jahr",
+     14.092,
+     14.272
+    ],
+    [
+     "eins.",
+     14.562,
+     14.812
+    ],
+    [
+     "Sein",
+     14.962,
+     15.272
+    ],
+    [
+     "Geburtstag.",
+     15.282,
+     15.992
+    ],
+    [
+     "Sie",
+     16.162,
+     16.322
+    ],
+    [
+     "holt",
+     16.322,
+     16.632
+    ],
+    [
+     "den",
+     16.642,
+     16.802
+    ],
+    [
+     "Brief",
+     16.802,
+     17.032
+    ],
+    [
+     "heraus.",
+     17.122,
+     17.59
+    ]
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "cap": "„Er meldet sich ja auch nicht.“ Schublade zu.",
+   "say": "„Er meldet sich ja auch nicht.“ Schublade zu.",
+   "score": 1.0,
+   "asr": "Er meldet sich ja auch nicht. Schublade zu.",
+   "emph": [],
+   "start": 17.839,
+   "end": 20.535,
+   "words": [
+    [
+     "„Er",
+     17.839,
+     17.899
+    ],
+    [
+     "meldet",
+     17.989,
+     18.459
+    ],
+    [
+     "sich",
+     18.469,
+     18.709
+    ],
+    [
+     "ja",
+     18.709,
+     18.859
+    ],
+    [
+     "auch",
+     18.869,
+     19.029
+    ],
+    [
+     "nicht.“",
+     19.029,
+     19.291
+    ],
+    [
+     "Schublade",
+     19.509,
+     20.299
+    ],
+    [
+     "zu.",
+     20.309,
+     20.499
+    ]
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "cap": "Jahr elf. Sie zieht um. Der Brief zieht mit.",
+   "say": "Jahr elf. Sie zieht um. Der Brief zieht mit.",
+   "score": 1.0,
+   "asr": "Jahr 11. Sie zieht um. Der Brief zieht mit.",
+   "emph": [],
+   "start": 20.935,
+   "end": 23.854,
+   "words": [
+    [
+     "Jahr",
+     20.935,
+     21.155
+    ],
+    [
+     "elf.",
+     21.245,
+     21.315
+    ],
+    [
+     "Sie",
+     21.805,
+     22.035
+    ],
+    [
+     "zieht",
+     22.045,
+     22.365
+    ],
+    [
+     "um.",
+     22.365,
+     22.555
+    ],
+    [
+     "Der",
+     22.765,
+     22.925
+    ],
+    [
+     "Brief",
+     22.925,
+     23.235
+    ],
+    [
+     "zieht",
+     23.325,
+     23.635
+    ],
+    [
+     "mit.",
+     23.645,
+     23.854
+    ]
+   ]
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "cap": "Jahr siebzehn. Das Telefon klingelt. Ihr Bruder ist tot.",
+   "say": "Jahr siebzehn. Das Telefon klingelt. Ihr Bruder ist tot.",
+   "score": 1.0,
+   "asr": "Jahr 17. Das Telefon klingelt. Ihr Bruder ist tot.",
+   "emph": [],
+   "start": 24.154,
+   "end": 28.143,
+   "words": [
+    [
+     "Jahr",
+     24.154,
+     24.534
+    ],
+    [
+     "siebzehn.",
+     24.784,
+     25.121
+    ],
+    [
+     "Das",
+     25.344,
+     25.504
+    ],
+    [
+     "Telefon",
+     25.504,
+     26.054
+    ],
+    [
+     "klingelt.",
+     26.064,
+     26.694
+    ],
+    [
+     "Ihr",
+     26.864,
+     27.104
+    ],
+    [
+     "Bruder",
+     27.104,
+     27.494
+    ],
+    [
+     "ist",
+     27.504,
+     27.787
+    ],
+    [
+     "tot.",
+     27.824,
+     28.107
+    ]
+   ]
+  },
+  {
+   "id": "b5",
+   "scene": 2,
+   "cap": "Sie räumt seine Wohnung aus. Sie öffnet seine Schublade.",
+   "say": "Sie räumt seine Wohnung aus. Sie öffnet seine Schublade.",
+   "score": 1.0,
+   "asr": "Sie räumt seine Wohnung aus, sie öffnet seine Schublade.",
+   "emph": [],
+   "start": 28.943,
+   "end": 32.374,
+   "words": [
+    [
+     "Sie",
+     28.943,
+     29.083
+    ],
+    [
+     "räumt",
+     29.173,
+     29.643
+    ],
+    [
+     "seine",
+     29.733,
+     29.973
+    ],
+    [
+     "Wohnung",
+     29.973,
+     30.373
+    ],
+    [
+     "aus.",
+     30.373,
+     30.55
+    ],
+    [
+     "Sie",
+     30.773,
+     30.933
+    ],
+    [
+     "öffnet",
+     30.933,
+     31.333
+    ],
+    [
+     "seine",
+     31.333,
+     31.573
+    ],
+    [
+     "Schublade.",
+     31.573,
+     32.374
+    ]
+   ]
+  },
+  {
+   "id": "b6",
+   "scene": 2,
+   "cap": "Da liegt ein Umschlag. Mit ihrem Namen.",
+   "say": "Da liegt ein Umschlag. Mit ihrem Namen.",
+   "score": 1.0,
+   "asr": "Da liegt ein Umschlag mit ihrem Namen.",
+   "emph": [],
+   "start": 32.774,
+   "end": 35.588,
+   "words": [
+    [
+     "Da",
+     32.774,
+     32.874
+    ],
+    [
+     "liegt",
+     33.084,
+     33.434
+    ],
+    [
+     "ein",
+     33.484,
+     33.644
+    ],
+    [
+     "Umschlag.",
+     33.644,
+     34.514
+    ],
+    [
+     "Mit",
+     34.604,
+     34.834
+    ],
+    [
+     "ihrem",
+     34.844,
+     35.164
+    ],
+    [
+     "Namen.",
+     35.164,
+     35.588
+    ]
+   ]
+  },
+  {
+   "id": "b7",
+   "scene": 2,
+   "cap": "„Es tut mir leid.“ Nie abgeschickt.",
+   "say": "„Es tut mir leid.“ Nie abgeschickt.",
+   "score": 1.0,
+   "asr": "Es tut mir leid. Nie abgeschickt.",
+   "emph": [],
+   "start": 36.488,
+   "end": 39.067,
+   "words": [
+    [
+     "„Es",
+     36.488,
+     36.548
+    ],
+    [
+     "tut",
+     36.558,
+     36.841
+    ],
+    [
+     "mir",
+     36.878,
+     37.161
+    ],
+    [
+     "leid.“",
+     37.198,
+     37.568
+    ],
+    [
+     "Nie",
+     37.918,
+     38.255
+    ],
+    [
+     "abgeschickt.",
+     38.318,
+     39.067
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "scene": 3,
+   "cap": "Beide haben gewartet. Jeder auf den anderen.",
+   "say": "Beide haben gewartet. Jeder auf den anderen.",
+   "score": 1.0,
+   "asr": "Beide haben gewartet, jeder auf den anderen.",
+   "emph": [],
+   "start": 39.967,
+   "end": 42.369,
+   "words": [
+    [
+     "Beide",
+     39.967,
+     40.267
+    ],
+    [
+     "haben",
+     40.277,
+     40.517
+    ],
+    [
+     "gewartet.",
+     40.517,
+     41.027
+    ],
+    [
+     "Jeder",
+     41.237,
+     41.547
+    ],
+    [
+     "auf",
+     41.557,
+     41.787
+    ],
+    [
+     "den",
+     41.797,
+     42.027
+    ],
+    [
+     "anderen.",
+     42.037,
+     42.369
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "scene": 3,
+   "cap": "In deinem Handy steht auch so ein Satz.",
+   "say": "In deinem Handy steht auch so ein Satz.",
+   "score": 1.0,
+   "asr": "In deinem Handy steht auch so ein Satz.",
+   "emph": [],
+   "start": 42.769,
+   "end": 44.74,
+   "words": [
+    [
+     "In",
+     42.769,
+     42.829
+    ],
+    [
+     "deinem",
+     42.839,
+     43.229
+    ],
+    [
+     "Handy",
+     43.239,
+     43.549
+    ],
+    [
+     "steht",
+     43.639,
+     43.869
+    ],
+    [
+     "auch",
+     43.879,
+     44.039
+    ],
+    [
+     "so",
+     44.039,
+     44.229
+    ],
+    [
+     "ein",
+     44.279,
+     44.439
+    ],
+    [
+     "Satz.",
+     44.439,
+     44.669
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "scene": 3,
+   "cap": "Getippt. Gelöscht. Wieder getippt.",
+   "say": "Getippt. Gelöscht. Wieder getippt.",
+   "score": 1.0,
+   "asr": "Getippt. Gelöscht. Wieder getippt.",
+   "emph": [],
+   "start": 44.94,
+   "end": 48.569,
+   "words": [
+    [
+     "Getippt.",
+     44.94,
+     45.64
+    ],
+    [
+     "Gelöscht.",
+     45.97,
+     46.893
+    ],
+    [
+     "Wieder",
+     47.17,
+     47.72
+    ],
+    [
+     "getippt.",
+     47.73,
+     48.44
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 4,
+   "cap": "Eigentlich wart ihr euch längst einig. Es wusste nur keiner.",
+   "say": "Eigentlich wart ihr euch längst einig. Es wusste nur keiner.",
+   "score": 1.0,
+   "asr": "Eigentlich wart ihr euch längst einig, es wusste nur keiner.",
+   "emph": [],
+   "start": 49.269,
+   "end": 52.758,
+   "words": [
+    [
+     "Eigentlich",
+     49.269,
+     49.739
+    ],
+    [
+     "wart",
+     49.739,
+     49.979
+    ],
+    [
+     "ihr",
+     49.979,
+     50.209
+    ],
+    [
+     "euch",
+     50.219,
+     50.449
+    ],
+    [
+     "längst",
+     50.459,
+     50.779
+    ],
+    [
+     "einig.",
+     50.779,
+     51.249
+    ],
+    [
+     "Es",
+     51.419,
+     51.609
+    ],
+    [
+     "wusste",
+     51.659,
+     52.129
+    ],
+    [
+     "nur",
+     52.139,
+     52.369
+    ],
+    [
+     "keiner.",
+     52.379,
+     52.758
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "scene": 5,
+   "cap": "Wem schuldest du vier Wörter?",
+   "say": "Wem schuldest du vier Wörter?",
+   "score": 1.0,
+   "asr": "Wem schuldest du vier Wörter?",
+   "emph": [],
+   "start": 53.408,
+   "end": 55.42,
+   "words": [
+    [
+     "Wem",
+     53.408,
+     53.668
+    ],
+    [
+     "schuldest",
+     53.718,
+     54.348
+    ],
+    [
+     "du",
+     54.358,
+     54.548
+    ],
+    [
+     "vier",
+     54.598,
+     54.908
+    ],
+    [
+     "Wörter?",
+     54.918,
+     55.421
+    ]
+   ]
+  }
+ ]
+};
