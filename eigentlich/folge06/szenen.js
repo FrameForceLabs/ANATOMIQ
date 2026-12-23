@@ -18,7 +18,7 @@ const tief = (x, u, n = 1) => { const L = 500 * n; const z = [[0, 1, 26], [-70, 
 SZENEN.garten = (t, c) => {
   const a = c.luft || 'tag', st = a === 'sturm'; kontur(st ? '#E6E9FF' : '#2A2036'); const m = c.monat === undefined ? fadenwert(t) : c.monat, zw = ab(c, 'zaunweg'), bi = ab(c, 'biegt'), kn = ab(c, 'knackt'), gef = c.gefallen ? 1 : kn > 0 ? Math.min(1, Math.max(0, kn - .25) / .55) ** 2 : 0, u1 = weich(0, .6, ab(c, 'wurzel1')), u2 = Math.max(0, ab(c, 'wurzel2'));
   const h1 = 40 + 142 * m, h2 = 34 + 70 * m, X1 = 300, X2 = 790, boe = Math.sin(t * 3.1) + .6 * Math.sin(t * 5.3);
-  const b1 = st ? 4 + 3 * boe : 1.5 * Math.sin(t), b2 = bi > 0 ? 88 * weich(0, .5, bi) + 7 * boe : st ? 38 + 16 * boe : 3 * Math.sin(t * 1.3);
+  const b1 = c.knackt !== undefined ? .4 * boe : st ? 4 + 3 * boe : 1.5 * Math.sin(t), b2 = bi > 0 ? 88 * weich(0, .5, bi) + 7 * boe : st ? 38 + 16 * boe : 3 * Math.sin(t * 1.3);
   const eins = m < .2 ? '' : baum({ x: X1, y: B, h: h1, b: b1, r: 34 + 31 * m, dick: 12 + 9 * m, t: st ? t * 5 : t }), stand = kn > 0 && kn < .3 ? 5 * Math.sin(kn * 90) : 0;
   const teller = gef ? pfad(`M${X1 - 150},${B + 8} C${X1 - 130},${B + 64} ${X1 + 130},${B + 64} ${X1 + 150},${B + 8}Z`, '#6B4632') + [-120, -70, -20, 40, 95].map((d, i) => glied([[X1 + d, B + 40], [X1 + d * 1.12, B + 80 + 16 * zufall(i)]], 12, '#C9935E')).join('') : '';
   const gr = gef ? gruppe(`translate(${-90 * gef},${-34 * gef}) rotate(${88 * gef + stand} ${X1} ${B}) translate(${X1 * .4 * gef},${B * .4 * gef}) scale(${1 - .4 * gef})`, eins + teller) : gruppe(`rotate(${stand} ${X1} ${B})`, eins);
