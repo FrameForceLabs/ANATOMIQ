@@ -1,1 +1,951 @@
-window.TIMING={"total": 68.88000000000011, "segments": [{"id": "h1", "scene": 0, "text": "Er wartet im All auf die Heimreise. Unten verschwindet sein Land.", "start": 0.1, "end": 4.475, "words": [["Er", 0.1, 0.3], ["wartet", 0.3, 0.72], ["im", 0.72, 0.92], ["All", 0.92, 1.175], ["auf", 1.175, 1.43], ["die", 1.43, 1.685], ["Heimreise.", 1.685, 2.325], ["Unten", 2.505, 2.87], ["verschwindet", 2.87, 3.62], ["sein", 3.62, 3.93], ["Land.", 3.93, 4.295]]}, {"id": "a1", "scene": 1, "text": "Neunzehnhunderteinundneunzig. Sergej fliegt zur Raumstation. Das ist wirklich passiert.", "start": 5.095, "end": 10.790000000000001, "words": [["Neunzehnhunderteinundneunzig.", 5.095, 6.78], ["Sergej", 6.96, 7.38], ["fliegt", 7.38, 7.8], ["zur", 7.8, 8.055], ["Raumstation.", 8.055, 8.805], ["Das", 8.985, 9.24], ["ist", 9.24, 9.495], ["wirklich", 9.495, 10.025], ["passiert.", 10.025, 10.61]]}, {"id": "a2", "scene": 1, "text": "Fünf Monate, sagen sie. Dann holen wir dich.", "start": 11.110000000000001, "end": 14.225000000000003, "words": [["Fünf", 11.11, 11.42], ["Monate,", 11.42, 11.895], ["sagen", 11.895, 12.26], ["sie.", 12.26, 12.57], ["Dann", 12.75, 13.06], ["holen", 13.06, 13.425], ["wir", 13.425, 13.68], ["dich.", 13.68, 14.045]]}, {"id": "a3", "scene": 1, "text": "Im Sommer fragt der Funk: „Kannst du länger bleiben?“", "start": 14.695000000000004, "end": 18.160000000000007, "words": [["Im", 14.695, 14.895], ["Sommer", 14.895, 15.315], ["fragt", 15.315, 15.68], ["der", 15.68, 15.935], ["Funk:", 15.935, 16.3], ["„Kannst", 16.3, 16.775], ["du", 16.775, 16.975], ["länger", 16.975, 17.395], ["bleiben?“", 17.395, 17.98]]}, {"id": "a4", "scene": 1, "text": "Er bleibt. Der fünfte Monat vergeht. Niemand löst ihn ab.", "start": 18.58000000000001, "end": 22.660000000000007, "words": [["Er", 18.58, 18.78], ["bleibt.", 18.78, 19.255], ["Der", 19.435, 19.69], ["fünfte", 19.69, 20.11], ["Monat", 20.11, 20.475], ["vergeht.", 20.475, 21.005], ["Niemand", 21.185, 21.66], ["löst", 21.66, 21.97], ["ihn", 21.97, 22.225], ["ab.", 22.225, 22.48]]}, {"id": "b1", "scene": 2, "text": "Unten fehlt das Geld. Unten streiten sie.", "start": 23.180000000000007, "end": 26.095, "words": [["Unten", 23.18, 23.545], ["fehlt", 23.545, 23.91], ["das", 23.91, 24.165], ["Geld.", 24.165, 24.53], ["Unten", 24.71, 25.075], ["streiten", 25.075, 25.605], ["sie.", 25.605, 25.915]]}, {"id": "b2", "scene": 2, "text": "Oben ist es still. Die Erde sieht aus wie immer.", "start": 26.465, "end": 29.869999999999994, "words": [["Oben", 26.465, 26.775], ["ist", 26.775, 27.03], ["es", 27.03, 27.23], ["still.", 27.23, 27.65], ["Die", 27.83, 28.085], ["Erde", 28.085, 28.395], ["sieht", 28.395, 28.76], ["aus", 28.76, 29.015], ["wie", 29.015, 29.27], ["immer.", 29.27, 29.69]]}, {"id": "b3", "scene": 2, "text": "Seine Stadt hat schon einen neuen Namen.", "start": 30.389999999999993, "end": 33.06999999999999, "words": [["Seine", 30.39, 30.755], ["Stadt", 30.755, 31.12], ["hat", 31.12, 31.375], ["schon", 31.375, 31.74], ["einen", 31.74, 32.105], ["neuen", 32.105, 32.47], ["Namen.", 32.47, 32.89]]}, {"id": "b4", "scene": 2, "text": "Tag zweihundertzweiundzwanzig. Sein Land gibt es nicht mehr.", "start": 33.489999999999995, "end": 37.485000000000014, "words": [["Tag", 33.49, 33.745], ["zweihundertzweiundzwanzig.", 33.745, 35.265], ["Sein", 35.445, 35.755], ["Land", 35.755, 36.065], ["gibt", 36.065, 36.375], ["es", 36.375, 36.575], ["nicht", 36.575, 36.94], ["mehr.", 36.94, 37.305]]}, {"id": "b5", "scene": 2, "text": "Auf seinem Ärmel ist noch die alte Flagge.", "start": 38.405000000000015, "end": 41.23000000000003, "words": [["Auf", 38.405, 38.66], ["seinem", 38.66, 39.08], ["Ärmel", 39.08, 39.445], ["ist", 39.445, 39.7], ["noch", 39.7, 40.01], ["die", 40.01, 40.265], ["alte", 40.265, 40.575], ["Flagge.", 40.575, 41.05]]}, {"id": "b6", "scene": 2, "text": "Tag dreihundertelf. Er landet. Vier Männer müssen ihn halten.", "start": 41.80000000000003, "end": 46.06500000000005, "words": [["Tag", 41.8, 42.055], ["dreihundertelf.", 42.055, 42.97], ["Er", 43.15, 43.35], ["landet.", 43.35, 43.825], ["Vier", 44.005, 44.315], ["Männer", 44.315, 44.735], ["müssen", 44.735, 45.155], ["ihn", 45.155, 45.41], ["halten.", 45.41, 45.885]]}, {"id": "c1", "scene": 3, "text": "Du bist auch einmal weggegangen. Nur für kurz.", "start": 46.685000000000045, "end": 49.91000000000006, "words": [["Du", 46.685, 46.885], ["bist", 46.885, 47.195], ["auch", 47.195, 47.505], ["einmal", 47.505, 47.925], ["weggegangen.", 47.925, 48.675], ["Nur", 48.855, 49.11], ["für", 49.11, 49.365], ["kurz.", 49.365, 49.73]]}, {"id": "c2", "scene": 3, "text": "„Weihnachten bin ich wieder da“, hast du gesagt.", "start": 50.33000000000006, "end": 53.48500000000008, "words": [["„Weihnachten", 50.33, 51.08], ["bin", 51.08, 51.335], ["ich", 51.335, 51.59], ["wieder", 51.59, 52.01], ["da“,", 52.01, 52.32], ["hast", 52.32, 52.63], ["du", 52.63, 52.83], ["gesagt.", 52.83, 53.305]]}, {"id": "c3", "scene": 3, "text": "Jetzt ist die Klingel neu. Der Hund ist nicht mehr da.", "start": 53.95500000000008, "end": 57.7250000000001, "words": [["Jetzt", 53.955, 54.32], ["ist", 54.32, 54.575], ["die", 54.575, 54.83], ["Klingel", 54.83, 55.305], ["neu.", 55.305, 55.615], ["Der", 55.795, 56.05], ["Hund", 56.05, 56.36], ["ist", 56.36, 56.615], ["nicht", 56.615, 56.98], ["mehr", 56.98, 57.29], ["da.", 57.29, 57.545]]}, {"id": "c4", "scene": 3, "text": "Und dein Vater braucht einen Stock.", "start": 58.1450000000001, "end": 60.515000000000114, "words": [["Und", 58.145, 58.4], ["dein", 58.4, 58.71], ["Vater", 58.71, 59.075], ["braucht", 59.075, 59.55], ["einen", 59.55, 59.915], ["Stock.", 59.915, 60.335]]}, {"id": "e1", "scene": 4, "text": "Eigentlich wartet zu Hause nichts auf dich. Es lebt weiter.", "start": 61.335000000000115, "end": 65.34500000000013, "words": [["Eigentlich", 61.335, 61.975], ["wartet", 61.975, 62.395], ["zu", 62.395, 62.595], ["Hause", 62.595, 62.96], ["nichts", 62.96, 63.38], ["auf", 63.38, 63.635], ["dich.", 63.635, 64.0], ["Es", 64.18, 64.38], ["lebt", 64.38, 64.69], ["weiter.", 64.69, 65.165]]}, {"id": "k1", "scene": 5, "text": "Wen besuchst du „bald“, seit Jahren?", "start": 65.91500000000012, "end": 68.16000000000011, "words": [["Wen", 65.915, 66.17], ["besuchst", 66.17, 66.7], ["du", 66.7, 66.9], ["„bald“,", 66.9, 67.375], ["seit", 67.375, 67.685], ["Jahren?", 67.685, 68.16]]}]};
+window.TIMING={
+ "total": 64.987,
+ "segments": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "cap": "Er wartet im All auf die Heimreise. Unten verschwindet sein Land.",
+   "say": "Er wartet im All auf die Heimreise. Unten verschwindet sein Land.",
+   "score": 1.0,
+   "asr": "Er wartet im All auf die Heimreise, unten verschwindet sein Land.",
+   "emph": [],
+   "start": 0.12,
+   "end": 3.743,
+   "words": [
+    [
+     "Er",
+     0.12,
+     0.18
+    ],
+    [
+     "wartet",
+     0.19,
+     0.58
+    ],
+    [
+     "im",
+     0.59,
+     0.74
+    ],
+    [
+     "All",
+     0.75,
+     0.98
+    ],
+    [
+     "auf",
+     0.99,
+     1.15
+    ],
+    [
+     "die",
+     1.15,
+     1.23
+    ],
+    [
+     "Heimreise.",
+     1.23,
+     1.967
+    ],
+    [
+     "Unten",
+     2.11,
+     2.58
+    ],
+    [
+     "verschwindet",
+     2.59,
+     3.22
+    ],
+    [
+     "sein",
+     3.23,
+     3.47
+    ],
+    [
+     "Land.",
+     3.47,
+     3.743
+    ]
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "cap": "Neunzehnhunderteinundneunzig. Sergej fliegt zur Raumstation. Das ist wirklich passiert.",
+   "say": "Neunzehnhunderteinundneunzig. Sergej fliegt zur Raumstation. Das ist wirklich passiert.",
+   "score": 0.899,
+   "asr": "1991. Sergei fliegt zur Raumstation. Das ist wirklich passiert.",
+   "emph": [],
+   "start": 4.443,
+   "end": 10.619,
+   "words": [
+    [
+     "Neunzehnhunderteinundneunzig.",
+     4.913,
+     6.223
+    ],
+    [
+     "Sergej",
+     6.833,
+     7.343
+    ],
+    [
+     "fliegt",
+     7.473,
+     7.863
+    ],
+    [
+     "zur",
+     7.873,
+     8.033
+    ],
+    [
+     "Raumstation.",
+     8.033,
+     8.855
+    ],
+    [
+     "Das",
+     9.153,
+     9.383
+    ],
+    [
+     "ist",
+     9.393,
+     9.676
+    ],
+    [
+     "wirklich",
+     9.713,
+     10.033
+    ],
+    [
+     "passiert.",
+     10.033,
+     10.619
+    ]
+   ]
+  },
+  {
+   "id": "a2",
+   "scene": 1,
+   "cap": "Fünf Monate, sagen sie. Dann holen wir dich.",
+   "say": "Fünf Monate, sagen sie. Dann holen wir dich.",
+   "score": 1.0,
+   "asr": "Fünf Monate, sagen sie. Dann holen wir dich.",
+   "emph": [],
+   "start": 10.819,
+   "end": 14.047,
+   "words": [
+    [
+     "Fünf",
+     10.819,
+     11.119
+    ],
+    [
+     "Monate,",
+     11.209,
+     11.626
+    ],
+    [
+     "sagen",
+     11.929,
+     12.279
+    ],
+    [
+     "sie.",
+     12.329,
+     12.559
+    ],
+    [
+     "Dann",
+     12.889,
+     13.199
+    ],
+    [
+     "holen",
+     13.209,
+     13.599
+    ],
+    [
+     "wir",
+     13.609,
+     13.769
+    ],
+    [
+     "dich.",
+     13.769,
+     14.047
+    ]
+   ]
+  },
+  {
+   "id": "a3",
+   "scene": 1,
+   "cap": "Im Sommer fragt der Funk: „Kannst du länger bleiben?“",
+   "say": "Im Sommer fragt der Funk: „Kannst du länger bleiben?“",
+   "score": 1.0,
+   "asr": "Im Sommer fragt der Funk, kannst du länger bleiben?",
+   "emph": [],
+   "start": 14.397,
+   "end": 17.03,
+   "words": [
+    [
+     "Im",
+     14.397,
+     14.457
+    ],
+    [
+     "Sommer",
+     14.467,
+     14.857
+    ],
+    [
+     "fragt",
+     14.867,
+     15.107
+    ],
+    [
+     "der",
+     15.107,
+     15.267
+    ],
+    [
+     "Funk:",
+     15.267,
+     15.684
+    ],
+    [
+     "„Kannst",
+     15.907,
+     16.147
+    ],
+    [
+     "du",
+     16.147,
+     16.297
+    ],
+    [
+     "länger",
+     16.307,
+     16.627
+    ],
+    [
+     "bleiben?“",
+     16.627,
+     17.03
+    ]
+   ]
+  },
+  {
+   "id": "a4",
+   "scene": 1,
+   "cap": "Er bleibt. Der fünfte Monat vergeht. Niemand löst ihn ab.",
+   "say": "Er bleibt. Der fünfte Monat vergeht. Niemand löst ihn ab.",
+   "score": 1.0,
+   "asr": "Er bleibt, der fünfte Monat vergeht, niemand löst ihn ab.",
+   "emph": [],
+   "start": 17.28,
+   "end": 21.195,
+   "words": [
+    [
+     "Er",
+     17.28,
+     17.34
+    ],
+    [
+     "bleibt.",
+     17.43,
+     17.927
+    ],
+    [
+     "Der",
+     18.15,
+     18.38
+    ],
+    [
+     "fünfte",
+     18.39,
+     18.86
+    ],
+    [
+     "Monat",
+     18.87,
+     19.22
+    ],
+    [
+     "vergeht.",
+     19.27,
+     19.82
+    ],
+    [
+     "Niemand",
+     19.99,
+     20.39
+    ],
+    [
+     "löst",
+     20.39,
+     20.74
+    ],
+    [
+     "ihn",
+     20.79,
+     21.02
+    ],
+    [
+     "ab.",
+     21.03,
+     21.196
+    ]
+   ]
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "cap": "Unten fehlt das Geld. Unten streiten sie.",
+   "say": "Unten fehlt das Geld. Unten streiten sie.",
+   "score": 1.0,
+   "asr": "Unten fehlt das Geld, unten streiten sie.",
+   "emph": [],
+   "start": 21.795,
+   "end": 24.452,
+   "words": [
+    [
+     "Unten",
+     21.795,
+     22.148
+    ],
+    [
+     "fehlt",
+     22.185,
+     22.495
+    ],
+    [
+     "das",
+     22.585,
+     22.745
+    ],
+    [
+     "Geld.",
+     22.745,
+     23.082
+    ],
+    [
+     "Unten",
+     23.305,
+     23.625
+    ],
+    [
+     "streiten",
+     23.625,
+     24.265
+    ],
+    [
+     "sie.",
+     24.265,
+     24.451
+    ]
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "cap": "Oben ist es still. Die Erde sieht aus wie immer.",
+   "say": "Oben ist es still. Die Erde sieht aus wie immer.",
+   "score": 1.0,
+   "asr": "Oben ist es still. Die Erde sieht aus wie immer.",
+   "emph": [],
+   "start": 24.702,
+   "end": 28.024,
+   "words": [
+    [
+     "Oben",
+     24.702,
+     25.162
+    ],
+    [
+     "ist",
+     25.252,
+     25.482
+    ],
+    [
+     "es",
+     25.492,
+     25.642
+    ],
+    [
+     "still.",
+     25.652,
+     26.122
+    ],
+    [
+     "Die",
+     26.372,
+     26.532
+    ],
+    [
+     "Erde",
+     26.532,
+     26.922
+    ],
+    [
+     "sieht",
+     26.932,
+     27.242
+    ],
+    [
+     "aus",
+     27.252,
+     27.535
+    ],
+    [
+     "wie",
+     27.572,
+     27.802
+    ],
+    [
+     "immer.",
+     27.812,
+     28.024
+    ]
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "cap": "Seine Stadt hat schon einen neuen Namen.",
+   "say": "Seine Stadt hat schon einen neuen Namen.",
+   "score": 1.0,
+   "asr": "Seine Stadt hat schon einen neuen Namen.",
+   "emph": [],
+   "start": 28.424,
+   "end": 30.44,
+   "words": [
+    [
+     "Seine",
+     28.424,
+     28.724
+    ],
+    [
+     "Stadt",
+     28.734,
+     29.124
+    ],
+    [
+     "hat",
+     29.134,
+     29.294
+    ],
+    [
+     "schon",
+     29.294,
+     29.524
+    ],
+    [
+     "einen",
+     29.534,
+     29.694
+    ],
+    [
+     "neuen",
+     29.694,
+     30.014
+    ],
+    [
+     "Namen.",
+     30.014,
+     30.44
+    ]
+   ]
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "cap": "Tag zweihundertzweiundzwanzig. Sein Land gibt es nicht mehr.",
+   "say": "Tag zweihundertzweiundzwanzig. Sein Land gibt es nicht mehr.",
+   "score": 1.0,
+   "asr": "Tag 222. Sein Land gibt es nicht mehr.",
+   "emph": [],
+   "start": 30.74,
+   "end": 34.137,
+   "words": [
+    [
+     "Tag",
+     30.74,
+     31.04
+    ],
+    [
+     "zweihundertzweiundzwanzig.",
+     31.29,
+     32.34
+    ],
+    [
+     "Sein",
+     32.57,
+     32.88
+    ],
+    [
+     "Land",
+     32.89,
+     33.21
+    ],
+    [
+     "gibt",
+     33.21,
+     33.45
+    ],
+    [
+     "es",
+     33.45,
+     33.64
+    ],
+    [
+     "nicht",
+     33.69,
+     33.93
+    ],
+    [
+     "mehr.",
+     33.93,
+     34.136
+    ]
+   ]
+  },
+  {
+   "id": "b5",
+   "scene": 2,
+   "cap": "Auf seinem Ärmel ist noch die alte Flagge.",
+   "say": "Auf seinem Ärmel ist noch die alte Flagge.",
+   "score": 1.0,
+   "asr": "Auf seinem Ärmel ist noch die alte Flagge.",
+   "emph": [],
+   "start": 34.937,
+   "end": 37.474,
+   "words": [
+    [
+     "Auf",
+     34.937,
+     34.997
+    ],
+    [
+     "seinem",
+     35.167,
+     35.517
+    ],
+    [
+     "Ärmel",
+     35.567,
+     36.09
+    ],
+    [
+     "ist",
+     36.127,
+     36.287
+    ],
+    [
+     "noch",
+     36.287,
+     36.447
+    ],
+    [
+     "die",
+     36.447,
+     36.607
+    ],
+    [
+     "alte",
+     36.607,
+     36.917
+    ],
+    [
+     "Flagge.",
+     36.927,
+     37.437
+    ]
+   ]
+  },
+  {
+   "id": "b6",
+   "scene": 2,
+   "cap": "Tag dreihundertelf. Er landet. Vier Männer müssen ihn halten.",
+   "say": "Tag dreihundertelf. Er landet. Vier Männer müssen ihn halten.",
+   "score": 0.98,
+   "asr": "Tag 300f Er landet. Vier Männer müssen ihn halten.",
+   "emph": [],
+   "start": 37.924,
+   "end": 42.329,
+   "words": [
+    [
+     "Tag",
+     37.924,
+     38.197
+    ],
+    [
+     "dreihundertelf.",
+     38.394,
+     39.104
+    ],
+    [
+     "Er",
+     39.514,
+     39.704
+    ],
+    [
+     "landet.",
+     39.754,
+     40.264
+    ],
+    [
+     "Vier",
+     40.554,
+     40.874
+    ],
+    [
+     "Männer",
+     40.874,
+     41.274
+    ],
+    [
+     "müssen",
+     41.274,
+     41.594
+    ],
+    [
+     "ihn",
+     41.594,
+     41.824
+    ],
+    [
+     "halten.",
+     41.834,
+     42.329
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "scene": 3,
+   "cap": "Du bist auch einmal weggegangen. Nur für kurz.",
+   "say": "Du bist auch einmal weggegangen. Nur für kurz.",
+   "score": 1.0,
+   "asr": "Du bist auch einmal weggegangen, nur für kurz.",
+   "emph": [],
+   "start": 43.029,
+   "end": 45.562,
+   "words": [
+    [
+     "Du",
+     43.029,
+     43.089
+    ],
+    [
+     "bist",
+     43.099,
+     43.409
+    ],
+    [
+     "auch",
+     43.419,
+     43.579
+    ],
+    [
+     "einmal",
+     43.579,
+     43.899
+    ],
+    [
+     "weggegangen.",
+     43.899,
+     44.556
+    ],
+    [
+     "Nur",
+     44.699,
+     44.929
+    ],
+    [
+     "für",
+     44.939,
+     45.099
+    ],
+    [
+     "kurz.",
+     45.099,
+     45.409
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "scene": 3,
+   "cap": "„Weihnachten bin ich wieder da“, hast du gesagt.",
+   "say": "„Weihnachten bin ich wieder da“, hast du gesagt.",
+   "score": 1.0,
+   "asr": "Weihnachten bin ich wieder da, hast du gesagt.",
+   "emph": [],
+   "start": 45.862,
+   "end": 48.415,
+   "words": [
+    [
+     "„Weihnachten",
+     45.862,
+     46.572
+    ],
+    [
+     "bin",
+     46.572,
+     46.732
+    ],
+    [
+     "ich",
+     46.732,
+     46.892
+    ],
+    [
+     "wieder",
+     46.892,
+     47.132
+    ],
+    [
+     "da“,",
+     47.132,
+     47.282
+    ],
+    [
+     "hast",
+     47.532,
+     47.772
+    ],
+    [
+     "du",
+     47.772,
+     47.922
+    ],
+    [
+     "gesagt.",
+     47.932,
+     48.415
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "scene": 3,
+   "cap": "Jetzt ist die Klingel neu. Der Hund ist nicht mehr da.",
+   "say": "Jetzt ist die Klingel neu. Der Hund ist nicht mehr da.",
+   "score": 1.0,
+   "asr": "Jetzt ist die Klingel neu. Der Hund ist nicht mehr da.",
+   "emph": [],
+   "start": 48.765,
+   "end": 52.202,
+   "words": [
+    [
+     "Jetzt",
+     48.765,
+     49.155
+    ],
+    [
+     "ist",
+     49.155,
+     49.315
+    ],
+    [
+     "die",
+     49.315,
+     49.475
+    ],
+    [
+     "Klingel",
+     49.475,
+     50.025
+    ],
+    [
+     "neu.",
+     50.035,
+     50.185
+    ],
+    [
+     "Der",
+     50.515,
+     50.675
+    ],
+    [
+     "Hund",
+     50.675,
+     51.145
+    ],
+    [
+     "ist",
+     51.155,
+     51.438
+    ],
+    [
+     "nicht",
+     51.475,
+     51.715
+    ],
+    [
+     "mehr",
+     51.715,
+     51.955
+    ],
+    [
+     "da.",
+     51.955,
+     52.185
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "scene": 3,
+   "cap": "Und dein Vater braucht einen Stock.",
+   "say": "Und dein Vater braucht einen Stock.",
+   "score": 1.0,
+   "asr": "Und dein Vater braucht einen Stock.",
+   "emph": [],
+   "start": 52.502,
+   "end": 54.506,
+   "words": [
+    [
+     "Und",
+     52.502,
+     52.562
+    ],
+    [
+     "dein",
+     52.572,
+     52.962
+    ],
+    [
+     "Vater",
+     52.972,
+     53.372
+    ],
+    [
+     "braucht",
+     53.372,
+     53.852
+    ],
+    [
+     "einen",
+     53.852,
+     54.092
+    ],
+    [
+     "Stock.",
+     54.092,
+     54.506
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 4,
+   "cap": "Eigentlich wartet zu Hause nichts auf dich. Es lebt weiter.",
+   "say": "Eigentlich wartet zu Hause nichts auf dich. Es lebt weiter.",
+   "score": 1.0,
+   "asr": "Eigentlich wartet zu Hause nichts auf dich, es lebt weiter.",
+   "emph": [],
+   "start": 55.406,
+   "end": 59.124,
+   "words": [
+    [
+     "Eigentlich",
+     55.406,
+     55.876
+    ],
+    [
+     "wartet",
+     55.876,
+     56.346
+    ],
+    [
+     "zu",
+     56.356,
+     56.506
+    ],
+    [
+     "Hause",
+     56.516,
+     56.916
+    ],
+    [
+     "nichts",
+     56.916,
+     57.146
+    ],
+    [
+     "auf",
+     57.156,
+     57.386
+    ],
+    [
+     "dich.",
+     57.396,
+     57.626
+    ],
+    [
+     "Es",
+     57.876,
+     58.106
+    ],
+    [
+     "lebt",
+     58.196,
+     58.666
+    ],
+    [
+     "weiter.",
+     58.756,
+     59.124
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "scene": 5,
+   "cap": "Wen besuchst du „bald“, seit Jahren?",
+   "say": "Wen besuchst du „bald“, seit Jahren?",
+   "score": 1.0,
+   "asr": "Wen besuchst du? Bald, seit Jahren.",
+   "emph": [],
+   "start": 59.774,
+   "end": 62.387,
+   "words": [
+    [
+     "Wen",
+     59.774,
+     60.034
+    ],
+    [
+     "besuchst",
+     60.084,
+     60.564
+    ],
+    [
+     "du",
+     60.564,
+     60.714
+    ],
+    [
+     "„bald“,",
+     60.964,
+     61.381
+    ],
+    [
+     "seit",
+     61.604,
+     61.914
+    ],
+    [
+     "Jahren?",
+     61.924,
+     62.387
+    ]
+   ]
+  }
+ ]
+};

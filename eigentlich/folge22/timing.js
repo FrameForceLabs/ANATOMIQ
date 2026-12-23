@@ -1,1 +1,886 @@
-window.TIMING={"total": 62.12000000000013, "segments": [{"id": "h1", "scene": 0, "text": "Er folgt genau dem Kompass. Und kommt nie an.", "start": 0.1, "end": 3.305, "words": [["Er", 0.1, 0.3], ["folgt", 0.3, 0.665], ["genau", 0.665, 1.03], ["dem", 1.03, 1.285], ["Kompass.", 1.285, 1.815], ["Und", 1.995, 2.25], ["kommt", 2.25, 2.615], ["nie", 2.615, 2.87], ["an.", 2.87, 3.125]]}, {"id": "a1", "scene": 1, "text": "Ein Mann, ein Boot, ein Ziel. Die Insel im Norden.", "start": 3.875, "end": 7.390000000000001, "words": [["Ein", 3.875, 4.13], ["Mann,", 4.13, 4.495], ["ein", 4.495, 4.75], ["Boot,", 4.75, 5.115], ["ein", 5.115, 5.37], ["Ziel.", 5.37, 5.735], ["Die", 5.915, 6.17], ["Insel", 6.17, 6.535], ["im", 6.535, 6.735], ["Norden.", 6.735, 7.21]]}, {"id": "a2", "scene": 1, "text": "Er schaut nur auf die Nadel. Stundenlang.", "start": 7.710000000000001, "end": 10.625000000000004, "words": [["Er", 7.71, 7.91], ["schaut", 7.91, 8.33], ["nur", 8.33, 8.585], ["auf", 8.585, 8.84], ["die", 8.84, 9.095], ["Nadel.", 9.095, 9.515], ["Stundenlang.", 9.695, 10.445]]}, {"id": "a3", "scene": 1, "text": "Ein Felsen. Keine Insel.", "start": 11.045000000000003, "end": 12.920000000000003, "words": [["Ein", 11.045, 11.3], ["Felsen.", 11.3, 11.775], ["Keine", 11.955, 12.32], ["Insel.", 12.32, 12.74]]}, {"id": "a4", "scene": 1, "text": "„Ich muss genauer steuern“, sagt er.", "start": 13.490000000000004, "end": 15.915000000000006, "words": [["„Ich", 13.49, 13.8], ["muss", 13.8, 14.11], ["genauer", 14.11, 14.585], ["steuern“,", 14.585, 15.17], ["sagt", 15.17, 15.48], ["er.", 15.48, 15.735]]}, {"id": "b1", "scene": 2, "text": "Er rudert schneller. Er schläft weniger. Er passt besser auf.", "start": 16.285000000000007, "end": 20.585000000000008, "words": [["Er", 16.285, 16.485], ["rudert", 16.485, 16.905], ["schneller.", 16.905, 17.545], ["Er", 17.725, 17.925], ["schläft", 17.925, 18.4], ["weniger.", 18.4, 18.93], ["Er", 19.11, 19.31], ["passt", 19.31, 19.675], ["besser", 19.675, 20.095], ["auf.", 20.095, 20.405]]}, {"id": "b2", "scene": 2, "text": "Wieder der Felsen.", "start": 21.00500000000001, "end": 22.33500000000001, "words": [["Wieder", 21.005, 21.425], ["der", 21.425, 21.68], ["Felsen.", 21.68, 22.155]]}, {"id": "b3", "scene": 2, "text": "Der Kompass ist gut. Er steuert perfekt.", "start": 23.05500000000001, "end": 25.91500000000001, "words": [["Der", 23.055, 23.31], ["Kompass", 23.31, 23.785], ["ist", 23.785, 24.04], ["gut.", 24.04, 24.35], ["Er", 24.53, 24.73], ["steuert", 24.73, 25.205], ["perfekt.", 25.205, 25.735]]}, {"id": "b4", "scene": 2, "text": "Dann sieht er das Messer. Es liegt direkt daneben.", "start": 26.53500000000001, "end": 30.015000000000008, "words": [["Dann", 26.535, 26.845], ["sieht", 26.845, 27.21], ["er", 27.21, 27.41], ["das", 27.41, 27.665], ["Messer.", 27.665, 28.14], ["Es", 28.32, 28.52], ["liegt", 28.52, 28.885], ["direkt", 28.885, 29.305], ["daneben.", 29.305, 29.835]]}, {"id": "b5", "scene": 2, "text": "Aus Eisen. Von seinem Vater. „Verlier es nie“, sagte er.", "start": 30.485000000000007, "end": 34.51000000000002, "words": [["Aus", 30.485, 30.74], ["Eisen.", 30.74, 31.16], ["Von", 31.34, 31.595], ["seinem", 31.595, 32.015], ["Vater.", 32.015, 32.435], ["„Verlier", 32.615, 33.145], ["es", 33.145, 33.345], ["nie“,", 33.345, 33.71], ["sagte", 33.71, 34.075], ["er.", 34.075, 34.33]]}, {"id": "b6", "scene": 2, "text": "Er schiebt es weg. Und die Nadel springt.", "start": 35.03000000000002, "end": 37.98000000000004, "words": [["Er", 35.03, 35.23], ["schiebt", 35.23, 35.705], ["es", 35.705, 35.905], ["weg.", 35.905, 36.215], ["Und", 36.395, 36.65], ["die", 36.65, 36.905], ["Nadel", 36.905, 37.27], ["springt.", 37.27, 37.8]]}, {"id": "c1", "scene": 3, "text": "Du hast einen sicheren Beruf. Du bist gut darin.", "start": 38.90000000000004, "end": 42.27000000000006, "words": [["Du", 38.9, 39.1], ["hast", 39.1, 39.41], ["einen", 39.41, 39.775], ["sicheren", 39.775, 40.305], ["Beruf.", 40.305, 40.725], ["Du", 40.905, 41.105], ["bist", 41.105, 41.415], ["gut", 41.415, 41.67], ["darin.", 41.67, 42.09]]}, {"id": "c2", "scene": 3, "text": "Und jeden Sonntagabend stehst du vor demselben Felsen.", "start": 42.59000000000006, "end": 46.075000000000074, "words": [["Und", 42.59, 42.845], ["jeden", 42.845, 43.21], ["Sonntagabend", 43.21, 43.96], ["stehst", 43.96, 44.38], ["du", 44.38, 44.58], ["vor", 44.58, 44.835], ["demselben", 44.835, 45.42], ["Felsen.", 45.42, 45.895]]}, {"id": "c3", "scene": 3, "text": "„Ich muss mich mehr anstrengen“, sagst du.", "start": 46.69500000000007, "end": 49.485000000000085, "words": [["„Ich", 46.695, 47.005], ["muss", 47.005, 47.315], ["mich", 47.315, 47.625], ["mehr", 47.625, 47.935], ["anstrengen“,", 47.935, 48.685], ["sagst", 48.685, 49.05], ["du.", 49.05, 49.305]]}, {"id": "c4", "scene": 3, "text": "Aber da liegt noch ein Satz von früher: „Sei vernünftig.“", "start": 50.00500000000009, "end": 53.72500000000011, "words": [["Aber", 50.005, 50.315], ["da", 50.315, 50.515], ["liegt", 50.515, 50.88], ["noch", 50.88, 51.19], ["ein", 51.19, 51.445], ["Satz", 51.445, 51.755], ["von", 51.755, 52.01], ["früher:", 52.01, 52.485], ["„Sei", 52.485, 52.795], ["vernünftig.“", 52.795, 53.545]]}, {"id": "e1", "scene": 4, "text": "Eigentlich steuerst du gut. Nur nicht nach deinem Norden.", "start": 54.44500000000011, "end": 58.31000000000012, "words": [["Eigentlich", 54.445, 55.085], ["steuerst", 55.085, 55.615], ["du", 55.615, 55.815], ["gut.", 55.815, 56.125], ["Nur", 56.305, 56.56], ["nicht", 56.56, 56.925], ["nach", 56.925, 57.235], ["deinem", 57.235, 57.655], ["Norden.", 57.655, 58.13]]}, {"id": "k1", "scene": 5, "text": "Wessen Messer liegt neben deinem Kompass?", "start": 58.88000000000012, "end": 61.400000000000134, "words": [["Wessen", 58.88, 59.3], ["Messer", 59.3, 59.72], ["liegt", 59.72, 60.085], ["neben", 60.085, 60.45], ["deinem", 60.45, 60.87], ["Kompass?", 60.87, 61.4]]}]};
+window.TIMING={
+ "total": 55.553,
+ "segments": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "cap": "Er folgt genau dem Kompass. Und kommt nie an.",
+   "say": "Er folgt genau dem Kompass. Und kommt nie an.",
+   "score": 1.0,
+   "asr": "Er folgt genau dem Kompass und kommt nie an.",
+   "emph": [],
+   "start": 0.12,
+   "end": 3.164,
+   "words": [
+    [
+     "Er",
+     0.12,
+     0.18
+    ],
+    [
+     "folgt",
+     0.19,
+     0.58
+    ],
+    [
+     "genau",
+     0.59,
+     0.82
+    ],
+    [
+     "dem",
+     0.83,
+     1.06
+    ],
+    [
+     "Kompass.",
+     1.07,
+     1.967
+    ],
+    [
+     "Und",
+     2.03,
+     2.26
+    ],
+    [
+     "kommt",
+     2.27,
+     2.62
+    ],
+    [
+     "nie",
+     2.67,
+     2.953
+    ],
+    [
+     "an.",
+     2.99,
+     3.164
+    ]
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "cap": "Ein Mann, ein Boot, ein Ziel. Die Insel im Norden.",
+   "say": "Ein Mann, ein Boot, ein Ziel. Die Insel im Norden.",
+   "score": 1.0,
+   "asr": "Ein Mann, ein Boot, ein Ziel, die Insel im Norden.",
+   "emph": [],
+   "start": 3.814,
+   "end": 7.149,
+   "words": [
+    [
+     "Ein",
+     3.814,
+     4.007
+    ],
+    [
+     "Mann,",
+     4.044,
+     4.381
+    ],
+    [
+     "ein",
+     4.604,
+     4.764
+    ],
+    [
+     "Boot,",
+     4.764,
+     5.074
+    ],
+    [
+     "ein",
+     5.244,
+     5.474
+    ],
+    [
+     "Ziel.",
+     5.484,
+     5.901
+    ],
+    [
+     "Die",
+     6.044,
+     6.204
+    ],
+    [
+     "Insel",
+     6.204,
+     6.524
+    ],
+    [
+     "im",
+     6.524,
+     6.674
+    ],
+    [
+     "Norden.",
+     6.684,
+     7.149
+    ]
+   ]
+  },
+  {
+   "id": "a2",
+   "scene": 1,
+   "cap": "Er schaut nur auf die Nadel. Stundenlang.",
+   "say": "Er schaut nur auf die Nadel. Stundenlang.",
+   "score": 1.0,
+   "asr": "Er schaut nur auf die Nadel, stundenlang.",
+   "emph": [],
+   "start": 7.349,
+   "end": 10.159,
+   "words": [
+    [
+     "Er",
+     7.349,
+     7.409
+    ],
+    [
+     "schaut",
+     7.419,
+     7.942
+    ],
+    [
+     "nur",
+     7.979,
+     8.209
+    ],
+    [
+     "auf",
+     8.219,
+     8.379
+    ],
+    [
+     "die",
+     8.379,
+     8.609
+    ],
+    [
+     "Nadel.",
+     8.619,
+     9.089
+    ],
+    [
+     "Stundenlang.",
+     9.339,
+     10.159
+    ]
+   ]
+  },
+  {
+   "id": "a3",
+   "scene": 1,
+   "cap": "Ein Felsen. Keine Insel.",
+   "say": "Ein Felsen. Keine Insel.",
+   "score": 1.0,
+   "asr": "Ein Felsen, keine Insel.",
+   "emph": [],
+   "start": 10.459,
+   "end": 12.455,
+   "words": [
+    [
+     "Ein",
+     10.459,
+     10.546
+    ],
+    [
+     "Felsen.",
+     10.609,
+     11.372
+    ],
+    [
+     "Keine",
+     11.649,
+     11.969
+    ],
+    [
+     "Insel.",
+     11.969,
+     12.454
+    ]
+   ]
+  },
+  {
+   "id": "a4",
+   "scene": 1,
+   "cap": "„Ich muss genauer steuern“, sagt er.",
+   "say": "„Ich muss genauer steuern“, sagt er.",
+   "score": 1.0,
+   "asr": "Ich muss genauer steuern, sagt er.",
+   "emph": [],
+   "start": 12.905,
+   "end": 14.741,
+   "words": [
+    [
+     "„Ich",
+     12.905,
+     12.975
+    ],
+    [
+     "muss",
+     12.975,
+     13.205
+    ],
+    [
+     "genauer",
+     13.295,
+     13.765
+    ],
+    [
+     "steuern“,",
+     13.775,
+     14.138
+    ],
+    [
+     "sagt",
+     14.335,
+     14.565
+    ],
+    [
+     "er.",
+     14.575,
+     14.742
+    ]
+   ]
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "cap": "Er rudert schneller. Er schläft weniger. Er passt besser auf.",
+   "say": "Er rudert schneller. Er schläft weniger. Er passt besser auf.",
+   "score": 1.0,
+   "asr": "Er rudert schneller, er schläft weniger, er passt besser auf.",
+   "emph": [],
+   "start": 15.191,
+   "end": 18.6,
+   "words": [
+    [
+     "Er",
+     15.191,
+     15.251
+    ],
+    [
+     "rudert",
+     15.261,
+     15.821
+    ],
+    [
+     "schneller.",
+     15.821,
+     16.195
+    ],
+    [
+     "Er",
+     16.301,
+     16.451
+    ],
+    [
+     "schläft",
+     16.461,
+     16.891
+    ],
+    [
+     "weniger.",
+     16.941,
+     17.291
+    ],
+    [
+     "Er",
+     17.421,
+     17.571
+    ],
+    [
+     "passt",
+     17.581,
+     17.891
+    ],
+    [
+     "besser",
+     17.901,
+     18.291
+    ],
+    [
+     "auf.",
+     18.301,
+     18.584
+    ]
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "cap": "Wieder der Felsen.",
+   "say": "Wieder der Felsen.",
+   "score": 1.0,
+   "asr": "Wieder der Felsen",
+   "emph": [],
+   "start": 18.9,
+   "end": 19.945,
+   "words": [
+    [
+     "Wieder",
+     18.9,
+     19.13
+    ],
+    [
+     "der",
+     19.13,
+     19.36
+    ],
+    [
+     "Felsen.",
+     19.37,
+     19.945
+    ]
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "cap": "Der Kompass ist gut. Er steuert perfekt.",
+   "say": "Der Kompass ist gut. Er steuert perfekt.",
+   "score": 1.0,
+   "asr": "Der Kompass ist gut, er steuert perfekt.",
+   "emph": [],
+   "start": 20.545,
+   "end": 22.993,
+   "words": [
+    [
+     "Der",
+     20.545,
+     20.605
+    ],
+    [
+     "Kompass",
+     20.615,
+     21.255
+    ],
+    [
+     "ist",
+     21.255,
+     21.415
+    ],
+    [
+     "gut.",
+     21.415,
+     21.645
+    ],
+    [
+     "Er",
+     21.815,
+     21.965
+    ],
+    [
+     "steuert",
+     21.975,
+     22.455
+    ],
+    [
+     "perfekt.",
+     22.455,
+     22.994
+    ]
+   ]
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "cap": "Dann sieht er das Messer. Es liegt direkt daneben.",
+   "say": "Dann sieht er das Messer. Es liegt direkt daneben.",
+   "score": 1.0,
+   "asr": "Dann sieht er das Messer. Es liegt direkt daneben.",
+   "emph": [],
+   "start": 23.493,
+   "end": 26.378,
+   "words": [
+    [
+     "Dann",
+     23.493,
+     23.563
+    ],
+    [
+     "sieht",
+     23.563,
+     23.873
+    ],
+    [
+     "er",
+     23.883,
+     24.033
+    ],
+    [
+     "das",
+     24.043,
+     24.203
+    ],
+    [
+     "Messer.",
+     24.203,
+     24.593
+    ],
+    [
+     "Es",
+     24.843,
+     24.993
+    ],
+    [
+     "liegt",
+     25.003,
+     25.313
+    ],
+    [
+     "direkt",
+     25.323,
+     25.753
+    ],
+    [
+     "daneben.",
+     25.803,
+     26.378
+    ]
+   ]
+  },
+  {
+   "id": "b5",
+   "scene": 2,
+   "cap": "Aus Eisen. Von seinem Vater. „Verlier es nie“, sagte er.",
+   "say": "Aus Eisen. Von seinem Vater. „Verlier es nie“, sagte er.",
+   "score": 1.0,
+   "asr": "Aus Eisen von seinem Vater verlier es nie, sagte er.",
+   "emph": [],
+   "start": 26.728,
+   "end": 30.548,
+   "words": [
+    [
+     "Aus",
+     26.728,
+     27.001
+    ],
+    [
+     "Eisen.",
+     27.038,
+     27.668
+    ],
+    [
+     "Von",
+     27.678,
+     27.838
+    ],
+    [
+     "seinem",
+     27.838,
+     28.148
+    ],
+    [
+     "Vater.",
+     28.158,
+     28.688
+    ],
+    [
+     "„Verlier",
+     28.718,
+     29.268
+    ],
+    [
+     "es",
+     29.278,
+     29.468
+    ],
+    [
+     "nie“,",
+     29.518,
+     29.748
+    ],
+    [
+     "sagte",
+     29.918,
+     30.238
+    ],
+    [
+     "er.",
+     30.238,
+     30.468
+    ]
+   ]
+  },
+  {
+   "id": "b6",
+   "scene": 2,
+   "cap": "Er schiebt es weg. Und die Nadel springt.",
+   "say": "Er schiebt es weg. Und die Nadel springt.",
+   "score": 1.0,
+   "asr": "Er schiebt es weg und die Nadel springt.",
+   "emph": [],
+   "start": 30.948,
+   "end": 33.447,
+   "words": [
+    [
+     "Er",
+     30.948,
+     31.008
+    ],
+    [
+     "schiebt",
+     31.018,
+     31.488
+    ],
+    [
+     "es",
+     31.498,
+     31.688
+    ],
+    [
+     "weg.",
+     31.738,
+     32.021
+    ],
+    [
+     "Und",
+     32.058,
+     32.288
+    ],
+    [
+     "die",
+     32.298,
+     32.458
+    ],
+    [
+     "Nadel",
+     32.458,
+     32.928
+    ],
+    [
+     "springt.",
+     32.938,
+     33.328
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "scene": 3,
+   "cap": "Du hast einen sicheren Beruf. Du bist gut darin.",
+   "say": "Du hast einen sicheren Beruf. Du bist gut darin.",
+   "score": 1.0,
+   "asr": "Du hast einen sicheren Beruf. Du bist gut darin.",
+   "emph": [],
+   "start": 34.447,
+   "end": 37.048,
+   "words": [
+    [
+     "Du",
+     34.447,
+     34.507
+    ],
+    [
+     "hast",
+     34.517,
+     34.757
+    ],
+    [
+     "einen",
+     34.757,
+     34.997
+    ],
+    [
+     "sicheren",
+     34.997,
+     35.477
+    ],
+    [
+     "Beruf.",
+     35.477,
+     35.787
+    ],
+    [
+     "Du",
+     35.957,
+     36.107
+    ],
+    [
+     "bist",
+     36.117,
+     36.437
+    ],
+    [
+     "gut",
+     36.437,
+     36.667
+    ],
+    [
+     "darin.",
+     36.677,
+     37.048
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "scene": 3,
+   "cap": "Und jeden Sonntagabend stehst du vor demselben Felsen.",
+   "say": "Und jeden Sonntagabend stehst du vor demselben Felsen.",
+   "score": 1.0,
+   "asr": "Und jeden Sonntagabend stehst du vor demselben Felsen.",
+   "emph": [],
+   "start": 37.248,
+   "end": 40.096,
+   "words": [
+    [
+     "Und",
+     37.248,
+     37.308
+    ],
+    [
+     "jeden",
+     37.318,
+     37.708
+    ],
+    [
+     "Sonntagabend",
+     37.718,
+     38.518
+    ],
+    [
+     "stehst",
+     38.518,
+     38.828
+    ],
+    [
+     "du",
+     38.838,
+     38.918
+    ],
+    [
+     "vor",
+     38.918,
+     39.078
+    ],
+    [
+     "demselben",
+     39.078,
+     39.558
+    ],
+    [
+     "Felsen.",
+     39.558,
+     40.096
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "scene": 3,
+   "cap": "„Ich muss mich mehr anstrengen“, sagst du.",
+   "say": "„Ich muss mich mehr anstrengen“, sagst du.",
+   "score": 1.0,
+   "asr": "Ich muss mich mehr anstrengen, sagst du.",
+   "emph": [],
+   "start": 40.596,
+   "end": 42.315,
+   "words": [
+    [
+     "„Ich",
+     40.596,
+     40.656
+    ],
+    [
+     "muss",
+     40.636,
+     40.816
+    ],
+    [
+     "mich",
+     40.906,
+     41.066
+    ],
+    [
+     "mehr",
+     41.066,
+     41.306
+    ],
+    [
+     "anstrengen“,",
+     41.306,
+     41.829
+    ],
+    [
+     "sagst",
+     41.946,
+     42.186
+    ],
+    [
+     "du.",
+     42.186,
+     42.315
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "scene": 3,
+   "cap": "Aber da liegt noch ein Satz von früher: „Sei vernünftig.“",
+   "say": "Aber da liegt noch ein Satz von früher: „Sei vernünftig.“",
+   "score": 1.0,
+   "asr": "Aber da liegt noch ein Satz von früher, sei vernünftig.",
+   "emph": [],
+   "start": 42.715,
+   "end": 46.223,
+   "words": [
+    [
+     "Aber",
+     42.715,
+     42.955
+    ],
+    [
+     "da",
+     43.025,
+     43.215
+    ],
+    [
+     "liegt",
+     43.265,
+     43.575
+    ],
+    [
+     "noch",
+     43.585,
+     43.745
+    ],
+    [
+     "ein",
+     43.745,
+     43.905
+    ],
+    [
+     "Satz",
+     43.905,
+     44.215
+    ],
+    [
+     "von",
+     44.225,
+     44.385
+    ],
+    [
+     "früher:",
+     44.385,
+     44.855
+    ],
+    [
+     "„Sei",
+     45.105,
+     45.442
+    ],
+    [
+     "vernünftig.“",
+     45.505,
+     46.223
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 4,
+   "cap": "Eigentlich steuerst du gut. Nur nicht nach deinem Norden.",
+   "say": "Eigentlich steuerst du gut. Nur nicht nach deinem Norden.",
+   "score": 1.0,
+   "asr": "Eigentlich steuerst du gut, nur nicht nach deinem Norden.",
+   "emph": [],
+   "start": 47.023,
+   "end": 49.963,
+   "words": [
+    [
+     "Eigentlich",
+     47.023,
+     47.493
+    ],
+    [
+     "steuerst",
+     47.493,
+     47.973
+    ],
+    [
+     "du",
+     47.973,
+     48.163
+    ],
+    [
+     "gut.",
+     48.213,
+     48.39
+    ],
+    [
+     "Nur",
+     48.533,
+     48.763
+    ],
+    [
+     "nicht",
+     48.773,
+     48.933
+    ],
+    [
+     "nach",
+     48.933,
+     49.093
+    ],
+    [
+     "deinem",
+     49.093,
+     49.483
+    ],
+    [
+     "Norden.",
+     49.493,
+     49.963
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "scene": 5,
+   "cap": "Wessen Messer liegt neben deinem Kompass?",
+   "say": "Wessen Messer liegt neben deinem Kompass?",
+   "score": 1.0,
+   "asr": "Wessen Messer liegt neben deinem Kompass?",
+   "emph": [],
+   "start": 50.613,
+   "end": 52.953,
+   "words": [
+    [
+     "Wessen",
+     50.613,
+     51.033
+    ],
+    [
+     "Messer",
+     51.083,
+     51.513
+    ],
+    [
+     "liegt",
+     51.563,
+     51.793
+    ],
+    [
+     "neben",
+     51.803,
+     52.043
+    ],
+    [
+     "deinem",
+     52.043,
+     52.353
+    ],
+    [
+     "Kompass?",
+     52.363,
+     52.94
+    ]
+   ]
+  }
+ ]
+};
