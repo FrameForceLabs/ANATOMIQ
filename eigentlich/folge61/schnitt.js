@@ -18,7 +18,7 @@ const FOLGE = {
     { ab: ['c2', 0], s: 'tv', raum: 'nacht', ohne: 1, kam: [[540, 960, 1.0], [520, 1080, 1.1]], c: {} },
     { ab: ['c3', 0], s: 'bestellt', raum: 'wohnzimmer', ohne: 1, kam: [[540, 960, 1.0], [500, 1040, 1.06]], c: { zahl: ['c3', 4] } },
     { ab: ['e1', 0], s: 'schluss', raum: 'still', ohne: 1, kam: [[540, 960, 1.0], [440, 1060, 1.08]], c: {} },
-    { ab: ['k1', 0], s: 'schluss', raum: 'still', ohne: 1, kam: [[440, 1060, 1.08], [540, 1040, 1.05]], c: { frage: ['k1', 5] } },
+    { ab: ['k1', 0], s: 'schluss', raum: 'still', ohne: 1, kam: [[440, 1060, 1.08], [540, 1040, 1.05]], c: { frage: ['k1', 2] } },
   ],
   klang: [
     [['h1', 2], 'tropfen', .6], [['h1', 6], 'vogel', .5], [['a1', 6], 'tuerzu', .7], [['a1', 11], 'klirr', .5], [['a2', 0], 'tropfen', .6], [['a2', 2], 'tropfen', .6], [['a2', 6], 'stempel', .5], [['b1', 3], 'plopp', .5], [['b1', 7], 'plopp', .5], [['b1', 8], 'plopp', .5], [['b2', 2], 'klirr', .4], [['b4', 1], 'rollen', .5], [['b4', 3], 'plopp', .4], [['b4', 'ende', -.2], 'seufzer', .4], [['b5', 'ende', .1], 'stille', .6],

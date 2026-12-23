@@ -1,0 +1,19 @@
+{
+ "titel": "Die Schlange im Mäusebrunnen",
+ "zeilen": [
+  {"id":"h1","scene":0,"text":"Sie fraß nie alle auf einmal. Sie ließ jede glauben, sie sei die Ausnahme.","hold":0.35},
+  {"id":"a1","scene":1,"text":"In einem Brunnen leben hundert Mäuse. Eines Tages kommt eine Schlange.","hold":0.25},
+  {"id":"a2","scene":1,"text":"Sie sagt: „Keine Angst. Ich nehme nur die Kranken.“","hold":0.35},
+  {"id":"b1","scene":2,"text":"Die Gesunden atmen auf. Es betrifft sie ja nicht.","hold":0.3},
+  {"id":"b2","scene":2,"text":"Dann nimmt sie nur die Langsamen. Die Schnellen nicken.","hold":0.3},
+  {"id":"b3","scene":2,"text":"Dann nur die Lauten. Die Leisen schauen weg.","hold":0.35},
+  {"id":"b4","scene":2,"text":"Zu einer sagt sie: „Dir passiert nichts. Du bist mein Liebling.“","hold":0.35},
+  {"id":"b5","scene":2,"text":"Am Ende ist nur noch der Liebling da. Und die Schlange hat Hunger.","hold":0.7},
+  {"id":"d1","scene":3,"text":"Das heißt: Teile und herrsche. Solange jeder nur an sich denkt, steht keiner auf.","hold":0.4},
+  {"id":"c1","scene":4,"text":"Er lästert über alle seine Freunde. Du lachst mit. Über dich lästert er auch.","hold":0.3},
+  {"id":"c2","scene":4,"text":"Papa schreit deinen Bruder an. Und du bist nur froh, dass du es nicht bist.","hold":0.3},
+  {"id":"c3","scene":4,"text":"Der Chef macht einen Kollegen fertig. Alle schauen auf ihre Tastatur.","hold":0.45},
+  {"id":"e1","scene":5,"text":"Eigentlich bist du noch sicher.","hold":0.4},
+  {"id":"k1","scene":6,"text":"Oder hat es heute nur einen anderen getroffen?","hold":0.5}
+ ]
+}

@@ -249,3 +249,34 @@ Er gewann jedes Rennen. Und wurde nie satt.
 Was machst du nur für dich, ganz ohne Publikum?
 
 #eigentlich #psychologie #erfolg #selbstwert #tretmühle
+
+### 61 Der Rattenpark
+Im Käfig trank sie die Droge.
+Im Park ließ sie sie fast immer stehen.
+
+Wen könntest du heute einfach mal anrufen?
+
+#eigentlich #einsamkeit #sucht #psychologie #rattenpark
+
+### 62 Die Ratte und die Katze
+Die Ratte verliebte sich in ihren Feind. Zumindest sah es so aus.
+
+Schmetterlinge oder Alarm: Woran merkst du den Unterschied?
+
+#eigentlich #psychologie #toxischeliebe #dating #nervensystem
+
+### 63 Die Schlange im Mäusebrunnen
+Sie fraß nie alle auf einmal.
+Sie ließ jede glauben, sie sei die Ausnahme.
+
+Bei wem hast du weggeschaut, weil es nicht dich traf?
+
+#eigentlich #psychologie #mobbing #manipulation #zusammenhalt
+
+### 64 Der Seeteufel
+Er biss sich an ihr fest. Und löste sich langsam auf.
+Dieses Tier gibt es wirklich.
+
+Was hast du früher geliebt, das heute keinen Platz mehr hat?
+
+#eigentlich #psychologie #beziehung #selbstliebe #tiefsee

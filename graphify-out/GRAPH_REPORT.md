@@ -1,17 +1,17 @@
 # Graph Report - ANATOMIQ  (2026-12-23)
 
 ## Corpus Check
-- 448 files · ~632,331 words
+- 454 files · ~636,281 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 4 file(s) not represented in the graph (top: (none) 2, .otf 2)
 
 ## Summary
-- 3221 nodes · 4534 edges · 307 communities (181 shown, 126 thin omitted)
-- Extraction: 98% EXTRACTED · 2% INFERRED · 0% AMBIGUOUS · INFERRED: 83 edges (avg confidence: 0.85)
+- 3242 nodes · 4551 edges · 311 communities (182 shown, 129 thin omitted)
+- Extraction: 98% EXTRACTED · 2% INFERRED · 0% AMBIGUOUS · INFERRED: 85 edges (avg confidence: 0.85)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `225acebb`
+- Built from commit: `ecc067c8`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -305,9 +305,13 @@
 - folge61/schnitt.js
 - folge61/szenen.js
 - folge62/schnitt.js
+- folge63/szenen.js
+- folge63/schnitt.js
+- folge64/szenen.js
+- folge64/schnitt.js
 
 ## God Nodes (most connected - your core abstractions)
-1. `Bildunterschriften` - 29 edges
+1. `Bildunterschriften` - 33 edges
 2. `Weitere Geschichten (ab Folge 16)` - 18 edges
 3. `el()` - 14 edges
 4. `el()` - 14 edges
@@ -333,7 +337,7 @@
 ## Import Cycles
 - None detected.
 
-## Communities (307 total, 126 thin omitted)
+## Communities (311 total, 129 thin omitted)
 
 ### Community 0 - "main.mjs"
 Cohesion: 0.11
@@ -1009,7 +1013,7 @@ Nodes (3): DU, herbst, SZENEN
 
 ### Community 243 - "Bildunterschriften"
 Cohesion: 0.06
-Nodes (30): 33 Der Tausendfüßler, 34 Der Skorpion und der Frosch, 35 Zwei Mütter, 36 Der Hecht und die Glaswand, 37 Der Rabe, der schwieg, 38 Die Python im Bett, 39 Der König und das Huhn, 40 Die Maus und die Kirschblüten (+22 more)
+Nodes (34): 33 Der Tausendfüßler, 34 Der Skorpion und der Frosch, 35 Zwei Mütter, 36 Der Hecht und die Glaswand, 37 Der Rabe, der schwieg, 38 Die Python im Bett, 39 Der König und das Huhn, 40 Die Maus und die Kirschblüten (+26 more)
 
 ### Community 248 - "folge35/szenen.js"
 Cohesion: 0.18
@@ -1059,10 +1063,14 @@ Nodes (3): konfetti(), konfettiklein(), SZENEN
 Cohesion: 0.33
 Nodes (3): JE, SH, SZENEN
 
+### Community 307 - "folge63/szenen.js"
+Cohesion: 0.33
+Nodes (3): GIFT, PL, SZENEN
+
 ## Knowledge Gaps
 - **9 isolated node(s):** `HF_HOME`, `OMNIVOICE_ANALYTICS_DISABLED`, `OMNIVOICE_DATA_DIR`, `OMNIVOICE_DEVICE`, `OMNIVOICE_DIAGNOSTICS_DISABLED` (+4 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 1925 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **126 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 1942 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **129 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
@@ -1073,11 +1081,11 @@ _Questions this graph is uniquely positioned to answer:_
   _9 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `main.mjs` be split into smaller, more focused modules?**
   _Cohesion score 0.1054421768707483 - nodes in this community are weakly interconnected._
-- **Why does `Folge 31: Der Bär und das Reh` connect `Folge 31: Der Bär und das Reh` to `Weitere Geschichten (ab Folge 16)`?**
-  _High betweenness centrality (0.001) - this node is a cross-community bridge._
+- **Why does `ausfuehren()` connect `json` to `soundfile`, `check_pubmed.py`?**
+  _High betweenness centrality (0.000) - this node is a cross-community bridge._
 - **Should `main_check.mjs` be split into smaller, more focused modules?**
   _Cohesion score 0.1054421768707483 - nodes in this community are weakly interconnected._
+- **Why does `boom()` connect `mix/sfx.py` to `numpy`?**
+  _High betweenness centrality (0.000) - this node is a cross-community bridge._
 - **Should `anabolika/web/kit.js` be split into smaller, more focused modules?**
   _Cohesion score 0.06747638326585695 - nodes in this community are weakly interconnected._
-- **Should `ref_playwright` be split into smaller, more focused modules?**
-  _Cohesion score 0.06685633001422475 - nodes in this community are weakly interconnected._
