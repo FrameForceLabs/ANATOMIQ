@@ -1,0 +1,18 @@
+{
+ "titel": "Der Igel, der nur schlief",
+ "zeilen": [
+  {"id":"h1","scene":0,"text":"Ein Kind will den Igel retten. Das bringt ihn fast um.","hold":0.4},
+  {"id":"a1","scene":1,"text":"Der Igel schläft. Sein Herz schlägt fünfmal in der Minute.","hold":0.35},
+  {"id":"a2","scene":1,"text":"Das ist echt. So kommt er durch den Winter.","hold":0.35},
+  {"id":"b1","scene":2,"text":"Da findet ihn ein Kind. Er ist ja ganz kalt!","hold":0.35},
+  {"id":"b2","scene":2,"text":"Es hebt ihn hoch. Zwanzig Schläge. Fünfzig.","hold":0.35},
+  {"id":"b3","scene":2,"text":"Es trägt ihn ins Warme. Hundert. Zweihundert. Er ist wach.","hold":0.35},
+  {"id":"b4","scene":2,"text":"Dabei verbrennt er das Fett, das bis März reichen sollte.","hold":0.6},
+  {"id":"c1","scene":3,"text":"Die Oma bringt ihn zurück. Und legt das Laub wieder über ihn.","hold":0.5},
+  {"id":"d1","scene":4,"text":"Deine Freundin meldet sich nicht. Sie schreibt: Ich brauche Ruhe.","hold":0.35},
+  {"id":"d2","scene":4,"text":"Du klingelst trotzdem. Mit Kuchen. Du willst sie aufmuntern.","hold":0.35},
+  {"id":"d3","scene":4,"text":"Sie macht auf und lächelt. Danach ist sie noch müder.","hold":0.5},
+  {"id":"e1","scene":5,"text":"Eigentlich hätte sie nur jemanden gebraucht, der das Laub zurücklegt.","hold":0.5},
+  {"id":"k1","scene":6,"text":"Wem reicht heute ein einfaches: Ich bin da?","hold":0.7}
+ ]
+}

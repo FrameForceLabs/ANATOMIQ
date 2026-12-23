@@ -1,0 +1,19 @@
+{
+ "titel": "Der Sprung, den es nie gab",
+ "zeilen": [
+  {"id":"h1","scene":0,"text":"Alle sagen, sie sind gesprungen. Dabei hat sie jemand geworfen.","hold":0.4},
+  {"id":"a1","scene":1,"text":"Lemminge. Du kennst die Geschichte: Sie stürzen sich von der Klippe.","hold":0.35},
+  {"id":"a2","scene":1,"text":"Neunzehnhundertachtundfünfzig zeigt es ein Film. Er bekommt einen Oscar.","hold":0.35},
+  {"id":"b1","scene":2,"text":"Fünfundzwanzig Jahre später fragt ein Reporter nach.","hold":0.35},
+  {"id":"b2","scene":2,"text":"Die Tiere lebten dort gar nicht. Sie waren gekauft.","hold":0.35},
+  {"id":"b3","scene":2,"text":"Ein Meer gab es dort auch nicht.","hold":0.35},
+  {"id":"b4","scene":2,"text":"Und keiner ist gesprungen. Man hat sie geworfen.","hold":0.8},
+  {"id":"c1","scene":3,"text":"Aber die falsche Geschichte war schneller. Bis heute lacht jeder über Lemminge.","hold":0.5},
+  {"id":"d1","scene":4,"text":"In deiner Familie bist du die Schwierige.","hold":0.35},
+  {"id":"d2","scene":4,"text":"Weihnachten vor zwölf Jahren. Du bist vom Tisch aufgestanden und gegangen.","hold":0.35},
+  {"id":"d3","scene":4,"text":"Das erzählen sie jedes Jahr. Und alle lachen.","hold":0.35},
+  {"id":"d4","scene":4,"text":"Was jemand vorher zu dir gesagt hat, erzählt keiner.","hold":0.5},
+  {"id":"e1","scene":5,"text":"Eigentlich bist du nie gesprungen.","hold":0.5},
+  {"id":"k1","scene":6,"text":"Wer hat dich gestoßen und erzählt es anders?","hold":0.7}
+ ]
+}

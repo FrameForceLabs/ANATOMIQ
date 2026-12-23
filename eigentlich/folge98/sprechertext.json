@@ -1,0 +1,18 @@
+{
+ "titel": "Das rote Kleid",
+ "zeilen": [
+  {"id":"h1","scene":0,"text":"Vierzig Jahre hängt das Kleid im Schrank. Das Preisschild ist noch dran.","hold":0.4},
+  {"id":"a1","scene":1,"text":"Eine Geschichte. Oma kauft ein rotes Kleid. Für einen besonderen Tag.","hold":0.35},
+  {"id":"a2","scene":1,"text":"Jahr eins. Ein Geburtstag. Sie sagt: Dafür ist es zu schade.","hold":0.35},
+  {"id":"b1","scene":2,"text":"Jahr zehn. Eine Hochzeit. Sie sagt: Vielleicht beim nächsten Mal.","hold":0.35},
+  {"id":"b2","scene":2,"text":"Jahr zwanzig. Opa fragt: Ziehst du es heute an? Ach, morgen.","hold":0.35},
+  {"id":"b3","scene":2,"text":"Jahr dreißig. Opa fragt nicht mehr.","hold":0.9},
+  {"id":"b4","scene":2,"text":"Jahr vierzig. Ihre Enkelin räumt den Schrank aus.","hold":0.35},
+  {"id":"c1","scene":3,"text":"Sie schneidet das Preisschild ab. Und geht im Kleid Brot kaufen.","hold":0.6},
+  {"id":"d1","scene":4,"text":"Bei dir steht das gute Geschirr ganz hinten im Schrank.","hold":0.35},
+  {"id":"d2","scene":4,"text":"Die teure Kerze hast du nie angezündet.","hold":0.35},
+  {"id":"d3","scene":4,"text":"Du sagst: Das hebe ich mir auf.","hold":0.5},
+  {"id":"e1","scene":5,"text":"Eigentlich war der besondere Tag jedes Mal schon da.","hold":0.5},
+  {"id":"k1","scene":6,"text":"Was ziehst du morgen einfach an?","hold":0.7}
+ ]
+}

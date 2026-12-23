@@ -1,0 +1,19 @@
+{
+ "titel": "Es stellt sich nicht tot",
+ "zeilen": [
+  {"id":"h1","scene":0,"text":"Es liegt da wie tot. Und kann nichts dagegen tun.","hold":0.4},
+  {"id":"a1","scene":1,"text":"Das ist echt. Ein Fuchs steht vor einem Opossum.","hold":0.35},
+  {"id":"a2","scene":1,"text":"Es will weglaufen. Da kippt es einfach um.","hold":0.5},
+  {"id":"b1","scene":2,"text":"Minute eins. Die Augen sind offen. Die Zunge hängt heraus.","hold":0.35},
+  {"id":"b2","scene":2,"text":"Sein Herz schlägt fast nur noch halb so schnell.","hold":0.35},
+  {"id":"b3","scene":2,"text":"Der Fuchs stupst es an. Es bekommt alles mit.","hold":0.35},
+  {"id":"b4","scene":2,"text":"Minute zehn. Der Fuchs verliert die Lust und geht.","hold":0.35},
+  {"id":"b5","scene":2,"text":"Minute vierzig. Ein Ohr zuckt. Dann steht es auf.","hold":0.5},
+  {"id":"c1","scene":3,"text":"Es hat sich das nicht ausgesucht. Sein Körper hat entschieden.","hold":0.5},
+  {"id":"d1","scene":4,"text":"Damals ist dir jemand zu nah gekommen.","hold":0.35},
+  {"id":"d2","scene":4,"text":"Du wolltest etwas sagen. Es kam kein Wort.","hold":0.35},
+  {"id":"d3","scene":4,"text":"Seit Jahren fragst du dich: Warum habe ich nichts getan?","hold":0.6},
+  {"id":"e1","scene":5,"text":"Eigentlich hat dein Körper etwas getan. Er hat dich da durchgebracht.","hold":0.6},
+  {"id":"k1","scene":6,"text":"Wer sollte das heute hören?","hold":0.7}
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "titel": "Das Chamäleon versteckt sich nicht",
+ "zeilen": [
+  {"id":"h1","scene":0,"text":"Alle denken, es versteckt sich. Dabei gibt es gerade auf.","hold":0.4},
+  {"id":"a1","scene":1,"text":"Das ist echt. Zwei Chamäleons treffen sich auf einem Ast.","hold":0.35},
+  {"id":"a2","scene":1,"text":"Beide leuchten. Gelb. Grün. Keiner will weichen.","hold":0.35},
+  {"id":"b1","scene":2,"text":"Der eine wird immer heller. Er kommt näher.","hold":0.35},
+  {"id":"b2","scene":2,"text":"Der andere verliert seine Farbe. Achtzig Prozent. Fünfzig.","hold":0.35},
+  {"id":"b3","scene":2,"text":"Zwanzig. Jetzt ist er dunkelbraun. Das heißt: Ich gebe auf.","hold":0.5},
+  {"id":"b4","scene":2,"text":"Ein Mann am Zaun sagt: Schau, wie gut es sich versteckt.","hold":0.35},
+  {"id":"c1","scene":3,"text":"Er schaut genau hin. Und sieht nichts.","hold":0.5},
+  {"id":"d1","scene":4,"text":"Dein Freund trägt seit Wochen nur den grauen Pullover.","hold":0.35},
+  {"id":"d2","scene":4,"text":"Er lacht seltener. Er sagt: Bin nur müde.","hold":0.35},
+  {"id":"d3","scene":4,"text":"Alle sagen: Er ist halt ein ruhiger Typ.","hold":0.5},
+  {"id":"e1","scene":5,"text":"Eigentlich zeigt er es dir die ganze Zeit.","hold":0.5},
+  {"id":"k1","scene":6,"text":"Wer ist bei dir in letzter Zeit blasser geworden?","hold":0.7}
+ ]
+}

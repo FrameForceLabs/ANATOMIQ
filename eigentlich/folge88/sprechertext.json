@@ -1,0 +1,18 @@
+{
+ "titel": "Der Käfer und die Sterne",
+ "zeilen": [
+  {"id":"h1","scene":0,"text":"Er rollt Mist durch die Nacht. Und schaut dabei zu den Sternen.","hold":0.4},
+  {"id":"a1","scene":1,"text":"Das ist echt. In Südafrika rollt ein Käfer seine Kugel weg.","hold":0.35},
+  {"id":"a2","scene":1,"text":"Er muss geradeaus. Sonst klauen ihm andere die Kugel.","hold":0.35},
+  {"id":"b1","scene":2,"text":"Forscher setzen ihm eine kleine Kappe auf. Kein Himmel mehr.","hold":0.35},
+  {"id":"b2","scene":2,"text":"Er rollt nach links. Nach rechts. Im Kreis.","hold":0.35},
+  {"id":"b3","scene":2,"text":"Dieselbe Kugel. Dieselbe Kraft. Er kommt nicht an.","hold":0.5},
+  {"id":"b4","scene":2,"text":"Kappe ab. Über ihm leuchtet die Milchstraße.","hold":0.35},
+  {"id":"c1","scene":3,"text":"Und er rollt einfach geradeaus.","hold":0.5},
+  {"id":"d1","scene":4,"text":"Aufstehen. Arbeit. Wäsche. Rechnungen. Schlafen.","hold":0.35},
+  {"id":"d2","scene":4,"text":"Du fragst dich: Wozu mache ich das alles?","hold":0.35},
+  {"id":"d3","scene":4,"text":"Dann klebt deine Tochter ein Bild an den Kühlschrank. Für Mama.","hold":0.5},
+  {"id":"e1","scene":5,"text":"Eigentlich ist alles wie gestern. Nur schaust du wieder hoch.","hold":0.5},
+  {"id":"k1","scene":6,"text":"Was ist dein heller Streifen am Himmel?","hold":0.7}
+ ]
+}

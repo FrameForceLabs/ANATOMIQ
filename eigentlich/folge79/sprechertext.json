@@ -1,0 +1,19 @@
+{
+ "titel": "Das Licht im Gesicht",
+ "zeilen": [
+  {"id":"h1","scene":0,"text":"Das Auto rast auf das Reh zu. Es bleibt einfach stehen.","hold":0.4},
+  {"id":"a1","scene":1,"text":"Das ist echt. Nachts sind Rehaugen ganz weit offen.","hold":0.35},
+  {"id":"a2","scene":1,"text":"Im Dunkeln sehen sie damit fast alles.","hold":0.35},
+  {"id":"b1","scene":2,"text":"Hundert Meter. Zwei Lichter tauchen auf. Viel zu hell.","hold":0.35},
+  {"id":"b2","scene":2,"text":"Siebzig Meter. Alles wird weiß.","hold":0.35},
+  {"id":"b3","scene":2,"text":"Fünfzig Meter. Links oder rechts? Es weiß es nicht.","hold":0.35},
+  {"id":"b4","scene":2,"text":"Dreißig Meter. Er hupt. Er ruft: Lauf doch!","hold":0.5},
+  {"id":"b5","scene":2,"text":"Zehn Meter. Da macht er das Licht aus.","hold":0.6},
+  {"id":"c1","scene":3,"text":"Es sieht wieder etwas. Und springt in den Wald.","hold":0.35},
+  {"id":"d1","scene":4,"text":"Dein Sohn sitzt an Mathe. Du sagst: Das ist doch einfach.","hold":0.35},
+  {"id":"d2","scene":4,"text":"Er sagt nichts. Du wirst lauter. Er starrt aufs Blatt.","hold":0.35},
+  {"id":"d3","scene":4,"text":"Du denkst: Er will einfach nicht.","hold":0.5},
+  {"id":"e1","scene":5,"text":"Eigentlich sieht er gar nichts mehr. Nur noch dich.","hold":0.5},
+  {"id":"k1","scene":6,"text":"Bei wem könntest du heute das Licht ausmachen?","hold":0.7}
+ ]
+}

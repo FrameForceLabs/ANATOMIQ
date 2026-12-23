@@ -1,17 +1,17 @@
 # Graph Report - ANATOMIQ  (2026-12-23)
 
 ## Corpus Check
-- 454 files · ~636,281 words
+- 542 files · ~703,913 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 4 file(s) not represented in the graph (top: (none) 2, .otf 2)
 
 ## Summary
-- 3242 nodes · 4551 edges · 311 communities (182 shown, 129 thin omitted)
-- Extraction: 98% EXTRACTED · 2% INFERRED · 0% AMBIGUOUS · INFERRED: 85 edges (avg confidence: 0.85)
+- 3530 nodes · 4817 edges · 395 communities (185 shown, 210 thin omitted)
+- Extraction: 98% EXTRACTED · 2% INFERRED · 0% AMBIGUOUS · INFERRED: 86 edges (avg confidence: 0.85)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `ecc067c8`
+- Built from commit: `4a01348d`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -284,7 +284,7 @@
 - folge49/schnitt.js
 - folge50/schnitt.js
 - folge50/szenen.js
-- check_dossiers.py
+- tiere8.js
 - folge58/szenen.js
 - folge53/szenen.js
 - folge60/szenen.js
@@ -309,12 +309,96 @@
 - folge63/schnitt.js
 - folge64/szenen.js
 - folge64/schnitt.js
+- tiere7.js
+- Geschichten 65 bis 100 (gebaut nach den Zahlen der ersten Videos)
+- folge67/szenen.js
+- folge86/szenen.js
+- folge71/szenen.js
+- folge76/szenen.js
+- folge77/szenen.js
+- folge87/szenen.js
+- folge68/szenen.js
+- folge69/szenen.js
+- folge72/szenen.js
+- folge74/szenen.js
+- folge79/szenen.js
+- folge81/szenen.js
+- folge82/szenen.js
+- folge84/szenen.js
+- folge88/szenen.js
+- folge65/szenen.js
+- folge66/szenen.js
+- folge67/schnitt.js
+- folge70/szenen.js
+- folge73/schnitt.js
+- folge73/szenen.js
+- folge75/szenen.js
+- folge78/szenen.js
+- folge80/szenen.js
+- folge83/szenen.js
+- folge85/szenen.js
+- folge65/schnitt.js
+- folge66/schnitt.js
+- folge68/schnitt.js
+- folge69/schnitt.js
+- folge70/schnitt.js
+- folge71/schnitt.js
+- folge72/schnitt.js
+- folge74/schnitt.js
+- folge75/schnitt.js
+- folge76/schnitt.js
+- folge77/schnitt.js
+- folge78/schnitt.js
+- folge79/schnitt.js
+- folge80/schnitt.js
+- folge81/schnitt.js
+- folge82/schnitt.js
+- folge83/schnitt.js
+- folge84/schnitt.js
+- folge85/schnitt.js
+- folge86/schnitt.js
+- folge87/schnitt.js
+- folge88/schnitt.js
+- IDEEN_101_200.md
+- 65 Das gefrorene Herz
+- 66 Der Vater im Eis
+- 67 Der Sprung, den es nie gab
+- 68 Das falsche Licht
+- 69 Der Kreis der Ameisen
+- 70 Die dritte Nacht
+- 71 Was die Eidechse zurücklässt
+- 72 Der Vogel und die Wunde
+- 73 Der Hund und der Postbote
+- 74 Der Baum und der Draht
+- 75 Dreizehntausend Kilometer
+- 76 Die auf dem Hügel
+- 77 Der letzte Halm
+- 78 Es stellt sich nicht tot
+- 79 Das Licht im Gesicht
+- 80 Dreißig Männer an Deck
+- 81 Der Baum in der Schale
+- 84 Das Chamäleon versteckt sich nicht
+- 85 Die vergessene Nuss
+- 86 Das Telefon ohne Kabel
+- 87 Der Vogel, der schrie
+- 88 Der Käfer und die Sterne
+- 89 Der Igel, der nur schlief
+- 90 Neun Tage im Wasser
+- 91 Der Hund ohne Aufgabe
+- 92 Zehn Jahre rudern
+- 93 Die Gans und der Gummistiefel
+- 94 Die große Schere
+- 95 Der Kopf im Sand
+- 96 Der Biber und das Rauschen
+- 97 Alle wussten es
+- 98 Das rote Kleid
+- 99 Ich halte dich fest
 
 ## God Nodes (most connected - your core abstractions)
-1. `Bildunterschriften` - 33 edges
-2. `Weitere Geschichten (ab Folge 16)` - 18 edges
-3. `el()` - 14 edges
-4. `el()` - 14 edges
+1. `Geschichten 65 bis 100 (gebaut nach den Zahlen der ersten Videos)` - 39 edges
+2. `Bildunterschriften` - 33 edges
+3. `Weitere Geschichten (ab Folge 16)` - 18 edges
+4. `g8()` - 16 edges
 5. `el()` - 14 edges
 6. `el()` - 14 edges
 7. `el()` - 14 edges
@@ -337,7 +421,7 @@
 ## Import Cycles
 - None detected.
 
-## Communities (311 total, 129 thin omitted)
+## Communities (395 total, 210 thin omitted)
 
 ### Community 0 - "main.mjs"
 Cohesion: 0.11
@@ -432,8 +516,8 @@ Cohesion: 0.11
 Nodes (22): author, dependencies, @fontsource/ibm-plex-mono@^5.3.2, @fontsource/ibm-plex-sans-condensed@^5.3.1, @fontsource/ibm-plex-serif@^5.3.1, @ibm/plex-mono@^2.5.0, @ibm/plex-sans-condensed@^3.0.0, @ibm/plex-serif@^2.0.0 (+14 more)
 
 ### Community 28 - "json"
-Cohesion: 0.12
-Nodes (9): ausfuehren(), _get(), modelle(), verfuegbar(), load(), load(), load(), epmc() (+1 more)
+Cohesion: 0.09
+Nodes (13): ausfuehren(), _get(), modelle(), verfuegbar(), check_dossier(), load(), main(), texts() (+5 more)
 
 ### Community 29 - "stimme.py"
 Cohesion: 0.16
@@ -441,7 +525,7 @@ Nodes (13): asr(), cap_words(), chain(), hint_ok(), line(), norm(), recognizer()
 
 ### Community 30 - "json"
 Cohesion: 0.12
-Nodes (9): lufs(), run(), run(), run(), run(), run(), run(), run() (+1 more)
+Nodes (10): lufs(), run(), run(), run(), run(), run(), run(), run() (+2 more)
 
 ### Community 31 - "ref_path"
 Cohesion: 0.11
@@ -460,8 +544,8 @@ Cohesion: 0.15
 Nodes (10): agent(), { chromium }, close(), fs, log, open(), serve, src (+2 more)
 
 ### Community 35 - "soundfile"
-Cohesion: 0.15
-Nodes (12): f0(), load(), f0(), load(), f0(), load(), f0(), load() (+4 more)
+Cohesion: 0.12
+Nodes (13): datei(), f0(), load(), f0(), load(), f0(), load(), f0() (+5 more)
 
 ### Community 37 - "anabolika/audio/sfx.py"
 Cohesion: 0.29
@@ -532,8 +616,8 @@ Cohesion: 0.18
 Nodes (7): { chromium }, fs, log, open(), src, tab(), wait()
 
 ### Community 54 - "geruest.py"
-Cohesion: 0.12
-Nodes (5): datei(), fit(), word_vars(), run(), norm()
+Cohesion: 0.17
+Nodes (3): fit(), word_vars(), run()
 
 ### Community 55 - "Fünf Geschichten (Folge 4 bis 8)"
 Cohesion: 0.09
@@ -668,7 +752,7 @@ Cohesion: 0.67
 Nodes (3): build(), Marrow(), ROWS8
 
 ### Community 116 - "pruefen.py"
-Cohesion: 0.24
+Cohesion: 0.23
 Nodes (7): jload(), norm(), probe(), run(), score(), zahl(), zahlen()
 
 ### Community 118 - "Datenbank"
@@ -1047,9 +1131,9 @@ Nodes (3): KOENIG, krone, SZENEN
 Cohesion: 0.29
 Nodes (3): FARBEN, HAUPT, SZENEN
 
-### Community 286 - "check_dossiers.py"
-Cohesion: 0.27
-Nodes (4): check_dossier(), load(), main(), texts()
+### Community 286 - "tiere8.js"
+Cohesion: 0.07
+Nodes (22): ast8(), beine8(), biber(), bonsai8(), chamaeleon(), eichhorn(), eisbaer(), esel() (+14 more)
 
 ### Community 287 - "folge58/szenen.js"
 Cohesion: 0.25
@@ -1067,10 +1151,22 @@ Nodes (3): JE, SH, SZENEN
 Cohesion: 0.33
 Nodes (3): GIFT, PL, SZENEN
 
+### Community 311 - "tiere7.js"
+Cohesion: 0.13
+Nodes (8): ameise(), auge7(), eidechse(), erdmann(), fledermaus(), nashorn(), pinguin(), storch()
+
+### Community 312 - "Geschichten 65 bis 100 (gebaut nach den Zahlen der ersten Videos)"
+Cohesion: 0.20
+Nodes (9): 100 Bildunterschrift, 100 Der Kern, 82 Bildunterschrift, 82 Das Gesicht, das alle hassen, 83 Bildunterschrift, 83 Die Motte will nicht zum Licht, Aufbau ab Folge 65, Geschichten 65 bis 100 (gebaut nach den Zahlen der ersten Videos) (+1 more)
+
+### Community 313 - "folge67/szenen.js"
+Cohesion: 0.29
+Nodes (4): baum67, faelltL(), lemming(), SZENEN
+
 ## Knowledge Gaps
 - **9 isolated node(s):** `HF_HOME`, `OMNIVOICE_ANALYTICS_DISABLED`, `OMNIVOICE_DATA_DIR`, `OMNIVOICE_DEVICE`, `OMNIVOICE_DIAGNOSTICS_DISABLED` (+4 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 1942 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **129 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 2134 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **210 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
@@ -1081,11 +1177,11 @@ _Questions this graph is uniquely positioned to answer:_
   _9 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `main.mjs` be split into smaller, more focused modules?**
   _Cohesion score 0.1054421768707483 - nodes in this community are weakly interconnected._
-- **Why does `ausfuehren()` connect `json` to `soundfile`, `check_pubmed.py`?**
+- **Why does `Geschichten 65 bis 100 (gebaut nach den Zahlen der ersten Videos)` connect `Geschichten 65 bis 100 (gebaut nach den Zahlen der ersten Videos)` to `65 Das gefrorene Herz`, `66 Der Vater im Eis`, `67 Der Sprung, den es nie gab`, `68 Das falsche Licht`, `69 Der Kreis der Ameisen`, `70 Die dritte Nacht`, `71 Was die Eidechse zurücklässt`, `72 Der Vogel und die Wunde`, `73 Der Hund und der Postbote`, `74 Der Baum und der Draht`, `75 Dreizehntausend Kilometer`, `76 Die auf dem Hügel`, `77 Der letzte Halm`, `78 Es stellt sich nicht tot`, `79 Das Licht im Gesicht`, `80 Dreißig Männer an Deck`, `81 Der Baum in der Schale`, `84 Das Chamäleon versteckt sich nicht`, `85 Die vergessene Nuss`, `86 Das Telefon ohne Kabel`, `87 Der Vogel, der schrie`, `88 Der Käfer und die Sterne`, `89 Der Igel, der nur schlief`, `90 Neun Tage im Wasser`, `91 Der Hund ohne Aufgabe`, `92 Zehn Jahre rudern`, `93 Die Gans und der Gummistiefel`, `94 Die große Schere`, `95 Der Kopf im Sand`, `96 Der Biber und das Rauschen`, `97 Alle wussten es`, `98 Das rote Kleid`, `99 Ich halte dich fest`?**
   _High betweenness centrality (0.000) - this node is a cross-community bridge._
 - **Should `main_check.mjs` be split into smaller, more focused modules?**
   _Cohesion score 0.1054421768707483 - nodes in this community are weakly interconnected._
-- **Why does `boom()` connect `mix/sfx.py` to `numpy`?**
-  _High betweenness centrality (0.000) - this node is a cross-community bridge._
 - **Should `anabolika/web/kit.js` be split into smaller, more focused modules?**
   _Cohesion score 0.06747638326585695 - nodes in this community are weakly interconnected._
+- **Should `ref_playwright` be split into smaller, more focused modules?**
+  _Cohesion score 0.06685633001422475 - nodes in this community are weakly interconnected._

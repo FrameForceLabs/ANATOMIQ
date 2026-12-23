@@ -1,0 +1,18 @@
+{
+ "titel": "Der Biber und das Rauschen",
+ "zeilen": [
+  {"id":"h1","scene":0,"text":"Der Biber baut einen Damm. Aber da ist gar kein Wasser.","hold":0.4},
+  {"id":"a1","scene":1,"text":"Das ist echt. Ein Forscher stellt einen Lautsprecher auf den Boden.","hold":0.35},
+  {"id":"a2","scene":1,"text":"Es rauscht. Wie Wasser. Aber nur vom Band.","hold":0.35},
+  {"id":"b1","scene":2,"text":"Ast eins. Er fängt sofort an zu bauen.","hold":0.35},
+  {"id":"b2","scene":2,"text":"Ast zehn. Kein Fluss. Kein Loch. Egal.","hold":0.35},
+  {"id":"b3","scene":2,"text":"Daneben läuft ein echtes Rohr aus. Ganz leise. Er bleibt am Lautsprecher.","hold":0.5},
+  {"id":"b4","scene":2,"text":"Ast dreißig. Alles ist zugebaut. Er hat nur das Rauschen gehört.","hold":0.6},
+  {"id":"d1","scene":3,"text":"Er schreibt dir: Ok. Mit Punkt.","hold":0.35},
+  {"id":"d2","scene":3,"text":"In deinem Kopf rauscht es. Ist er sauer?","hold":0.35},
+  {"id":"d3","scene":3,"text":"Du schreibst drei Nachrichten. Du entschuldigst dich. Für nichts.","hold":0.5},
+  {"id":"d4","scene":3,"text":"Er schreibt: Hä? War nur im Auto.","hold":0.6},
+  {"id":"e1","scene":4,"text":"Eigentlich war da nie ein Loch. Nur ein altes Geräusch.","hold":0.5},
+  {"id":"k1","scene":5,"text":"Bei welchem Geräusch fängst du sofort an zu bauen?","hold":0.7}
+ ]
+}

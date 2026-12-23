@@ -1,0 +1,19 @@
+{
+ "titel": "Der letzte Halm",
+ "zeilen": [
+  {"id":"h1","scene":0,"text":"Der Esel bricht unter einem Strohhalm zusammen. Der Halm wiegt nichts.","hold":0.4},
+  {"id":"a1","scene":1,"text":"Auf einem Hof lebt ein Esel, der nie Nein sagt.","hold":0.35},
+  {"id":"a2","scene":1,"text":"Montag. Zwanzig Kilo Holz. Er trägt sie.","hold":0.35},
+  {"id":"b1","scene":2,"text":"Dienstag. Vierzig Kilo. Der Bauer sagt: Du bist so stark.","hold":0.35},
+  {"id":"b2","scene":2,"text":"Mittwoch. Achtzig Kilo. Seine Beine zittern. Er sagt nichts.","hold":0.35},
+  {"id":"b3","scene":2,"text":"Donnerstag. Hundert Kilo. Alle legen schnell noch etwas dazu.","hold":0.35},
+  {"id":"b4","scene":2,"text":"Freitag. Ein Kind legt einen Halm oben drauf.","hold":0.6},
+  {"id":"b5","scene":2,"text":"Der Esel bricht zusammen. Alle schauen auf das Kind.","hold":0.35},
+  {"id":"c1","scene":3,"text":"Der Bauer sagt: So ein Theater wegen einem Halm.","hold":0.5},
+  {"id":"d1","scene":4,"text":"Du stehst in der Küche. Einer fragt: Wo ist meine Tasse?","hold":0.35},
+  {"id":"d2","scene":4,"text":"Und du fängst an zu weinen. Wegen einer Tasse.","hold":0.35},
+  {"id":"d3","scene":4,"text":"Alle schauen dich an. So ein Theater.","hold":0.5},
+  {"id":"e1","scene":5,"text":"Eigentlich hat keiner gefragt, was vorher schon auf dir lag.","hold":0.5},
+  {"id":"k1","scene":6,"text":"Was trägst du gerade, von dem keiner weiß?","hold":0.7}
+ ]
+}
