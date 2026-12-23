@@ -3,7 +3,7 @@ const { chromium } = require('playwright'), { spawn } = require('child_process')
 const [ordner, was, ziel, ...rest] = process.argv.slice(2), FPS = 30;
 const url = 'file://' + path.join(__dirname, 'index.html') + '?folge=' + encodeURIComponent(path.relative(__dirname, path.resolve(ordner)));
 const seite = async (skala = 1) => { const b = await chromium.launch(), pg = await b.newPage({ viewport: { width: 1080, height: 1920 }, deviceScaleFactor: skala });
-  pg.on('pageerror', e => { console.log('[Fehler]', e.message); process.exitCode = 1; }); await pg.goto(url); await pg.waitForFunction(() => window.READY === true, null, { timeout: 30000 }); return { b, pg }; };
+  pg.on('pageerror', e => { console.log('[Fehler]', e.message); process.exitCode = 1; }); await pg.goto(url); await pg.waitForFunction(() => window.READY === true, null, { timeout: 12000 }); return { b, pg }; };
 const lauf = (args, stdin) => { const p = spawn('ffmpeg', ['-y', '-v', 'error', ...args], { stdio: [stdin ? 'pipe' : 'ignore', 'inherit', 'inherit'] }); p.ende = new Promise((ok, nein) => p.on('close', c => c ? nein(new Error('ffmpeg ' + c)) : ok())); return p; };
 (async () => {
   if (was === 'klang') { const { b, pg } = await seite(); fs.writeFileSync(ziel, JSON.stringify(await pg.evaluate(() => KLANG))); return b.close(); }

@@ -1,0 +1,59 @@
+// Folge 23 „Der Brief in der Schublade“. Derselbe Umschlag geht durch alle Szenen; am Ende gibt es zwei davon.
+const ab = (c, k) => c[k] === undefined ? -1 : c[k], SZENEN = {};
+const SIE0 = { haut: TON.hell, haar: 'lang', haarfarbe: '#5A3424', top: '#3F8F7A', topD: '#2C6A5A', kragen: '#F2E4C8', hose: '#4A3E5E', hoseD: '#362C48', schuh: '#2A2028' };
+const SIE = j => ({ ...SIE0, haarfarbe: j >= 17 ? '#B9A9A0' : j >= 11 ? '#8A6A5A' : '#5A3424', ...(j >= 17 ? { top: '#4A4458', topD: '#343044', kragen: '#D9D4DC' } : j >= 11 ? { top: '#C7604E', topD: '#9E4638' } : {}) });
+const ER = { haut: TON.hell, haar: 'kurz', haarfarbe: '#5A3424', top: '#5E7AB8', topD: '#435A8E', kragen: '#435A8E', hose: '#4A4650', hoseD: '#36333C', schuh: '#3A2A28' };
+const S = '#171B33';
+const umschlag = (x, y, w, s, name = 'Jonas', f = '#FBF3DE', alt = 0) => gruppe(`translate(${x},${y}) rotate(${w}) scale(${s})`, kasten(-230, -140, 460, 280, 10, f) + strich('M-222,-132 L0,30 L222,-132', '#CDBf9A', 7) + text(-20, 92, name, 64, '#3A3050', mitte) + (alt === 9 ? '' : kasten(136, 34, 68, 82, 4, alt ? '#C9C2B4' : '#D8604E') + kreis(170, 75, 18, alt ? '#E9E4DA' : '#FFE9C4', 0)));
+const kommode = (x, y, s, auf = 0, f = '#A8703E', d = '#7E4E28', brief = '') => gruppe(`translate(${x},${y}) scale(${s})`, kasten(-220, -420, 440, 420, 12, f) + kasten(-190, -200, 380, 80, 8, d) + kasten(-190, -100, 380, 80, 8, d) + kreis(0, -160, 13, '#E8C878') + kreis(0, -60, 13, '#E8C878') + (auf > .05 ? kasten(-190, -390, 380, 150, 8, '#3E2616') + brief : '') + kasten(-196 - 8 * auf, -390 + 96 * auf, 392 + 16 * auf, 150 - 10 * auf, 8, farbmisch(d, '#C98A52', auf)) + kreis(0, -312 + 92 * auf, 14, '#E8C878'));
+const stube = (j, inhalt = '') => zimmer(j >= 17 ? { oben: '#8A94A8', unten: '#B4AEB0', boden: '#6A6068', by: 1440, l: [420, 560, 560], lf: '#fff', la: .5, id: 'st' } : j >= 11 ? { oben: '#D8E2D0', unten: '#D8C8A0', boden: '#9A7A58', by: 1440, l: [420, 560, 600], id: 'st' } : { oben: '#F2DDB0', unten: '#E2B888', boden: '#9A6A46', by: 1440, l: [420, 560, 600], id: 'st' }, inhalt);
+// Sie an der Kommode; zu = Schublade schließt, halt = Umschlag in der Hand
+SZENEN.schublade = (t, c) => {
+  const j = c.j || 0, m = c.frage ? { mono: S, kragen: '' } : {}; kontur(c.frage ? S : '#2A2036'); const zu = ab(c, 'zu'), auf = c.auf !== undefined ? weich(0, .5, ab(c, 'auf')) : zu > 0 ? 1 - weich(.5, .9, zu) : 1, rein = zu > 0 ? weich(0, .5, zu) : c.auf !== undefined ? 1 - weich(.5, 1.1, ab(c, 'auf')) : 0, s = ab(c, 'sagt');
+  const z = c.frage ? zimmer({ oben: '#4A3E78', unten: '#E89A7A', boden: S, by: 1440, l: [760, 800, 520], lf: '#FFD98A' }) : stube(j, c.kisten ? '' : kasten(640, 430, 260, 300, 8, '#7E4E28') + kasten(664, 454, 212, 252, 4, '#CFE0E8') + kreis(730, 590, 34, TON.hell.f) + kreis(810, 590, 34, TON.hell.f) + pfad('M690,700 C690,630 770,630 770,700Z', '#3F8F7A') + pfad('M770,700 C770,630 850,630 850,700Z', '#5E7AB8'));
+  const px = misch(560, 770, rein), py = misch(1010, 1190, rein);
+  return { defs: z.defs, bild: z.bild + kommode(790, 1560, 1.05, auf, c.frage ? S : undefined, c.frage ? S : undefined) + (c.kein || (rein > .95 && c.auf === undefined) ? '' : c.frage ? kasten(500, 960, 170, 104, 6, '#FFE27A', 0) : umschlag(px, py, -8 + 8 * rein, .42 - .06 * rein, 'Jonas', undefined, j >= 5)) + (auf > .05 && rein > .3 && !c.frage ? kasten(790 - 206 * 1.05, 1560 - (390 - 96 * auf) * 1.05, 412 * 1.05, 146, 8, farbmisch('#7E4E28', '#C98A52', auf)) + kreis(790, 1560 - 220 * 1.05, 14, '#E8C878') : '')
+    + person({ ...SIE(j), ...m, x: 290, y: 1580, s: 1.0, nick: 16, auge: blinzelt(t) ? 'zu' : 'offen', braue: s > 0 || c.sorge ? 'sorge' : '', mund: redet(t, s > 0 && s < (c.lang || .8)) ? 'auf' : 'ernst', armVorn: { p: [[-8, -350], [90, -270], [misch(230, 300, rein), misch(-340, -230, rein)]], w: 72 } })
+    + (s > 0 ? sprech(s, { x: c.lang ? 120 : 200, y: 385, w: c.lang ? 560 : 400, z: c.lang ? ['Er meldet sich', 'ja auch nicht.'] : ['Morgen.'], tx: 340, gr: c.lang ? 54 : 66 }) : '') };
+};
+// Der Brief groß; offen = Blatt mit den vier Wörtern
+SZENEN.brief = (t, c) => {
+  kontur('#2A2036'); const u = ab(c, 'los'), n = c.n === undefined ? 4 : c.n, W = ['Es', 'tut', 'mir', 'leid.'], er = c.er;
+  return { defs: verlauf('bt', er ? [[0, '#6A7488'], [1, '#3E4658']] : [[0, '#9A6A42'], [1, '#6E4628']]) + schein('bl', '#FFE9C0', .8), bild: `<rect width="1080" height="1920" fill="url(#bt)"/>${licht('bl', 540, 760, 720)}${c.umschlag ? umschlag(540, 1290, 4, 1.35, er ? 'Miriam' : 'Jonas', undefined, 0) : gruppe(`rotate(${er ? 3 : -3} 540 900)`, kasten(170, 420, 740, 960, 10, '#FFFBEC') + W.map((w, i) => u - i * .28 > 0 ? text(300 + (i % 2) * 230 - (i > 1 ? 10 : 0), i < 2 ? 660 : 780, '', 1, '#000') : '').join('') + `<text x="540" y="700" ${mitte} font-size="96" font-weight="800" ${er ? 'font-style="italic"' : ''} fill="${er ? '#2E4A86' : '#3A3050'}">${W.map((w, i) => `<tspan opacity="${u - i * .3 > 0 ? 1 : 0}">${w}${i < 3 ? ' ' : ''}</tspan>`).join('')}</text>` + strich('M260,980H820 M260,1080H820 M260,1180H820', '#E4DCC6', 5))}${c.umschlag && c.stempel ? '' : ''}` };
+};
+// Kalenderblatt mit Kuchen: sein Geburtstag
+SZENEN.geburtstag = (t, c) => {
+  kontur('#2A2036'); const z = stube(0);
+  return { defs: z.defs, bild: z.bild + gruppe('translate(300,570) rotate(-3)', kasten(-190, -170, 380, 400, 12, '#fff') + kasten(-190, -170, 380, 100, 12, '#D8604E') + text(0, -98, 'MAI', 62, '#fff', mitte) + text(0, 110, '14', 170, '#3A3050', mitte) + text(0, 190, 'Jonas', 48, '#D8604E', mitte)) + person({ ...SIE(0), x: 780, y: 1580, s: 1.0, dir: -1, nick: 16, auge: blinzelt(t) ? 'zu' : 'offen', braue: 'sorge', mund: 'ernst', armVorn: { p: [[-8, -350], [90, -270], [220, -320]], w: 72 } }) + umschlag(500, 1200, -6, .56) };
+};
+SZENEN.umzug = (t, c) => {
+  kontur('#2A2036'); const g = Math.min(1, Math.max(0, ab(c, 'los')) / 3), x = 260 + 160 * g, w = 7 * Math.abs(Math.cos(t * 4.2)), z = stube(11);
+  return { defs: z.defs, bild: z.bild + [[820, 1540, 330, 260, 'Küche'], [850, 1280, 270, 220, 'Bücher']].map(([a, b, q, h, l]) => kasten(a - q / 2, b - h, q, h, 8, '#D9A868') + kasten(a - 30, b - h, 60, h, 0, '#C08A4A', 0) + text(a, b - h / 2 + 14, l, 44, '#5A3A20', mitte)).join('') + person({ ...SIE(11), x, y: 1580 - w, s: 1.0, nick: 6, bein: gehend(t), auge: blinzelt(t) ? 'zu' : 'offen', mund: 'ernst', armVorn: { p: [[-8, -350], [70, -220], [190, -230]], w: 72 } }) + umschlag(x + 130, 1090 - w, 8, .5, 'Jonas', undefined, 1) + gruppe(`translate(${x + 120},${1180 - w})`, pfad('M-160,0 H190 L170,190 H-140Z', '#D9A868') + text(16, 120, 'Wichtig', 50, '#5A3A20', mitte)) + glied([[x - 10, 1230 - w], [x + 60, 1350 - w], [x + 180, 1330 - w]], 70, '#C7604E') };
+};
+// Anruf: das Telefon klingelt, dann sinkt sie zusammen
+SZENEN.anruf = (t, c) => {
+  kontur('#2A2036'); const k = ab(c, 'klingelt'), h = ab(c, 'hoert'), z = stube(17), r = k > 0 && h < 0 ? 5 * Math.sin(t * 40) : 0;
+  return { defs: z.defs, bild: z.bild + kasten(720, 1200, 270, 36, 8, '#7E4E28') + kasten(750, 1232, 28, 330, 6, '#5E3A20') + kasten(930, 1232, 28, 330, 6, '#5E3A20') + gruppe(`translate(${855 + r},1190)`, pfad('M-90,10 L-70,-70 H70 L90,10Z', '#C7403E') + kreis(0, -30, 26, '#F4EEE0') + (h < 0 ? pfad('M-110,-70 C-110,-120 110,-120 110,-70 L70,-70 C60,-92 -60,-92 -70,-70Z', '#A82E2E') : strich('M70,-20 C160,-40 60,-200 -160,-330', '#3A2A28', 8))) + (k > 0 && h < 0 ? [-1, 1].map(q => strich(`M${855 + q * 130},1060 q${q * 30},30 0,70 M${855 + q * 170},1040 q${q * 44},50 0,110`, '#FFE27A', 11)).join('') : '')
+    + person({ ...SIE(17), x: 360, y: 1580 + 14 * weich(.4, 1.4, h), s: 1.0, nick: h > .5 ? 24 : h > 0 ? 6 : -2, lehne: h > .5 ? 4 : 0, auge: h > .8 ? 'zu' : 'offen', braue: h > 0 ? 'sorge' : '', mund: h > .5 ? 'traurig' : 'ernst', traene: h > 1 ? .2 + (t * .5) % 1 : 0, armVorn: h > 0 ? { p: [[-8, -350], [100, -330], [60, -470]], w: 72, extra: gruppe('translate(60,-800) rotate(76)', pfad('M-90,0 C-90,-46 90,-46 90,0 L56,0 C48,-18 -48,-18 -56,0Z', '#A82E2E')) } : HALTUNG.reicht }) };
+};
+// Seine Wohnung, seine Schublade
+SZENEN.seine = (t, c) => {
+  kontur('#2A2036'); const a = weich(0, .7, ab(c, 'auf')), z = zimmer({ oben: '#7A8498', unten: '#9A94A0', boden: '#5A5460', by: 1440, l: [420, 560, 520], lf: '#fff', la: .45 }, kasten(90, 420, 300, 300, 8, '#B9C4D0') + kasten(470, 450, 150, 190, 6, '#5E3A20') + kasten(488, 468, 114, 154, 4, '#CFE0E8'));
+  return { defs: z.defs, bild: z.bild + kasten(40, 1370, 170, 190, 8, '#D9A868') + kommode(790, 1560, 1.05, a, '#5A6A7E', '#435060', umschlag(20, -330, -6, .5, '')) + person({ ...SIE(17), x: 310, y: 1580, s: 1.0, nick: 18, auge: blinzelt(t) ? 'zu' : 'muede', braue: 'sorge', mund: 'traurig', armVorn: { p: [[-8, -350], [100, -260], [270, -230]], w: 72 } }) };
+};
+// Schublade von oben, der Umschlag mit ihrem Namen
+SZENEN.fund = (t, c) => {
+  kontur('#2A2036'); const u = ab(c, 'name');
+  return { defs: verlauf('fh', [[0, '#4A5466'], [1, '#2E3646']]) + schein('fl', '#FFE9C0', .3 + .5 * weich(0, .8, u)), bild: `<rect width="1080" height="1920" fill="url(#fh)"/>${kasten(110, 400, 860, 960, 20, '#5E6E82')}${kasten(150, 440, 780, 880, 10, '#2A3240')}${gruppe('translate(300,600) rotate(14)', kasten(-70, -90, 140, 180, 6, '#8A94A4') + strich('M-40,-40H40 M-40,0H40', '#5E6878', 8))}${gruppe('translate(790,560) rotate(-24)', kasten(-20, -110, 40, 200, 12, '#C99A66') + form('M-20,90 L0,130 L20,90Z', '#2A2036'))}${kreis(820, 1220, 50, '#C9A24A')}${kreis(820, 1220, 26, '#2A3240')}${licht('fl', 540, 1040, 600)}${umschlag(540, 1070, -4, 1.32, u > 0 ? 'Miriam' : '')}` };
+};
+// Zwei Zimmer, geteiltes Bild: beide warten
+SZENEN.beide = (t, c) => {
+  kontur('#2A2036'); const eins = c.einig, u = ab(c, 'los'), n = eins ? weich(.3, 1.6, u) : 0;
+  return { defs: verlauf('b1', [[0, '#F2DDB0'], [1, '#E2B888']]) + verlauf('b2', [[0, '#A9BBD8'], [1, '#8A9CC0']]) + schein('bg', '#FFE9B0', .7 * n), bild: `<rect width="540" height="1920" fill="url(#b1)"/><rect x="540" width="540" height="1920" fill="url(#b2)"/><rect y="1450" width="540" height="470" fill="#9A6A46"/><rect x="540" y="1450" width="540" height="470" fill="#5A6684"/>` + person({ ...SIE(0), x: 230, y: 1590, s: .98, nick: 14 - 10 * n, auge: blinzelt(t) ? 'zu' : 'muede', braue: 'sorge', mund: n > .8 ? 'laecheln' : 'ernst', armVorn: { p: [[-8, -350], [90, -250], [150 + 60 * n, -300]], w: 72 } }) + person({ ...ER, x: 850, y: 1590, s: 1.0, dir: -1, nick: 14 - 10 * n, auge: blinzelt(t, 1) ? 'zu' : 'muede', braue: 'sorge', mund: n > .8 ? 'laecheln' : 'ernst', armVorn: { p: [[-8, -350], [90, -250], [150 + 60 * n, -300]], w: 72 } }) + kasten(530, -10, 20, 1940, 0, '#2A2036', 0).replace('<rect', `<rect opacity="${1 - n}"`) + licht('bg', 540, 1080, 480) + umschlag(misch(360, 450, n), 1120, -8, .42, 'Jonas') + umschlag(misch(730, 640, n), 1120 + 40 * n, 8, .42, 'Miriam') };
+};
+// Handy: getippt, gelöscht, wieder getippt
+SZENEN.handy = (t, c) => {
+  kontur('#0B0D1A'); const s = 'Es tut mir leid', a = ab(c, 'tippt'), l = ab(c, 'loescht'), w = ab(c, 'wieder'), n = w > 0 ? Math.min(s.length, Math.floor(w * 16)) : l > 0 ? Math.max(0, s.length - Math.floor(l * 26)) : a > 0 ? Math.min(s.length, Math.floor(a * 13)) : 0;
+  const innen = chatBlase(262, 470, 330, ['Alles Gute!'], '#2A3058') + datumChip(640, 'vor 3 Jahren') + kasten(262, 1010, 560, 110, 55, '#232A50', 0) + text(300, 1080, s.slice(0, n) || (Math.sin(t * 6) > 0 ? '|' : ''), 48, '#fff') + (n && Math.sin(t * 6) > 0 ? text(300 + n * 25.5, 1080, '|', 48, '#9CB0FF') : '') + kreis(772, 1065, 40, n === s.length ? '#5E8AFF' : '#3A4478', 0) + form('M756,1046 L796,1065 L756,1084 L764,1065Z', '#fff');
+  return { defs: telefonDefs + verlauf('hh', [[0, '#2A2454'], [1, '#141230']]) + schein('hg', '#8A7AFF', .5), bild: `<rect width="1080" height="1920" fill="url(#hh)"/>${licht('hg', 540, 760, 760)}${telefon(innen, { kopfz: chatKopf('Bruder', 'zuletzt vor 3 Jahren', '#7CC0A0'), r: [6, 6] })}` };
+};

@@ -1,0 +1,101 @@
+{
+ "titel": "Der Brief in der Schublade",
+ "zeilen": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "text": "Vier Wörter. Sie schickt sie siebzehn Jahre nicht ab.",
+   "hold": 0.35
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "text": "„Es tut mir leid.“ Mehr steht nicht drin.",
+   "hold": 0.2
+  },
+  {
+   "id": "a2",
+   "scene": 1,
+   "text": "Der Brief ist für ihren Bruder. Die Marke klebt schon.",
+   "hold": 0.15
+  },
+  {
+   "id": "a3",
+   "scene": 1,
+   "text": "„Morgen“, sagt sie. Und legt ihn in die Schublade.",
+   "hold": 0.3
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "text": "Jahr eins. Sein Geburtstag. Sie holt den Brief heraus.",
+   "hold": 0.15
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "text": "„Er meldet sich ja auch nicht.“ Schublade zu.",
+   "hold": 0.3
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "text": "Jahr elf. Sie zieht um. Der Brief zieht mit.",
+   "hold": 0.2
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "text": "Jahr siebzehn. Das Telefon klingelt. Ihr Bruder ist tot.",
+   "hold": 0.7
+  },
+  {
+   "id": "b5",
+   "scene": 2,
+   "text": "Sie räumt seine Wohnung aus. Sie öffnet seine Schublade.",
+   "hold": 0.3
+  },
+  {
+   "id": "b6",
+   "scene": 2,
+   "text": "Da liegt ein Umschlag. Mit ihrem Namen.",
+   "hold": 0.8
+  },
+  {
+   "id": "b7",
+   "scene": 2,
+   "text": "„Es tut mir leid.“ Nie abgeschickt.",
+   "hold": 0.6
+  },
+  {
+   "id": "c1",
+   "scene": 3,
+   "text": "Beide haben gewartet. Jeder auf den anderen.",
+   "hold": 0.3
+  },
+  {
+   "id": "c2",
+   "scene": 3,
+   "text": "In deinem Handy steht auch so ein Satz.",
+   "hold": 0.1
+  },
+  {
+   "id": "c3",
+   "scene": 3,
+   "text": "Getippt. Gelöscht. Wieder getippt.",
+   "hold": 0.4
+  },
+  {
+   "id": "e1",
+   "scene": 4,
+   "text": "Eigentlich wart ihr euch längst einig. Es wusste nur keiner.",
+   "hold": 0.35
+  },
+  {
+   "id": "k1",
+   "scene": 5,
+   "text": "Wem schuldest du vier Wörter?",
+   "hold": 0.5
+  }
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "titel": "Im All",
+ "zeilen": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "text": "Er wartet im All auf die Heimreise. Unten verschwindet sein Land.",
+   "hold": 0.4
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "text": "Neunzehnhunderteinundneunzig. Sergej fliegt zur Raumstation. Das ist wirklich passiert.",
+   "hold": 0.1
+  },
+  {
+   "id": "a2",
+   "scene": 1,
+   "text": "Fünf Monate, sagen sie. Dann holen wir dich.",
+   "hold": 0.25
+  },
+  {
+   "id": "a3",
+   "scene": 1,
+   "text": "Im Sommer fragt der Funk: „Kannst du länger bleiben?“",
+   "hold": 0.2
+  },
+  {
+   "id": "a4",
+   "scene": 1,
+   "text": "Er bleibt. Der fünfte Monat vergeht. Niemand löst ihn ab.",
+   "hold": 0.3
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "text": "Unten fehlt das Geld. Unten streiten sie.",
+   "hold": 0.15
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "text": "Oben ist es still. Die Erde sieht aus wie immer.",
+   "hold": 0.3
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "text": "Seine Stadt hat schon einen neuen Namen.",
+   "hold": 0.2
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "text": "Tag zweihundertzweiundzwanzig. Sein Land gibt es nicht mehr.",
+   "hold": 0.7
+  },
+  {
+   "id": "b5",
+   "scene": 2,
+   "text": "Auf seinem Ärmel ist noch die alte Flagge.",
+   "hold": 0.35
+  },
+  {
+   "id": "b6",
+   "scene": 2,
+   "text": "Tag dreihundertelf. Er landet. Vier Männer müssen ihn halten.",
+   "hold": 0.4
+  },
+  {
+   "id": "c1",
+   "scene": 3,
+   "text": "Du bist auch einmal weggegangen. Nur für kurz.",
+   "hold": 0.2
+  },
+  {
+   "id": "c2",
+   "scene": 3,
+   "text": "„Weihnachten bin ich wieder da“, hast du gesagt.",
+   "hold": 0.25
+  },
+  {
+   "id": "c3",
+   "scene": 3,
+   "text": "Jetzt ist die Klingel neu. Der Hund ist nicht mehr da.",
+   "hold": 0.2
+  },
+  {
+   "id": "c4",
+   "scene": 3,
+   "text": "Und dein Vater braucht einen Stock.",
+   "hold": 0.6
+  },
+  {
+   "id": "e1",
+   "scene": 4,
+   "text": "Eigentlich wartet zu Hause nichts auf dich. Es lebt weiter.",
+   "hold": 0.35
+  },
+  {
+   "id": "k1",
+   "scene": 5,
+   "text": "Wen besuchst du „bald“, seit Jahren?",
+   "hold": 0.5
+  }
+ ]
+}

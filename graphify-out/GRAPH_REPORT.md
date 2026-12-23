@@ -1,17 +1,17 @@
 # Graph Report - ANATOMIQ  (2026-12-23)
 
 ## Corpus Check
-- 289 files · ~491,211 words
+- 321 files · ~528,382 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 4 file(s) not represented in the graph (top: (none) 2, .otf 2)
 
 ## Summary
-- 2490 nodes · 3880 edges · 186 communities (134 shown, 52 thin omitted)
-- Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 38 edges (avg confidence: 0.85)
+- 2683 nodes · 4056 edges · 218 communities (156 shown, 62 thin omitted)
+- Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 47 edges (avg confidence: 0.85)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `25c4bfea`
+- Built from commit: `eaa127f6`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -186,6 +186,38 @@
 - folge15/szenen.js
 - folge14/schnitt.js
 - folge15/schnitt.js
+- folge20/szenen.js
+- folge24/szenen.js
+- check_pubmed.py
+- folge17/szenen.js
+- folge19/szenen.js
+- folge18/szenen.js
+- folge21/szenen.js
+- fix_kreatin.py
+- folge22/szenen.js
+- folge23/szenen.js
+- alltag.js
+- folge16/szenen.js
+- Weitere Geschichten (ab Folge 16)
+- Folge 16: Die Stimme am Gleis
+- Folge 18: Die Mutter im Dunkeln
+- Folge 21: Im All
+- Folge 22: Der Kompass
+- Folge 24: Der längste Lauf
+- Folge 25: Der Arzt mit der Schüssel
+- Folge 26: Elf Tage Luft
+- Folge 19: Der Rauchmelder
+- Folge 20: Entschuldigung
+- Folge 23: Der Brief in der Schublade
+- folge16/schnitt.js
+- folge17/schnitt.js
+- folge18/schnitt.js
+- folge19/schnitt.js
+- folge20/schnitt.js
+- folge21/schnitt.js
+- folge22/schnitt.js
+- folge23/schnitt.js
+- folge24/schnitt.js
 
 ## God Nodes (most connected - your core abstractions)
 1. `el()` - 14 edges
@@ -214,7 +246,7 @@
 ## Import Cycles
 - None detected.
 
-## Communities (186 total, 52 thin omitted)
+## Communities (218 total, 62 thin omitted)
 
 ### Community 0 - "main.mjs"
 Cohesion: 0.11
@@ -309,20 +341,20 @@ Cohesion: 0.11
 Nodes (22): author, dependencies, @fontsource/ibm-plex-mono@^5.3.2, @fontsource/ibm-plex-sans-condensed@^5.3.1, @fontsource/ibm-plex-serif@^5.3.1, @ibm/plex-mono@^2.5.0, @ibm/plex-sans-condensed@^3.0.0, @ibm/plex-serif@^2.0.0 (+14 more)
 
 ### Community 28 - "json"
-Cohesion: 0.09
-Nodes (11): ausfuehren(), _get(), modelle(), verfuegbar(), load(), load(), load(), load() (+3 more)
+Cohesion: 0.12
+Nodes (9): ausfuehren(), _get(), modelle(), verfuegbar(), load(), load(), load(), epmc() (+1 more)
 
 ### Community 29 - "stimme.py"
 Cohesion: 0.16
 Nodes (13): asr(), cap_words(), chain(), hint_ok(), line(), norm(), recognizer(), score() (+5 more)
 
 ### Community 30 - "re"
-Cohesion: 0.13
-Nodes (14): lufs(), run(), run(), run(), run(), run(), run(), run() (+6 more)
+Cohesion: 0.14
+Nodes (10): lufs(), run(), run(), run(), run(), run(), run(), run() (+2 more)
 
 ### Community 31 - "ref_path"
-Cohesion: 0.11
-Nodes (13): { chromium }, fs, { chromium }, path, { chromium }, fs, path, { spawnSync } (+5 more)
+Cohesion: 0.15
+Nodes (9): { chromium }, fs, { chromium }, path, fs, http, path, TYPES (+1 more)
 
 ### Community 32 - "cells_v6.js"
 Cohesion: 0.16
@@ -337,8 +369,8 @@ Cohesion: 0.15
 Nodes (10): agent(), { chromium }, close(), fs, log, open(), serve, src (+2 more)
 
 ### Community 35 - "soundfile"
-Cohesion: 0.11
-Nodes (13): f0(), load(), f0(), load(), f0(), load(), f0(), load() (+5 more)
+Cohesion: 0.15
+Nodes (12): f0(), load(), f0(), load(), f0(), load(), f0(), load() (+4 more)
 
 ### Community 37 - "anabolika/audio/sfx.py"
 Cohesion: 0.29
@@ -409,7 +441,7 @@ Cohesion: 0.18
 Nodes (7): { chromium }, fs, log, open(), src, tab(), wait()
 
 ### Community 54 - "geruest.py"
-Cohesion: 0.17
+Cohesion: 0.18
 Nodes (3): fit(), word_vars(), run()
 
 ### Community 55 - "Fünf Geschichten (Folge 4 bis 8)"
@@ -513,8 +545,8 @@ Cohesion: 0.29
 Nodes (5): buildCaptions(), FL, init(), SHAKES, stage
 
 ### Community 80 - "web/pruefen.js"
-Cohesion: 0.29
-Nodes (4): { chromium }, fs, path, { spawnSync }
+Cohesion: 0.15
+Nodes (8): { chromium }, fs, path, { spawnSync }, { chromium }, fs, path, { spawnSync }
 
 ### Community 81 - "organs.js"
 Cohesion: 0.48
@@ -545,7 +577,7 @@ Cohesion: 0.67
 Nodes (3): build(), Marrow(), ROWS8
 
 ### Community 116 - "pruefen.py"
-Cohesion: 0.23
+Cohesion: 0.21
 Nodes (7): jload(), norm(), probe(), run(), score(), zahl(), zahlen()
 
 ### Community 118 - "Datenbank"
@@ -752,25 +784,113 @@ Nodes (4): DU, raupe, SIE, SZENEN
 Cohesion: 0.25
 Nodes (5): ALT, GROSS, KIND, PAPA, SZENEN
 
+### Community 186 - "folge20/szenen.js"
+Cohesion: 0.15
+Nodes (8): alteKueche, CHEFIN, FREUND, KELLNER, KLEIN, MANN, SIE, SZENEN
+
+### Community 187 - "folge24/szenen.js"
+Cohesion: 0.17
+Nodes (6): ALT, BAUER, DU, JUNG, MITTE, SZENEN
+
+### Community 188 - "check_pubmed.py"
+Cohesion: 0.26
+Nodes (6): load(), main(), norm(), page_title(), fetch(), load()
+
+### Community 189 - "folge17/szenen.js"
+Cohesion: 0.18
+Nodes (7): FREUND, KIND, saal, SIE, SZENEN, VATER, ZF
+
+### Community 190 - "folge19/szenen.js"
+Cohesion: 0.18
+Nodes (4): FREUNDIN, SIE, SZENEN, TAG
+
+### Community 191 - "folge18/szenen.js"
+Cohesion: 0.20
+Nodes (3): KIND, MAMA, SZENEN
+
+### Community 192 - "folge21/szenen.js"
+Cohesion: 0.20
+Nodes (6): abzeichen, ALT, DU, ER, PAPA, SZENEN
+
+### Community 194 - "folge22/szenen.js"
+Cohesion: 0.22
+Nodes (4): DU, ER, SZENEN, VATER
+
+### Community 195 - "folge23/szenen.js"
+Cohesion: 0.22
+Nodes (3): ER, SIE0, SZENEN
+
+### Community 196 - "alltag.js"
+Cohesion: 0.22
+Nodes (3): HALTUNG, ohrhandy, SITZ
+
+### Community 197 - "folge16/szenen.js"
+Cohesion: 0.29
+Nodes (4): DU, ERM, SIE, SZENEN
+
+### Community 198 - "Weitere Geschichten (ab Folge 16)"
+Cohesion: 0.29
+Nodes (6): Bildunterschrift, Folge 17: Der zwölfte Zettel, Hooks, Skript mit Satzprüfung, Themenprüfung, Weitere Geschichten (ab Folge 16)
+
+### Community 199 - "Folge 16: Die Stimme am Gleis"
+Cohesion: 0.33
+Nodes (6): Bildunterschrift, Folge 16: Die Stimme am Gleis, Hooks, Quellen, Skript mit Satzprüfung, Themenprüfung
+
+### Community 200 - "Folge 18: Die Mutter im Dunkeln"
+Cohesion: 0.33
+Nodes (6): Bildunterschrift, Folge 18: Die Mutter im Dunkeln, Hooks, Quellen, Skript mit Satzprüfung, Themenprüfung
+
+### Community 201 - "Folge 21: Im All"
+Cohesion: 0.33
+Nodes (6): Bildunterschrift, Folge 21: Im All, Hooks, Quellen, Skript mit Satzprüfung, Themenprüfung
+
+### Community 202 - "Folge 22: Der Kompass"
+Cohesion: 0.33
+Nodes (6): Bildunterschrift, Folge 22: Der Kompass, Hooks, Quellen, Skript mit Satzprüfung, Themenprüfung
+
+### Community 203 - "Folge 24: Der längste Lauf"
+Cohesion: 0.33
+Nodes (6): Bildunterschrift, Folge 24: Der längste Lauf, Hooks, Quellen, Skript mit Satzprüfung, Themenprüfung
+
+### Community 204 - "Folge 25: Der Arzt mit der Schüssel"
+Cohesion: 0.33
+Nodes (6): Bildunterschrift, Folge 25: Der Arzt mit der Schüssel, Hooks, Quellen, Skript mit Satzprüfung, Themenprüfung
+
+### Community 205 - "Folge 26: Elf Tage Luft"
+Cohesion: 0.33
+Nodes (6): Bildunterschrift, Folge 26: Elf Tage Luft, Hooks, Quellen, Skript mit Satzprüfung, Themenprüfung
+
+### Community 206 - "Folge 19: Der Rauchmelder"
+Cohesion: 0.40
+Nodes (5): Bildunterschrift, Folge 19: Der Rauchmelder, Hooks, Skript mit Satzprüfung, Themenprüfung
+
+### Community 207 - "Folge 20: Entschuldigung"
+Cohesion: 0.40
+Nodes (5): Bildunterschrift, Folge 20: Entschuldigung, Hooks, Skript mit Satzprüfung, Themenprüfung
+
+### Community 208 - "Folge 23: Der Brief in der Schublade"
+Cohesion: 0.40
+Nodes (5): Bildunterschrift, Folge 23: Der Brief in der Schublade, Hooks, Skript mit Satzprüfung, Themenprüfung
+
 ## Knowledge Gaps
 - **9 isolated node(s):** `HF_HOME`, `OMNIVOICE_ANALYTICS_DISABLED`, `OMNIVOICE_DATA_DIR`, `OMNIVOICE_DEVICE`, `OMNIVOICE_DIAGNOSTICS_DISABLED` (+4 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 1333 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **52 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 1494 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **62 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `sub()` connect `scipy_signal` to `numpy`?**
+- **Why does `Weitere Geschichten (ab Folge 16)` connect `Weitere Geschichten (ab Folge 16)` to `Folge 16: Die Stimme am Gleis`, `Folge 18: Die Mutter im Dunkeln`, `Folge 21: Im All`, `Folge 22: Der Kompass`, `Folge 24: Der längste Lauf`, `Folge 25: Der Arzt mit der Schüssel`, `Folge 26: Elf Tage Luft`, `Folge 19: Der Rauchmelder`, `Folge 20: Entschuldigung`, `Folge 23: Der Brief in der Schublade`?**
   _High betweenness centrality (0.000) - this node is a cross-community bridge._
 - **What connects `HF_HOME`, `OMNIVOICE_ANALYTICS_DISABLED`, `OMNIVOICE_DATA_DIR` to the rest of the system?**
   _9 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `main.mjs` be split into smaller, more focused modules?**
   _Cohesion score 0.1054421768707483 - nodes in this community are weakly interconnected._
+- **Why does `pad()` connect `kreatin/audio/music.py` to `numpy`?**
+  _High betweenness centrality (0.000) - this node is a cross-community bridge._
 - **Should `main_check.mjs` be split into smaller, more focused modules?**
   _Cohesion score 0.1054421768707483 - nodes in this community are weakly interconnected._
 - **Should `anabolika/web/kit.js` be split into smaller, more focused modules?**
   _Cohesion score 0.06747638326585695 - nodes in this community are weakly interconnected._
 - **Should `ref_playwright` be split into smaller, more focused modules?**
   _Cohesion score 0.06685633001422475 - nodes in this community are weakly interconnected._
-- **Should `anabolika/web/lib.js` be split into smaller, more focused modules?**
-  _Cohesion score 0.1411764705882353 - nodes in this community are weakly interconnected._
