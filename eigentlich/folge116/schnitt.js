@@ -12,7 +12,7 @@ const FOLGE = {
     {"s": "b", "ab": ["d1", 0], "raum": "garten", "ohne": 1, "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "park", "wer": "kindsam 420 laecheln hoch ;  tom 850 um auf vor", "p": "baum 200 1560 1.3", "t11": ["d1", 11], "sagt": "820 Du_schaf… @t11"}},
     {"s": "b", "ab": ["d2", 0], "raum": "garten", "ohne": 1, "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "park", "wer": "kindsam 420 laecheln hoch ;  tom 850 um sorge gesicht", "p": "baum 200 1560 1.3"}},
     {"s": "b", "ab": ["g1", 0], "raum": "nacht", "ohne": 1, "kam": [[540, 960, 1], [540, 980, 1.05]], "c": {"r": "nacht", "wer": "tom 500 ernst ;  papa 780 geist", "begriff": "INNERE STIMME", "tb": ["g1", 3]}},
-    {"s": "b", "ab": ["e1", 0], "raum": "still", "ohne": 1, "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "grau", "wer": "tom 330 ernst", "p": "spiegel 760 1560 1 ;  foto 760 1130 1 papa"}},
+    {"s": "b", "ab": ["e1", 0], "raum": "still", "ohne": 1, "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "grau", "wer": "tom 330 ernst", "p": "spiegel 760 1560 1 ;  gesicht 760 1080 1 papa"}},
     {"s": "b", "ab": ["k1", 0], "raum": "abend", "ohne": 1, "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "abend", "wer": "tom 300 ernst reicht", "p": "tisch 660 1560 ;  stuhl 960 1560 ;  zettel 640 1110 .8 …"}},
   ],
   klang: [

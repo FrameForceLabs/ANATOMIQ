@@ -1,0 +1,43 @@
+# 138 | Sieger im Kopf | Sieger im Kopf | Skins | 5
+S Ein Mann gewinnt im Kopf jeden Streit und sagt im echten Leben nichts.
+W Er hat immer das letzte Wort, nur hört es keiner.
+F Er steht über den Dingen.
+V Im Kopf ist es sicher, dort kann ihn keiner treffen.
+A Der Schwiegervater beim Grillen. Der Junge, der erst im Bett zurückredete.
+E Ein Satz, der einem immer erst zu Hause einfällt.
+Q erfunden
+55454 Widerspruch Unter der Dusche gewinnt er jeden Streit. Im Büro sagt er: Kein Problem.
+44444 Zahl Vierzig Siege. Alle im Kopf.
+43444 Falsch Er steht nicht drüber. Er liegt darunter.
+44343 Kleine Im Aufzug fällt ihm der perfekte Satz ein. Zu spät.
+43444 Ertappt Der beste Satz kam dir auch erst zu Hause.
+34434 Heimlich Er redet mit dem Rückspiegel. Laut.
+33443 Fremd Du bist so ruhig, sagen alle.
+44334 Zahl Drei Stunden später weiß er, was er sagen wollte.
+43343 Kleine Er lächelt. Sein Kiefer nicht.
+33434 Widerspruch Er hat recht. Und sagt Entschuldigung.
+Z % Sieg~e|IM KOPF|150
+h1 Unter der Dusche gewinnt er jeden Streit. Im Büro sagt er: Kein Problem. ~.4 >> Gegen wen gewinnt er?
+= blau | tom 420 auf hoch streng | regen; pokal 780 1100 1.2 | 440 So_nicht!@4 | tropfen@1
+a1 Der Kollege klaut seine Idee. Tom lächelt und sagt nichts. >> Und dann?
+= blau | jan 800 um laecheln hoch; tom 280 laecheln | schild 560 700 .7 Meine_Idee! | | z=0
+b1 Im Aufzug fällt ihm der perfekte Satz ein. Der Kollege ist weg. ~.5 >> Sagt er ihn morgen?
+= grau | tom 540 auf hueft | tuer 540 1500 1.3 zu | ~560 Das_war_MEINE!@7 | z=1@6
+b2 Im Auto hält er eine Rede. Der Kollege weint. Im Kopf. >> Und der Chef?
+= strasse | | auto 540 1500 1.4 tom | 480 Und_noch_was!@3 | z=5 rollen@0:.3
+b3 Nachts applaudiert der ganze Betrieb. Er schläft lächelnd ein. ~.5 >> Und am nächsten Tag?
+= bett nacht | tom laecheln zu | pokal 660 620 .6; pokal 800 580 .8; pokal 940 620 .6 | | z=40 zaehlen@2:.4
+b4 Der Kollege fragt: Machst du mir die Folien? Tom sagt: Klar. ~.7 >> Wo sind die vierzig Siege?
+= blau | jan 820 um laecheln reicht haelt=karton; tom 280 ernst | | 320 Klar.@9 | z=0@9 abbruch@9:.4
+d1 Beim Grillen sagt der Schwiegervater: Und wann kommt was Richtiges? Tom lacht. >> Was dachte er?
+= park | opa 820 um laecheln; tom 280 laecheln | kiste 560 1540 .8 Grill | 760 Wann_kommt/was_Richtiges?@5
+d2 Als Kind hat er erst im Bett zurückgeredet. Leise. In die Decke. >> Warum so spät?
+= bett nacht | tom auf streng | teddy 940 1330 .8 | 420 Selber_doof!@6
+g1 Man nennt das Fantasiesieg. Mut, den keiner hört. ~.5 >> Was ist er wert?
+= nacht | tom 420 traurig | pokal 780 1100 1.4 | | begriff=FANTASIESIEG@3
+e1 Eigentlich bist du nicht schlagfertig zu spät. Du bist mutig, wo es sicher ist. ~.5 >> Und wo es zählt?
+= grau | tom 420 ernst gesicht | spiegel 800 1560 1; gesicht 800 1080 .95 tom laecheln
+k1 Welchen Satz müsste er morgen von dir hören? ~.8 >> Wer ist er?
+= blau | tom 300 ernst vor; jan 830 um ernst | | 330 Das_war/meine_Idee.@6
+C Vierzig Siege. Alle unter der Dusche.
+C Der perfekte Satz kommt immer drei Stunden zu spät.\n\nWelchen Satz müsste er morgen von dir hören?\n\n#eigentlich #psychologie #mut #konflikt #kopfkino

@@ -1,17 +1,17 @@
 # Graph Report - ANATOMIQ  (2026-12-23)
 
 ## Corpus Check
-- 631 files · ~759,889 words
+- 871 files · ~902,015 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 4 file(s) not represented in the graph (top: (none) 2, .otf 2)
 
 ## Summary
-- 3762 nodes · 4995 edges · 464 communities (189 shown, 275 thin omitted)
+- 4242 nodes · 5315 edges · 713 communities (190 shown, 523 thin omitted)
 - Extraction: 98% EXTRACTED · 2% INFERRED · 0% AMBIGUOUS · INFERRED: 87 edges (avg confidence: 0.85)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `fbd6b2b0`
+- Built from commit: `448c6393`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -462,11 +462,260 @@
 - folge120/szenen.js
 - kopf.md
 - skripte/README.md
+- folge121/schnitt.js
+- folge121/szenen.js
+- folge122/schnitt.js
+- folge122/szenen.js
+- folge123/schnitt.js
+- folge123/szenen.js
+- folge124/schnitt.js
+- folge124/szenen.js
+- folge125/schnitt.js
+- folge125/szenen.js
+- folge126/schnitt.js
+- folge126/szenen.js
+- folge127/schnitt.js
+- folge127/szenen.js
+- folge128/schnitt.js
+- folge128/szenen.js
+- folge129/schnitt.js
+- folge129/szenen.js
+- folge130/schnitt.js
+- folge130/szenen.js
+- folge131/schnitt.js
+- folge131/szenen.js
+- folge132/schnitt.js
+- folge132/szenen.js
+- folge133/schnitt.js
+- folge133/szenen.js
+- folge134/schnitt.js
+- folge134/szenen.js
+- folge135/schnitt.js
+- folge135/szenen.js
+- folge136/schnitt.js
+- folge136/szenen.js
+- folge137/schnitt.js
+- folge137/szenen.js
+- folge138/schnitt.js
+- folge138/szenen.js
+- folge139/schnitt.js
+- folge139/szenen.js
+- folge140/schnitt.js
+- folge140/szenen.js
+- folge141/schnitt.js
+- folge141/szenen.js
+- folge142/schnitt.js
+- folge142/szenen.js
+- folge143/schnitt.js
+- folge143/szenen.js
+- folge144/schnitt.js
+- folge144/szenen.js
+- folge145/schnitt.js
+- folge145/szenen.js
+- folge146/schnitt.js
+- folge146/szenen.js
+- folge147/schnitt.js
+- folge147/szenen.js
+- folge148/schnitt.js
+- folge148/szenen.js
+- folge149/schnitt.js
+- folge149/szenen.js
+- folge150/schnitt.js
+- folge150/szenen.js
+- folge151/schnitt.js
+- folge151/szenen.js
+- folge152/schnitt.js
+- folge152/szenen.js
+- folge153/schnitt.js
+- folge153/szenen.js
+- folge154/schnitt.js
+- folge154/szenen.js
+- folge155/schnitt.js
+- folge155/szenen.js
+- folge156/schnitt.js
+- folge156/szenen.js
+- folge157/schnitt.js
+- folge157/szenen.js
+- folge158/schnitt.js
+- folge158/szenen.js
+- folge159/schnitt.js
+- folge159/szenen.js
+- folge160/schnitt.js
+- folge160/szenen.js
+- folge161/schnitt.js
+- folge161/szenen.js
+- folge162/schnitt.js
+- folge162/szenen.js
+- folge163/schnitt.js
+- folge163/szenen.js
+- folge164/schnitt.js
+- folge164/szenen.js
+- folge165/schnitt.js
+- folge165/szenen.js
+- folge166/schnitt.js
+- folge166/szenen.js
+- folge167/schnitt.js
+- folge167/szenen.js
+- folge168/schnitt.js
+- folge168/szenen.js
+- folge169/schnitt.js
+- folge169/szenen.js
+- folge170/schnitt.js
+- folge170/szenen.js
+- folge171/schnitt.js
+- folge171/szenen.js
+- folge172/schnitt.js
+- folge172/szenen.js
+- folge173/schnitt.js
+- folge173/szenen.js
+- folge174/schnitt.js
+- folge174/szenen.js
+- folge175/schnitt.js
+- folge175/szenen.js
+- folge176/schnitt.js
+- folge176/szenen.js
+- folge177/schnitt.js
+- folge177/szenen.js
+- folge178/schnitt.js
+- folge178/szenen.js
+- folge179/schnitt.js
+- folge179/szenen.js
+- folge180/schnitt.js
+- folge180/szenen.js
+- folge181/schnitt.js
+- folge181/szenen.js
+- folge182/schnitt.js
+- folge182/szenen.js
+- folge183/schnitt.js
+- folge183/szenen.js
+- folge184/schnitt.js
+- folge184/szenen.js
+- folge185/schnitt.js
+- folge185/szenen.js
+- folge186/schnitt.js
+- folge186/szenen.js
+- folge187/schnitt.js
+- folge187/szenen.js
+- folge188/schnitt.js
+- folge188/szenen.js
+- folge189/schnitt.js
+- folge189/szenen.js
+- folge190/schnitt.js
+- folge190/szenen.js
+- folge191/schnitt.js
+- folge191/szenen.js
+- folge192/schnitt.js
+- folge192/szenen.js
+- folge193/schnitt.js
+- folge193/szenen.js
+- folge194/schnitt.js
+- folge194/szenen.js
+- folge195/schnitt.js
+- folge195/szenen.js
+- folge196/schnitt.js
+- folge196/szenen.js
+- folge197/schnitt.js
+- folge197/szenen.js
+- folge198/schnitt.js
+- folge198/szenen.js
+- folge199/schnitt.js
+- folge199/szenen.js
+- folge200/schnitt.js
+- folge200/szenen.js
+- 101 Hey
+- 102 Die Lampe
+- 103 Die tote Pflanze
+- 104 Zwei Teller
+- 105 Fast frei
+- 106 Sein Name mit Herz
+- 107 Die offene Tür
+- 108 Zuletzt online
+- 109 Der Schlüssel
+- 112 Lob nur beim Gewinnen
+- 113 Leise weinen
+- 114 Papa nickt
+- 115 Stark mit neun
+- 116 Der Satz am Tisch
+- 117 Sorry für die Tränen
+- 121 Hundertmal Ja
+- 122 Fremde Taschen
+- 124 Das kleinere Stück
+- 125 Die Tankstelle
+- 126 Es ist okay
+- 127 Sein Platz
+- 128 Zehn Gründe
+- 129 Gekaufte Ruhe
+- 130 Nett zu allen
+- 131 Gelesen
+- 133 Der Schatten
+- 134 Drei Uhr nachts
+- 135 Der Fehler
+- 136 Siebenmal die Tür
+- 137 Das Nein, das nie kam
+- 138 Sieger im Kopf
+- 139 Der Anruf
+- 140 Der Regenschirm
+- 141 Feuer und Wasser
+- 142 Der Schlüssel fehlt
+- 143 Zu empfindlich
+- 144 Er weint zuerst
+- 145 Beweise
+- 146 Du darfst alles
+- 147 Kleiner für ihn
+- 148 Zwei Gesichter
+- 149 Die Zeuginnen
+- 150 Ohne mich
+- 151 Zu klein gescrollt
+- 153 Der Lauteste
+- 154 Das späte Lächeln
+- 155 An der Ampel
+- 156 Drei Räume
+- 157 Elf Umzüge
+- 158 Neunzehn Versuche
+- 159 Rückwärts
+- 160 Zwei Leitern
+- 162 Drei ruhige Tage
+- 163 Der Kuss an der Tür
+- 164 Seitwärts
+- 165 Ein Schluck am Tag
+- 166 Der Stein im Schuh
+- 168 Die offene Tür
+- 169 Tausend Tage Frieden
+- 170 Der letzte Eimer
+- 171 Der Zeitladen
+- 172 Der Vogel mit dem Ring
+- 173 Die Kiste Später
+- 174 Die goldenen Stäbe
+- 175 Das Namensschild
+- 176 Das volle Konto
+- 177 Neue Schuhe
+- 178 Betreff Dringend
+- 179 Zehn Kündigungen
+- 180 Zweiundvierzig Häuser
+- 182 Drei Gründe
+- 183 Der Witz am Grab
+- 184 Alles gut
+- 185 Der Satz im Spiegel
+- 186 Der leise Teller
+- 187 Der offene Hosenstall
+- 188 Sorry fürs Weinen
+- 189 Der stärkste Mann
+- 190 Das zweite Leben
+- 191 Ab Montag
+- 192 Hundert Entwürfe
+- 193 Das gute Geschirr
+- 194 Mama ruft an
+- 195 Der Stuhl vor der Wand
+- 196 Nur Samstage
+- 197 Speicher voll
+- 198 Noch nicht bereit
+- 199 Der leere Dienstag
+- 200 Die letzte Frage
 
 ## God Nodes (most connected - your core abstractions)
-1. `Geschichten 65 bis 100 (gebaut nach den Zahlen der ersten Videos)` - 39 edges
-2. `Bildunterschriften` - 33 edges
-3. `Geschichten ab 101 (nach den 100 Ideen des Nutzers)` - 21 edges
+1. `Geschichten ab 101 (nach den 100 Ideen des Nutzers)` - 101 edges
+2. `Geschichten 65 bis 100 (gebaut nach den Zahlen der ersten Videos)` - 39 edges
+3. `Bildunterschriften` - 33 edges
 4. `Weitere Geschichten (ab Folge 16)` - 18 edges
 5. `g8()` - 16 edges
 6. `el()` - 14 edges
@@ -490,7 +739,7 @@
 ## Import Cycles
 - None detected.
 
-## Communities (464 total, 275 thin omitted)
+## Communities (713 total, 523 thin omitted)
 
 ### Community 0 - "main.mjs"
 Cohesion: 0.11
@@ -593,8 +842,8 @@ Cohesion: 0.16
 Nodes (13): asr(), cap_words(), chain(), hint_ok(), line(), norm(), recognizer(), score() (+5 more)
 
 ### Community 30 - "json"
-Cohesion: 0.10
-Nodes (10): lufs(), run(), run(), run(), run(), run(), run(), run() (+2 more)
+Cohesion: 0.11
+Nodes (9): lufs(), run(), run(), run(), run(), run(), run(), run() (+1 more)
 
 ### Community 31 - "ref_path"
 Cohesion: 0.11
@@ -613,8 +862,8 @@ Cohesion: 0.15
 Nodes (10): agent(), { chromium }, close(), fs, log, open(), serve, src (+2 more)
 
 ### Community 35 - "soundfile"
-Cohesion: 0.11
-Nodes (17): f0(), load(), ltas(), f0(), load(), ltas(), f0(), load() (+9 more)
+Cohesion: 0.12
+Nodes (16): f0(), load(), ltas(), f0(), load(), ltas(), f0(), load() (+8 more)
 
 ### Community 37 - "anabolika/audio/sfx.py"
 Cohesion: 0.29
@@ -645,8 +894,8 @@ Cohesion: 0.29
 Nodes (13): boom(), bp(), chime(), lp(), place(), plot(), pop(), rise() (+5 more)
 
 ### Community 44 - "scipy_signal"
-Cohesion: 0.20
-Nodes (8): add(), env_adsr(), ir(), mtof(), pad(), piano(), sub(), tick()
+Cohesion: 0.22
+Nodes (9): add(), env_adsr(), ir(), mtof(), pad(), piano(), sub(), tick() (+1 more)
 
 ### Community 45 - "Datenblatt Körper: das ganze Projekt und wie man es nachbaut"
 Cohesion: 0.05
@@ -683,6 +932,10 @@ Nodes (6): { chromium }, fs, OUT, path, { spawn }, TMP
 ### Community 53 - "shot5.js"
 Cohesion: 0.18
 Nodes (7): { chromium }, fs, log, open(), src, tab(), wait()
+
+### Community 54 - "geruest.py"
+Cohesion: 0.17
+Nodes (3): fit(), word_vars(), run()
 
 ### Community 55 - "Fünf Geschichten (Folge 4 bis 8)"
 Cohesion: 0.09
@@ -1237,8 +1490,8 @@ Cohesion: 0.33
 Nodes (4): gross99, maed, SZENEN, vater
 
 ### Community 419 - "Geschichten ab 101 (nach den 100 Ideen des Nutzers)"
-Cohesion: 0.05
-Nodes (41): 101 Bildunterschrift, 101 Hey, 102 Bildunterschrift, 102 Die Lampe, 103 Bildunterschrift, 103 Die tote Pflanze, 104 Bildunterschrift, 104 Zwei Teller (+33 more)
+Cohesion: 0.08
+Nodes (23): 110 Bildunterschrift, 110 Die Entschuldigung, 111 Bildunterschrift, 111 Leerer Stuhl, 118 Bildunterschrift, 118 Das stille Haus, 119 Bildunterschrift, 119 Das brave Kind (+15 more)
 
 ### Community 420 - "buehne.js"
 Cohesion: 0.12
@@ -1250,23 +1503,23 @@ Nodes (6): anker(), baue(), lies(), pruefe(), datei(), norm()
 
 ## Knowledge Gaps
 - **9 isolated node(s):** `HF_HOME`, `OMNIVOICE_ANALYTICS_DISABLED`, `OMNIVOICE_DATA_DIR`, `OMNIVOICE_DEVICE`, `OMNIVOICE_DIAGNOSTICS_DISABLED` (+4 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 2320 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **275 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 2720 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **523 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `Folge 19: Der Rauchmelder` connect `Folge 19: Der Rauchmelder` to `Weitere Geschichten (ab Folge 16)`?**
-  _High betweenness centrality (0.000) - this node is a cross-community bridge._
+- **Why does `Geschichten ab 101 (nach den 100 Ideen des Nutzers)` connect `Geschichten ab 101 (nach den 100 Ideen des Nutzers)` to `101 Hey`, `102 Die Lampe`, `103 Die tote Pflanze`, `104 Zwei Teller`, `105 Fast frei`, `106 Sein Name mit Herz`, `107 Die offene Tür`, `108 Zuletzt online`, `109 Der Schlüssel`, `112 Lob nur beim Gewinnen`, `113 Leise weinen`, `114 Papa nickt`, `115 Stark mit neun`, `116 Der Satz am Tisch`, `117 Sorry für die Tränen`, `121 Hundertmal Ja`, `122 Fremde Taschen`, `124 Das kleinere Stück`, `125 Die Tankstelle`, `126 Es ist okay`, `127 Sein Platz`, `128 Zehn Gründe`, `129 Gekaufte Ruhe`, `130 Nett zu allen`, `131 Gelesen`, `133 Der Schatten`, `134 Drei Uhr nachts`, `135 Der Fehler`, `136 Siebenmal die Tür`, `137 Das Nein, das nie kam`, `138 Sieger im Kopf`, `139 Der Anruf`, `140 Der Regenschirm`, `141 Feuer und Wasser`, `142 Der Schlüssel fehlt`, `143 Zu empfindlich`, `144 Er weint zuerst`, `145 Beweise`, `146 Du darfst alles`, `147 Kleiner für ihn`, `148 Zwei Gesichter`, `149 Die Zeuginnen`, `150 Ohne mich`, `151 Zu klein gescrollt`, `153 Der Lauteste`, `154 Das späte Lächeln`, `155 An der Ampel`, `156 Drei Räume`, `157 Elf Umzüge`, `158 Neunzehn Versuche`, `159 Rückwärts`, `160 Zwei Leitern`, `162 Drei ruhige Tage`, `163 Der Kuss an der Tür`, `164 Seitwärts`, `165 Ein Schluck am Tag`, `166 Der Stein im Schuh`, `168 Die offene Tür`, `169 Tausend Tage Frieden`, `170 Der letzte Eimer`, `171 Der Zeitladen`, `172 Der Vogel mit dem Ring`, `173 Die Kiste Später`, `174 Die goldenen Stäbe`, `175 Das Namensschild`, `176 Das volle Konto`, `177 Neue Schuhe`, `178 Betreff Dringend`, `179 Zehn Kündigungen`, `180 Zweiundvierzig Häuser`, `182 Drei Gründe`, `183 Der Witz am Grab`, `184 Alles gut`, `185 Der Satz im Spiegel`, `186 Der leise Teller`, `187 Der offene Hosenstall`, `188 Sorry fürs Weinen`, `189 Der stärkste Mann`, `190 Das zweite Leben`, `191 Ab Montag`, `192 Hundert Entwürfe`, `193 Das gute Geschirr`, `194 Mama ruft an`, `195 Der Stuhl vor der Wand`, `196 Nur Samstage`, `197 Speicher voll`, `198 Noch nicht bereit`, `199 Der leere Dienstag`, `200 Die letzte Frage`?**
+  _High betweenness centrality (0.003) - this node is a cross-community bridge._
 - **What connects `HF_HOME`, `OMNIVOICE_ANALYTICS_DISABLED`, `OMNIVOICE_DATA_DIR` to the rest of the system?**
   _9 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `main.mjs` be split into smaller, more focused modules?**
   _Cohesion score 0.1054421768707483 - nodes in this community are weakly interconnected._
 - **Why does `Weitere Geschichten (ab Folge 16)` connect `Weitere Geschichten (ab Folge 16)` to `Folge 16: Die Stimme am Gleis`, `Folge 18: Die Mutter im Dunkeln`, `Folge 21: Im All`, `Folge 22: Der Kompass`, `Folge 24: Der längste Lauf`, `Folge 25: Der Arzt mit der Schüssel`, `Folge 26: Elf Tage Luft`, `Folge 19: Der Rauchmelder`, `Folge 20: Entschuldigung`, `Folge 23: Der Brief in der Schublade`, `Folge 27: Der Wal, der anders klingt`, `Folge 28: Zwei Teller`, `Folge 32: Der Leopard und der Skorpion`, `Folge 29: Das Krokodil ohne Zähne`, `Folge 30: Die rote Tür`, `Folge 31: Der Bär und das Reh`?**
-  _High betweenness centrality (0.000) - this node is a cross-community bridge._
+  _High betweenness centrality (0.001) - this node is a cross-community bridge._
 - **Should `main_check.mjs` be split into smaller, more focused modules?**
   _Cohesion score 0.1054421768707483 - nodes in this community are weakly interconnected._
+- **Why does `Geschichten 65 bis 100 (gebaut nach den Zahlen der ersten Videos)` connect `Geschichten 65 bis 100 (gebaut nach den Zahlen der ersten Videos)` to `65 Das gefrorene Herz`, `66 Der Vater im Eis`, `67 Der Sprung, den es nie gab`, `68 Das falsche Licht`, `69 Der Kreis der Ameisen`, `70 Die dritte Nacht`, `71 Was die Eidechse zurücklässt`, `72 Der Vogel und die Wunde`, `73 Der Hund und der Postbote`, `74 Der Baum und der Draht`, `75 Dreizehntausend Kilometer`, `76 Die auf dem Hügel`, `77 Der letzte Halm`, `78 Es stellt sich nicht tot`, `79 Das Licht im Gesicht`, `80 Dreißig Männer an Deck`, `81 Der Baum in der Schale`, `84 Das Chamäleon versteckt sich nicht`, `85 Die vergessene Nuss`, `86 Das Telefon ohne Kabel`, `87 Der Vogel, der schrie`, `88 Der Käfer und die Sterne`, `89 Der Igel, der nur schlief`, `90 Neun Tage im Wasser`, `91 Der Hund ohne Aufgabe`, `92 Zehn Jahre rudern`, `93 Die Gans und der Gummistiefel`, `94 Die große Schere`, `95 Der Kopf im Sand`, `96 Der Biber und das Rauschen`, `97 Alle wussten es`, `98 Das rote Kleid`, `99 Ich halte dich fest`?**
+  _High betweenness centrality (0.001) - this node is a cross-community bridge._
 - **Should `anabolika/web/kit.js` be split into smaller, more focused modules?**
   _Cohesion score 0.06747638326585695 - nodes in this community are weakly interconnected._
-- **Should `ref_playwright` be split into smaller, more focused modules?**
-  _Cohesion score 0.06685633001422475 - nodes in this community are weakly interconnected._

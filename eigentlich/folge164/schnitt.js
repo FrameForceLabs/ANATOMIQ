@@ -1,0 +1,33 @@
+// Folge 164 „Seitwärts“. Aus skripte/164.txt gebaut (bau_folge.py), dort ändern.
+const FOLGE = {
+  anzeige: {}, ende: ['k1', 'ende', 1.6],
+  faden: { stellen: [[null, 0], [["h1", 0], 40.0, 0.05], [["a1", 0], 300.0, 0.6], [["b1", 0], 250.0, 0.6], [["b2", 0], 110.0, 0.6], [["b3", 0], 30.0, 0.6]], zeige: v => zaehler9(v, "% cm", "BREIT", 170, 270) },
+  schnitt: [
+    {"s": "b", "raum": "strasse", "kam": [[540, 960, 1.12], [540, 960, 1]], "c": {"r": "strasse", "wer": "opa 330 um ernst brust ;  mama 540 um ernst brust ;  tom 750 um ernst brust", "p": "mauer 60 1560 1.2 ;  mauer 1020 1560 1.2", "zz": 1}},
+    {"s": "b", "ab": ["a1", 0], "raum": "garten", "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "park", "wer": "nina 330 laecheln geht ;  ben 540 laecheln geht ;  lea 750 laecheln geht", "zz": 1}},
+    {"s": "b", "ab": ["b1", 0], "raum": "garten", "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "park", "wer": "papa 700 um ernst tief n14 ;  nina 280 ernst", "p": "mauer 940 1560 .6", "t8": ["b1", 8], "sagt": "680 Nur_kurz. @t8", "zz": 1}},
+    {"s": "b", "ab": ["b2", 0], "raum": "strasse", "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "strasse", "wer": "jan 540 ernst brust", "p": "mauer 160 1560 1.1 ;  mauer 920 1560 1.1", "t8": ["b2", 8], "sagt": "540 Geht_doch/noch. @t8", "zz": 1}},
+    {"s": "b", "ab": ["b3", 0], "raum": "strasse", "kam": [[540, 960, 1], [540, 980, 1.05]], "c": {"r": "strasse", "wer": "mama 220 streng vor ;  kindnina 540 traenen brust ;  opa 860 um streng vor", "p": "mauer 400 1560 .8 ;  mauer 680 1560 .8", "t5": ["b3", 5], "sagt": "240 Bauch_rein! @t5", "zz": 1}},
+    {"s": "b", "ab": ["b4", 0], "raum": "strasse", "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "strasse", "wer": "kindnina 420 ernst vor", "p": "mauer 780 1560 1.4", "t2": ["b4", 2], "sagt": "440 Wer_war_das? @t2", "zz": 1}},
+    {"s": "b", "ab": ["d1", 0], "raum": "abend", "ohne": 1, "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "abend", "wer": "tom 800 um ernst ;  lea 280 ernst", "p": "tisch 550 1560 ;  handygross 480 1210 .13"}},
+    {"s": "b", "ab": ["d2", 0], "raum": "wohnzimmer", "ohne": 1, "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "warm", "wer": "mama 800 um streng hueft ;  kindlea 300 traurig ruht", "p": "verbot 540 640 1"}},
+    {"s": "b", "ab": ["g1", 0], "raum": "still", "ohne": 1, "kam": [[540, 960, 1], [540, 980, 1.05]], "c": {"r": "grau", "wer": "nina 540 ernst brust", "p": "mauer 280 1560 1.3 ;  mauer 800 1560 1.3", "begriff": "KLEINE SCHRITTE", "tb": ["g1", 7]}},
+    {"s": "b", "ab": ["e1", 0], "raum": "strasse", "ohne": 1, "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "strasse", "wer": "kindnina 540 ernst haengt", "p": "sonne 830 480 .8"}},
+    {"s": "b", "ab": ["k1", 0], "raum": "garten", "ohne": 1, "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "park", "wer": "nina 420 ernst reicht haelt=stein9", "p": "mauer 860 1560 .9"}},
+  ],
+  klang: [
+    [["h1", 4], "schritt", 0.5],
+    [["a1", 2], "vogel", 0.5],
+    [["b1", 4], "stein", 0.5],
+    [["b1", 8], "plopp", 0.35],
+    [["b2", 2], "stein", 0.5],
+    [["b2", 6], "stein", 0.5],
+    [["b2", 8], "plopp", 0.35],
+    [["b3", 5], "plopp", 0.35],
+    [["b3", "ende", 0], "stille", 0.5],
+    [["b4", 2], "plopp", 0.35],
+    [["g1", 5], "stein", 0.5],
+    [["g1", 7], "stempel", 0.45],
+    [["k1", "ende", 0.3], "herz", 0.8],
+  ],
+};

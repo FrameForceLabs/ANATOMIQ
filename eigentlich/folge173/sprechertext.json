@@ -1,0 +1,16 @@
+{
+ "titel": "Die Kiste Später",
+ "zeilen": [
+  {"id":"h1","scene":0,"text":"Auf der Kiste steht: Später. Das rote Kleid darin hat noch ein Preisschild.","hold":0.5},
+  {"id":"a1","scene":1,"text":"Mit dreißig legt sie das Kleid rein. Für einen besonderen Abend.","hold":0.35},
+  {"id":"b1","scene":2,"text":"Mit vierzig kommt Lissabon dazu. Erst muss das Dach neu.","hold":0.35},
+  {"id":"b2","scene":2,"text":"Mit fünfzig der Tanzkurs. Erst muss Mama gesund werden.","hold":0.5},
+  {"id":"b3","scene":2,"text":"Mit siebzig hat sie endlich Zeit. Sie macht die Kiste auf.","hold":0.8},
+  {"id":"b4","scene":2,"text":"Das Kleid ist zu klein. Lissabon ist zu weit. Und er tanzt nicht mehr.","hold":1.0},
+  {"id":"d1","scene":3,"text":"Er sagt: Wenn das Projekt fertig ist, fahren wir weg. Es ist das neunte.","hold":0.35},
+  {"id":"d2","scene":3,"text":"Als Kind hast du den Sticker nie aufgeklebt. Er war zu schön.","hold":0.5},
+  {"id":"g1","scene":4,"text":"Aufschieben fühlt sich an wie Planen. Nur ohne Datum.","hold":0.5},
+  {"id":"e1","scene":5,"text":"Eigentlich hast du kein Leben gespart. Du hast es nur nicht ausgepackt.","hold":0.6},
+  {"id":"k1","scene":6,"text":"Was liegt in deiner Kiste mit dem Preisschild dran?","hold":0.8}
+ ]
+}

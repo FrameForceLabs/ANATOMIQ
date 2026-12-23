@@ -1,0 +1,43 @@
+# 182 | Drei Gründe | Drei Gründe | Memory_Reboot | 5
+S Eine Frau sagt eine Einladung ab und braucht dafür eine ganze Seite.
+W Keiner hat gefragt, und sie verteidigt sich.
+F Sie ist höflich.
+V Sie hat gelernt, dass ein Nein allein nicht zählt.
+A Das Nein zum zweiten Date. Das Kind, dem erst mit Beweisen geglaubt wurde.
+E Eine Nachricht, die viel zu lang geworden ist.
+Q erfunden
+55454 Zahl Für ein Nein schreibt sie vierzehn Zeilen. Die Antwort ist ein Daumen.
+44444 Kleine Sie löscht den dritten Grund. Und schreibt zwei neue.
+43444 Falsch Sie ist nicht unsicher. Sie war oft angeklagt.
+44343 Widerspruch Keiner hat gefragt, warum. Sie antwortet trotzdem.
+43444 Ertappt Du hast Sorry geschrieben. Dreimal. In einer Nachricht.
+34434 Heimlich Sie macht ein Foto vom Fieberthermometer.
+33443 Fremd Alles gut, kein Problem! Sie glaubt es nicht.
+44334 Zahl Vierzehn Zeilen. Elf Minuten. Ein Nein.
+43343 Kleine Sie liest es ihm laut vor. Bevor sie es schickt.
+33434 Widerspruch Je mehr sie erklärt, desto schuldiger klingt sie.
+Z %. Grund||170
+h1 Für ein Nein schreibt sie vierzehn Zeilen. Die Antwort ist ein Daumen. ~.5 >> Was steht in den Zeilen?
+= chat Jule,online | >Hey! Ich schaffs heute leider nicht, weil ich noch so viel machen muss und mein Kopf weh tut und der Bus auch nicht fährt und es tut mir wirklich so leid, sorry sorry sorry 🙈 @1; 👍 @10 | | | plopp@10
+a1 Grund eins: Kopfweh. Das stimmt sogar. Reicht das? >> Wem soll es reichen?
+= warm | anna 420 sorge handy sitzt | lampe 780 420 | ~420 Reicht_das?@7 | z=1
+b1 Grund zwei: der Bus. Falls sie das mit dem Kopf nicht glaubt. >> Hat sie schon mal gelogen?
+= stadt | anna 420 sorge handy | schild 780 760 .9 Bus/fällt_aus | | z=2 tippenkurz@3
+b2 Grund drei: Sie macht ein Foto vom Fieberthermometer. >> Für wen ist das Foto?
+= bett nacht | anna sorge | uhr 760 640 1 37,1 | | z=3 klirr@4
+b3 Sie liest alles noch mal durch. Sie klingt wie vor Gericht. ~.7 >> Wer ist der Richter?
+= grau | anna 280 sorge ruht; papa 800 um schatten s1.15 hueft | tisch 640 1560 | 300 Ich_schwöre!@8 | z=3 schlag@e:.5
+b4 Jule schreibt: Alles gut! Werd gesund. Und Anna schreibt noch einen Grund. ~.9 >> Warum hört sie nicht auf?
+= chat Jule,online | Alles gut! Werd gesund ❤️ @2; >Und mein Handy war auch fast leer 😅 @9 | | | z=4 tippen@7
+d1 Nach dem Date will sie kein zweites. Sie schreibt: Du bist toll, aber. >> Was fehlt in dem Satz?
+= abend | anna 420 ernst handy | herzgrau 780 640 .9 | ~420 Nein.@7
+d2 Als Kind galt ihr Nein nicht. Erst mit drei Beweisen durfte sie traurig sein. ~.5 >> Und ohne Beweis?
+= warm | papa 800 um streng hueft; kindanna 300 traurig reicht haelt=zettel | | 760 Und_das/soll_ich_glauben?@6
+g1 Das ist Übererklären. Du verteidigst dich, bevor jemand anklagt. ~.5 >> Wer hat angefangen?
+= nacht | anna 420 sorge ernst | schild 780 700 .9 WEIL_…/WEIL_…/WEIL_… | | begriff=ÜBERERKLÄREN@2
+e1 Eigentlich ist „Ich kann nicht“ ein ganzer Satz. ~.7 >> Darf ich da aufhören?
+= warm | anna 420 ernst haengt | wort 780 700 1 Punkt.
+k1 Bei wem erklärst du dich, obwohl keiner gefragt hat? ~.8 >> Was passiert, wenn ich es lasse?
+= warm | anna 420 laecheln handy | lampe 780 420 | 420 Ich_kann_nicht.@5 | senden@6
+C Für ein Nein schreibt sie vierzehn Zeilen. Die Antwort ist ein Daumen.
+C „Ich kann nicht“ ist ein ganzer Satz.\n\nBei wem erklärst du dich, obwohl keiner gefragt hat?\n\n#eigentlich #psychologie #grenzen #neinsagen #peoplepleaser

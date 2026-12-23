@@ -1,0 +1,43 @@
+# 159 | Rückwärts | Rückwärts | Memory_Reboot | 5
+S In einer Stadt laufen alle rückwärts, und der Einzige, der nach vorn schaut, wird ausgelacht.
+W Er sieht als Einziger, wohin es geht, und dreht sich trotzdem um.
+F Er macht etwas falsch.
+V Die Mehrheit ist kein Beweis.
+A Die Klassenfahrt mit der Mutprobe. Das Team, das um neun Uhr abends noch sitzt.
+E Etwas, das man sich abgewöhnt hat, weil jemand gelacht hat.
+Q erfunden, Gleichnis
+55454 Widerspruch Hier laufen alle rückwärts. Ausgelacht wird der, der nach vorn schaut.
+44444 Zahl Tausend laufen rückwärts. Einer sieht den Fluss.
+43444 Falsch Er läuft nicht falsch. Er läuft allein.
+44343 Kleine Er stößt nie an. Das macht sie wütend.
+43444 Ertappt Du weißt, dass es Quatsch ist. Und machst mit.
+34434 Heimlich Nachts dreht er sich um. Kurz.
+33443 Fremd So macht man das hier eben nicht.
+44334 Zahl Zwanzig Schritte vorwärts. Dann lacht einer.
+43343 Kleine Eine Beule am Hinterkopf gilt hier als normal.
+33434 Widerspruch Er sah alles. Jetzt sieht er nur noch, wo er war.
+Z % Lacher||170
+h1 Hier laufen alle rückwärts. Ausgelacht wird der, der nach vorn schaut. ~.5 >> Wer hat recht?
+= strasse | tom 150 um geht s.85; mira 330 um geht s.85; ben 560 geht laecheln; jan 780 um geht s.85; nina 940 um geht s.85 | | 780 Haha!@6 | laufen@3 stille@e
+a1 Ben läuft einfach los. Nach vorn. Er stößt nie an. >> Stört das jemanden?
+= strasse | ben 420 geht laecheln | laterne 960 1500; sonne 800 480 .8 | | z=0
+b1 Der erste lacht. Er hat selbst eine Beule am Hinterkopf. >> Woher?
+= strasse | ben 260 ernst; tom 760 um laecheln vor | laterne 960 1500 | 740 Wie_läufst/du_denn?@2 | z=1
+b2 Der zwanzigste sagt: So macht man das hier nicht. ~.5 >> Wer hat das festgelegt?
+= strasse | ben 260 sorge; opa 640 um streng vor; mama 840 um ernst | | 640 Macht_man/hier_nicht.@3 | z=20
+b3 Beim fünfzigsten dreht Ben sich um. Alle klatschen. ~.7 >> Wohin läuft er jetzt?
+= strasse | ben 420 um traurig geht !5; ben 420 um laecheln geht @5; tom 700 um laecheln ruht s.85; mira 880 um laecheln ruht s.85 | stern 540 600 .5 | | z=50 wisch@4
+b4 Hinter ihm kommt der Fluss. Er hätte ihn gesehen. ~.9 >> Und die anderen?
+= see | ben 420 um laecheln geht; tom 180 um geht laecheln s.85 | | | z platsch@e stille@6
+d1 Im Büro sitzen alle bis neun. Keiner hat etwas zu tun. >> Warum geht keiner?
+= blau | lea 300 muede sitzt; jan 820 um muede sitzt | wanduhr 550 600 1 9; tisch 560 1560; laptop 460 1226 .8; laptop 660 1226 .8
+d2 Als Kind hast du getanzt. Bis einer gefragt hat, was das soll. ~.5 >> Tanzt du noch?
+= gruen | kindnina 330 laecheln hoch !5; kindnina 330 traurig @5; kindjan 780 um ernst | | 760 Was_soll/das?@8
+g1 Das ist Gruppenzwang. Viele, die sich irren, fühlen sich an wie recht haben. ~.6 >> Woran erkenne ich es?
+= grau | tom 180 um; mira 360 um; ben 560; jan 760 um; nina 940 um | | | begriff=GRUPPENZWANG@2
+e1 Eigentlich bist du nie falsch gelaufen. Du warst nur allein. ~.6 >> Ist das dasselbe?
+= stadt | ben 420 ernst haengt | mond 830 500 .9; laterne 960 1500
+k1 Was hast du dir abgewöhnt, weil einer gelacht hat? ~.8 >> Kann ich es noch?
+= park | nina 420 laecheln hoch zu | sonne 830 480 1 | 440 ♪_♫@3
+C Hier laufen alle rückwärts. Ausgelacht wird der, der nach vorn schaut.
+C Die Mehrheit ist kein Beweis.\n\nWas hast du dir abgewöhnt, weil einer gelacht hat?\n\n#eigentlich #psychologie #gruppenzwang #anderssein #mut

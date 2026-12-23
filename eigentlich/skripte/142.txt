@@ -1,0 +1,43 @@
+# 142 | Der Schlüssel fehlt | Schlüssel weg | Skins | 2
+S Er sagt, sie dürfe jederzeit gehen, aber der Schlüssel ist immer weg.
+W Die Tür ist offen, und sie kommt trotzdem nicht raus.
+F Sie bleibt freiwillig.
+V Man kann jemanden einsperren, ohne abzuschließen.
+A Die Freundinnen, die sie erst ihm vorstellen muss. Das Mädchen, das für jedes Taschengeld einen Beleg brauchte.
+E Eine Tür, die offen aussieht und es nicht ist.
+Q erfunden; Kontrolle in Beziehungen, Hilfsnummer in der Bildunterschrift
+55454 Widerspruch Du kannst jederzeit gehen, sagt er. Der Autoschlüssel ist schon wieder weg.
+44444 Zahl Viermal wollte sie los. Viermal fehlte etwas.
+43444 Falsch Sie bleibt nicht freiwillig. Sie kommt nur nicht weg.
+44343 Kleine Sie sucht den Schlüssel. Er hilft beim Suchen.
+43444 Ertappt Du fragst nicht mehr, ob du darfst. Du lässt es gleich.
+34434 Heimlich Er hat ihn in der Tasche. Er lächelt.
+33443 Fremd Die Tür ist doch offen, sagt er.
+44334 Zahl Tank leer. Karte gesperrt. Schlüssel weg.
+43343 Kleine Sie steht mit Jacke im Flur. Seit einer Stunde.
+33434 Widerspruch Keine Kette. Kein Schloss. Kein Weg.
+Z % × los||160
+h1 Du kannst jederzeit gehen, sagt er. Der Autoschlüssel ist schon wieder weg. ~.5 >> Wo ist er?
+= abend | jan 800 um laecheln; lea 300 sorge | tuer 560 1500 1 offen; schluessel 900 1220 .5 @10 | 740 Geh_doch.@2 | metall@10
+a1 Das erste Mal will sie zu ihrer Schwester. Der Schlüssel fehlt. >> Hat sie ihn verlegt?
+= warm | lea 330 sorge tief n14; jan 820 um laecheln | tisch 640 1560; frage 640 1110 .8 | | z=1
+b1 Er hilft beim Suchen. Er ist richtig lieb. Sie bleibt zu Hause. ~.5 >> Findet er ihn?
+= warm | lea 280 traurig; jan 780 um laecheln tief n14 | sofa 720 1580 .9 | 740 Komisch_…@2 | z
+b2 Beim zweiten Mal ist der Schlüssel da. Aber der Tank ist leer. >> Wer ist gefahren?
+= strasse | | auto 540 1500 1.4 lea; schild 540 640 .9 TANK_LEER @8 | | z=2 bremse@9
+b3 Beim dritten Mal ist ihre Karte gesperrt. Nur zur Sicherheit, sagt er. >> Zu wessen Sicherheit?
+= blau | lea 280 sorge handy; jan 820 um laecheln | wort 550 640 .6 0,00_€ | 760 Nur_zur/Sicherheit.@8 | z=3 stein@5
+b4 Beim vierten Mal zieht sie die Jacke gar nicht mehr an. ~.7 >> Will sie nicht mehr?
+= nacht | lea 420 muede haengt | tuer 800 1500 1.05 offen; pulli 160 1100 .9 | | z=4 stille@e
+d1 Ihre Freundinnen? Klar darf sie. Er muss sie nur erst kennenlernen. >> Alle?
+= rosa | jan 300 ernst hueft; lea 480 traurig; mira 840 um sorge | | 320 Und_wer/ist_das?@8
+d2 Als Kind brauchte sie für jeden Euro einen Beleg. Das kannte sie schon. ~.5 >> Ist das normal?
+= abend | kindlea 300 ernst reicht haelt=zettel; papa 820 um ernst reicht | muenzen 560 1560 .6 2
+g1 Das ist Kontrolle ohne Schloss. Von außen sieht man nichts. ~.6 >> Wem kann ich das erzählen?
+= nacht | lea 540 traurig | kaefig 540 1700 1.3 offen | | begriff=KONTROLLE@2 metall@4
+e1 Eigentlich ist die Tür offen. Nur der Weg ist zugestellt. ~.6 >> Wer räumt ihn mit mir frei?
+= nacht | lea 200 ernst | tuer 860 1500 1.05 offen; karton 560 1560 1.2; karton 560 1356 1.1; koffer 700 1560 .8
+k1 Wem würdest du heute sagen, dass du nicht rauskommst? ~.8 >> Wen rufe ich an?
+= warm | lea 300 ernst; mira 800 um traurig reicht haelt=schluessel | lampe 550 420
+C „Du kannst jederzeit gehen.“ Nur der Schlüssel ist immer weg.
+C Kontrolle braucht kein Schloss.\n\nWem würdest du es heute sagen?\n\nWenn du das gerade erlebst: Hilfetelefon Gewalt gegen Frauen, 116 016. Kostenlos, anonym, rund um die Uhr.\n\n#eigentlich #psychologie #toxischebeziehung #kontrolle #redflags

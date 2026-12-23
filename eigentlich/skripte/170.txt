@@ -1,0 +1,43 @@
+# 170 | Der letzte Eimer | Der letzte Eimer | Resonace | 4
+S In jeder Generation nimmt einer nur einen Eimer Wasser aus dem Teich, bis der Fisch auf der Seite liegt.
+W Jeder hat nur einen Eimer genommen, und jeder ist unschuldig.
+F Der Teich war schon immer klein.
+V Jede Generation hält den Rest für das Ganze.
+A Die Pause, die früher eine Stunde war. Der Opa, der noch auf der Straße gespielt hat.
+E Etwas, von dem man nur noch den Rest kennt.
+Q erfunden, Gleichnis
+55454 Widerspruch Jeder hat nur einen Eimer genommen. Jetzt liegt der Fisch auf der Seite.
+44444 Zahl Fünf Eimer. Fünf Unschuldige. Kein Teich.
+43444 Falsch Der Teich ist nicht klein. Er ist übrig.
+44343 Kleine Der alte Fisch schwimmt im Kreis. Er kannte mal ein Ufer.
+43444 Ertappt Du sagst: War doch schon immer so. War es nicht.
+34434 Heimlich Der alte Fisch erzählt nachts vom tiefen Wasser.
+33443 Fremd Ach, Opa. So tief war es nie.
+44334 Zahl Ein Eimer pro Jahr. Keiner hat gezählt.
+43343 Kleine Der Eimer ist klein. Der Teich auch bald.
+33434 Widerspruch Keiner hat den Teich geleert. Er ist leer.
+Z %. Eimer||170
+h1 Jeder hat nur einen Eimer genommen. Jetzt liegt der Fisch auf der Seite. ~.5 >> Wer war schuld?
+= herbst | | teich 540 1500 1 .12; fisch 540 1440 1 seite; eimer 880 1580 1 voll | | z=5 blubb@6 stille@e
+a1 Der Erste nimmt einen Eimer. Der Teich ist riesig. Das merkt keiner. >> Und der Zweite?
+= park | opa 240 laecheln tief n14 | teich 640 1500 1.2 1; fisch 700 1440 .8 | ~260 Merkt_keiner.@9 | z=1 platsch@4
+b1 Der Zweite nimmt auch nur einen. Der Erste durfte ja auch. >> Wo ist die Grenze?
+= park | papa 240 ernst tief n14 | teich 640 1500 1.2 .7; fisch 700 1440 .8 | ~260 Er_durfte/ja_auch.@6 | z=2 platsch@4
+b2 Beim dritten fragt der alte Fisch: War das hier nicht mal tiefer? ~.5 >> Hört ihm jemand zu?
+= park | | teich 540 1500 1.3 .45; fisch 420 1440 1; fisch 760 1450 .6 | 440 War_das_nicht/mal_tiefer?@6 | z=3 blubb@4
+b3 Die jungen Fische lachen. Der Teich war doch immer so. ~.7 >> Lügen sie?
+= herbst | | teich 540 1500 1.1 .28; fisch 340 1450 .9; fisch 640 1455 .55; fisch 780 1450 .55 | 700 War_immer_so!@5 | z=4 blubb@2
+b4 Der Letzte schaut in seinen Eimer. Da schwimmt etwas. ~.9 >> Was schwimmt da?
+= herbst | kindben 330 auf n14 | eimer 640 1580 1.8 voll; fisch 640 1390 .5 | | z=5 blubb@e
+d1 Früher war Mittagspause eine Stunde. Heute isst du vor dem Bildschirm. >> Wer hat das beschlossen?
+= blau | lea 300 muede sitzt reicht haelt=tasse | tisch 640 1560; laptop 700 1226 1.2; wanduhr 780 620 .9 12
+d2 Opa spielte bis abends auf der Straße. Du bis zur Ecke. Dein Kind im Zimmer. ~.5 >> Und dessen Kind?
+= warm | kindben 420 ernst handy sitzt | fenster 780 640 1.1
+g1 Das ist der vererbte Rest. Jeder hält ihn für das Ganze. ~.5 >> Wie viel war es mal?
+= nacht | | teich 540 1500 1.2 .2; fisch 540 1450 .8; mond 820 660 1 | | begriff=VERERBTER_REST@3
+e1 Eigentlich fragst du nie, wie tief es mal war. ~.7 >> Wen könnte ich fragen?
+= herbst | kindben 300 ernst; opa 800 um ernst sitzt | eimer 550 1580 1 voll
+k1 Wovon kennst du nur noch den letzten Eimer? ~.8 >> Und wer hat die anderen?
+= park | ben 330 ernst reicht haelt=eimer | teich 760 1500 .8 .3 | | giessen@4:.6
+C Jeder hat nur einen Eimer genommen. Jetzt liegt der Fisch auf der Seite.
+C Jede Generation hält den Rest für das Ganze.\n\nWovon kennst du nur noch den letzten Eimer?\n\n#eigentlich #psychologie #generationen #gewohnheit #veränderung

@@ -28,7 +28,7 @@ b2 Mit dreißig streitet er mit Nina. Er sagt kein Wort. ~.5 >> Und dann?
 b3 Er greift zur Jacke. ~.6 >> Merkt er es?
 = warm | jan 420 ernst reicht; nina 160 traurig | tuer 860 1500 1 spalt; pulli 640 1000 .8 #5E5240 | | z aermel@1
 b4 Im Spiegel im Flur sieht er kurz seinen Vater. ~.7 >> Bleibt er stehen?
-= nacht | jan 320 sorge | spiegel 760 1560 1.05; foto 760 1130 1.15 papa | | z dunkel@4:.5
+= nacht | jan 320 sorge | spiegel 760 1560 1.05; gesicht 760 1080 1 papa | | z dunkel@4:.5
 b5 Hinter ihm steht seine Tochter. Sie ist vier. Sie hat ihre Jacke an. ~.7 >> Wohin will sie?
 = nacht | jan 760 um ernst; kindnina 330 ernst s.55 | | | z=4@8 stille@e
 d1 In der Schule sagt sie bei Streit kein Wort. Sie geht einfach. >> Was hat sie gelernt?

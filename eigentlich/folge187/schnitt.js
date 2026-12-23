@@ -1,0 +1,31 @@
+// Folge 187 „Der offene Hosenstall“. Aus skripte/187.txt gebaut (bau_folge.py), dort ändern.
+const FOLGE = {
+  anzeige: {}, ende: ['k1', 'ende', 1.6],
+  faden: { stellen: [[null, 0], [["h1", 0], 6.0, 0.05], [["a1", 0], 0.0, 0.6], [["b1", 0], 1.0, 0.6], [["b2", 0], 3.0, 0.6], [["b3", 0], 6.0, 0.6], [["b4", 6], 0.0, 0.6]], zeige: v => zaehler9(v, "Jahr %", "", 170, 310) },
+  schnitt: [
+    {"s": "bett", "raum": "nacht", "kam": [[540, 960, 1.12], [540, 960, 1]], "c": {"r": "nacht", "wer": "jan auf", "p": "uhr 760 700 .9 03:07", "t7": ["h1", 7], "sagt": "640 Ohhh_nein. @t7", "zz": 1}},
+    {"s": "b", "ab": ["a1", 0], "raum": "abend", "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "abend", "wer": "jan 280 laecheln hoch ;  lea 640 um laecheln s.9 ;  opa 800 um laecheln s.9 ;  mira 940 um laecheln s.9", "p": "lampe 540 420", "zz": 1}},
+    {"s": "b", "ab": ["b1", 0], "raum": "nacht", "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "stadt", "wer": "jan 420 um geht sorge", "p": "haus 860 1460 .9 ;  schild 860 1300 .6 Festsaal", "zz": 1}},
+    {"s": "b", "ab": ["b2", 0], "raum": "strasse", "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "strasse", "wer": "jan 280 sorge ;  ben 700 laecheln handy ;  tom 900 um laecheln", "t8": ["b2", 8], "sagt": "~300 Über_mich. @t8", "zz": 1}},
+    {"s": "b", "ab": ["b3", 0], "raum": "wohnzimmer", "kam": [[540, 960, 1], [540, 980, 1.05]], "c": {"r": "warm", "wer": "jan 280 sorge ;  lea 800 um ernst", "p": "tischlein 550 1560 ;  tasse 550 1226", "t7": ["b3", 7], "sagt": "300 Weißt_du_noch? @t7", "zz": 1}},
+    {"s": "b", "ab": ["b4", 0], "raum": "wohnzimmer", "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "warm", "wer": "jan 280 auf ;  lea 800 um auf", "p": "tischlein 550 1560 ;  tasse 550 1226", "t6": ["b4", 6], "sagt": "780 Du_hast/geredet? @t6", "zz": 1}},
+    {"s": "b", "ab": ["d1", 0], "raum": "abend", "ohne": 1, "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "abend", "wer": "anna 420 sorge ;  sam 680 um laecheln reicht", "p": "herz 550 600 .8", "t5": ["d1", 5], "sagt": "420 Gleichfalls! @t5"}},
+    {"s": "b", "ab": ["d2", 0], "raum": "garten", "ohne": 1, "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "herbst", "wer": "kindben 420 sorge n14 ;  oma 840 um laecheln hoch", "p": "stern 640 560 1"}},
+    {"s": "b", "ab": ["g1", 0], "raum": "nacht", "ohne": 1, "kam": [[540, 960, 1], [540, 980, 1.05]], "c": {"r": "nacht", "wer": "jan 420 ernst", "p": "spot 420 1640 ;  stern 780 640 .7", "begriff": "EGOZENTRIK", "tb": ["g1", 10]}},
+    {"s": "b", "ab": ["e1", 0], "raum": "abend", "ohne": 1, "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "abend", "wer": "jan 700 laecheln s.8 ;  lea 280 laecheln ;  opa 460 laecheln"}},
+    {"s": "b", "ab": ["k1", 0], "raum": "nacht", "ohne": 1, "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "stadt", "wer": "jan 420 laecheln geht", "p": "haus 860 1460 .9 ;  schild 860 1300 .6 Festsaal"}},
+  ],
+  klang: [
+    [["h1", 7], "plopp", 0.35],
+    [["h1", "ende", 0], "stille", 0.5],
+    [["a1", 8], "riss", 0.3],
+    [["b1", 3], "schritt", 0.5],
+    [["b2", 8], "plopp", 0.35],
+    [["b3", 7], "plopp", 0.35],
+    [["b4", 6], "plopp", 0.35],
+    [["b4", "ende", 0], "stille", 0.5],
+    [["d1", 5], "plopp", 0.35],
+    [["g1", 10], "stempel", 0.45],
+    [["k1", "ende", 0.3], "herz", 0.8],
+  ],
+};

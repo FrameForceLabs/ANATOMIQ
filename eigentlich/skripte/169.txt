@@ -1,0 +1,43 @@
+# 169 | Tausend Tage Frieden | Tausend Tage Frieden | two_faced | 2
+S Ein Paar streitet seit tausend Tagen nicht, weil nur noch einer redet.
+W Alle loben ihre Harmonie, und sie hat seit Jahren keinen Wunsch mehr gesagt.
+F Sie verstehen sich blind.
+V Es ist nicht friedlich, es hat nur einer aufgegeben.
+A Das Restaurant, das immer er aussucht. Die Familie, in der Papa entscheidet.
+E Ein Streit, den man längst hätte haben müssen.
+Q erfunden
+55454 Zahl Tausend Tage ohne Streit. Sie weiß nicht mehr, was sie gern isst.
+44444 Kleine Er fragt: Pizza? Sie sagt: Wie du magst.
+43444 Falsch Sie streiten nicht. Sie streitet nicht mehr.
+44343 Widerspruch Alle beneiden sie um ihre Ruhe. Es ist Funkstille.
+43444 Ertappt Du sagst: Mir egal. Es war dir nie egal.
+34434 Heimlich Sie bestellt online ihr Lieblingseis. Und isst es im Auto.
+33443 Fremd Bei euch gibt es ja nie Streit!
+44334 Zahl Null Türen geknallt. Null Wünsche gesagt.
+43343 Kleine Sie macht den Mund auf. Und wieder zu.
+33434 Widerspruch Es ist so friedlich wie auf einem Friedhof.
+Z % Tag~e|OHNE STREIT|170
+h1 Tausend Tage ohne Streit. Sie weiß nicht mehr, was sie gern isst. ~.5 >> Wie hängt das zusammen?
+= abend | jan 280 laecheln sitzt; mira 820 um ernst sitzt | lampe 550 420; tisch 550 1560; teller 550 1226 1.1 voll | | z=1000 stille@e
+a1 Am Tag eins streiten sie noch über Pizza. Sie will Pilze. >> Wer gewinnt?
+= warm | jan 280 streng; mira 820 um streng vor | blitz 550 620 .8 | 780 PILZE!@8 | z=1
+b1 Er redet zwei Tage nicht. Also nimmt sie beim nächsten Mal Salami. >> Mag sie Salami?
+= warm | jan 280 ernst; mira 820 um laecheln reicht haelt=karton | | 780 Salami_ist/auch_gut.@7 | z=2
+b2 Tag hundert. Sie sagt nur noch: Wie du magst. ~.5 >> Und was mag sie?
+= abend | jan 280 laecheln vor; mira 820 um ernst n10 | | 780 Wie_du_magst.@6 | z=100
+b3 Tag fünfhundert. Freunde sagen: Ihr streitet ja nie! ~.6 >> Ist das gut?
+= rosa | jan 420 laecheln; mira 600 um laecheln; lea 900 um laecheln | herz 510 620 .7 | 860 Ihr_streitet/ja_nie!@4 | z=500
+b4 Tag tausend. Sie sitzt im Auto. Und isst allein eine Pizza mit Pilzen. ~.9 >> Schmeckt sie noch?
+= nacht | | auto 540 1500 1.4 mira; wort 700 800 1 🍕 | | z=1000 stille@e
+d1 Im Team sind alle dafür. Seit der eine gegangen ist, der dagegen war. >> Wer fehlt da?
+= blau | chef 820 um laecheln; anna 260 ernst n10; ben 460 ernst n10 | stuhl 640 1560 .9
+d2 Bei uns wird nicht gestritten, sagte Papa. Und das war kein Vorschlag. ~.5 >> Was passierte sonst?
+= abend | papa 800 um streng hueft; mama 460 ernst; kindmira 250 ernst | | 760 Hier_wird_nicht/gestritten.@0
+g1 Das ist falscher Frieden. Keiner schreit, weil nur noch einer spricht. ~.5 >> Seit wann bin ich leise?
+= grau | mira 420 traurig gesicht | pflanze 780 1560 1.2 1 | | begriff=FALSCHER_FRIEDEN@2
+e1 Eigentlich ist es nicht friedlich. Du hast nur aufgehört, da zu sein. ~.6 >> Komme ich zurück?
+= abend | jan 280 laecheln sitzt; mira 820 um geist ernst sitzt | lampe 550 420; tisch 550 1560
+k1 Was wolltest du sagen, als du zuletzt „Mir egal“ gesagt hast? ~.8 >> War es mir egal?
+= warm | mira 330 ernst vor; jan 820 um auf | | 340 Pilze.@9 | plopp@9
+C Tausend Tage ohne Streit. Sie weiß nicht mehr, was sie gern isst.
+C Keiner schreit, weil nur noch einer spricht.\n\nWas wolltest du sagen, als du zuletzt „Mir egal“ gesagt hast?\n\n#eigentlich #psychologie #beziehung #falscherfrieden #peoplepleaser

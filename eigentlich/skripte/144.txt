@@ -1,0 +1,43 @@
+# 144 | Er weint zuerst | Er weint zuerst | Memory_Reboot | 2
+S Immer wenn sie eine Grenze setzt, fängt er an zu weinen, und sie tröstet ihn.
+W Sie ist verletzt, und am Ende hält sie ihn im Arm.
+F Er ist eben sensibel.
+V Seine Tränen beenden jedes Gespräch, bevor es um sie geht.
+A Die Mutter, die bei Kritik Kopfweh bekommt. Der Kollege, der beleidigt geht.
+E Ein Gespräch, in dem man am Ende selbst um Verzeihung bat.
+Q erfunden; echte Tränen werden nicht abgewertet, es geht um das Muster
+55454 Widerspruch Er hat sie verletzt. Fünf Minuten später tröstet sie ihn.
+44444 Zahl Drei Sätze schafft sie. Dann weint er.
+43444 Falsch Er weint nicht über sie. Er weint über sich.
+44343 Kleine Sie hält den Zettel in der Hand. Und ihn im Arm.
+43444 Ertappt Du wolltest etwas sagen. Und hast dich entschuldigt.
+34434 Heimlich Er schaut durch die Finger, ob sie noch böse ist.
+33443 Fremd Ich bin halt der schlechteste Mensch der Welt.
+44334 Zahl Fünf Gespräche. Fünfmal hat sie Sorry gesagt.
+43343 Kleine Sie holt ihm ein Taschentuch. Es war ihres.
+33434 Widerspruch Sie wurde betrogen. Er braucht eine Umarmung.
+Z %. Gespräch||140
+h1 Er hat sie verletzt. Fünf Minuten später tröstet sie ihn. ~.5 >> Wie ist das passiert?
+= abend | anna 340 traurig reicht; jan 680 um traenen gesicht n14 | lampe 860 420; wanduhr 160 620 .8 8 | | seufzer@6
+a1 Das erste Gespräch. Sie sagt: Das hat mir weh getan. Er weint. >> Wegen ihr?
+= warm | anna 280 ernst; jan 830 um traenen gesicht | | 300 Das_hat/weh_getan.@4 | z=1
+b1 Er sagt: Ich bin der schlechteste Mensch der Welt. Sie sagt: Nein! ~.5 >> Worum geht es jetzt?
+= warm | anna 420 sorge reicht; jan 780 um traenen | | 440 Nein,_nein!@10 | z
+b2 Beim dritten Mal hat sie einen Zettel. Fünf Punkte. Sie schafft einen. >> Und dann?
+= blau | anna 280 ernst reicht haelt=zettel; jan 830 um traenen gesicht n14 | | | z=3 papier@5
+b3 Beim fünften Mal sagt sie: Ist schon gut. Bevor er weint. ~.7 >> Was ist mit ihren Punkten?
+= nacht | anna 280 muede; jan 830 um ernst | zettel 560 1600 .7 1/2/3 | 300 Ist_schon_gut.@6 | z=5
+b4 Der Zettel liegt noch da. Punkt zwei: Du hörst nie zu. ~.6 >> Hat er ihn gelesen?
+= nacht | | zettel 540 1100 2 1._…/2._Du_hörst/nie_zu. | | z papier@4
+d1 Mama hatte immer Kopfweh, wenn du etwas falsch fandest. >> Und du warst leise?
+= abend | mama 780 um muede gesicht sitzt; kindanna 330 traurig | | 760 Mein_Kopf_…@3
+d2 Der Kollege macht einen Fehler. Du sagst es ihm. Jetzt ist er beleidigt. >> Wer hat jetzt das Problem?
+= blau | ben 760 geht streng; lea 280 sorge | tuer 960 1500 1 offen | | tuerzu@e
+g1 Man nennt es Opferrolle. Wer weint, muss nichts erklären. ~.5 >> Darf ich trotzdem weiterreden?
+= grau | jan 540 traenen gesicht n14 | schirm 540 1330 1.2 | | begriff=OPFERROLLE@3
+e1 Eigentlich hast du ihn getröstet. Und keiner hat gefragt, wie es dir geht. ~.6 >> Und wie geht es mir?
+= nacht | anna 420 traurig haengt | mond 800 540 .9
+k1 Welcher Satz blieb unfertig, weil jemand anders weinte? ~.8 >> Sage ich ihn noch?
+= warm | anna 330 ernst vor haelt=zettel; jan 830 um ernst | lampe 560 420
+C Er hat sie verletzt. Fünf Minuten später tröstet sie ihn.
+C Tränen sind okay. Aber sie dürfen deine nicht löschen.\n\nWelcher Satz blieb unfertig, weil jemand anders weinte?\n\n#eigentlich #psychologie #opferrolle #manipulation #beziehung

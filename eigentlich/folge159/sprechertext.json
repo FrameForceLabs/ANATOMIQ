@@ -1,0 +1,16 @@
+{
+ "titel": "Rückwärts",
+ "zeilen": [
+  {"id":"h1","scene":0,"text":"Hier laufen alle rückwärts. Ausgelacht wird der, der nach vorn schaut.","hold":0.5},
+  {"id":"a1","scene":1,"text":"Ben läuft einfach los. Nach vorn. Er stößt nie an.","hold":0.35},
+  {"id":"b1","scene":2,"text":"Der erste lacht. Er hat selbst eine Beule am Hinterkopf.","hold":0.35},
+  {"id":"b2","scene":2,"text":"Der zwanzigste sagt: So macht man das hier nicht.","hold":0.5},
+  {"id":"b3","scene":2,"text":"Beim fünfzigsten dreht Ben sich um. Alle klatschen.","hold":0.7},
+  {"id":"b4","scene":2,"text":"Hinter ihm kommt der Fluss. Er hätte ihn gesehen.","hold":0.9},
+  {"id":"d1","scene":3,"text":"Im Büro sitzen alle bis neun. Keiner hat etwas zu tun.","hold":0.35},
+  {"id":"d2","scene":3,"text":"Als Kind hast du getanzt. Bis einer gefragt hat, was das soll.","hold":0.5},
+  {"id":"g1","scene":4,"text":"Das ist Gruppenzwang. Viele, die sich irren, fühlen sich an wie recht haben.","hold":0.6},
+  {"id":"e1","scene":5,"text":"Eigentlich bist du nie falsch gelaufen. Du warst nur allein.","hold":0.6},
+  {"id":"k1","scene":6,"text":"Was hast du dir abgewöhnt, weil einer gelacht hat?","hold":0.8}
+ ]
+}

@@ -36,7 +36,7 @@ d2 Im letzten Moment beißt er sich auf die Zunge. >> Was war das gerade?
 g1 Das ist die innere Stimme. Nur geliehen. Seit dreißig Jahren. ~.5 >> Darf ich sie zurückgeben?
 = nacht | tom 500 ernst; papa 780 geist | | | begriff=INNERE_STIMME@3
 e1 Eigentlich zweifelst nicht du an dir. Du sprichst nur nach. ~.5 >> Wem gehört mein Satz?
-= grau | tom 330 ernst | spiegel 760 1560 1; foto 760 1130 1 papa
+= grau | tom 330 ernst | spiegel 760 1560 1; gesicht 760 1080 1 papa
 k1 Wie heißt dein Satz? Und wer hat ihn zuerst gesagt? ~.8 >> Wer war das?
 = abend | tom 300 ernst reicht | tisch 660 1560; stuhl 960 1560; zettel 640 1110 .8 …
 C Ein Satz vom Abendessen. Dreißig Jahre alt. Er wirkt immer noch.

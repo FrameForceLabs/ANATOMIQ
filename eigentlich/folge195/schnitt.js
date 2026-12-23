@@ -1,0 +1,30 @@
+// Folge 195 „Der Stuhl vor der Wand“. Aus skripte/195.txt gebaut (bau_folge.py), dort ändern.
+const FOLGE = {
+  anzeige: {}, ende: ['k1', 'ende', 1.6],
+  faden: { stellen: [[null, 0], [["h1", 0], 100.0, 0.05], [["a1", 0], 1.0, 0.6], [["b1", 0], 20.0, 0.6], [["b2", 0], 60.0, 0.6], [["b3", 0], 99.0, 0.6], [["b4", 6], 100.0, 0.6]], zeige: v => zaehler9(v, "Plan %", "", 170, 310) },
+  schnitt: [
+    {"s": "b", "raum": "wohnzimmer", "kam": [[540, 960, 1.12], [540, 960, 1]], "c": {"r": "warm", "wer": "jan 330 ernst sitzt", "p": "wand9 740 740 1 1", "zz": 1}},
+    {"s": "b", "ab": ["a1", 0], "raum": "wohnzimmer", "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "warm", "wer": "jan 330 laecheln vor", "p": "wand9 740 740 1 .1 ;  schild 760 1120 .8 Café_Jan", "zz": 1}},
+    {"s": "b", "ab": ["b1", 0], "raum": "wohnzimmer", "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "warm", "wer": "jan 330 laecheln sitzt", "p": "wand9 740 740 1 .4 ;  karton 760 1560 1 Stifte", "zz": 1}},
+    {"s": "b", "ab": ["b2", 0], "raum": "still", "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "blau", "wer": "jan 330 ernst sitzt", "p": "wand9 780 700 .8 .8 ;  tisch 720 1560 ;  laptop 720 1226 1.3", "zz": 1}},
+    {"s": "b", "ab": ["b3", 0], "raum": "garten", "kam": [[540, 960, 1], [540, 980, 1.05]], "c": {"r": "park", "wer": "kindnina 330 laecheln hoch", "p": "baum 760 1500 1.6 ;  karton 760 1130 1.3", "zz": 1}},
+    {"s": "b", "ab": ["b4", 0], "raum": "wohnzimmer", "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "warm", "wer": "jan 330 ernst vor", "p": "wand9 740 740 1 1 ;  frage 760 1120 .8", "zz": 1}},
+    {"s": "b", "ab": ["d1", 0], "raum": "abend", "ohne": 1, "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "abend", "wer": "anna 280 ernst reicht haelt=buch ;  ben 820 um laecheln sitzt", "p": "lampe 550 420"}},
+    {"s": "b", "ab": ["d2", 0], "raum": "garten", "ohne": 1, "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "park", "wer": "kindben 330 ernst reicht haelt=zettel", "p": "teich 760 1520 .8 1"}},
+    {"s": "b", "ab": ["g1", 0], "raum": "nacht", "ohne": 1, "kam": [[540, 960, 1], [540, 980, 1.05]], "c": {"r": "nacht", "wer": "jan 330 traurig sitzt", "p": "wand9 740 740 1 1", "begriff": "VERMEIDUNG", "tb": ["g1", 2]}},
+    {"s": "b", "ab": ["e1", 0], "raum": "still", "ohne": 1, "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "grau", "wer": "jan 420 ernst haengt", "p": "tasse 760 1560 1.4"}},
+    {"s": "b", "ab": ["k1", 0], "raum": "strasse", "ohne": 1, "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "strasse", "wer": "jan 280 laecheln ;  mira 840 um laecheln", "p": "tischlein 560 1560 ;  tasse 560 1226 ;  schild 560 640 .8 Café/(Test)"}},
+  ],
+  klang: [
+    [["h1", 0], "papier", 0.5],
+    [["a1", 5], "stift", 0.5],
+    [["b2", 5], "tippenkurz", 0.5],
+    [["b3", 2], "schlag", 0.3],
+    [["b3", 4], "schlag", 0.3],
+    [["b4", 3], "klirr", 0.4],
+    [["b4", "ende", 0], "stille", 0.5],
+    [["g1", 2], "stempel", 0.45],
+    [["k1", "ende", 0], "tuerauf", 0.3],
+    [["k1", "ende", 0.3], "herz", 0.8],
+  ],
+};

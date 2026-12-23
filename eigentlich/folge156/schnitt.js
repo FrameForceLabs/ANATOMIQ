@@ -1,0 +1,31 @@
+// Folge 156 „Drei Räume“. Aus skripte/156.txt gebaut (bau_folge.py), dort ändern.
+const FOLGE = {
+  anzeige: {}, ende: ['k1', 'ende', 1.6],
+  faden: { stellen: [[null, 0], [["a1", 0], 1.0, 0.05], [["b1", 0], 2.0, 0.6], [["b2", 0], 3.0, 0.6], [["b3", 0], 3.0, 0.6], [["b4", 7], 0.0, 0.6]], zeige: v => zaehler9(v, "% Meinung~en", "", 160, 310) },
+  schnitt: [
+    {"s": "b", "raum": "abend", "ohne": 1, "kam": [[540, 960, 1.12], [540, 960, 1]], "c": {"r": "abend", "wer": "mama 200 ernst sitzt s.85 ;  anna 540 sorge ;  nina 760 um ernst sitzt s.85 ;  sam 930 um ernst sitzt s.85", "p": "tisch 540 1640"}},
+    {"s": "b", "ab": ["a1", 0], "raum": "wohnzimmer", "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "warm", "wer": "mama 780 um laecheln reicht ;  anna 300 laecheln n14", "p": "tischlein 550 1560 ;  tasse 550 1226", "t7": ["a1", 7], "sagt": "320 Ja,_voll! @t7", "zz": 1}},
+    {"s": "b", "ab": ["b1", 0], "raum": "still", "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "blau", "wer": "nina 780 um ernst hueft ;  anna 300 ernst n14", "p": "laptop 550 1226 1 ;  tischlein 550 1560", "t7": ["b1", 7], "sagt": "320 Ja,_voll! @t7", "zz": 1}},
+    {"s": "b", "ab": ["b2", 0], "raum": "nacht", "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "nacht", "wer": "sam 780 um ernst sitzt ;  anna 300 muede n14", "p": "sofa 780 1590 .7", "t7": ["b2", 7], "sagt": "320 Ja,_voll! @t7", "zz": 1}},
+    {"s": "b", "ab": ["b3", 0], "raum": "abend", "kam": [[540, 960, 1], [540, 980, 1.05]], "c": {"r": "abend", "wer": "mama 200 laecheln sitzt s.85 ;  anna 540 sorge gesicht ;  nina 760 um ernst sitzt s.85 ;  sam 930 um ernst sitzt s.85", "p": "tisch 540 1640 ;  kuchen 540 1306 1", "t10": ["b3", 10], "sagt": "260 Und,_Kinder? @t10", "zz": 1}},
+    {"s": "b", "ab": ["b4", 0], "raum": "abend", "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "abend", "wer": "mama 200 ernst sitzt s.85 ;  anna 540 auf ;  nina 760 um ernst sitzt s.85 ;  sam 930 um ernst sitzt s.85", "p": "tisch 540 1640 ;  kerze 540 1306", "t4": ["b4", 4], "sagt": "~540 … @t4", "zz": 1}},
+    {"s": "b", "ab": ["d1", 0], "raum": "wohnzimmer", "ohne": 1, "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "warm", "wer": "ben 780 um laecheln ;  lea 300 laecheln", "p": "teller 550 1226 1 voll ;  tischlein 550 1560", "t8": ["d1", 8], "sagt": "320 Ja,_voll! @t8"}},
+    {"s": "b", "ab": ["d2", 0], "raum": "abend", "ohne": 1, "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "abend", "wer": "mama 200 streng ;  kindanna 540 sorge ;  papa 860 um streng", "p": "blitz 540 620 .7"}},
+    {"s": "b", "ab": ["g1", 0], "raum": "still", "ohne": 1, "kam": [[540, 960, 1], [540, 980, 1.05]], "c": {"r": "grau", "wer": "anna 540 traurig", "p": "tuer 180 1500 .9 zu ;  tuer 880 1500 .9 zu", "begriff": "KONFORMITÄT", "tb": ["g1", 2]}},
+    {"s": "b", "ab": ["e1", 0], "raum": "nacht", "ohne": 1, "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "nacht", "wer": "anna 330 ernst", "p": "spiegel 780 1560 1.1 ;  frage 780 1100 1.2"}},
+    {"s": "b", "ab": ["k1", 0], "raum": "wohnzimmer", "ohne": 1, "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "warm", "wer": "anna 420 ernst vor", "p": "tisch 760 1560", "t7": ["k1", 7], "sagt": "460 Nein,_warte. @t7"}},
+  ],
+  klang: [
+    [["h1", "ende", 0], "stille", 0.5],
+    [["a1", 7], "plopp", 0.35],
+    [["b1", 7], "plopp", 0.35],
+    [["b2", 7], "plopp", 0.35],
+    [["b3", 10], "plopp", 0.35],
+    [["b4", 4], "plopp", 0.35],
+    [["b4", "ende", 0], "stille", 0.5],
+    [["d1", 8], "plopp", 0.35],
+    [["g1", 2], "stempel", 0.45],
+    [["k1", 7], "plopp", 0.35],
+    [["k1", "ende", 0.3], "herz", 0.8],
+  ],
+};

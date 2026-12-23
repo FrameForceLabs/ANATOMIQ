@@ -1,0 +1,43 @@
+# 168 | Die offene Tür | Die offene Tür | Skins | 4
+S Ein Mann sitzt in einem Käfig, dessen Tür seit neun Jahren offen steht.
+W Er hat sogar den Schlüssel, und er bleibt.
+F Er ist gefangen.
+V Drinnen weiß er, wann es Essen gibt.
+A Die Stadt, aus der man seit Jahren wegziehen will. Das Kinderzimmer mit fünfunddreißig.
+E Ein Ort, den man längst verlassen könnte.
+Q erfunden, Gleichnis
+55454 Widerspruch Die Käfigtür steht seit neun Jahren offen. Er putzt gerade die Stäbe.
+44444 Zahl Neun Jahre offen. Null Schritte.
+43444 Falsch Er ist nicht gefangen. Er ist gewohnt.
+44343 Kleine Er macht die Tür zu. Es zieht.
+43444 Ertappt Du beschwerst dich über ihn. Und machst das Bett.
+34434 Heimlich Der Schlüssel hängt an seinem Hals.
+33443 Fremd Du kannst doch gehen, ruft einer von draußen.
+44334 Zahl Drei Meter bis zum Gras. Neun Jahre Anlauf.
+43343 Kleine Er hängt ein Bild vom Wald auf. Drinnen.
+33434 Widerspruch Er träumt von draußen. Er hat Vorhänge gekauft.
+Z % Jahr~e|TÜR OFFEN|170
+h1 Die Käfigtür steht seit neun Jahren offen. Er putzt gerade die Stäbe. ~.5 >> Warum geht er nicht?
+= park | tom 480 ernst vor | kaefig 540 1700 1.3 offen | | z=9 schrubben@6 metall@e:.3
+a1 Früher war sie zu. Da hat er jeden Tag gerüttelt. >> Und als sie aufging?
+= grau | tom 480 auf vor | kaefig 540 1700 1.3 | | z=0 metall@8
+b1 Im ersten Jahr stellt er einen Fuß raus. Es ist kalt. >> Zieht er ihn zurück?
+= winter | tom 700 sorge geht | kaefig 480 1700 1.2 offen | ~700 Brrr.@9 | z=1 schritt@5
+b2 Im dritten Jahr hängt er Vorhänge auf. Es soll ja nett sein. >> Für wie lange?
+= park | tom 420 laecheln hoch | kaefig 540 1700 1.3 offen; bild 760 800 .9; pflanze 760 1620 .8 0 | | z=3
+b3 Im sechsten macht er die Tür nachts selbst zu. Es zieht. ~.8 >> Wer sperrt ihn da ein?
+= nacht | tom 480 muede vor | kaefig 540 1700 1.3 | | z=6 tuerzu@6
+b4 Ein Vogel setzt sich rein. Schaut sich um. Und fliegt wieder. ~.8 >> Was weiß der Vogel?
+= park | tom 420 auf | kaefig 540 1700 1.3 offen; vogel9 800 960 1 @1 !9 | | z=9 vogel@1 fluegel@8
+d1 Seit fünf Jahren sagst du: Ich trenne mich nach dem Sommer. >> Nach welchem?
+= abend | lea 280 muede; jan 820 um ernst handy sitzt | kalender 550 620 1 Aug
+d2 Die Mutter sagt: Dein Zimmer ist immer frei. Er ist fünfunddreißig und wohnt noch drin. >> Will er raus?
+= bett nacht | ben ernst | teddy 940 1330 .8; bild 760 640 1 | | tuerzu@3:.3
+g1 Das ist Gewohnheit. Das einzige Schloss, das man selbst poliert. ~.5 >> Wo ist mein Schlüssel?
+= grau | tom 480 ernst | kaefig 540 1700 1.3 offen; schluessel 760 1000 1 | | begriff=GEWOHNHEIT@2 schrubben@7:.5
+e1 Eigentlich hält dich nichts. Und genau das macht dir Angst. ~.7 >> Was mache ich da draußen?
+= winter | tom 480 sorge | kaefig 540 1700 1.3 offen
+k1 Welche Tür steht bei dir schon lange offen? ~.8 >> Wie viele Schritte sind es?
+= park | tom 780 laecheln geht | kaefig 300 1700 1.1 offen; sonne 860 480 .9 | | schritt@6 vogel@e
+C Die Käfigtür steht seit neun Jahren offen. Er putzt gerade die Stäbe.
+C Gewohnheit ist das einzige Schloss, das man selbst poliert.\n\nWelche Tür steht bei dir schon lange offen?\n\n#eigentlich #psychologie #gewohnheit #freiheit #loslassen

@@ -16,6 +16,9 @@ for f in ['IDEEN_GESCHICHTEN_2.md','IDEEN_GESCHICHTEN_3.md']:
 # Folgen ab 33: '### 33 Titel' im Abschnitt Bildunterschriften, fertige Videos mit Song im Ordner musik
 teil=open(R+'/IDEEN_GESCHICHTEN_4.md').read().split('## Bildunterschriften',1)[1]
 for m in re.finditer(r'### (\d+) ([^\n]+)\n(.*?)(?=\n### |\Z)',teil,re.S): titel[int(m[1])]=m[2].strip();texte[int(m[1])]=m[3].strip()
+for b in re.split(r'\n(?=## \d+ )',open(R+'/IDEEN_GESCHICHTEN_5.md').read()+'\n'+open(R+'/IDEEN_GESCHICHTEN_6.md').read()):
+    m=re.match(r'## (\d+) ([^\n]+)',b)
+    if m: titel[int(m[1])]=m[2].strip();texte[int(m[1])]=b.split('Bildunterschrift\n',1)[1].strip()
 assets=json.load(open(G+'/assets.json')) if os.path.exists(G+'/assets.json') else {}
 def datei(n):
     if n>=33:
@@ -26,7 +29,7 @@ def datei(n):
     g=[p for p in glob.glob('/root/werk/folge%02d/*.mp4'%n) if re.match(r'%02d-'%n,os.path.basename(p))]
     return g[0] if g else None
 out=[]
-for n in range(1,65):
+for n in range(1,201):
     p=datei(n)
     if n>=33 and str(n) not in assets: continue
     e={'nr':n,'titel':titel.get(n,'Video %d'%n),'text':texte.get(n,''),'url':assets.get(str(n)),
@@ -37,5 +40,5 @@ for n in range(1,65):
     out.append(e)
 json.dump(out,open(G+'/videos.json','w'),ensure_ascii=False,indent=0)
 print('ohne Text:',[x['nr'] for x in out if not x['text']]);print('Dateien:')
-for n in range(1,65):
+for n in range(1,201):
     if datei(n) and str(n) not in assets: print(n,datei(n),os.path.getsize(datei(n)))

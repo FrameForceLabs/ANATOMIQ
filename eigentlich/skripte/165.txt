@@ -1,0 +1,43 @@
+# 165 | Ein Schluck am Tag | Ein Schluck am Tag | snowfall | 6
+S Ein Mann verschüttet jeden Tag einen Schluck aus seinem Glas und wundert sich, dass es leer ist.
+W Es gab keinen schlimmen Tag, und trotzdem ist alles weg.
+F Er wird eben erwachsen.
+V Man verliert sich nicht auf einmal, sondern in kleinen Absagen.
+A Der Freund, den man seit März zurückrufen wollte. Der Junge, der jeden Tag gemalt hat.
+E Etwas, das man nie beendet hat und trotzdem nicht mehr tut.
+Q erfunden, Gleichnis
+55454 Widerspruch Es gab keinen schlimmen Tag. Trotzdem ist sein Glas leer.
+44444 Zahl Jeden Tag ein Schluck. Tausend Tage. Leer.
+43444 Falsch Er ist nicht müde. Er ist leer.
+44343 Kleine Die Gitarre hat Staub. Er hängt die Jacke dran.
+43444 Ertappt Wann hast du das letzte Mal gelacht, bis es weh tat?
+34434 Heimlich Er stellt das Glas ins Regal. Damit keiner reinschaut.
+33443 Fremd Du bist aber ruhig geworden.
+44334 Zahl Ein Hobby. Ein Freund. Ein Lachen. Pro Jahr.
+43343 Kleine Er sagt: Nächste Woche. Der andere nickt.
+33434 Widerspruch Er hat nichts verloren. Es ist nur nichts mehr da.
+Z % %|VOLL|170
+h1 Es gab keinen schlimmen Tag. Trotzdem ist sein Glas leer. ~.5 >> Wo ist alles hin?
+= grau | jan 330 muede | tischlein 780 1560; glas 780 1226 1.6 0 | | z=0 tropfen@e
+a1 Mit zwanzig war es randvoll. Gitarre, vier Freunde, zu wenig Schlaf. >> Was fehlt zuerst?
+= abend | jan 330 laecheln hoch; ben 940 um laecheln s.85 | tischlein 680 1560; glas 680 1226 1.6 1; wort 640 640 1 ♪_♫ | | z=100
+b1 Ein Schluck: Die Gitarre. Nur bis der Umzug vorbei ist. >> Und wann holt er sie raus?
+= warm | jan 330 ernst | tischlein 780 1560; glas 780 1226 1.6 .75; karton 540 1560 .9 Gitarre | ~340 Nur_kurz.@6 | z=75 tropfen@1
+b2 Ein Schluck: Ben. Er wollte ihn zurückrufen. Seit März. >> Ruft Ben noch an?
+= nacht | jan 330 ernst handy | tischlein 780 1560; glas 780 1226 1.6 .5; kalender 780 640 .9 Mär | | z=50 tropfen@1
+b3 Ein Schluck: das Lachen. Im Büro reicht ein Lächeln. ~.5 >> Merkt es jemand?
+= blau | jan 330 laecheln | tischlein 780 1560; glas 780 1226 1.6 .25 | | z=25 tropfen@1
+b4 Jemand fragt, was er am Wochenende gern macht. Er denkt sehr lange nach. ~.9 >> Fällt ihm etwas ein?
+= warm | nina 820 um laecheln; jan 280 traurig | tischlein 550 1560; glas 550 1226 1.4 .03 | ~300 …@8 | z=3 stille@e
+d1 Ihr habt euch früher Zettel geschrieben. Es gab keinen letzten Zettel. >> Oder doch?
+= abend | anna 330 traurig | zettel 780 900 1 Bin_gleich/da_❤️
+d2 Als Kind hast du jeden Tag gemalt. Und dann gab es einen Tag, da nicht. ~.5 >> Welcher war das?
+= gruen | kindben 420 ernst | bild 780 680 1.4; sonne 780 680 .4
+g1 Man nennt das schleichenden Verlust. Kein Tag ist schuld. Alle zusammen. ~.5 >> Wie viel ist noch drin?
+= nacht | jan 330 traurig | tischlein 780 1560; glas 780 1226 1.6 .03 | | begriff=VERLUST@4 tropfen@6
+e1 Eigentlich bist du nicht müde. Du bist nur lange nicht nachgefüllt worden. ~.6 >> Wer füllt nach?
+= nacht | jan 420 ernst haengt | mond 830 520 .9
+k1 Welcher Schluck fehlt dir am meisten? ~.8 >> Kann man ihn zurückholen?
+= warm | jan 330 laecheln vor | tischlein 780 1560; glas 780 1226 1.6 .3; fenster 780 620 .8 | | giessen@2:.6
+C Es gab keinen schlimmen Tag. Trotzdem ist sein Glas leer.
+C Kein Tag ist schuld. Alle zusammen.\n\nWelcher Schluck fehlt dir am meisten?\n\n#eigentlich #psychologie #leben #lebensfreude #erwachsenwerden

@@ -1,0 +1,45 @@
+# 181 | Die gemalte Narbe | Die gemalte Narbe | two_faced | 5
+S Ein Mann glaubt, alle starren auf seine Narbe, dabei ist sie gar nicht da.
+W Er sieht Blicke, die es nicht gibt.
+F Alle sehen seinen Makel.
+V Wer sich gezeichnet fühlt, liest es in jedem Gesicht.
+A Der Pickel vor dem Date. Der Satz über die Nase in der siebten Klasse.
+E Ein Makel, den sonst niemand bemerkt.
+Q Lose nach dem bekannten Narben-Experiment von Kleck und Strenta (Dartmouth, 1980); hier als erfundene Geschichte erzählt, kein Forscher und keine Zahl genannt
+55454 Widerspruch Alle starren auf seine Narbe. Dabei hat er gar keine.
+44444 Zahl Neun Blicke hat er gezählt. Keiner davon galt ihm.
+43444 Falsch Sie haben nicht ihn angestarrt. Sie haben zurückgeschaut.
+44343 Kleine Er dreht den Kopf weg. Immer nach links.
+43444 Ertappt Du weißt genau, welche Seite von dir du nie zeigst.
+34434 Heimlich Die Schminke ist längst weg. Er weiß es nicht.
+33443 Fremd Welche Narbe, fragt sie.
+44334 Zahl Ein Strich Farbe. Ein ganzer Tag Scham.
+43343 Kleine Er hält die Hand vor die Wange. Beim Bezahlen.
+33434 Widerspruch Er versteckt etwas, das niemand sieht.
+Z % Blick~e||170
+h1 Alle starren auf seine Narbe. Dabei hat er gar keine. ~.6 >> Woher kommt sie dann?
+= strasse | sam 420 sorge gesicht; mira 760 um ernst; tom 920 um ernst | | | z=9 stille@e
+a1 Eine Freundin malt sie ihm auf. Für ein Spiel. Ganz echt sieht sie aus. >> Welches Spiel?
+= warm | nina 780 um laecheln vor; sam 420 ernst | // narbe9 486 800 1 @3 | | z=0
+b1 Er soll damit durch die Stadt laufen. Und zählen, wer starrt. >> Starrt jemand?
+= warm | sam 330 ernst; nina 780 um laecheln | | 760 Zähl_mal!@8 | z=0
+b2 Vorher wischt sie noch kurz drüber. Er merkt nicht, dass die Narbe weg ist. ~.8 >> Weiß er es?
+= warm | nina 700 um laecheln vor; sam 420 ernst zu | | | z stille@e
+b3 In der Bahn schauen drei. Beim Bäcker zwei. Eine Frau dreht sich weg. >> Wegen der Narbe?
+= stadt | sam 330 sorge gesicht; anna 700 ernst; ben 880 um ernst | | ~340 Sie_starrt.@7 | z=5@6
+b4 Neun Blicke. Er kommt zurück und sagt: Alle haben mich angestarrt. ~.6 >> Was sagt sie?
+= warm | sam 300 traurig vor; nina 800 um ernst | | 320 Alle_starren!@7 | z=9
+b5 Sie gibt ihm einen Spiegel. Da ist nichts. Da war den ganzen Tag nichts. ~1 >> Was hat er dann gesehen?
+= grau | sam 330 auf reicht | spiegel 780 1560 1.1; gesicht 780 1080 1 sam auf | | z=0@7 klirr@4 stille@e
+d1 Vor dem Date ein Pickel. Du erzählst ihm davon. Er hatte ihn nicht gesehen. >> Und jetzt?
+= abend | mira 280 sorge gesicht sitzt; tom 820 um laecheln sitzt | tisch 550 1560; kerze 550 1226 | 780 Welcher_Pickel?@9
+d2 In der siebten Klasse hat einer was über deine Nase gesagt. Einmal. ~.5 >> Und seitdem?
+= gruen | kindjan 780 um laecheln vor; kindlea 300 traurig gesicht | | 760 Zinken!@8
+g1 Wer sich gezeichnet fühlt, findet überall Blicke. Das ist Scham. ~.5 >> Wer hat mich angemalt?
+= nacht | sam 420 traurig gesicht | auge9 780 640 1; auge9 900 820 .6 | | begriff=SCHAM@8
+e1 Eigentlich hat keiner gestarrt. Sie haben nur zurückgeschaut. ~.6 >> Warum habe ich geschaut?
+= strasse | sam 420 ernst haengt; mira 780 um laecheln
+k1 Welche Narbe zeigst du allen, obwohl sie längst weg ist? ~.8 >> Wer hat sie gemalt?
+= warm | sam 330 laecheln | spiegel 780 1560 1.1; gesicht 780 1080 1 sam laecheln
+C Alle starren auf seine Narbe. Dabei hat er gar keine.
+C Wer sich gezeichnet fühlt, findet überall Blicke.\n\nWelche Narbe zeigst du allen, obwohl sie längst weg ist?\n\n#eigentlich #psychologie #scham #selbstbild #selbstwert

@@ -1,0 +1,43 @@
+# 128 | Zehn Gründe | Zehn Gründe | Skins_2 | 3
+S Eine Frau sagt eine Einladung ab und schickt zehn Gründe hinterher.
+W Sie hat nichts getan und klingt wie eine Angeklagte.
+F Sie will höflich sein.
+V Als Kind galt ihr Nein nur mit Beweis.
+A Die Krankmeldung mit Foto vom Fieberthermometer. Das Nein zum Küsschen für die Tante.
+E Ein Mensch, bei dem ein einfaches Nein nie gereicht hat.
+Q erfunden
+55454 Zahl Sie sagt eine Party ab. Mit zehn Gründen und einem Foto vom Fieberthermometer.
+44444 Kleine Sie hustet am Telefon. Obwohl sie gesund ist.
+43444 Falsch Sie lügt nicht gern. Sie darf nur nicht Nein sagen.
+44343 Widerspruch Sie hat nichts getan. Sie klingt wie vor Gericht.
+43444 Ertappt Du schreibst Nein. Und danach noch vier Zeilen.
+34434 Heimlich Sie hat gar kein Fieber. Sie hat keine Lust.
+33443 Fremd Warum denn nicht? Nur diese Frage. Seit immer.
+44334 Zahl Ein Nein. Zehn Gründe. Drei Nächte Schuld.
+43343 Kleine Sie postet nichts. Damit keiner merkt, dass sie lebt.
+33434 Widerspruch Sie bleibt zu Hause. Und ruht sich nicht aus.
+Z Grund %||160
+h1 Sie sagt eine Party ab. Mit zehn Gründen und einem Foto vom Fieberthermometer. ~.4 >> Ist sie krank?
+= abend | nina 330 sorge handy | handygross 780 1130 .8 39,2° @8; stehlampe 90 1560 .8 | | senden@11
+a1 Grund eins: Kopfweh. Dabei hat sie nur keine Lust. >> Warum sagt sie das nicht?
+= chat Lea 🎉,online | Kommst du heute?? 🥳; >Ich kann leider nicht, ich hab Kopfweh 😣 @2 | | | z=1
+b1 Grund vier: der Hund. Sie hat gar keinen Hund. ~.5 >> Fällt das auf?
+= abend | nina 420 sorge handy | frage 780 700 1; ball 760 1580 1 | ~330 Hund?!@7 | z=4
+b2 Grund zehn: das Foto. Vom letzten Winter. >> Und die Antwort?
+= nacht | nina 330 sorge handy n14 | handygross 780 1130 .8 39,2° | | z=10 senden@2
+b3 Lea schreibt: Alles klar, gute Besserung! Fertig. ~.6 >> Ist sie jetzt erleichtert?
+= chat Lea 🎉,online | >Ich kann leider nicht …; Alles klar, gute Besserung! 💛 @2
+b4 Nein. Sie liegt auf dem Sofa und fühlt sich wie eine Verbrecherin. >> Für welche Tat?
+= nacht | nina 540 traurig sitzt | sofa 540 1590 1; kaefig 540 1700 1.2 @8 | | metall@8
+d1 Als Kind wollte sie der Tante kein Küsschen geben. Alle fragten: Warum? >> Was antwortet man da?
+= warm | kindnina 260 sorge ernst; oma 640 um ernst reicht; mama 880 um streng hueft | | 780 Warum_nicht?!@11
+d2 Heute meldet sie sich krank. Und hustet dabei. Mit gebrochenem Bein. ~.5 >> Was ist das?
+= blau | nina 420 sorge ohr sitzt | | 420 Hust!_Hust!@6
+g1 Das ist gelernte Schuld. Ihr Nein galt nur mit Beweis. ~.5 >> Und wer ist der Richter?
+= grau | nina 420 ernst; oma 760 geist; mama 900 geist | | | begriff=SCHULD@3
+e1 Eigentlich ist Nein ein ganzer Satz. Er braucht keinen Zeugen. ~.5 >> Halte ich das aus?
+= abend | nina 420 ernst haengt | wort 780 720 1.2 Nein.
+k1 Bei wem reicht dein Nein nie? ~.8 >> Wer fragt immer warum?
+= warm | nina 420 laecheln handy | handygross 800 1130 .75 Heute/nicht._♥
+C Eine Absage. Zehn Gründe. Ein Beweisfoto.
+C Nein ist ein ganzer Satz.\n\nBei wem reicht dein Nein nie?\n\n#eigentlich #psychologie #neinsagen #schuldgefühle #grenzen

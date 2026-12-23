@@ -1,0 +1,43 @@
+# 141 | Feuer und Wasser | Feuer und Wasser | two_faced | 2
+S Ein Mann legt heimlich das Feuer und verkauft ihr danach das Wasser.
+W Der Retter ist auch der, der es angezündet hat.
+F Er ist immer für sie da.
+V Trost vom Verursacher bindet stärker als Trost von Fremden.
+A Erst sagt er, das Kleid sei peinlich, dann nimmt er sie in den Arm. Der Chef, der Druck macht und dann Pizza bringt.
+E Ein Mensch, der Trost für Schmerzen gibt, die ohne ihn nicht da wären.
+Q erfunden, Gleichnis
+55454 Widerspruch Er löscht jedes Feuer in ihrem Haus. Seine Hände riechen nach Benzin.
+44444 Zahl Drei Brände. Drei Mal gerettet. Vom selben Mann.
+43444 Falsch Er ist kein Retter. Er kennt nur den Brandort zu gut.
+44343 Kleine In seiner Jacke steckt ein Streichholz.
+43444 Ertappt Du dankst ihm für Trost, den du ohne ihn nicht bräuchtest.
+34434 Heimlich Er steht schon mit dem Eimer da. Vor dem Rauch.
+33443 Fremd Was würdest du nur ohne mich machen?
+44334 Zahl Ein Eimer Wasser. Ein Ring dafür.
+43343 Kleine Sie küsst seine Hand. Sie riecht komisch.
+33434 Widerspruch Seit er da ist, brennt es öfter.
+Z %. Brand||160
+h1 Er löscht jedes Feuer in ihrem Haus. Seine Hände riechen nach Benzin. ~.5 >> Hat er es gelegt?
+= stadt | tom 250 laecheln vor haelt=eimer | haus 760 1460 1.1; feuer 760 1240 1.3 | | flackern@3 stille@e
+a1 Der erste Brand. Er steht sofort da. Mit einem Eimer. >> Woher wusste er das?
+= stadt | tom 420 laecheln vor haelt=eimer; lea 160 auf | haus 840 1460 .9; feuer 840 1280 .9 | 200 Danke!@7 | z=1 giessen@8
+b1 Der zweite. Sie weint. Er hält sie und sagt: Ich bin ja da. >> Warum brennt es schon wieder?
+= nacht | tom 640 um laecheln reicht; lea 380 traenen | feuer 940 1560 .7 | 700 Ich_bin_ja_da.@7 | z=2
+b2 Der dritte. Sie zieht zu ihm. Bei ihm brennt es ja nie. ~.6 >> Warum brennt es bei ihm nie?
+= abend | lea 280 laecheln; tom 830 um laecheln reicht | koffer 520 1560 1 | | z=3 tuerzu@e
+b3 Beim Waschen fällt etwas aus seiner Jacke. Streichhölzer. ~.8 >> Was macht sie jetzt?
+= blau | lea 330 auf reicht n14 | pulli 640 940 1.1 #5E5240; streichholz 700 1500 1.3 @5 | | z stein@7 stille@e
+d1 In echt klingt das so: In dem Kleid schämt man sich ja. Komm her, Schatz. >> Merkt man das?
+= rosa | tom 820 um streng vor !8; tom 700 um laecheln reicht @8; mira 300 traurig | | 740 Peinlich,/das_Kleid.@4 !8; 640 Komm_her.@11
+d2 Oder im Büro: Erst drei Nächte Druck. Dann gibt es Pizza. Alle klatschen. >> Und zu Hause, früher?
+= blau | chef 820 um laecheln reicht; jan 300 muede; ben 480 laecheln | tischlein 640 1560; teller 640 1226 1 voll | | klirr@8:.3
+d3 Als Kind hast du dich oft beim Falschen ausgeweint. Es war sonst keiner da. ~.5 >> Wie heißt das?
+= abend | kindlea 420 traenen; papa 740 um schatten reicht
+g1 Problem und Lösung in einer Person. So fühlt sich Abhängigkeit an wie Liebe. ~.5 >> Wie komme ich da raus?
+= nacht | tom 540 laecheln | feuer 260 1300 .8; eimer 820 1300 1.2 voll | | begriff=ABHÄNGIGKEIT@8
+e1 Eigentlich hat er dich nie gerettet. Er hat nur aufgeräumt. ~.6 >> Brennt es ohne ihn?
+= stadt | lea 330 ernst haengt | haus 780 1460 1; streichholz 420 1560 1
+k1 Wer tröstet dich gerade für etwas, das er selbst getan hat? ~.8 >> Rieche ich das Benzin?
+= nacht | lea 420 ernst | streichholz 780 1150 1.8
+C Er löscht jedes Feuer. Seine Hände riechen nach Benzin.
+C Problem und Lösung in einer Person. Schau, wer den Eimer schon in der Hand hat.\n\nWer tröstet dich gerade für etwas, das er selbst getan hat?\n\n#eigentlich #psychologie #toxischebeziehung #manipulation #redflags

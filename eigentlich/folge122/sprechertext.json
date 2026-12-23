@@ -1,0 +1,16 @@
+{
+ "titel": "Fremde Taschen",
+ "zeilen": [
+  {"id":"h1","scene":0,"text":"Sie nimmt nur kurz seine Tasche. Zehn Kilometer später trägt sie zwölf.","hold":0.4},
+  {"id":"a1","scene":1,"text":"Am Start hat jeder seine eigene. Einer sagt: Nur ganz kurz, ja?","hold":0.35},
+  {"id":"b1","scene":2,"text":"Kilometer zwei. Die Nächste stöhnt. Lea sagt: Gib her.","hold":0.35},
+  {"id":"b2","scene":2,"text":"Kilometer sechs. Alle lachen und gehen vor. Sie hält sieben Taschen.","hold":0.35},
+  {"id":"b3","scene":2,"text":"Kilometer zehn. Ihre Hände sind rot. Einer ruft: Wo bleibst du denn?","hold":0.6},
+  {"id":"b4","scene":2,"text":"Und ihre eigene Tasche? Die steht noch am Start.","hold":0.6},
+  {"id":"d1","scene":3,"text":"Der Kollege hat um fünf noch eine Kleinigkeit. Und du sagst: Klar.","hold":0.35},
+  {"id":"d2","scene":3,"text":"Deine Schwester bringt dir jede Sorge. Und geht erleichtert heim.","hold":0.35},
+  {"id":"g1","scene":4,"text":"So sieht Ausnutzen aus. Keiner klaut. Du gibst es ja her.","hold":0.5},
+  {"id":"e1","scene":5,"text":"Eigentlich trägst du nicht ihre Taschen. Du trägst die Angst, sie zu enttäuschen.","hold":0.5},
+  {"id":"k1","scene":6,"text":"Welche Tasche stellst du morgen ab?","hold":0.8}
+ ]
+}

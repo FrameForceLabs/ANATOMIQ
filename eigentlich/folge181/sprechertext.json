@@ -1,0 +1,17 @@
+{
+ "titel": "Die gemalte Narbe",
+ "zeilen": [
+  {"id":"h1","scene":0,"text":"Alle starren auf seine Narbe. Dabei hat er gar keine.","hold":0.6},
+  {"id":"a1","scene":1,"text":"Eine Freundin malt sie ihm auf. Für ein Spiel. Ganz echt sieht sie aus.","hold":0.35},
+  {"id":"b1","scene":2,"text":"Er soll damit durch die Stadt laufen. Und zählen, wer starrt.","hold":0.35},
+  {"id":"b2","scene":2,"text":"Vorher wischt sie noch kurz drüber. Er merkt nicht, dass die Narbe weg ist.","hold":0.8},
+  {"id":"b3","scene":2,"text":"In der Bahn schauen drei. Beim Bäcker zwei. Eine Frau dreht sich weg.","hold":0.35},
+  {"id":"b4","scene":2,"text":"Neun Blicke. Er kommt zurück und sagt: Alle haben mich angestarrt.","hold":0.6},
+  {"id":"b5","scene":2,"text":"Sie gibt ihm einen Spiegel. Da ist nichts. Da war den ganzen Tag nichts.","hold":1.0},
+  {"id":"d1","scene":3,"text":"Vor dem Date ein Pickel. Du erzählst ihm davon. Er hatte ihn nicht gesehen.","hold":0.35},
+  {"id":"d2","scene":3,"text":"In der siebten Klasse hat einer was über deine Nase gesagt. Einmal.","hold":0.5},
+  {"id":"g1","scene":4,"text":"Wer sich gezeichnet fühlt, findet überall Blicke. Das ist Scham.","hold":0.5},
+  {"id":"e1","scene":5,"text":"Eigentlich hat keiner gestarrt. Sie haben nur zurückgeschaut.","hold":0.6},
+  {"id":"k1","scene":6,"text":"Welche Narbe zeigst du allen, obwohl sie längst weg ist?","hold":0.8}
+ ]
+}

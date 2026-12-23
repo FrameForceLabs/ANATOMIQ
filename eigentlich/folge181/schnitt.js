@@ -1,0 +1,32 @@
+// Folge 181 „Die gemalte Narbe“. Aus skripte/181.txt gebaut (bau_folge.py), dort ändern.
+const FOLGE = {
+  anzeige: {}, ende: ['k1', 'ende', 1.6],
+  faden: { stellen: [[null, 0], [["h1", 0], 9.0, 0.05], [["a1", 0], 0.0, 0.6], [["b1", 0], 0.0, 0.6], [["b3", 6], 5.0, 0.6], [["b4", 0], 9.0, 0.6], [["b5", 7], 0.0, 0.6]], zeige: v => zaehler9(v, "% Blick~e", "", 170, 310) },
+  schnitt: [
+    {"s": "b", "raum": "strasse", "kam": [[540, 960, 1.12], [540, 960, 1]], "c": {"r": "strasse", "wer": "sam 420 sorge gesicht ;  mira 760 um ernst ;  tom 920 um ernst", "zz": 1}},
+    {"s": "b", "ab": ["a1", 0], "raum": "wohnzimmer", "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "warm", "wer": "nina 780 um laecheln vor ;  sam 420 ernst", "t3": ["a1", 3], "vorn": "narbe9 486 800 1 @t3", "zz": 1}},
+    {"s": "b", "ab": ["b1", 0], "raum": "wohnzimmer", "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "warm", "wer": "sam 330 ernst ;  nina 780 um laecheln", "t8": ["b1", 8], "sagt": "760 Zähl_mal! @t8", "zz": 1}},
+    {"s": "b", "ab": ["b2", 0], "raum": "wohnzimmer", "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "warm", "wer": "nina 700 um laecheln vor ;  sam 420 ernst zu", "zz": 1}},
+    {"s": "b", "ab": ["b3", 0], "raum": "nacht", "kam": [[540, 960, 1], [540, 980, 1.05]], "c": {"r": "stadt", "wer": "sam 330 sorge gesicht ;  anna 700 ernst ;  ben 880 um ernst", "t7": ["b3", 7], "sagt": "~340 Sie_starrt. @t7", "zz": 1}},
+    {"s": "b", "ab": ["b4", 0], "raum": "wohnzimmer", "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "warm", "wer": "sam 300 traurig vor ;  nina 800 um ernst", "t7": ["b4", 7], "sagt": "320 Alle_starren! @t7", "zz": 1}},
+    {"s": "b", "ab": ["b5", 0], "raum": "still", "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "grau", "wer": "sam 330 auf reicht", "p": "spiegel 780 1560 1.1 ;  gesicht 780 1080 1 sam auf", "zz": 1}},
+    {"s": "b", "ab": ["d1", 0], "raum": "abend", "ohne": 1, "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "abend", "wer": "mira 280 sorge gesicht sitzt ;  tom 820 um laecheln sitzt", "p": "tisch 550 1560 ;  kerze 550 1226", "t9": ["d1", 9], "sagt": "780 Welcher_Pickel? @t9"}},
+    {"s": "b", "ab": ["d2", 0], "raum": "garten", "ohne": 1, "kam": [[540, 960, 1], [540, 980, 1.05]], "c": {"r": "gruen", "wer": "kindjan 780 um laecheln vor ;  kindlea 300 traurig gesicht", "t8": ["d2", 8], "sagt": "760 Zinken! @t8"}},
+    {"s": "b", "ab": ["g1", 0], "raum": "nacht", "ohne": 1, "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "nacht", "wer": "sam 420 traurig gesicht", "p": "auge9 780 640 1 ;  auge9 900 820 .6", "begriff": "SCHAM", "tb": ["g1", 8]}},
+    {"s": "b", "ab": ["e1", 0], "raum": "strasse", "ohne": 1, "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "strasse", "wer": "sam 420 ernst haengt ;  mira 780 um laecheln"}},
+    {"s": "b", "ab": ["k1", 0], "raum": "wohnzimmer", "ohne": 1, "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "warm", "wer": "sam 330 laecheln", "p": "spiegel 780 1560 1.1 ;  gesicht 780 1080 1 sam laecheln"}},
+  ],
+  klang: [
+    [["h1", "ende", 0], "stille", 0.5],
+    [["b1", 8], "plopp", 0.35],
+    [["b2", "ende", 0], "stille", 0.5],
+    [["b3", 7], "plopp", 0.35],
+    [["b4", 7], "plopp", 0.35],
+    [["b5", 4], "klirr", 0.5],
+    [["b5", "ende", 0], "stille", 0.5],
+    [["d1", 9], "plopp", 0.35],
+    [["d2", 8], "plopp", 0.35],
+    [["g1", 8], "stempel", 0.45],
+    [["k1", "ende", 0.3], "herz", 0.8],
+  ],
+};

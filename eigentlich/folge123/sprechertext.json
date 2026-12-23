@@ -1,0 +1,17 @@
+{
+ "titel": "Gelöscht",
+ "zeilen": [
+  {"id":"h1","scene":0,"text":"Er tippt sieben Minuten. Dann löscht er alles und schickt einen Daumen.","hold":0.4},
+  {"id":"a1","scene":1,"text":"Seine Freundin hat seinen Geburtstag vergessen. Sie fragt: Alles gut?","hold":0.35},
+  {"id":"b1","scene":2,"text":"Er schreibt: Es hat weh getan. Ich saß da und habe gewartet.","hold":0.35},
+  {"id":"b2","scene":2,"text":"Dann wird es länger. Hundert Wörter. Alles steht da.","hold":0.5},
+  {"id":"b3","scene":2,"text":"Er liest es noch mal. Zu viel. Er löscht. Null Wörter.","hold":0.6},
+  {"id":"b4","scene":2,"text":"Gesendet: Passt schon. Mit Smiley.","hold":0.6},
+  {"id":"c1","scene":3,"text":"Klar glaubt sie es. Er hat ihr ja nichts anderes gegeben.","hold":0.35},
+  {"id":"d1","scene":4,"text":"In der Schule hat er mal einen Brief geschrieben. Und zerrissen.","hold":0.35},
+  {"id":"d2","scene":4,"text":"Zu Mama sagt er am Telefon: Mir geht’s gut. Nach vier Sekunden.","hold":0.35},
+  {"id":"g1","scene":5,"text":"Das ist Selbstzensur. Er löscht nicht den Text. Er löscht sich.","hold":0.5},
+  {"id":"e1","scene":6,"text":"Eigentlich fühlst du dich unverstanden. Dabei hast du nur nie gesendet.","hold":0.5},
+  {"id":"k1","scene":7,"text":"Welche Nachricht liegt noch ungesendet in dir?","hold":0.8}
+ ]
+}

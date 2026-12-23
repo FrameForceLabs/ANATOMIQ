@@ -1,0 +1,16 @@
+{
+ "titel": "Der Kuss an der Tür",
+ "zeilen": [
+  {"id":"h1","scene":0,"text":"Sie küsst ihn jeden Morgen an der Tür. Heute war er schon weg.","hold":0.6},
+  {"id":"a1","scene":1,"text":"Der erste Kuss dauerte so lang, dass sie den Zug verpasst haben.","hold":0.35},
+  {"id":"b1","scene":2,"text":"Der hundertste ist noch richtig. Sie riecht sein Shampoo.","hold":0.35},
+  {"id":"b2","scene":2,"text":"Beim tausendsten sucht sie nebenbei ihre Schlüssel.","hold":0.35},
+  {"id":"b3","scene":2,"text":"Er hat sich den Bart abrasiert. Vor drei Wochen. Sie sagt nichts.","hold":0.7},
+  {"id":"b4","scene":2,"text":"Sie hat es nicht gesehen. Er hört auf zu warten und geht früher.","hold":0.8},
+  {"id":"d1","scene":3,"text":"Dein Lieblingslied. Seit es dein Wecker ist, hasst du es.","hold":0.35},
+  {"id":"d2","scene":3,"text":"Als Kind war Schnee ein Wunder. Heute kratzt du ihn vom Auto.","hold":0.35},
+  {"id":"g1","scene":4,"text":"Das nennt man Habituation. Was immer da ist, sieht man nicht mehr.","hold":0.5},
+  {"id":"e1","scene":5,"text":"Eigentlich ist die Liebe nicht weg. Es hat nur keiner mehr hingeschaut.","hold":0.6},
+  {"id":"k1","scene":6,"text":"Welche Augenfarbe hat der Mensch, der heute neben dir aufwacht?","hold":0.8}
+ ]
+}

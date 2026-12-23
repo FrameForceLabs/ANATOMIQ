@@ -10,7 +10,7 @@
   {"id":"b4","scene":2,"text":"Runde zwei. Der Duft wird stärker. Also muss der Weg stimmen.","hold":0.35},
   {"id":"b5","scene":2,"text":"Irgendwann zählt keiner mehr. Die Ersten fallen um.","hold":0.7},
   {"id":"c1","scene":3,"text":"Die anderen laufen weiter. Vorne ist ja jemand.","hold":0.5},
-  {"id":"d1","scene":4,"text":"Achtzehn Uhr. Alle bleiben noch im Büro. Also bleibst du auch.","hold":0.35},
+  {"id":"d1","scene":4,"text":"Um sechs bleiben alle noch im Büro. Also bleibst du auch.","hold":0.35},
   {"id":"d2","scene":4,"text":"Dein Kollege antwortet um elf Uhr nachts. Also antwortest du auch.","hold":0.35},
   {"id":"d3","scene":4,"text":"Du fragst ihn, warum. Er sagt: Weil du es machst.","hold":0.6},
   {"id":"e1","scene":5,"text":"Eigentlich hat das nie jemand entschieden.","hold":0.5},

@@ -1,0 +1,43 @@
+# 148 | Zwei Gesichter | Zwei Gesichter | two_faced | 2
+S Vor Gästen lobt er sie wie eine Königin, zu Hause schweigt er sie an.
+W Alle beneiden sie um den Mann, vor dem sie Angst hat.
+F Er hatte einen schlechten Tag.
+V Das Publikum bekommt den Mann, sie bekommt den Rest.
+A Der Vater, der im Verein beliebt war. Die Chefin, die vor Kunden lächelt.
+E Ein Mensch, den alle nett finden und bei dem einem keiner glaubt.
+Q erfunden; Hilfsnummer in der Bildunterschrift
+55454 Widerspruch Alle sagen, sie hat den besten Mann der Welt. Dann gehen die Gäste.
+44444 Zahl Drei Stunden König. Vier Tage Eis.
+43444 Falsch Er hat keinen schlechten Tag. Er hat kein Publikum.
+44343 Kleine Die Tür fällt zu. Sein Lächeln auch.
+43444 Ertappt Du hast gesagt: Er kann auch anders. Keiner wollte es hören.
+34434 Heimlich Sie wünscht sich, dass die Gäste nie gehen.
+33443 Fremd Der? Das kann ich mir gar nicht vorstellen.
+44334 Zahl Zwölf Gäste. Keiner sieht es.
+43343 Kleine Sie spült die Gläser. Ganz langsam.
+33434 Widerspruch Er ist zu allen nett. Fast allen.
+Z % Gäste||160
+h1 Alle sagen, sie hat den besten Mann der Welt. Dann gehen die Gäste. ~.6 >> Was passiert dann?
+= abend | mira 200 laecheln s.88; jan 420 um laecheln reicht; anna 660 laecheln; ben 900 um laecheln | lampe 540 420; krone 420 540 .6 | | z=12 tuerzu@e
+a1 Beim Essen küsst er ihre Hand. Er sagt: Ohne sie wäre ich nichts. >> Meint er das?
+= warm | jan 330 laecheln reicht sitzt; anna 800 um laecheln sitzt | tisch 560 1560; kerze 480 1226; teller 640 1226 1 voll | 340 Ohne_sie_wär/ich_nichts!@6 | z=12
+b1 Alle seufzen. Ihre Freundin flüstert: Hast du ein Glück. ~.5 >> Hat sie das?
+= warm | nina 780 um laecheln vor; anna 300 laecheln | | 740 Hast_du/ein_Glück!@4 | z=12
+b2 Der letzte Gast geht. Die Tür fällt zu. Sein Lächeln auch. ~.8 >> Wer ist er jetzt?
+= nacht | jan 700 um laecheln !7; jan 700 um streng @7; anna 260 sorge | tuer 960 1500 1 zu | | z=0@3 tuerzu@7 dunkel@8
+b3 Er sagt vier Tage kein Wort. Sie hat zu laut gelacht. ~.6 >> Weiß das jemand?
+= nacht | jan 760 ernst; anna 300 traurig sitzt | tisch 420 1560; tasse 420 1226 | | stille@6
+b4 Sie erzählt es ihrer Mutter. Die sagt: Der? Das glaube ich nicht. ~.7 >> Warum nicht?
+= warm | mama 800 um ernst; anna 300 traurig | tischlein 550 1560; tasse 550 1226 | 740 Der?_Nie!@6
+d1 Papa war im Verein der Lustigste. Zu Hause hörte man nur seine Schritte. >> Hast du es erzählt?
+= park | papa 640 laecheln hoch !7; ben 860 um laecheln !7; opa 300 laecheln !7; papa 760 um schatten geht @7; kindnina 280 sorge @7 | | | schritt@9
+d2 Die Chefin lacht mit dem Kunden. Dann legt sie auf und schaut dich an. >> Welches Gesicht ist echt?
+= blau | mama 760 laecheln ohr !7; mama 760 um streng hueft @7; jan 280 sorge | tischlein 520 1560; laptop 520 1226 1
+g1 Das sind zwei Gesichter. Eins fürs Publikum. Eins für dich. ~.5 >> Wer glaubt mir das?
+= grau | jan 260 um laecheln; jan 800 streng; anna 540 ernst s.8 | | | begriff=ZWEI_GESICHTER@2
+e1 Eigentlich glauben sie dir nicht, weil er gut spielt. Nicht, weil du lügst. ~.6 >> Und wer sieht hinter die Bühne?
+= nacht | anna 420 traurig haengt | spot 420 1640
+k1 Wem würdest du glauben, wenn alle ihn mögen? ~.8 >> Würde ich nachfragen?
+= warm | anna 300 traurig; nina 780 um ernst reicht | lampe 550 420 | 740 Erzähl.@4
+C Alle beneiden sie um ihn. Dann gehen die Gäste.
+C Das Publikum bekommt den Mann. Sie bekommt den Rest.\n\nWem würdest du glauben, wenn alle ihn mögen?\n\nWenn du das gerade erlebst: Hilfetelefon Gewalt gegen Frauen, 116 016. Kostenlos, anonym, rund um die Uhr.\n\n#eigentlich #psychologie #zweigesichter #toxischebeziehung #redflags

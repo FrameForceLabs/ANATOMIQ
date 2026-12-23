@@ -1,0 +1,43 @@
+# 174 | Die goldenen Stäbe | Goldene Stäbe | two_faced | 5
+S Ein Mann bekommt jedes Jahr einen größeren Käfig und feiert jedes Mal seinen Aufstieg.
+W Je größer das Büro, desto seltener kommt er raus.
+F Er hat es geschafft.
+V Er ist nicht freier, nur teurer eingesperrt.
+A Das Haus mit Pool, in dem keiner schwimmt. Der Junge mit immer mehr Einsen.
+E Ein Aufstieg, nach dem weniger Leben übrig war.
+Q erfunden, Gleichnis
+55454 Widerspruch Er feiert seinen neuen Käfig. Die Stäbe sind diesmal aus Gold.
+44444 Zahl Dritter Aufstieg. Dritter Käfig. Bessere Aussicht.
+43444 Falsch Er ist nicht aufgestiegen. Er ist umgezogen.
+44343 Kleine Auf der Tür steht jetzt sein Name. Innen.
+43444 Ertappt Mehr Gehalt. Mehr Kosten. Gleich viel Angst.
+34434 Heimlich Er vermisst sein altes Fahrrad.
+33443 Fremd Du hast es echt geschafft, sagen alle.
+44334 Zahl Neun Zimmer. Er kennt zwei.
+43343 Kleine Er poliert die Stäbe. Vor dem Foto.
+33434 Widerspruch Er kann sich alles kaufen. Außer raus.
+Z %. Aufstieg||150
+h1 Er feiert seinen neuen Käfig. Die Stäbe sind diesmal aus Gold. ~.5 >> Diesmal?
+= abend | tom 480 laecheln hoch | kaefig 540 1700 1.3; krone 480 590 .5; stern 860 1300 .7 | | z=3 metall@8
+a1 Sein erster Käfig ist klein. Ein Tisch, ein Fenster. Um fünf ist Schluss. >> Und dann?
+= grau | tom 480 laecheln s.8 sitzt | kaefig 540 1660 .85 offen; tisch 700 1560 .5 | | z=0
+b1 Der erste Aufstieg. Mehr Geld. Schluss ist jetzt um sieben. >> Was macht er mit dem Geld?
+= blau | chef 860 um laecheln reicht; tom 420 laecheln reicht haelt=geld | kaefig 380 1660 .95 offen; wanduhr 860 620 .8 7 | | z=1
+b2 Der zweite. Firmenwagen. Das Handy liegt jetzt auch im Bett. >> Wer liegt noch im Bett?
+= bett nacht | tom ernst | auto 800 640 .3; handygross 760 860 .3 47/neu | | z=2 vibrieren@7
+b3 Der dritte. Sein Name steht auf der Tür. Der Griff ist nur außen. ~.9 >> Wer macht ihm auf?
+= grau | tom 420 ernst | tuer 800 1500 1.1 zu; schild 800 760 .7 Chef | | z=3 tuerzu@7
+b4 Unten fährt einer auf dem Fahrrad vorbei. Er pfeift. Tom schaut lange hin. ~.8 >> Wen beneidet da wer?
+= grau | tom 330 traurig | fenster 780 700 1.8 | 780 ♪_♫@7 | z vogel@8
+d1 Das neue Haus hat einen Pool. Keiner hat Zeit zu schwimmen. >> Für wen ist der Pool?
+= park | | haus 360 1440 1.3; teich 780 1560 .7 1
+d2 Du hattest eine Zwei. Papa fragte, was für eine Eins gefehlt hat. ~.5 >> Und bei der Eins?
+= abend | papa 800 um ernst reicht; kindben 300 traurig | zettel 540 1140 .9 2
+g1 Das ist die Statusfalle. Jeder Aufstieg macht den Ausgang teurer. ~.5 >> Kann ich mir raus noch leisten?
+= nacht | tom 480 sorge ernst | kaefig 540 1700 1.3; muenzen 820 1660 1 7 | | begriff=STATUSFALLE@3 klirr@5:.4
+e1 Eigentlich bist du nicht frei geworden. Nur teurer eingesperrt. ~.6 >> Wer hat den Schlüssel?
+= abend | tom 480 traurig vor | kaefig 540 1700 1.3
+k1 Wie viel Leben hat dich dein letzter Aufstieg gekostet? ~.8 >> War es das wert?
+= stadt | tom 420 ernst haengt | mond 820 500 .9; laterne 960 1500
+C Er feiert seinen neuen Käfig. Die Stäbe sind diesmal aus Gold.
+C Jeder Aufstieg macht den Ausgang teurer.\n\nWie viel Leben hat dich dein letzter Aufstieg gekostet?\n\n#eigentlich #psychologie #karriere #status #freiheit

@@ -1,0 +1,43 @@
+# 161 | Vier Zentimeter | Vier Zentimeter | Resonace | 4
+S Das Zimmer einer Familie wird jedes Jahr vier Zentimeter kleiner, und keiner sagt etwas.
+W Alle merken es, und alle sagen: gemütlich.
+F Sie rücken gern zusammen.
+V Man gewöhnt sich an alles, was langsam genug kommt.
+A Das Paar, das nur noch über den Müll redet. Das Kind, das nicht mehr singt.
+E Etwas, das vor Jahren undenkbar war und heute normal ist.
+Q erfunden, Gleichnis; Shifting Baseline ist ein bekannter Begriff
+55454 Zahl Jedes Jahr wird das Zimmer vier Zentimeter kleiner. Sie nennen es gemütlich.
+44444 Kleine Heute stehen die Stühle auf dem Tisch. Alle lächeln.
+43444 Falsch Keiner hat die Wand verschoben. Alle haben zugesehen.
+44343 Widerspruch Sie haben nichts verloren. Es ist nur nichts mehr da.
+43444 Ertappt Vor fünf Jahren hättest du das nie mitgemacht.
+34434 Heimlich Das Kind misst nachts die Wand. Mit der Hand.
+33443 Fremd Bei euch ist es aber eng, sagt der Besuch.
+44334 Zahl Zwanzig Jahre. Achtzig Zentimeter Leben weniger.
+43343 Kleine Der Vater zieht den Kopf ein. Schon lange.
+33434 Widerspruch Je enger es wird, desto lauter sagen sie: schön.
+Z Jahr %||170
+h1 Jedes Jahr wird das Zimmer vier Zentimeter kleiner. Sie nennen es gemütlich. ~.4 >> Wer schiebt die Wand?
+= warm | mama 380 laecheln; papa 700 um laecheln; kindlea 540 ernst s.6 | schrank 60 1560 1.3; schrank 1020 1560 1.3; lampe 540 420 | | knarren@3:.6
+a1 Jahr eins. Der Schrank geht nicht mehr ganz auf. Papa hebt ihn etwas an. >> Und dann?
+= warm | papa 330 ernst reicht; mama 860 um laecheln | schrank 560 1560 1 | | z=1 knarren@4:.6
+b1 Jahr fünf. Der große Tisch muss raus. Sie essen jetzt auf dem Sofa. >> Vermisst ihn jemand?
+= abend | mama 300 laecheln sitzt; papa 780 um laecheln sitzt; kindlea 540 ernst | sofa 540 1590 1.3; teller 540 1240 .8 voll | | z=5
+b2 Jahr neun. Das Fenster ist halb verdeckt. Man sieht ja noch was. ~.5 >> Was sieht man?
+= grau | kindlea 420 ernst; mama 200 laecheln | fenster 780 640 1.2; schrank 980 1560 1.15 | | z=9
+b3 Jahr zwölf. Ein Freund kommt rein und fragt: Wie atmet ihr hier? ~.8 >> Was sagen sie?
+= grau | ben 850 um auf; mama 300 ernst; papa 480 ernst s.95; kindlea 180 ernst | schrank 20 1560 1.4 | 780 Wie_atmet/ihr_hier?@9 | z=12 stille@e
+b4 Mama lacht: Wieso? Das war doch schon immer so. ~.7 >> Stimmt das?
+= grau | mama 420 laecheln; papa 640 um laecheln n10; ben 900 um sorge | | 440 War_immer_so!@6 | z
+d1 Früher habt ihr nachts geredet. Heute fragt ihr: Hast du den Müll? >> Wann hat das aufgehört?
+= nacht | anna 280 muede; sam 820 um muede | eimer 550 1560 1 | 300 Müll?@9
+d2 Und das Mädchen, das immer gesungen hat? Keiner weiß, wann sie leise wurde. >> Hat jemand gefragt?
+= abend | kindlea 420 laecheln hoch !7; kindlea 420 ernst @7 | fenster 800 640 .9 | 440 ♪_♫@1 !7
+g1 Das heißt Shifting Baseline. Jeder Verlust wird das neue Normal. ~.5 >> Wie viel fehlt schon?
+= nacht | papa 540 ernst n10 | lineal 220 1640 1; lineal 880 1640 .5 | | begriff=SHIFTING_BASELINE@2 massband@4
+e1 Eigentlich ist es nicht gemütlich. Ihr seid nur klein geworden. ~.6 >> Und wer schiebt zurück?
+= warm | mama 440 ernst s.6; papa 640 um ernst s.6; kindlea 540 ernst s.4 | fenster 540 640 1
+k1 Was hättest du vor fünf Jahren nie mitgemacht? ~.8 >> Und heute?
+= warm | papa 420 ernst vor | schrank 780 1560 1.3 | | knarren@6:.7
+C Jedes Jahr wird das Zimmer vier Zentimeter kleiner. Sie nennen es gemütlich.
+C Man gewöhnt sich an alles, was langsam genug kommt.\n\nWas hättest du vor fünf Jahren nie mitgemacht?\n\n#eigentlich #psychologie #gewohnheit #veränderung #familie

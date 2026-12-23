@@ -1,0 +1,43 @@
+# 122 | Fremde Taschen | Fremde Taschen | Skins | 5
+S Eine Frau trägt die Taschen aller anderen, bis sie selbst nicht mehr weiterkommt.
+W Alle gehen leichter, nur sie nicht.
+F Sie ist eben stark.
+V Keiner nimmt etwas zurück, weil sie nie gesagt hat, dass es schwer ist.
+A Der Kollege mit der letzten Aufgabe um fünf. Die Schwester, die nur Probleme bringt.
+E Eine Last, die eigentlich jemand anderem gehört.
+Q erfunden, Gleichnis
+55454 Kleine Sie nimmt nur kurz seine Tasche. Zehn Kilometer später trägt sie zwölf.
+44444 Zahl Zwölf Taschen. Keine davon ist ihre.
+43444 Falsch Sie ist nicht stark. Sie kann nur nicht loslassen.
+44343 Widerspruch Alle gehen leichter. Sie kommt kaum noch voran.
+43444 Ertappt Du sagst: Gib her, ich mach das. Schon wieder.
+34434 Heimlich Ihre eigene Tasche liegt noch am Start.
+33443 Fremd Du kannst das so gut, sagen sie. Und gehen vor.
+44334 Zahl Zehn Kilometer. Keiner dreht sich um.
+43343 Kleine Ihre Hände sind rot. Sie lächelt.
+33434 Widerspruch Sie hilft allen. Und ist die Letzte.
+Z % Tasche~n||160
+h1 Sie nimmt nur kurz seine Tasche. Zehn Kilometer später trägt sie zwölf. ~.4 >> Wie kam es dazu?
+= park | lea 420 muede geht n14 tief | // tasche 330 1330 1; tasche 420 1380 1.1 #D8604E; tasche 540 1340 1 #4FA8A0; tasche 480 1230 1 #F2C23A; tasche 380 1210 .9 #5A8AB8 | | schritt@5 schritt@7
+a1 Am Start hat jeder seine eigene. Einer sagt: Nur ganz kurz, ja? >> Nimmt er sie zurück?
+= park | lea 300 laecheln; tom 800 um laecheln reicht haelt=tasche | baum 1000 1480 .8; tasche 420 1620 .9 #D8604E | 760 Nur_ganz/kurz!@7 | z=1
+b1 Kilometer zwei. Die Nächste stöhnt. Lea sagt: Gib her. >> Warum fragt sie nicht zurück?
+= park | lea 330 laecheln reicht; mira 820 um traurig | tasche 420 1500 1; tasche 570 1190 1 #4FA8A0 | 340 Gib_her!@6 | z=3
+b2 Kilometer sechs. Alle lachen und gehen vor. Sie hält sieben Taschen. >> Dreht sich jemand um?
+= herbst | tom 720 laecheln geht s.7 y1560; mira 840 laecheln geht s.7 y1560; sam 960 laecheln geht s.7 y1560; lea 250 muede geht n14 tief | // tasche 200 1330 1; tasche 290 1370 1.1 #D8604E; tasche 390 1330 1 #4FA8A0 | | z=7
+b3 Kilometer zehn. Ihre Hände sind rot. Einer ruft: Wo bleibst du denn? ~.6 >> Meint er das ernst?
+= herbst | lea 300 traurig n18 tief; tom 860 um ernst s.75 y1580 | // tasche 220 1330 1; tasche 310 1370 1.1 #D8604E; tasche 420 1330 1 #4FA8A0; tasche 350 1220 1 #F2C23A | 820 Wo_bleibst/du_denn?@8 | z=12
+b4 Und ihre eigene Tasche? Die steht noch am Start. ~.6 >> Was war da drin?
+= winter | | tasche 540 1580 2 #D8604E; baum 220 1440 .8 | | z boe@3:.5
+d1 Der Kollege hat um fünf noch eine Kleinigkeit. Und du sagst: Klar. >> Und zu Hause?
+= blau | jan 830 um laecheln reicht haelt=karton; mira 280 muede sitzt | wanduhr 560 600 1 5 | 300 Klar!@10
+d2 Deine Schwester bringt dir jede Sorge. Und geht erleichtert heim. >> Wer trägt deine?
+= abend | nina 760 laecheln geht; anna 280 traurig reicht haelt=tasche | tuer 960 1500 1 offen | | tuerzu@e
+g1 So sieht Ausnutzen aus. Keiner klaut. Du gibst es ja her. ~.5 >> Und wenn ich etwas abstelle?
+= herbst | lea 420 traurig haengt | // tasche 640 1600 1.1; tasche 760 1600 1.1 #4FA8A0; tasche 880 1600 1.1 #F2C23A | | begriff=AUSNUTZEN@2
+e1 Eigentlich trägst du nicht ihre Taschen. Du trägst die Angst, sie zu enttäuschen. ~.5 >> Was wiegt die?
+= nacht | lea 420 muede n16 reicht haelt=tasche | mond 820 520 1
+k1 Welche Tasche stellst du morgen ab? ~.8 >> Traue ich mich?
+= park | lea 330 laecheln reicht | tasche 640 1600 1.3; tasche 860 1600 1.1 #4FA8A0; sonne 850 480 .7 | | stein@4:.5
+C Zwölf Taschen. Keine davon ist ihre.
+C Alle gehen leichter, weil du alles trägst.\n\nWelche Tasche stellst du morgen ab?\n\n#eigentlich #psychologie #grenzensetzen #überlastung #peoplepleaser

@@ -1,0 +1,43 @@
+# 192 | Hundert Entwürfe | Hundert Entwürfe | snowfall | 6
+S Eine Frau schreibt hundertmal denselben Satz und schickt ihn nie, bis eine Einladung kommt.
+W Er hat auch auf die Nachricht gewartet.
+F Er hatte kein Interesse.
+V Man kann jemanden verlieren, der es nie erfahren hat.
+A Der Job, auf den sie sich nie beworben hat. Der Junge, dem sie den Zettel nicht gab.
+E Eine Nachricht, die noch in den Entwürfen liegt.
+Q erfunden
+55454 Zahl Hundertmal hat sie den Satz gelöscht. Heute kommt seine Hochzeitseinladung.
+44444 Kleine Der Cursor blinkt. Seit drei Jahren.
+43444 Falsch Sie hat ihn nicht verloren. Sie hat ihn nie gefragt.
+44343 Widerspruch Er sah immer, dass sie tippt. Und dann nichts.
+43444 Ertappt Sie tippt … steht da. Und dann steht da nichts.
+34434 Heimlich Er hat ihre drei Punkte fotografiert.
+33443 Fremd Ich dachte immer, du magst mich nicht.
+44334 Zahl Fünf Wörter. Drei Jahre.
+43343 Kleine Sie schreibt: Glückwunsch. Mit zwei Ausrufezeichen.
+33434 Widerspruch Die ganze Welt weiß es. Nur er nicht.
+Z % × gelöscht||140
+h1 Hundertmal hat sie den Satz gelöscht. Heute kommt seine Hochzeitseinladung. ~.6 >> Welchen Satz?
+= nacht | mira 330 traurig reicht haelt=brief | herzriss 780 700 1.1 @7 | | z=100 papier@6 stille@e
+a1 Fünf Wörter: Ich glaube, ich mag dich. Sie tippt. Und löscht. >> Warum löscht sie?
+= chat Sam,online | >Ich glaube, ich mag dich @2 !9 | | | z=1 tippen@2 loeschen@8
+b1 Zu direkt, denkt sie. Sie schreibt: Na, alles gut? >> Was antwortet er?
+= chat Sam,online | >Na, alles gut? 😄 @5; Joa, bei dir? @9 | | | z=2 senden@5
+b2 Im Sommer tippt sie wieder. Um drei Uhr nachts. Vier Minuten lang. ~.5 >> Und dann?
+= bett nacht | mira sorge | uhr 760 600 .9 03:12; handygross 760 860 .4 schreibt/… | | z=60 tippen@3 loeschen@e
+b3 Auf der anderen Seite schaut er zu. Sie schreibt. Sie schreibt nicht mehr. ~1 >> Was denkt er?
+= bett nacht | sam ernst | handygross 760 700 .6 Mira/schreibt_… @3 !10; handygross 760 700 .6 Mira/online @10 | | z=99 stille@e
+b4 Er wartet noch ein Jahr. Dann lernt er jemanden kennen. ~.8 >> Hat er es ihr je gesagt?
+= abend | sam 420 laecheln; lea 640 um laecheln | herz 540 600 .9 | | z=100
+d1 Du hast dich nie beworben. Den Job macht jetzt einer, der schlechter ist. >> Woher weißt du das?
+= blau | tom 760 laecheln; anna 280 traurig | schild 760 560 .8 Dein_Platz
+d2 In der fünften Klasse hattest du einen Zettel in der Tasche. Ja, Nein, Vielleicht. ~.6 >> Hast du ihn gegeben?
+= gruen | kindmira 280 sorge; kindsam 800 laecheln geht | zettel 540 900 .9 ☐_Ja/☐_Nein/☐_Vielleicht | | papier@7
+g1 Das ist eine verpasste Chance. Sie tut anders weh als ein Nein. ~.5 >> Schlimmer?
+= grau | mira 420 traurig | wort 780 700 .6 Entwurf_(1) | | begriff=VERPASSTE_CHANCE@3
+e1 Eigentlich hast du ihn nicht verloren. Du hast nie gespielt. ~.7 >> Darf ich es jetzt noch sagen?
+= nacht | mira 420 ernst handy | mond 820 520 .9
+k1 Welche Nachricht liegt noch in deinen Entwürfen? ~.8 >> Was ist das Schlimmste, das passieren kann?
+= warm | mira 420 ernst handy | wort 780 720 .7 Entwurf_(1) | | tippenkurz@3 senden@e
+C Hundertmal hat sie den Satz gelöscht. Heute kommt seine Hochzeitseinladung.
+C Er hat immer gesehen, dass sie schreibt.\n\nWelche Nachricht liegt noch in deinen Entwürfen?\n\n#eigentlich #psychologie #liebe #verpasstechance #mut

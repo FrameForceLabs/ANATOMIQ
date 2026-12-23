@@ -1,0 +1,43 @@
+# 157 | Elf Umzüge | Elf Umzüge | snowfall | 2
+S Ein Mann hilft allen beim Umzug und trägt seine eigenen Kartons allein.
+W Er hilft jedem, und ihm hilft keiner.
+F Alle haben zu tun.
+V Sie mochten nicht ihn, sondern was er tut.
+A Der Nachbar mit dem Bohrer. Das Kind mit dem neuen Ball.
+E Ein Tag, an dem man selbst Hilfe brauchte.
+Q erfunden
+55454 Zahl Elf Umzüge hat er geschleppt. Bei seinem eigenen kommt keiner.
+44444 Kleine Er hat zwölf Pizzen bestellt. Er isst ein Stück.
+43444 Falsch Er hat keine Freunde. Er hat Kunden.
+44343 Widerspruch Alle haben seine Nummer. Keiner geht ran.
+43444 Ertappt Du bist beliebt. Solange du Zeit hast.
+34434 Heimlich Er stellt zwölf Becher hin. Und räumt elf weg.
+33443 Fremd Auf dich ist immer Verlass, sagen sie.
+44334 Zahl Zweihundert Kontakte. Null Hände.
+43343 Kleine Er trägt den Schrank allein. Stufe für Stufe.
+33434 Widerspruch Sie sagen: Du bist der Beste. Und kommen nicht.
+Z % Helfer||170
+h1 Elf Umzüge hat er geschleppt. Bei seinem eigenen kommt keiner. ~.5 >> Wo sind alle?
+= stadt | sam 420 traurig reicht haelt=karton | karton 780 1560 1.1; karton 780 1370 .9; sofa 180 1590 .5 | | stille@e
+a1 Er schreibt in die Gruppe: Samstag, neun Uhr. Es gibt Pizza. >> Wer kommt?
+= chat Die Jungs 💪,11 Mitglieder | >Samstag 9 Uhr, Umzug! Es gibt Pizza 🍕 @4; Klar Bruder!! @8; Safe 💪 @9 | | | z=11
+b1 Neun Uhr. Tom hat Rücken. Jan hat vergessen. Ben ist gelesen. >> Und die anderen?
+= warm | sam 330 ernst handy | wanduhr 780 640 1 9; karton 760 1560 1.1 | | z=6 vibkurz@3 vibkurz@6
+b2 Zehn Uhr. Einer schreibt: Sag Bescheid, wenn du fertig bist. Wegen der Pizza. >> Kommt noch jemand?
+= warm | sam 330 traurig handy | karton 760 1560 1.1 Pizza; karton 760 1370 .9 Pizza | ~340 Wegen_der/Pizza.@11 | z=1 vibkurz@3
+b3 Elf Uhr. Er trägt das Sofa allein. Stufe für Stufe. ~.7 >> Schafft er das?
+= grau | sam 420 muede vor n12 | sofa 780 1500 .8 | | z=0 schritt@6 knarren@8:.5
+b4 Dann nimmt jemand das andere Ende. Es ist die alte Nachbarin. ~.8 >> Hat er ihr je geholfen?
+= grau | sam 200 auf vor; oma 860 um laecheln vor | sofa 540 1500 .8 | 780 Ich_hab_Zeit.@7 | z=1@8
+d1 Dein Chef sagt: Ohne Sie läuft hier nichts. Bis du krank bist. >> Was kommt dann?
+= bett grau | lea muede | handygross 800 700 .5 Wann/sind_Sie/wieder_da? @7 | | vibrieren@8:.4
+d2 Als Kind kamen alle zu dir. Bis der Fußball platt war. ~.5 >> Kamen sie zu dir?
+= park | kindsam 420 traurig n14; kindtom 860 geht laecheln | ball 560 1610 .8
+g1 Man nennt das Zweckfreundschaft. Sie brauchen dich. Das ist nicht mögen. ~.5 >> Wie merke ich das früher?
+= nacht | sam 420 traurig | haken 780 660 1.6 | | begriff=ZWECKFREUNDSCHAFT@3
+e1 Eigentlich warst du beliebt, solange du nichts gebraucht hast. ~.6 >> Und wer bleibt jetzt?
+= warm | sam 280 laecheln sitzt; oma 830 um laecheln sitzt | tisch 550 1560; teller 550 1226 1.1 voll
+k1 Wer würde bei dir das andere Ende tragen? ~.8 >> Fällt mir ein Name ein?
+= grau | sam 260 ernst vor | sofa 600 1500 .8; frage 900 1200 1.2 | | knarren@4:.3
+C Elf Umzüge hat er geschleppt. Bei seinem eigenen kommt keiner.
+C Gebraucht werden ist nicht dasselbe wie gemocht werden.\n\nWer würde bei dir das andere Ende tragen?\n\n#eigentlich #psychologie #freundschaft #falschefreunde #einsamkeit

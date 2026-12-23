@@ -1,0 +1,43 @@
+# 126 | Es ist okay | Es ist okay | snowfall | 5
+S Eine Frau sagt ein Jahr lang jeden Tag „Ist okay“, bis ihr Körper widerspricht.
+W Ihr Mund sagt Ja, ihr Bauch sagt Nein.
+F Sie ist unkompliziert.
+V Was sie nicht sagt, bleibt trotzdem in ihr.
+A Der vergessene Jahrestag. Der Satz „Stell dich nicht so an“.
+E Etwas, das man okay genannt hat, obwohl es das nicht war.
+Q erfunden; keine medizinische Aussage, der Arzt sagt nur, er finde nichts
+55454 Zahl Dreihundertfünfundsechzigmal sagt sie: Ist okay. Dann bleibt sie im Bett liegen.
+44444 Kleine Sie knirscht nachts mit den Zähnen. Am Tag lächelt sie.
+43444 Falsch Sie ist nicht unkompliziert. Sie ist müde.
+44343 Widerspruch Ihr Mund sagt okay. Ihr Kiefer nicht.
+43444 Ertappt Du hast heute schon zweimal okay gesagt. Es war gelogen.
+34434 Heimlich Sie schreit. Aber nur im Auto, mit Musik.
+33443 Fremd Du bist so entspannt, sagt er.
+44334 Zahl Ein Jahr okay. Kein Tag gut.
+43343 Kleine Sie sagt okay. Ihre Hand macht eine Faust.
+33434 Widerspruch Nichts ist passiert. Das ist ja das Problem.
+Z % × okay||160
+h1 Dreihundertfünfundsechzigmal sagt sie: Ist okay. Dann bleibt sie im Bett liegen. ~.5 >> Ist sie krank?
+= bett grau | mira muede | kalender 760 620 1.1 365 | | z=365 stille@e:.5
+a1 Tag eins. Er vergisst ihren Jahrestag. Sie sagt: Ist okay. >> War es okay?
+= abend | mira 280 laecheln; jan 830 um ernst gesicht | tischlein 550 1560; kerze 510 1226; blume 590 1226 .8 | 300 Ist_okay.@6 | z=1
+b1 Tag hundert. Ihre Schwester lästert über sie. Alle lachen. Ist okay. >> Lacht sie mit?
+= warm | mira 230 laecheln; nina 660 um laecheln vor; tom 900 um laecheln | lampe 540 420 | 260 Ist_okay.@8 | z=100
+b2 Tag zweihundert. Sie knirscht nachts mit den Zähnen. >> Hört sie das?
+= bett nacht | mira ernst sorge zu | wort 760 660 .7 krrk | | z=200 knarren@3
+b3 Tag dreihundert. Der Rücken. Der Magen. Der Arzt findet nichts. >> Was hat sie dann?
+= blau | mira 300 muede ruht; chef 830 um ernst reicht | zettel 560 1050 .7 o._B. @7 | 780 Alles_normal.@7 | z=300
+b4 Er fragt: Wer hat Ihnen zuletzt weh getan? Sie sagt: Keiner. ~.7 >> Stimmt das?
+= blau | mira 300 traurig ruht; chef 830 um ernst | | 330 Keiner.@8 | z stille@e
+d1 Als Kind hieß es: Stell dich nicht so an. Also stellte sie sich nicht an. >> Wohin mit dem Schmerz?
+= abend | kindmira 300 traurig; mama 820 um ernst hueft | | 780 Stell_dich/nicht_so_an!@4
+d2 Heute tritt ihr jemand auf den Fuß. Und sie sagt Entschuldigung. >> Was macht sie da?
+= stadt | mira 330 laecheln; sam 640 um ernst | | 340 Entschuldigung!@9 | stein@4
+g1 Das ist Unterdrücken. Weg ist es nicht. Es ist nur leise. ~.5 >> Wo ist es jetzt?
+= nacht | mira 420 ernst brust | herzgrau 760 640 1.1; blitz 760 640 .8 | | begriff=UNTERDRÜCKEN@2
+e1 Eigentlich war gar nichts okay. Du warst nur sehr gut im Sagen. ~.5 >> Was hätte ich sagen sollen?
+= grau | mira 420 traurig | wort 780 700 .8 okay
+k1 Was war diese Woche nicht okay? ~.8 >> Traue ich mich, es zu sagen?
+= warm | mira 300 ernst; jan 830 um ernst | lampe 560 420; tischlein 560 1560; tasse 560 1226 | 320 Es_war/nicht_okay.@4
+C 365 Mal „Ist okay“. Und irgendwann bleibt der Körper liegen.
+C Weg ist es nicht. Es ist nur leise.\n\nWas war diese Woche nicht okay?\n\n#eigentlich #psychologie #gefühle #erschöpft #grenzen

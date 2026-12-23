@@ -1,0 +1,43 @@
+# 147 | Kleiner für ihn | Kleiner für ihn | Resonace | 5
+S Eine Frau wird jedes Jahr ein Stück kleiner, damit er größer wirkt.
+W Sie schrumpft, und alle sagen, wie gut sie zusammenpassen.
+F Sie ist ruhiger geworden.
+V Er wächst nicht, sie macht nur Platz.
+A Die Absätze im Schrank. Das Mädchen, das nicht klüger sein sollte als der Bruder.
+E Ein Raum, in dem man sich kleiner macht.
+Q erfunden, Gleichnis
+55454 Zahl Sie war eins achtzig. Neben ihm ist sie jedes Jahr ein Stück kleiner.
+44444 Kleine Sie lässt die hohen Schuhe im Schrank. Wegen ihm.
+43444 Falsch Er ist nicht gewachsen. Sie ist geschrumpft.
+44343 Widerspruch Alle sagen: Ihr passt so gut zusammen. Sie kniet.
+43444 Ertappt Du kennst die Antwort. Und lässt ihn antworten.
+34434 Heimlich Sie hat mehr verdient. Sie sagt es ihm nicht.
+33443 Fremd Du bist manchmal echt anstrengend, sagt er.
+44334 Zahl Fünf Jahre. Dreißig Zentimeter weniger Lachen.
+43343 Kleine Sie lacht. Er schaut. Sie lacht leiser.
+33434 Widerspruch Je kleiner sie wird, desto weniger braucht er sie.
+Z % cm||170
+h1 Sie war eins achtzig. Neben ihm ist sie jedes Jahr ein Stück kleiner. ~.5 >> Wie schrumpft man?
+= grau | mira 300 ernst s1.02; tom 800 um ernst hueft | lineal 540 1640 1 | | z=180 massband@6
+a1 Im ersten Jahr mag er ihre hohen Schuhe nicht. Sie zieht flache an. >> Und dann?
+= warm | mira 300 laecheln s.95; tom 800 um ernst | karton 560 1560 .9 Schuhe | 760 Muss_das_sein?@5 | z=172
+b1 Im zweiten Jahr lacht sie zu laut. Er schaut nur. Sie lacht leiser. >> Merkt sie es?
+= abend | mira 300 laecheln gesicht s.85; tom 800 um streng | lampe 560 420 | 330 haha@8 | z=161
+b2 Im dritten Jahr verdient sie mehr als er. Sie sagt es ihm nicht. ~.5 >> Warum nicht?
+= blau | mira 300 sorge s.74 reicht haelt=geld; tom 800 um laecheln hueft | | ~320 Lieber_nicht.@9 | z=140
+b3 Im fünften Jahr beantwortet er die Fragen, die man ihr stellt. ~.6 >> Hört ihr noch jemand zu?
+= warm | mira 300 traurig s.6; tom 540 laecheln vor; nina 900 um ernst | | 560 Ihr_geht’s_gut!@7 | z=112
+b4 Und alle sagen: Ihr passt so gut zusammen. ~.7 >> Wer hat sich denn angepasst?
+= rosa | mira 300 traurig s.5; tom 560 laecheln hueft; mama 900 um laecheln | herz 440 640 .7 | 860 So_süß!@4 | z=95 stille@e
+d1 Als Kind hieß es: Lass deinen Bruder auch mal gewinnen. >> Hat er es gemerkt?
+= warm | kindben 700 laecheln hoch; kindmira 300 ernst | pokal 500 1560 .9
+d2 Im Meeting sagst du: Ist vielleicht eine dumme Idee. War sie nie. >> Wer hat dir das beigebracht?
+= blau | lea 280 sorge; chef 720 um ernst; jan 900 um ernst | | 320 Dumme_Idee,/aber_…@4
+g1 Das ist Entwertung. Er wächst nicht. Du machst nur Platz. ~.5 >> Wie groß war ich mal?
+= grau | mira 300 traurig s.5; tom 800 um laecheln hueft | | | begriff=ENTWERTUNG@2
+e1 Eigentlich warst du nie zu viel. Er hatte nur zu wenig Platz. ~.6 >> Und wenn ich aufstehe?
+= nacht | mira 420 ernst s1.05 haengt | mond 830 540 .9
+k1 In welchem Raum machst du dich noch klein? ~.8 >> Muss das sein?
+= warm | mira 420 laecheln hoch s1.1 | fenster 800 640 .9
+C Alle sagen: Ihr passt so gut zusammen. Einer hat sich angepasst.
+C Du warst nie zu viel.\n\nIn welchem Raum machst du dich noch klein?\n\n#eigentlich #psychologie #selbstwert #entwertung #toxischebeziehung

@@ -1,0 +1,43 @@
+# 155 | An der Ampel | An der Ampel | two_faced | 5
+S Ein Mann kauft ein Auto für die drei Sekunden, in denen Fremde an der Ampel schauen.
+W Er zahlt sechs Jahre für Blicke, die drei Sekunden dauern.
+F Er gönnt sich was.
+V Er mietet Anerkennung von Leuten, die er nie wiedersieht.
+A Die Uhr, die er beim Date zeigt. Der Junge ohne Markenschuhe.
+E Etwas, das man für andere gekauft hat.
+Q erfunden
+55454 Zahl Zweiundsiebzig Raten für ein Auto. Für drei Sekunden an der Ampel.
+44444 Kleine Er schaut nicht, ob es grün ist. Er schaut, wer schaut.
+43444 Falsch Er hat sich kein Auto gekauft. Er hat Blicke gemietet.
+44343 Widerspruch Im teuren Auto sitzt er. Und isst Toast.
+43444 Ertappt Du hast es nur gekauft, weil sie kommt.
+34434 Heimlich Er parkt immer vor dem Café. Nie dahinter.
+33443 Fremd Schönes Auto. Und wie geht’s dir so?
+44334 Zahl Drei Leute schauen. Einer davon auf den Hund.
+43343 Kleine Er lässt den Motor an. Damit sie sich umdreht.
+33434 Widerspruch Alle sehen sein Auto. Keiner sieht ihn.
+Z %. Rate||170
+h1 Zweiundsiebzig Raten für ein Auto. Für drei Sekunden an der Ampel. ~.5 >> Was passiert da?
+= strasse | | auto 540 1500 1.4 tom; ampel 930 1000 1 | | z=72 rollen@5:.4 bremse@9:.3
+a1 Rate eins. Es ist rot. Eine Frau schaut rüber. Er sitzt gerader. >> Schaut sie zu ihm?
+= strasse | nina 860 um laecheln s.85 | auto 330 1500 1.1 tom; ampel 600 1000 .8 | | z=1
+b1 Sie schaut auf den Hund hinten im Fenster. Es ist nicht mal seiner. ~.6 >> Und dann?
+= strasse | nina 860 um laecheln s.85 | auto 330 1500 1.1 tom; hund9 330 1100 1 | 800 Oh,_ein_Hund!@6 | z
+b2 Rate dreißig. Die Uhr kommt dazu. Und Schuhe, in denen er nicht laufen kann. >> Für wen läuft er?
+= stadt | tom 420 ernst reicht | wanduhr 780 640 .9 3; karton 760 1560 1 Schuhe; stern 760 1290 .5 | | z=30 ticken@3
+b3 Rate fünfzig. Abends isst er Toast. Im Dunkeln. Mit Uhr. ~.7 >> Sieht das jemand?
+= nacht | tom 330 traurig sitzt reicht | tisch 700 1560; teller 640 1226 1; wanduhr 800 640 .8 9 | | z=50 dunkel@5
+b4 Rate zweiundsiebzig. Es ist rot. Die Frau schaut auf ihr Handy. ~.8 >> Und jetzt?
+= strasse | nina 860 um ernst handy s.85 | auto 330 1500 1.1 tom; ampel 600 1000 .8 | | z=72 stille@e
+d1 Beim Date legt er die Uhr auf den Tisch. Sie fragt, was ihn glücklich macht. >> Was sagt er?
+= abend | tom 280 sorge sitzt; anna 830 um laecheln sitzt | lampe 550 420; tisch 550 1560; wanduhr 550 1190 .3 7 | ~320 …@14
+d2 In der Schule hatte er die falschen Schuhe. Das hat er nie vergessen. ~.5 >> Wer hat gelacht?
+= gruen | kindtom 280 traurig n14; kindjan 720 um laecheln vor; kindmira 900 um laecheln
+g1 Das ist Status. Du mietest Anerkennung. Der Vertrag läuft nie aus. ~.5 >> Und wem gehört das Auto?
+= grau | tom 330 ernst reicht haelt=geld | zettel 790 860 1 Miet-/Vertrag | | begriff=STATUS@2 papier@4
+e1 Eigentlich besitzt du das Auto nicht. Die Blicke besitzen dich. ~.6 >> Und wenn keiner schaut?
+= nacht | tom 420 traurig haengt | schluessel 780 1000 1.4
+k1 Was würdest du noch kaufen, wenn es niemand sehen dürfte? ~.8 >> Fällt mir etwas ein?
+= warm | tom 420 laecheln | karton 780 1560 1.2; frage 780 1120 1
+C Zweiundsiebzig Raten. Für drei Sekunden an der Ampel.
+C Und die Frau hat auf den Hund geschaut.\n\nWas würdest du noch kaufen, wenn es niemand sehen dürfte?\n\n#eigentlich #psychologie #status #geld #anerkennung

@@ -1,0 +1,16 @@
+{
+ "titel": "Zu klein gescrollt",
+ "zeilen": [
+  {"id":"h1","scene":0,"text":"Um acht mag sie ihre Wohnung. Um zehn nach acht will sie ausziehen.","hold":0.4},
+  {"id":"a1","scene":1,"text":"Acht Uhr. Tee, Decke, Regen am Fenster. Sie ist zufrieden.","hold":0.35},
+  {"id":"b1","scene":2,"text":"Ein Video. Eine fremde Küche, größer als ihre ganze Wohnung.","hold":0.35},
+  {"id":"b2","scene":2,"text":"Noch eins. Eine Frau mit flachem Bauch und einem Mann, der backt.","hold":0.35},
+  {"id":"b3","scene":2,"text":"Noch eins. Ein Strand. Eine Hand. Ein Ring.","hold":0.5},
+  {"id":"b4","scene":2,"text":"Sie schaut hoch. Die Wände sind viel näher als vorhin.","hold":0.7},
+  {"id":"d1","scene":3,"text":"Ihr Freund bringt ihr Tee. Sie sieht nur, dass es keine Blumen sind.","hold":0.35},
+  {"id":"d2","scene":3,"text":"In der zweiten Klasse war ihr Ranzen auch schön. Bis Anna ihren zeigte.","hold":0.35},
+  {"id":"g1","scene":4,"text":"Das ist Vergleich. Die Freude stirbt am fremden Fenster.","hold":0.5},
+  {"id":"e1","scene":5,"text":"Eigentlich ist deine Wohnung noch genauso groß wie um acht.","hold":0.6},
+  {"id":"k1","scene":6,"text":"Was hast du noch geliebt, bevor du heute gescrollt hast?","hold":0.8}
+ ]
+}

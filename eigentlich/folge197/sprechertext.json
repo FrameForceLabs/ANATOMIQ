@@ -1,0 +1,16 @@
+{
+ "titel": "Speicher voll",
+ "zeilen": [
+  {"id":"h1","scene":0,"text":"Vierzigtausend Fotos hat er gemacht. Er kann dir keinen Tag davon erzählen.","hold":0.5},
+  {"id":"a1","scene":1,"text":"Am Strand geht die Sonne unter. Alle schauen. Er sucht den besten Winkel.","hold":0.35},
+  {"id":"b1","scene":2,"text":"Beim Konzert sieht er die Band. Klein. Auf seinem Handy.","hold":0.35},
+  {"id":"b2","scene":2,"text":"Seine Tochter läuft die ersten Schritte. Er filmt. Sie fällt. Er filmt.","hold":0.9},
+  {"id":"b3","scene":2,"text":"Dann steht da: Speicher voll. Er löscht hundert Bilder. Für hundert neue.","hold":0.35},
+  {"id":"b4","scene":2,"text":"Jemand fragt: Wie roch es da? Er wischt. Und wischt.","hold":1.0},
+  {"id":"d1","scene":3,"text":"Das Essen ist kalt. Aber von oben sieht es toll aus. Sie wartet mit der Gabel.","hold":0.35},
+  {"id":"d2","scene":3,"text":"Oma hat von eurer Reise ein einziges Bild. Sie erzählt drei Stunden davon.","hold":0.6},
+  {"id":"g1","scene":4,"text":"Das ist fehlende Präsenz. Du sammelst Beweise statt Erinnerungen.","hold":0.5},
+  {"id":"e1","scene":5,"text":"Eigentlich warst du auf jedem Bild dabei. Nur nicht in dem Moment.","hold":0.7},
+  {"id":"k1","scene":6,"text":"Welchen Moment hast du gefilmt, statt ihn zu erleben?","hold":0.8}
+ ]
+}

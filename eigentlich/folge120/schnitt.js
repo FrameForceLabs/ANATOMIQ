@@ -8,7 +8,7 @@ const FOLGE = {
     {"s": "b", "ab": ["b1", 0], "raum": "nacht", "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "nacht", "wer": "kindjan 420 ernst hueft", "p": "tuer 780 1500 1.05 zu", "t5": ["b1", 5], "sagt": "420 Ich_nie! @t5", "zz": 1}},
     {"s": "b", "ab": ["b2", 0], "raum": "wohnzimmer", "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "warm", "wer": "jan 280 ernst ;  nina 830 um auf vor", "t5": ["b2", 5], "sagt": "780 Sag_doch/was! @t5", "zz": 1}},
     {"s": "b", "ab": ["b3", 0], "raum": "wohnzimmer", "kam": [[540, 960, 1], [540, 980, 1.05]], "c": {"r": "warm", "wer": "jan 420 ernst reicht ;  nina 160 traurig", "p": "tuer 860 1500 1 spalt ;  pulli 640 1000 .8 #5E5240", "zz": 1}},
-    {"s": "b", "ab": ["b4", 0], "raum": "nacht", "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "nacht", "wer": "jan 320 sorge", "p": "spiegel 760 1560 1.05 ;  foto 760 1130 1.15 papa", "zz": 1}},
+    {"s": "b", "ab": ["b4", 0], "raum": "nacht", "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "nacht", "wer": "jan 320 sorge", "p": "spiegel 760 1560 1.05 ;  gesicht 760 1080 1 papa", "zz": 1}},
     {"s": "b", "ab": ["b5", 0], "raum": "nacht", "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "nacht", "wer": "jan 760 um ernst ;  kindnina 330 ernst s.55", "zz": 1}},
     {"s": "b", "ab": ["d1", 0], "raum": "garten", "ohne": 1, "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "park", "wer": "kindnina 760 geht ernst ;  kindben 300 ernst", "t8": ["d1", 8], "sagt": "300 Warte! @t8"}},
     {"s": "b", "ab": ["d2", 0], "raum": "wohnzimmer", "ohne": 1, "kam": [[540, 960, 1], [540, 980, 1.05]], "c": {"r": "warm", "wer": "lea 330 auf hueft ;  mama 780 geist hueft", "t3": ["d2", 3], "sagt": "380 Nicht_in/diesem_Ton! @t3"}},

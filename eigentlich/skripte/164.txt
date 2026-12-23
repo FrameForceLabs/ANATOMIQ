@@ -1,0 +1,43 @@
+# 164 | Seitwärts | Seitwärts | Skins | 4
+S Ein Weg wird jedes Jahr enger, bis alle seitwärts gehen und es normal nennen.
+W Wer fragt, warum, gilt als schwierig.
+F Der Weg war schon immer so.
+V Niemand hat ihn eng gemacht, es hat nur nie jemand Stopp gesagt.
+A Die Freundin, die ihr Handy offen hinlegen muss. Das Kind, das nicht mehr rennen darf.
+E Eine Regel, an die man sich gewöhnt hat.
+Q erfunden, Gleichnis
+55454 Widerspruch In diesem Dorf gehen alle seitwärts. Wer fragt, warum, gilt als schwierig.
+44444 Zahl Jedes Jahr zwei Steine. Nach zwanzig Jahren passt keiner mehr durch.
+43444 Falsch Der Weg ist nicht eng. Er wurde es.
+44343 Kleine Oma zieht den Bauch ein. Seit 1990.
+43444 Ertappt Du hältst schon die Luft an, bevor er reinkommt.
+34434 Heimlich Nachts legt jemand noch einen Stein dazu.
+33443 Fremd Stell dich nicht so an, wir passen alle durch.
+44334 Zahl Früher zu dritt. Heute nur mit angehaltenem Atem.
+43343 Kleine Ein Kind bleibt stecken. Alle schimpfen mit dem Kind.
+33434 Widerspruch Alle sind frei. Solange sie dünn genug sind.
+Z % cm|BREIT|170
+h1 In diesem Dorf gehen alle seitwärts. Wer fragt, warum, gilt als schwierig. ~.5 >> Warum gehen sie so?
+= strasse | opa 330 um ernst brust; mama 540 um ernst brust; tom 750 um ernst brust | mauer 60 1560 1.2; mauer 1020 1560 1.2 | | z=40 schritt@4
+a1 Früher war der Weg breit. Man ging zu dritt nebeneinander. >> Was ist passiert?
+= park | nina 330 laecheln geht; ben 540 laecheln geht; lea 750 laecheln geht | | | z=300 vogel@2:.5
+b1 Dann legt einer zwei Steine an den Rand. Nur für den Übergang. >> Nur für wie lange?
+= park | papa 700 um ernst tief n14; nina 280 ernst | mauer 940 1560 .6 | 680 Nur_kurz.@8 | z=250 stein@4
+b2 Jedes Jahr kommen zwei dazu. Jedes Jahr sagt einer: Geht doch noch. >> Geht es noch?
+= strasse | jan 540 ernst brust | mauer 160 1560 1.1; mauer 920 1560 1.1 | 540 Geht_doch/noch.@8 | z=110 stein@2 stein@6
+b3 Ein Mädchen bleibt stecken. Alle schimpfen mit dem Mädchen. ~.8 >> Und mit der Mauer?
+= strasse | mama 220 streng vor; kindnina 540 traenen brust; opa 860 um streng vor | mauer 400 1560 .8; mauer 680 1560 .8 | 240 Bauch_rein!@5 | z=30 stille@e
+b4 Sie fragt: Wer hat die Steine da hingelegt? ~.8 >> Ja, wer?
+= strasse | kindnina 420 ernst vor | mauer 780 1560 1.4 | 440 Wer_war_das?@2 | z
+d1 Erst wollte er nur wissen, wo du bist. Heute liegt dein Handy immer offen da. >> Wann war der Schritt dazwischen?
+= abend | tom 800 um ernst; lea 280 ernst | tisch 550 1560; handygross 480 1210 .13
+d2 Nicht rennen. Nicht laut sein. Nicht fragen. So wurdest du ein braves Kind. ~.5 >> Brav für wen?
+= warm | mama 800 um streng hueft; kindlea 300 traurig ruht | verbot 540 640 1
+g1 So stirbt Freiheit. Nicht auf einmal. In kleinen Schritten. ~.5 >> Welcher Schritt war zu viel?
+= grau | nina 540 ernst brust | mauer 280 1560 1.3; mauer 800 1560 1.3 | | begriff=KLEINE_SCHRITTE@7 stein@5
+e1 Eigentlich war sie nie schwierig. Sie war die Einzige, die gefragt hat. ~.6 >> Und wenn mehr fragen?
+= strasse | kindnina 540 ernst haengt | sonne 830 480 .8
+k1 Welchen Stein hast du liegen lassen, weil er so klein war? ~.8 >> Kann ich ihn noch wegräumen?
+= park | nina 420 ernst reicht haelt=stein9 | mauer 860 1560 .9
+C In diesem Dorf gehen alle seitwärts. Wer fragt, warum, gilt als schwierig.
+C Freiheit geht selten auf einmal. Sie geht in kleinen Schritten.\n\nWelchen Stein hast du liegen lassen, weil er so klein war?\n\n#eigentlich #psychologie #freiheit #grenzen #gewohnheit

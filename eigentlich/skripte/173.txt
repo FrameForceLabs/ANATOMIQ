@@ -1,0 +1,43 @@
+# 173 | Die Kiste Später | Die Kiste „Später“ | snowfall | 6
+S Eine Frau legt alles, was schön ist, in eine Kiste mit der Aufschrift Später.
+W Als später ist, passt nichts mehr.
+F Sie ist vernünftig.
+V Später ist kein Datum.
+A Der Tanzkurs mit ihm. Das rote Fahrrad, das nie gekauft wurde.
+E Etwas, das man sich für später aufgehoben hat.
+Q erfunden
+55454 Kleine Auf der Kiste steht: Später. Das rote Kleid darin hat noch ein Preisschild.
+44444 Zahl Vierzig Jahre Später. Eine Kiste voll.
+43444 Falsch Sie hat nicht gespart. Sie hat verschoben.
+44343 Widerspruch Endlich hat sie Zeit. Jetzt tun die Füße weh.
+43444 Ertappt Du hast etwas Schönes, das du nie benutzt.
+34434 Heimlich Sie macht die Kiste nachts auf. Und wieder zu.
+33443 Fremd Gönn dir doch mal was. Ja, später.
+44334 Zahl Dreiundzwanzig Prospekte. Kein Stempel im Pass.
+43343 Kleine Das Preisschild ist in Mark.
+33434 Widerspruch Sie hat für alles gespart. Außer für jetzt.
+Z % Sache~n|FÜR SPÄTER|170
+h1 Auf der Kiste steht: Später. Das rote Kleid darin hat noch ein Preisschild. ~.5 >> Wie lange liegt es da?
+= warm | oma 280 ernst reicht n14 | karton 720 1560 2 Später; kleid 720 960 1 @5 | | z=40 papier@5
+a1 Mit dreißig legt sie das Kleid rein. Für einen besonderen Abend. >> Welcher Abend?
+= abend | nina 280 laecheln reicht | karton 720 1560 1.6 Später; kleid 560 1000 .9 | | z=1
+b1 Mit vierzig kommt Lissabon dazu. Erst muss das Dach neu. >> Wie viel kostet ein Dach?
+= warm | nina 280 ernst reicht haelt=zettel | karton 720 1560 1.8 Später; schild 720 760 .7 Lissabon | | z=12
+b2 Mit fünfzig der Tanzkurs. Erst muss Mama gesund werden. ~.5 >> Und Mama?
+= abend | mama 280 ernst; oma 860 um muede sitzt | karton 540 1560 1.2 Später | | z=25
+b3 Mit siebzig hat sie endlich Zeit. Sie macht die Kiste auf. ~.8 >> Passt das Kleid?
+= warm | oma 280 laecheln tief n16 | karton 720 1560 2 Später; stern 720 1080 .8 @7 | | z=40 knarren@6:.6
+b4 Das Kleid ist zu klein. Lissabon ist zu weit. Und er tanzt nicht mehr. ~1 >> Wo ist er?
+= nacht | oma 420 traurig | bild 780 640 1.6; foto 780 640 .9 opa @9 | | z stille@e
+d1 Er sagt: Wenn das Projekt fertig ist, fahren wir weg. Es ist das neunte. >> Fährt sie noch mit?
+= abend | jan 780 um ernst handy; mira 280 traurig | koffer 540 1560 1
+d2 Als Kind hast du den Sticker nie aufgeklebt. Er war zu schön. ~.5 >> Wo ist er jetzt?
+= gruen | kindlea 420 laecheln reicht | stern 760 860 1.6; buch 700 1500 1
+g1 Aufschieben fühlt sich an wie Planen. Nur ohne Datum. ~.5 >> Wann genau ist später?
+= nacht | nina 420 ernst | kalender 780 700 1.6 ? | | begriff=AUFSCHIEBEN@0
+e1 Eigentlich hast du kein Leben gespart. Du hast es nur nicht ausgepackt. ~.6 >> Kann ich das noch?
+= nacht | nina 280 ernst | karton 720 1560 2 Später
+k1 Was liegt in deiner Kiste mit dem Preisschild dran? ~.8 >> Ziehe ich es heute an?
+= warm | nina 280 laecheln reicht | karton 760 1560 1.6 Später; kleid 560 1000 .95 | | papier@6
+C Auf der Kiste steht: Später. Das rote Kleid darin hat noch ein Preisschild.
+C Später ist kein Datum.\n\nWas liegt in deiner Kiste mit dem Preisschild dran?\n\n#eigentlich #psychologie #später #reue #lebejetzt

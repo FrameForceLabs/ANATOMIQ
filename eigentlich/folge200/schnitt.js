@@ -1,0 +1,31 @@
+// Folge 200 „Die letzte Frage“. Aus skripte/200.txt gebaut (bau_folge.py), dort ändern.
+const FOLGE = {
+  anzeige: {}, ende: ['k1', 'ende', 1.6],
+  faden: { stellen: [[null, 0], [["h1", 0], 3.0, 0.05], [["a1", 0], 1.0, 0.6], [["b1", 0], 1.0, 0.6], [["b2", 0], 2.0, 0.6], [["b3", 0], 2.0, 0.6], [["b4", 0], 3.0, 0.6]], zeige: v => zaehler9(v, "Kiste %", "", 170, 310) },
+  schnitt: [
+    {"s": "b", "raum": "abend", "kam": [[540, 960, 1.12], [540, 960, 1]], "c": {"r": "abend", "wer": "oma 230 ernst sitzt", "p": "karton 480 1560 .9 1 ;  karton 700 1560 .9 2 ;  karton 920 1560 .9 3", "zz": 1}},
+    {"s": "b", "ab": ["a1", 0], "raum": "wohnzimmer", "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "warm", "wer": "oma 280 ernst ;  sam 860 um laecheln reicht haelt=pokal", "p": "karton 560 1560 1.3 1 ;  stern 560 1250 .7", "zz": 1}},
+    {"s": "b", "ab": ["b1", 0], "raum": "wohnzimmer", "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "warm", "wer": "oma 280 traurig hoch ;  sam 860 um ernst", "p": "karton 560 1560 1.3 1", "t2": ["b1", 2], "sagt": "300 Stell_das/ruhig_weg. @t2", "zz": 1}},
+    {"s": "b", "ab": ["b2", 0], "raum": "abend", "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "abend", "wer": "oma 280 ernst sitzt ;  sam 860 um laecheln reicht haelt=schluessel", "p": "karton 560 1560 1.3 2 ;  wanduhr 560 1180 .7 6", "zz": 1}},
+    {"s": "b", "ab": ["b3", 0], "raum": "abend", "kam": [[540, 960, 1], [540, 980, 1.05]], "c": {"r": "abend", "wer": "oma 330 ernst sitzt n12", "p": "karton 700 1560 1.3 2", "zz": 1}},
+    {"s": "b", "ab": ["b4", 0], "raum": "abend", "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "abend", "wer": "oma 280 laecheln sitzt tief ;  sam 860 um auf", "p": "karton 560 1560 1.3 3 ;  zettel 520 1240 .5 Kino/Reihe_7 ;  herz 680 1230 .4", "zz": 1}},
+    {"s": "b", "ab": ["b5", 0], "raum": "nacht", "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "nacht", "wer": "oma 330 traenen laecheln reicht sitzt ;  opa 800 um geist laecheln", "p": "zettel 560 1100 .5 Kino/Reihe_7", "t8": ["b5", 8], "sagt": "340 Hat_er/noch_gelacht? @t8", "zz": 1}},
+    {"s": "b", "ab": ["d1", 0], "raum": "wohnzimmer", "ohne": 1, "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "warm", "wer": "anna 280 streng ;  ben 820 um streng", "p": "eimer 550 1580 1.1"}},
+    {"s": "b", "ab": ["d2", 0], "raum": "garten", "ohne": 1, "kam": [[540, 960, 1], [540, 980, 1.05]], "c": {"r": "park", "wer": "kindnina 330 laecheln hoch ;  oma 820 um laecheln hoch", "p": "ball 560 1600"}},
+    {"s": "b", "ab": ["g1", 0], "raum": "abend", "ohne": 1, "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "abend", "wer": "oma 420 laecheln sitzt ;  opa 640 um laecheln sitzt", "begriff": "SINN", "tb": ["g1", 2]}},
+    {"s": "b", "ab": ["e1", 0], "raum": "nacht", "ohne": 1, "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "nacht", "wer": "oma 420 ernst haengt", "p": "mond 820 520 1"}},
+    {"s": "b", "ab": ["k1", 0], "raum": "wohnzimmer", "ohne": 1, "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "warm", "wer": "lea 420 laecheln brust", "p": "herz 780 660 1.1"}},
+  ],
+  klang: [
+    [["h1", 6], "stein", 0.5],
+    [["h1", "ende", 0], "stille", 0.5],
+    [["b1", 2], "plopp", 0.35],
+    [["b2", 6], "metall", 0.5],
+    [["b4", 5], "papier", 0.5],
+    [["b4", "ende", 0], "stille", 0.5],
+    [["b5", 8], "plopp", 0.35],
+    [["g1", 2], "stempel", 0.45],
+    [["k1", 4], "herz", 0.5],
+    [["k1", "ende", 0.3], "herz", 0.8],
+  ],
+};

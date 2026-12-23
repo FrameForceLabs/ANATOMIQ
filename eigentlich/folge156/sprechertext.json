@@ -1,0 +1,16 @@
+{
+ "titel": "Drei Räume",
+ "zeilen": [
+  {"id":"h1","scene":0,"text":"In der Küche will sie Kinder. Im Büro nie. Heute sitzen alle zusammen.","hold":0.5},
+  {"id":"a1","scene":1,"text":"Raum eins. Mama sagt: Kinder sind doch das Schönste. Sie nickt.","hold":0.35},
+  {"id":"b1","scene":2,"text":"Raum zwei. Die Chefin sagt: Kinder kosten Karriere. Sie nickt.","hold":0.35},
+  {"id":"b2","scene":2,"text":"Raum drei. Ihr Freund sagt: Irgendwann vielleicht. Sie nickt.","hold":0.5},
+  {"id":"b3","scene":2,"text":"Heute hat sie Geburtstag. Alle drei am selben Tisch. Mama fragt laut.","hold":0.7},
+  {"id":"b4","scene":2,"text":"Alle schauen sie an. Und zum ersten Mal nickt sie nicht.","hold":0.9},
+  {"id":"d1","scene":3,"text":"Beim Essen sagt er: Der Film war super, oder? Du fandest ihn furchtbar.","hold":0.35},
+  {"id":"d2","scene":3,"text":"Als Kind gab sie Mama recht. Und Papa. Am selben Abend.","hold":0.5},
+  {"id":"g1","scene":4,"text":"Das ist Konformität. Du passt in jeden Raum. Nur nicht in deinen.","hold":0.6},
+  {"id":"e1","scene":5,"text":"Eigentlich mögen sie nicht dich. Sie mögen ihr Echo.","hold":0.6},
+  {"id":"k1","scene":6,"text":"Wozu hast du heute genickt, obwohl du es anders siehst?","hold":0.8}
+ ]
+}

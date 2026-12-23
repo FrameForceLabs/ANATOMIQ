@@ -1,0 +1,43 @@
+# 156 | Drei Räume | Drei Räume | Resonace | 3
+S Eine Frau hat in jedem Raum eine andere Meinung und merkt es erst, als alle an einem Tisch sitzen.
+W Alle geben ihr recht, und sie weiß nicht mehr, womit.
+F Sie ist tolerant.
+V Sie gibt jedem die Meinung, die er hören will.
+A Im Büro, bei Mama, beim Freund. Das Kind zwischen zwei streitenden Eltern.
+E Ein Ja, das man nicht so gemeint hat.
+Q erfunden; Konformität ist ein bekannter Begriff
+55454 Widerspruch In der Küche will sie Kinder. Im Büro nie. Heute sitzen alle zusammen.
+44444 Zahl Drei Räume. Drei Meinungen. Eine Frau.
+43444 Falsch Sie ist nicht tolerant. Sie ist unsichtbar.
+44343 Kleine Sie wartet immer, wer zuerst etwas sagt.
+43444 Ertappt Du sagst: Ja, voll. Und denkst das Gegenteil.
+34434 Heimlich Vor dem Spiegel fragt sie: Und was denkst du?
+33443 Fremd Du bist immer meiner Meinung, das mag ich.
+44334 Zahl Achtmal genickt. Einmal davon echt.
+43343 Kleine Sie nickt, bevor der Satz zu Ende ist.
+33434 Widerspruch Jeder kennt sie. Jeder eine andere.
+Z % Meinung~en||160
+h1 In der Küche will sie Kinder. Im Büro nie. Heute sitzen alle zusammen. ~.5 >> Was sagt sie jetzt?
+= abend | mama 200 ernst sitzt s.85; anna 540 sorge; nina 760 um ernst sitzt s.85; sam 930 um ernst sitzt s.85 | tisch 540 1640 | | stille@e
+a1 Raum eins. Mama sagt: Kinder sind doch das Schönste. Sie nickt. >> Will sie welche?
+= warm | mama 780 um laecheln reicht; anna 300 laecheln n14 | tischlein 550 1560; tasse 550 1226 | 320 Ja,_voll!@7 | z=1
+b1 Raum zwei. Die Chefin sagt: Kinder kosten Karriere. Sie nickt. >> Welche stimmt?
+= blau | nina 780 um ernst hueft; anna 300 ernst n14 | laptop 550 1226 1; tischlein 550 1560 | 320 Ja,_voll!@7 | z=2
+b2 Raum drei. Ihr Freund sagt: Irgendwann vielleicht. Sie nickt. ~.5 >> Und was heißt das?
+= nacht | sam 780 um ernst sitzt; anna 300 muede n14 | sofa 780 1590 .7 | 320 Ja,_voll!@7 | z=3
+b3 Heute hat sie Geburtstag. Alle drei am selben Tisch. Mama fragt laut. ~.7 >> Was fragt sie?
+= abend | mama 200 laecheln sitzt s.85; anna 540 sorge gesicht; nina 760 um ernst sitzt s.85; sam 930 um ernst sitzt s.85 | tisch 540 1640; kuchen 540 1306 1 | 260 Und,_Kinder?@10 | z=3
+b4 Alle schauen sie an. Und zum ersten Mal nickt sie nicht. ~.9 >> Weiß sie es denn?
+= abend | mama 200 ernst sitzt s.85; anna 540 auf; nina 760 um ernst sitzt s.85; sam 930 um ernst sitzt s.85 | tisch 540 1640; kerze 540 1306 | ~540 …@4 | z=0@7 stille@e
+d1 Beim Essen sagt er: Der Film war super, oder? Du fandest ihn furchtbar. >> Und was sagst du?
+= warm | ben 780 um laecheln; lea 300 laecheln | teller 550 1226 1 voll; tischlein 550 1560 | 320 Ja,_voll!@8
+d2 Als Kind gab sie Mama recht. Und Papa. Am selben Abend. ~.5 >> Damit es leise bleibt?
+= abend | mama 200 streng; kindanna 540 sorge; papa 860 um streng | blitz 540 620 .7
+g1 Das ist Konformität. Du passt in jeden Raum. Nur nicht in deinen. ~.6 >> Wo ist meiner?
+= grau | anna 540 traurig | tuer 180 1500 .9 zu; tuer 880 1500 .9 zu | | begriff=KONFORMITÄT@2
+e1 Eigentlich mögen sie nicht dich. Sie mögen ihr Echo. ~.6 >> Wer mag dann mich?
+= nacht | anna 330 ernst | spiegel 780 1560 1.1; frage 780 1100 1.2
+k1 Wozu hast du heute genickt, obwohl du es anders siehst? ~.8 >> Was hätte ich gesagt?
+= warm | anna 420 ernst vor | tisch 760 1560 | 460 Nein,_warte.@7
+C In der Küche will sie Kinder. Im Büro nie. Dann sitzen alle zusammen.
+C Du passt in jeden Raum. Nur nicht in deinen.\n\nWozu hast du heute genickt, obwohl du es anders siehst?\n\n#eigentlich #psychologie #peoplepleaser #meinung #konformität

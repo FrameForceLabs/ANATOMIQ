@@ -1,0 +1,43 @@
+# 124 | Das kleinere Stück | Kleineres Stück | snowfall | 5
+S Eine Frau bekommt jedes Jahr ein kleineres Stück Kuchen und lächelt.
+W Je weniger sie bekommt, desto freundlicher wird sie.
+F Sie mag keinen Kuchen.
+V Nett sein war früher der sicherste Platz am Tisch.
+A Im Bett liegt sie an der Kante. Im Meeting gibt sie ihre Idee ab.
+E Etwas, auf das man immer verzichtet, damit keiner böse wird.
+Q erfunden; Begriff Fawn Response ist Fachsprache
+55454 Zahl Sechs Geburtstage. Ihr Stück wird jedes Jahr kleiner. Und sie bedankt sich.
+44444 Kleine Sie nimmt das Stück ohne Kirsche. Jedes Mal.
+43444 Falsch Sie ist nicht bescheiden. Sie hat Angst.
+44343 Widerspruch Es ist ihr Geburtstag. Sie schneidet sich selbst am kleinsten.
+43444 Ertappt Du sagst: Nimm du. Und hattest Hunger.
+34434 Heimlich Nachts isst sie die Krümel vom Blech.
+33443 Fremd Du isst ja nie was, sagt ihre Tante.
+44334 Zahl Jahr sechs. Auf dem Teller liegt ein Krümel.
+43343 Kleine Sie lächelt. Unter dem Tisch zittert ihre Hand.
+33434 Widerspruch Alle sind satt. Sie hat gebacken.
+Z Jahr %||170
+h1 Sechs Geburtstage. Ihr Stück wird jedes Jahr kleiner. Und sie bedankt sich. ~.4 >> Warum sagt sie nichts?
+= rosa | anna 280 laecheln sitzt ruht | tisch 640 1560; teller 640 1226 1.3; kuchen 640 1220 1.3 !5; kuchen 640 1220 .5 @5 | 300 Danke!@9 | plopp@5
+a1 Jahr eins. Ihr Bruder will ein großes Stück. Sie sagt: Nimm meins. >> Aus Liebe?
+= warm | anna 260 laecheln; ben 840 um laecheln reicht | tischlein 550 1560; kuchen 550 1226 1.2 | 300 Nimm_meins!@8 | z=1
+b1 Jahr drei. Sie schneidet. Alle groß, ihres schmal. >> Sieht das jemand?
+= warm | anna 220 ernst reicht | tisch 660 1560; kuchen 460 1226 .5; kuchen 640 1226 1.1; kuchen 840 1226 1.1 | | z=3 schnitt@3
+b2 Jahr fünf. Für sie bleibt das Stück, das runtergefallen ist. >> Und was sagt sie?
+= abend | anna 300 laecheln n16; ben 860 um laecheln | teller 560 1600 1.2; kuchen 560 1600 .7 | 320 Macht_nichts!@8 | z=5 platsch@9
+b3 Jahr sechs. Auf ihrem Teller liegt ein Krümel. Sie strahlt. ~.6 >> Warum strahlt sie?
+= abend | anna 280 laecheln sitzt ruht | tisch 640 1560; teller 640 1226 1.3; muenzen 640 1218 .2 1 | | z=6
+b4 Unter dem Tisch zittert ihre Hand. ~.7 >> Wovor?
+= nacht | anna 420 ernst sorge sitzt ruht | tisch 760 1560 | | z vibkurz@4:.4
+d1 Früher war Papa freundlich, solange sie nichts wollte. >> Und heute?
+= abend | kindanna 300 laecheln; papa 820 um ernst hueft | tuer 1010 1500 1 zu
+d2 Im Bett schläft sie an der Kante. Im Büro verschenkt sie ihre Idee. >> Was ist das?
+= bett nacht | anna muede | wort 760 660 .6 Rutsch_ruhig!
+g1 Das nennt man Fawn Response. Nett sein, damit nichts passiert. ~.5 >> Was soll denn passieren?
+= grau | anna 300 laecheln; papa 840 um schatten | | | begriff=FAWN_RESPONSE@3
+e1 Eigentlich bist du nicht bescheiden. Du hältst nur alle bei Laune. ~.5 >> Und meine Laune?
+= rosa | anna 420 ernst haengt | tischlein 760 1560; kuchen 760 1226 1.6
+k1 Wann hast du zuletzt das größte Stück genommen? ~.8 >> Darf ich das?
+= warm | anna 280 laecheln reicht | tisch 640 1560; lampe 640 420; teller 640 1226 1.5; kuchen 640 1222 1.7
+C Sechs Geburtstage. Jedes Jahr ein kleineres Stück. Und immer ein Danke.
+C Du bist nicht bescheiden. Du hältst alle bei Laune.\n\nWann hast du zuletzt das größte Stück genommen?\n\n#eigentlich #psychologie #fawnresponse #peoplepleaser #selbstwert

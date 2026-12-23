@@ -1,0 +1,16 @@
+{
+ "titel": "Vier Zentimeter",
+ "zeilen": [
+  {"id":"h1","scene":0,"text":"Jedes Jahr wird das Zimmer vier Zentimeter kleiner. Sie nennen es gemütlich.","hold":0.4},
+  {"id":"a1","scene":1,"text":"Jahr eins. Der Schrank geht nicht mehr ganz auf. Papa hebt ihn etwas an.","hold":0.35},
+  {"id":"b1","scene":2,"text":"Jahr fünf. Der große Tisch muss raus. Sie essen jetzt auf dem Sofa.","hold":0.35},
+  {"id":"b2","scene":2,"text":"Jahr neun. Das Fenster ist halb verdeckt. Man sieht ja noch was.","hold":0.5},
+  {"id":"b3","scene":2,"text":"Jahr zwölf. Ein Freund kommt rein und fragt: Wie atmet ihr hier?","hold":0.8},
+  {"id":"b4","scene":2,"text":"Mama lacht: Wieso? Das war doch schon immer so.","hold":0.7},
+  {"id":"d1","scene":3,"text":"Früher habt ihr nachts geredet. Heute fragt ihr: Hast du den Müll?","hold":0.35},
+  {"id":"d2","scene":3,"text":"Und das Mädchen, das immer gesungen hat? Keiner weiß, wann sie leise wurde.","hold":0.35},
+  {"id":"g1","scene":4,"text":"Das heißt Shifting Baseline. Jeder Verlust wird das neue Normal.","hold":0.5},
+  {"id":"e1","scene":5,"text":"Eigentlich ist es nicht gemütlich. Ihr seid nur klein geworden.","hold":0.6},
+  {"id":"k1","scene":6,"text":"Was hättest du vor fünf Jahren nie mitgemacht?","hold":0.8}
+ ]
+}

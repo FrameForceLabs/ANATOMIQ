@@ -1,0 +1,43 @@
+# 129 | Gekaufte Ruhe | Gekaufte Ruhe | two_faced | 2
+S Ein Mann schluckt jeden Satz herunter, damit zu Hause Ruhe ist.
+W Zu Hause ist es still, in ihm ist es laut.
+F Bei ihnen gibt es keine Probleme.
+V Frieden, den nur einer bezahlt, ist keiner.
+A Das Restaurant, das immer der andere aussucht. Der Junge, der bei Streit unter dem Tisch saß.
+E Ein Satz, der einem seit Jahren im Hals steckt.
+Q erfunden
+55454 Zahl Zwölf Jahre ohne Streit. Weil er zwölf Jahre lang nichts gesagt hat.
+44444 Kleine Er nickt. Unter dem Tisch macht er eine Faust.
+43444 Falsch Sie streiten nie. Einer von beiden hat aufgegeben.
+44343 Widerspruch Zu Hause ist es still. In ihm schreit es.
+43444 Ertappt Du sagst: Wie du willst. Und meinst: Bitte nicht.
+34434 Heimlich Er sitzt noch zehn Minuten im Auto. Vor dem Haus.
+33443 Fremd Ihr seid so harmonisch, sagen alle.
+44334 Zahl Tausend Sätze im Hals. Keiner kommt raus.
+43343 Kleine Er schluckt. Man kann es sehen.
+33434 Widerspruch Er wollte Frieden. Er bekam Stille.
+Z % geschluckt||130
+h1 Zwölf Jahre ohne Streit. Weil er zwölf Jahre lang nichts gesagt hat. ~.5 >> Was hat er nicht gesagt?
+= abend | jan 280 ernst; mira 830 um laecheln | lampe 550 420; tischlein 550 1560; tasse 510 1226 .8; tasse 600 1226 .8 #F28A5A | ~300 …@4 | stille@e:.5
+a1 Der erste Satz war klein. Er mag keinen Fisch. Es gab Fisch. >> Hat er es gesagt?
+= warm | jan 260 ernst sitzt; mira 840 um laecheln | tisch 560 1560; teller 520 1226 1.2 voll | 800 Schmeckt’s?@8 | z=1
+b1 Nach hundert Sätzen ziehen sie in die Stadt. Er wollte aufs Land. >> Weiß sie das?
+= stadt | jan 260 ernst haelt=karton reicht; mira 830 laecheln hoch | karton 560 1560 1.1 | 790 Endlich!@7 | z=100
+b2 Nach fünfhundert Sätzen heißt das Kind, wie sie es will. >> Und was wollte er?
+= rosa | jan 260 laecheln; mira 800 um laecheln ruht | teddy 540 1560 1 | ~300 Paul?@7 | z=500
+b3 Abends bleibt er noch zehn Minuten im Auto. Vor dem eigenen Haus. ~.6 >> Warum geht er nicht rein?
+= stadt | | haus 800 1440 .7; auto 420 1560 1.2 jan | | z=900 stille@e
+b4 Nach tausend Sätzen tut ihm der Hals weh. ~.5 >> Passt da noch einer rein?
+= nacht | jan 420 sorge gesicht | wort 780 760 .5 Sag_was | | z=1000
+d1 Als Kind saß er bei Streit unter dem Tisch. Mit den Händen auf den Ohren. >> Was hat er sich geschworen?
+= abend | mama 200 auf streng vor; papa 900 um auf streng vor; kindjan 550 sorge sitzt s.55 y1640 | // tisch 550 1560 1.1 | | donner@4:.5
+d2 Heute fragst du: Wo willst du essen? Er sagt: Wie du willst. >> Ist das nett?
+= abend | lea 280 laecheln; jan 830 um ernst | | 300 Wohin? @5 !8; 760 Wie_du_willst.@8
+g1 Das ist Konfliktangst. Frieden, den nur einer bezahlt. ~.5 >> Wie viel kostet das?
+= grau | jan 420 ernst reicht haelt=geld; mira 860 um laecheln | | | begriff=KONFLIKTANGST@2
+e1 Eigentlich ist es bei euch nicht friedlich. Es redet nur noch einer. ~.5 >> Und sie weiß es nicht?
+= nacht | jan 280 ernst; mira 830 um auf vor |
+k1 Welcher Satz steckt dir seit Jahren im Hals? ~.8 >> Was, wenn ich ihn sage?
+= warm | jan 300 ernst vor; mira 830 um ernst | lampe 560 420 | 330 Ich_mag/keinen_Fisch.@6
+C Zwölf Jahre ohne Streit. Weil einer nie etwas gesagt hat.
+C Frieden, den nur einer bezahlt, ist keiner.\n\nWelcher Satz steckt dir seit Jahren im Hals?\n\n#eigentlich #psychologie #konflikt #beziehung #kommunikation

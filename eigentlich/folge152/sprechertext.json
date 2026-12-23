@@ -1,0 +1,16 @@
+{
+ "titel": "Der Klatscher",
+ "zeilen": [
+  {"id":"h1","scene":0,"text":"Er klatscht bei jedem Rennen. Auf seinem Rücken klebt eine Startnummer.","hold":0.5},
+  {"id":"a1","scene":1,"text":"Beim ersten Rennen sagt er: Ich schau erst mal zu.","hold":0.35},
+  {"id":"b1","scene":2,"text":"Beim dritten sind die Schuhe neu. Er will sie nicht schmutzig machen.","hold":0.35},
+  {"id":"b2","scene":2,"text":"Beim fünften kennt er jede Bestzeit. Nur seine nicht.","hold":0.35},
+  {"id":"b3","scene":2,"text":"Beim siebten gewinnt sein kleiner Bruder. Er klatscht am lautesten.","hold":0.7},
+  {"id":"b4","scene":2,"text":"Beim neunten sind alle im Ziel. Er klatscht noch. Da ist keiner mehr.","hold":0.8},
+  {"id":"d1","scene":3,"text":"Seine Freundin fragt: Was macht dein Buch? Er sagt: Hast du ihres gelesen?","hold":0.35},
+  {"id":"d2","scene":3,"text":"Als Kind stand er am Fußballfeld und rief für seinen Bruder.","hold":0.35},
+  {"id":"g1","scene":4,"text":"Das ist Neid, der nicht antreibt. Er lähmt. Und er sieht nett aus.","hold":0.5},
+  {"id":"e1","scene":5,"text":"Eigentlich klatschst du für etwas, das du selbst so gern hättest.","hold":0.6},
+  {"id":"k1","scene":6,"text":"Für wen klatschst du, obwohl du selbst laufen willst?","hold":0.8}
+ ]
+}

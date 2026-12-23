@@ -1,0 +1,43 @@
+# 187 | Der offene Hosenstall | Der offene Hosenstall | Skins | 5
+S Ein Mann hält eine Rede mit offenem Hosenstall und denkt sechs Jahre lang daran.
+W Er war der Einzige, der sich daran erinnert.
+F Alle reden noch darüber.
+V Jeder spielt nur in seinem eigenen Film die Hauptrolle.
+A Das falsche Wort beim ersten Kuss. Der Stolperer beim Krippenspiel.
+E Eine peinliche Erinnerung, die nur einem selbst gehört.
+Q erfunden
+55454 Zahl Sechs Jahre schämt er sich für eine Rede. Keiner weiß mehr davon.
+44444 Kleine Er zieht den Reißverschluss hoch. Sechs Jahre zu spät.
+43444 Falsch Er ist nicht das Gespött. Er ist vergessen.
+44343 Widerspruch Hundert Leute waren da. Nur einer erinnert sich.
+43444 Ertappt Es fällt dir unter der Dusche ein. Du machst ein Geräusch.
+34434 Heimlich Er meidet seitdem die Straße mit dem Saal.
+33443 Fremd Ach, du hast da auch geredet?
+44334 Zahl Zwei Minuten Rede. Sechs Jahre Echo.
+43343 Kleine Er prüft den Reißverschluss. Vor jeder Tür.
+33434 Widerspruch Er versteckt sich vor Leuten, die ihn nicht suchen.
+Z Jahr %||170
+h1 Sechs Jahre schämt er sich für eine Rede. Keiner weiß mehr davon. ~.5 >> Was ist passiert?
+= bett nacht | jan auf | uhr 760 700 .9 03:07 | 640 Ohhh_nein.@7 | z=6 stille@e
+a1 Hochzeit seiner Schwester. Er redet zwei Minuten. Sein Hosenstall ist offen. >> Hat es jemand gesagt?
+= abend | jan 280 laecheln hoch; lea 640 um laecheln s.9; opa 800 um laecheln s.9; mira 940 um laecheln s.9 | lampe 540 420 | | z=0 riss@8:.3
+b1 Jahr eins. Er meidet die Straße mit dem Saal. >> Alle Straßen?
+= stadt | jan 420 um geht sorge | haus 860 1460 .9; schild 860 1300 .6 Festsaal | | z=1 schritt@3
+b2 Jahr drei. Jemand lacht im Bus. Er weiß sofort, worüber. ~.6 >> Kennt der ihn?
+= strasse | jan 280 sorge; ben 700 laecheln handy; tom 900 um laecheln | | ~300 Über_mich.@8 | z=3
+b3 Jahr sechs. Er fragt seine Schwester: Weißt du noch, meine Rede? ~.6 >> Was sagt sie?
+= warm | jan 280 sorge; lea 800 um ernst | tischlein 550 1560; tasse 550 1226 | 300 Weißt_du_noch?@7 | z=6
+b4 Sie überlegt lange. Und sagt: Du hast eine Rede gehalten? ~1 >> Das war alles?
+= warm | jan 280 auf; lea 800 um auf | tischlein 550 1560; tasse 550 1226 | 780 Du_hast/geredet?@6 | z=0@6 stille@e
+d1 Beim ersten Kuss hast du „Gleichfalls“ gesagt. Er erinnert sich an deine Augen. >> Nur daran?
+= abend | anna 420 sorge; sam 680 um laecheln reicht | herz 550 600 .8 | 420 Gleichfalls!@5
+d2 Und als Hirte bist du gestolpert. Oma hat nur gesehen, dass du Hirte warst. ~.5 >> Und die anderen?
+= herbst | kindben 420 sorge n14; oma 840 um laecheln hoch | stern 640 560 1
+g1 Man ist nur im eigenen Film die Hauptrolle. Das nennt man Egozentrik. ~.5 >> Und in ihrem Film?
+= nacht | jan 420 ernst | spot 420 1640; stern 780 640 .7 | | begriff=EGOZENTRIK@10
+e1 Eigentlich bist du nicht das Gespött. Du bist eine Nebenrolle. Zum Glück. ~.6 >> Und das ist gut?
+= abend | jan 700 laecheln s.8; lea 280 laecheln; opa 460 laecheln
+k1 Welche Peinlichkeit gehört nur noch dir allein? ~.8 >> Lasse ich sie gehen?
+= stadt | jan 420 laecheln geht | haus 860 1460 .9; schild 860 1300 .6 Festsaal
+C Sechs Jahre schämt er sich für eine Rede. Keiner weiß mehr davon.
+C Du bist nur in deinem Film die Hauptrolle. Zum Glück.\n\nWelche Peinlichkeit gehört nur noch dir allein?\n\n#eigentlich #psychologie #peinlich #scham #selbstbild

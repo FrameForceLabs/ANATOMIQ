@@ -1,0 +1,43 @@
+# 195 | Der Stuhl vor der Wand | Der Stuhl vor der Wand | Skins | 1
+S Ein Mann hat hundert Pläne an der Wand und einen sehr bequemen Stuhl davor.
+W Er kennt jeden Schritt und ist keinen gegangen.
+F Er bereitet sich gründlich vor.
+V Planen fühlt sich an wie Tun, nur ohne Risiko.
+A Das Paar mit der Hochzeitsmappe. Der Junge mit dem gezeichneten Floß.
+E Ein Plan, der schon sehr lange fertig ist.
+Q erfunden
+55454 Zahl Hundert Pläne hängen an seiner Wand. Am meisten benutzt ist der Stuhl.
+44444 Kleine Er spitzt den Bleistift. Zum vierten Mal heute.
+43444 Falsch Er ist nicht unfertig. Er hat Angst, fertig zu sein.
+44343 Widerspruch Er weiß genau, wie es geht. Er weiß nur nicht, wie es ist.
+43444 Ertappt Du hast dafür schon eine App runtergeladen.
+34434 Heimlich Der Stuhl hat eine Kuhle. Sie passt nur ihm.
+33443 Fremd Wow, du hast ja echt viel vor.
+44334 Zahl Hundert Pläne. Null Blasen an den Händen.
+43343 Kleine Er kauft Reißzwecken. In drei Farben.
+33434 Widerspruch Der Junge nebenan hat keinen Plan. Und ein Baumhaus.
+Z Plan %||170
+h1 Hundert Pläne hängen an seiner Wand. Am meisten benutzt ist der Stuhl. ~.5 >> Wann steht er auf?
+= warm | jan 330 ernst sitzt | wand9 740 740 1 1 | | z=100 papier@0
+a1 Plan eins: ein Café. Er malt das Schild. Es ist wunderschön. >> Wo steht das Café?
+= warm | jan 330 laecheln vor | wand9 740 740 1 .1; schild 760 1120 .8 Café_Jan | | z=1 stift@5
+b1 Plan zwanzig: ein Café mit Büchern. Er bestellt Stifte in sechs Farben. >> Wozu sechs?
+= warm | jan 330 laecheln sitzt | wand9 740 740 1 .4; karton 760 1560 1 Stifte | | z=20
+b2 Plan sechzig. Er hat jetzt eine Tabelle für seine Pläne. ~.5 >> Hilft die?
+= blau | jan 330 ernst sitzt | wand9 780 700 .8 .8; tisch 720 1560; laptop 720 1226 1.3 | | z=60 tippenkurz@5
+b3 Nebenan baut ein Kind ein Baumhaus. Schief. Ohne Plan. Es hält. ~.8 >> Was macht er?
+= park | kindnina 330 laecheln hoch | baum 760 1500 1.6; karton 760 1130 1.3 | | z=99 schlag@2:.3 schlag@4:.3
+b4 Er macht ein Foto davon. Und zeichnet einen Plan. ~1 >> Meint er das ernst?
+= warm | jan 330 ernst vor | wand9 740 740 1 1; frage 760 1120 .8 | | z=100@6 klirr@3:.4 stille@e
+d1 Sie haben eine Mappe für die Hochzeit. Seit neun Jahren. Kein Datum. >> Traut sich wer nicht?
+= abend | anna 280 ernst reicht haelt=buch; ben 820 um laecheln sitzt | lampe 550 420
+d2 Mit zehn hast du ein Floß gezeichnet. Der Bach war hinter dem Haus. ~.6 >> Und das Floß?
+= park | kindben 330 ernst reicht haelt=zettel | teich 760 1520 .8 1
+g1 Das ist Vermeidung, die wie Vorbereitung aussieht. ~.6 >> Woran merke ich den Unterschied?
+= nacht | jan 330 traurig sitzt | wand9 740 740 1 1 | | begriff=VERMEIDUNG@2
+e1 Eigentlich bist du nicht unvorbereitet. Du hast Angst, dass es klein wird. ~.7 >> Und wenn es klein bleibt?
+= grau | jan 420 ernst haengt | tasse 760 1560 1.4
+k1 Welcher Plan ist bei dir längst fertig? ~.8 >> Was wäre der hässlichste erste Schritt?
+= strasse | jan 280 laecheln; mira 840 um laecheln | tischlein 560 1560; tasse 560 1226; schild 560 640 .8 Café/(Test) | | tuerauf@e:.3
+C Hundert Pläne hängen an seiner Wand. Am meisten benutzt ist der Stuhl.
+C Planen fühlt sich an wie Tun. Nur ohne Risiko.\n\nWelcher Plan ist bei dir längst fertig?\n\n#eigentlich #psychologie #aufschieben #anfangen #träume

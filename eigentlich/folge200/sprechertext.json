@@ -1,0 +1,17 @@
+{
+ "titel": "Die letzte Frage",
+ "zeilen": [
+  {"id":"h1","scene":0,"text":"Am letzten Tag stellt man ihr drei Kisten hin. Zwei will sie nicht öffnen.","hold":0.6},
+  {"id":"a1","scene":1,"text":"Kiste eins ist schwer. Pokale, Urkunden, ein Bild mit dem Minister.","hold":0.35},
+  {"id":"b1","scene":2,"text":"Sie sagt: Stell das ruhig weg. Dafür habe ich viele Abende verpasst.","hold":0.6},
+  {"id":"b2","scene":2,"text":"Kiste zwei: das Sparbuch, der Schlüssel vom Haus, die gute Uhr.","hold":0.35},
+  {"id":"b3","scene":2,"text":"Sie nickt nur. Die passt auf niemanden auf, wenn ich weg bin.","hold":0.7},
+  {"id":"b4","scene":2,"text":"Kiste drei ist fast leer. Eine Kinokarte. Eine Serviette. Ein Kinderzahn.","hold":1.1},
+  {"id":"b5","scene":2,"text":"Sie nimmt die Karte und fragt: War er da? Hat er noch gelacht?","hold":1.1},
+  {"id":"d1","scene":3,"text":"Ihr streitet seit Tagen, wer recht hat. Es ging um den Müll.","hold":0.35},
+  {"id":"d2","scene":3,"text":"Und als Kind wolltest du keinen Pokal. Du wolltest nur, dass jemand guckt.","hold":0.6},
+  {"id":"g1","scene":4,"text":"Das ist Sinn. Er steht auf keinem Konto. Er sitzt neben dir.","hold":0.6},
+  {"id":"e1","scene":5,"text":"Eigentlich fragt am Ende keiner, was du geschafft hast. Nur, wer da war.","hold":0.8},
+  {"id":"k1","scene":6,"text":"Welcher Name fällt dir jetzt gerade ein?","hold":1.2}
+ ]
+}

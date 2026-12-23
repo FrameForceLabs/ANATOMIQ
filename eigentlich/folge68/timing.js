@@ -1,1 +1,817 @@
-window.TIMING={"total": 58.71500000000012, "segments": [{"id": "h1", "scene": 0, "text": "Sie rennt um ihr Leben. In die falsche Richtung.", "start": 0.1, "end": 3.4699999999999998, "words": [["Sie", 0.1, 0.355], ["rennt", 0.355, 0.72], ["um", 0.72, 0.92], ["ihr", 0.92, 1.175], ["Leben.", 1.175, 1.595], ["In", 1.775, 1.975], ["die", 1.975, 2.23], ["falsche", 2.23, 2.705], ["Richtung.", 2.705, 3.29]]}, {"id": "a1", "scene": 1, "text": "Das ist echt. Ein Strand in Florida, mitten in der Nacht.", "start": 4.09, "end": 8.025, "words": [["Das", 4.09, 4.345], ["ist", 4.345, 4.6], ["echt.", 4.6, 4.965], ["Ein", 5.145, 5.4], ["Strand", 5.4, 5.82], ["in", 5.82, 6.02], ["Florida,", 6.02, 6.55], ["mitten", 6.55, 6.97], ["in", 6.97, 7.17], ["der", 7.17, 7.425], ["Nacht.", 7.425, 7.845]]}, {"id": "a2", "scene": 1, "text": "Eine kleine Schildkröte schlüpft. Sie kennt nur eine Regel: Lauf zum Licht.", "start": 8.595, "end": 13.555000000000005, "words": [["Eine", 8.595, 8.905], ["kleine", 8.905, 9.325], ["Schildkröte", 9.325, 10.02], ["schlüpft.", 10.02, 10.605], ["Sie", 10.785, 11.04], ["kennt", 11.04, 11.405], ["nur", 11.405, 11.66], ["eine", 11.66, 11.97], ["Regel:", 11.97, 12.39], ["Lauf", 12.39, 12.7], ["zum", 12.7, 12.955], ["Licht.", 12.955, 13.375]]}, {"id": "b1", "scene": 2, "text": "Früher war das Hellste in der Nacht das Meer.", "start": 14.125000000000005, "end": 17.150000000000006, "words": [["Früher", 14.125, 14.545], ["war", 14.545, 14.8], ["das", 14.8, 15.055], ["Hellste", 15.055, 15.53], ["in", 15.53, 15.73], ["der", 15.73, 15.985], ["Nacht", 15.985, 16.35], ["das", 16.35, 16.605], ["Meer.", 16.605, 16.97]]}, {"id": "b2", "scene": 2, "text": "Heute ist es ein Parkplatz.", "start": 17.720000000000006, "end": 19.615000000000002, "words": [["Heute", 17.72, 18.085], ["ist", 18.085, 18.34], ["es", 18.34, 18.54], ["ein", 18.54, 18.795], ["Parkplatz.", 18.795, 19.435]]}, {"id": "b3", "scene": 2, "text": "Zehn Meter. Sie gibt alles.", "start": 20.185000000000002, "end": 22.26, "words": [["Zehn", 20.185, 20.495], ["Meter.", 20.495, 20.915], ["Sie", 21.095, 21.35], ["gibt", 21.35, 21.66], ["alles.", 21.66, 22.08]]}, {"id": "b4", "scene": 2, "text": "Fünfzig Meter. Der Sand hört auf.", "start": 22.830000000000002, "end": 25.27, "words": [["Fünfzig", 22.83, 23.305], ["Meter.", 23.305, 23.725], ["Der", 23.905, 24.16], ["Sand", 24.16, 24.47], ["hört", 24.47, 24.78], ["auf.", 24.78, 25.09]]}, {"id": "b5", "scene": 2, "text": "Hundert Meter. Hinter ihr rauschen die Wellen. Immer leiser.", "start": 25.84, "end": 30.050000000000004, "words": [["Hundert", 25.84, 26.315], ["Meter.", 26.315, 26.735], ["Hinter", 26.915, 27.335], ["ihr", 27.335, 27.59], ["rauschen", 27.59, 28.12], ["die", 28.12, 28.375], ["Wellen.", 28.375, 28.85], ["Immer", 29.03, 29.395], ["leiser.", 29.395, 29.87]]}, {"id": "c1", "scene": 3, "text": "Sie hat nichts falsch gemacht. Es hat nur so schön geleuchtet.", "start": 30.970000000000006, "end": 35.18000000000002, "words": [["Sie", 30.97, 31.225], ["hat", 31.225, 31.48], ["nichts", 31.48, 31.9], ["falsch", 31.9, 32.32], ["gemacht.", 32.32, 32.85], ["Es", 33.03, 33.23], ["hat", 33.23, 33.485], ["nur", 33.485, 33.74], ["so", 33.74, 33.94], ["schön", 33.94, 34.305], ["geleuchtet.", 34.305, 35.0]]}, {"id": "d1", "scene": 4, "text": "Erst wolltest du die Beförderung. Dann das Auto. Dann die größere Wohnung.", "start": 35.90000000000002, "end": 40.98500000000004, "words": [["Erst", 35.9, 36.21], ["wolltest", 36.21, 36.74], ["du", 36.74, 36.94], ["die", 36.94, 37.195], ["Beförderung.", 37.195, 37.945], ["Dann", 38.125, 38.435], ["das", 38.435, 38.69], ["Auto.", 38.69, 39.055], ["Dann", 39.235, 39.545], ["die", 39.545, 39.8], ["größere", 39.8, 40.275], ["Wohnung.", 40.275, 40.805]]}, {"id": "d2", "scene": 4, "text": "Jedes Mal hat es geleuchtet. Jedes Mal warst du kurz froh.", "start": 41.55500000000004, "end": 45.545000000000066, "words": [["Jedes", 41.555, 41.92], ["Mal", 41.92, 42.175], ["hat", 42.175, 42.43], ["es", 42.43, 42.63], ["geleuchtet.", 42.63, 43.325], ["Jedes", 43.505, 43.87], ["Mal", 43.87, 44.125], ["warst", 44.125, 44.49], ["du", 44.49, 44.69], ["kurz", 44.69, 45.0], ["froh.", 45.0, 45.365]]}, {"id": "d3", "scene": 4, "text": "Sonntagabend sitzt du im Auto vor deinem Haus. Und steigst nicht aus.", "start": 46.115000000000066, "end": 50.74500000000009, "words": [["Sonntagabend", 46.115, 46.865], ["sitzt", 46.865, 47.23], ["du", 47.23, 47.43], ["im", 47.43, 47.63], ["Auto", 47.63, 47.94], ["vor", 47.94, 48.195], ["deinem", 48.195, 48.615], ["Haus.", 48.615, 48.98], ["Und", 49.16, 49.415], ["steigst", 49.415, 49.89], ["nicht", 49.89, 50.255], ["aus.", 50.255, 50.565]]}, {"id": "e1", "scene": 5, "text": "Eigentlich hörst du das Meer noch.", "start": 51.56500000000009, "end": 53.8800000000001, "words": [["Eigentlich", 51.565, 52.205], ["hörst", 52.205, 52.57], ["du", 52.57, 52.77], ["das", 52.77, 53.025], ["Meer", 53.025, 53.335], ["noch.", 53.335, 53.7]]}, {"id": "k1", "scene": 6, "text": "Wohin wolltest du, bevor es woanders geleuchtet hat?", "start": 54.6000000000001, "end": 57.795000000000115, "words": [["Wohin", 54.6, 54.965], ["wolltest", 54.965, 55.495], ["du,", 55.495, 55.75], ["bevor", 55.75, 56.115], ["es", 56.115, 56.315], ["woanders", 56.315, 56.845], ["geleuchtet", 56.845, 57.485], ["hat?", 57.485, 57.795]]}]};
+window.TIMING={
+ "total": 54.427,
+ "segments": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "cap": "Sie rennt um ihr Leben. In die falsche Richtung.",
+   "say": "Sie rennt um ihr Leben. In die falsche Richtung.",
+   "score": 1.0,
+   "asr": "Sie rennt um ihr Leben in die falsche Richtung.",
+   "emph": [],
+   "start": 0.12,
+   "end": 2.81,
+   "words": [
+    [
+     "Sie",
+     0.12,
+     0.18
+    ],
+    [
+     "rennt",
+     0.19,
+     0.58
+    ],
+    [
+     "um",
+     0.67,
+     0.82
+    ],
+    [
+     "ihr",
+     0.83,
+     0.99
+    ],
+    [
+     "Leben.",
+     0.99,
+     1.47
+    ],
+    [
+     "In",
+     1.47,
+     1.66
+    ],
+    [
+     "die",
+     1.71,
+     1.87
+    ],
+    [
+     "falsche",
+     1.87,
+     2.35
+    ],
+    [
+     "Richtung.",
+     2.35,
+     2.81
+    ]
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "cap": "Das ist echt. Ein Strand in Florida, mitten in der Nacht.",
+   "say": "Das ist echt. Ein Strand in Florida, mitten in der Nacht.",
+   "score": 1.0,
+   "asr": "Das ist echt ein Strand in Florida, mitten in der Nacht.",
+   "emph": [],
+   "start": 3.51,
+   "end": 7.298,
+   "words": [
+    [
+     "Das",
+     3.51,
+     3.65
+    ],
+    [
+     "ist",
+     3.74,
+     4.023
+    ],
+    [
+     "echt.",
+     4.06,
+     4.55
+    ],
+    [
+     "Ein",
+     4.62,
+     4.85
+    ],
+    [
+     "Strand",
+     4.86,
+     5.34
+    ],
+    [
+     "in",
+     5.34,
+     5.49
+    ],
+    [
+     "Florida,",
+     5.5,
+     6.077
+    ],
+    [
+     "mitten",
+     6.22,
+     6.54
+    ],
+    [
+     "in",
+     6.54,
+     6.69
+    ],
+    [
+     "der",
+     6.7,
+     6.93
+    ],
+    [
+     "Nacht.",
+     6.94,
+     7.298
+    ]
+   ]
+  },
+  {
+   "id": "a2",
+   "scene": 1,
+   "cap": "Eine kleine Schildkröte schlüpft. Sie kennt nur eine Regel: Lauf zum Licht.",
+   "say": "Eine kleine Schildkröte schlüpft. Sie kennt nur eine Regel: Lauf zum Licht.",
+   "score": 1.0,
+   "asr": "Eine kleine Schildkröte schlüpft, sie kennt nur eine Regel, lauf zum Licht.",
+   "emph": [],
+   "start": 7.748,
+   "end": 11.655,
+   "words": [
+    [
+     "Eine",
+     7.748,
+     7.898
+    ],
+    [
+     "kleine",
+     7.898,
+     8.218
+    ],
+    [
+     "Schildkröte",
+     8.218,
+     9.008
+    ],
+    [
+     "schlüpft.",
+     9.018,
+     9.448
+    ],
+    [
+     "Sie",
+     9.498,
+     9.658
+    ],
+    [
+     "kennt",
+     9.658,
+     9.968
+    ],
+    [
+     "nur",
+     9.978,
+     10.138
+    ],
+    [
+     "eine",
+     10.138,
+     10.298
+    ],
+    [
+     "Regel:",
+     10.298,
+     10.608
+    ],
+    [
+     "Lauf",
+     10.778,
+     11.088
+    ],
+    [
+     "zum",
+     11.178,
+     11.338
+    ],
+    [
+     "Licht.",
+     11.338,
+     11.654
+    ]
+   ]
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "cap": "Früher war das Hellste in der Nacht das Meer.",
+   "say": "Früher war das Hellste in der Nacht das Meer.",
+   "score": 1.0,
+   "asr": "Früher war das Hellste in der Nacht das Meer.",
+   "emph": [],
+   "start": 12.305,
+   "end": 14.57,
+   "words": [
+    [
+     "Früher",
+     12.305,
+     12.615
+    ],
+    [
+     "war",
+     12.615,
+     12.775
+    ],
+    [
+     "das",
+     12.775,
+     12.935
+    ],
+    [
+     "Hellste",
+     12.935,
+     13.495
+    ],
+    [
+     "in",
+     13.495,
+     13.645
+    ],
+    [
+     "der",
+     13.655,
+     13.735
+    ],
+    [
+     "Nacht",
+     13.735,
+     14.045
+    ],
+    [
+     "das",
+     14.055,
+     14.215
+    ],
+    [
+     "Meer.",
+     14.215,
+     14.57
+    ]
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "cap": "Heute ist es ein Parkplatz.",
+   "say": "Heute ist es ein Parkplatz.",
+   "score": 1.0,
+   "asr": "Heute ist es ein Parkplatz.",
+   "emph": [],
+   "start": 15.02,
+   "end": 16.672,
+   "words": [
+    [
+     "Heute",
+     15.02,
+     15.32
+    ],
+    [
+     "ist",
+     15.33,
+     15.56
+    ],
+    [
+     "es",
+     15.57,
+     15.72
+    ],
+    [
+     "ein",
+     15.73,
+     15.96
+    ],
+    [
+     "Parkplatz.",
+     15.97,
+     16.6
+    ]
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "cap": "Zehn Meter. Sie gibt alles.",
+   "say": "Zehn Meter. Sie gibt alles.",
+   "score": 1.0,
+   "asr": "10 Meter, sie gibt alles.",
+   "emph": [],
+   "start": 17.122,
+   "end": 18.937,
+   "words": [
+    [
+     "Zehn",
+     17.272,
+     17.342
+    ],
+    [
+     "Meter.",
+     17.432,
+     17.862
+    ],
+    [
+     "Sie",
+     18.072,
+     18.302
+    ],
+    [
+     "gibt",
+     18.312,
+     18.622
+    ],
+    [
+     "alles.",
+     18.632,
+     18.937
+    ]
+   ]
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "cap": "Fünfzig Meter. Der Sand hört auf.",
+   "say": "Fünfzig Meter. Der Sand hört auf.",
+   "score": 1.0,
+   "asr": "50 Meter. Der Sand hört auf.",
+   "emph": [],
+   "start": 19.387,
+   "end": 21.907,
+   "words": [
+    [
+     "Fünfzig",
+     19.537,
+     19.787
+    ],
+    [
+     "Meter.",
+     20.017,
+     20.427
+    ],
+    [
+     "Der",
+     20.657,
+     20.817
+    ],
+    [
+     "Sand",
+     20.817,
+     21.207
+    ],
+    [
+     "hört",
+     21.217,
+     21.634
+    ],
+    [
+     "auf.",
+     21.697,
+     21.906
+    ]
+   ]
+  },
+  {
+   "id": "b5",
+   "scene": 2,
+   "cap": "Hundert Meter. Hinter ihr rauschen die Wellen. Immer leiser.",
+   "say": "Hundert Meter. Hinter ihr rauschen die Wellen. Immer leiser.",
+   "score": 0.97,
+   "asr": "100 Meter, hinter ihr rauschen die Wellen, immer leiser.",
+   "emph": [],
+   "start": 22.357,
+   "end": 26.499,
+   "words": [
+    [
+     "Hundert",
+     22.567,
+     22.817
+    ],
+    [
+     "Meter.",
+     22.987,
+     23.417
+    ],
+    [
+     "Hinter",
+     23.627,
+     23.947
+    ],
+    [
+     "ihr",
+     23.947,
+     24.177
+    ],
+    [
+     "rauschen",
+     24.187,
+     24.747
+    ],
+    [
+     "die",
+     24.747,
+     24.827
+    ],
+    [
+     "Wellen.",
+     24.827,
+     25.329
+    ],
+    [
+     "Immer",
+     25.627,
+     25.947
+    ],
+    [
+     "leiser.",
+     25.947,
+     26.497
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "scene": 3,
+   "cap": "Sie hat nichts falsch gemacht. Es hat nur so schön geleuchtet.",
+   "say": "Sie hat nichts falsch gemacht. Es hat nur so schön geleuchtet.",
+   "score": 1.0,
+   "asr": "Sie hat nichts falsch gemacht, es hat nur so schön geleuchtet.",
+   "emph": [],
+   "start": 27.499,
+   "end": 31.106,
+   "words": [
+    [
+     "Sie",
+     27.569,
+     27.852
+    ],
+    [
+     "hat",
+     27.889,
+     28.049
+    ],
+    [
+     "nichts",
+     28.049,
+     28.279
+    ],
+    [
+     "falsch",
+     28.369,
+     28.689
+    ],
+    [
+     "gemacht.",
+     28.689,
+     29.106
+    ],
+    [
+     "Es",
+     29.249,
+     29.439
+    ],
+    [
+     "hat",
+     29.489,
+     29.649
+    ],
+    [
+     "nur",
+     29.649,
+     29.879
+    ],
+    [
+     "so",
+     29.889,
+     30.039
+    ],
+    [
+     "schön",
+     30.049,
+     30.359
+    ],
+    [
+     "geleuchtet.",
+     30.369,
+     31.106
+    ]
+   ]
+  },
+  {
+   "id": "d1",
+   "scene": 4,
+   "cap": "Erst wolltest du die Beförderung. Dann das Auto. Dann die größere Wohnung.",
+   "say": "Erst wolltest du die Beförderung. Dann das Auto. Dann die größere Wohnung.",
+   "score": 1.0,
+   "asr": "Erst wolltest du die Beförderung, dann das Auto, dann die größere Wohnung.",
+   "emph": [],
+   "start": 31.906,
+   "end": 36.372,
+   "words": [
+    [
+     "Erst",
+     31.906,
+     32.166
+    ],
+    [
+     "wolltest",
+     32.216,
+     32.696
+    ],
+    [
+     "du",
+     32.696,
+     32.846
+    ],
+    [
+     "die",
+     32.856,
+     33.016
+    ],
+    [
+     "Beförderung.",
+     33.016,
+     33.673
+    ],
+    [
+     "Dann",
+     33.816,
+     34.126
+    ],
+    [
+     "das",
+     34.136,
+     34.296
+    ],
+    [
+     "Auto.",
+     34.296,
+     34.686
+    ],
+    [
+     "Dann",
+     34.936,
+     35.176
+    ],
+    [
+     "die",
+     35.176,
+     35.336
+    ],
+    [
+     "größere",
+     35.336,
+     35.896
+    ],
+    [
+     "Wohnung.",
+     35.896,
+     36.372
+    ]
+   ]
+  },
+  {
+   "id": "d2",
+   "scene": 4,
+   "cap": "Jedes Mal hat es geleuchtet. Jedes Mal warst du kurz froh.",
+   "say": "Jedes Mal hat es geleuchtet. Jedes Mal warst du kurz froh.",
+   "score": 1.0,
+   "asr": "Jedes Mal hat es geleuchtet. Jedes Mal warst du kurz froh.",
+   "emph": [],
+   "start": 36.822,
+   "end": 40.666,
+   "words": [
+    [
+     "Jedes",
+     36.822,
+     37.242
+    ],
+    [
+     "Mal",
+     37.372,
+     37.532
+    ],
+    [
+     "hat",
+     37.532,
+     37.762
+    ],
+    [
+     "es",
+     37.772,
+     37.922
+    ],
+    [
+     "geleuchtet.",
+     37.932,
+     38.602
+    ],
+    [
+     "Jedes",
+     38.812,
+     39.242
+    ],
+    [
+     "Mal",
+     39.292,
+     39.452
+    ],
+    [
+     "warst",
+     39.452,
+     39.762
+    ],
+    [
+     "du",
+     39.772,
+     39.922
+    ],
+    [
+     "kurz",
+     39.932,
+     40.242
+    ],
+    [
+     "froh.",
+     40.332,
+     40.642
+    ]
+   ]
+  },
+  {
+   "id": "d3",
+   "scene": 4,
+   "cap": "Sonntagabend sitzt du im Auto vor deinem Haus. Und steigst nicht aus.",
+   "say": "Sonntagabend sitzt du im Auto vor deinem Haus. Und steigst nicht aus.",
+   "score": 1.0,
+   "asr": "Sonntagabend sitzt du im Auto vor deinem Haus und steigst nicht aus.",
+   "emph": [],
+   "start": 41.116,
+   "end": 45.123,
+   "words": [
+    [
+     "Sonntagabend",
+     41.116,
+     41.986
+    ],
+    [
+     "sitzt",
+     41.986,
+     42.216
+    ],
+    [
+     "du",
+     42.226,
+     42.376
+    ],
+    [
+     "im",
+     42.386,
+     42.536
+    ],
+    [
+     "Auto",
+     42.546,
+     42.866
+    ],
+    [
+     "vor",
+     42.866,
+     43.026
+    ],
+    [
+     "deinem",
+     43.026,
+     43.346
+    ],
+    [
+     "Haus.",
+     43.346,
+     43.776
+    ],
+    [
+     "Und",
+     43.826,
+     43.986
+    ],
+    [
+     "steigst",
+     43.986,
+     44.576
+    ],
+    [
+     "nicht",
+     44.626,
+     44.866
+    ],
+    [
+     "aus.",
+     44.866,
+     45.124
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 5,
+   "cap": "Eigentlich hörst du das Meer noch.",
+   "say": "Eigentlich hörst du das Meer noch.",
+   "score": 0.964,
+   "asr": "Eigentlich hörst du das mehr noch.",
+   "emph": [],
+   "start": 46.023,
+   "end": 47.838,
+   "words": [
+    [
+     "Eigentlich",
+     46.023,
+     46.493
+    ],
+    [
+     "hörst",
+     46.493,
+     46.963
+    ],
+    [
+     "du",
+     46.973,
+     47.123
+    ],
+    [
+     "das",
+     47.133,
+     47.293
+    ],
+    [
+     "Meer",
+     47.293,
+     47.533
+    ],
+    [
+     "noch.",
+     47.533,
+     47.838
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "scene": 6,
+   "cap": "Wohin wolltest du, bevor es woanders geleuchtet hat?",
+   "say": "Wohin wolltest du, bevor es woanders geleuchtet hat?",
+   "score": 1.0,
+   "asr": "Wohin wolltest du, bevor es woanders geleuchtet hat?",
+   "emph": [],
+   "start": 48.638,
+   "end": 51.827,
+   "words": [
+    [
+     "Wohin",
+     48.638,
+     49.098
+    ],
+    [
+     "wolltest",
+     49.108,
+     49.588
+    ],
+    [
+     "du,",
+     49.588,
+     49.738
+    ],
+    [
+     "bevor",
+     49.828,
+     50.148
+    ],
+    [
+     "es",
+     50.148,
+     50.338
+    ],
+    [
+     "woanders",
+     50.388,
+     50.948
+    ],
+    [
+     "geleuchtet",
+     50.948,
+     51.588
+    ],
+    [
+     "hat?",
+     51.588,
+     51.826
+    ]
+   ]
+  }
+ ]
+};

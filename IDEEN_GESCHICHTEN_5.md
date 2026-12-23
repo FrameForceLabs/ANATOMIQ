@@ -257,7 +257,7 @@ Säule 1. Song: Skins_2. Quelle/Art: echt, Ameisenmühle; Schneirla 1944, Beebe 
 | Runde zwei. Der Duft wird stärker. Also muss der Weg stimmen. | Wie lange geht das? |
 | Irgendwann zählt keiner mehr. Die Ersten fallen um. | Und die anderen? |
 | Die anderen laufen weiter. Vorne ist ja jemand. | Machen Menschen das auch? |
-| Achtzehn Uhr. Alle bleiben noch im Büro. Also bleibst du auch. | Warum bleiben die anderen? |
+| Um sechs bleiben alle noch im Büro. Also bleibst du auch. | Warum bleiben die anderen? |
 | Dein Kollege antwortet um elf Uhr nachts. Also antwortest du auch. | Muss er das? |
 | Du fragst ihn, warum. Er sagt: Weil du es machst. | Wer hat dann angefangen? |
 | Eigentlich hat das nie jemand entschieden. | Wer könnte aufhören? |

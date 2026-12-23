@@ -1,0 +1,43 @@
+# 197 | Speicher voll | Speicher voll | two_faced | 6
+S Ein Mann hat vierzigtausend Fotos und kann sich an keinen einzigen Tag erinnern.
+W Er war überall dabei, hinter der Kamera.
+F Er hält die schönsten Momente fest.
+V Der Beweis ist da, das Erlebnis fehlt.
+A Das Essen, das kalt wurde. Der erste Schritt der Tochter, durchs Display.
+E Ein Moment, den man gefilmt statt gesehen hat.
+Q erfunden
+55454 Zahl Vierzigtausend Fotos hat er gemacht. Er kann dir keinen Tag davon erzählen.
+44444 Kleine Die Sonne geht unter. Er wischt über die Linse.
+43444 Falsch Er hält nichts fest. Er lässt es durchlaufen.
+44343 Widerspruch Er war überall. Auf keinem Bild.
+43444 Ertappt Du hast das Konzert gefilmt. Und nie angeschaut.
+34434 Heimlich Er löscht Bilder. Um neue Bilder zu machen.
+33443 Fremd Wie war es denn? Warte, ich zeig’s dir.
+44334 Zahl Vierzigtausend Bilder. Keins riecht nach Meer.
+43343 Kleine Das Essen wird kalt. Von oben sieht es toll aus.
+33434 Widerspruch Je mehr er festhält, desto weniger bleibt.
+Z % Foto~s||150
+h1 Vierzigtausend Fotos hat er gemacht. Er kann dir keinen Tag davon erzählen. ~.5 >> Wo war er denn?
+= see | ben 420 ernst handy hoch | sonne 820 560 1.3 | | z=40000 klirr@1:.4 klirr@3:.4 klirr@5:.4
+a1 Am Strand geht die Sonne unter. Alle schauen. Er sucht den besten Winkel. >> Findet er ihn?
+= see | nina 180 laecheln s.9; lea 360 laecheln s.9; ben 640 ernst handy hoch | sonne 880 560 1 | | z=1
+b1 Beim Konzert sieht er die Band. Klein. Auf seinem Handy. >> Sie steht vor ihm?
+= nacht | ben 330 ernst handy hoch; tom 900 laecheln hoch s.8 | spot 860 1600; wort 700 640 1 ♪_♫ | | z=500 klirr@8:.4
+b2 Seine Tochter läuft die ersten Schritte. Er filmt. Sie fällt. Er filmt. ~.9 >> Wer fängt sie auf?
+= warm | ben 260 ernst handy; kindnina 760 um laecheln geht s.5 !5; kindnina 760 um traenen s.45 n16 @5 | | | z=9000 klirr@4:.4 schlag@5:.3 stille@e
+b3 Dann steht da: Speicher voll. Er löscht hundert Bilder. Für hundert neue. >> Welche hat er gelöscht?
+= nacht | ben 330 ernst handy | handygross 780 1120 .75 Speicher/voll | | z=39900 loeschen@6
+b4 Jemand fragt: Wie roch es da? Er wischt. Und wischt. ~1 >> Findet er es?
+= abend | ben 280 sorge handy; mira 820 um ernst | lampe 550 420 | 780 Wie_roch/es_da?@2 | z=40000 wisch@6 wisch@8 stille@e
+d1 Das Essen ist kalt. Aber von oben sieht es toll aus. Sie wartet mit der Gabel. >> Darf sie jetzt?
+= abend | jan 280 ernst handy sitzt n10; anna 830 um muede sitzt | tisch 550 1560; teller 550 1226 1.1 voll
+d2 Oma hat von eurer Reise ein einziges Bild. Sie erzählt drei Stunden davon. ~.6 >> Wie geht das?
+= warm | oma 420 laecheln sitzt reicht | foto 780 760 1.4 opa
+g1 Das ist fehlende Präsenz. Du sammelst Beweise statt Erinnerungen. ~.5 >> Beweise für wen?
+= nacht | ben 420 ernst handy | foto 700 640 .6 nina; foto 840 640 .6 lea; foto 980 640 .6 tom | | begriff=PRÄSENZ@3
+e1 Eigentlich warst du auf jedem Bild dabei. Nur nicht in dem Moment. ~.7 >> Wo war ich?
+= see | ben 420 geist ernst; nina 700 laecheln | sonne 860 500 .9
+k1 Welchen Moment hast du gefilmt, statt ihn zu erleben? ~.8 >> Was mache ich beim nächsten?
+= see | ben 330 laecheln; kindnina 540 laecheln | sonne 820 560 1.3 | | platsch@2:.3 vogel@e
+C Vierzigtausend Fotos hat er gemacht. Er kann dir keinen Tag davon erzählen.
+C Beweise sind keine Erinnerungen.\n\nWelchen Moment hast du gefilmt, statt ihn zu erleben?\n\n#eigentlich #psychologie #präsenz #handy #erinnerungen

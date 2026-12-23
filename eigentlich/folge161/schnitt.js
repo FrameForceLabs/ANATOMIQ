@@ -1,0 +1,31 @@
+// Folge 161 „Vier Zentimeter“. Aus skripte/161.txt gebaut (bau_folge.py), dort ändern.
+const FOLGE = {
+  anzeige: {}, ende: ['k1', 'ende', 1.6],
+  faden: { stellen: [[null, 0], [["a1", 0], 1.0, 0.05], [["b1", 0], 5.0, 0.6], [["b2", 0], 9.0, 0.6], [["b3", 0], 12.0, 0.6]], zeige: v => zaehler9(v, "Jahr %", "", 170, 310) },
+  schnitt: [
+    {"s": "b", "raum": "wohnzimmer", "ohne": 1, "kam": [[540, 960, 1.12], [540, 960, 1]], "c": {"r": "warm", "wer": "mama 380 laecheln ;  papa 700 um laecheln ;  kindlea 540 ernst s.6", "p": "schrank 60 1560 1.3 ;  schrank 1020 1560 1.3 ;  lampe 540 420"}},
+    {"s": "b", "ab": ["a1", 0], "raum": "wohnzimmer", "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "warm", "wer": "papa 330 ernst reicht ;  mama 860 um laecheln", "p": "schrank 560 1560 1", "zz": 1}},
+    {"s": "b", "ab": ["b1", 0], "raum": "abend", "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "abend", "wer": "mama 300 laecheln sitzt ;  papa 780 um laecheln sitzt ;  kindlea 540 ernst", "p": "sofa 540 1590 1.3 ;  teller 540 1240 .8 voll", "zz": 1}},
+    {"s": "b", "ab": ["b2", 0], "raum": "still", "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "grau", "wer": "kindlea 420 ernst ;  mama 200 laecheln", "p": "fenster 780 640 1.2 ;  schrank 980 1560 1.15", "zz": 1}},
+    {"s": "b", "ab": ["b3", 0], "raum": "still", "kam": [[540, 960, 1], [540, 980, 1.05]], "c": {"r": "grau", "wer": "ben 850 um auf ;  mama 300 ernst ;  papa 480 ernst s.95 ;  kindlea 180 ernst", "p": "schrank 20 1560 1.4", "t9": ["b3", 9], "sagt": "780 Wie_atmet/ihr_hier? @t9", "zz": 1}},
+    {"s": "b", "ab": ["b4", 0], "raum": "still", "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "grau", "wer": "mama 420 laecheln ;  papa 640 um laecheln n10 ;  ben 900 um sorge", "t6": ["b4", 6], "sagt": "440 War_immer_so! @t6", "zz": 1}},
+    {"s": "b", "ab": ["d1", 0], "raum": "nacht", "ohne": 1, "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "nacht", "wer": "anna 280 muede ;  sam 820 um muede", "p": "eimer 550 1560 1", "t9": ["d1", 9], "sagt": "300 Müll? @t9"}},
+    {"s": "b", "ab": ["d2", 0], "raum": "abend", "ohne": 1, "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "abend", "t7": ["d2", 7], "wer": "kindlea 420 laecheln hoch !t7 ;  kindlea 420 ernst @t7", "p": "fenster 800 640 .9", "t1": ["d2", 1], "sagt": "440 ♪_♫ @t1 !t7"}},
+    {"s": "b", "ab": ["g1", 0], "raum": "nacht", "ohne": 1, "kam": [[540, 960, 1], [540, 980, 1.05]], "c": {"r": "nacht", "wer": "papa 540 ernst n10", "p": "lineal 220 1640 1 ;  lineal 880 1640 .5", "begriff": "SHIFTING BASELINE", "tb": ["g1", 2]}},
+    {"s": "b", "ab": ["e1", 0], "raum": "wohnzimmer", "ohne": 1, "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "warm", "wer": "mama 440 ernst s.6 ;  papa 640 um ernst s.6 ;  kindlea 540 ernst s.4", "p": "fenster 540 640 1"}},
+    {"s": "b", "ab": ["k1", 0], "raum": "wohnzimmer", "ohne": 1, "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "warm", "wer": "papa 420 ernst vor", "p": "schrank 780 1560 1.3"}},
+  ],
+  klang: [
+    [["h1", 3], "knarren", 0.6],
+    [["a1", 4], "knarren", 0.6],
+    [["b3", 9], "plopp", 0.35],
+    [["b3", "ende", 0], "stille", 0.5],
+    [["b4", 6], "plopp", 0.35],
+    [["d1", 9], "plopp", 0.35],
+    [["d2", 1], "plopp", 0.35],
+    [["g1", 2], "stempel", 0.45],
+    [["g1", 4], "massband", 0.5],
+    [["k1", 6], "knarren", 0.7],
+    [["k1", "ende", 0.3], "herz", 0.8],
+  ],
+};

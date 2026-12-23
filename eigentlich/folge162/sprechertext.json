@@ -1,0 +1,16 @@
+{
+ "titel": "Drei ruhige Tage",
+ "zeilen": [
+  {"id":"h1","scene":0,"text":"Sie hat ihn noch nie angeschrien. Nach drei Tagen hält er es nicht aus.","hold":0.5},
+  {"id":"a1","scene":1,"text":"Tag eins. Er verschüttet Kaffee. Sie holt einen Lappen. Mehr nicht.","hold":0.35},
+  {"id":"b1","scene":2,"text":"Tag zwei. Er kommt zu spät. Sie sagt: Schön, dass du da bist.","hold":0.35},
+  {"id":"b2","scene":2,"text":"Tag drei. Es ist still. Er hört sein eigenes Herz.","hold":0.8},
+  {"id":"b3","scene":2,"text":"Er fragt: Wer war der Typ gestern? Welcher Typ, fragt sie.","hold":0.6},
+  {"id":"b4","scene":2,"text":"Endlich streiten sie. Und er atmet zum ersten Mal wieder ruhig.","hold":0.9},
+  {"id":"d1","scene":3,"text":"Kennst du Leute, die im Urlaub krank werden? Oder sofort Arbeit suchen?","hold":0.35},
+  {"id":"d2","scene":3,"text":"Als Kind war Stille zu Hause nie Ruhe. Stille hieß: Gleich kracht es.","hold":0.5},
+  {"id":"g1","scene":4,"text":"Das ist Gewöhnung. Dein Körper verwechselt bekannt mit sicher.","hold":0.6},
+  {"id":"e1","scene":5,"text":"Dir fehlt nicht der Streit. Eigentlich fehlt dir nur, was du kennst.","hold":0.6},
+  {"id":"k1","scene":6,"text":"Welche Ruhe in deinem Leben hältst du nicht aus?","hold":0.8}
+ ]
+}

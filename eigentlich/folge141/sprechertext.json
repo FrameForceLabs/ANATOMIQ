@@ -1,0 +1,16 @@
+{
+ "titel": "Feuer und Wasser",
+ "zeilen": [
+  {"id":"h1","scene":0,"text":"Er löscht jedes Feuer in ihrem Haus. Seine Hände riechen nach Benzin.","hold":0.5},
+  {"id":"a1","scene":1,"text":"Der erste Brand. Er steht sofort da. Mit einem Eimer.","hold":0.35},
+  {"id":"b1","scene":2,"text":"Der zweite. Sie weint. Er hält sie und sagt: Ich bin ja da.","hold":0.35},
+  {"id":"b2","scene":2,"text":"Der dritte. Sie zieht zu ihm. Bei ihm brennt es ja nie.","hold":0.6},
+  {"id":"b3","scene":2,"text":"Beim Waschen fällt etwas aus seiner Jacke. Streichhölzer.","hold":0.8},
+  {"id":"d1","scene":3,"text":"In echt klingt das so: In dem Kleid schämt man sich ja. Komm her, Schatz.","hold":0.35},
+  {"id":"d2","scene":3,"text":"Oder im Büro: Erst drei Nächte Druck. Dann gibt es Pizza. Alle klatschen.","hold":0.35},
+  {"id":"d3","scene":3,"text":"Als Kind hast du dich oft beim Falschen ausgeweint. Es war sonst keiner da.","hold":0.5},
+  {"id":"g1","scene":4,"text":"Problem und Lösung in einer Person. So fühlt sich Abhängigkeit an wie Liebe.","hold":0.5},
+  {"id":"e1","scene":5,"text":"Eigentlich hat er dich nie gerettet. Er hat nur aufgeräumt.","hold":0.6},
+  {"id":"k1","scene":6,"text":"Wer tröstet dich gerade für etwas, das er selbst getan hat?","hold":0.8}
+ ]
+}

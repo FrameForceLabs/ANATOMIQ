@@ -1,0 +1,45 @@
+# 132 | Zwanzig Proben | Zwanzig Proben | Memory_Reboot | 1
+S Ein Mann übt ein Gespräch zwanzigmal vor dem Spiegel, das echte dauert zehn Sekunden.
+W Er verliert den Streit zwanzigmal, bevor er beginnt.
+F Er bereitet sich gut vor.
+V Er probt nicht das Gespräch, er probt die Katastrophe.
+A Der Anruf beim Arzt mit Notizzettel. Der Schulweg mit fertigen Antworten für Papa.
+E Ein Gespräch, das man seit Wochen im Kopf führt.
+Q erfunden
+55454 Zahl Zwanzigmal hat er den Streit geübt. Der echte dauert zehn Sekunden.
+44444 Kleine Er streitet mit der Dusche. Die Dusche gewinnt.
+43444 Falsch Er bereitet sich nicht vor. Er macht sich fertig.
+44343 Widerspruch Er hat zwanzigmal verloren. Gegen niemanden.
+43444 Ertappt Du hast das Gespräch schon geführt. Unter der Dusche.
+34434 Heimlich Er spricht beide Rollen. Der Chef ist gemeiner.
+33443 Fremd Ja klar, kein Problem, sagt der Chef.
+44334 Zahl Zwei Nächte wach. Für einen Satz.
+43343 Kleine Auf seiner Hand steht der erste Satz. Verwischt.
+33434 Widerspruch Je mehr er übt, desto schlimmer wird der Chef.
+Z Probe %||170
+h1 Zwanzigmal hat er den Streit geübt. Der echte dauert zehn Sekunden. ~.4 >> Wer hat gewonnen?
+= blau | tom 330 auf vor | spiegel 780 1560 1.1; gesicht 780 1080 1 tom ernst | 340 Hören_Sie_mal!@3 | z=20
+a1 Er will nur einen Tag frei. Mehr nicht. >> Was ist daran schwer?
+= warm | tom 330 ernst | kalender 760 700 1.6 Fr | ~340 Nur_Freitag.@4 | z=1
+b1 Probe drei. Unter der Dusche. Der Chef sagt Nein. >> Wer hat das gesagt?
+= blau | tom 300 auf hueft; chef 820 um geist streng | regen | 760 Nein!@7 | z=3 tropfen@3
+b2 Probe neun. Im Auto. Der Chef lacht ihn aus. >> Und dann?
+= strasse | | auto 540 1500 1.4 tom; wolke 540 700 1.1 | 700 Hahaha!@5 | z=9 rollen@2:.3
+b3 Probe fünfzehn. Nachts um drei. Der Chef wirft ihn raus. ~.5 >> Schläft er noch?
+= bett nacht | tom sorge | uhr 760 700 .9 03:11 | 640 Sie_sind_gefeuert!@7 | z=15 donner@8:.4
+b4 Dann steht er wirklich da. Mit nassen Händen. Er sagt den Satz. ~.7 >> Was sagt der Chef?
+= blau | tom 280 sorge; chef 820 um ernst | tischlein 560 1560; laptop 560 1226 1 | 320 Freitag_frei?@8 | z stille@e:.5
+b5 Der Chef sagt: Ja klar. Schönes Wochenende. ~.7 >> Das war alles?
+= blau | tom 280 auf; chef 820 um laecheln | tischlein 560 1560; laptop 560 1226 1 | 760 Ja_klar!@3 | plopp@3
+d1 Beim Arzt anrufen? Er schreibt sich vorher seinen Namen auf. >> Warum so viel Angst?
+= warm | tom 330 sorge ohr | zettel 760 1100 1.1 Hallo,/hier_ist_Tom | | stift@5
+d2 Auf dem Schulweg hat er Antworten geübt. Für Papas Laune. >> Was wollte Papa wissen?
+= strasse | kindtom 420 ernst geht | | ~420 Es_war_nicht/meine_Schuld@4
+g1 Heute heißt das Angst. Sie probt nie den guten Ausgang. ~.5 >> Und wer spielt den Bösen?
+= nacht | tom 330 auf vor; tom 800 um streng geist | | | begriff=ANGST@3
+e1 Eigentlich hat dich der Chef nie angeschrien. Das warst immer du. ~.5 >> In allen Rollen?
+= grau | tom 330 ernst | spiegel 780 1560 1.1; gesicht 780 1080 1 tom traurig
+k1 Welches Gespräch verlierst du gerade, bevor es begonnen hat? ~.8 >> Was, wenn es gut geht?
+= warm | tom 420 ernst haengt | tuer 800 1500 1.05 spalt
+C Zwanzigmal geübt. Zwanzigmal verloren. Gegen niemanden.
+C Der echte Chef hat Ja gesagt.\n\nWelches Gespräch verlierst du gerade, bevor es begonnen hat?\n\n#eigentlich #psychologie #angst #overthinking #kopfkino

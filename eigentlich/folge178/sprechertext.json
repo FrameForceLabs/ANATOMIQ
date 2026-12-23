@@ -1,0 +1,16 @@
+{
+ "titel": "Betreff Dringend",
+ "zeilen": [
+  {"id":"h1","scene":0,"text":"Er liegt am Meer. Sein Kopf sitzt noch in Raum zwölf.","hold":0.5},
+  {"id":"a1","scene":1,"text":"Tag eins. Eine Mail. Nur kurz schauen, sagt er.","hold":0.35},
+  {"id":"b1","scene":2,"text":"Mail vier. Betreff: Dringend. Es geht um die Kaffeemaschine.","hold":0.35},
+  {"id":"b2","scene":2,"text":"Mail neun. Sein Sohn hat eine Burg gebaut. Er sagt: Super. Ohne hochzuschauen.","hold":0.6},
+  {"id":"b3","scene":2,"text":"Mail vierzehn. Eine Welle kommt. Die Burg ist weg.","hold":1.0},
+  {"id":"b4","scene":2,"text":"Er fragt: Baust du noch eine? Der Junge spielt schon am Handy.","hold":1.0},
+  {"id":"d1","scene":3,"text":"Sie erzählt von ihrem Tag. Er sagt: Mhm. Seit zwanzig Minuten.","hold":0.35},
+  {"id":"d2","scene":3,"text":"Du bist zum ersten Mal ohne Stützräder gefahren. Papa hat telefoniert.","hold":0.5},
+  {"id":"g1","scene":4,"text":"Das ist fehlende Erholung. Der Körper liegt. Der Kopf steht Schlange.","hold":0.5},
+  {"id":"e1","scene":5,"text":"Eigentlich warst du nie weg. Du hast nur den Stuhl gewechselt.","hold":0.6},
+  {"id":"k1","scene":6,"text":"Welche Burg hast du verpasst, während du kurz geschaut hast?","hold":0.8}
+ ]
+}

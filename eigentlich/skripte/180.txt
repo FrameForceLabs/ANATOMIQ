@@ -1,0 +1,45 @@
+# 180 | Zweiundvierzig Häuser | 42 Häuser | snowfall | 2
+S Ein Mann baut zweiundvierzig Häuser und schläft in seinem Auto davor.
+W Seine Hände machen allen ein Zuhause, nur ihm nicht.
+F So ist das eben auf dem Bau.
+V Die meisten sehen das Haus, keiner sieht den, der es gebaut hat.
+A Die Freundin, die alle tröstet. Die Mutter, die im Stehen isst.
+E Ein Mensch, der für alle da ist und selbst keinen Platz hat.
+Q erfunden
+55454 Zahl Zweiundvierzig Häuser hat er gebaut. Er schläft im Auto davor.
+44444 Kleine Er hängt die letzte Lampe auf. Und gibt den Schlüssel ab.
+43444 Falsch Er hat keinen Job. Er hat alle Häuser außer eins.
+44343 Widerspruch Er kennt jede Wand. Und darf nicht rein.
+43444 Ertappt Du kochst für alle. Und isst im Stehen.
+34434 Heimlich Er hat seinen Namen in den Beton geschrieben. Unter dem Parkett.
+33443 Fremd Entschuldigung, hier ist privat.
+44334 Zahl Vierhundert Quadratmeter gebaut heute. Drei zum Schlafen.
+43343 Kleine Das Licht geht an. Er schaut von außen zu.
+33434 Widerspruch Seine Hände sind rau. Alles, was sie machen, ist glatt.
+Z %. Haus||170
+h1 Zweiundvierzig Häuser hat er gebaut. Er schläft im Auto davor. ~.6 >> Warum davor?
+= nacht | | haus 760 1460 1.1; haus 180 1460 .7; auto 420 1560 .8 ben | | z=42 stille@e
+a1 Das erste baut er mit zwanzig. Er denkt: Das nächste ist meins. >> Wessen war das nächste?
+= park | ben 330 laecheln hoch | haus 780 1460 1; leiter 960 1480 .7 | ~340 Das_nächste/ist_meins.@6 | z=1
+b1 Beim zehnten streicht er ein Kinderzimmer. Himmelblau. >> Wer schläft da?
+= blau | ben 330 laecheln hoch | bett 760 1560 .8; stern 780 640 .8; wolke 640 700 .7 | | z=10
+b2 Beim zwanzigsten fragt die Frau: Wo wohnen Sie denn? Er sagt: In der Nähe. ~.6 >> Wie nah?
+= park | nina 780 um laecheln; ben 280 ernst | haus 960 1460 .7 | 300 In_der_Nähe.@8 | z=20
+b3 Beim letzten bringt er die Lampe an. Dann gibt er den Schlüssel ab. ~.7 >> Und dann?
+= warm | ben 280 alt laecheln reicht haelt=schluessel; lea 820 um laecheln reicht | lampe 550 420 | | z=42 metall@e
+b4 Abends geht im Haus das Licht an. Er schaut von der Straße zu. ~.6 >> Sieht ihn jemand?
+= nacht | ben 260 alt ernst | haus 760 1460 1.3; laterne 90 1500 | | z schalter@5
+b5 Dann klopft es an der Scheibe. Ein Kind steht da. Mit einem Teller Suppe. ~1 >> Wer hat das Kind geschickt?
+= nacht | kindnina 860 um laecheln reicht haelt=teller | auto 380 1500 1.1 ben | | z=42 schlag@3:.3
+d1 Deine Freundin tröstet alle. Um drei Uhr nachts ruft sie niemanden an. ~.5 >> Weißt du das?
+= nacht | anna 420 traurig sitzt | mond 820 520 1; handygross 780 1050 .5 03:00
+d2 Und Mama hat immer im Stehen gegessen. Es fehlte ein Stuhl, sagte sie. ~.6 >> Fehlte er?
+= warm | mama 860 um laecheln reicht; papa 200 sitzt laecheln s.9; kindlea 420 laecheln | tisch 560 1560; teller 560 1226 1.1 voll
+g1 Das ist Ungerechtigkeit, die jeder sieht. Und an der jeder vorbeiläuft. ~.5 >> Ich auch?
+= stadt | tom 200 geht s.9; mira 420 geht s.9 | auto 780 1560 .8 ben | | begriff=UNGERECHTIGKEIT@2
+e1 Eigentlich steht sein Name in jedem Haus. Nur unter dem Teppich. ~.7 >> Hebt ihn jemand hoch?
+= warm | kindnina 330 auf n16 | schild 720 1540 1 Ben,_1998
+k1 Wer hält dein Leben zusammen und hat selbst keinen Stuhl? ~.8 >> Habe ich heute Danke gesagt?
+= abend | lea 280 laecheln reicht; ben 820 um alt laecheln sitzt | tisch 550 1560; teller 550 1226 1.1 voll; lampe 550 420
+C Zweiundvierzig Häuser hat er gebaut. Er schläft im Auto davor.
+C Alle sehen das Haus. Keiner sieht den, der es gebaut hat.\n\nWer hält dein Leben zusammen und hat selbst keinen Stuhl?\n\n#eigentlich #psychologie #gerechtigkeit #dankbarkeit #menschlichkeit

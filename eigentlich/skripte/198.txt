@@ -1,0 +1,43 @@
+# 198 | Noch nicht bereit | Noch nicht bereit | Skins | 5
+S Eine Frau steht am Beckenrand und wartet, bis sie bereit ist, vierzig Jahre lang.
+W Die Kinder springen, sie prüft noch die Temperatur.
+F Sie muss sich erst vorbereiten.
+V Bereit ist kein Gefühl, das vorher kommt.
+A Der Antrag, der noch ein Jahr warten soll. Das Mädchen auf dem Dreier.
+E Ein Sprung, für den man sich noch nicht bereit fühlt.
+Q erfunden, Gleichnis
+55454 Zahl Vierzig Jahre steht sie am Beckenrand. Sie ist noch nicht bereit.
+44444 Kleine Ihr großer Zeh war schon drin. Zweimal.
+43444 Falsch Sie bereitet sich nicht vor. Sie hält sich fest.
+44343 Widerspruch Sie hat drei Kurse gemacht. Und ist noch trocken.
+43444 Ertappt Du wartest auf ein Gefühl, das erst danach kommt.
+34434 Heimlich Nachts springt sie. Im Traum.
+33443 Fremd Lass dir ruhig Zeit, sagen alle.
+44334 Zahl Drei Schwimmkurse. Kein Tropfen.
+43343 Kleine Ein Kind springt. Mit Nase zu.
+33434 Widerspruch Alle anderen haben auch Angst. Aber sie sind nass.
+Z Jahr %|AM RAND|170
+h1 Vierzig Jahre steht sie am Beckenrand. Sie ist noch nicht bereit. ~.6 >> Bereit wofür?
+= blau | oma 300 sorge ruht | becken9 740 1560 1 | | z=40 platsch@5:.3 stille@e
+a1 Mit zwanzig hält sie einen Zeh rein. Zu kalt. Vielleicht nächstes Jahr. >> Ist es dann wärmer?
+= blau | nina 300 sorge n10 | becken9 740 1560 1 | ~320 Zu_kalt.@7 | z=1 tropfen@4
+b1 Sie liest zwei Bücher übers Schwimmen. Und macht einen Trockenkurs. >> Ist sie jetzt bereit?
+= warm | nina 330 ernst sitzt reicht haelt=buch | buch 780 1560 1.4; buch 780 1526 1.4; schild 780 760 .8 Trocken-/kurs | | z=7
+b2 Ein Junge läuft an ihr vorbei. Nase zu. Augen zu. Platsch. ~.7 >> War der bereit?
+= blau | nina 200 auf; kindben 480 zu laecheln gesicht geht | becken9 780 1560 .9 | | z=12 laufen@1 platsch@8
+b3 Ihre Freundin fragt aus dem Wasser: Worauf wartest du? ~.7 >> Ja, worauf?
+= blau | mama 260 ernst ruht; mira 760 um laecheln s.6 y1500 | becken9 740 1560 1 | 740 Worauf/wartest_du?@5 | z=25
+b4 Mit sechzig sagt der Bademeister: Wir machen heute zu. Für immer. ~1.1 >> Und jetzt?
+= grau | oma 280 traurig; ben 860 um ernst | becken9 560 1590 .7 | 820 Wir_machen_zu.@6 | z=40 tuerzu@8 stille@e
+d1 Er wartet mit dem Antrag. Erst mehr Geld. Erst die Wohnung. Erst sie. ~.5 >> Ist sie noch da?
+= abend | jan 280 sorge sitzt; anna 760 geht traurig | tischlein 480 1560; geschenk 480 1226 .5; tuer 980 1500 1 offen
+d2 Du standst auf dem Dreier. Hinter dir die Schlange. Und dann die Treppe runter. ~.6 >> Weißt du noch, wie das war?
+= blau | kindlea 420 sorge y1100; kindtom 180 ernst y1100 | brett9 420 1100 1
+g1 Das ist Angst, als Vorbereitung verkleidet. ~.6 >> Wie sieht sie ohne aus?
+= nacht | nina 420 sorge ruht | buch 780 1100 1.5; buch 780 1060 1.5; buch 780 1020 1.5 | | begriff=ANGST@2
+e1 Eigentlich kommt bereit nie vorher. Bereit wird man im Wasser. ~.7 >> Wie kalt ist es wirklich?
+= blau | nina 420 zu ernst | becken9 780 1560 .9
+k1 Worauf wartest du noch am Rand? ~.8 >> Nase zu?
+= blau | oma 330 laecheln gesicht zu geht | becken9 760 1560 1 | | laufen@1 platsch@e
+C Vierzig Jahre steht sie am Beckenrand. Sie ist noch nicht bereit.
+C Bereit kommt nie vorher. Bereit wird man im Wasser.\n\nWorauf wartest du noch am Rand?\n\n#eigentlich #psychologie #mut #angst #anfangen

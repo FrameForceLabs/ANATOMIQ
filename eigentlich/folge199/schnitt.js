@@ -1,0 +1,33 @@
+// Folge 199 „Der leere Dienstag“. Aus skripte/199.txt gebaut (bau_folge.py), dort ändern.
+const FOLGE = {
+  anzeige: {}, ende: ['k1', 'ende', 1.6],
+  faden: { stellen: [[null, 0], [["h1", 0], 40.0, 0.05], [["a1", 0], 8.0, 0.6], [["b1", 0], 20.0, 0.6], [["b2", 0], 30.0, 0.6], [["b3", 0], 35.0, 0.6], [["b4", 0], 40.0, 0.6]], zeige: v => zaehler9(v, "% Jahre", "", 170, 310) },
+  schnitt: [
+    {"s": "b", "raum": "abend", "kam": [[540, 960, 1.12], [540, 960, 1]], "c": {"r": "abend", "wer": "jan 330 ernst sitzt", "p": "tisch 720 1560 ;  kuchen 720 1226 1.4 ;  kalender 780 660 1.1 ?", "zz": 1}},
+    {"s": "b", "ab": ["a1", 0], "raum": "garten", "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "park", "wer": "kindben 420 laecheln hoch", "p": "sonne 820 480 1.1 ;  baum 960 1480 .8", "t7": ["a1", 7], "sagt": "440 Frosch-Tag! @t7", "zz": 1}},
+    {"s": "b", "ab": ["b1", 0], "raum": "abend", "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "abend", "wer": "jan 300 laecheln hoch ;  mira 640 um laecheln hoch ;  ben 860 um laecheln", "p": "lampe 540 420", "zz": 1}},
+    {"s": "b", "ab": ["b2", 0], "raum": "still", "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "blau", "wer": "jan 420 muede geht", "p": "uhr 780 620 1 07:00", "zz": 1}},
+    {"s": "b", "ab": ["b3", 0], "raum": "strasse", "kam": [[540, 960, 1], [540, 980, 1.05]], "c": {"r": "strasse", "p": "auto 540 1500 1.4 jan ;  frage 540 700 1", "zz": 1}},
+    {"s": "b", "ab": ["b4", 0], "raum": "nacht", "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "nacht", "wer": "jan 330 traurig sitzt", "p": "tisch 720 1560 ;  kuchen 720 1226 1.4", "zz": 1}},
+    {"s": "b", "ab": ["d1", 0], "raum": "abend", "ohne": 1, "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "abend", "wer": "sam 280 sorge ;  anna 820 um traurig", "p": "lampe 550 420", "t6": ["d1", 6], "sagt": "780 Weißt_du_noch? @t6"}},
+    {"s": "b", "ab": ["d2", 0], "raum": "garten", "ohne": 1, "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "herbst", "wer": "kindben 330 laecheln tief n14", "p": "eimer 660 1590 1.3 voll"}},
+    {"s": "b", "ab": ["g1", 0], "raum": "still", "ohne": 1, "kam": [[540, 960, 1], [540, 980, 1.05]], "c": {"r": "grau", "wer": "jan 420 ernst", "p": "kalender 620 700 .6 Di ;  kalender 780 700 .6 Di ;  kalender 940 700 .6 Di ;  kalender 700 960 .6 Di ;  kalender 860 960 .6 Di", "begriff": "ZEITBLINDHEIT", "tb": ["g1", 2]}},
+    {"s": "b", "ab": ["e1", 0], "raum": "nacht", "ohne": 1, "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "nacht", "wer": "jan 420 ernst haengt", "p": "wanduhr 780 680 1.4 12"}},
+    {"s": "b", "ab": ["k1", 0], "raum": "abend", "ohne": 1, "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "abend", "wer": "jan 280 laecheln ;  kindnina 760 um laecheln hoch", "p": "eimer 540 1590 1 voll ;  mond 840 480 .8"}},
+  ],
+  klang: [
+    [["h1", "ende", 0], "stille", 0.5],
+    [["a1", 4], "vogel", 0.5],
+    [["a1", 7], "plopp", 0.35],
+    [["b2", 0], "piep", 0.4],
+    [["b2", 6], "piep", 0.4],
+    [["b3", 2], "bremse", 0.3],
+    [["b4", 8], "zisch", 0.5],
+    [["b4", "ende", 0], "stille", 0.5],
+    [["d1", 6], "plopp", 0.35],
+    [["d2", 2], "platsch", 0.3],
+    [["g1", 2], "stempel", 0.45],
+    [["k1", 4], "platsch", 0.4],
+    [["k1", "ende", 0.3], "herz", 0.8],
+  ],
+};

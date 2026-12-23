@@ -1,0 +1,43 @@
+# 172 | Der Vogel mit dem Ring | Der Ring am Hals | two_faced | 4
+S Ein Kormoran darf fischen, so viel er will, nur schlucken kann er nicht.
+W Er fängt den ganzen Tag Fische und bleibt hungrig.
+F Er hat einen sicheren Platz.
+V Der Ring entscheidet, was er behalten darf.
+A Der Bonus, für den man nie krank sein darf. Das Taschengeld mit Bedingungen.
+E Eine Sicherheit, die einem die Luft nimmt.
+Q Kormoranfischen mit Halsring ist eine echte, alte Fangmethode (China, Japan); große Fische kann der Vogel nicht schlucken, kleine schon. Ende ist erfunden
+55454 Widerspruch Dieser Vogel fängt den ganzen Tag Fische. Und darf keinen großen schlucken.
+44444 Zahl Zwanzig Fische. Einer für ihn. Der kleinste.
+43444 Falsch Er wird nicht gefüttert. Er füttert.
+44343 Kleine Der Ring ist aus Hanf. Er sitzt ganz locker. Fast.
+43444 Ertappt Du verdienst mehr als früher. Und hast abends keinen Hunger mehr.
+34434 Heimlich Nachts übt er schlucken.
+33443 Fremd Der hat es gut, sagen die Möwen.
+44334 Zahl Zwanzig Mal getaucht. Einmal satt.
+43343 Kleine Der Fischer lobt ihn. Und öffnet seinen Schnabel.
+33434 Widerspruch Er kann fliegen. Er fliegt immer zum Boot zurück.
+Z % Fisch~e||170
+h1 Dieser Vogel fängt den ganzen Tag Fische. Und darf keinen großen schlucken. ~.5 >> Warum nicht?
+= see | | boot9 600 1520 1.1; kormoran 540 1330 1.5 fisch | | z=20 platsch@3 stille@e
+a1 Um seinen Hals liegt ein Ring. Kleine Fische gehen durch. Große nicht. >> Wer hat ihn umgelegt?
+= see | | kormoran 480 1500 3; pfeil 660 1000 1 @4 | | nah=540,1050,1.05
+b1 Der Fischer sagt: Bei mir hast du es gut. Du hast jeden Tag Arbeit. >> Und jeden Tag Essen?
+= see | opa 260 laecheln reicht y1500 | boot9 560 1560 1.4; kormoran 760 1440 1.2 | 300 Du_hast_es_gut.@4 | z=0
+b2 Fünf Fische. Zehn. Zwanzig. Der Fischer holt sie ihm aus dem Hals. >> Was bleibt ihm?
+= see | opa 300 laecheln reicht y1500 | boot9 560 1560 1.4; kormoran 760 1440 1.2 fisch; eimer 480 1440 .8 voll | | z=20@4 platsch@0 platsch@2 platsch@3
+b3 Abends bekommt er einen kleinen. Er ist richtig dankbar. ~.7 >> Dankbar wofür?
+= abend | opa 280 laecheln vor | kormoran 720 1560 1.7; fisch 540 1250 .5 | | z=1
+b4 Dann vergisst der Fischer den Ring. Der Vogel ist frei. Und bleibt sitzen. ~.9 >> Warum fliegt er nicht?
+= see | | kormoran 540 1500 2 frei; sonne 840 480 1 | | z stille@e
+d1 Der Bonus kommt nur, wenn du nie krank bist. Du gehst mit Fieber hin. >> Wer schluckt hier was?
+= blau | lea 330 muede sitzt gesicht | tisch 700 1560; laptop 700 1226 1.2; schild 780 640 .8 Bonus!
+d2 Papa zahlt das Studium. Solange es das ist, was er wollte. ~.5 >> Und was wolltest du?
+= abend | papa 800 um laecheln reicht haelt=geld; kindben 300 ernst | | 760 Jura!@9
+g1 Das ist eine Illusion von Freiheit. Du darfst überall hin. Mit Ring. ~.5 >> Wo sitzt meiner?
+= nacht | | kormoran 540 1500 2.2 | | begriff=ILLUSION_VON_FREIHEIT@3 metall@8
+e1 Eigentlich ist das keine Sicherheit. Du schluckst nur, was übrig bleibt. ~.6 >> Und wenn er weg wäre?
+= see | jan 420 ernst gesicht | kormoran 780 1560 1.6
+k1 Was darfst du fangen, aber nicht behalten? ~.8 >> Meine Zeit?
+= see | jan 420 ernst haengt | vogel9 800 700 1.6; sonne 850 460 .7 | | fluegel@4
+C Dieser Vogel fängt den ganzen Tag Fische. Und darf keinen großen schlucken.
+C Kormorane mit Halsring gibt es wirklich. Das Ende ist unsere Geschichte.\n\nWas darfst du fangen, aber nicht behalten?\n\n#eigentlich #psychologie #arbeit #freiheit #sicherheit

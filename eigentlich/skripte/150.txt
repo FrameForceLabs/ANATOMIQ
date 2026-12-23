@@ -1,0 +1,43 @@
+# 150 | Ohne mich | Ohne mich | snowfall | 3
+S Er sagt ihr so oft, dass sie ohne ihn nichts ist, bis sie es glaubt.
+W Sie konnte vorher alles, und jetzt traut sie sich keinen Einkauf.
+F Sie braucht ihn.
+V Der Satz hat sie klein gemacht, nicht das Leben.
+A Der Führerschein, den sie nicht mehr benutzt. Der Lehrer mit dem Satz: Aus dir wird nichts.
+E Etwas, das man konnte, bevor jemand sagte, man könne es nicht.
+Q erfunden; Hilfsnummer in der Bildunterschrift
+55454 Fremd Ohne mich bist du nichts. Er sagt es so oft, bis sie nickt.
+44444 Zahl Drei Jahre ein Satz. Dann war er wahr.
+43444 Falsch Sie braucht ihn nicht. Sie hat es nur vergessen.
+44343 Widerspruch Sie hat allein in Lissabon gelebt. Heute fragt sie nach dem Bus.
+43444 Ertappt Du sagst: Das kann ich nicht. Du konntest es mal.
+34434 Heimlich Im Keller steht noch ihr Koffer. Mit Aufklebern.
+33443 Fremd Wer soll dich denn sonst nehmen?
+44334 Zahl Zwei Sprachen. Ein Diplom. Kein Mut.
+43343 Kleine Sie zählt das Geld dreimal. Damit er nicht lacht.
+33434 Widerspruch Er sagt: Du kannst nichts. Und lässt sie alles machen.
+Z % × gehört||150
+h1 Ohne mich bist du nichts. Er sagt es so oft, bis sie nickt. ~.6 >> War sie wirklich nichts?
+= nacht | jan 800 um ernst vor; nina 290 traurig n16 | | 740 Ohne_mich/bist_du_nichts.@0 | z=300 stein@11
+a1 Vorher hat sie allein in Lissabon gelebt. Zwei Sprachen. Ein roter Koffer. >> Was ist passiert?
+= see | nina 420 laecheln hoch | koffer 640 1580 1; sonne 830 480 .9 | 440 Olá!@6 | vogel@4
+b1 Zehnmal: Lass mal, ich fahr. Du kannst das nicht so gut. >> Fährt sie noch?
+= strasse | | auto 540 1500 1.4 jan | 560 Ich_fahr.@3 | z=10 rollen@4:.4
+b2 Hundertmal: Zeig mal die Rechnung. Du verstehst das eh nicht. >> Sie hat ein Diplom.
+= blau | jan 800 um laecheln vor; nina 280 traurig | zettel 540 1140 .8 Rechnung; bild 540 640 .8 | 740 Gib_her.@2 | z=100
+b3 Dreihundertmal. Jetzt fragt sie ihn, welcher Bus wohin fährt. ~.7 >> Wer ist diese Frau?
+= stadt | nina 290 sorge; jan 800 um ernst | laterne 960 1500 | 310 Welcher_Bus?@4 | z=300
+b4 Im Keller findet sie einen Koffer. Mit einem Aufkleber: Lisboa. ~.8 >> Wem gehört der?
+= nacht | nina 330 auf reicht n14 | koffer 740 1560 1.9; schild 740 1350 .5 Lisboa | | stille@e
+d1 Der Lehrer sagte mal: Aus dir wird nichts. Du weißt noch, welcher Tag das war. >> Hatte er recht?
+= gruen | opa 780 um streng vor; kindnina 280 traurig | schild 540 640 .7 Note_5 | 740 Aus_dir/wird_nichts.@4
+d2 Und du? Was traust du dich nicht mehr, seit jemand gelacht hat? >> Was war das?
+= abend | sam 420 traurig | wort 780 700 1 ♪_♫
+g1 Das ist Abhängigkeit. Gebaut aus lauter kleinen Sätzen. ~.5 >> Kann man sie abbauen?
+= grau | nina 420 traurig | karton 740 1560 1.1 „Lass“; karton 740 1376 1.1 „Gib_her“; karton 740 1192 1.1 „Nichts“ | | begriff=ABHÄNGIGKEIT@2
+e1 Eigentlich warst du schon jemand, bevor er kam. ~.7 >> Wer war das?
+= see | nina 420 laecheln | koffer 640 1580 1; sonne 830 480 .9 | | vogel@4
+k1 Was konntest du, bevor dir jemand sagte, du kannst es nicht? ~.8 >> Kann ich es noch?
+= strasse | | auto 540 1500 1.4 nina; sonne 860 480 .7 | | rollen@0:.4
+C Ohne mich bist du nichts. Er sagte es, bis sie nickte.
+C Du warst schon jemand, bevor er kam.\n\nWas konntest du, bevor dir jemand sagte, du kannst es nicht?\n\nWenn du das gerade erlebst: Hilfetelefon Gewalt gegen Frauen, 116 016. Kostenlos, anonym, rund um die Uhr.\n\n#eigentlich #psychologie #selbstwert #toxischebeziehung #redflags

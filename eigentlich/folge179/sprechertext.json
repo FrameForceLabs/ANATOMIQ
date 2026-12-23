@@ -1,0 +1,16 @@
+{
+ "titel": "Zehn Kündigungen",
+ "zeilen": [
+  {"id":"h1","scene":0,"text":"In ihrer Schublade liegen zehn Kündigungen. Alle von ihr. Keine abgeschickt.","hold":0.5},
+  {"id":"a1","scene":1,"text":"Die erste schreibt sie nach drei Monaten. Der Kaffee ist gut. Sie bleibt.","hold":0.35},
+  {"id":"b1","scene":2,"text":"Die dritte nach dem neuen Chef. Dann kommt das Weihnachtsgeld.","hold":0.35},
+  {"id":"b2","scene":2,"text":"Die sechste schreibt sie im Auto. In der Tiefgarage. Der Motor ist aus.","hold":0.6},
+  {"id":"b3","scene":2,"text":"Die zehnte unterschreibt sie. Zum ersten Mal. Sie steht vor der Tür.","hold":0.8},
+  {"id":"b4","scene":2,"text":"Der Chef sagt: Gut, dass Sie da sind. Und sie sagt: Klar. Was gibt’s?","hold":1.0},
+  {"id":"d1","scene":3,"text":"Ihr seid seit zwei Jahren kein Paar mehr. Ihr teilt euch nur die Miete.","hold":0.35},
+  {"id":"d2","scene":3,"text":"Papa sagte immer: Sei froh, dass du was hast. Er war es nie.","hold":0.5},
+  {"id":"g1","scene":4,"text":"Sicherheit kann auch eine Ausrede sein. Mit Gehalt.","hold":0.6},
+  {"id":"e1","scene":5,"text":"Eigentlich bleibst du nicht wegen dem Geld. Du weißt nur nicht, wer du ohne bist.","hold":0.6},
+  {"id":"k1","scene":6,"text":"Welcher Brief liegt bei dir noch in der Schublade?","hold":0.8}
+ ]
+}

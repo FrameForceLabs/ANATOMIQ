@@ -1,0 +1,16 @@
+{
+ "titel": "Kleiner für ihn",
+ "zeilen": [
+  {"id":"h1","scene":0,"text":"Sie war eins achtzig. Neben ihm ist sie jedes Jahr ein Stück kleiner.","hold":0.5},
+  {"id":"a1","scene":1,"text":"Im ersten Jahr mag er ihre hohen Schuhe nicht. Sie zieht flache an.","hold":0.35},
+  {"id":"b1","scene":2,"text":"Im zweiten Jahr lacht sie zu laut. Er schaut nur. Sie lacht leiser.","hold":0.35},
+  {"id":"b2","scene":2,"text":"Im dritten Jahr verdient sie mehr als er. Sie sagt es ihm nicht.","hold":0.5},
+  {"id":"b3","scene":2,"text":"Im fünften Jahr beantwortet er die Fragen, die man ihr stellt.","hold":0.6},
+  {"id":"b4","scene":2,"text":"Und alle sagen: Ihr passt so gut zusammen.","hold":0.7},
+  {"id":"d1","scene":3,"text":"Als Kind hieß es: Lass deinen Bruder auch mal gewinnen.","hold":0.35},
+  {"id":"d2","scene":3,"text":"Im Meeting sagst du: Ist vielleicht eine dumme Idee. War sie nie.","hold":0.35},
+  {"id":"g1","scene":4,"text":"Das ist Entwertung. Er wächst nicht. Du machst nur Platz.","hold":0.5},
+  {"id":"e1","scene":5,"text":"Eigentlich warst du nie zu viel. Er hatte nur zu wenig Platz.","hold":0.6},
+  {"id":"k1","scene":6,"text":"In welchem Raum machst du dich noch klein?","hold":0.8}
+ ]
+}

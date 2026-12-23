@@ -1,0 +1,17 @@
+{
+ "titel": "Der Fehler",
+ "zeilen": [
+  {"id":"h1","scene":0,"text":"Keiner hat ihren Fehler bemerkt. Bis sie sich dafür entschuldigt.","hold":0.4},
+  {"id":"a1","scene":1,"text":"Folie eins. Lea stellt ihr Projekt vor. Alles läuft gut.","hold":0.35},
+  {"id":"b1","scene":2,"text":"Folie sieben. Da fehlt ein Komma. Ihr wird heiß.","hold":0.35},
+  {"id":"b2","scene":2,"text":"Der Chef runzelt die Stirn. Tom flüstert. Es geht um sie.","hold":0.35},
+  {"id":"b3","scene":2,"text":"Tom fragt nach dem Mittagessen. Der Chef hat Bauchweh.","hold":0.6},
+  {"id":"b4","scene":2,"text":"Letzte Folie. Lea sagt: Tut mir leid wegen dem Komma.","hold":0.6},
+  {"id":"b5","scene":2,"text":"Zwölf Köpfe drehen sich um. Alle suchen jetzt das Komma.","hold":0.6},
+  {"id":"d1","scene":3,"text":"In der Schule hat sie mal „Mama“ zur Lehrerin gesagt. Sie weiß es noch.","hold":0.35},
+  {"id":"d2","scene":3,"text":"Auf dem Date hat sie einen Fleck. Er überlegt, ob er zu viel redet.","hold":0.35},
+  {"id":"g1","scene":4,"text":"Das ist der Spotlight Effekt. Du glaubst, das Licht liegt auf dir.","hold":0.5},
+  {"id":"e1","scene":5,"text":"Eigentlich hat dich nicht der Fehler verraten. Das warst du selbst.","hold":0.5},
+  {"id":"k1","scene":6,"text":"Welchen Fehler kennst heute nur noch du?","hold":0.8}
+ ]
+}

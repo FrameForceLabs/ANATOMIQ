@@ -1,0 +1,43 @@
+# 140 | Der Regenschirm | Der Regenschirm | Resonace | 3
+S Ein Mann trägt jeden Tag einen offenen Regenschirm, obwohl seit Jahren die Sonne scheint.
+W Er ist trocken, aber er sieht die Sonne nie.
+F Er ist gut vorbereitet.
+V Der Körper glaubt noch an einen Sturm, der längst vorbei ist.
+A Die liebe Freundin, bei der er auf den Haken wartet. Der Junge, der auf die Schritte im Flur hörte.
+E Ein Schutz, den man heute gar nicht mehr braucht.
+Q erfunden, Gleichnis
+55454 Widerspruch Die Sonne scheint seit neun Jahren. Er geht nie ohne Schirm raus.
+44444 Zahl Neun Jahre Sonne. Neun Jahre Schirm.
+43444 Falsch Er hat keine Angst vor Regen. Er kennt ihn.
+44343 Kleine Es ist dreißig Grad. Er hält den Schirm fest.
+43444 Ertappt Es läuft gut. Und du fragst dich, wann es kippt.
+34434 Heimlich Er hat noch einen zweiten Schirm. Im Rucksack.
+33443 Fremd Mach doch mal zu, sagen die Leute.
+44334 Zahl Ein Sturm. Seitdem kein Tag ohne Schirm.
+43343 Kleine Ein Kind fragt: Warum regnet es nur bei dir?
+33434 Widerspruch Er wird nie nass. Er wird auch nie warm.
+Z Jahr %|OHNE REGEN|170
+h1 Die Sonne scheint seit neun Jahren. Er geht nie ohne Schirm raus. ~.4 >> Warum macht er das?
+= park | ben 420 ernst vor geht | sonne 830 480 .9; schirm 670 960 1.35; baum 960 1480 .8 | | z=9 vogel@2:.4
+a1 Früher gab es einen Sturm. Er war klein. Keiner hat ihn reingeholt. ~.5 >> Wie lange stand er da?
+= stadt | kindben 480 traenen ruht | regen; tuer 850 1460 .9 zu; blitz 300 560 1 | | z=0 donner@4:.8
+b1 Jahr eins ohne Regen. Er denkt: Das ist nur eine Pause. >> Und im zweiten?
+= park | ben 420 sorge vor | schirm 670 960 1.35; sonne 850 480 .7 | ~400 Nur_Pause.@9 | z=1
+b2 Jahr vier. Alle liegen im Gras. Er steht unter seinem Schirm. >> Will er nicht dazu?
+= park | tom 700 laecheln sitzt s.75; nina 920 um laecheln sitzt s.75; ben 260 ernst vor | schirm 510 960 1.25; sonne 850 480 .7 | 720 Komm_her!@4 | z=4
+b3 Jahr sieben. Sein Arm tut weh. Er wechselt die Hand. ~.5 >> Warum macht er nicht zu?
+= park | ben 420 muede sorge vor n12 | schirm 670 960 1.35; sonne 850 480 .7 | | z=7 seufzer@e
+b4 Ein Kind fragt: Regnet es nur bei dir? ~.7 >> Was sagt er?
+= park | ben 640 um ernst vor; kindnina 250 ernst | schirm 390 960 1.3; sonne 850 480 .7 | 300 Regnet_es/nur_bei_dir?@3 | z=9 stille@e
+d1 Eine Frau ist lieb zu ihm. Er wartet auf den Haken. >> Gibt es einen?
+= abend | ben 280 sorge ernst; lea 830 um laecheln reicht haelt=herz | lampe 550 420 | ~320 Wo_ist/der_Haken?@8
+d2 Im Büro läuft alles gut. Er schläft trotzdem schlecht. >> Wovor schützt er sich?
+= bett nacht | ben sorge | schirm 640 1150 1.3; mond 900 560 .7
+g1 Das heißt Daueralarm. Der Sturm ist vorbei. Nur dein Körper steht noch drin. ~.5 >> Wer sagt es ihm?
+= stadt | ben 420 sorge vor | regen; schirm 670 960 1.35 | | begriff=DAUERALARM@2 boe@5:.5
+e1 Eigentlich hat dich der Schirm gerettet. Damals. ~.6 >> Und heute?
+= park | kindben 420 ernst vor | schirm 610 1110 1.05; sonne 850 480 .8
+k1 Wie fühlt sich Sonne an, wenn du ihn mal zuklappst? ~.8 >> Traue ich mich?
+= park | ben 420 laecheln hoch zu | sonne 780 480 1.2; baum 960 1480 .8 | | vogel@3 weit=560,900,1.15
+C Neun Jahre Sonne. Und er hält immer noch den Schirm.
+C Er hat dich gerettet. Damals.\n\nWie fühlt sich Sonne an, wenn du ihn mal zuklappst?\n\n#eigentlich #psychologie #heilung #nervensystem #vergangenheit

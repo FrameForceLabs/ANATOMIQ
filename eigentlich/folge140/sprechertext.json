@@ -1,0 +1,16 @@
+{
+ "titel": "Der Regenschirm",
+ "zeilen": [
+  {"id":"h1","scene":0,"text":"Die Sonne scheint seit neun Jahren. Er geht nie ohne Schirm raus.","hold":0.4},
+  {"id":"a1","scene":1,"text":"Früher gab es einen Sturm. Er war klein. Keiner hat ihn reingeholt.","hold":0.5},
+  {"id":"b1","scene":2,"text":"Jahr eins ohne Regen. Er denkt: Das ist nur eine Pause.","hold":0.35},
+  {"id":"b2","scene":2,"text":"Jahr vier. Alle liegen im Gras. Er steht unter seinem Schirm.","hold":0.35},
+  {"id":"b3","scene":2,"text":"Jahr sieben. Sein Arm tut weh. Er wechselt die Hand.","hold":0.5},
+  {"id":"b4","scene":2,"text":"Ein Kind fragt: Regnet es nur bei dir?","hold":0.7},
+  {"id":"d1","scene":3,"text":"Eine Frau ist lieb zu ihm. Er wartet auf den Haken.","hold":0.35},
+  {"id":"d2","scene":3,"text":"Im Büro läuft alles gut. Er schläft trotzdem schlecht.","hold":0.35},
+  {"id":"g1","scene":4,"text":"Das heißt Daueralarm. Der Sturm ist vorbei. Nur dein Körper steht noch drin.","hold":0.5},
+  {"id":"e1","scene":5,"text":"Eigentlich hat dich der Schirm gerettet. Damals.","hold":0.6},
+  {"id":"k1","scene":6,"text":"Wie fühlt sich Sonne an, wenn du ihn mal zuklappst?","hold":0.8}
+ ]
+}
