@@ -1,0 +1,45 @@
+# 109 | Der Schlüssel | Der Schlüssel | Resonace | 1
+S Er gibt ihr einen Schlüssel zu seiner Wohnung, aber nichts von ihr darf dort bleiben.
+W Sie darf hinein, aber nicht dazugehören.
+F Er braucht einfach Ordnung.
+V Zugang ist nicht dasselbe wie ein Platz.
+A Das Zimmer beim neuen Partner der Mutter. Das Büro ohne Namensschild.
+E Ein Ort, an dem man seit Jahren zu Gast ist.
+Q erfunden
+55454 Kleine Er gibt ihr seinen Schlüssel. Ihre Zahnbürste gibt er ihr zurück.
+44444 Zahl Ein Schlüssel. Null Schubladen.
+43444 Falsch Er mag keine Unordnung. Sie ist die Unordnung.
+44343 Widerspruch Sie darf jederzeit rein. Sie darf nie bleiben.
+43444 Ertappt Du packst jeden Sonntag wieder alles ein.
+34434 Heimlich Sie versteckt ein Haargummi in seinem Bad.
+33443 Fremd Vergiss deine Sachen nicht, sagt er. Lieb.
+44334 Zahl Fünfzig Wochenenden. Eine Tasche im Flur.
+43343 Kleine Ihr Foto liegt in der Schublade. Umgedreht.
+33434 Widerspruch Er sagt: Fühl dich wie zu Hause. Fast.
+Z Woche %||170
+h1 Er gibt ihr seinen Schlüssel. Ihre Zahnbürste gibt er ihr zurück. ~.4 >> Warum beides?
+= warm | mira 280 laecheln; jan 820 um ernst reicht | schluessel 550 930 1.1 !5; zahnbuerste 550 960 1.1 @5 | | metall@3 treffer@6:.4
+a1 Woche eins. Sie freut sich wie ein Kind. >> Worüber?
+= rosa | mira 480 laecheln hoch | schluessel 740 760 1.2; herz 280 640 .7 | | z=1
+b1 Woche zehn. Sie lässt ein Buch bei ihm liegen. >> Darf sie das?
+= warm | mira 250 laecheln geht >60@6 | sofa 680 1560 #7A8AB8; buch 620 1230 1.2 | | z=10
+b2 Am Montag liegt es in ihrer Tasche. Er sagt nichts dazu. ~.6 >> Hat er es vergessen?
+= blau | mira 280 ernst reicht n14 | tisch 700 1560; tasche 720 1226 1.6; buch 720 1000 1 | | zettel@4 z
+b3 Woche dreißig. Ihr Foto steht nicht im Regal. >> Wo ist es?
+= abend | mira 280 ernst | schrank 760 1520 1.05; bild 700 860 .7; frage 760 1200 .8 | | z=30
+b4 Es liegt in der Schublade. Umgedreht. ~.7 >> Wer sollte es nicht sehen?
+= abend | mira 280 traurig reicht n16 | schublade 740 1560 1.2; foto 740 1230 .8 mira | | dunkel@e:.5 z
+b5 Woche fünfzig. Ihre Tasche steht immer noch im Flur. >> Wo gehört sie hin?
+= nacht | mira 300 ernst; jan 850 um handy | tasche 560 1560 1.4; tuer 1000 1500 1 zu | | z=50
+d1 Wie früher beim neuen Freund von Mama. Du hattest dort ein Gästebett. >> Und heute?
+= bett nacht | mira ernst | koffer 900 1290 .7; frage 760 560 .5
+d2 Wie im Job. Fünf Jahre da. Kein Name an der Tür. >> Was fehlt mir da?
+= blau | jan 300 ernst | tuer 770 1500 1.05 zu; schild 770 780 .55 Praktikant?
+g1 Das ist falsche Nähe. Du hast Zugang, aber keinen Platz. ~.5 >> Warum bleibe ich dann?
+= warm | mira 280 traurig reicht haelt=schluessel | tuer 780 1500 1.05 zu | | begriff=FALSCHE_NÄHE@2
+e1 Eigentlich hast du einen Schlüssel. Aber kein Zuhause. ~.5 >> Wo wäre das?
+= stadt | mira 330 traurig | haus 800 1460 .8; tasche 520 1600 1
+k1 Wo stehen deine Schuhe einfach so im Flur? ~.8 >> Wo fühle ich mich sicher?
+= warm | mira 330 laecheln sitzt ruht; mama 840 um laecheln haelt=tasse reicht | lampe 560 440; teddy 560 1570 .8
+C Ein Schlüssel. Keine Zahnbürste. Kein Foto.
+C Reinkommen dürfen ist nicht dasselbe wie dazugehören.\n\nWo stehen deine Schuhe einfach so im Flur?\n\n#eigentlich #psychologie #beziehung #nähe #zuhause

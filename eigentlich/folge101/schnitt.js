@@ -1,0 +1,32 @@
+// Folge 101 „Hey“. Aus skripte/101.txt gebaut (bau_folge.py), dort ändern.
+const FOLGE = {
+  anzeige: {}, ende: ['k1', 'ende', 1.6],
+  faden: { stellen: [[null, 0], [["b1", 0], 19.0, 0.05], [["b2", 0], 20.0, 0.6], [["b3", 0], 23.0, 0.6]], zeige: v => zaehler9(v, "% Uhr", "", 150, 310) },
+  schnitt: [
+    {"s": "b", "raum": "nacht", "ohne": 1, "kam": [[540, 960, 1.12], [540, 960, 1]], "c": {"r": "nacht", "wer": "lea 320 ernst handy ;", "t6": ["h1", 6], "p": "handygross 790 1130 .8 Hey. @t6"}},
+    {"s": "b", "ab": ["a1", 0], "raum": "wohnzimmer", "ohne": 1, "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "warm", "wer": "mira 760 um ernst sitzt ruht", "p": "tisch 420 1560 ;  kuchen 420 1226 1.3 ;  kerze 330 1226 .8 ;  stuhl 160 1560", "t8": ["a1", 8], "sagt": "700 Sie_ist_krank? @t8"}},
+    {"s": "b", "ab": ["b1", 0], "raum": "wohnzimmer", "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "rosa", "wer": "lea 330 laecheln gesicht", "p": "spiegel 780 1560 1.05", "zz": 1}},
+    {"s": "chat", "ab": ["b2", 0], "raum": "still", "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"name": "Er", "unter": "online", "m0": "Hey.", "t4": ["b2", 4], "m1": ">Hey, wie schön! Wie geht's? @t4", "zz": 1}},
+    {"s": "b", "ab": ["b3", 0], "raum": "nacht", "kam": [[540, 960, 1], [540, 980, 1.05]], "c": {"r": "nacht", "wer": "lea 330 sitzt muede handy n14", "p": "nachtfenster 790 640 ;  tischlein 640 1560 ;  tasse 640 1226 1 #D8604E", "zz": 1}},
+    {"s": "chat", "ab": ["b4", 0], "raum": "still", "ohne": 1, "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"name": "Er", "unter": "online", "m0": "Hey.", "m1": ">Hey, wie schön! Wie geht's?", "t5": ["b4", 5], "m2": "Sorry. Eingeschlafen 😅 @t5"}},
+    {"s": "b", "ab": ["c1", 0], "raum": "wohnzimmer", "ohne": 1, "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "warm", "wer": "lea 420 laecheln handy", "t7": ["c1", 7], "p": "herz 760 640 .9 @t7"}},
+    {"s": "b", "ab": ["d1", 0], "raum": "abend", "ohne": 1, "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "abend", "wer": "kindlea 330 ohr laecheln", "p": "kalender 760 600 1.2 1 ;  tischlein 760 1560 ;  kuchen 760 1226 .9"}},
+    {"s": "b", "ab": ["d2", 0], "raum": "still", "ohne": 1, "kam": [[540, 960, 1], [540, 980, 1.05]], "c": {"r": "blau", "wer": "jan 280 laecheln ;  chef 800 um ernst", "t7": ["d2", 7], "sagt": "760 Gut_gemacht. @t7"}},
+    {"s": "b", "ab": ["g1", 0], "raum": "abend", "ohne": 1, "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "abend", "wer": "lea 300 traurig n16 reicht ;  tom 900 um laecheln reicht", "p": "muenzen 440 1560 .3 1 ;  muenzen 560 1590 .3 1 ;  muenzen 660 1550 .3 1", "begriff": "BREADCRUMBING", "tb": ["g1", 2]}},
+    {"s": "b", "ab": ["e1", 0], "raum": "nacht", "ohne": 1, "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "nacht", "wer": "lea 540 handy muede n18", "p": "teller 760 1226 1 leer ;  tischlein 760 1560"}},
+    {"s": "b", "ab": ["k1", 0], "raum": "wohnzimmer", "ohne": 1, "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "warm", "wer": "lea 400 ernst haengt", "p": "tisch 640 1560", "t4": ["k1", 4], "vorn": "teller 640 1226 1.2 voll @t4"}},
+  ],
+  klang: [
+    [["h1", 6], "nachricht", 0.7],
+    [["a1", 8], "plopp", 0.35],
+    [["b2", 4], "senden", 0.5],
+    [["b3", "ende", 0], "seufzer", 0.5],
+    [["b4", 5], "nachricht", 0.5],
+    [["c1", "ende", 0], "stille", 0.5],
+    [["d1", "ende", 0], "ticken", 0.4],
+    [["d2", 7], "plopp", 0.35],
+    [["g1", 2], "stempel", 0.45],
+    [["k1", 4], "aermel", 0.5],
+    [["k1", "ende", 0.3], "herz", 0.8],
+  ],
+};

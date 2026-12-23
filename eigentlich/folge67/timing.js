@@ -1,1 +1,792 @@
-window.TIMING={"total": 59.69000000000009, "segments": [{"id": "h1", "scene": 0, "text": "Alle sagen, sie sind gesprungen. Dabei hat sie jemand geworfen.", "start": 0.1, "end": 4.329999999999999, "words": [["Alle", 0.1, 0.41], ["sagen,", 0.41, 0.83], ["sie", 0.83, 1.085], ["sind", 1.085, 1.395], ["gesprungen.", 1.395, 2.09], ["Dabei", 2.27, 2.635], ["hat", 2.635, 2.89], ["sie", 2.89, 3.145], ["jemand", 3.145, 3.565], ["geworfen.", 3.565, 4.15]]}, {"id": "a1", "scene": 1, "text": "Lemminge. Du kennst die Geschichte: Sie stürzen sich von der Klippe.", "start": 4.949999999999999, "end": 9.49, "words": [["Lemminge.", 4.95, 5.535], ["Du", 5.715, 5.915], ["kennst", 5.915, 6.335], ["die", 6.335, 6.59], ["Geschichte:", 6.59, 7.285], ["Sie", 7.285, 7.54], ["stürzen", 7.54, 8.015], ["sich", 8.015, 8.325], ["von", 8.325, 8.58], ["der", 8.58, 8.835], ["Klippe.", 8.835, 9.31]]}, {"id": "a2", "scene": 1, "text": "Neunzehnhundertachtundfünfzig zeigt es ein Film. Er bekommt einen Oscar.", "start": 10.06, "end": 14.75, "words": [["Neunzehnhundertachtundfünfzig", 10.06, 11.745], ["zeigt", 11.745, 12.11], ["es", 12.11, 12.31], ["ein", 12.31, 12.565], ["Film.", 12.565, 12.93], ["Er", 13.11, 13.31], ["bekommt", 13.31, 13.785], ["einen", 13.785, 14.15], ["Oscar.", 14.15, 14.57]]}, {"id": "b1", "scene": 2, "text": "Fünfundzwanzig Jahre später fragt ein Reporter nach.", "start": 15.32, "end": 18.659999999999997, "words": [["Fünfundzwanzig", 15.32, 16.18], ["Jahre", 16.18, 16.545], ["später", 16.545, 16.965], ["fragt", 16.965, 17.33], ["ein", 17.33, 17.585], ["Reporter", 17.585, 18.115], ["nach.", 18.115, 18.48]]}, {"id": "b2", "scene": 2, "text": "Die Tiere lebten dort gar nicht. Sie waren gekauft.", "start": 19.229999999999997, "end": 22.764999999999993, "words": [["Die", 19.23, 19.485], ["Tiere", 19.485, 19.85], ["lebten", 19.85, 20.27], ["dort", 20.27, 20.58], ["gar", 20.58, 20.835], ["nicht.", 20.835, 21.255], ["Sie", 21.435, 21.69], ["waren", 21.69, 22.055], ["gekauft.", 22.055, 22.585]]}, {"id": "b3", "scene": 2, "text": "Ein Meer gab es dort auch nicht.", "start": 23.334999999999994, "end": 25.57499999999999, "words": [["Ein", 23.335, 23.59], ["Meer", 23.59, 23.9], ["gab", 23.9, 24.155], ["es", 24.155, 24.355], ["dort", 24.355, 24.665], ["auch", 24.665, 24.975], ["nicht.", 24.975, 25.395]]}, {"id": "b4", "scene": 2, "text": "Und keiner ist gesprungen. Man hat sie geworfen.", "start": 26.14499999999999, "end": 29.479999999999986, "words": [["Und", 26.145, 26.4], ["keiner", 26.4, 26.82], ["ist", 26.82, 27.075], ["gesprungen.", 27.075, 27.77], ["Man", 27.95, 28.205], ["hat", 28.205, 28.46], ["sie", 28.46, 28.715], ["geworfen.", 28.715, 29.3]]}, {"id": "c1", "scene": 3, "text": "Aber die falsche Geschichte war schneller. Bis heute lacht jeder über Lemminge.", "start": 30.499999999999986, "end": 35.68, "words": [["Aber", 30.5, 30.81], ["die", 30.81, 31.065], ["falsche", 31.065, 31.54], ["Geschichte", 31.54, 32.18], ["war", 32.18, 32.435], ["schneller.", 32.435, 33.075], ["Bis", 33.255, 33.51], ["heute", 33.51, 33.875], ["lacht", 33.875, 34.24], ["jeder", 34.24, 34.605], ["über", 34.605, 34.915], ["Lemminge.", 34.915, 35.5]]}, {"id": "d1", "scene": 4, "text": "In deiner Familie bist du die Schwierige.", "start": 36.4, "end": 39.13500000000001, "words": [["In", 36.4, 36.6], ["deiner", 36.6, 37.02], ["Familie", 37.02, 37.495], ["bist", 37.495, 37.805], ["du", 37.805, 38.005], ["die", 38.005, 38.26], ["Schwierige.", 38.26, 38.955]]}, {"id": "d2", "scene": 4, "text": "Weihnachten vor zwölf Jahren. Du bist vom Tisch aufgestanden und gegangen.", "start": 39.70500000000001, "end": 44.57500000000003, "words": [["Weihnachten", 39.705, 40.4], ["vor", 40.4, 40.655], ["zwölf", 40.655, 41.02], ["Jahren.", 41.02, 41.495], ["Du", 41.675, 41.875], ["bist", 41.875, 42.185], ["vom", 42.185, 42.44], ["Tisch", 42.44, 42.805], ["aufgestanden", 42.805, 43.555], ["und", 43.555, 43.81], ["gegangen.", 43.81, 44.395]]}, {"id": "d3", "scene": 4, "text": "Das erzählen sie jedes Jahr. Und alle lachen.", "start": 45.14500000000003, "end": 48.31500000000005, "words": [["Das", 45.145, 45.4], ["erzählen", 45.4, 45.93], ["sie", 45.93, 46.185], ["jedes", 46.185, 46.55], ["Jahr.", 46.55, 46.915], ["Und", 47.095, 47.35], ["alle", 47.35, 47.66], ["lachen.", 47.66, 48.135]]}, {"id": "d4", "scene": 4, "text": "Was jemand vorher zu dir gesagt hat, erzählt keiner.", "start": 48.88500000000005, "end": 52.295000000000066, "words": [["Was", 48.885, 49.14], ["jemand", 49.14, 49.56], ["vorher", 49.56, 49.98], ["zu", 49.98, 50.18], ["dir", 50.18, 50.435], ["gesagt", 50.435, 50.855], ["hat,", 50.855, 51.165], ["erzählt", 51.165, 51.64], ["keiner.", 51.64, 52.115]]}, {"id": "e1", "scene": 5, "text": "Eigentlich bist du nie gesprungen.", "start": 53.015000000000065, "end": 55.29500000000007, "words": [["Eigentlich", 53.015, 53.655], ["bist", 53.655, 53.965], ["du", 53.965, 54.165], ["nie", 54.165, 54.42], ["gesprungen.", 54.42, 55.115]]}, {"id": "k1", "scene": 6, "text": "Wer hat dich gestoßen und erzählt es anders?", "start": 56.01500000000007, "end": 58.77000000000009, "words": [["Wer", 56.015, 56.27], ["hat", 56.27, 56.525], ["dich", 56.525, 56.835], ["gestoßen", 56.835, 57.365], ["und", 57.365, 57.62], ["erzählt", 57.62, 58.095], ["es", 58.095, 58.295], ["anders?", 58.295, 58.77]]}]};
+window.TIMING={
+ "total": 54.022,
+ "segments": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "cap": "Alle sagen, sie sind gesprungen. Dabei hat sie jemand geworfen.",
+   "say": "Alle sagen, sie sind gesprungen. Dabei hat sie jemand geworfen.",
+   "score": 1.0,
+   "asr": "Alle sagen, sie sind gesprungen. Dabei hat sie jemand geworfen.",
+   "emph": [],
+   "start": 0.12,
+   "end": 3.561,
+   "words": [
+    [
+     "Alle",
+     0.12,
+     0.38
+    ],
+    [
+     "sagen,",
+     0.43,
+     0.74
+    ],
+    [
+     "sie",
+     0.91,
+     1.07
+    ],
+    [
+     "sind",
+     1.07,
+     1.31
+    ],
+    [
+     "gesprungen.",
+     1.31,
+     1.892
+    ],
+    [
+     "Dabei",
+     2.03,
+     2.34
+    ],
+    [
+     "hat",
+     2.35,
+     2.51
+    ],
+    [
+     "sie",
+     2.51,
+     2.67
+    ],
+    [
+     "jemand",
+     2.67,
+     2.99
+    ],
+    [
+     "geworfen.",
+     2.99,
+     3.561
+    ]
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "cap": "Lemminge. Du kennst die Geschichte: Sie stürzen sich von der Klippe.",
+   "say": "Lemminge. Du kennst die Geschichte: Sie stürzen sich von der Klippe.",
+   "score": 1.0,
+   "asr": "Lemminge, du kennst die Geschichte. Sie stürzen sich von der Klippe.",
+   "emph": [],
+   "start": 4.261,
+   "end": 7.981,
+   "words": [
+    [
+     "Lemminge.",
+     4.261,
+     4.881
+    ],
+    [
+     "Du",
+     4.971,
+     5.121
+    ],
+    [
+     "kennst",
+     5.131,
+     5.451
+    ],
+    [
+     "die",
+     5.451,
+     5.611
+    ],
+    [
+     "Geschichte:",
+     5.611,
+     6.081
+    ],
+    [
+     "Sie",
+     6.251,
+     6.411
+    ],
+    [
+     "stürzen",
+     6.411,
+     7.051
+    ],
+    [
+     "sich",
+     7.051,
+     7.211
+    ],
+    [
+     "von",
+     7.211,
+     7.371
+    ],
+    [
+     "der",
+     7.371,
+     7.531
+    ],
+    [
+     "Klippe.",
+     7.531,
+     7.981
+    ]
+   ]
+  },
+  {
+   "id": "a2",
+   "scene": 1,
+   "cap": "Neunzehnhundertachtundfünfzig zeigt es ein Film. Er bekommt einen Oscar.",
+   "say": "Neunzehnhundertachtundfünfzig zeigt es ein Film. Er bekommt einen Oscar.",
+   "score": 0.892,
+   "asr": "1958 zeigt es ein Film, er bekommt einen Oscar.",
+   "emph": [],
+   "start": 8.431,
+   "end": 13.193,
+   "words": [
+    [
+     "Neunzehnhundertachtundfünfzig",
+     8.901,
+     10.251
+    ],
+    [
+     "zeigt",
+     10.261,
+     10.651
+    ],
+    [
+     "es",
+     10.661,
+     10.851
+    ],
+    [
+     "ein",
+     10.901,
+     11.061
+    ],
+    [
+     "Film.",
+     11.061,
+     11.291
+    ],
+    [
+     "Er",
+     11.541,
+     11.731
+    ],
+    [
+     "bekommt",
+     11.781,
+     12.291
+    ],
+    [
+     "einen",
+     12.341,
+     12.581
+    ],
+    [
+     "Oscar.",
+     12.581,
+     13.051
+    ]
+   ]
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "cap": "Fünfundzwanzig Jahre später fragt ein Reporter nach.",
+   "say": "Fünfundzwanzig Jahre später fragt ein Reporter nach.",
+   "score": 1.0,
+   "asr": "25 Jahre später fragt ein Reporter nach.",
+   "emph": [],
+   "start": 13.843,
+   "end": 16.889,
+   "words": [
+    [
+     "Fünfundzwanzig",
+     14.473,
+     14.713
+    ],
+    [
+     "Jahre",
+     14.713,
+     15.023
+    ],
+    [
+     "später",
+     15.033,
+     15.433
+    ],
+    [
+     "fragt",
+     15.433,
+     15.823
+    ],
+    [
+     "ein",
+     15.833,
+     15.993
+    ],
+    [
+     "Reporter",
+     15.993,
+     16.623
+    ],
+    [
+     "nach.",
+     16.633,
+     16.883
+    ]
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "cap": "Die Tiere lebten dort gar nicht. Sie waren gekauft.",
+   "say": "Die Tiere lebten dort gar nicht. Sie waren gekauft.",
+   "score": 1.0,
+   "asr": "Die Tiere lebten dort gar nicht. Sie waren gekauft.",
+   "emph": [],
+   "start": 17.339,
+   "end": 20.94,
+   "words": [
+    [
+     "Die",
+     17.339,
+     17.399
+    ],
+    [
+     "Tiere",
+     17.409,
+     17.959
+    ],
+    [
+     "lebten",
+     17.969,
+     18.449
+    ],
+    [
+     "dort",
+     18.449,
+     18.839
+    ],
+    [
+     "gar",
+     18.849,
+     19.079
+    ],
+    [
+     "nicht.",
+     19.089,
+     19.351
+    ],
+    [
+     "Sie",
+     19.649,
+     19.879
+    ],
+    [
+     "waren",
+     19.889,
+     20.209
+    ],
+    [
+     "gekauft.",
+     20.209,
+     20.939
+    ]
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "cap": "Ein Meer gab es dort auch nicht.",
+   "say": "Ein Meer gab es dort auch nicht.",
+   "score": 0.96,
+   "asr": "Ein Mehr gab es dort auch nicht.",
+   "emph": [],
+   "start": 21.39,
+   "end": 23.18,
+   "words": [
+    [
+     "Ein",
+     21.39,
+     21.53
+    ],
+    [
+     "Meer",
+     21.62,
+     21.93
+    ],
+    [
+     "gab",
+     21.94,
+     22.17
+    ],
+    [
+     "es",
+     22.18,
+     22.33
+    ],
+    [
+     "dort",
+     22.34,
+     22.66
+    ],
+    [
+     "auch",
+     22.66,
+     22.9
+    ],
+    [
+     "nicht.",
+     22.9,
+     23.18
+    ]
+   ]
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "cap": "Und keiner ist gesprungen. Man hat sie geworfen.",
+   "say": "Und keiner ist gesprungen. Man hat sie geworfen.",
+   "score": 1.0,
+   "asr": "Und keiner ist gesprungen, man hat sie geworfen.",
+   "emph": [],
+   "start": 23.63,
+   "end": 26.313,
+   "words": [
+    [
+     "Und",
+     23.63,
+     23.823
+    ],
+    [
+     "keiner",
+     23.86,
+     24.26
+    ],
+    [
+     "ist",
+     24.26,
+     24.49
+    ],
+    [
+     "gesprungen.",
+     24.5,
+     25.082
+    ],
+    [
+     "Man",
+     25.22,
+     25.38
+    ],
+    [
+     "hat",
+     25.38,
+     25.61
+    ],
+    [
+     "sie",
+     25.62,
+     25.78
+    ],
+    [
+     "geworfen.",
+     25.78,
+     26.313
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "scene": 3,
+   "cap": "Aber die falsche Geschichte war schneller. Bis heute lacht jeder über Lemminge.",
+   "say": "Aber die falsche Geschichte war schneller. Bis heute lacht jeder über Lemminge.",
+   "score": 1.0,
+   "asr": "Aber die falsche Geschichte war schneller, bis heute lacht jeder über Lemminge.",
+   "emph": [],
+   "start": 27.413,
+   "end": 31.488,
+   "words": [
+    [
+     "Aber",
+     27.413,
+     27.563
+    ],
+    [
+     "die",
+     27.563,
+     27.793
+    ],
+    [
+     "falsche",
+     27.803,
+     28.203
+    ],
+    [
+     "Geschichte",
+     28.203,
+     28.673
+    ],
+    [
+     "war",
+     28.683,
+     28.843
+    ],
+    [
+     "schneller.",
+     28.843,
+     29.281
+    ],
+    [
+     "Bis",
+     29.483,
+     29.713
+    ],
+    [
+     "heute",
+     29.723,
+     30.043
+    ],
+    [
+     "lacht",
+     30.043,
+     30.443
+    ],
+    [
+     "jeder",
+     30.443,
+     30.673
+    ],
+    [
+     "über",
+     30.683,
+     30.923
+    ],
+    [
+     "Lemminge.",
+     30.923,
+     31.488
+    ]
+   ]
+  },
+  {
+   "id": "d1",
+   "scene": 4,
+   "cap": "In deiner Familie bist du die Schwierige.",
+   "say": "In deiner Familie bist du die Schwierige.",
+   "score": 1.0,
+   "asr": "In deiner Familie bist du die Schwierige.",
+   "emph": [],
+   "start": 32.288,
+   "end": 34.302,
+   "words": [
+    [
+     "In",
+     32.288,
+     32.348
+    ],
+    [
+     "deiner",
+     32.358,
+     32.758
+    ],
+    [
+     "Familie",
+     32.758,
+     33.148
+    ],
+    [
+     "bist",
+     33.158,
+     33.398
+    ],
+    [
+     "du",
+     33.398,
+     33.548
+    ],
+    [
+     "die",
+     33.558,
+     33.718
+    ],
+    [
+     "Schwierige.",
+     33.718,
+     34.268
+    ]
+   ]
+  },
+  {
+   "id": "d2",
+   "scene": 4,
+   "cap": "Weihnachten vor zwölf Jahren. Du bist vom Tisch aufgestanden und gegangen.",
+   "say": "Weihnachten vor zwölf Jahren. Du bist vom Tisch aufgestanden und gegangen.",
+   "score": 1.0,
+   "asr": "Weihnachten vor zwölf Jahren, du bist vom Tisch aufgestanden und gegangen.",
+   "emph": [],
+   "start": 34.752,
+   "end": 38.814,
+   "words": [
+    [
+     "Weihnachten",
+     34.752,
+     35.382
+    ],
+    [
+     "vor",
+     35.382,
+     35.612
+    ],
+    [
+     "zwölf",
+     35.622,
+     35.932
+    ],
+    [
+     "Jahren.",
+     36.022,
+     36.292
+    ],
+    [
+     "Du",
+     36.502,
+     36.582
+    ],
+    [
+     "bist",
+     36.582,
+     36.902
+    ],
+    [
+     "vom",
+     36.902,
+     37.062
+    ],
+    [
+     "Tisch",
+     37.062,
+     37.462
+    ],
+    [
+     "aufgestanden",
+     37.462,
+     38.102
+    ],
+    [
+     "und",
+     38.102,
+     38.262
+    ],
+    [
+     "gegangen.",
+     38.262,
+     38.814
+    ]
+   ]
+  },
+  {
+   "id": "d3",
+   "scene": 4,
+   "cap": "Das erzählen sie jedes Jahr. Und alle lachen.",
+   "say": "Das erzählen sie jedes Jahr. Und alle lachen.",
+   "score": 1.0,
+   "asr": "Das erzählen sie jedes Jahr und alle lachen.",
+   "emph": [],
+   "start": 39.264,
+   "end": 42.048,
+   "words": [
+    [
+     "Das",
+     39.264,
+     39.324
+    ],
+    [
+     "erzählen",
+     39.334,
+     39.974
+    ],
+    [
+     "sie",
+     39.974,
+     40.134
+    ],
+    [
+     "jedes",
+     40.134,
+     40.524
+    ],
+    [
+     "Jahr.",
+     40.534,
+     40.884
+    ],
+    [
+     "Und",
+     41.014,
+     41.297
+    ],
+    [
+     "alle",
+     41.334,
+     41.574
+    ],
+    [
+     "lachen.",
+     41.574,
+     42.048
+    ]
+   ]
+  },
+  {
+   "id": "d4",
+   "scene": 4,
+   "cap": "Was jemand vorher zu dir gesagt hat, erzählt keiner.",
+   "say": "Was jemand vorher zu dir gesagt hat, erzählt keiner.",
+   "score": 1.0,
+   "asr": "Was jemand vorher zu dir gesagt hat, erzählt keiner.",
+   "emph": [],
+   "start": 42.498,
+   "end": 45.414,
+   "words": [
+    [
+     "Was",
+     42.498,
+     42.638
+    ],
+    [
+     "jemand",
+     42.728,
+     43.128
+    ],
+    [
+     "vorher",
+     43.128,
+     43.448
+    ],
+    [
+     "zu",
+     43.448,
+     43.598
+    ],
+    [
+     "dir",
+     43.608,
+     43.768
+    ],
+    [
+     "gesagt",
+     43.768,
+     44.078
+    ],
+    [
+     "hat,",
+     44.168,
+     44.291
+    ],
+    [
+     "erzählt",
+     44.408,
+     44.998
+    ],
+    [
+     "keiner.",
+     45.048,
+     45.414
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 5,
+   "cap": "Eigentlich bist du nie gesprungen.",
+   "say": "Eigentlich bist du nie gesprungen.",
+   "score": 1.0,
+   "asr": "Eigentlich bist du nie gesprungen.",
+   "emph": [],
+   "start": 46.214,
+   "end": 47.947,
+   "words": [
+    [
+     "Eigentlich",
+     46.214,
+     46.684
+    ],
+    [
+     "bist",
+     46.684,
+     47.004
+    ],
+    [
+     "du",
+     47.004,
+     47.154
+    ],
+    [
+     "nie",
+     47.164,
+     47.394
+    ],
+    [
+     "gesprungen.",
+     47.404,
+     47.922
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "scene": 6,
+   "cap": "Wer hat dich gestoßen und erzählt es anders?",
+   "say": "Wer hat dich gestoßen und erzählt es anders?",
+   "score": 1.0,
+   "asr": "Wer hat dich gestoßen und erzählt es anders?",
+   "emph": [],
+   "start": 48.747,
+   "end": 51.422,
+   "words": [
+    [
+     "Wer",
+     48.747,
+     48.967
+    ],
+    [
+     "hat",
+     48.977,
+     49.207
+    ],
+    [
+     "dich",
+     49.217,
+     49.377
+    ],
+    [
+     "gestoßen",
+     49.377,
+     50.007
+    ],
+    [
+     "und",
+     50.017,
+     50.247
+    ],
+    [
+     "erzählt",
+     50.257,
+     50.727
+    ],
+    [
+     "es",
+     50.737,
+     50.887
+    ],
+    [
+     "anders?",
+     50.897,
+     51.42
+    ]
+   ]
+  }
+ ]
+};

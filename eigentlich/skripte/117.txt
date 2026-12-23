@@ -1,0 +1,41 @@
+# 117 | Sorry für die Tränen | Sorry für Tränen | Skins_2 | 3
+S Ein Junge entschuldigt sich für seine Tränen, bevor jemand etwas sagt.
+W Ihm tut etwas weh, und er bittet um Verzeihung.
+F Er ist gut erzogen.
+V Er hat gelernt, dass seine Gefühle andere belasten.
+A Er sagt der Freundin: Sorry, bin heute anstrengend. Er lacht bei der Beerdigung den Schmerz weg.
+E Das letzte Mal, dass man sich fürs Fühlen entschuldigt hat.
+Q erfunden
+55454 Widerspruch Er hat sich das Knie aufgeschlagen. Er weint. Und sagt: Entschuldigung.
+44444 Zahl Dreimal am Tag Sorry. Für nichts.
+43444 Falsch Er ist nicht höflich. Er schämt sich.
+44343 Kleine Er wischt die Tränen weg, bevor jemand guckt.
+43444 Ertappt Du sagst Sorry, wenn deine Stimme zittert.
+34434 Heimlich Er weint nur noch auf dem Klo.
+33443 Fremd Jungs weinen nicht. Er war fünf.
+44334 Zahl Fünf Jahre alt. Und schon peinlich berührt.
+43343 Widerspruch Ihm tut etwas weh. Er tröstet die anderen.
+33434 Kleine Er schaut sich um. Dann erst weint er.
+Z % × Sorry||160
+h1 Er hat sich das Knie aufgeschlagen. Er weint. Und sagt: Entschuldigung. ~.5 >> Wofür?
+= park | kindtom 330 traenen n16 tief; mama 830 um sorge | ball 560 1620 | 340 Entschuldigung.@9 | z=1@9 stein@3
+a1 Mit fünf fiel er vom Rad. Opa sagte: Jungs weinen nicht. >> Was tat er da?
+= strasse | kindtom 300 traenen; opa 820 um ernst hueft | | 780 Jungs/weinen_nicht.@7 | z
+b1 Also sagt er Sorry. Beim Impfen. Beim Zeugnis. Bei Mamas Umzug. >> Was hat er falsch gemacht?
+= blau | kindtom 420 traurig n14 | karton 780 1560 1.2; karton 780 1356 1 | 420 Sorry.@3 | z=40
+b2 Mit sechzehn macht sie Schluss. Er sagt: Sorry, dass ich heule. ~.6 >> Und sie?
+= abend | tom 300 traenen; nina 830 um ernst | | 320 Sorry,_dass/ich_heule.@6 | z=300
+b3 Mit dreißig stirbt sein Hund. Er lacht: Ist ja nur ein Hund. ~.7 >> Glaubt er das?
+= warm | tom 330 laecheln traenen reicht; jan 840 um traurig | ball 560 1580 | 330 Ist_ja_nur/ein_Hund.@7 | z=2000 abbruch@6:.3
+d1 Zu Hause sagt er: Sorry, bin heute anstrengend. >> Wer hat das je gesagt?
+= abend | tom 290 traurig sitzt; nina 830 um sorge reicht | | 320 Bin_heute/anstrengend.@5
+d2 Und wenn seine Stimme zittert, hustet er kurz. >> Was versteckt er da?
+= blau | tom 300 sorge gesicht; chef 830 um ernst | | 320 Hust!@6
+g1 Das ist Scham. Er schämt sich nicht für etwas. Er schämt sich fürs Fühlen. ~.5 >> Wem war das zu viel?
+= nacht | tom 540 traurig gesicht n18 | | | begriff=SCHAM@2
+e1 Eigentlich sagst du Sorry, weil dein Herz funktioniert. ~.5 >> Seit wann ist das ein Fehler?
+= abend | tom 420 traurig brust | herz 760 640 1.2 | | herz@6
+k1 Wer hat dir beigebracht, dass deine Tränen stören? ~.8 >> War es ein Satz?
+= warm | kindtom 420 traenen; tom 740 um traurig reicht | teddy 200 1600 1
+C Er fällt hin. Er weint. Und sagt: Entschuldigung.
+C Du musst dich nicht dafür entschuldigen, dass etwas weh tut.\n\nWer hat dir beigebracht, dass deine Tränen stören?\n\n#eigentlich #psychologie #männerweinen #gefühle #kindheit

@@ -1,0 +1,30 @@
+// Folge 116 „Der Satz am Tisch“. Aus skripte/116.txt gebaut (bau_folge.py), dort ändern.
+const FOLGE = {
+  anzeige: {}, ende: ['k1', 'ende', 1.6],
+  faden: { stellen: [[null, 0], [["a1", 0], 1.0, 0.05], [["b1", 2], 7.0, 0.6], [["b2", 2], 12.0, 0.6], [["b3", 1], 30.0, 0.6]], zeige: v => zaehler9(v, "% Jahr~e", "ALTER SATZ", 150, 270) },
+  schnitt: [
+    {"s": "b", "raum": "nacht", "ohne": 1, "kam": [[540, 960, 1.12], [540, 960, 1]], "c": {"r": "nacht", "wer": "tom 330 ernst ;  papa 800 um schatten", "t6": ["h1", 6], "sagt": "760 Du_schaffst/das_eh_nicht. @t6"}},
+    {"s": "b", "ab": ["a1", 0], "raum": "abend", "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "abend", "wer": "kindtom 280 laecheln ;  papa 840 um laecheln sitzt", "p": "tisch 560 1560 ;  ball 300 1700 1", "vorn": "teller 480 1226 .9 voll ;  teller 700 1226 .9 voll", "t8": ["a1", 8], "sagt": "800 Du_doch_nicht! @t8", "zz": 1}},
+    {"s": "b", "ab": ["b1", 0], "raum": "still", "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "blau", "wer": "tom 330 traurig s.86", "p": "wort 760 640 .7 Du/doch_nicht", "zz": 1}},
+    {"s": "b", "ab": ["b2", 0], "raum": "garten", "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "park", "t6": ["b2", 6], "wer": "tom 300 ernst geht >60@t6 ;  anna 800 laecheln", "p": "baum 960 1480 .8", "t5": ["b2", 5], "sagt": "~320 Du_doch_nicht @t5", "zz": 1}},
+    {"s": "b", "ab": ["b3", 0], "raum": "nacht", "kam": [[540, 960, 1], [540, 980, 1.05]], "c": {"r": "nacht", "wer": "tom 270 ernst sitzt tief", "p": "tisch 640 1560 ;  laptop 640 1226 1.3 Senden? ;  kalender 830 620 .8 Mai", "zz": 1}},
+    {"s": "b", "ab": ["b4", 0], "raum": "nacht", "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "nacht", "wer": "tom 270 traurig sitzt tief ;  papa 880 um geist", "p": "tisch 640 1560 ;  laptop 640 1226 1.3 gelöscht", "zz": 1}},
+    {"s": "b", "ab": ["d1", 0], "raum": "garten", "ohne": 1, "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "park", "wer": "kindsam 420 laecheln hoch ;  tom 850 um auf vor", "p": "baum 200 1560 1.3", "t11": ["d1", 11], "sagt": "820 Du_schaf… @t11"}},
+    {"s": "b", "ab": ["d2", 0], "raum": "garten", "ohne": 1, "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "park", "wer": "kindsam 420 laecheln hoch ;  tom 850 um sorge gesicht", "p": "baum 200 1560 1.3"}},
+    {"s": "b", "ab": ["g1", 0], "raum": "nacht", "ohne": 1, "kam": [[540, 960, 1], [540, 980, 1.05]], "c": {"r": "nacht", "wer": "tom 500 ernst ;  papa 780 geist", "begriff": "INNERE STIMME", "tb": ["g1", 3]}},
+    {"s": "b", "ab": ["e1", 0], "raum": "still", "ohne": 1, "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "grau", "wer": "tom 330 ernst", "p": "spiegel 760 1560 1 ;  foto 760 1130 1 papa"}},
+    {"s": "b", "ab": ["k1", 0], "raum": "abend", "ohne": 1, "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "abend", "wer": "tom 300 ernst reicht", "p": "tisch 660 1560 ;  stuhl 960 1560 ;  zettel 640 1110 .8 …"}},
+  ],
+  klang: [
+    [["h1", 6], "plopp", 0.35],
+    [["h1", 6], "dunkel", 0.6],
+    [["a1", 8], "plopp", 0.35],
+    [["b2", 5], "plopp", 0.35],
+    [["b2", 6], "schritt", 0.5],
+    [["b4", 1], "loeschen", 0.5],
+    [["d1", 11], "plopp", 0.35],
+    [["d2", 3], "bremse", 0.4],
+    [["g1", 3], "stempel", 0.45],
+    [["k1", "ende", 0.3], "herz", 0.8],
+  ],
+};

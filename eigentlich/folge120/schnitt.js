@@ -1,0 +1,33 @@
+// Folge 120 „Das Erbe“. Aus skripte/120.txt gebaut (bau_folge.py), dort ändern.
+const FOLGE = {
+  anzeige: {}, ende: ['k1', 'ende', 1.6],
+  faden: { stellen: [[null, 0], [["a1", 0], 2.0, 0.05], [["b2", 0], 3.0, 0.6], [["b5", 8], 4.0, 0.6]], zeige: v => zaehler9(v, "%. Generation", "", 110, 310) },
+  schnitt: [
+    {"s": "b", "raum": "still", "ohne": 1, "kam": [[540, 960, 1.12], [540, 960, 1]], "c": {"r": "grau", "wer": "jan 330 ernst", "p": "karton 760 1560 1.3 Papa ;  bild 760 640 1"}},
+    {"s": "b", "ab": ["a1", 0], "raum": "abend", "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "abend", "wer": "papa 760 geht ernst ;  mama 260 traurig ;  kindjan 480 traurig", "p": "tuer 960 1500 1 offen ;  pulli 860 1000 .7 #5E5240", "zz": 1}},
+    {"s": "b", "ab": ["b1", 0], "raum": "nacht", "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "nacht", "wer": "kindjan 420 ernst hueft", "p": "tuer 780 1500 1.05 zu", "t5": ["b1", 5], "sagt": "420 Ich_nie! @t5", "zz": 1}},
+    {"s": "b", "ab": ["b2", 0], "raum": "wohnzimmer", "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "warm", "wer": "jan 280 ernst ;  nina 830 um auf vor", "t5": ["b2", 5], "sagt": "780 Sag_doch/was! @t5", "zz": 1}},
+    {"s": "b", "ab": ["b3", 0], "raum": "wohnzimmer", "kam": [[540, 960, 1], [540, 980, 1.05]], "c": {"r": "warm", "wer": "jan 420 ernst reicht ;  nina 160 traurig", "p": "tuer 860 1500 1 spalt ;  pulli 640 1000 .8 #5E5240", "zz": 1}},
+    {"s": "b", "ab": ["b4", 0], "raum": "nacht", "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "nacht", "wer": "jan 320 sorge", "p": "spiegel 760 1560 1.05 ;  foto 760 1130 1.15 papa", "zz": 1}},
+    {"s": "b", "ab": ["b5", 0], "raum": "nacht", "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "nacht", "wer": "jan 760 um ernst ;  kindnina 330 ernst s.55", "zz": 1}},
+    {"s": "b", "ab": ["d1", 0], "raum": "garten", "ohne": 1, "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "park", "wer": "kindnina 760 geht ernst ;  kindben 300 ernst", "t8": ["d1", 8], "sagt": "300 Warte! @t8"}},
+    {"s": "b", "ab": ["d2", 0], "raum": "wohnzimmer", "ohne": 1, "kam": [[540, 960, 1], [540, 980, 1.05]], "c": {"r": "warm", "wer": "lea 330 auf hueft ;  mama 780 geist hueft", "t3": ["d2", 3], "sagt": "380 Nicht_in/diesem_Ton! @t3"}},
+    {"s": "b", "ab": ["g1", 0], "raum": "still", "ohne": 1, "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "grau", "wer": "opa 200 ernst ;  papa 440 ernst ;  jan 680 ernst ;  kindnina 900 ernst", "begriff": "WEITERGABE", "tb": ["g1", 2]}},
+    {"s": "b", "ab": ["e1", 0], "raum": "abend", "ohne": 1, "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "abend", "wer": "jan 560 ernst haengt ;  kindnina 860 um ernst", "p": "pulli 300 1560 1 #5E5240"}},
+    {"s": "b", "ab": ["k1", 0], "raum": "wohnzimmer", "ohne": 1, "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "warm", "wer": "jan 640 um laecheln ;  nina 330 laecheln ;  kindnina 860 um laecheln hoch", "p": "tuer 90 1500 1 zu", "t2": ["k1", 2], "sagt": "600 Ich_bleibe. @t2"}},
+  ],
+  klang: [
+    [["h1", "ende", 0], "stille", 0.5],
+    [["a1", "ende", 0], "tuerzu", 0.5],
+    [["b1", 5], "plopp", 0.35],
+    [["b2", 5], "plopp", 0.35],
+    [["b3", 1], "aermel", 0.5],
+    [["b4", 4], "dunkel", 0.5],
+    [["b5", "ende", 0], "stille", 0.5],
+    [["d1", 8], "plopp", 0.35],
+    [["d2", 3], "plopp", 0.35],
+    [["g1", 2], "stempel", 0.45],
+    [["k1", 2], "plopp", 0.35],
+    [["k1", "ende", 0.3], "herz", 0.8],
+  ],
+};

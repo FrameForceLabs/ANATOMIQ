@@ -1,0 +1,30 @@
+// Folge 103 „Die tote Pflanze“. Aus skripte/103.txt gebaut (bau_folge.py), dort ändern.
+const FOLGE = {
+  anzeige: {}, ende: ['k1', 'ende', 1.6],
+  faden: { stellen: [[null, 0], [["b1", 0], 1.0, 0.05], [["b2", 0], 10.0, 0.6], [["b3", 0], 20.0, 0.6], [["b5", 0], 52.0, 0.6]], zeige: v => zaehler9(v, "Woche %", "", 170, 310) },
+  schnitt: [
+    {"s": "b", "raum": "wohnzimmer", "ohne": 1, "kam": [[700.0, 1000.0, 1.06], [700.0, 1000.0, 1.2]], "c": {"r": "warm", "wer": "anna 320 ernst reicht haelt=eimer", "p": "tischlein 760 1560 ;  pflanze 760 1226 1.3 1"}},
+    {"s": "b", "ab": ["a1", 0], "raum": "wohnzimmer", "ohne": 1, "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "rosa", "wer": "anna 270 laecheln reicht ;  tom 820 um laecheln vor", "p": "karton 960 1560 ;  pflanze 545 1130 1 0"}},
+    {"s": "b", "ab": ["b1", 0], "raum": "wohnzimmer", "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "warm", "wer": "anna 320 traurig", "p": "tischlein 760 1560 ;  pflanze 760 1226 1.3 .35 ;  fenster 760 620 .8", "zz": 1}},
+    {"s": "b", "ab": ["b2", 0], "raum": "still", "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "grau", "wer": "anna 320 ernst n16", "p": "tischlein 760 1560 ;  pflanze 760 1226 1.3 1 ;  fenster 760 620 .8 #A8B0C4", "zz": 1}},
+    {"s": "b", "ab": ["b3", 0], "raum": "still", "kam": [[540, 960, 1], [540, 980, 1.05]], "c": {"r": "grau", "wer": "anna 320 laecheln reicht", "p": "karton 600 1000 .8 Erde ;  tischlein 760 1560 ;  pflanze 760 1226 1.3 1", "zz": 1}},
+    {"s": "b", "ab": ["b4", 0], "raum": "wohnzimmer", "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "warm", "wer": "anna 270 laecheln ;  mira 840 um sorge", "p": "tischlein 545 1560 ;  pflanze 545 1226 1.1 1", "t4": ["b4", 4], "sagt": "290 Die_braucht/nur_Zeit. @t4", "zz": 1}},
+    {"s": "b", "ab": ["b5", 0], "raum": "abend", "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "abend", "wer": "anna 320 muede reicht haelt=eimer n14", "p": "tischlein 760 1560 ;  pflanze 760 1226 1.3 1", "vorn": "wolke 760 1236 .55 #8AC8E8", "zz": 1}},
+    {"s": "b", "ab": ["d1", 0], "raum": "nacht", "ohne": 1, "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "nacht", "wer": "lea 320 traurig brust", "p": "schrank 780 1520 ;  pulli 780 900 1.2"}},
+    {"s": "b", "ab": ["d2", 0], "raum": "abend", "ohne": 1, "kam": [[540, 960, 1], [540, 980, 1.05]], "c": {"r": "abend", "wer": "oma 300 ernst", "p": "bett 760 1560 .9 #E8B45A ;  teddy 800 1330 .9 ;  bild 760 640"}},
+    {"s": "b", "ab": ["g1", 0], "raum": "still", "ohne": 1, "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "grau", "wer": "anna 320 ernst", "p": "tischlein 760 1560 ;  pflanze 760 1226 1.3 1", "begriff": "HOFFNUNG", "tb": ["g1", 2]}},
+    {"s": "b", "ab": ["e1", 0], "raum": "wohnzimmer", "ohne": 1, "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "rosa", "wer": "anna 300 zu laecheln brust ;  tom 820 um geist laecheln", "p": "tischlein 545 1560 ;  pflanze 545 1226 1.1 0"}},
+    {"s": "b", "ab": ["k1", 0], "raum": "wohnzimmer", "ohne": 1, "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "warm", "wer": "anna 320 laecheln reicht", "p": "tischlein 760 1560 ;  pflanze 760 1226 .6 0 ;  fenster 760 620 .8"}},
+  ],
+  klang: [
+    [["h1", 4], "tropfen", 0.5],
+    [["a1", 4], "herz", 0.5],
+    [["b2", 4], "zettel", 0.3],
+    [["b4", 4], "plopp", 0.35],
+    [["b5", 3], "giessen", 0.6],
+    [["d2", "ende", 0], "stille", 0.5],
+    [["g1", 2], "stempel", 0.45],
+    [["k1", 6], "plopp", 0.4],
+    [["k1", "ende", 0.3], "herz", 0.8],
+  ],
+};

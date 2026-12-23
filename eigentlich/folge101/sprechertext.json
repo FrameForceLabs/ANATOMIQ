@@ -1,0 +1,17 @@
+{
+ "titel": "Hey",
+ "zeilen": [
+  {"id":"h1","scene":0,"text":"Drei Wochen Stille. Dann schreibt er: Hey. Sie sagt alles ab.","hold":0.4},
+  {"id":"a1","scene":1,"text":"Ihre beste Freundin wartet mit Kuchen. Sie schreibt ihr: Ich bin krank.","hold":0.35},
+  {"id":"b1","scene":2,"text":"Neunzehn Uhr. Sie duscht. Sie schminkt sich.","hold":0.35},
+  {"id":"b2","scene":2,"text":"Zwanzig Uhr. Sie schreibt zurück. Zwei Haken.","hold":0.35},
+  {"id":"b3","scene":2,"text":"Dreiundzwanzig Uhr. Sie sitzt noch da. In ihrem schönsten Kleid.","hold":0.6},
+  {"id":"b4","scene":2,"text":"Am nächsten Tag schreibt er: Sorry. Eingeschlafen.","hold":0.35},
+  {"id":"c1","scene":3,"text":"Und sie ist nicht mal wütend. Sie ist erleichtert.","hold":0.5},
+  {"id":"d1","scene":4,"text":"Früher war es Papa. Ein Anruf im Jahr. Zum Geburtstag.","hold":0.35},
+  {"id":"d2","scene":4,"text":"Heute ist es auch der Chef. Ein Lob im Jahr. Du bleibst.","hold":0.35},
+  {"id":"g1","scene":5,"text":"Das heißt Breadcrumbing. Er streut Krümel, damit du hungrig bleibst.","hold":0.5},
+  {"id":"e1","scene":6,"text":"Eigentlich wartest du nicht auf ihn. Du wartest auf den nächsten Krümel.","hold":0.5},
+  {"id":"k1","scene":7,"text":"Bist du satt? Oder nur nicht mehr am Verhungern?","hold":0.8}
+ ]
+}

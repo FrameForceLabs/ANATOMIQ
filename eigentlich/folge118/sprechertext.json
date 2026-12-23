@@ -1,0 +1,16 @@
+{
+ "titel": "Das stille Haus",
+ "zeilen": [
+  {"id":"h1","scene":0,"text":"In diesem Haus hat nie jemand geschrien. Alle hatten trotzdem Angst.","hold":0.5},
+  {"id":"a1","scene":1,"text":"Eine Tasse zerbricht. Mama sagt: Ist nichts. Und schweigt.","hold":0.35},
+  {"id":"b1","scene":2,"text":"Tag eins. Sie stellt den Teller hin. Ein bisschen zu fest.","hold":0.35},
+  {"id":"b2","scene":2,"text":"Tag zwei. Das Kind malt ein Herz und legt es vor ihre Tür.","hold":0.35},
+  {"id":"b3","scene":2,"text":"Tag drei. Das Herz liegt noch da.","hold":0.7},
+  {"id":"b4","scene":2,"text":"Tag vier. Sie sagt: Gibst du mir das Salz? Alle atmen auf.","hold":0.35},
+  {"id":"d1","scene":3,"text":"Heute schreibt dein Freund nur noch mit Punkt. Und dir wird schlecht.","hold":0.35},
+  {"id":"d2","scene":3,"text":"Eine Kollegin grüßt nicht. Du überlegst den ganzen Tag, was war.","hold":0.35},
+  {"id":"g1","scene":4,"text":"Das ist stille Gewalt. Strafen, ohne ein Wort zu sagen.","hold":0.5},
+  {"id":"e1","scene":5,"text":"Eigentlich war es bei euch nie friedlich. Es war nur leise.","hold":0.5},
+  {"id":"k1","scene":6,"text":"Wessen Schweigen kannst du heute noch lesen?","hold":0.8}
+ ]
+}

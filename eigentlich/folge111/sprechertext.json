@@ -1,0 +1,16 @@
+{
+ "titel": "Leerer Stuhl",
+ "zeilen": [
+  {"id":"h1","scene":0,"text":"Sein Stuhl ist seit Jahren leer. Sie flüstern immer noch.","hold":0.4},
+  {"id":"a1","scene":1,"text":"Früher kam er um sechs. Dann wurde es still im Haus.","hold":0.35},
+  {"id":"b1","scene":2,"text":"Null Jahre. Ben hört am Schlüssel, wie der Abend wird.","hold":0.35},
+  {"id":"b2","scene":2,"text":"Zwei Jahre weg. Eine Gabel fällt. Alle halten den Atem an.","hold":0.6},
+  {"id":"b3","scene":2,"text":"Vier Jahre weg. Der Stuhl steht noch da. Keiner setzt sich drauf.","hold":0.35},
+  {"id":"b4","scene":2,"text":"Sechs Jahre weg. Ben ist erwachsen. Er macht Türen ganz leise zu.","hold":0.35},
+  {"id":"d1","scene":3,"text":"Seine Freundin lässt einen Topf fallen. Sein Herz rast.","hold":0.5},
+  {"id":"d2","scene":3,"text":"Der Chef ruft: Hast du kurz Zeit? Und du überlegst, was du falsch gemacht hast.","hold":0.35},
+  {"id":"g1","scene":4,"text":"Das ist alte Angst. Der Kopf weiß Bescheid. Der Körper noch nicht.","hold":0.5},
+  {"id":"e1","scene":5,"text":"Eigentlich ist er längst weg. Nur dein Körper hat es noch nicht gehört.","hold":0.5},
+  {"id":"k1","scene":6,"text":"Wer sagt ihm, dass du heute laut lachen darfst?","hold":0.8}
+ ]
+}

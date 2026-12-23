@@ -1,0 +1,45 @@
+# 107 | Die offene Tür | Offene Tür | Skins | 1
+S Er sagt immer, er kommt bald vorbei, und sie räumt jedes Mal auf.
+W Seine Worte kommen an, er selbst nie.
+F Er hat gerade viel zu tun.
+V Ein Versprechen beruhigt ihn und hält sie fest.
+A Papa verspricht den Zoo. Die Freundin sagt seit Jahren: Wir müssen uns mal sehen.
+E Ein Versprechen, auf das man immer noch wartet.
+Q erfunden
+55454 Zahl Zwölfmal hat er gesagt: Ich komme. Zwölfmal hat sie aufgeräumt.
+44444 Kleine Sie lässt die Tür einen Spalt offen. Es zieht nur.
+43444 Falsch Er hat nicht wenig Zeit. Er hat andere Pläne.
+44343 Widerspruch Seine Worte kommen immer an. Er nie.
+43444 Ertappt Du hast wieder gesagt: Kein Problem. Es war eins.
+34434 Heimlich Sie kauft zwei Stück Kuchen. Und isst beide.
+33443 Fremd Bald, schreibt er. Bald ist sein Lieblingswort.
+44334 Zahl Zwölf Versprechen. Kein einziges Klingeln.
+43343 Kleine Sie prüft die Klingel. Sie geht.
+33434 Widerspruch Sie räumt für jemanden auf, der nie kommt.
+Z % ×|ICH KOMME|170
+h1 Zwölfmal hat er gesagt: Ich komme. Zwölfmal hat sie aufgeräumt. ~.4 >> Und kam er?
+= warm | lea 300 laecheln reicht | tuer 780 1500 1.05 offen; lampe 420 420 | | z=12
+a1 Das erste Mal. Sie kauft Blumen. Er schreibt: Mir ist was dazwischengekommen. >> Was denn?
+= warm | lea 280 ernst handy | tischlein 780 1560; blume 780 1226 1.2; blume 730 1226 .9 | | z=1 nachricht@7
+b1 Das vierte Mal. Sie kauft Kuchen. Er meldet sich gar nicht. >> Fragt sie nach?
+= abend | lea 280 traurig sitzt ruht | tisch 640 1560; stuhl 960 1560; kuchen 640 1226 1.2; wanduhr 760 600 1 9 | | z=4 ticken@e:.5
+b2 Das achte Mal. Ihr Geburtstag. Die Tür steht offen. ~.6 >> Kommt er heute?
+= nacht | lea 270 ernst | tuer 780 1500 1.05 offen; geschenk 540 1560 1 | | z=8 boe@6:.5
+b3 Sie prüft sogar die Klingel. Sie funktioniert. ~.6 >> Warum kommt er dann nicht?
+= stadt | lea 420 ernst vor | tuer 800 1500 1.05 zu; stern 640 960 .5 | | z klirr@e:.4
+b4 Um Mitternacht schreibt er: Bald. Versprochen. >> Glaubt sie ihm?
+= chat Paul,online | #Mitternacht; Bald. Versprochen ❤️@4 | | | z=9
+b5 Und sie räumt wieder auf. >> Warum glaubt sie das noch?
+= warm | lea 330 ernst reicht n16 | karton 640 1560; tuer 860 1500 1 spalt | | z=12 schrubben@3
+d1 Papa hat dir auch den Zoo versprochen. Jeden Sommer. >> Und wer noch?
+= park | kindlea 340 ernst; papa 820 um handy | wort 560 560 .7 nächste_Woche @4; ball 560 1580
+d2 Und wie oft schreibst du selbst: Wir müssen uns mal wieder sehen? >> Was sind diese Sätze?
+= chat Nina,zuletzt heute | #2022; >Wir müssen uns mal wieder sehen!; #2024; >Wir müssen uns mal wieder sehen!; #heute; >Wir müssen uns mal wieder sehen!
+g1 Leere Versprechen. Worte, die nie losgehen. ~.5 >> Warum sagt er sie dann?
+= grau | tom 820 um laecheln sitzt handy; lea 220 traurig | wort 520 600 .6 bald_… | | begriff=LEERE_WORTE@0
+e1 Eigentlich war es kein Versprechen. Er wollte nur kein Nein sagen. ~.5 >> Und meine Tür?
+= nacht | lea 270 traurig | tuer 780 1500 1.05 offen
+k1 Für wen steht deine Tür offen, durch die nie jemand kommt? ~.8 >> Wie lange noch?
+= warm | lea 300 ernst vor | tuer 780 1500 1.05 spalt !7; tuer 780 1500 1.05 zu @7 | | tuerzu@7:.6
+C Zwölfmal „Ich komme“. Zwölfmal aufgeräumt.
+C Manche Versprechen sind nur ein Nein, das sich nicht traut.\n\nFür wen steht deine Tür offen?\n\n#eigentlich #psychologie #versprechen #beziehung #enttäuschung

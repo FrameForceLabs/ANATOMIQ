@@ -1,0 +1,43 @@
+# 116 | Der Satz am Tisch | Satz am Tisch | two_faced | 3
+S Ein Satz vom Abendessen vor dreißig Jahren stoppt ihn bis heute.
+W Der Vater ist nicht da, seine Stimme schon.
+F Er ist einfach vorsichtig.
+V Er hält einen geliehenen Satz für seine eigene Meinung.
+A Er spricht sie nicht an. Er schickt die Bewerbung nicht ab.
+E Der eine Satz, der einen selbst immer wieder stoppt.
+Q erfunden
+55455 Fremd Dreißig Jahre alt ist dieser Satz: Du schaffst das eh nicht.
+44444 Zahl Fünf Wörter beim Abendessen. Dreißig Jahre Wirkung.
+43444 Falsch Er zweifelt nicht an sich. Jemand anders tut es.
+44343 Widerspruch Papa sitzt nicht im Raum. Er redet trotzdem mit.
+43444 Ertappt Du kennst den Satz, der dich immer stoppt.
+34434 Heimlich Die Bewerbung liegt fertig da. Seit Mai.
+33443 Fremd Du doch nicht. Mehr hat er nicht gesagt.
+44334 Zahl Ein Abendessen. Dreißig Jahre Nachtisch.
+43343 Kleine Er löscht die Mail. Ohne zu wissen, warum.
+33434 Widerspruch Er sagt es leise. Es klingt wie Papa.
+Z % Jahr~e|ALTER SATZ|150
+h1 Dreißig Jahre alt ist dieser Satz: Du schaffst das eh nicht. ~.5 >> Wer hat ihn gesagt?
+= nacht | tom 330 ernst; papa 800 um schatten | | 760 Du_schaffst/das_eh_nicht.@6 | dunkel@6:.6
+a1 Er war acht und wollte Fußballer werden. Papa lachte nur. >> War das böse gemeint?
+= abend | kindtom 280 laecheln; papa 840 um laecheln sitzt | tisch 560 1560; ball 300 1700 1 // teller 480 1226 .9 voll; teller 700 1226 .9 voll | 800 Du_doch_nicht!@8 | z=1
+b1 Mit fünfzehn will er singen. Der Satz ist schneller. >> Singt er?
+= blau | tom 330 traurig s.86 | wort 760 640 .7 Du/doch_nicht | | z=7@2
+b2 Mit zwanzig will er sie ansprechen. Er geht an ihr vorbei. ~.6 >> Was hat ihn aufgehalten?
+= park | tom 300 ernst geht >60@6; anna 800 laecheln | baum 960 1480 .8 | ~320 Du_doch_nicht@5 | z=12@2 schritt@6
+b3 Mit achtunddreißig schreibt er eine Bewerbung. Fertig seit Mai. >> Schickt er sie ab?
+= nacht | tom 270 ernst sitzt tief | tisch 640 1560; laptop 640 1226 1.3 Senden?; kalender 830 620 .8 Mai | | z=30@1
+b4 Er löscht sie. Papa ist nicht mal im Raum. ~.7 >> Wer hat dann gesprochen?
+= nacht | tom 270 traurig sitzt tief; papa 880 um geist | tisch 640 1560; laptop 640 1226 1.3 gelöscht | | z loeschen@1
+d1 Sein Kleiner will auf den Baum klettern. Und Tom macht den Mund auf. ~.6 >> Was wird er sagen?
+= park | kindsam 420 laecheln hoch; tom 850 um auf vor | baum 200 1560 1.3 | 820 Du_schaf…@11 |
+d2 Im letzten Moment beißt er sich auf die Zunge. >> Was war das gerade?
+= park | kindsam 420 laecheln hoch; tom 850 um sorge gesicht | baum 200 1560 1.3 | | bremse@3:.4
+g1 Das ist die innere Stimme. Nur geliehen. Seit dreißig Jahren. ~.5 >> Darf ich sie zurückgeben?
+= nacht | tom 500 ernst; papa 780 geist | | | begriff=INNERE_STIMME@3
+e1 Eigentlich zweifelst nicht du an dir. Du sprichst nur nach. ~.5 >> Wem gehört mein Satz?
+= grau | tom 330 ernst | spiegel 760 1560 1; foto 760 1130 1 papa
+k1 Wie heißt dein Satz? Und wer hat ihn zuerst gesagt? ~.8 >> Wer war das?
+= abend | tom 300 ernst reicht | tisch 660 1560; stuhl 960 1560; zettel 640 1110 .8 …
+C Ein Satz vom Abendessen. Dreißig Jahre alt. Er wirkt immer noch.
+C Manche Zweifel sind nur geliehen.\n\nWie heißt dein Satz? Und wer hat ihn zuerst gesagt?\n\n#eigentlich #psychologie #innerestimme #kindheit #selbstzweifel

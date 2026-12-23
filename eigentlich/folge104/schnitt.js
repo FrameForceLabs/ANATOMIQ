@@ -1,0 +1,30 @@
+// Folge 104 „Zwei Teller“. Aus skripte/104.txt gebaut (bau_folge.py), dort ändern.
+const FOLGE = {
+  anzeige: {}, ende: ['k1', 'ende', 1.6],
+  faden: { stellen: [[null, 0], [["a1", 0], 1.0, 0.05], [["b1", 0], 30.0, 0.6], [["b2", 0], 100.0, 0.6], [["b4", 0], 200.0, 0.6]], zeige: v => zaehler9(v, "Abend %", "", 170, 310) },
+  schnitt: [
+    {"s": "b", "raum": "abend", "ohne": 1, "kam": [[540, 960, 1.12], [540, 960, 1]], "c": {"r": "abend", "wer": "mira 240 ernst reicht", "p": "lampe 600 440 ;  tisch 620 1560 ;  stuhl 960 1560", "vorn": "teller 480 1226 1 voll ;  teller 780 1226 1 voll"}},
+    {"s": "b", "ab": ["a1", 0], "raum": "wohnzimmer", "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "warm", "wer": "mira 240 ernst", "p": "lampe 600 440 ;  tisch 620 1560 ;  stuhl 960 1560", "t4": ["a1", 4], "vorn": "teller 480 1226 1 voll ;  teller 780 1226 1 voll @t4", "t6": ["a1", 6], "sagt": "260 Ups._Zu_viel. @t6", "zz": 1}},
+    {"s": "b", "ab": ["b1", 0], "raum": "still", "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "blau", "wer": "mira 320 ernst reicht haelt=tasche", "t4": ["b1", 4], "p": "schild 760 1080 .8 sein/Käse @t4", "t8": ["b1", 8], "sagt": "~400 Bäh. @t8", "zz": 1}},
+    {"s": "b", "ab": ["b2", 0], "raum": "abend", "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "abend", "wer": "mira 230 ernst ;  nina 880 um sorge", "p": "tisch 560 1560", "vorn": "teller 430 1226 1 voll ;  teller 700 1226 1 voll", "t4": ["b2", 4], "sagt": "800 Für_wen_ist/der_zweite? @t4", "zz": 1}},
+    {"s": "b", "ab": ["b3", 0], "raum": "abend", "kam": [[540, 960, 1], [540, 980, 1.05]], "c": {"r": "abend", "wer": "mira 230 laecheln ;  nina 880 um sorge", "p": "tisch 560 1560", "vorn": "teller 430 1226 1 voll ;  teller 700 1226 1 voll", "t2": ["b3", 2], "sagt": "280 Für_mittags. @t2", "zz": 1}},
+    {"s": "b", "ab": ["b4", 0], "raum": "nacht", "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "nacht", "wer": "mira 700 ernst reicht n14", "p": "tisch 420 1560 ;  stuhl 950 1560", "vorn": "teller 300 1226 1 voll ;  teller 540 1226 1 voll", "zz": 1}},
+    {"s": "b", "ab": ["b5", 0], "raum": "wohnzimmer", "ohne": 1, "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "warm", "wer": "tom 260 laecheln sitzt reicht ;  lea 840 um laecheln sitzt reicht", "p": "lampe 550 440 #5A8AB8 ;  tisch 550 1560", "vorn": "teller 440 1226 .9 voll ;  teller 660 1226 .9 voll"}},
+    {"s": "b", "ab": ["d1", 0], "raum": "wohnzimmer", "ohne": 1, "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "warm", "wer": "mama 240 laecheln reicht", "p": "tisch 660 1560 ;  bild 860 620", "t3": ["d1", 3], "t4": ["d1", 4], "t5": ["d1", 5], "vorn": "teller 470 1226 .8 voll ;  teller 600 1226 .8 voll @t3 ;  teller 730 1226 .8 voll @t4 ;  teller 860 1226 .8 voll @t5"}},
+    {"s": "bett", "ab": ["d2", 0], "raum": "nacht", "ohne": 1, "kam": [[540, 960, 1], [540, 980, 1.05]], "c": {"r": "nacht", "wer": "mira ernst", "p": "handygross 780 600 .5 0171_…"}},
+    {"s": "b", "ab": ["g1", 0], "raum": "abend", "ohne": 1, "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "abend", "wer": "mira 240 traurig reicht", "p": "tisch 620 1560 ;  stuhl 960 1560", "vorn": "teller 480 1226 1 voll ;  teller 780 1226 1 voll", "begriff": "LOSLASSEN", "tb": ["g1", 3]}},
+    {"s": "b", "ab": ["e1", 0], "raum": "nacht", "ohne": 1, "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "nacht", "wer": "mira 260 traurig sitzt", "p": "tisch 620 1560 ;  stuhl 960 1560", "vorn": "teller 480 1226 1 voll ;  teller 780 1226 1 voll"}},
+    {"s": "b", "ab": ["k1", 0], "raum": "wohnzimmer", "ohne": 1, "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "warm", "t4": ["k1", 4], "wer": "mira 240 laecheln ;  nina 860 um laecheln sitzt >840@t4", "p": "lampe 560 440 ;  tisch 550 1560", "vorn": "teller 440 1226 .9 voll ;  teller 660 1226 .9 voll"}},
+  ],
+  klang: [
+    [["h1", 4], "klirr", 0.4],
+    [["a1", 6], "plopp", 0.35],
+    [["b1", 8], "plopp", 0.35],
+    [["b2", 4], "plopp", 0.35],
+    [["b3", 2], "plopp", 0.35],
+    [["b4", 3], "knarren", 0.5],
+    [["b5", "ende", 0], "stille", 0.5],
+    [["g1", 3], "stempel", 0.45],
+    [["k1", "ende", 0.3], "herz", 0.8],
+  ],
+};

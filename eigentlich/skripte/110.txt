@@ -1,0 +1,45 @@
+# 110 | Die Entschuldigung | Entschuldigung | Memory_Reboot | 2
+S Nach einem Streit wartet sie auf eine Entschuldigung, er wartet, bis sie es vergisst.
+W Beide warten, aber auf das Gegenteil.
+F Er weiß nicht, dass er sie verletzt hat.
+V Schweigen lässt die Zeit die Schuld wegräumen.
+A Der Vater, der nach dem Schreien nur zum Essen ruft. Der Chef, der am nächsten Tag Witze macht.
+E Eine Entschuldigung, die nie kam.
+Q erfunden
+55454 Widerspruch Sie wartet auf ein Sorry. Er wartet, bis sie es vergisst.
+44444 Zahl Neun Tage Stille. Dann fragt er: Was essen wir?
+43444 Falsch Du hast ihm nicht verziehen. Du warst nur müde.
+44343 Kleine Er stellt ihr einen Kaffee hin. Kein Wort dazu.
+43444 Ertappt Du hast wieder so getan, als wäre nichts.
+34434 Heimlich Er schaut auf die Uhr. Bald ist sie wieder normal.
+33443 Fremd Bist du immer noch sauer, fragt er genervt.
+44334 Zahl Tag neun. Sie lacht über seinen Witz.
+43343 Kleine Sie übt den Satz, den er sagen müsste.
+33434 Widerspruch Er war laut. Sie sagt Entschuldigung.
+Z Tag %|OHNE SORRY|170
+h1 Sie wartet auf ein Sorry. Er wartet, bis sie es vergisst. ~.4 >> Wer hält länger durch?
+= abend | nina 270 traurig um; tom 820 ernst | wanduhr 550 600 1 8 | | ticken@6:.6
+a1 Tag eins. Er hat geschrien. Vor allen Gästen. >> Sagt er etwas?
+= warm | tom 300 auf streng vor; nina 640 um traurig; mira 880 um ernst s.88 | lampe 540 420 | 300 Du_nervst!@4 | z=1 dunkel@4:.5
+b1 Tag drei. Er schaut fern. Sie wartet neben ihm. >> Merkt er es?
+= nacht | nina 240 traurig; tom 760 ernst sitzt |  stehlampe 980 1540 .9 | | z=3
+b2 Tag fünf. Er stellt ihr Kaffee hin. Kein Wort dazu. ~.6 >> War das eine Entschuldigung?
+= warm | nina 260 ernst sitzt ruht; tom 860 um ernst reicht | tisch 550 1560 // tasse 560 1226 1.1 @5 | | z=5 klirr@6:.3
+b3 Tag sieben. Er fragt: Bist du immer noch sauer? >> Wer ist jetzt schuld?
+= blau | nina 270 traurig; tom 830 um streng hueft | | 780 Immer_noch/sauer?@3 | z=7
+b4 Tag neun. Sie lacht über seinen Witz. ~.7 >> Hat sie verziehen?
+= warm | nina 270 laecheln; tom 830 um laecheln | lampe 550 440 | | z=9 abbruch@e:.4
+b5 Er denkt: Na also. Erledigt. >> Für wen ist es erledigt?
+= warm | tom 620 laecheln sitzt | fenster 260 640; haken 860 640 1.4 @4 | ~620 Na_also.@2
+d1 So war es bei Papa auch. Erst laut. Dann hieß es: Essen ist fertig. >> Und heute?
+= abend | kindnina 270 traurig; papa 830 um ernst | tisch 560 1560; teller 560 1226 1 voll | 780 Essen/ist_fertig!@12
+d2 So ist es mit dem Chef. Gestern gebrüllt. Heute Witze. >> Warum macht er das?
+= blau | jan 280 ernst; chef 820 um laecheln reicht | laptop 540 1226 1; tischlein 540 1560 | 790 Na,_Kollege!@8
+g1 Das ist Schweigen als Strategie. Die Zeit räumt seine Schuld weg. ~.5 >> Und wo bleibt mein Schmerz?
+= nacht | tom 820 um ernst sitzt; nina 260 traurig | wanduhr 560 640 1.2 10 | | begriff=AUSSITZEN@2
+e1 Eigentlich hast du nicht verziehen. Du warst nur zu müde zum Warten. ~.5 >> Liegt es also noch in mir?
+= bett nacht | nina muede | herzriss 760 560 1
+k1 Auf welches Sorry wartest du heute noch? ~.8 >> Kommt es noch?
+= abend | nina 420 ernst haengt | stuhl 800 1560 1.1; lampe 800 440
+C Er wartet nicht, bis er bereit ist. Er wartet, bis du es vergisst.
+C Müde sein ist nicht dasselbe wie verzeihen.\n\nAuf welches Sorry wartest du heute noch?\n\n#eigentlich #psychologie #streit #beziehung #verzeihen

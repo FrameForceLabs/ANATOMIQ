@@ -1,0 +1,17 @@
+{
+ "titel": "Die Entschuldigung",
+ "zeilen": [
+  {"id":"h1","scene":0,"text":"Sie wartet auf ein Sorry. Er wartet, bis sie es vergisst.","hold":0.4},
+  {"id":"a1","scene":1,"text":"Tag eins. Er hat geschrien. Vor allen Gästen.","hold":0.35},
+  {"id":"b1","scene":2,"text":"Tag drei. Er schaut fern. Sie wartet neben ihm.","hold":0.35},
+  {"id":"b2","scene":2,"text":"Tag fünf. Er stellt ihr Kaffee hin. Kein Wort dazu.","hold":0.6},
+  {"id":"b3","scene":2,"text":"Tag sieben. Er fragt: Bist du immer noch sauer?","hold":0.35},
+  {"id":"b4","scene":2,"text":"Tag neun. Sie lacht über seinen Witz.","hold":0.7},
+  {"id":"b5","scene":2,"text":"Er denkt: Na also. Erledigt.","hold":0.35},
+  {"id":"d1","scene":3,"text":"So war es bei Papa auch. Erst laut. Dann hieß es: Essen ist fertig.","hold":0.35},
+  {"id":"d2","scene":3,"text":"So ist es mit dem Chef. Gestern gebrüllt. Heute Witze.","hold":0.35},
+  {"id":"g1","scene":4,"text":"Das ist Schweigen als Strategie. Die Zeit räumt seine Schuld weg.","hold":0.5},
+  {"id":"e1","scene":5,"text":"Eigentlich hast du nicht verziehen. Du warst nur zu müde zum Warten.","hold":0.5},
+  {"id":"k1","scene":6,"text":"Auf welches Sorry wartest du heute noch?","hold":0.8}
+ ]
+}

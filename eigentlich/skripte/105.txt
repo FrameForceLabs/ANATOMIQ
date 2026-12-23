@@ -1,0 +1,45 @@
+# 105 | Fast frei | Fast frei | Memory_Reboot | 4
+S Immer wenn sie einen Tag lang nicht an ihn denkt, schreibt er wieder.
+W Er will sie nicht zurück, aber er lässt sie nicht los.
+F Er vermisst sie.
+V Er hält die Tür offen, damit sie für ihn da bleibt.
+A Der Freund aus der Schule, der erst wieder nett ist, wenn man geht. Die Kündigung, nach der plötzlich Lob kommt.
+E Der Mensch, der sich immer meldet, wenn es einem besser geht.
+Q erfunden
+55455 Widerspruch Sie ist fast über ihn weg. Genau dann schreibt er wieder.
+44444 Zahl Neunundzwanzig gute Tage. Am dreißigsten schreibt er.
+43444 Falsch Du denkst, er kommt zurück. Er schaut nur nach.
+44343 Kleine Sie lacht zum ersten Mal. Ihr Handy leuchtet.
+43444 Ertappt Du hast ihn gelöscht. Du kennst die Nummer auswendig.
+34434 Heimlich Er merkt es, wenn sie aufhört zu warten.
+33443 Fremd Musste gerade an dich denken, schreibt er.
+44334 Zahl Vier Wörter. Und alles fängt von vorne an.
+43343 Kleine Er schickt ein Herz. Dann nichts mehr.
+33434 Widerspruch Er geht nie ganz. Er bleibt nie ganz.
+Z Tag %|OHNE IHN|170
+h1 Sie ist fast über ihn weg. Genau dann schreibt er wieder. ~.4 >> Woher weiß er das?
+= park | anna 330 laecheln geht | baum 880 1500; sonne 800 480 .8; handygross 740 1180 .7 ❤️ @8 | | vibrieren@8:.6
+a1 Tag eins. Sie löscht seine Nummer. Sie weint. >> Schafft sie es?
+= nacht | anna 330 traenen handy n14 | nachtfenster 760 640 | | z=1 loeschen@3
+b1 Tag zehn. Sie isst wieder richtig. >> Wird es besser?
+= warm | anna 280 ernst sitzt reicht | lampe 600 440; tisch 640 1560 // teller 560 1226 1 voll | | z=10
+b2 Tag zwanzig. Sie lacht wieder. Richtig laut. >> Ist sie frei?
+= abend | anna 280 laecheln; nina 820 um laecheln | lampe 540 440 #5AB0D8; tischlein 550 1560; tasse 510 1226 .8; tasse 600 1226 .8 #F28A5A | 300 Haha!@3 | z=20
+b3 Tag neunundzwanzig. Den ganzen Tag nicht an ihn gedacht. ~.6 >> Und dann?
+= park | anna 420 laecheln hoch | baum 880 1500; sonne 800 480 .8 | | z=29 vogel@2:.5
+b4 Tag dreißig. Er schreibt: Musste gerade an dich denken. >> Antwortet sie?
+= chat Unbekannt,zuletzt vor 30 Tagen | Musste gerade an dich denken. ❤️ @4 | | | z=30
+b5 Sie antwortet nach vier Minuten. Er antwortet nicht mehr. ~.7 >> Wo steht sie jetzt?
+= chat Unbekannt,zuletzt vor 3 Tagen | Musste gerade an dich denken. ❤️; >Ich auch an dich 🙈 @4 | | | z=1@6
+d1 Kennst du das aus der Schule? Du gehst weg, plötzlich ist sie nett. >> Und später?
+= park | kindanna 300 um ernst; kindlea 820 um laecheln hoch | ball 560 1580 | 800 Spiel_doch_mit!@8
+d2 Du kündigst. Und auf einmal bist du ganz wichtig. >> Was ist das für ein Spiel?
+= blau | jan 280 ernst; chef 820 um laecheln reicht | karton 90 1560 .8; zettel 550 1150 .5 Kündigung | 760 Wir_brauchen_dich!@6
+g1 Man nennt es On-Off. An, wenn du gehst. Aus, wenn du bleibst. ~.5 >> Will er mich denn nicht zurück?
+= nacht | anna 250 ernst; tom 860 um laecheln handy | stehlampe 560 1560 .9 @5 !9; stehlampe 560 1560 .9 aus @9 | | begriff=ON_OFF@3 schalter@5 schalter@9
+e1 Eigentlich kommt er nicht zurück. Er schaut nur, ob du noch da bist. ~.5 >> Und wenn ich nicht mehr da bin?
+= nacht | anna 270 traurig; tom 900 um ernst | tuer 760 1500 1.05 spalt
+k1 Wer macht die Tür zu: er oder du? ~.8 >> Traue ich mich?
+= warm | anna 300 laecheln vor | tuer 760 1500 1.05 zu | | tuerzu@4:.7
+C Neunundzwanzig gute Tage. Am dreißigsten schreibt er.
+C Manche kommen nicht zurück. Sie schauen nur nach, ob du noch wartest.\n\nWer macht die Tür zu: er oder du?\n\n#eigentlich #psychologie #onoffbeziehung #expartner #loslassen

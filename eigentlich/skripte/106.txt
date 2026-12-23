@@ -1,0 +1,43 @@
+# 106 | Sein Name mit Herz | Name mit Herz | two_faced | 5
+S Sie speichert ihn mit Herz, bei ihm steht nur ihr Vorname mit einem Zusatz.
+W Sie weiß alles von ihm, er nicht mal ihren Nachnamen.
+F Er kann sich Namen schlecht merken.
+V Einer liebt, der andere lässt sich lieben.
+A Das Kind mit dem Poster vom großen Bruder. Der Kollege, dessen Geburtstag keiner kennt.
+E Der Mensch, bei dem man selbst nur eine Nummer ist.
+Q erfunden
+55454 Kleine In ihrem Handy hat er ein Herz. In seinem steht: Anna Fitness.
+44444 Zahl Zwei Jahre. Er kennt ihren Nachnamen nicht.
+43444 Falsch Er vergisst Namen nicht. Er vergisst ihren.
+44343 Widerspruch Sie kennt seine Schuhgröße. Er kennt ihre Augenfarbe nicht.
+43444 Ertappt Du weißt, wie er seinen Kaffee trinkt. Und er?
+34434 Heimlich Sie hat gesehen, wie er sie gespeichert hat.
+33443 Fremd Wer ist Anna Fitness, fragt sein Freund.
+44334 Zahl Drei Geschenke von ihr. Null von ihm.
+43343 Kleine Sie sucht ihren Namen in seinem Handy.
+33434 Widerspruch Er sagt Schatz. Damit er sich nicht verspricht.
+Z Tag %||170
+h1 In ihrem Handy hat er ein Herz. In seinem steht: Anna Fitness. ~.4 >> Wie lange geht das schon?
+= rosa | anna 160 laecheln s.8; tom 950 um ernst s.8 | // handygross 340 1200 .72 Tom_❤️; handygross 740 1200 .72 Anna/Fitness @8 | | treffer@8:.5
+a1 Tag eins. Sie merkt sich, wie er Kaffee trinkt. >> Und was merkt er sich?
+= warm | anna 280 laecheln; tom 820 um laecheln haelt=tasse reicht | tischlein 550 1560; tasse 550 1226 1 #F28A5A | ~300 schwarz,/zwei_Zucker@4 | z=1
+b1 Tag hundert. Sein Geburtstag. Sie backt die ganze Nacht. >> Freut er sich?
+= abend | anna 280 laecheln vor; tom 840 um laecheln | tischlein 550 1560; kuchen 550 1226 1.3; kerze 550 1090 .6 | 800 Oh._Nett.@8 | z=100
+b2 Tag zweihundert. Ihr Geburtstag. Er schreibt: Wann war der noch mal? >> Hat er ihn vergessen?
+= chat Tom ❤️,online | #Heute; Wann war dein Geburtstag noch mal? 😅 @5 | | | z=200
+b3 Tag dreihundert. Er muss ein Paket für sie ausfüllen. >> Was fehlt ihm?
+= blau | tom 300 ernst reicht n12 | tisch 700 1560; karton 700 1226 1.4 | | z=300 stift@6
+b4 Er fragt: Wie heißt du noch mal weiter? ~.7 >> Nach dreihundert Tagen?
+= blau | tom 820 um ernst; anna 270 traurig | karton 550 1560 1.2 | 780 Wie_heißt_du/weiter?@2 | z stille@e:.6
+d1 Als Kind hattest du ein Bild vom großen Bruder am Bett. Er keins von dir. >> Wo noch?
+= bett nacht | jan ernst | foto 760 560 1.2 ben
+d2 Im Büro kennst du alle Geburtstage. Deinen kennt keiner. >> Wie heißt das?
+= blau | jan 300 ernst sitzt haelt=kuchen reicht | kalender 780 620 1.3 24.; tischlein 720 1560
+g1 Das nennt man Einseitigkeit. Einer liebt. Der andere lässt sich lieben. ~.5 >> Und was bin ich dann für ihn?
+= rosa | anna 270 traurig reicht haelt=herz; tom 860 um ernst handy | | | begriff=EINSEITIG@3
+e1 Eigentlich hast du ihn gespeichert. Er hat dich nur abgelegt. ~.5 >> Gibt es jemanden, der mich kennt?
+= abend | anna 300 traurig handy n14 | schrank 800 1520 .9; karton 800 1480 1 Anna
+k1 Wer kennt deinen Nachnamen, dein Lieblingsessen und deine Angst? ~.8 >> Wer wäre das?
+= warm | anna 280 laecheln; nina 820 um laecheln reicht | lampe 550 440; tischlein 550 1560; kuchen 550 1226 1
+C In deinem Handy hat er ein Herz. Und du in seinem?
+C Schau nicht, was er schreibt. Schau, was er sich merkt.\n\nWer kennt deinen Nachnamen, dein Lieblingsessen und deine Angst?\n\n#eigentlich #psychologie #beziehung #dating #selbstwert

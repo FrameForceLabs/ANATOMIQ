@@ -1,0 +1,32 @@
+// Folge 110 „Die Entschuldigung“. Aus skripte/110.txt gebaut (bau_folge.py), dort ändern.
+const FOLGE = {
+  anzeige: {}, ende: ['k1', 'ende', 1.6],
+  faden: { stellen: [[null, 0], [["a1", 0], 1.0, 0.05], [["b1", 0], 3.0, 0.6], [["b2", 0], 5.0, 0.6], [["b3", 0], 7.0, 0.6], [["b4", 0], 9.0, 0.6]], zeige: v => zaehler9(v, "Tag %", "OHNE SORRY", 170, 270) },
+  schnitt: [
+    {"s": "b", "raum": "abend", "ohne": 1, "kam": [[540, 960, 1.12], [540, 960, 1]], "c": {"r": "abend", "wer": "nina 270 traurig um ;  tom 820 ernst", "p": "wanduhr 550 600 1 8"}},
+    {"s": "b", "ab": ["a1", 0], "raum": "wohnzimmer", "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "warm", "wer": "tom 300 auf streng vor ;  nina 640 um traurig ;  mira 880 um ernst s.88", "p": "lampe 540 420", "t4": ["a1", 4], "sagt": "300 Du_nervst! @t4", "zz": 1}},
+    {"s": "b", "ab": ["b1", 0], "raum": "nacht", "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "nacht", "wer": "nina 240 traurig ;  tom 760 ernst sitzt", "p": "stehlampe 980 1540 .9", "zz": 1}},
+    {"s": "b", "ab": ["b2", 0], "raum": "wohnzimmer", "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "warm", "wer": "nina 260 ernst sitzt ruht ;  tom 860 um ernst reicht", "p": "tisch 550 1560", "t5": ["b2", 5], "vorn": "tasse 560 1226 1.1 @t5", "zz": 1}},
+    {"s": "b", "ab": ["b3", 0], "raum": "still", "kam": [[540, 960, 1], [540, 980, 1.05]], "c": {"r": "blau", "wer": "nina 270 traurig ;  tom 830 um streng hueft", "t3": ["b3", 3], "sagt": "780 Immer_noch/sauer? @t3", "zz": 1}},
+    {"s": "b", "ab": ["b4", 0], "raum": "wohnzimmer", "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "warm", "wer": "nina 270 laecheln ;  tom 830 um laecheln", "p": "lampe 550 440", "zz": 1}},
+    {"s": "b", "ab": ["b5", 0], "raum": "wohnzimmer", "ohne": 1, "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "warm", "wer": "tom 620 laecheln sitzt", "t4": ["b5", 4], "p": "fenster 260 640 ;  haken 860 640 1.4 @t4", "t2": ["b5", 2], "sagt": "~620 Na_also. @t2"}},
+    {"s": "b", "ab": ["d1", 0], "raum": "abend", "ohne": 1, "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "abend", "wer": "kindnina 270 traurig ;  papa 830 um ernst", "p": "tisch 560 1560 ;  teller 560 1226 1 voll", "t12": ["d1", 12], "sagt": "780 Essen/ist_fertig! @t12"}},
+    {"s": "b", "ab": ["d2", 0], "raum": "still", "ohne": 1, "kam": [[540, 960, 1], [540, 980, 1.05]], "c": {"r": "blau", "wer": "jan 280 ernst ;  chef 820 um laecheln reicht", "p": "laptop 540 1226 1 ;  tischlein 540 1560", "t8": ["d2", 8], "sagt": "790 Na,_Kollege! @t8"}},
+    {"s": "b", "ab": ["g1", 0], "raum": "nacht", "ohne": 1, "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "nacht", "wer": "tom 820 um ernst sitzt ;  nina 260 traurig", "p": "wanduhr 560 640 1.2 10", "begriff": "AUSSITZEN", "tb": ["g1", 2]}},
+    {"s": "bett", "ab": ["e1", 0], "raum": "nacht", "ohne": 1, "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "nacht", "wer": "nina muede", "p": "herzriss 760 560 1"}},
+    {"s": "b", "ab": ["k1", 0], "raum": "abend", "ohne": 1, "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "abend", "wer": "nina 420 ernst haengt", "p": "stuhl 800 1560 1.1 ;  lampe 800 440"}},
+  ],
+  klang: [
+    [["h1", 6], "ticken", 0.6],
+    [["a1", 4], "plopp", 0.35],
+    [["a1", 4], "dunkel", 0.5],
+    [["b2", 6], "klirr", 0.3],
+    [["b3", 3], "plopp", 0.35],
+    [["b4", "ende", 0], "abbruch", 0.4],
+    [["b5", 2], "plopp", 0.35],
+    [["d1", 12], "plopp", 0.35],
+    [["d2", 8], "plopp", 0.35],
+    [["g1", 2], "stempel", 0.45],
+    [["k1", "ende", 0.3], "herz", 0.8],
+  ],
+};

@@ -1,0 +1,45 @@
+# 103 | Die tote Pflanze | Tote Pflanze | snowfall | 4
+S Jeden Sonntag gießt sie eine Pflanze, die seit Monaten tot ist.
+W Sie sieht, dass sie tot ist, und gießt weiter.
+F Sie hofft, dass sie wieder wächst.
+V Sie pflegt die Erinnerung an die Zeit, als sie geblüht hat.
+A Der Pullover vom Ex, das Kinderzimmer, der Verein, in dem keiner mehr lacht.
+E Etwas, das man pflegt, obwohl es längst vorbei ist.
+Q erfunden
+55454 Kleine Sie gießt sie jeden Sonntag. Die Pflanze ist seit Monaten tot.
+44444 Widerspruch Kein Blatt mehr dran. Trotzdem stellt sie sie ins Licht.
+44343 Zahl Zweiundfünfzig Sonntage Wasser. Für einen trockenen Stock.
+43444 Falsch Sie hofft nicht auf Blätter. Sie hofft auf ihn.
+43444 Ertappt Du weißt, dass es tot ist. Du gießt trotzdem.
+34434 Heimlich Sie dreht den Topf, damit keiner die braune Seite sieht.
+33443 Fremd Die kommt noch, sagt sie zu jedem Besuch.
+44334 Zahl Ein Jahr Wasser. Kein einziges grünes Blatt.
+43343 Widerspruch Sie kauft neue Erde. Für etwas, das nicht lebt.
+33434 Kleine Sie redet mit einem Topf voller Erde.
+Z Woche %||170
+h1 Sie gießt sie jeden Sonntag. Die Pflanze ist seit Monaten tot. ~.4 >> Warum gießt sie weiter?
+= warm | anna 320 ernst reicht haelt=eimer | tischlein 760 1560; pflanze 760 1226 1.3 1 | | tropfen@4 nah=700,1000,1.2
+a1 Er hat sie ihr geschenkt. Am Tag, als sie zusammenzogen. >> Wer ist er?
+= rosa | anna 270 laecheln reicht; tom 820 um laecheln vor | karton 960 1560; pflanze 545 1130 1 0 | | herz@4:.5
+b1 Woche eins ohne ihn. Ein Blatt wird gelb. >> Kann man das noch retten?
+= warm | anna 320 traurig | tischlein 760 1560; pflanze 760 1226 1.3 .35; fenster 760 620 .8 | | z=1
+b2 Woche zehn. Alle Blätter liegen auf dem Boden. >> Wirft sie sie weg?
+= grau | anna 320 ernst n16 | tischlein 760 1560; pflanze 760 1226 1.3 1; fenster 760 620 .8 #A8B0C4 | | z=10 zettel@4:.3
+b3 Woche zwanzig. Sie kauft neue Erde. >> Für einen toten Stock?
+= grau | anna 320 laecheln reicht | karton 600 1000 .8 Erde; tischlein 760 1560; pflanze 760 1226 1.3 1 | | z=20
+b4 Besuch kommt. Sie sagt: Die braucht nur Zeit. ~.5 >> Glaubt sie das wirklich?
+= warm | anna 270 laecheln; mira 840 um sorge | tischlein 545 1560; pflanze 545 1226 1.1 1 | 290 Die_braucht/nur_Zeit.@4 | z
+b5 Woche zweiundfünfzig. Sie gießt. Wasser läuft über den Tisch. ~.6 >> Was macht sie da?
+= abend | anna 320 muede reicht haelt=eimer n14 | tischlein 760 1560; pflanze 760 1226 1.3 1 // wolke 760 1236 .55 #8AC8E8 | | z=52 giessen@3:.6
+d1 So hängt sein Pullover noch in deinem Schrank. >> Und sonst?
+= nacht | lea 320 traurig brust | schrank 780 1520; pulli 780 900 1.2
+d2 So lässt Oma das Kinderzimmer, wie es war. Seit dreißig Jahren. >> Warum tun wir das?
+= abend | oma 300 ernst | bett 760 1560 .9 #E8B45A; teddy 800 1330 .9; bild 760 640 | | stille@e:.5
+g1 Das ist Hoffnung ohne ein einziges Zeichen. ~.5 >> Was gießt sie dann?
+= grau | anna 320 ernst | tischlein 760 1560; pflanze 760 1226 1.3 1 | | begriff=HOFFNUNG@2
+e1 Eigentlich gießt du nicht die Pflanze. Du gießt die Zeit, als sie blühte. ~.5 >> Und was mache ich mit dem Topf?
+= rosa | anna 300 zu laecheln brust; tom 820 um geist laecheln | tischlein 545 1560; pflanze 545 1226 1.1 0
+k1 Was würde in deinem Topf wachsen, wenn Platz wäre? ~.8 >> Was habe ich nie gepflanzt?
+= warm | anna 320 laecheln reicht | tischlein 760 1560; pflanze 760 1226 .6 0; fenster 760 620 .8 | | plopp@6:.4
+C Ein ganzes Jahr gießen. Kein einziges grünes Blatt.
+C Manchmal pflegst du nicht die Liebe. Nur die Erinnerung daran.\n\nWas würde in deinem Topf wachsen, wenn Platz wäre?\n\n#eigentlich #psychologie #loslassen #trennung #neuanfang

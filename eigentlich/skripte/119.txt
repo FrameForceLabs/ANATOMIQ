@@ -1,0 +1,43 @@
+# 119 | Das brave Kind | Das brave Kind | snowfall | 5
+S Ein Mädchen wird gelobt, weil man es nie bemerkt.
+W Je weniger man von ihr merkt, desto mehr Lob bekommt sie.
+F Sie ist ein pflegeleichtes Kind.
+V Sie wurde fürs Verschwinden gelobt und weiß nicht, was sie will.
+A Die Speisekarte, bei der sie immer sagt: Mir egal. Das Geburtstagsgeschenk, das sie sich nicht wünscht.
+E Ein eigener Wunsch, den man nie laut gesagt hat.
+Q erfunden
+55454 Widerspruch Man merkt sie gar nicht. Das ist das schönste Lob ihrer Kindheit.
+44444 Kleine Der Kellner fragt, was sie will. Sie weiß es nicht.
+43444 Falsch Sie war kein einfaches Kind. Sie war ein leises.
+44343 Zahl Drei Geschwister. Zwei schreien. Eine verschwindet.
+43444 Ertappt Du sagst: Mir egal. Du weißt es nur nicht.
+34434 Heimlich Sie hat Hunger. Sie sagt es nicht.
+33443 Fremd Die ist so brav, die merkt man gar nicht.
+44334 Zahl Ein Wunsch in zehn Jahren. Er war: nichts.
+43343 Kleine Sie macht ihr Bett. Das ihres Bruders gleich mit.
+33434 Widerspruch Alle loben sie. Keiner sieht sie.
+Z % × brav||160
+h1 Man merkt sie gar nicht. Das ist das schönste Lob ihrer Kindheit. ~.5 >> Was ist daran schlimm?
+= warm | mama 800 um laecheln; oma 960 um laecheln s.88; kindanna 260 geist ernst | | 760 So_ein/braves_Kind!@4 | z=1
+a1 Ihr Bruder schreit. Alle rennen. Sie räumt leise auf. >> Sieht das jemand?
+= warm | kindben 780 um auf hoch; mama 930 um sorge reicht; kindanna 260 ernst tief n14 | ball 380 1600; buch 480 1610 1 | 740 Aaah!@2 | z
+b1 Hundertmal hört sie: Mit dir hat man gar keine Arbeit. >> Was lernt sie daraus?
+= abend | kindanna 300 laecheln; mama 800 um laecheln reicht | | 760 Du_machst/keine_Arbeit!@4 | z=100
+b2 Sie hat Hunger. Sie sagt nichts. Das wäre ja Arbeit. ~.5 >> Und wenn sie krank ist?
+= abend | kindanna 260 ernst ruht; mama 860 ernst | tisch 640 1560 // teller 560 1226 1 leer | | z=500
+b3 Sie hat Fieber. Sie legt sich selbst ins Bett. ~.6 >> Wer findet sie?
+= bett nacht | anna muede | teddy 900 1330 .8; mond 820 560 .8 | | z=900
+b4 Mit dreißig fragt der Kellner: Und Sie? Sie schaut zu den anderen. >> Was will sie?
+= warm | anna 280 sorge sitzt; jan 830 um ernst vor | lampe 550 420; tisch 550 1560; zettel 540 1130 .6 Menü | 800 Und_Sie?@5 | z
+d1 Ihr Freund fragt, wohin in den Urlaub. Sie sagt: Mir egal. >> Ist es ihr egal?
+= abend | tom 830 um laecheln reicht; anna 280 laecheln | koffer 560 1560 1 | 320 Mir_egal!@9
+d2 Zum Geburtstag wünscht sie sich: nichts. Wie jedes Jahr. >> Was fehlt da?
+= rosa | anna 330 laecheln | geschenk 760 1560 1.3; frage 760 1180 1 | |
+g1 So entsteht das brave Kind. Geliebt fürs Verschwinden. ~.5 >> Wo ist es hin?
+= grau | kindanna 540 geist ernst | | | begriff=DAS_BRAVE_KIND@4
+e1 Eigentlich warst du nie einfach. Du hast dich nur leicht gemacht. ~.5 >> Was wollte ich denn?
+= nacht | anna 400 ernst; kindanna 740 um geist | mond 820 520 1
+k1 Was willst du essen, wenn keiner zuschaut? ~.8 >> Weiß ich das?
+= warm | anna 280 laecheln sitzt reicht | tisch 640 1560; lampe 640 420 // kuchen 640 1226 1.2; teller 850 1226 .9 voll
+C Die merkt man gar nicht. Das war das Lob ihrer Kindheit.
+C Mir egal heißt oft: Ich habe nie gelernt, etwas zu wollen.\n\nWas willst du essen, wenn keiner zuschaut?\n\n#eigentlich #psychologie #braveskind #kindheit #peoplepleaser

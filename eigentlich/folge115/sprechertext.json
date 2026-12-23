@@ -1,0 +1,16 @@
+{
+ "titel": "Stark mit neun",
+ "zeilen": [
+  {"id":"h1","scene":0,"text":"Sie ist neun. Sie deckt ihre Mama zu und macht das Licht aus.","hold":0.5},
+  {"id":"a1","scene":1,"text":"Papa ist weg. Mama weint in der Küche. Sie holt ein Taschentuch.","hold":0.35},
+  {"id":"b1","scene":2,"text":"Sie kocht Nudeln. Auf einem Hocker, weil sie zu klein ist.","hold":0.35},
+  {"id":"b2","scene":2,"text":"Mit elf unterschreibt sie ihre Fünf selbst. Mama hat genug.","hold":0.35},
+  {"id":"b3","scene":2,"text":"Alle sagen: So reif für ihr Alter.","hold":0.6},
+  {"id":"b4","scene":2,"text":"Mit dreißig hat sie Fieber. Sie fährt allein zum Arzt.","hold":0.35},
+  {"id":"d1","scene":3,"text":"Ihr Freund fragt: Soll ich kommen? Sie schreibt: Geht schon.","hold":0.35},
+  {"id":"d2","scene":3,"text":"Beim Umzug hilft sie allen. Ihre Kisten trägt sie allein.","hold":0.35},
+  {"id":"g1","scene":4,"text":"Man nennt es Parentifizierung. Das Kind wird zur Mutter der Mutter.","hold":0.5},
+  {"id":"e1","scene":5,"text":"Eigentlich warst du nie stark. Es war nur sonst keiner da.","hold":0.5},
+  {"id":"k1","scene":6,"text":"Wer darf dich heute zudecken?","hold":0.8}
+ ]
+}
