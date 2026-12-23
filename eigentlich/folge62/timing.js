@@ -1,1 +1,822 @@
-window.TIMING={"total": 59.07000000000011, "segments": [{"id": "h1", "scene": 0, "text": "Die Ratte verliebte sich in ihren Feind. Zumindest sah es so aus.", "start": 0.1, "end": 4.51, "words": [["Die", 0.1, 0.355], ["Ratte", 0.355, 0.72], ["verliebte", 0.72, 1.305], ["sich", 1.305, 1.615], ["in", 1.615, 1.815], ["ihren", 1.815, 2.18], ["Feind.", 2.18, 2.6], ["Zumindest", 2.78, 3.365], ["sah", 3.365, 3.62], ["es", 3.62, 3.82], ["so", 3.82, 4.02], ["aus.", 4.02, 4.33]]}, {"id": "a1", "scene": 1, "text": "Normalerweise riecht eine Ratte Katze. Und rennt.", "start": 5.08, "end": 8.435, "words": [["Normalerweise", 5.08, 5.885], ["riecht", 5.885, 6.305], ["eine", 6.305, 6.615], ["Ratte", 6.615, 6.98], ["Katze.", 6.98, 7.4], ["Und", 7.58, 7.835], ["rennt.", 7.835, 8.255]]}, {"id": "a2", "scene": 1, "text": "Aber diese hier hat einen Parasiten. Er heißt Toxoplasma. Den gibt es wirklich.", "start": 8.905000000000001, "end": 14.300000000000004, "words": [["Aber", 8.905, 9.215], ["diese", 9.215, 9.58], ["hier", 9.58, 9.89], ["hat", 9.89, 10.145], ["einen", 10.145, 10.51], ["Parasiten.", 10.51, 11.15], ["Er", 11.33, 11.53], ["heißt", 11.53, 11.895], ["Toxoplasma.", 11.895, 12.59], ["Den", 12.77, 13.025], ["gibt", 13.025, 13.335], ["es", 13.335, 13.535], ["wirklich.", 13.535, 14.12]]}, {"id": "b1", "scene": 2, "text": "Er sitzt in ihrem Gehirn. Und dreht etwas um.", "start": 14.870000000000005, "end": 18.075, "words": [["Er", 14.87, 15.07], ["sitzt", 15.07, 15.435], ["in", 15.435, 15.635], ["ihrem", 15.635, 16.0], ["Gehirn.", 16.0, 16.475], ["Und", 16.655, 16.91], ["dreht", 16.91, 17.275], ["etwas", 17.275, 17.64], ["um.", 17.64, 17.895]]}, {"id": "b2", "scene": 2, "text": "Sie riecht Katze. Und bleibt stehen.", "start": 18.595, "end": 21.200000000000003, "words": [["Sie", 18.595, 18.85], ["riecht", 18.85, 19.27], ["Katze.", 19.27, 19.69], ["Und", 19.87, 20.125], ["bleibt", 20.125, 20.545], ["stehen.", 20.545, 21.02]]}, {"id": "b3", "scene": 2, "text": "Sie riecht Katze. Und geht näher.", "start": 21.770000000000003, "end": 24.210000000000004, "words": [["Sie", 21.77, 22.025], ["riecht", 22.025, 22.445], ["Katze.", 22.445, 22.865], ["Und", 23.045, 23.3], ["geht", 23.3, 23.61], ["näher.", 23.61, 24.03]]}, {"id": "b4", "scene": 2, "text": "Es zieht sie hin. Nur die Angst fehlt.", "start": 24.780000000000005, "end": 27.564999999999998, "words": [["Es", 24.78, 24.98], ["zieht", 24.98, 25.345], ["sie", 25.345, 25.6], ["hin.", 25.6, 25.91], ["Nur", 26.09, 26.345], ["die", 26.345, 26.6], ["Angst", 26.6, 26.965], ["fehlt.", 26.965, 27.385]]}, {"id": "b5", "scene": 2, "text": "Genau das braucht der Parasit. Denn er will in die Katze.", "start": 28.134999999999998, "end": 32.06999999999999, "words": [["Genau", 28.135, 28.5], ["das", 28.5, 28.755], ["braucht", 28.755, 29.23], ["der", 29.23, 29.485], ["Parasit.", 29.485, 30.015], ["Denn", 30.195, 30.505], ["er", 30.505, 30.705], ["will", 30.705, 31.015], ["in", 31.015, 31.215], ["die", 31.215, 31.47], ["Katze.", 31.47, 31.89]]}, {"id": "d1", "scene": 3, "text": "Wir brauchen dafür keinen Parasiten. Wir verwechseln Alarm mit Liebe.", "start": 32.989999999999995, "end": 37.55000000000001, "words": [["Wir", 32.99, 33.245], ["brauchen", 33.245, 33.775], ["dafür", 33.775, 34.14], ["keinen", 34.14, 34.56], ["Parasiten.", 34.56, 35.2], ["Wir", 35.38, 35.635], ["verwechseln", 35.635, 36.33], ["Alarm", 36.33, 36.695], ["mit", 36.695, 36.95], ["Liebe.", 36.95, 37.37]]}, {"id": "c1", "scene": 4, "text": "Er antwortet nicht. Dein Herz rast. Du nennst es Schmetterlinge.", "start": 38.17000000000001, "end": 42.635000000000026, "words": [["Er", 38.17, 38.37], ["antwortet", 38.37, 38.955], ["nicht.", 38.955, 39.375], ["Dein", 39.555, 39.865], ["Herz", 39.865, 40.175], ["rast.", 40.175, 40.54], ["Du", 40.72, 40.92], ["nennst", 40.92, 41.34], ["es", 41.34, 41.54], ["Schmetterlinge.", 41.54, 42.455]]}, {"id": "c2", "scene": 4, "text": "Als Kind war es zu Hause laut. Ruhe fühlt sich heute verdächtig an.", "start": 43.15500000000003, "end": 47.71000000000006, "words": [["Als", 43.155, 43.41], ["Kind", 43.41, 43.72], ["war", 43.72, 43.975], ["es", 43.975, 44.175], ["zu", 44.175, 44.375], ["Hause", 44.375, 44.74], ["laut.", 44.74, 45.105], ["Ruhe", 45.285, 45.595], ["fühlt", 45.595, 45.96], ["sich", 45.96, 46.27], ["heute", 46.27, 46.635], ["verdächtig", 46.635, 47.275], ["an.", 47.275, 47.53]]}, {"id": "c3", "scene": 4, "text": "Der Nette schreibt sofort zurück. Du sagst: Da ist kein Funke.", "start": 48.23000000000006, "end": 52.44000000000008, "words": [["Der", 48.23, 48.485], ["Nette", 48.485, 48.85], ["schreibt", 48.85, 49.38], ["sofort", 49.38, 49.8], ["zurück.", 49.8, 50.275], ["Du", 50.455, 50.655], ["sagst:", 50.655, 51.075], ["Da", 51.075, 51.275], ["ist", 51.275, 51.53], ["kein", 51.53, 51.84], ["Funke.", 51.84, 52.26]]}, {"id": "e1", "scene": 5, "text": "Eigentlich schlägt dein Herz nur schneller.", "start": 53.110000000000085, "end": 55.920000000000094, "words": [["Eigentlich", 53.11, 53.75], ["schlägt", 53.75, 54.225], ["dein", 54.225, 54.535], ["Herz", 54.535, 54.845], ["nur", 54.845, 55.1], ["schneller.", 55.1, 55.74]]}, {"id": "k1", "scene": 6, "text": "Ist das Liebe? Oder Alarm?", "start": 56.590000000000096, "end": 58.25000000000011, "words": [["Ist", 56.59, 56.845], ["das", 56.845, 57.1], ["Liebe?", 57.1, 57.52], ["Oder", 57.52, 57.83], ["Alarm?", 57.83, 58.25]]}]};
+window.TIMING={
+ "total": 56.482,
+ "segments": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "cap": "Die Ratte verliebte sich in ihren Feind. Zumindest sah es so aus.",
+   "say": "Die Ratte verliebte sich in ihren Feind. Zumindest sah es so aus.",
+   "score": 1.0,
+   "asr": "Die Ratte verliebte sich in ihren Feind, zumindest sah es so aus.",
+   "emph": [],
+   "start": 0.12,
+   "end": 4.109,
+   "words": [
+    [
+     "Die",
+     0.12,
+     0.18
+    ],
+    [
+     "Ratte",
+     0.19,
+     0.66
+    ],
+    [
+     "verliebte",
+     0.67,
+     1.23
+    ],
+    [
+     "sich",
+     1.23,
+     1.39
+    ],
+    [
+     "in",
+     1.39,
+     1.47
+    ],
+    [
+     "ihren",
+     1.47,
+     1.71
+    ],
+    [
+     "Feind.",
+     1.71,
+     2.287
+    ],
+    [
+     "Zumindest",
+     2.51,
+     3.06
+    ],
+    [
+     "sah",
+     3.07,
+     3.3
+    ],
+    [
+     "es",
+     3.39,
+     3.58
+    ],
+    [
+     "so",
+     3.63,
+     3.82
+    ],
+    [
+     "aus.",
+     3.87,
+     4.109
+    ]
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "cap": "Normalerweise riecht eine Ratte Katze. Und rennt.",
+   "say": "Normalerweise riecht eine Ratte Katze. Und rennt.",
+   "score": 1.0,
+   "asr": "Normalerweise riecht eine Ratte Katze und rennt.",
+   "emph": [],
+   "start": 4.759,
+   "end": 7.74,
+   "words": [
+    [
+     "Normalerweise",
+     4.759,
+     5.389
+    ],
+    [
+     "riecht",
+     5.389,
+     5.789
+    ],
+    [
+     "eine",
+     5.789,
+     5.949
+    ],
+    [
+     "Ratte",
+     5.949,
+     6.339
+    ],
+    [
+     "Katze.",
+     6.349,
+     6.859
+    ],
+    [
+     "Und",
+     6.909,
+     7.192
+    ],
+    [
+     "rennt.",
+     7.229,
+     7.619
+    ]
+   ]
+  },
+  {
+   "id": "a2",
+   "scene": 1,
+   "cap": "Aber diese hier hat einen Parasiten. Er heißt Toxoplasma. Den gibt es wirklich.",
+   "say": "Aber diese hier hat einen Parasiten. Er heißt Toxoplasma. Den gibt es wirklich.",
+   "score": 1.0,
+   "asr": "Aber diese hier hat einen Parasiten, er heißt Toxoplasma, den gibt es wirklich.",
+   "emph": [],
+   "start": 8.09,
+   "end": 13.15,
+   "words": [
+    [
+     "Aber",
+     8.09,
+     8.33
+    ],
+    [
+     "diese",
+     8.4,
+     8.72
+    ],
+    [
+     "hier",
+     8.72,
+     8.96
+    ],
+    [
+     "hat",
+     8.96,
+     9.19
+    ],
+    [
+     "einen",
+     9.2,
+     9.36
+    ],
+    [
+     "Parasiten.",
+     9.36,
+     10.09
+    ],
+    [
+     "Er",
+     10.16,
+     10.31
+    ],
+    [
+     "heißt",
+     10.32,
+     10.63
+    ],
+    [
+     "Toxoplasma.",
+     10.8,
+     11.75
+    ],
+    [
+     "Den",
+     12.0,
+     12.23
+    ],
+    [
+     "gibt",
+     12.24,
+     12.48
+    ],
+    [
+     "es",
+     12.48,
+     12.67
+    ],
+    [
+     "wirklich.",
+     12.72,
+     13.07
+    ]
+   ]
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "cap": "Er sitzt in ihrem Gehirn. Und dreht etwas um.",
+   "say": "Er sitzt in ihrem Gehirn. Und dreht etwas um.",
+   "score": 1.0,
+   "asr": "Er sitzt in ihrem Gehirn und dreht etwas um.",
+   "emph": [],
+   "start": 13.8,
+   "end": 16.859,
+   "words": [
+    [
+     "Er",
+     13.8,
+     13.86
+    ],
+    [
+     "sitzt",
+     13.95,
+     14.34
+    ],
+    [
+     "in",
+     14.35,
+     14.5
+    ],
+    [
+     "ihrem",
+     14.51,
+     14.83
+    ],
+    [
+     "Gehirn.",
+     14.83,
+     15.38
+    ],
+    [
+     "Und",
+     15.55,
+     15.78
+    ],
+    [
+     "dreht",
+     15.79,
+     16.26
+    ],
+    [
+     "etwas",
+     16.35,
+     16.67
+    ],
+    [
+     "um.",
+     16.67,
+     16.859
+    ]
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "cap": "Sie riecht Katze. Und bleibt stehen.",
+   "say": "Sie riecht Katze. Und bleibt stehen.",
+   "score": 1.0,
+   "asr": "Sie riecht Katze und bleibt stehen.",
+   "emph": [],
+   "start": 17.259,
+   "end": 19.715,
+   "words": [
+    [
+     "Sie",
+     17.259,
+     17.399
+    ],
+    [
+     "riecht",
+     17.409,
+     17.889
+    ],
+    [
+     "Katze.",
+     17.889,
+     18.399
+    ],
+    [
+     "Und",
+     18.529,
+     18.759
+    ],
+    [
+     "bleibt",
+     18.769,
+     19.319
+    ],
+    [
+     "stehen.",
+     19.329,
+     19.715
+    ]
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "cap": "Sie riecht Katze. Und geht näher.",
+   "say": "Sie riecht Katze. Und geht näher.",
+   "score": 1.0,
+   "asr": "Sie riecht Katze und geht näher.",
+   "emph": [],
+   "start": 20.165,
+   "end": 22.651,
+   "words": [
+    [
+     "Sie",
+     20.165,
+     20.358
+    ],
+    [
+     "riecht",
+     20.395,
+     20.795
+    ],
+    [
+     "Katze.",
+     20.795,
+     21.345
+    ],
+    [
+     "Und",
+     21.515,
+     21.798
+    ],
+    [
+     "geht",
+     21.835,
+     22.185
+    ],
+    [
+     "näher.",
+     22.235,
+     22.651
+    ]
+   ]
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "cap": "Es zieht sie hin. Nur die Angst fehlt.",
+   "say": "Es zieht sie hin. Nur die Angst fehlt.",
+   "score": 1.0,
+   "asr": "Es zieht sie hin. Nur die Angst fehlt.",
+   "emph": [],
+   "start": 23.101,
+   "end": 25.523,
+   "words": [
+    [
+     "Es",
+     23.101,
+     23.201
+    ],
+    [
+     "zieht",
+     23.251,
+     23.721
+    ],
+    [
+     "sie",
+     23.731,
+     23.961
+    ],
+    [
+     "hin.",
+     23.971,
+     24.148
+    ],
+    [
+     "Nur",
+     24.291,
+     24.531
+    ],
+    [
+     "die",
+     24.531,
+     24.691
+    ],
+    [
+     "Angst",
+     24.691,
+     25.081
+    ],
+    [
+     "fehlt.",
+     25.091,
+     25.481
+    ]
+   ]
+  },
+  {
+   "id": "b5",
+   "scene": 2,
+   "cap": "Genau das braucht der Parasit. Denn er will in die Katze.",
+   "say": "Genau das braucht der Parasit. Denn er will in die Katze.",
+   "score": 1.0,
+   "asr": "Genau das braucht der Parasit, denn er will in die Katze.",
+   "emph": [],
+   "start": 25.973,
+   "end": 29.159,
+   "words": [
+    [
+     "Genau",
+     25.973,
+     26.273
+    ],
+    [
+     "das",
+     26.283,
+     26.513
+    ],
+    [
+     "braucht",
+     26.523,
+     26.843
+    ],
+    [
+     "der",
+     26.843,
+     27.003
+    ],
+    [
+     "Parasit.",
+     27.003,
+     27.593
+    ],
+    [
+     "Denn",
+     27.723,
+     27.953
+    ],
+    [
+     "er",
+     27.963,
+     28.153
+    ],
+    [
+     "will",
+     28.203,
+     28.363
+    ],
+    [
+     "in",
+     28.363,
+     28.513
+    ],
+    [
+     "die",
+     28.523,
+     28.683
+    ],
+    [
+     "Katze.",
+     28.683,
+     29.113
+    ]
+   ]
+  },
+  {
+   "id": "d1",
+   "scene": 3,
+   "cap": "Wir brauchen dafür keinen Parasiten. Wir verwechseln Alarm mit Liebe.",
+   "say": "Wir brauchen dafür keinen Parasiten. Wir verwechseln Alarm mit Liebe.",
+   "score": 1.0,
+   "asr": "Wir brauchen dafür keinen Parasiten, wir verwechseln Alarm mit Liebe.",
+   "emph": [],
+   "start": 30.159,
+   "end": 34.189,
+   "words": [
+    [
+     "Wir",
+     30.159,
+     30.246
+    ],
+    [
+     "brauchen",
+     30.309,
+     30.789
+    ],
+    [
+     "dafür",
+     30.789,
+     31.179
+    ],
+    [
+     "keinen",
+     31.189,
+     31.509
+    ],
+    [
+     "Parasiten.",
+     31.509,
+     32.159
+    ],
+    [
+     "Wir",
+     32.309,
+     32.469
+    ],
+    [
+     "verwechseln",
+     32.469,
+     33.019
+    ],
+    [
+     "Alarm",
+     33.109,
+     33.579
+    ],
+    [
+     "mit",
+     33.589,
+     33.749
+    ],
+    [
+     "Liebe.",
+     33.749,
+     34.188
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "scene": 4,
+   "cap": "Er antwortet nicht. Dein Herz rast. Du nennst es Schmetterlinge.",
+   "say": "Er antwortet nicht. Dein Herz rast. Du nennst es Schmetterlinge.",
+   "score": 1.0,
+   "asr": "Er antwortet nicht, dein Herz rast, du nennst es Schmetterlinge.",
+   "emph": [],
+   "start": 34.889,
+   "end": 39.482,
+   "words": [
+    [
+     "Er",
+     34.889,
+     35.069
+    ],
+    [
+     "antwortet",
+     35.119,
+     35.749
+    ],
+    [
+     "nicht.",
+     35.759,
+     36.021
+    ],
+    [
+     "Dein",
+     36.159,
+     36.469
+    ],
+    [
+     "Herz",
+     36.479,
+     36.709
+    ],
+    [
+     "rast.",
+     36.879,
+     37.369
+    ],
+    [
+     "Du",
+     37.599,
+     37.789
+    ],
+    [
+     "nennst",
+     37.839,
+     38.229
+    ],
+    [
+     "es",
+     38.239,
+     38.469
+    ],
+    [
+     "Schmetterlinge.",
+     38.559,
+     39.429
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "scene": 4,
+   "cap": "Als Kind war es zu Hause laut. Ruhe fühlt sich heute verdächtig an.",
+   "say": "Als Kind war es zu Hause laut. Ruhe fühlt sich heute verdächtig an.",
+   "score": 1.0,
+   "asr": "Als Kind war es zu Hause laut, Ruhe fühlt sich heute verdächtig an.",
+   "emph": [],
+   "start": 39.882,
+   "end": 43.905,
+   "words": [
+    [
+     "Als",
+     39.882,
+     40.022
+    ],
+    [
+     "Kind",
+     40.112,
+     40.502
+    ],
+    [
+     "war",
+     40.512,
+     40.672
+    ],
+    [
+     "es",
+     40.672,
+     40.822
+    ],
+    [
+     "zu",
+     40.832,
+     41.022
+    ],
+    [
+     "Hause",
+     41.072,
+     41.392
+    ],
+    [
+     "laut.",
+     41.392,
+     41.702
+    ],
+    [
+     "Ruhe",
+     41.872,
+     42.262
+    ],
+    [
+     "fühlt",
+     42.272,
+     42.582
+    ],
+    [
+     "sich",
+     42.592,
+     42.752
+    ],
+    [
+     "heute",
+     42.752,
+     43.072
+    ],
+    [
+     "verdächtig",
+     43.072,
+     43.702
+    ],
+    [
+     "an.",
+     43.712,
+     43.902
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "scene": 4,
+   "cap": "Der Nette schreibt sofort zurück. Du sagst: Da ist kein Funke.",
+   "say": "Der Nette schreibt sofort zurück. Du sagst: Da ist kein Funke.",
+   "score": 1.0,
+   "asr": "Der Nette schreibt sofort zurück, du sagst, da ist kein Funke.",
+   "emph": [],
+   "start": 44.305,
+   "end": 48.079,
+   "words": [
+    [
+     "Der",
+     44.305,
+     44.365
+    ],
+    [
+     "Nette",
+     44.375,
+     44.845
+    ],
+    [
+     "schreibt",
+     44.855,
+     45.175
+    ],
+    [
+     "sofort",
+     45.175,
+     45.495
+    ],
+    [
+     "zurück.",
+     45.495,
+     45.832
+    ],
+    [
+     "Du",
+     46.055,
+     46.205
+    ],
+    [
+     "sagst:",
+     46.215,
+     46.605
+    ],
+    [
+     "Da",
+     46.855,
+     47.045
+    ],
+    [
+     "ist",
+     47.095,
+     47.255
+    ],
+    [
+     "kein",
+     47.255,
+     47.485
+    ],
+    [
+     "Funke.",
+     47.495,
+     48.079
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 5,
+   "cap": "Eigentlich schlägt dein Herz nur schneller.",
+   "say": "Eigentlich schlägt dein Herz nur schneller.",
+   "score": 1.0,
+   "asr": "Eigentlich schlägt dein Herz nur schneller.",
+   "emph": [],
+   "start": 48.829,
+   "end": 50.948,
+   "words": [
+    [
+     "Eigentlich",
+     48.829,
+     49.219
+    ],
+    [
+     "schlägt",
+     49.219,
+     49.689
+    ],
+    [
+     "dein",
+     49.699,
+     49.939
+    ],
+    [
+     "Herz",
+     49.939,
+     50.249
+    ],
+    [
+     "nur",
+     50.339,
+     50.499
+    ],
+    [
+     "schneller.",
+     50.499,
+     50.948
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "scene": 6,
+   "cap": "Ist das Liebe? Oder Alarm?",
+   "say": "Ist das Liebe? Oder Alarm?",
+   "score": 1.0,
+   "asr": "Ist das Liebe oder Alarm?",
+   "emph": [],
+   "start": 51.698,
+   "end": 53.882,
+   "words": [
+    [
+     "Ist",
+     51.698,
+     51.838
+    ],
+    [
+     "das",
+     51.848,
+     52.131
+    ],
+    [
+     "Liebe?",
+     52.168,
+     52.718
+    ],
+    [
+     "Oder",
+     52.808,
+     53.238
+    ],
+    [
+     "Alarm?",
+     53.288,
+     53.811
+    ]
+   ]
+  }
+ ]
+};
