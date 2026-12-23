@@ -1,1 +1,896 @@
-window.TIMING={"total": 60.855000000000125, "segments": [{"id": "h1", "scene": 0, "text": "Sie will ihn retten. Er drückt sie unter Wasser.", "start": 0.1, "end": 3.4700000000000006, "words": [["Sie", 0.1, 0.355], ["will", 0.355, 0.665], ["ihn", 0.665, 0.92], ["retten.", 0.92, 1.395], ["Er", 1.575, 1.775], ["drückt", 1.775, 2.195], ["sie", 2.195, 2.45], ["unter", 2.45, 2.815], ["Wasser.", 2.815, 3.29]]}, {"id": "a1", "scene": 1, "text": "Ein Mann ruft im See um Hilfe. Sie springt sofort.", "start": 4.040000000000001, "end": 7.555, "words": [["Ein", 4.04, 4.295], ["Mann", 4.295, 4.605], ["ruft", 4.605, 4.915], ["im", 4.915, 5.115], ["See", 5.115, 5.37], ["um", 5.37, 5.57], ["Hilfe.", 5.57, 5.99], ["Sie", 6.17, 6.425], ["springt", 6.425, 6.9], ["sofort.", 6.9, 7.375]]}, {"id": "a2", "scene": 1, "text": "Sie schwimmt gut. Bis er ihren Hals packt.", "start": 7.875, "end": 10.88, "words": [["Sie", 7.875, 8.13], ["schwimmt", 8.13, 8.66], ["gut.", 8.66, 8.97], ["Bis", 9.15, 9.405], ["er", 9.405, 9.605], ["ihren", 9.605, 9.97], ["Hals", 9.97, 10.28], ["packt.", 10.28, 10.7]]}, {"id": "a3", "scene": 1, "text": "Er ist nicht böse. Er will nur nach oben.", "start": 11.450000000000001, "end": 14.435000000000002, "words": [["Er", 11.45, 11.65], ["ist", 11.65, 11.905], ["nicht", 11.905, 12.27], ["böse.", 12.27, 12.635], ["Er", 12.815, 13.015], ["will", 13.015, 13.325], ["nur", 13.325, 13.58], ["nach", 13.58, 13.89], ["oben.", 13.89, 14.255]]}, {"id": "a4", "scene": 1, "text": "Und oben ist gerade sie.", "start": 14.955000000000002, "end": 16.685000000000002, "words": [["Und", 14.955, 15.21], ["oben", 15.21, 15.52], ["ist", 15.52, 15.775], ["gerade", 15.775, 16.195], ["sie.", 16.195, 16.505]]}, {"id": "b1", "scene": 2, "text": "Vierzig Sekunden. Er steigt auf ihre Schultern.", "start": 17.405, "end": 20.650000000000002, "words": [["Vierzig", 17.405, 17.88], ["Sekunden.", 17.88, 18.465], ["Er", 18.645, 18.845], ["steigt", 18.845, 19.265], ["auf", 19.265, 19.52], ["ihre", 19.52, 19.83], ["Schultern.", 19.83, 20.47]]}, {"id": "b2", "scene": 2, "text": "Zwanzig. Sie schluckt Wasser. Er atmet.", "start": 20.970000000000002, "end": 23.920000000000005, "words": [["Zwanzig.", 20.97, 21.5], ["Sie", 21.68, 21.935], ["schluckt", 21.935, 22.465], ["Wasser.", 22.465, 22.94], ["Er", 23.12, 23.32], ["atmet.", 23.32, 23.74]]}, {"id": "b3", "scene": 2, "text": "Zehn. Wenn sie bleibt, ertrinken zwei.", "start": 24.490000000000006, "end": 27.205000000000005, "words": [["Zehn.", 24.49, 24.855], ["Wenn", 25.035, 25.345], ["sie", 25.345, 25.6], ["bleibt,", 25.6, 26.075], ["ertrinken", 26.075, 26.66], ["zwei.", 26.66, 27.025]]}, {"id": "b4", "scene": 2, "text": "Also taucht sie ab. Dort unten lässt er los.", "start": 27.825000000000006, "end": 30.974999999999998, "words": [["Also", 27.825, 28.135], ["taucht", 28.135, 28.555], ["sie", 28.555, 28.81], ["ab.", 28.81, 29.065], ["Dort", 29.245, 29.555], ["unten", 29.555, 29.92], ["lässt", 29.92, 30.285], ["er", 30.285, 30.485], ["los.", 30.485, 30.795]]}, {"id": "b5", "scene": 2, "text": "Dann schiebt sie ihm einen Ring hin. Mit Abstand.", "start": 31.994999999999997, "end": 35.420000000000016, "words": [["Dann", 31.995, 32.305], ["schiebt", 32.305, 32.78], ["sie", 32.78, 33.035], ["ihm", 33.035, 33.29], ["einen", 33.29, 33.655], ["Ring", 33.655, 33.965], ["hin.", 33.965, 34.275], ["Mit", 34.455, 34.71], ["Abstand.", 34.71, 35.24]]}, {"id": "c1", "scene": 3, "text": "Ihr Freund trinkt seit zwei Jahren. Sie belügt seinen Chef.", "start": 35.94000000000002, "end": 39.95000000000004, "words": [["Ihr", 35.94, 36.195], ["Freund", 36.195, 36.615], ["trinkt", 36.615, 37.035], ["seit", 37.035, 37.345], ["zwei", 37.345, 37.655], ["Jahren.", 37.655, 38.13], ["Sie", 38.31, 38.565], ["belügt", 38.565, 38.985], ["seinen", 38.985, 39.405], ["Chef.", 39.405, 39.77]]}, {"id": "c2", "scene": 3, "text": "Sie zahlt seine Miete. Sie sagt ihren Freunden ab.", "start": 40.27000000000004, "end": 43.75000000000006, "words": [["Sie", 40.27, 40.525], ["zahlt", 40.525, 40.89], ["seine", 40.89, 41.255], ["Miete.", 41.255, 41.675], ["Sie", 41.855, 42.11], ["sagt", 42.11, 42.42], ["ihren", 42.42, 42.785], ["Freunden", 42.785, 43.315], ["ab.", 43.315, 43.57]]}, {"id": "c3", "scene": 3, "text": "„Ohne dich schaffe ich es nicht“, sagt er.", "start": 44.120000000000054, "end": 46.94500000000007, "words": [["„Ohne", 44.12, 44.485], ["dich", 44.485, 44.795], ["schaffe", 44.795, 45.27], ["ich", 45.27, 45.525], ["es", 45.525, 45.725], ["nicht“,", 45.725, 46.2], ["sagt", 46.2, 46.51], ["er.", 46.51, 46.765]]}, {"id": "c4", "scene": 3, "text": "Er meint es ernst. Und er steigt höher.", "start": 47.51500000000007, "end": 50.35500000000009, "words": [["Er", 47.515, 47.715], ["meint", 47.715, 48.08], ["es", 48.08, 48.28], ["ernst.", 48.28, 48.7], ["Und", 48.88, 49.135], ["er", 49.135, 49.335], ["steigt", 49.335, 49.755], ["höher.", 49.755, 50.175]]}, {"id": "d1", "scene": 4, "text": "Nachts liegt sie wach. Er schläft.", "start": 50.97500000000009, "end": 53.4700000000001, "words": [["Nachts", 50.975, 51.395], ["liegt", 51.395, 51.76], ["sie", 51.76, 52.015], ["wach.", 52.015, 52.38], ["Er", 52.56, 52.76], ["schläft.", 52.76, 53.29]]}, {"id": "e1", "scene": 5, "text": "Eigentlich hältst du ihn nicht oben. Du bist nur darunter.", "start": 54.1900000000001, "end": 58.14500000000012, "words": [["Eigentlich", 54.19, 54.83], ["hältst", 54.83, 55.25], ["du", 55.25, 55.45], ["ihn", 55.45, 55.705], ["nicht", 55.705, 56.07], ["oben.", 56.07, 56.435], ["Du", 56.615, 56.815], ["bist", 56.815, 57.125], ["nur", 57.125, 57.38], ["darunter.", 57.38, 57.965]]}, {"id": "k1", "scene": 7, "text": "Wer atmet gerade durch dich?", "start": 58.865000000000116, "end": 60.635000000000126, "words": [["Wer", 58.865, 59.12], ["atmet", 59.12, 59.485], ["gerade", 59.485, 59.905], ["durch", 59.905, 60.27], ["dich?", 60.27, 60.635]]}]};
+window.TIMING={
+ "total": 58.766,
+ "segments": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "cap": "Sie will ihn retten. Er drückt sie unter Wasser.",
+   "say": "Sie will ihn retten. Er drückt sie unter Wasser.",
+   "score": 1.0,
+   "asr": "Sie will ihn retten. Er drückt sie unter Wasser.",
+   "emph": [],
+   "start": 0.12,
+   "end": 3.252,
+   "words": [
+    [
+     "Sie",
+     0.19,
+     0.473
+    ],
+    [
+     "will",
+     0.51,
+     0.75
+    ],
+    [
+     "ihn",
+     0.75,
+     0.98
+    ],
+    [
+     "retten.",
+     0.99,
+     1.407
+    ],
+    [
+     "Er",
+     1.63,
+     1.82
+    ],
+    [
+     "drückt",
+     1.87,
+     2.34
+    ],
+    [
+     "sie",
+     2.35,
+     2.58
+    ],
+    [
+     "unter",
+     2.59,
+     2.83
+    ],
+    [
+     "Wasser.",
+     2.83,
+     3.252
+    ]
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "cap": "Ein Mann ruft im See um Hilfe. Sie springt sofort.",
+   "say": "Ein Mann ruft im See um Hilfe. Sie springt sofort.",
+   "score": 1.0,
+   "asr": "Ein Mann ruft im See um Hilfe, sie springt sofort.",
+   "emph": [],
+   "start": 3.902,
+   "end": 7.013,
+   "words": [
+    [
+     "Ein",
+     3.902,
+     3.989
+    ],
+    [
+     "Mann",
+     4.052,
+     4.292
+    ],
+    [
+     "ruft",
+     4.292,
+     4.682
+    ],
+    [
+     "im",
+     4.692,
+     4.882
+    ],
+    [
+     "See",
+     4.932,
+     5.215
+    ],
+    [
+     "um",
+     5.252,
+     5.402
+    ],
+    [
+     "Hilfe.",
+     5.412,
+     5.802
+    ],
+    [
+     "Sie",
+     5.892,
+     6.052
+    ],
+    [
+     "springt",
+     6.052,
+     6.442
+    ],
+    [
+     "sofort.",
+     6.532,
+     7.013
+    ]
+   ]
+  },
+  {
+   "id": "a2",
+   "scene": 1,
+   "cap": "Sie schwimmt gut. Bis er ihren Hals packt.",
+   "say": "Sie schwimmt gut. Bis er ihren Hals packt.",
+   "score": 1.0,
+   "asr": "Sie schwimmt gut, bis er ihren Hals packt.",
+   "emph": [],
+   "start": 7.213,
+   "end": 10.666,
+   "words": [
+    [
+     "Sie",
+     7.213,
+     7.353
+    ],
+    [
+     "schwimmt",
+     7.363,
+     8.073
+    ],
+    [
+     "gut.",
+     8.163,
+     8.66
+    ],
+    [
+     "Bis",
+     9.123,
+     9.406
+    ],
+    [
+     "er",
+     9.443,
+     9.593
+    ],
+    [
+     "ihren",
+     9.603,
+     9.923
+    ],
+    [
+     "Hals",
+     9.923,
+     10.323
+    ],
+    [
+     "packt.",
+     10.323,
+     10.666
+    ]
+   ]
+  },
+  {
+   "id": "a3",
+   "scene": 1,
+   "cap": "Er ist nicht böse. Er will nur nach oben.",
+   "say": "Er ist nicht böse. Er will nur nach oben.",
+   "score": 1.0,
+   "asr": "Er ist nicht böse, er will nur nach oben.",
+   "emph": [],
+   "start": 11.116,
+   "end": 13.71,
+   "words": [
+    [
+     "Er",
+     11.116,
+     11.176
+    ],
+    [
+     "ist",
+     11.346,
+     11.576
+    ],
+    [
+     "nicht",
+     11.586,
+     11.746
+    ],
+    [
+     "böse.",
+     11.746,
+     12.216
+    ],
+    [
+     "Er",
+     12.386,
+     12.576
+    ],
+    [
+     "will",
+     12.626,
+     12.936
+    ],
+    [
+     "nur",
+     12.946,
+     13.106
+    ],
+    [
+     "nach",
+     13.106,
+     13.346
+    ],
+    [
+     "oben.",
+     13.346,
+     13.696
+    ]
+   ]
+  },
+  {
+   "id": "a4",
+   "scene": 1,
+   "cap": "Und oben ist gerade sie.",
+   "say": "Und oben ist gerade sie.",
+   "score": 1.0,
+   "asr": "Und oben ist gerade sie.",
+   "emph": [],
+   "start": 14.11,
+   "end": 15.679,
+   "words": [
+    [
+     "Und",
+     14.11,
+     14.25
+    ],
+    [
+     "oben",
+     14.34,
+     14.73
+    ],
+    [
+     "ist",
+     14.74,
+     14.97
+    ],
+    [
+     "gerade",
+     14.98,
+     15.423
+    ],
+    [
+     "sie.",
+     15.46,
+     15.679
+    ]
+   ]
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "cap": "Vierzig Sekunden. Er steigt auf ihre Schultern.",
+   "say": "Vierzig Sekunden. Er steigt auf ihre Schultern.",
+   "score": 1.0,
+   "asr": "40 Sekunden. Er steigt auf ihre Schultern.",
+   "emph": [],
+   "start": 16.479,
+   "end": 19.229,
+   "words": [
+    [
+     "Vierzig",
+     16.549,
+     16.799
+    ],
+    [
+     "Sekunden.",
+     16.949,
+     17.531
+    ],
+    [
+     "Er",
+     17.669,
+     17.859
+    ],
+    [
+     "steigt",
+     17.909,
+     18.309
+    ],
+    [
+     "auf",
+     18.309,
+     18.469
+    ],
+    [
+     "ihre",
+     18.469,
+     18.709
+    ],
+    [
+     "Schultern.",
+     18.709,
+     19.229
+    ]
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "cap": "Zwanzig. Sie schluckt Wasser. Er atmet.",
+   "say": "Zwanzig. Sie schluckt Wasser. Er atmet.",
+   "score": 1.0,
+   "asr": "20. Sie schluckt Wasser. Er atmet.",
+   "emph": [],
+   "start": 19.429,
+   "end": 22.856,
+   "words": [
+    [
+     "Zwanzig.",
+     19.579,
+     19.889
+    ],
+    [
+     "Sie",
+     20.379,
+     20.609
+    ],
+    [
+     "schluckt",
+     20.619,
+     21.249
+    ],
+    [
+     "Wasser.",
+     21.259,
+     21.676
+    ],
+    [
+     "Er",
+     21.979,
+     22.169
+    ],
+    [
+     "atmet.",
+     22.219,
+     22.822
+    ]
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "cap": "Zehn. Wenn sie bleibt, ertrinken zwei.",
+   "say": "Zehn. Wenn sie bleibt, ertrinken zwei.",
+   "score": 1.0,
+   "asr": "10. Wenn sie bleibt, ertrinken 2.",
+   "emph": [],
+   "start": 23.306,
+   "end": 26.08,
+   "words": [
+    [
+     "Zehn.",
+     23.456,
+     23.526
+    ],
+    [
+     "Wenn",
+     23.856,
+     24.166
+    ],
+    [
+     "sie",
+     24.176,
+     24.336
+    ],
+    [
+     "bleibt,",
+     24.336,
+     24.753
+    ],
+    [
+     "ertrinken",
+     24.896,
+     25.646
+    ],
+    [
+     "zwei.",
+     25.776,
+     26.026
+    ]
+   ]
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "cap": "Also taucht sie ab. Dort unten lässt er los.",
+   "say": "Also taucht sie ab. Dort unten lässt er los.",
+   "score": 1.0,
+   "asr": "Also taucht sie ab, dort unten lässt er los.",
+   "emph": [],
+   "start": 26.58,
+   "end": 29.717,
+   "words": [
+    [
+     "Also",
+     26.58,
+     26.88
+    ],
+    [
+     "taucht",
+     26.97,
+     27.45
+    ],
+    [
+     "sie",
+     27.45,
+     27.68
+    ],
+    [
+     "ab.",
+     27.69,
+     27.84
+    ],
+    [
+     "Dort",
+     28.09,
+     28.41
+    ],
+    [
+     "unten",
+     28.41,
+     28.8
+    ],
+    [
+     "lässt",
+     28.81,
+     29.13
+    ],
+    [
+     "er",
+     29.13,
+     29.36
+    ],
+    [
+     "los.",
+     29.45,
+     29.717
+    ]
+   ]
+  },
+  {
+   "id": "b5",
+   "scene": 2,
+   "cap": "Dann schiebt sie ihm einen Ring hin. Mit Abstand.",
+   "say": "Dann schiebt sie ihm einen Ring hin. Mit Abstand.",
+   "score": 1.0,
+   "asr": "Dann schiebt sie ihm einen Ring hin, mit Abstand.",
+   "emph": [],
+   "start": 30.617,
+   "end": 33.628,
+   "words": [
+    [
+     "Dann",
+     30.617,
+     30.767
+    ],
+    [
+     "schiebt",
+     30.767,
+     31.237
+    ],
+    [
+     "sie",
+     31.247,
+     31.407
+    ],
+    [
+     "ihm",
+     31.407,
+     31.637
+    ],
+    [
+     "einen",
+     31.647,
+     31.807
+    ],
+    [
+     "Ring",
+     31.807,
+     32.277
+    ],
+    [
+     "hin.",
+     32.287,
+     32.464
+    ],
+    [
+     "Mit",
+     32.687,
+     32.917
+    ],
+    [
+     "Abstand.",
+     32.927,
+     33.573
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "scene": 3,
+   "cap": "Ihr Freund trinkt seit zwei Jahren. Sie belügt seinen Chef.",
+   "say": "Ihr Freund trinkt seit zwei Jahren. Sie belügt seinen Chef.",
+   "score": 1.0,
+   "asr": "Ihr Freund trinkt seit zwei Jahren, sie belügt seinen Chef.",
+   "emph": [],
+   "start": 34.228,
+   "end": 37.811,
+   "words": [
+    [
+     "Ihr",
+     34.228,
+     34.368
+    ],
+    [
+     "Freund",
+     34.378,
+     34.778
+    ],
+    [
+     "trinkt",
+     34.778,
+     35.248
+    ],
+    [
+     "seit",
+     35.258,
+     35.488
+    ],
+    [
+     "zwei",
+     35.498,
+     35.728
+    ],
+    [
+     "Jahren.",
+     35.818,
+     36.148
+    ],
+    [
+     "Sie",
+     36.298,
+     36.528
+    ],
+    [
+     "belügt",
+     36.538,
+     37.088
+    ],
+    [
+     "seinen",
+     37.098,
+     37.338
+    ],
+    [
+     "Chef.",
+     37.338,
+     37.648
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "scene": 3,
+   "cap": "Sie zahlt seine Miete. Sie sagt ihren Freunden ab.",
+   "say": "Sie zahlt seine Miete. Sie sagt ihren Freunden ab.",
+   "score": 1.0,
+   "asr": "Sie zahlt seine Miete, sie sagt ihren Freunden ab.",
+   "emph": [],
+   "start": 38.011,
+   "end": 41.013,
+   "words": [
+    [
+     "Sie",
+     38.011,
+     38.151
+    ],
+    [
+     "zahlt",
+     38.241,
+     38.631
+    ],
+    [
+     "seine",
+     38.721,
+     38.961
+    ],
+    [
+     "Miete.",
+     38.961,
+     39.271
+    ],
+    [
+     "Sie",
+     39.521,
+     39.751
+    ],
+    [
+     "sagt",
+     39.761,
+     39.991
+    ],
+    [
+     "ihren",
+     40.081,
+     40.321
+    ],
+    [
+     "Freunden",
+     40.321,
+     40.721
+    ],
+    [
+     "ab.",
+     40.721,
+     40.951
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "scene": 3,
+   "cap": "„Ohne dich schaffe ich es nicht“, sagt er.",
+   "say": "„Ohne dich schaffe ich es nicht“, sagt er.",
+   "score": 1.0,
+   "asr": "Ohne dich schaffe ich es nicht, sagt er.",
+   "emph": [],
+   "start": 41.263,
+   "end": 43.657,
+   "words": [
+    [
+     "„Ohne",
+     41.263,
+     41.523
+    ],
+    [
+     "dich",
+     41.573,
+     41.883
+    ],
+    [
+     "schaffe",
+     41.893,
+     42.203
+    ],
+    [
+     "ich",
+     42.293,
+     42.453
+    ],
+    [
+     "es",
+     42.453,
+     42.603
+    ],
+    [
+     "nicht“,",
+     42.613,
+     42.875
+    ],
+    [
+     "sagt",
+     43.093,
+     43.323
+    ],
+    [
+     "er.",
+     43.493,
+     43.658
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "scene": 3,
+   "cap": "Er meint es ernst. Und er steigt höher.",
+   "say": "Er meint es ernst. Und er steigt höher.",
+   "score": 1.0,
+   "asr": "Er meint es ernst und er steigt höher.",
+   "emph": [],
+   "start": 44.107,
+   "end": 46.565,
+   "words": [
+    [
+     "Er",
+     44.107,
+     44.167
+    ],
+    [
+     "meint",
+     44.177,
+     44.647
+    ],
+    [
+     "es",
+     44.657,
+     44.807
+    ],
+    [
+     "ernst.",
+     44.817,
+     45.327
+    ],
+    [
+     "Und",
+     45.377,
+     45.607
+    ],
+    [
+     "er",
+     45.617,
+     45.767
+    ],
+    [
+     "steigt",
+     45.777,
+     46.177
+    ],
+    [
+     "höher.",
+     46.177,
+     46.565
+    ]
+   ]
+  },
+  {
+   "id": "d1",
+   "scene": 4,
+   "cap": "Nachts liegt sie wach. Er schläft.",
+   "say": "Nachts liegt sie wach. Er schläft.",
+   "score": 1.0,
+   "asr": "Nachts liegt sie wach, er schläft.",
+   "emph": [],
+   "start": 47.265,
+   "end": 49.657,
+   "words": [
+    [
+     "Nachts",
+     47.265,
+     47.645
+    ],
+    [
+     "liegt",
+     47.735,
+     48.125
+    ],
+    [
+     "sie",
+     48.135,
+     48.295
+    ],
+    [
+     "wach.",
+     48.295,
+     48.605
+    ],
+    [
+     "Er",
+     48.775,
+     48.965
+    ],
+    [
+     "schläft.",
+     49.015,
+     49.605
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 5,
+   "cap": "Eigentlich hältst du ihn nicht oben. Du bist nur darunter.",
+   "say": "Eigentlich hältst du ihn nicht oben. Du bist nur darunter.",
+   "score": 1.0,
+   "asr": "Eigentlich hältst du ihn nicht oben, du bist nur darunter.",
+   "emph": [],
+   "start": 50.457,
+   "end": 53.632,
+   "words": [
+    [
+     "Eigentlich",
+     50.457,
+     50.927
+    ],
+    [
+     "hältst",
+     50.927,
+     51.327
+    ],
+    [
+     "du",
+     51.327,
+     51.477
+    ],
+    [
+     "ihn",
+     51.487,
+     51.717
+    ],
+    [
+     "nicht",
+     51.727,
+     51.887
+    ],
+    [
+     "oben.",
+     51.887,
+     52.197
+    ],
+    [
+     "Du",
+     52.367,
+     52.517
+    ],
+    [
+     "bist",
+     52.527,
+     52.847
+    ],
+    [
+     "nur",
+     52.847,
+     53.077
+    ],
+    [
+     "darunter.",
+     53.087,
+     53.632
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "scene": 7,
+   "cap": "Wer atmet gerade durch dich?",
+   "say": "Wer atmet gerade durch dich?",
+   "score": 1.0,
+   "asr": "Wer atmet gerade durch dich?",
+   "emph": [],
+   "start": 54.432,
+   "end": 56.166,
+   "words": [
+    [
+     "Wer",
+     54.432,
+     54.612
+    ],
+    [
+     "atmet",
+     54.662,
+     55.265
+    ],
+    [
+     "gerade",
+     55.302,
+     55.622
+    ],
+    [
+     "durch",
+     55.622,
+     55.862
+    ],
+    [
+     "dich?",
+     55.862,
+     56.166
+    ]
+   ]
+  }
+ ]
+};
