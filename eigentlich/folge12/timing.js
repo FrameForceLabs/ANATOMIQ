@@ -1,1 +1,984 @@
-window.TIMING={"total": 69.0450000000001, "segments": [{"id": "h1", "scene": 0, "text": "Dieser Vogel kämpft gegen einen Feind, den es nicht gibt.", "start": 0.1, "end": 3.8200000000000003, "words": [["Dieser", 0.1, 0.52], ["Vogel", 0.52, 0.885], ["kämpft", 0.885, 1.305], ["gegen", 1.305, 1.67], ["einen", 1.67, 2.035], ["Feind,", 2.035, 2.455], ["den", 2.455, 2.71], ["es", 2.71, 2.91], ["nicht", 2.91, 3.275], ["gibt.", 3.275, 3.64]]}, {"id": "a1", "scene": 1, "text": "Frühling. Er hat ein Nest und einen Garten.", "start": 4.390000000000001, "end": 7.45, "words": [["Frühling.", 4.39, 4.975], ["Er", 5.155, 5.355], ["hat", 5.355, 5.61], ["ein", 5.61, 5.865], ["Nest", 5.865, 6.175], ["und", 6.175, 6.43], ["einen", 6.43, 6.795], ["Garten.", 6.795, 7.27]]}, {"id": "a2", "scene": 1, "text": "Dann sieht er ihn. Einen Fremden, genauso groß.", "start": 7.720000000000001, "end": 11.0, "words": [["Dann", 7.72, 8.03], ["sieht", 8.03, 8.395], ["er", 8.395, 8.595], ["ihn.", 8.595, 8.905], ["Einen", 9.085, 9.45], ["Fremden,", 9.45, 9.98], ["genauso", 9.98, 10.455], ["groß.", 10.455, 10.82]]}, {"id": "a3", "scene": 1, "text": "Er droht. Der Fremde droht zurück.", "start": 11.47, "end": 13.965, "words": [["Er", 11.47, 11.67], ["droht.", 11.67, 12.09], ["Der", 12.27, 12.525], ["Fremde", 12.525, 12.945], ["droht", 12.945, 13.31], ["zurück.", 13.31, 13.785]]}, {"id": "a4", "scene": 1, "text": "Er greift an.", "start": 14.385, "end": 15.44, "words": [["Er", 14.385, 14.585], ["greift", 14.585, 15.005], ["an.", 15.005, 15.26]]}, {"id": "b1", "scene": 2, "text": "Zehn Kämpfe. Der andere weicht keinen Zentimeter.", "start": 16.259999999999998, "end": 19.615000000000002, "words": [["Zehn", 16.26, 16.57], ["Kämpfe.", 16.57, 17.045], ["Der", 17.225, 17.48], ["andere", 17.48, 17.9], ["weicht", 17.9, 18.32], ["keinen", 18.32, 18.74], ["Zentimeter.", 18.74, 19.435]]}, {"id": "b2", "scene": 2, "text": "Hundert. Egal wie früh er kommt, der Fremde ist schon da.", "start": 19.935000000000002, "end": 23.869999999999997, "words": [["Hundert.", 19.935, 20.465], ["Egal", 20.645, 20.955], ["wie", 20.955, 21.21], ["früh", 21.21, 21.52], ["er", 21.52, 21.72], ["kommt,", 21.72, 22.14], ["der", 22.14, 22.395], ["Fremde", 22.395, 22.815], ["ist", 22.815, 23.07], ["schon", 23.07, 23.435], ["da.", 23.435, 23.69]]}, {"id": "b3", "scene": 2, "text": "Fünfhundert. Sein Schnabel blutet. Hinter ihm rufen seine Jungen.", "start": 24.24, "end": 28.724999999999998, "words": [["Fünfhundert.", 24.24, 24.99], ["Sein", 25.17, 25.48], ["Schnabel", 25.48, 26.01], ["blutet.", 26.01, 26.485], ["Hinter", 26.665, 27.085], ["ihm", 27.085, 27.34], ["rufen", 27.34, 27.705], ["seine", 27.705, 28.07], ["Jungen.", 28.07, 28.545]]}, {"id": "b4", "scene": 2, "text": "Der Fremde sieht genauso müde aus wie er.", "start": 29.395, "end": 32.165, "words": [["Der", 29.395, 29.65], ["Fremde", 29.65, 30.07], ["sieht", 30.07, 30.435], ["genauso", 30.435, 30.91], ["müde", 30.91, 31.22], ["aus", 31.22, 31.475], ["wie", 31.475, 31.73], ["er.", 31.73, 31.985]]}, {"id": "b5", "scene": 2, "text": "Dann hängt jemand Papier vor die Scheibe. Der Feind ist weg.", "start": 32.885, "end": 36.98500000000002, "words": [["Dann", 32.885, 33.195], ["hängt", 33.195, 33.56], ["jemand", 33.56, 33.98], ["Papier", 33.98, 34.4], ["vor", 34.4, 34.655], ["die", 34.655, 34.91], ["Scheibe.", 34.91, 35.44], ["Der", 35.62, 35.875], ["Feind", 35.875, 36.24], ["ist", 36.24, 36.495], ["weg.", 36.495, 36.805]]}, {"id": "b6", "scene": 2, "text": "Da war nie einer. Nur Glas.", "start": 37.60500000000002, "end": 39.71500000000003, "words": [["Da", 37.605, 37.805], ["war", 37.805, 38.06], ["nie", 38.06, 38.315], ["einer.", 38.315, 38.735], ["Nur", 38.915, 39.17], ["Glas.", 39.17, 39.535]]}, {"id": "c1", "scene": 3, "text": "Im Büro sitzt eine Kollegin, die dich wahnsinnig macht.", "start": 40.83500000000003, "end": 44.410000000000046, "words": [["Im", 40.835, 41.035], ["Büro", 41.035, 41.345], ["sitzt", 41.345, 41.71], ["eine", 41.71, 42.02], ["Kollegin,", 42.02, 42.605], ["die", 42.605, 42.86], ["dich", 42.86, 43.17], ["wahnsinnig", 43.17, 43.81], ["macht.", 43.81, 44.23]]}, {"id": "c2", "scene": 3, "text": "Sie redet laut. Sie lacht laut. Sie fragt nicht.", "start": 44.68000000000005, "end": 48.23000000000007, "words": [["Sie", 44.68, 44.935], ["redet", 44.935, 45.3], ["laut.", 45.3, 45.665], ["Sie", 45.845, 46.1], ["lacht", 46.1, 46.465], ["laut.", 46.465, 46.83], ["Sie", 47.01, 47.265], ["fragt", 47.265, 47.63], ["nicht.", 47.63, 48.05]]}, {"id": "c3", "scene": 3, "text": "Abends erzählst du davon. Zum fünfzigsten Mal.", "start": 48.600000000000065, "end": 51.79000000000008, "words": [["Abends", 48.6, 49.02], ["erzählst", 49.02, 49.55], ["du", 49.55, 49.75], ["davon.", 49.75, 50.17], ["Zum", 50.35, 50.605], ["fünfzigsten", 50.605, 51.3], ["Mal.", 51.3, 51.61]]}, {"id": "c4", "scene": 3, "text": "Mit acht warst du auch laut. Bis jemand sagte: „Peinlich.“", "start": 52.260000000000076, "end": 56.215000000000096, "words": [["Mit", 52.26, 52.515], ["acht", 52.515, 52.825], ["warst", 52.825, 53.19], ["du", 53.19, 53.39], ["auch", 53.39, 53.7], ["laut.", 53.7, 54.065], ["Bis", 54.245, 54.5], ["jemand", 54.5, 54.92], ["sagte:", 54.92, 55.34], ["„Peinlich.“", 55.34, 56.035]]}, {"id": "d1", "scene": 4, "text": "Seitdem sitzt du still. Und sie darf einfach.", "start": 56.935000000000095, "end": 60.10500000000011, "words": [["Seitdem", 56.935, 57.41], ["sitzt", 57.41, 57.775], ["du", 57.775, 57.975], ["still.", 57.975, 58.395], ["Und", 58.575, 58.83], ["sie", 58.83, 59.085], ["darf", 59.085, 59.395], ["einfach.", 59.395, 59.925]]}, {"id": "e1", "scene": 5, "text": "Eigentlich kämpfst du gegen das Kind, das du verstecken musstest.", "start": 60.82500000000011, "end": 64.98500000000013, "words": [["Eigentlich", 60.825, 61.465], ["kämpfst", 61.465, 61.94], ["du", 61.94, 62.14], ["gegen", 62.14, 62.505], ["das", 62.505, 62.76], ["Kind,", 62.76, 63.125], ["das", 63.125, 63.38], ["du", 63.38, 63.58], ["verstecken", 63.58, 64.22], ["musstest.", 64.22, 64.805]]}, {"id": "k1", "scene": 7, "text": "Wer macht dich wütend? Und was darf dieser Mensch?", "start": 65.70500000000013, "end": 68.8250000000001, "words": [["Wer", 65.705, 65.96], ["macht", 65.96, 66.325], ["dich", 66.325, 66.635], ["wütend?", 66.635, 67.11], ["Und", 67.11, 67.365], ["was", 67.365, 67.62], ["darf", 67.62, 67.93], ["dieser", 67.93, 68.35], ["Mensch?", 68.35, 68.825]]}]};
+window.TIMING={
+ "total": 65.024,
+ "segments": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "cap": "Dieser Vogel kämpft gegen einen Feind, den es nicht gibt.",
+   "say": "Dieser Vogel kämpft gegen einen Feind, den es nicht gibt.",
+   "score": 1.0,
+   "asr": "Dieser Vogel kämpft gegen einen Feind, den es nicht gibt.",
+   "emph": [],
+   "start": 0.12,
+   "end": 3.136,
+   "words": [
+    [
+     "Dieser",
+     0.12,
+     0.34
+    ],
+    [
+     "Vogel",
+     0.35,
+     0.82
+    ],
+    [
+     "kämpft",
+     0.83,
+     1.15
+    ],
+    [
+     "gegen",
+     1.15,
+     1.47
+    ],
+    [
+     "einen",
+     1.47,
+     1.63
+    ],
+    [
+     "Feind,",
+     1.63,
+     2.073
+    ],
+    [
+     "den",
+     2.11,
+     2.34
+    ],
+    [
+     "es",
+     2.35,
+     2.54
+    ],
+    [
+     "nicht",
+     2.59,
+     2.83
+    ],
+    [
+     "gibt.",
+     2.83,
+     3.136
+    ]
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "cap": "Frühling. Er hat ein Nest und einen Garten.",
+   "say": "Frühling. Er hat ein Nest und einen Garten.",
+   "score": 1.0,
+   "asr": "Frühling, er hat ein Nest und einen Garten.",
+   "emph": [],
+   "start": 3.786,
+   "end": 6.215,
+   "words": [
+    [
+     "Frühling.",
+     3.786,
+     4.459
+    ],
+    [
+     "Er",
+     4.576,
+     4.726
+    ],
+    [
+     "hat",
+     4.736,
+     4.896
+    ],
+    [
+     "ein",
+     4.896,
+     5.056
+    ],
+    [
+     "Nest",
+     5.056,
+     5.376
+    ],
+    [
+     "und",
+     5.376,
+     5.606
+    ],
+    [
+     "einen",
+     5.616,
+     5.856
+    ],
+    [
+     "Garten.",
+     5.856,
+     6.215
+    ]
+   ]
+  },
+  {
+   "id": "a2",
+   "scene": 1,
+   "cap": "Dann sieht er ihn. Einen Fremden, genauso groß.",
+   "say": "Dann sieht er ihn. Einen Fremden, genauso groß.",
+   "score": 1.0,
+   "asr": "Dann sieht er ihn. Einen Fremden, genauso groß.",
+   "emph": [],
+   "start": 6.365,
+   "end": 10.27,
+   "words": [
+    [
+     "Dann",
+     6.365,
+     6.585
+    ],
+    [
+     "sieht",
+     6.595,
+     6.905
+    ],
+    [
+     "er",
+     6.915,
+     7.145
+    ],
+    [
+     "ihn.",
+     7.235,
+     7.518
+    ],
+    [
+     "Einen",
+     7.875,
+     8.355
+    ],
+    [
+     "Fremden,",
+     8.355,
+     9.065
+    ],
+    [
+     "genauso",
+     9.235,
+     9.705
+    ],
+    [
+     "groß.",
+     9.795,
+     10.105
+    ]
+   ]
+  },
+  {
+   "id": "a3",
+   "scene": 1,
+   "cap": "Er droht. Der Fremde droht zurück.",
+   "say": "Er droht. Der Fremde droht zurück.",
+   "score": 1.0,
+   "asr": "Er droht, der Fremde, droht zurück.",
+   "emph": [],
+   "start": 10.62,
+   "end": 13.374,
+   "words": [
+    [
+     "Er",
+     10.62,
+     10.68
+    ],
+    [
+     "droht.",
+     10.85,
+     11.28
+    ],
+    [
+     "Der",
+     11.49,
+     11.65
+    ],
+    [
+     "Fremde",
+     11.65,
+     12.24
+    ],
+    [
+     "droht",
+     12.45,
+     12.92
+    ],
+    [
+     "zurück.",
+     13.01,
+     13.374
+    ]
+   ]
+  },
+  {
+   "id": "a4",
+   "scene": 1,
+   "cap": "Er greift an.",
+   "say": "Er greift an.",
+   "score": 1.0,
+   "asr": "Er greift an.",
+   "emph": [],
+   "start": 13.674,
+   "end": 14.572,
+   "words": [
+    [
+     "Er",
+     13.674,
+     13.734
+    ],
+    [
+     "greift",
+     13.744,
+     14.294
+    ],
+    [
+     "an.",
+     14.384,
+     14.572
+    ]
+   ]
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "cap": "Zehn Kämpfe. Der andere weicht keinen Zentimeter.",
+   "say": "Zehn Kämpfe. Der andere weicht keinen Zentimeter.",
+   "score": 1.0,
+   "asr": "10 Kämpfe, der andere weicht keinen Zentimeter.",
+   "emph": [],
+   "start": 15.472,
+   "end": 18.649,
+   "words": [
+    [
+     "Zehn",
+     15.622,
+     15.692
+    ],
+    [
+     "Kämpfe.",
+     15.862,
+     16.292
+    ],
+    [
+     "Der",
+     16.502,
+     16.732
+    ],
+    [
+     "andere",
+     16.742,
+     17.062
+    ],
+    [
+     "weicht",
+     17.062,
+     17.592
+    ],
+    [
+     "keinen",
+     17.622,
+     17.942
+    ],
+    [
+     "Zentimeter.",
+     17.942,
+     18.612
+    ]
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "cap": "Hundert. Egal wie früh er kommt, der Fremde ist schon da.",
+   "say": "Hundert. Egal wie früh er kommt, der Fremde ist schon da.",
+   "score": 0.967,
+   "asr": "100. Egal wie früh er kommt, der Fremde ist schon da.",
+   "emph": [],
+   "start": 18.849,
+   "end": 22.516,
+   "words": [
+    [
+     "Hundert.",
+     18.959,
+     19.149
+    ],
+    [
+     "Egal",
+     19.399,
+     19.842
+    ],
+    [
+     "wie",
+     19.879,
+     20.039
+    ],
+    [
+     "früh",
+     20.039,
+     20.349
+    ],
+    [
+     "er",
+     20.359,
+     20.509
+    ],
+    [
+     "kommt,",
+     20.519,
+     20.829
+    ],
+    [
+     "der",
+     20.999,
+     21.159
+    ],
+    [
+     "Fremde",
+     21.159,
+     21.669
+    ],
+    [
+     "ist",
+     21.719,
+     21.949
+    ],
+    [
+     "schon",
+     21.959,
+     22.229
+    ],
+    [
+     "da.",
+     22.279,
+     22.509
+    ]
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "cap": "Fünfhundert. Sein Schnabel blutet. Hinter ihm rufen seine Jungen.",
+   "say": "Fünfhundert. Sein Schnabel blutet. Hinter ihm rufen seine Jungen.",
+   "score": 1.0,
+   "asr": "500. Sein Schnabel blutet. Hinter ihm rufen seine Jungen.",
+   "emph": [],
+   "start": 22.766,
+   "end": 26.97,
+   "words": [
+    [
+     "Fünfhundert.",
+     22.916,
+     23.386
+    ],
+    [
+     "Sein",
+     23.716,
+     23.946
+    ],
+    [
+     "Schnabel",
+     23.956,
+     24.516
+    ],
+    [
+     "blutet.",
+     24.516,
+     25.066
+    ],
+    [
+     "Hinter",
+     25.236,
+     25.556
+    ],
+    [
+     "ihm",
+     25.556,
+     25.786
+    ],
+    [
+     "rufen",
+     25.796,
+     26.266
+    ],
+    [
+     "seine",
+     26.276,
+     26.516
+    ],
+    [
+     "Jungen.",
+     26.516,
+     26.97
+    ]
+   ]
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "cap": "Der Fremde sieht genauso müde aus wie er.",
+   "say": "Der Fremde sieht genauso müde aus wie er.",
+   "score": 1.0,
+   "asr": "Der Fremde sieht genauso müde aus wie er.",
+   "emph": [],
+   "start": 27.52,
+   "end": 29.925,
+   "words": [
+    [
+     "Der",
+     27.52,
+     27.58
+    ],
+    [
+     "Fremde",
+     27.59,
+     28.14
+    ],
+    [
+     "sieht",
+     28.15,
+     28.38
+    ],
+    [
+     "genauso",
+     28.39,
+     28.78
+    ],
+    [
+     "müde",
+     28.87,
+     29.26
+    ],
+    [
+     "aus",
+     29.27,
+     29.5
+    ],
+    [
+     "wie",
+     29.51,
+     29.74
+    ],
+    [
+     "er.",
+     29.75,
+     29.925
+    ]
+   ]
+  },
+  {
+   "id": "b5",
+   "scene": 2,
+   "cap": "Dann hängt jemand Papier vor die Scheibe. Der Feind ist weg.",
+   "say": "Dann hängt jemand Papier vor die Scheibe. Der Feind ist weg.",
+   "score": 1.0,
+   "asr": "Dann hängt jemand Papier vor die Scheibe, der Feind ist weg.",
+   "emph": [],
+   "start": 30.525,
+   "end": 33.69,
+   "words": [
+    [
+     "Dann",
+     30.525,
+     30.665
+    ],
+    [
+     "hängt",
+     30.675,
+     30.985
+    ],
+    [
+     "jemand",
+     30.995,
+     31.395
+    ],
+    [
+     "Papier",
+     31.395,
+     31.795
+    ],
+    [
+     "vor",
+     31.795,
+     31.955
+    ],
+    [
+     "die",
+     31.955,
+     32.035
+    ],
+    [
+     "Scheibe.",
+     32.035,
+     32.425
+    ],
+    [
+     "Der",
+     32.595,
+     32.755
+    ],
+    [
+     "Feind",
+     32.755,
+     33.235
+    ],
+    [
+     "ist",
+     33.235,
+     33.465
+    ],
+    [
+     "weg.",
+     33.475,
+     33.691
+    ]
+   ]
+  },
+  {
+   "id": "b6",
+   "scene": 2,
+   "cap": "Da war nie einer. Nur Glas.",
+   "say": "Da war nie einer. Nur Glas.",
+   "score": 1.0,
+   "asr": "Da war nie einer, nur Glas.",
+   "emph": [],
+   "start": 34.19,
+   "end": 36.464,
+   "words": [
+    [
+     "Da",
+     34.19,
+     34.41
+    ],
+    [
+     "war",
+     34.5,
+     34.73
+    ],
+    [
+     "nie",
+     34.74,
+     35.023
+    ],
+    [
+     "einer.",
+     35.06,
+     35.386
+    ],
+    [
+     "Nur",
+     35.62,
+     35.903
+    ],
+    [
+     "Glas.",
+     35.94,
+     36.463
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "scene": 3,
+   "cap": "Im Büro sitzt eine Kollegin, die dich wahnsinnig macht.",
+   "say": "Im Büro sitzt eine Kollegin, die dich wahnsinnig macht.",
+   "score": 1.0,
+   "asr": "Im Büro sitzt eine Kollegin, die dich wahnsinnig macht.",
+   "emph": [],
+   "start": 37.664,
+   "end": 40.459,
+   "words": [
+    [
+     "Im",
+     37.664,
+     37.724
+    ],
+    [
+     "Büro",
+     37.734,
+     38.124
+    ],
+    [
+     "sitzt",
+     38.134,
+     38.484
+    ],
+    [
+     "eine",
+     38.534,
+     38.694
+    ],
+    [
+     "Kollegin,",
+     38.694,
+     39.084
+    ],
+    [
+     "die",
+     39.174,
+     39.334
+    ],
+    [
+     "dich",
+     39.334,
+     39.564
+    ],
+    [
+     "wahnsinnig",
+     39.574,
+     40.124
+    ],
+    [
+     "macht.",
+     40.134,
+     40.459
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "scene": 3,
+   "cap": "Sie redet laut. Sie lacht laut. Sie fragt nicht.",
+   "say": "Sie redet laut. Sie lacht laut. Sie fragt nicht.",
+   "score": 1.0,
+   "asr": "Sie redet laut, sie lacht laut, sie fragt nicht.",
+   "emph": [],
+   "start": 40.609,
+   "end": 43.966,
+   "words": [
+    [
+     "Sie",
+     40.609,
+     40.749
+    ],
+    [
+     "redet",
+     40.839,
+     41.309
+    ],
+    [
+     "laut.",
+     41.319,
+     41.629
+    ],
+    [
+     "Sie",
+     41.879,
+     42.109
+    ],
+    [
+     "lacht",
+     42.119,
+     42.509
+    ],
+    [
+     "laut.",
+     42.519,
+     42.789
+    ],
+    [
+     "Sie",
+     42.999,
+     43.229
+    ],
+    [
+     "fragt",
+     43.239,
+     43.709
+    ],
+    [
+     "nicht.",
+     43.799,
+     43.966
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "scene": 3,
+   "cap": "Abends erzählst du davon. Zum fünfzigsten Mal.",
+   "say": "Abends erzählst du davon. Zum fünfzigsten Mal.",
+   "score": 0.944,
+   "asr": "Abends erzählst du davon, zum 50. Mal.",
+   "emph": [],
+   "start": 44.216,
+   "end": 47.049,
+   "words": [
+    [
+     "Abends",
+     44.216,
+     44.596
+    ],
+    [
+     "erzählst",
+     44.686,
+     45.246
+    ],
+    [
+     "du",
+     45.246,
+     45.396
+    ],
+    [
+     "davon.",
+     45.406,
+     45.716
+    ],
+    [
+     "Zum",
+     45.886,
+     46.116
+    ],
+    [
+     "fünfzigsten",
+     46.206,
+     46.436
+    ],
+    [
+     "Mal.",
+     46.846,
+     47.048
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "scene": 3,
+   "cap": "Mit acht warst du auch laut. Bis jemand sagte: „Peinlich.“",
+   "say": "Mit acht warst du auch laut. Bis jemand sagte: „Peinlich.“",
+   "score": 1.0,
+   "asr": "Mit acht warst du auch laut, bis jemand sagte, peinlich.",
+   "emph": [],
+   "start": 47.399,
+   "end": 50.856,
+   "words": [
+    [
+     "Mit",
+     47.399,
+     47.459
+    ],
+    [
+     "acht",
+     47.469,
+     47.859
+    ],
+    [
+     "warst",
+     47.869,
+     48.179
+    ],
+    [
+     "du",
+     48.189,
+     48.269
+    ],
+    [
+     "auch",
+     48.269,
+     48.429
+    ],
+    [
+     "laut.",
+     48.429,
+     48.739
+    ],
+    [
+     "Bis",
+     48.829,
+     49.059
+    ],
+    [
+     "jemand",
+     49.069,
+     49.469
+    ],
+    [
+     "sagte:",
+     49.469,
+     49.859
+    ],
+    [
+     "„Peinlich.“",
+     50.109,
+     50.839
+    ]
+   ]
+  },
+  {
+   "id": "d1",
+   "scene": 4,
+   "cap": "Seitdem sitzt du still. Und sie darf einfach.",
+   "say": "Seitdem sitzt du still. Und sie darf einfach.",
+   "score": 1.0,
+   "asr": "Seitdem sitzt du still und sie darf einfach.",
+   "emph": [],
+   "start": 51.656,
+   "end": 54.508,
+   "words": [
+    [
+     "Seitdem",
+     51.656,
+     52.276
+    ],
+    [
+     "sitzt",
+     52.286,
+     52.636
+    ],
+    [
+     "du",
+     52.686,
+     52.836
+    ],
+    [
+     "still.",
+     52.846,
+     53.289
+    ],
+    [
+     "Und",
+     53.326,
+     53.486
+    ],
+    [
+     "sie",
+     53.486,
+     53.716
+    ],
+    [
+     "darf",
+     53.726,
+     53.956
+    ],
+    [
+     "einfach.",
+     54.126,
+     54.508
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 5,
+   "cap": "Eigentlich kämpfst du gegen das Kind, das du verstecken musstest.",
+   "say": "Eigentlich kämpfst du gegen das Kind, das du verstecken musstest.",
+   "score": 1.0,
+   "asr": "Eigentlich kämpfst du gegen das Kind, das du verstecken musstest.",
+   "emph": [],
+   "start": 55.308,
+   "end": 58.776,
+   "words": [
+    [
+     "Eigentlich",
+     55.308,
+     55.698
+    ],
+    [
+     "kämpfst",
+     55.698,
+     56.178
+    ],
+    [
+     "du",
+     56.178,
+     56.328
+    ],
+    [
+     "gegen",
+     56.338,
+     56.658
+    ],
+    [
+     "das",
+     56.658,
+     56.818
+    ],
+    [
+     "Kind,",
+     56.818,
+     57.155
+    ],
+    [
+     "das",
+     57.298,
+     57.458
+    ],
+    [
+     "du",
+     57.458,
+     57.608
+    ],
+    [
+     "verstecken",
+     57.618,
+     58.178
+    ],
+    [
+     "musstest.",
+     58.178,
+     58.776
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "scene": 7,
+   "cap": "Wer macht dich wütend? Und was darf dieser Mensch?",
+   "say": "Wer macht dich wütend? Und was darf dieser Mensch?",
+   "score": 1.0,
+   "asr": "Wer macht dich wütend und was darf dieser Mensch?",
+   "emph": [],
+   "start": 59.576,
+   "end": 62.424,
+   "words": [
+    [
+     "Wer",
+     59.576,
+     59.796
+    ],
+    [
+     "macht",
+     59.806,
+     60.046
+    ],
+    [
+     "dich",
+     60.046,
+     60.286
+    ],
+    [
+     "wütend?",
+     60.286,
+     60.889
+    ],
+    [
+     "Und",
+     60.926,
+     61.156
+    ],
+    [
+     "was",
+     61.166,
+     61.396
+    ],
+    [
+     "darf",
+     61.406,
+     61.636
+    ],
+    [
+     "dieser",
+     61.806,
+     62.046
+    ],
+    [
+     "Mensch?",
+     62.046,
+     62.396
+    ]
+   ]
+  }
+ ]
+};
