@@ -1,1 +1,954 @@
-window.TIMING={"total": 66.19000000000011, "segments": [{"id": "h1", "scene": 0, "text": "Die Katze kann nicht mehr jagen. Also kommen die Tauben zu ihr.", "start": 0.1, "end": 4.4, "words": [["Die", 0.1, 0.355], ["Katze", 0.355, 0.72], ["kann", 0.72, 1.03], ["nicht", 1.03, 1.395], ["mehr", 1.395, 1.705], ["jagen.", 1.705, 2.125], ["Also", 2.305, 2.615], ["kommen", 2.615, 3.035], ["die", 3.035, 3.29], ["Tauben", 3.29, 3.71], ["zu", 3.71, 3.91], ["ihr.", 3.91, 4.22]]}, {"id": "a1", "scene": 1, "text": "Sie ist alt. Sie ist vom Dach gefallen.", "start": 4.970000000000001, "end": 7.81, "words": [["Sie", 4.97, 5.225], ["ist", 5.225, 5.48], ["alt.", 5.48, 5.79], ["Sie", 5.97, 6.225], ["ist", 6.225, 6.48], ["vom", 6.48, 6.735], ["Dach", 6.735, 7.045], ["gefallen.", 7.045, 7.63]]}, {"id": "a2", "scene": 1, "text": "Jetzt liegt sie vor einer roten Tür.", "start": 8.23, "end": 10.690000000000003, "words": [["Jetzt", 8.23, 8.595], ["liegt", 8.595, 8.96], ["sie", 8.96, 9.215], ["vor", 9.215, 9.47], ["einer", 9.47, 9.835], ["roten", 9.835, 10.2], ["Tür.", 10.2, 10.51]]}, {"id": "a3", "scene": 1, "text": "„Was ist dahinter?“, fragen die Tauben.", "start": 11.160000000000004, "end": 13.750000000000005, "words": [["„Was", 11.16, 11.47], ["ist", 11.47, 11.725], ["dahinter?“,", 11.725, 12.42], ["fragen", 12.42, 12.84], ["die", 12.84, 13.095], ["Tauben.", 13.095, 13.57]]}, {"id": "a4", "scene": 1, "text": "„Das darf ich euch nicht sagen.“", "start": 14.170000000000005, "end": 16.375000000000007, "words": [["„Das", 14.17, 14.48], ["darf", 14.48, 14.79], ["ich", 14.79, 15.045], ["euch", 15.045, 15.355], ["nicht", 15.355, 15.72], ["sagen.“", 15.72, 16.195]]}, {"id": "b1", "scene": 2, "text": "In der ersten Nacht geht eine hinein. Nur kurz schauen.", "start": 17.195000000000007, "end": 20.985000000000003, "words": [["In", 17.195, 17.395], ["der", 17.395, 17.65], ["ersten", 17.65, 18.07], ["Nacht", 18.07, 18.435], ["geht", 18.435, 18.745], ["eine", 18.745, 19.055], ["hinein.", 19.055, 19.53], ["Nur", 19.71, 19.965], ["kurz", 19.965, 20.275], ["schauen.", 20.275, 20.805]]}, {"id": "b2", "scene": 2, "text": "Sie kommt nicht zurück.", "start": 21.605000000000004, "end": 23.245, "words": [["Sie", 21.605, 21.86], ["kommt", 21.86, 22.225], ["nicht", 22.225, 22.59], ["zurück.", 22.59, 23.065]]}, {"id": "b3", "scene": 2, "text": "Jetzt wollen es die anderen erst recht wissen.", "start": 23.965, "end": 27.009999999999998, "words": [["Jetzt", 23.965, 24.33], ["wollen", 24.33, 24.75], ["es", 24.75, 24.95], ["die", 24.95, 25.205], ["anderen", 25.205, 25.68], ["erst", 25.68, 25.99], ["recht", 25.99, 26.355], ["wissen.", 26.355, 26.83]]}, {"id": "b4", "scene": 2, "text": "Nacht für Nacht geht eine. Immer allein.", "start": 27.479999999999997, "end": 30.339999999999993, "words": [["Nacht", 27.48, 27.845], ["für", 27.845, 28.1], ["Nacht", 28.1, 28.465], ["geht", 28.465, 28.775], ["eine.", 28.775, 29.14], ["Immer", 29.32, 29.685], ["allein.", 29.685, 30.16]]}, {"id": "b5", "scene": 2, "text": "Am Ende liegen vor der Tür nur noch Federn.", "start": 30.909999999999993, "end": 33.825, "words": [["Am", 30.91, 31.11], ["Ende", 31.11, 31.42], ["liegen", 31.42, 31.84], ["vor", 31.84, 32.095], ["der", 32.095, 32.35], ["Tür", 32.35, 32.605], ["nur", 32.605, 32.86], ["noch", 32.86, 33.17], ["Federn.", 33.17, 33.645]]}, {"id": "c1", "scene": 3, "text": "In einem Versuch liegen Stifte. Manche geben einen Stromschlag.", "start": 34.945, "end": 39.140000000000015, "words": [["In", 34.945, 35.145], ["einem", 35.145, 35.51], ["Versuch", 35.51, 35.985], ["liegen", 35.985, 36.405], ["Stifte.", 36.405, 36.88], ["Manche", 37.06, 37.48], ["geben", 37.48, 37.845], ["einen", 37.845, 38.21], ["Stromschlag.", 38.21, 38.96]]}, {"id": "c2", "scene": 3, "text": "Am liebsten drücken die Leute die, bei denen sie es nicht wissen.", "start": 39.56000000000002, "end": 43.79000000000004, "words": [["Am", 39.56, 39.76], ["liebsten", 39.76, 40.29], ["drücken", 40.29, 40.765], ["die", 40.765, 41.02], ["Leute", 41.02, 41.385], ["die,", 41.385, 41.695], ["bei", 41.695, 41.95], ["denen", 41.95, 42.315], ["sie", 42.315, 42.57], ["es", 42.57, 42.77], ["nicht", 42.77, 43.135], ["wissen.", 43.135, 43.61]]}, {"id": "c3", "scene": 3, "text": "Das heißt Pandora Effekt.", "start": 44.41000000000004, "end": 46.160000000000046, "words": [["Das", 44.41, 44.665], ["heißt", 44.665, 45.03], ["Pandora", 45.03, 45.505], ["Effekt.", 45.505, 45.98]]}, {"id": "d1", "scene": 4, "text": "Ein fremdes Handy leuchtet auf. Du weißt, es kann wehtun.", "start": 46.73000000000005, "end": 50.63000000000007, "words": [["Ein", 46.73, 46.985], ["fremdes", 46.985, 47.46], ["Handy", 47.46, 47.825], ["leuchtet", 47.825, 48.355], ["auf.", 48.355, 48.665], ["Du", 48.845, 49.045], ["weißt,", 49.045, 49.465], ["es", 49.465, 49.665], ["kann", 49.665, 49.975], ["wehtun.", 49.975, 50.45]]}, {"id": "d2", "scene": 4, "text": "Du liest es trotzdem.", "start": 51.05000000000007, "end": 52.58000000000008, "words": [["Du", 51.05, 51.25], ["liest", 51.25, 51.615], ["es", 51.615, 51.815], ["trotzdem.", 51.815, 52.4]]}, {"id": "e1", "scene": 5, "text": "Eigentlich wolltest du es nie wissen. Du wolltest nur nicht mehr rätseln.", "start": 53.50000000000008, "end": 58.3500000000001, "words": [["Eigentlich", 53.5, 54.14], ["wolltest", 54.14, 54.67], ["du", 54.67, 54.87], ["es", 54.87, 55.07], ["nie", 55.07, 55.325], ["wissen.", 55.325, 55.8], ["Du", 55.98, 56.18], ["wolltest", 56.18, 56.71], ["nur", 56.71, 56.965], ["nicht", 56.965, 57.33], ["mehr", 57.33, 57.64], ["rätseln.", 57.64, 58.17]]}, {"id": "e2", "scene": 5, "text": "Ehrlich, du hättest auch geschaut.", "start": 58.9700000000001, "end": 61.25000000000011, "words": [["Ehrlich,", 58.97, 59.5], ["du", 59.5, 59.7], ["hättest", 59.7, 60.175], ["auch", 60.175, 60.485], ["geschaut.", 60.485, 61.07]]}, {"id": "k1", "scene": 6, "text": "Was musstest du wissen, obwohl du es besser nicht wüsstest?", "start": 61.82000000000011, "end": 65.47000000000011, "words": [["Was", 61.82, 62.075], ["musstest", 62.075, 62.605], ["du", 62.605, 62.805], ["wissen,", 62.805, 63.28], ["obwohl", 63.28, 63.7], ["du", 63.7, 63.9], ["es", 63.9, 64.1], ["besser", 64.1, 64.52], ["nicht", 64.52, 64.885], ["wüsstest?", 64.885, 65.47]]}]};
+window.TIMING={
+ "total": 58.122,
+ "segments": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "cap": "Die Katze kann nicht mehr jagen. Also kommen die Tauben zu ihr.",
+   "say": "Die Katze kann nicht mehr jagen. Also kommen die Tauben zu ihr.",
+   "score": 1.0,
+   "asr": "Die Katze kann nicht mehr jagen, also kommen die Tauben zu ihr.",
+   "emph": [],
+   "start": 0.12,
+   "end": 3.622,
+   "words": [
+    [
+     "Die",
+     0.12,
+     0.18
+    ],
+    [
+     "Katze",
+     0.19,
+     0.58
+    ],
+    [
+     "kann",
+     0.59,
+     0.75
+    ],
+    [
+     "nicht",
+     0.75,
+     0.91
+    ],
+    [
+     "mehr",
+     0.91,
+     1.15
+    ],
+    [
+     "jagen.",
+     1.15,
+     1.62
+    ],
+    [
+     "Also",
+     1.87,
+     2.18
+    ],
+    [
+     "kommen",
+     2.19,
+     2.51
+    ],
+    [
+     "die",
+     2.51,
+     2.67
+    ],
+    [
+     "Tauben",
+     2.67,
+     3.14
+    ],
+    [
+     "zu",
+     3.15,
+     3.34
+    ],
+    [
+     "ihr.",
+     3.39,
+     3.62
+    ]
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "cap": "Sie ist alt. Sie ist vom Dach gefallen.",
+   "say": "Sie ist alt. Sie ist vom Dach gefallen.",
+   "score": 1.0,
+   "asr": "Sie ist alt, sie ist vom Dach gefallen.",
+   "emph": [],
+   "start": 4.272,
+   "end": 6.516,
+   "words": [
+    [
+     "Sie",
+     4.272,
+     4.359
+    ],
+    [
+     "ist",
+     4.422,
+     4.705
+    ],
+    [
+     "alt.",
+     4.742,
+     4.972
+    ],
+    [
+     "Sie",
+     5.142,
+     5.302
+    ],
+    [
+     "ist",
+     5.302,
+     5.532
+    ],
+    [
+     "vom",
+     5.542,
+     5.772
+    ],
+    [
+     "Dach",
+     5.782,
+     6.092
+    ],
+    [
+     "gefallen.",
+     6.102,
+     6.516
+    ]
+   ]
+  },
+  {
+   "id": "a2",
+   "scene": 1,
+   "cap": "Jetzt liegt sie vor einer roten Tür.",
+   "say": "Jetzt liegt sie vor einer roten Tür.",
+   "score": 1.0,
+   "asr": "Jetzt liegt sie vor einer roten Tür.",
+   "emph": [],
+   "start": 6.816,
+   "end": 8.634,
+   "words": [
+    [
+     "Jetzt",
+     6.816,
+     7.046
+    ],
+    [
+     "liegt",
+     7.046,
+     7.356
+    ],
+    [
+     "sie",
+     7.366,
+     7.526
+    ],
+    [
+     "vor",
+     7.526,
+     7.756
+    ],
+    [
+     "einer",
+     7.766,
+     7.926
+    ],
+    [
+     "roten",
+     7.926,
+     8.316
+    ],
+    [
+     "Tür.",
+     8.326,
+     8.635
+    ]
+   ]
+  },
+  {
+   "id": "a3",
+   "scene": 1,
+   "cap": "„Was ist dahinter?“, fragen die Tauben.",
+   "say": "„Was ist dahinter?“, fragen die Tauben.",
+   "score": 1.0,
+   "asr": "Was ist dahinter? fragen die Tauben.",
+   "emph": [],
+   "start": 8.984,
+   "end": 10.983,
+   "words": [
+    [
+     "„Was",
+     8.984,
+     9.124
+    ],
+    [
+     "ist",
+     9.214,
+     9.374
+    ],
+    [
+     "dahinter?“,",
+     9.374,
+     9.812
+    ],
+    [
+     "fragen",
+     10.014,
+     10.334
+    ],
+    [
+     "die",
+     10.334,
+     10.494
+    ],
+    [
+     "Tauben.",
+     10.494,
+     10.982
+    ]
+   ]
+  },
+  {
+   "id": "a4",
+   "scene": 1,
+   "cap": "„Das darf ich euch nicht sagen.“",
+   "say": "„Das darf ich euch nicht sagen.“",
+   "score": 1.0,
+   "asr": "Das darf ich euch nicht sagen.",
+   "emph": [],
+   "start": 11.283,
+   "end": 13.157,
+   "words": [
+    [
+     "„Das",
+     11.283,
+     11.476
+    ],
+    [
+     "darf",
+     11.593,
+     11.823
+    ],
+    [
+     "ich",
+     11.993,
+     12.153
+    ],
+    [
+     "euch",
+     12.153,
+     12.463
+    ],
+    [
+     "nicht",
+     12.473,
+     12.793
+    ],
+    [
+     "sagen.“",
+     12.793,
+     13.143
+    ]
+   ]
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "cap": "In der ersten Nacht geht eine hinein. Nur kurz schauen.",
+   "say": "In der ersten Nacht geht eine hinein. Nur kurz schauen.",
+   "score": 1.0,
+   "asr": "In der ersten Nacht geht eine hinein, nur kurz schauen.",
+   "emph": [],
+   "start": 14.057,
+   "end": 17.271,
+   "words": [
+    [
+     "In",
+     14.057,
+     14.117
+    ],
+    [
+     "der",
+     14.127,
+     14.357
+    ],
+    [
+     "ersten",
+     14.367,
+     14.767
+    ],
+    [
+     "Nacht",
+     14.767,
+     15.087
+    ],
+    [
+     "geht",
+     15.087,
+     15.437
+    ],
+    [
+     "eine",
+     15.487,
+     15.727
+    ],
+    [
+     "hinein.",
+     15.727,
+     16.117
+    ],
+    [
+     "Nur",
+     16.287,
+     16.517
+    ],
+    [
+     "kurz",
+     16.527,
+     16.757
+    ],
+    [
+     "schauen.",
+     16.847,
+     17.272
+    ]
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "cap": "Sie kommt nicht zurück.",
+   "say": "Sie kommt nicht zurück.",
+   "score": 1.0,
+   "asr": "Sie kommt nicht zurück.",
+   "emph": [],
+   "start": 17.771,
+   "end": 19.083,
+   "words": [
+    [
+     "Sie",
+     17.771,
+     17.964
+    ],
+    [
+     "kommt",
+     18.081,
+     18.431
+    ],
+    [
+     "nicht",
+     18.481,
+     18.721
+    ],
+    [
+     "zurück.",
+     18.721,
+     19.083
+    ]
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "cap": "Jetzt wollen es die anderen erst recht wissen.",
+   "say": "Jetzt wollen es die anderen erst recht wissen.",
+   "score": 1.0,
+   "asr": "Jetzt wollen es die anderen erst recht wissen.",
+   "emph": [],
+   "start": 19.683,
+   "end": 21.88,
+   "words": [
+    [
+     "Jetzt",
+     19.683,
+     19.913
+    ],
+    [
+     "wollen",
+     19.913,
+     20.223
+    ],
+    [
+     "es",
+     20.233,
+     20.383
+    ],
+    [
+     "die",
+     20.393,
+     20.553
+    ],
+    [
+     "anderen",
+     20.553,
+     20.873
+    ],
+    [
+     "erst",
+     20.873,
+     21.183
+    ],
+    [
+     "recht",
+     21.193,
+     21.583
+    ],
+    [
+     "wissen.",
+     21.593,
+     21.88
+    ]
+   ]
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "cap": "Nacht für Nacht geht eine. Immer allein.",
+   "say": "Nacht für Nacht geht eine. Immer allein.",
+   "score": 1.0,
+   "asr": "Nacht für Nacht geht eine, immer allein.",
+   "emph": [],
+   "start": 22.23,
+   "end": 24.959,
+   "words": [
+    [
+     "Nacht",
+     22.23,
+     22.53
+    ],
+    [
+     "für",
+     22.54,
+     22.77
+    ],
+    [
+     "Nacht",
+     22.78,
+     23.1
+    ],
+    [
+     "geht",
+     23.1,
+     23.45
+    ],
+    [
+     "eine.",
+     23.5,
+     23.87
+    ],
+    [
+     "Immer",
+     24.14,
+     24.46
+    ],
+    [
+     "allein.",
+     24.46,
+     24.959
+    ]
+   ]
+  },
+  {
+   "id": "b5",
+   "scene": 2,
+   "cap": "Am Ende liegen vor der Tür nur noch Federn.",
+   "say": "Am Ende liegen vor der Tür nur noch Federn.",
+   "score": 1.0,
+   "asr": "Am Ende liegen vor der Tür nur noch Federn.",
+   "emph": [],
+   "start": 25.409,
+   "end": 27.829,
+   "words": [
+    [
+     "Am",
+     25.409,
+     25.469
+    ],
+    [
+     "Ende",
+     25.479,
+     25.869
+    ],
+    [
+     "liegen",
+     25.879,
+     26.199
+    ],
+    [
+     "vor",
+     26.199,
+     26.359
+    ],
+    [
+     "der",
+     26.359,
+     26.519
+    ],
+    [
+     "Tür",
+     26.519,
+     26.829
+    ],
+    [
+     "nur",
+     26.919,
+     27.079
+    ],
+    [
+     "noch",
+     27.079,
+     27.239
+    ],
+    [
+     "Federn.",
+     27.239,
+     27.828
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "scene": 3,
+   "cap": "In einem Versuch liegen Stifte. Manche geben einen Stromschlag.",
+   "say": "In einem Versuch liegen Stifte. Manche geben einen Stromschlag.",
+   "score": 1.0,
+   "asr": "In einem Versuch liegen Stifte, manche geben einen Stromschlag.",
+   "emph": [],
+   "start": 29.029,
+   "end": 33.093,
+   "words": [
+    [
+     "In",
+     29.029,
+     29.089
+    ],
+    [
+     "einem",
+     29.099,
+     29.419
+    ],
+    [
+     "Versuch",
+     29.419,
+     29.929
+    ],
+    [
+     "liegen",
+     29.979,
+     30.299
+    ],
+    [
+     "Stifte.",
+     30.299,
+     30.849
+    ],
+    [
+     "Manche",
+     31.099,
+     31.499
+    ],
+    [
+     "geben",
+     31.499,
+     31.849
+    ],
+    [
+     "einen",
+     31.899,
+     32.139
+    ],
+    [
+     "Stromschlag.",
+     32.139,
+     33.089
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "scene": 3,
+   "cap": "Am liebsten drücken die Leute die, bei denen sie es nicht wissen.",
+   "say": "Am liebsten drücken die Leute die, bei denen sie es nicht wissen.",
+   "score": 1.0,
+   "asr": "Am liebsten drücken die Leute die, bei denen sie es nicht wissen.",
+   "emph": [],
+   "start": 33.393,
+   "end": 36.673,
+   "words": [
+    [
+     "Am",
+     33.393,
+     33.453
+    ],
+    [
+     "liebsten",
+     33.463,
+     33.943
+    ],
+    [
+     "drücken",
+     33.943,
+     34.413
+    ],
+    [
+     "die",
+     34.423,
+     34.583
+    ],
+    [
+     "Leute",
+     34.583,
+     34.893
+    ],
+    [
+     "die,",
+     34.903,
+     35.133
+    ],
+    [
+     "bei",
+     35.223,
+     35.453
+    ],
+    [
+     "denen",
+     35.463,
+     35.703
+    ],
+    [
+     "sie",
+     35.703,
+     35.933
+    ],
+    [
+     "es",
+     35.943,
+     36.093
+    ],
+    [
+     "nicht",
+     36.103,
+     36.343
+    ],
+    [
+     "wissen.",
+     36.343,
+     36.673
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "scene": 3,
+   "cap": "Das heißt Pandora Effekt.",
+   "say": "Das heißt Pandora Effekt.",
+   "score": 1.0,
+   "asr": "Das heißt Pandora-Effekt.",
+   "emph": [],
+   "start": 37.173,
+   "end": 39.22,
+   "words": [
+    [
+     "Das",
+     37.173,
+     37.233
+    ],
+    [
+     "heißt",
+     37.243,
+     37.633
+    ],
+    [
+     "Pandora",
+     37.803,
+     38.593
+    ],
+    [
+     "Effekt.",
+     38.683,
+     39.22
+    ]
+   ]
+  },
+  {
+   "id": "d1",
+   "scene": 4,
+   "cap": "Ein fremdes Handy leuchtet auf. Du weißt, es kann wehtun.",
+   "say": "Ein fremdes Handy leuchtet auf. Du weißt, es kann wehtun.",
+   "score": 1.0,
+   "asr": "Ein fremdes Handy leuchtet auf. Du weißt, es kann wehtun.",
+   "emph": [],
+   "start": 39.87,
+   "end": 43.683,
+   "words": [
+    [
+     "Ein",
+     39.87,
+     39.93
+    ],
+    [
+     "fremdes",
+     39.94,
+     40.58
+    ],
+    [
+     "Handy",
+     40.58,
+     40.89
+    ],
+    [
+     "leuchtet",
+     40.98,
+     41.46
+    ],
+    [
+     "auf.",
+     41.46,
+     41.69
+    ],
+    [
+     "Du",
+     41.94,
+     42.09
+    ],
+    [
+     "weißt,",
+     42.1,
+     42.41
+    ],
+    [
+     "es",
+     42.58,
+     42.73
+    ],
+    [
+     "kann",
+     42.74,
+     43.05
+    ],
+    [
+     "wehtun.",
+     43.06,
+     43.65
+    ]
+   ]
+  },
+  {
+   "id": "d2",
+   "scene": 4,
+   "cap": "Du liest es trotzdem.",
+   "say": "Du liest es trotzdem.",
+   "score": 1.0,
+   "asr": "Du liest es trotzdem.",
+   "emph": [],
+   "start": 43.983,
+   "end": 45.155,
+   "words": [
+    [
+     "Du",
+     43.983,
+     44.043
+    ],
+    [
+     "liest",
+     44.053,
+     44.373
+    ],
+    [
+     "es",
+     44.373,
+     44.563
+    ],
+    [
+     "trotzdem.",
+     44.613,
+     45.155
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 5,
+   "cap": "Eigentlich wolltest du es nie wissen. Du wolltest nur nicht mehr rätseln.",
+   "say": "Eigentlich wolltest du es nie wissen. Du wolltest nur nicht mehr rätseln.",
+   "score": 1.0,
+   "asr": "Eigentlich wolltest du es nie wissen, du wolltest nur nicht mehr rätseln.",
+   "emph": [],
+   "start": 46.155,
+   "end": 49.621,
+   "words": [
+    [
+     "Eigentlich",
+     46.155,
+     46.545
+    ],
+    [
+     "wolltest",
+     46.545,
+     47.025
+    ],
+    [
+     "du",
+     47.025,
+     47.175
+    ],
+    [
+     "es",
+     47.185,
+     47.335
+    ],
+    [
+     "nie",
+     47.345,
+     47.575
+    ],
+    [
+     "wissen.",
+     47.585,
+     47.855
+    ],
+    [
+     "Du",
+     47.985,
+     48.135
+    ],
+    [
+     "wolltest",
+     48.145,
+     48.545
+    ],
+    [
+     "nur",
+     48.545,
+     48.705
+    ],
+    [
+     "nicht",
+     48.705,
+     48.865
+    ],
+    [
+     "mehr",
+     48.865,
+     49.025
+    ],
+    [
+     "rätseln.",
+     49.025,
+     49.621
+    ]
+   ]
+  },
+  {
+   "id": "e2",
+   "scene": 5,
+   "cap": "Ehrlich, du hättest auch geschaut.",
+   "say": "Ehrlich, du hättest auch geschaut.",
+   "score": 1.0,
+   "asr": "Ehrlich, du hättest auch geschaut.",
+   "emph": [],
+   "start": 50.121,
+   "end": 51.899,
+   "words": [
+    [
+     "Ehrlich,",
+     50.121,
+     50.541
+    ],
+    [
+     "du",
+     50.671,
+     50.821
+    ],
+    [
+     "hättest",
+     50.831,
+     51.231
+    ],
+    [
+     "auch",
+     51.231,
+     51.391
+    ],
+    [
+     "geschaut.",
+     51.391,
+     51.899
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "scene": 6,
+   "cap": "Was musstest du wissen, obwohl du es besser nicht wüsstest?",
+   "say": "Was musstest du wissen, obwohl du es besser nicht wüsstest?",
+   "score": 1.0,
+   "asr": "Was musstest du wissen, obwohl du es besser nicht wüsstest?",
+   "emph": [],
+   "start": 52.549,
+   "end": 55.522,
+   "words": [
+    [
+     "Was",
+     52.549,
+     52.742
+    ],
+    [
+     "musstest",
+     52.859,
+     53.339
+    ],
+    [
+     "du",
+     53.339,
+     53.489
+    ],
+    [
+     "wissen,",
+     53.499,
+     53.769
+    ],
+    [
+     "obwohl",
+     53.819,
+     54.209
+    ],
+    [
+     "du",
+     54.219,
+     54.299
+    ],
+    [
+     "es",
+     54.299,
+     54.449
+    ],
+    [
+     "besser",
+     54.459,
+     54.779
+    ],
+    [
+     "nicht",
+     54.779,
+     54.939
+    ],
+    [
+     "wüsstest?",
+     54.939,
+     55.521
+    ]
+   ]
+  }
+ ]
+};
