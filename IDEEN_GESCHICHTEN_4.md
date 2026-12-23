@@ -1,7 +1,7 @@
 # Geschichten 33 bis 64 (Vorlage des Nutzers, Kurzdacht Struktur)
 
 Aufbau je Video: Hook als Widerspruch, Tiergeschichte, dreimal Steigerung, Name des Musters, drei Spiegel (Beziehung, Kindheit, Alltag), Eigentlich Satz, offene Frage.
-Song: Zuordnung in `eigentlich/songs.json`, gemischt mit `eigentlich/musik.sh` auf 34 % (Wunsch des Nutzers). Die Songdateien liegen nicht im Repository.
+Song: Zuordnung in `eigentlich/songs.json`, gemischt mit `eigentlich/musik.sh` auf 34 % (Wunsch des Nutzers). Der stärkste Einsatz des Songs liegt genau am Ende des Hooks (`eigentlich/songstart.py`), damit die Musik neugierig macht. Die Songdateien liegen nicht im Repository.
 Veröffentlicht wird ein Video erst nach Bestätigung des Nutzers.
 
 Songwahl nach Thema: Skins = Kontrolle und Verletzung, two_faced = Täuschung, snowfall = Trauer und Wärme, Memory Reboot = alte Muster, Resonance = Blick auf sich selbst, Skins 2 = Druck und Tempo.
@@ -9,7 +9,7 @@ Songwahl nach Thema: Skins = Kontrolle und Verletzung, two_faced = Täuschung, s
 | Nr | Geschichte | Muster | Song | Beim Text beachten |
 |---|---|---|---|---|
 | 33 | Tausendfüßler | Overthinking | Resonance | Fabel |
-| 34 | Skorpion und Frosch | Retterfantasie | Skins | Fabel |
+| 34 | Skorpion und Frosch | Retterfantasie | Memory Reboot | Fabel |
 | 35 | Affenbaby und zwei Mütter | Bindung | snowfall | Versuch von Harry Harlow, echt |
 | 36 | Hecht und Glaswand | Erlernte Hilflosigkeit | Memory Reboot | als Geschichte erzählen, Versuch schlecht belegt |
 | 37 | Rabe und Schweigen | Silent Treatment | Skins | Fabel |
@@ -21,25 +21,25 @@ Songwahl nach Thema: Skins = Kontrolle und Verletzung, two_faced = Täuschung, s
 | 43 | Papagei, der verstummt | Fehlerangst | Memory Reboot | Fabel |
 | 44 | Affe und Kokosnuss | Verlustaversion | Resonance | Parabel |
 | 45 | Spinne und Fliege | Love Bombing | two_faced | Fabel |
-| 46 | Tölpel Küken | Kreislauf der Gewalt | Memory Reboot | belegt ist: misshandelte Küken misshandeln später öfter selbst. Nicht: Küken solcher Eltern trifft es am stärksten |
+| 46 | Tölpel Küken | Kreislauf der Gewalt | snowfall | belegt ist: misshandelte Küken misshandeln später öfter selbst. Nicht: Küken solcher Eltern trifft es am stärksten |
 | 47 | Falscher Putzerfisch | Falsche Vertrautheit | two_faced | echt |
-| 48 | Affe, Gurke und Traube | Vergleich | Resonance | Versuch mit Kapuzineraffen, echt |
+| 48 | Affe, Gurke und Traube | Vergleich | Skins 2 | Versuch mit Kapuzineraffen, echt |
 | 49 | Orca Mutter | Trauer | snowfall | Tahlequah, 2018, 17 Tage; „Trauer“ ist Deutung |
 | 50 | Taube und Knopf | Intermittierende Verstärkung | Skins 2 | echt |
 | 51 | Huhn rettet Schlange | Retten ohne Auftrag | Skins | Fabel |
-| 52 | Bauer und gefrorene Schlange | Retter Muster aus der Kindheit | snowfall | Fabel; nah an 34 und 51, Schwerpunkt Kindheit |
+| 52 | Bauer und gefrorene Schlange | Retter Muster aus der Kindheit | Memory Reboot | Fabel; nah an 34 und 51, Schwerpunkt Kindheit |
 | 53 | Adler und Jäger | Trauma Bindung | Skins | Parabel |
 | 54 | Fuchs und Henne | DARVO | two_faced | Fabel |
-| 55 | Elefanten Wiedersehen | Bindungsgedächtnis | snowfall | Shirley und Jenny, echt; Jenny war das Kalb, Shirley schon erwachsen, also nicht „beide als Kinder“ |
+| 55 | Elefanten Wiedersehen | Bindungsgedächtnis | Resonance | Shirley und Jenny, echt; Jenny war das Kalb, Shirley schon erwachsen, also nicht „beide als Kinder“ |
 | 56 | Wolf am Messer | Wollen gegen Mögen | Skins 2 | Legende, nicht als echte Jagdmethode erzählen |
-| 57 | Schafe mit rotem Halsband | Selbsterfüllende Prophezeiung | Memory Reboot | Parabel |
+| 57 | Schafe mit rotem Halsband | Selbsterfüllende Prophezeiung | Skins | Parabel |
 | 58 | Schlange und Säge | Feindselige Zuschreibung | Skins 2 | Geschichte wie Folge 8, neuer Dreh nötig |
-| 59 | Fisch und Köder | On Off Beziehung | Skins | Fabel |
+| 59 | Fisch und Köder | On Off Beziehung | Memory Reboot | Fabel |
 | 60 | Hase und Schildkröte | Hedonische Tretmühle | Resonance | Fabel |
-| 61 | Rattenpark | Sucht und Einsamkeit | Memory Reboot | echt, aber umstritten: Ratten im Park tranken deutlich weniger, nicht „fast nichts“; kein Drogentod behaupten |
-| 62 | Ratte und Katze | Alarm als Liebe | two_faced | Toxoplasma, echt; „verliebt“ ist Bild |
-| 63 | Schlange im Mäusebrunnen | Teilen und herrschen | Skins 2 | Fabel |
-| 64 | Seeteufel, der sich auflöst | Sich in Beziehung verlieren | Resonance | echt bei einigen Tiefsee Anglerfischen |
+| 61 | Rattenpark | Sucht und Einsamkeit | snowfall | echt, aber umstritten: Ratten im Park tranken deutlich weniger, nicht „fast nichts“; kein Drogentod behaupten |
+| 62 | Ratte und Katze | Alarm als Liebe | Skins | Toxoplasma, echt; „verliebt“ ist Bild |
+| 63 | Schlange im Mäusebrunnen | Teilen und herrschen | two_faced | Fabel |
+| 64 | Seeteufel, der sich auflöst | Sich in Beziehung verlieren | snowfall | echt bei einigen Tiefsee Anglerfischen |
 
 ## Bildunterschriften
 
@@ -154,3 +154,35 @@ Gestern war die Gurke genug. Heute wirft er sie weg.
 Mit wem vergleichst du dich, obwohl es dir nicht guttut?
 
 #eigentlich #psychologie #vergleich #zufriedenheit #socialmedia
+
+### 49 Die Orca-Mutter
+Sie trug ihr totes Baby 17 Tage durchs Meer.
+Du musst nicht loslassen. Du darfst ihm einen Platz geben.
+
+Wen trägst du noch bei dir?
+
+#eigentlich #trauer #psychologie #loslassen #orca
+
+### 50 Die Taube und der Knopf
+Als das Futter immer kam, hörte sie auf.
+Als es nur manchmal kam, konnte sie nicht mehr aufhören.
+
+Auf welches Vielleicht wartest du gerade?
+
+#eigentlich #psychologie #situationship #toxischeliebe #loslassen
+
+### 51 Das Huhn und die Schlange
+Sie rettete sie zweimal. Beim dritten Mal biss die Schlange zu.
+„Ich habe dich nie um Hilfe gebeten.“
+
+Wen rettest du, obwohl niemand gefragt hat?
+
+#eigentlich #helfersyndrom #psychologie #grenzensetzen #selbstwert
+
+### 52 Der Bauer und die gefrorene Schlange
+Er wärmte sie die ganze Nacht. Am Morgen biss sie ihn.
+„Du wusstest, was ich bin.“
+
+Bei wem dachtest du, du bist die Ausnahme?
+
+#eigentlich #rettersyndrom #psychologie #redflags #beziehung

@@ -1,0 +1,19 @@
+{
+ "titel": "Der Bauer und die gefrorene Schlange",
+ "zeilen": [
+  {"id":"h1","scene":0,"text":"Er wärmte sie die ganze Nacht. Am Morgen biss sie ihn.","hold":0.35},
+  {"id":"a1","scene":1,"text":"Ein Bauer findet im Schnee eine Schlange. Steif gefroren.","hold":0.25},
+  {"id":"a2","scene":1,"text":"Er weiß, dass sie giftig ist. Er sagt: „Aber sie friert doch.“","hold":0.35},
+  {"id":"b1","scene":2,"text":"Er legt sie unter seinen Mantel. Direkt ans Herz.","hold":0.35},
+  {"id":"b2","scene":2,"text":"Um Mitternacht bewegt sich ihr Schwanz. Er freut sich.","hold":0.3},
+  {"id":"b3","scene":2,"text":"Um drei öffnet sie ein Auge. Er sagt: „Siehst du, sie mag mich.“","hold":0.35},
+  {"id":"b4","scene":2,"text":"Um sechs ist sie warm. Und beißt.","hold":0.4},
+  {"id":"b5","scene":2,"text":"Sie sagt nur: „Du wusstest, was ich bin.“","hold":0.7},
+  {"id":"d1","scene":3,"text":"Das ist das Rettermuster. Du siehst die Gefahr. Und denkst: Ich bin die Ausnahme.","hold":0.4},
+  {"id":"c1","scene":4,"text":"Er hat jede vor dir betrogen. Du sagst: Bei mir ist es anders.","hold":0.3},
+  {"id":"c2","scene":4,"text":"Als Kind hast du Papa aus der Kneipe geholt. Und warst stolz darauf.","hold":0.3},
+  {"id":"c3","scene":4,"text":"Heute leihst du wieder Geld. Dem, der nie zurückzahlt.","hold":0.45},
+  {"id":"e1","scene":5,"text":"Eigentlich wusstest du, wer er ist.","hold":0.4},
+  {"id":"k1","scene":6,"text":"Warum hast du ihn an dein Herz gelegt?","hold":0.5}
+ ]
+}

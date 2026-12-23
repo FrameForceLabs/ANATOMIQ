@@ -1,0 +1,19 @@
+{
+ "titel": "Das Huhn und die Schlange",
+ "zeilen": [
+  {"id":"h1","scene":0,"text":"Sie rettete sie zweimal. Beim dritten Mal biss die Schlange zu.","hold":0.35},
+  {"id":"a1","scene":1,"text":"Ein Huhn findet eine Schlange in den Dornen. Es zieht sie heraus.","hold":0.25},
+  {"id":"a2","scene":1,"text":"Die Schlange sagt nichts. Das Huhn denkt: Sie ist nur schwach.","hold":0.35},
+  {"id":"b1","scene":2,"text":"Es bringt ihr Futter. Jeden Tag das beste Korn. Ihr eigenes.","hold":0.35},
+  {"id":"b2","scene":2,"text":"Dann kommt ein Krokodil. Das Huhn stellt sich davor.","hold":0.35},
+  {"id":"b3","scene":2,"text":"Es verliert Federn. Die Schlange wird stärker.","hold":0.35},
+  {"id":"b4","scene":2,"text":"Am Tag, an dem sie gesund ist, beißt sie.","hold":0.4},
+  {"id":"b5","scene":2,"text":"„Warum?“, fragt das Huhn. „Ich habe dich nie um Hilfe gebeten.“","hold":0.7},
+  {"id":"d1","scene":3,"text":"Das ist Retten ohne Auftrag. Du gibst alles. Und niemand hat danach gefragt.","hold":0.4},
+  {"id":"c1","scene":4,"text":"Du suchst ihm Jobs, schreibst seine Bewerbung. Er liegt auf dem Sofa.","hold":0.3},
+  {"id":"c2","scene":4,"text":"Als Kind hast du Mama getröstet. Obwohl du selbst traurig warst.","hold":0.3},
+  {"id":"c3","scene":4,"text":"Die Kollegin klagt. Schon hast du ihre Arbeit auf dem Tisch.","hold":0.45},
+  {"id":"e1","scene":5,"text":"Eigentlich hat sie nie um Hilfe gebeten.","hold":0.4},
+  {"id":"k1","scene":6,"text":"Warum musstest du sie retten?","hold":0.5}
+ ]
+}
