@@ -3,7 +3,7 @@ const FOLGE = {
   anzeige: {}, ende: ['k1', 'ende', 1.6],
   faden: { stellen: [[null, 0], [["a1", 0], 1.0, 0.05], [["b1", 0], 2.0, 0.6], [["b2", 0], 3.0, 0.6], [["b3", 0], 3.0, 0.6], [["b4", 0], 4.0, 0.6]], zeige: v => zaehler9(v, "%. Grund", "", 170, 310) },
   schnitt: [
-    {"s": "chat", "raum": "still", "ohne": 1, "kam": [[540, 960, 1.12], [540, 960, 1]], "c": {"name": "Jule", "unter": "online", "t1": ["h1", 1], "m0": ">Hey! Ich schaffs heute leider nicht, weil ich noch so viel machen muss und mein Kopf weh tut und der Bus auch nicht fährt und es tut mir wirklich so leid, sorry sorry sorry 🙈 @t1", "t10": ["h1", 10], "m1": "👍 @t10"}},
+    {"s": "chat", "raum": "still", "ohne": 1, "kam": [[540, 960, 1.12], [540, 960, 1]], "c": {"name": "Jule", "unter": "online", "t1": ["h1", 1], "m0": ">Hey! Ich schaffs heute leider nicht, weil ich noch so viel machen muss und mein Kopf weh tut und der Bus auch nicht fährt und es tut mir so leid, sorry sorry 🙈 @t1", "t10": ["h1", 10], "m1": "👍 @t10"}},
     {"s": "b", "ab": ["a1", 0], "raum": "wohnzimmer", "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "warm", "wer": "anna 420 sorge handy sitzt", "p": "lampe 780 420", "t7": ["a1", 7], "sagt": "~420 Reicht_das? @t7", "zz": 1}},
     {"s": "b", "ab": ["b1", 0], "raum": "nacht", "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "stadt", "wer": "anna 420 sorge handy", "p": "schild 780 760 .9 Bus/fällt_aus", "zz": 1}},
     {"s": "bett", "ab": ["b2", 0], "raum": "nacht", "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "nacht", "wer": "anna sorge", "p": "uhr 760 640 1 37,1", "zz": 1}},

@@ -146,7 +146,7 @@ Nur die Erkenntnis darf die Hauptfrage schließen. Die Endfrage öffnet danach e
 
 Der Nutzer fand Folge 2 und 3 etwas langweilig und ohne roten Faden. Er hat danach fünf Geschichten ausdrücklich gewünscht:
 Frosch im Topf, Adler mit vierzig, zwei Bäume im Sturm, Python misst die Frau, Schlange gegen Säge mit Wildpferd.
-Skripte und Prüfungen stehen in `IDEEN_GESCHICHTEN.md` (Folge 4 bis 8), `IDEEN_GESCHICHTEN_2.md` (Folge 9 bis 15) und `IDEEN_GESCHICHTEN_3.md` (ab Folge 16). Text und Zeichnungen sind eigene, nichts wird aus fremden Videos übernommen.
+Skripte und Prüfungen stehen in `IDEEN_GESCHICHTEN.md` (Folge 4 bis 8), `IDEEN_GESCHICHTEN_2.md` (Folge 9 bis 15), `IDEEN_GESCHICHTEN_3.md` und `_4.md` (Folge 16 bis 64), `_5.md` (Folge 65 bis 100) und `_6.md` (ab Folge 101, erzeugt aus `eigentlich/skripte/`, Anleitung dort in der `README.md`). Die Vorlage des Nutzers für 101 bis 200 ist `IDEEN_101_200.md`. Text und Zeichnungen sind eigene, nichts wird aus fremden Videos übernommen.
 
 - **Eine Geschichte je Video:** eine Hauptfigur, ein Problem, das mit jedem Satz größer wird. Sie ersetzt die Stufen 1 und 2 aus Abschnitt 4.
 - **Ein roter Faden im Bild:** ein Wert, der von Anfang bis Ende mitläuft (Grad, Tag, Monat, Meter, Kraft).

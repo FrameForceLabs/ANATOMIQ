@@ -18,7 +18,7 @@ Q erfunden
 33434 Widerspruch Je mehr sie erklärt, desto schuldiger klingt sie.
 Z %. Grund||170
 h1 Für ein Nein schreibt sie vierzehn Zeilen. Die Antwort ist ein Daumen. ~.5 >> Was steht in den Zeilen?
-= chat Jule,online | >Hey! Ich schaffs heute leider nicht, weil ich noch so viel machen muss und mein Kopf weh tut und der Bus auch nicht fährt und es tut mir wirklich so leid, sorry sorry sorry 🙈 @1; 👍 @10 | | | plopp@10
+= chat Jule,online | >Hey! Ich schaffs heute leider nicht, weil ich noch so viel machen muss und mein Kopf weh tut und der Bus auch nicht fährt und es tut mir so leid, sorry sorry 🙈 @1; 👍 @10 | | | plopp@10
 a1 Grund eins: Kopfweh. Das stimmt sogar. Reicht das? >> Wem soll es reichen?
 = warm | anna 420 sorge handy sitzt | lampe 780 420 | ~420 Reicht_das?@7 | z=1
 b1 Grund zwei: der Bus. Falls sie das mit dem Kopf nicht glaubt. >> Hat sie schon mal gelogen?
