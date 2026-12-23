@@ -84,3 +84,73 @@ Jede Nacht lag sie neben ihr. Aber nicht aus Liebe.
 Wann ist dir aufgefallen, dass es enger wurde?
 
 #eigentlich #psychologie #toxischebeziehung #kontrolle #grenzensetzen
+
+### 39 Der König und das Huhn
+Er nahm ihm alles. Danach folgte es ihm freiwillig.
+
+Für welchen Krümel hast du dich zuletzt bedankt?
+
+#eigentlich #psychologie #abhängigkeit #toxischebeziehung #selbstwert
+
+### 40 Die Maus und die Kirschblüten
+Diese Maus hat nie etwas Schlimmes erlebt. Trotzdem erschrickt sie.
+
+Welche Angst gab es bei euch schon vor dir?
+
+#eigentlich #psychologie #angst #familie #kindheit
+
+### 41 Das Huhn mit dem roten Punkt
+Ein kleiner Punkt reichte. Plötzlich griffen alle an.
+
+Über wen hast du geurteilt, ohne ihn zu kennen?
+
+#eigentlich #psychologie #mobbing #vorurteile #gruppendruck
+
+### 42 Die Raupe und die Wespen
+Sie beschützte genau die, die sie von innen auffraßen.
+
+Für wen erfindest du immer neue Ausreden?
+
+#eigentlich #psychologie #loyalität #grenzensetzen #selbstliebe
+
+### 43 Der Papagei, der verstummte
+Er wurde nie geschlagen. Trotzdem hörte er auf zu sprechen.
+
+Was wolltest du zuletzt sagen und hast es geschluckt?
+
+#eigentlich #psychologie #fehlerangst #selbstvertrauen #kindheit
+
+### 44 Der Affe und die Kokosnuss
+Niemand hielt ihn fest. Nur seine eigene Hand.
+
+Was müsstest du loslassen, um frei zu sein?
+
+#eigentlich #psychologie #loslassen #verlustaversion #neuanfang
+
+### 45 Die Spinne und die Fliege
+Sie wusste, dass Spinnen lügen. Sie blieb trotzdem jeden Tag länger.
+
+Welcher schöne Satz hat dich zu lange gehalten?
+
+#eigentlich #psychologie #lovebombing #redflags #beziehung
+
+### 46 Das Küken, das allein blieb
+Als Küken wurde er gebissen. Jahre später biss er selbst.
+
+Was willst du auf keinen Fall weitergeben?
+
+#eigentlich #psychologie #kindheit #generationen #heilung
+
+### 47 Der falsche Putzerfisch
+Er sah aus wie Hilfe. Dann biss er zu.
+
+Bei wem fällt es dir heute noch schwer, zu vertrauen?
+
+#eigentlich #psychologie #vertrauen #freundschaft #verletzt
+
+### 48 Die Gurke und die Traube
+Gestern war die Gurke genug. Heute wirft er sie weg.
+
+Mit wem vergleichst du dich, obwohl es dir nicht guttut?
+
+#eigentlich #psychologie #vergleich #zufriedenheit #socialmedia
