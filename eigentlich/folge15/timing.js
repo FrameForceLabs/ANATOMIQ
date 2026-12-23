@@ -1,1 +1,1039 @@
-window.TIMING={"total": 73.1900000000001, "segments": [{"id": "h1", "scene": 0, "text": "Eines Abends trug er sie zum letzten Mal. Keiner merkte es.", "start": 0.1, "end": 4.145, "words": [["Eines", 0.1, 0.465], ["Abends", 0.465, 0.885], ["trug", 0.885, 1.195], ["er", 1.195, 1.395], ["sie", 1.395, 1.65], ["zum", 1.65, 1.905], ["letzten", 1.905, 2.38], ["Mal.", 2.38, 2.69], ["Keiner", 2.87, 3.29], ["merkte", 3.29, 3.71], ["es.", 3.71, 3.965]]}, {"id": "a1", "scene": 1, "text": "Drei Kilo. Er hält sie, als wäre sie aus Glas.", "start": 4.765, "end": 8.059999999999999, "words": [["Drei", 4.765, 5.075], ["Kilo.", 5.075, 5.44], ["Er", 5.62, 5.82], ["hält", 5.82, 6.13], ["sie,", 6.13, 6.44], ["als", 6.44, 6.695], ["wäre", 6.695, 7.005], ["sie", 7.005, 7.26], ["aus", 7.26, 7.515], ["Glas.", 7.515, 7.88]]}, {"id": "a2", "scene": 1, "text": "Neun Kilo. Sie schläft auf seiner Schulter ein.", "start": 8.429999999999998, "end": 11.709999999999999, "words": [["Neun", 8.43, 8.74], ["Kilo.", 8.74, 9.105], ["Sie", 9.285, 9.54], ["schläft", 9.54, 10.015], ["auf", 10.015, 10.27], ["seiner", 10.27, 10.69], ["Schulter", 10.69, 11.22], ["ein.", 11.22, 11.53]]}, {"id": "a3", "scene": 1, "text": "Vierzehn. „Papa, Huckepack!“ Den ganzen Weg vom Strand.", "start": 12.079999999999998, "end": 15.98, "words": [["Vierzehn.", 12.08, 12.665], ["„Papa,", 12.845, 13.265], ["Huckepack!“", 13.265, 13.96], ["Den", 14.14, 14.395], ["ganzen", 14.395, 14.815], ["Weg", 14.815, 15.07], ["vom", 15.07, 15.325], ["Strand.", 15.325, 15.8]]}, {"id": "a4", "scene": 1, "text": "Zwanzig. „Du wirst langsam schwer“, sagt er. Er trägt sie trotzdem.", "start": 16.35, "end": 21.014999999999997, "words": [["Zwanzig.", 16.35, 16.88], ["„Du", 17.06, 17.315], ["wirst", 17.315, 17.68], ["langsam", 17.68, 18.155], ["schwer“,", 18.155, 18.685], ["sagt", 18.685, 18.995], ["er.", 18.995, 19.25], ["Er", 19.43, 19.63], ["trägt", 19.63, 19.995], ["sie", 19.995, 20.25], ["trotzdem.", 20.25, 20.835]]}, {"id": "b1", "scene": 2, "text": "Sechsundzwanzig Kilo. Sie schläft im Auto. Er trägt sie hoch.", "start": 21.584999999999997, "end": 25.88499999999999, "words": [["Sechsundzwanzig", 21.585, 22.5], ["Kilo.", 22.5, 22.865], ["Sie", 23.045, 23.3], ["schläft", 23.3, 23.775], ["im", 23.775, 23.975], ["Auto.", 23.975, 24.34], ["Er", 24.52, 24.72], ["trägt", 24.72, 25.085], ["sie", 25.085, 25.34], ["hoch.", 25.34, 25.705]]}, {"id": "b2", "scene": 2, "text": "Er legt sie ins Bett und macht das Licht aus.", "start": 26.35499999999999, "end": 29.414999999999978, "words": [["Er", 26.355, 26.555], ["legt", 26.555, 26.865], ["sie", 26.865, 27.12], ["ins", 27.12, 27.375], ["Bett", 27.375, 27.685], ["und", 27.685, 27.94], ["macht", 27.94, 28.305], ["das", 28.305, 28.56], ["Licht", 28.56, 28.925], ["aus.", 28.925, 29.235]]}, {"id": "b3", "scene": 2, "text": "Das war es.", "start": 30.33499999999998, "end": 31.279999999999976, "words": [["Das", 30.335, 30.59], ["war", 30.59, 30.845], ["es.", 30.845, 31.1]]}, {"id": "b4", "scene": 2, "text": "Kein Abschied. Am nächsten Tag lief sie einfach selbst.", "start": 32.59999999999997, "end": 36.35499999999999, "words": [["Kein", 32.6, 32.91], ["Abschied.", 32.91, 33.495], ["Am", 33.675, 33.875], ["nächsten", 33.875, 34.405], ["Tag", 34.405, 34.66], ["lief", 34.66, 34.97], ["sie", 34.97, 35.225], ["einfach", 35.225, 35.7], ["selbst.", 35.7, 36.175]]}, {"id": "c1", "scene": 3, "text": "Später ruft sie an, wenn sie gerade im Zug sitzt.", "start": 36.97499999999999, "end": 40.25500000000001, "words": [["Später", 36.975, 37.395], ["ruft", 37.395, 37.705], ["sie", 37.705, 37.96], ["an,", 37.96, 38.215], ["wenn", 38.215, 38.525], ["sie", 38.525, 38.78], ["gerade", 38.78, 39.2], ["im", 39.2, 39.4], ["Zug", 39.4, 39.655], ["sitzt.", 39.655, 40.075]]}, {"id": "c2", "scene": 3, "text": "„Alles gut hier“, sagt er. Den Rücken erwähnt er nicht.", "start": 40.62500000000001, "end": 44.41500000000003, "words": [["„Alles", 40.625, 41.045], ["gut", 41.045, 41.3], ["hier“,", 41.3, 41.72], ["sagt", 41.72, 42.03], ["er.", 42.03, 42.285], ["Den", 42.465, 42.72], ["Rücken", 42.72, 43.14], ["erwähnt", 43.14, 43.615], ["er", 43.615, 43.815], ["nicht.", 43.815, 44.235]]}, {"id": "c3", "scene": 3, "text": "Dreißig Jahre später sitzt er auf einem Krankenhausbett.", "start": 44.98500000000003, "end": 48.58000000000004, "words": [["Dreißig", 44.985, 45.46], ["Jahre", 45.46, 45.825], ["später", 45.825, 46.245], ["sitzt", 46.245, 46.61], ["er", 46.61, 46.81], ["auf", 46.81, 47.065], ["einem", 47.065, 47.43], ["Krankenhausbett.", 47.43, 48.4]]}, {"id": "c4", "scene": 3, "text": "Zweiundfünfzig Kilo. Sie hebt ihn vorsichtig hoch.", "start": 49.100000000000044, "end": 52.510000000000055, "words": [["Zweiundfünfzig", 49.1, 49.96], ["Kilo.", 49.96, 50.325], ["Sie", 50.505, 50.76], ["hebt", 50.76, 51.07], ["ihn", 51.07, 51.325], ["vorsichtig", 51.325, 51.965], ["hoch.", 51.965, 52.33]]}, {"id": "c5", "scene": 3, "text": "„Du wirst langsam schwer“, sagt sie. Er lacht.", "start": 53.080000000000055, "end": 56.30500000000007, "words": [["„Du", 53.08, 53.335], ["wirst", 53.335, 53.7], ["langsam", 53.7, 54.175], ["schwer“,", 54.175, 54.705], ["sagt", 54.705, 55.015], ["sie.", 55.015, 55.325], ["Er", 55.505, 55.705], ["lacht.", 55.705, 56.125]]}, {"id": "d1", "scene": 4, "text": "Auch bei dir gab es diesen Abend. Du hast geschlafen.", "start": 57.325000000000074, "end": 61.005000000000095, "words": [["Auch", 57.325, 57.635], ["bei", 57.635, 57.89], ["dir", 57.89, 58.145], ["gab", 58.145, 58.4], ["es", 58.4, 58.6], ["diesen", 58.6, 59.02], ["Abend.", 59.02, 59.44], ["Du", 59.62, 59.82], ["hast", 59.82, 60.13], ["geschlafen.", 60.13, 60.825]]}, {"id": "d2", "scene": 4, "text": "Irgendwo wartet noch ein letztes Mal. Da bist du wach.", "start": 61.62500000000009, "end": 65.36000000000011, "words": [["Irgendwo", 61.625, 62.155], ["wartet", 62.155, 62.575], ["noch", 62.575, 62.885], ["ein", 62.885, 63.14], ["letztes", 63.14, 63.615], ["Mal.", 63.615, 63.925], ["Da", 64.105, 64.305], ["bist", 64.305, 64.615], ["du", 64.615, 64.815], ["wach.", 64.815, 65.18]]}, {"id": "e1", "scene": 5, "text": "Eigentlich erkennt man es immer erst am Tag danach.", "start": 66.03000000000011, "end": 69.3850000000001, "words": [["Eigentlich", 66.03, 66.67], ["erkennt", 66.67, 67.145], ["man", 67.145, 67.4], ["es", 67.4, 67.6], ["immer", 67.6, 67.965], ["erst", 67.965, 68.275], ["am", 68.275, 68.475], ["Tag", 68.475, 68.73], ["danach.", 68.73, 69.205]]}, {"id": "k1", "scene": 7, "text": "Was tust du gerade vielleicht zum letzten Mal?", "start": 70.1050000000001, "end": 72.9700000000001, "words": [["Was", 70.105, 70.36], ["tust", 70.36, 70.67], ["du", 70.67, 70.87], ["gerade", 70.87, 71.29], ["vielleicht", 71.29, 71.93], ["zum", 71.93, 72.185], ["letzten", 72.185, 72.66], ["Mal?", 72.66, 72.97]]}]};
+window.TIMING={
+ "total": 65.95,
+ "segments": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "cap": "Eines Abends trug er sie zum letzten Mal. Keiner merkte es.",
+   "say": "Eines Abends trug er sie zum letzten Mal. Keiner merkte es.",
+   "score": 1.0,
+   "asr": "Eines Abends trug er sie zum letzten Mal, keiner merkte es.",
+   "emph": [],
+   "start": 0.12,
+   "end": 3.561,
+   "words": [
+    [
+     "Eines",
+     0.12,
+     0.35
+    ],
+    [
+     "Abends",
+     0.35,
+     0.74
+    ],
+    [
+     "trug",
+     0.83,
+     1.06
+    ],
+    [
+     "er",
+     1.15,
+     1.3
+    ],
+    [
+     "sie",
+     1.31,
+     1.47
+    ],
+    [
+     "zum",
+     1.47,
+     1.63
+    ],
+    [
+     "letzten",
+     1.63,
+     1.95
+    ],
+    [
+     "Mal.",
+     1.95,
+     2.233
+    ],
+    [
+     "Keiner",
+     2.43,
+     2.83
+    ],
+    [
+     "merkte",
+     2.83,
+     3.3
+    ],
+    [
+     "es.",
+     3.31,
+     3.54
+    ]
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "cap": "Drei Kilo. Er hält sie, als wäre sie aus Glas.",
+   "say": "Drei Kilo. Er hält sie, als wäre sie aus Glas.",
+   "score": 1.0,
+   "asr": "3 Kilo, er hält sie, als wäre sie aus Glas.",
+   "emph": [],
+   "start": 4.261,
+   "end": 7.105,
+   "words": [
+    [
+     "Drei",
+     4.331,
+     4.491
+    ],
+    [
+     "Kilo.",
+     4.491,
+     4.934
+    ],
+    [
+     "Er",
+     5.131,
+     5.281
+    ],
+    [
+     "hält",
+     5.291,
+     5.601
+    ],
+    [
+     "sie,",
+     5.611,
+     5.788
+    ],
+    [
+     "als",
+     5.851,
+     6.011
+    ],
+    [
+     "wäre",
+     6.011,
+     6.251
+    ],
+    [
+     "sie",
+     6.251,
+     6.481
+    ],
+    [
+     "aus",
+     6.491,
+     6.651
+    ],
+    [
+     "Glas.",
+     6.651,
+     7.094
+    ]
+   ]
+  },
+  {
+   "id": "a2",
+   "scene": 1,
+   "cap": "Neun Kilo. Sie schläft auf seiner Schulter ein.",
+   "say": "Neun Kilo. Sie schläft auf seiner Schulter ein.",
+   "score": 1.0,
+   "asr": "9 Kilo. Sie schläft auf seiner Schulter ein.",
+   "emph": [],
+   "start": 7.355,
+   "end": 10.374,
+   "words": [
+    [
+     "Neun",
+     7.585,
+     7.745
+    ],
+    [
+     "Kilo.",
+     7.745,
+     8.242
+    ],
+    [
+     "Sie",
+     8.545,
+     8.775
+    ],
+    [
+     "schläft",
+     8.785,
+     9.215
+    ],
+    [
+     "auf",
+     9.265,
+     9.425
+    ],
+    [
+     "seiner",
+     9.425,
+     9.655
+    ],
+    [
+     "Schulter",
+     9.665,
+     10.135
+    ],
+    [
+     "ein.",
+     10.145,
+     10.374
+    ]
+   ]
+  },
+  {
+   "id": "a3",
+   "scene": 1,
+   "cap": "Vierzehn. „Papa, Huckepack!“ Den ganzen Weg vom Strand.",
+   "say": "Vierzehn. „Papa, Huckepack!“ Den ganzen Weg vom Strand.",
+   "score": 1.0,
+   "asr": "14. Papa, Huckepack, den ganzen Weg vom Strand.",
+   "emph": [],
+   "start": 10.624,
+   "end": 14.864,
+   "words": [
+    [
+     "Vierzehn.",
+     10.934,
+     11.244
+    ],
+    [
+     "„Papa,",
+     11.494,
+     11.991
+    ],
+    [
+     "Huckepack!“",
+     12.214,
+     13.084
+    ],
+    [
+     "Den",
+     13.334,
+     13.494
+    ],
+    [
+     "ganzen",
+     13.494,
+     13.814
+    ],
+    [
+     "Weg",
+     13.814,
+     14.124
+    ],
+    [
+     "vom",
+     14.134,
+     14.364
+    ],
+    [
+     "Strand.",
+     14.374,
+     14.865
+    ]
+   ]
+  },
+  {
+   "id": "a4",
+   "scene": 1,
+   "cap": "Zwanzig. „Du wirst langsam schwer“, sagt er. Er trägt sie trotzdem.",
+   "say": "Zwanzig. „Du wirst langsam schwer“, sagt er. Er trägt sie trotzdem.",
+   "score": 1.0,
+   "asr": "20. Du wirst langsam schwer, sagt er, er trägt sie trotzdem.",
+   "emph": [],
+   "start": 15.114,
+   "end": 19.493,
+   "words": [
+    [
+     "Zwanzig.",
+     15.264,
+     15.494
+    ],
+    [
+     "„Du",
+     15.984,
+     16.134
+    ],
+    [
+     "wirst",
+     16.144,
+     16.454
+    ],
+    [
+     "langsam",
+     16.464,
+     16.934
+    ],
+    [
+     "schwer“,",
+     16.944,
+     17.334
+    ],
+    [
+     "sagt",
+     17.504,
+     17.734
+    ],
+    [
+     "er.",
+     17.744,
+     17.894
+    ],
+    [
+     "Er",
+     18.144,
+     18.294
+    ],
+    [
+     "trägt",
+     18.304,
+     18.704
+    ],
+    [
+     "sie",
+     18.704,
+     18.934
+    ],
+    [
+     "trotzdem.",
+     18.944,
+     19.454
+    ]
+   ]
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "cap": "Sechsundzwanzig Kilo. Sie schläft im Auto. Er trägt sie hoch.",
+   "say": "Sechsundzwanzig Kilo. Sie schläft im Auto. Er trägt sie hoch.",
+   "score": 1.0,
+   "asr": "26 Kilo. Sie schläft im Auto. Er trägt sie hoch.",
+   "emph": [],
+   "start": 20.143,
+   "end": 24.058,
+   "words": [
+    [
+     "Sechsundzwanzig",
+     20.693,
+     20.933
+    ],
+    [
+     "Kilo.",
+     20.933,
+     21.376
+    ],
+    [
+     "Sie",
+     21.653,
+     21.883
+    ],
+    [
+     "schläft",
+     21.893,
+     22.363
+    ],
+    [
+     "im",
+     22.453,
+     22.533
+    ],
+    [
+     "Auto.",
+     22.533,
+     22.87
+    ],
+    [
+     "Er",
+     23.013,
+     23.163
+    ],
+    [
+     "trägt",
+     23.173,
+     23.643
+    ],
+    [
+     "sie",
+     23.653,
+     23.813
+    ],
+    [
+     "hoch.",
+     23.813,
+     24.058
+    ]
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "cap": "Er legt sie ins Bett und macht das Licht aus.",
+   "say": "Er legt sie ins Bett und macht das Licht aus.",
+   "score": 1.0,
+   "asr": "Er legt sie ins Bett und macht das Licht aus.",
+   "emph": [],
+   "start": 24.408,
+   "end": 26.457,
+   "words": [
+    [
+     "Er",
+     24.408,
+     24.468
+    ],
+    [
+     "legt",
+     24.478,
+     24.708
+    ],
+    [
+     "sie",
+     24.718,
+     24.878
+    ],
+    [
+     "ins",
+     24.878,
+     25.038
+    ],
+    [
+     "Bett",
+     25.038,
+     25.278
+    ],
+    [
+     "und",
+     25.278,
+     25.438
+    ],
+    [
+     "macht",
+     25.438,
+     25.678
+    ],
+    [
+     "das",
+     25.678,
+     25.838
+    ],
+    [
+     "Licht",
+     25.838,
+     26.228
+    ],
+    [
+     "aus.",
+     26.238,
+     26.457
+    ]
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "cap": "Das war es.",
+   "say": "Das war es.",
+   "score": 0.933,
+   "asr": "Das war's.",
+   "emph": [],
+   "start": 27.257,
+   "end": 28.08,
+   "words": [
+    [
+     "Das",
+     27.257,
+     27.45
+    ],
+    [
+     "war",
+     27.567,
+     27.85
+    ],
+    [
+     "es.",
+     28.08,
+     28.14
+    ]
+   ]
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "cap": "Kein Abschied. Am nächsten Tag lief sie einfach selbst.",
+   "say": "Kein Abschied. Am nächsten Tag lief sie einfach selbst.",
+   "score": 1.0,
+   "asr": "Kein Abschied, am nächsten Tag lief sie einfach selbst.",
+   "emph": [],
+   "start": 29.28,
+   "end": 32.349,
+   "words": [
+    [
+     "Kein",
+     29.28,
+     29.5
+    ],
+    [
+     "Abschied.",
+     29.51,
+     30.007
+    ],
+    [
+     "Am",
+     30.15,
+     30.3
+    ],
+    [
+     "nächsten",
+     30.31,
+     30.71
+    ],
+    [
+     "Tag",
+     30.71,
+     30.94
+    ],
+    [
+     "lief",
+     30.95,
+     31.18
+    ],
+    [
+     "sie",
+     31.35,
+     31.51
+    ],
+    [
+     "einfach",
+     31.51,
+     31.83
+    ],
+    [
+     "selbst.",
+     31.83,
+     32.34
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "scene": 3,
+   "cap": "Später ruft sie an, wenn sie gerade im Zug sitzt.",
+   "say": "Später ruft sie an, wenn sie gerade im Zug sitzt.",
+   "score": 1.0,
+   "asr": "Später ruft sie an, wenn sie gerade im Zug sitzt.",
+   "emph": [],
+   "start": 33.049,
+   "end": 35.516,
+   "words": [
+    [
+     "Später",
+     33.049,
+     33.359
+    ],
+    [
+     "ruft",
+     33.359,
+     33.749
+    ],
+    [
+     "sie",
+     33.759,
+     33.919
+    ],
+    [
+     "an,",
+     33.919,
+     34.029
+    ],
+    [
+     "wenn",
+     34.079,
+     34.239
+    ],
+    [
+     "sie",
+     34.239,
+     34.399
+    ],
+    [
+     "gerade",
+     34.399,
+     34.639
+    ],
+    [
+     "im",
+     34.639,
+     34.789
+    ],
+    [
+     "Zug",
+     34.799,
+     35.189
+    ],
+    [
+     "sitzt.",
+     35.199,
+     35.517
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "scene": 3,
+   "cap": "„Alles gut hier“, sagt er. Den Rücken erwähnt er nicht.",
+   "say": "„Alles gut hier“, sagt er. Den Rücken erwähnt er nicht.",
+   "score": 1.0,
+   "asr": "Alles gut hier, sagt er, den Rücken erwähnt er nicht.",
+   "emph": [],
+   "start": 35.766,
+   "end": 38.644,
+   "words": [
+    [
+     "„Alles",
+     35.766,
+     35.996
+    ],
+    [
+     "gut",
+     35.996,
+     36.226
+    ],
+    [
+     "hier“,",
+     36.236,
+     36.486
+    ],
+    [
+     "sagt",
+     36.636,
+     36.866
+    ],
+    [
+     "er.",
+     36.876,
+     37.026
+    ],
+    [
+     "Den",
+     37.276,
+     37.436
+    ],
+    [
+     "Rücken",
+     37.436,
+     37.756
+    ],
+    [
+     "erwähnt",
+     37.756,
+     38.226
+    ],
+    [
+     "er",
+     38.236,
+     38.426
+    ],
+    [
+     "nicht.",
+     38.476,
+     38.644
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "scene": 3,
+   "cap": "Dreißig Jahre später sitzt er auf einem Krankenhausbett.",
+   "say": "Dreißig Jahre später sitzt er auf einem Krankenhausbett.",
+   "score": 1.0,
+   "asr": "30 Jahre später sitzt er auf einem Krankenhausbett.",
+   "emph": [],
+   "start": 39.094,
+   "end": 42.017,
+   "words": [
+    [
+     "Dreißig",
+     39.094,
+     39.274
+    ],
+    [
+     "Jahre",
+     39.564,
+     39.794
+    ],
+    [
+     "später",
+     39.804,
+     40.204
+    ],
+    [
+     "sitzt",
+     40.204,
+     40.514
+    ],
+    [
+     "er",
+     40.524,
+     40.674
+    ],
+    [
+     "auf",
+     40.684,
+     40.844
+    ],
+    [
+     "einem",
+     40.844,
+     41.004
+    ],
+    [
+     "Krankenhausbett.",
+     41.004,
+     42.017
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "scene": 3,
+   "cap": "Zweiundfünfzig Kilo. Sie hebt ihn vorsichtig hoch.",
+   "say": "Zweiundfünfzig Kilo. Sie hebt ihn vorsichtig hoch.",
+   "score": 1.0,
+   "asr": "52 Kilo, sie hebt ihn vorsichtig hoch.",
+   "emph": [],
+   "start": 42.417,
+   "end": 45.315,
+   "words": [
+    [
+     "Zweiundfünfzig",
+     42.727,
+     43.127
+    ],
+    [
+     "Kilo.",
+     43.127,
+     43.517
+    ],
+    [
+     "Sie",
+     43.687,
+     43.847
+    ],
+    [
+     "hebt",
+     43.847,
+     44.157
+    ],
+    [
+     "ihn",
+     44.247,
+     44.407
+    ],
+    [
+     "vorsichtig",
+     44.407,
+     44.967
+    ],
+    [
+     "hoch.",
+     44.967,
+     45.315
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "scene": 3,
+   "cap": "„Du wirst langsam schwer“, sagt sie. Er lacht.",
+   "say": "„Du wirst langsam schwer“, sagt sie. Er lacht.",
+   "score": 1.0,
+   "asr": "Du wirst langsam schwer, sagt sie. Er lacht.",
+   "emph": [],
+   "start": 45.765,
+   "end": 48.855,
+   "words": [
+    [
+     "„Du",
+     45.765,
+     45.825
+    ],
+    [
+     "wirst",
+     45.835,
+     46.185
+    ],
+    [
+     "langsam",
+     46.235,
+     46.705
+    ],
+    [
+     "schwer“,",
+     46.715,
+     47.105
+    ],
+    [
+     "sagt",
+     47.435,
+     47.585
+    ],
+    [
+     "sie.",
+     47.755,
+     47.932
+    ],
+    [
+     "Er",
+     48.075,
+     48.305
+    ],
+    [
+     "lacht.",
+     48.395,
+     48.856
+    ]
+   ]
+  },
+  {
+   "id": "d1",
+   "scene": 4,
+   "cap": "Auch bei dir gab es diesen Abend. Du hast geschlafen.",
+   "say": "Auch bei dir gab es diesen Abend. Du hast geschlafen.",
+   "score": 1.0,
+   "asr": "Auch bei dir gab es diesen Abend. Du hast geschlafen.",
+   "emph": [],
+   "start": 49.955,
+   "end": 53.002,
+   "words": [
+    [
+     "Auch",
+     49.955,
+     50.135
+    ],
+    [
+     "bei",
+     50.185,
+     50.415
+    ],
+    [
+     "dir",
+     50.425,
+     50.655
+    ],
+    [
+     "gab",
+     50.665,
+     50.895
+    ],
+    [
+     "es",
+     50.905,
+     51.055
+    ],
+    [
+     "diesen",
+     51.065,
+     51.375
+    ],
+    [
+     "Abend.",
+     51.385,
+     51.722
+    ],
+    [
+     "Du",
+     51.945,
+     52.095
+    ],
+    [
+     "hast",
+     52.105,
+     52.345
+    ],
+    [
+     "geschlafen.",
+     52.345,
+     53.002
+    ]
+   ]
+  },
+  {
+   "id": "d2",
+   "scene": 4,
+   "cap": "Irgendwo wartet noch ein letztes Mal. Da bist du wach.",
+   "say": "Irgendwo wartet noch ein letztes Mal. Da bist du wach.",
+   "score": 1.0,
+   "asr": "Irgendwo wartet noch ein letztes Mal. Da bist du wach.",
+   "emph": [],
+   "start": 53.502,
+   "end": 56.755,
+   "words": [
+    [
+     "Irgendwo",
+     53.502,
+     54.002
+    ],
+    [
+     "wartet",
+     54.052,
+     54.442
+    ],
+    [
+     "noch",
+     54.452,
+     54.612
+    ],
+    [
+     "ein",
+     54.612,
+     54.772
+    ],
+    [
+     "letztes",
+     54.772,
+     55.282
+    ],
+    [
+     "Mal.",
+     55.332,
+     55.562
+    ],
+    [
+     "Da",
+     55.732,
+     55.922
+    ],
+    [
+     "bist",
+     55.972,
+     56.212
+    ],
+    [
+     "du",
+     56.212,
+     56.362
+    ],
+    [
+     "wach.",
+     56.372,
+     56.722
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 5,
+   "cap": "Eigentlich erkennt man es immer erst am Tag danach.",
+   "say": "Eigentlich erkennt man es immer erst am Tag danach.",
+   "score": 1.0,
+   "asr": "Eigentlich erkennt man es immer erst am Tag danach.",
+   "emph": [],
+   "start": 57.505,
+   "end": 60.451,
+   "words": [
+    [
+     "Eigentlich",
+     57.505,
+     57.975
+    ],
+    [
+     "erkennt",
+     57.975,
+     58.445
+    ],
+    [
+     "man",
+     58.455,
+     58.685
+    ],
+    [
+     "es",
+     58.695,
+     58.885
+    ],
+    [
+     "immer",
+     58.935,
+     59.175
+    ],
+    [
+     "erst",
+     59.175,
+     59.405
+    ],
+    [
+     "am",
+     59.415,
+     59.645
+    ],
+    [
+     "Tag",
+     59.735,
+     59.965
+    ],
+    [
+     "danach.",
+     59.975,
+     60.452
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "scene": 7,
+   "cap": "Was tust du gerade vielleicht zum letzten Mal?",
+   "say": "Was tust du gerade vielleicht zum letzten Mal?",
+   "score": 1.0,
+   "asr": "Was tust du gerade vielleicht zum letzten Mal?",
+   "emph": [],
+   "start": 61.251,
+   "end": 63.35,
+   "words": [
+    [
+     "Was",
+     61.251,
+     61.391
+    ],
+    [
+     "tust",
+     61.481,
+     61.801
+    ],
+    [
+     "du",
+     61.801,
+     61.951
+    ],
+    [
+     "gerade",
+     61.961,
+     62.201
+    ],
+    [
+     "vielleicht",
+     62.201,
+     62.521
+    ],
+    [
+     "zum",
+     62.521,
+     62.751
+    ],
+    [
+     "letzten",
+     62.761,
+     63.161
+    ],
+    [
+     "Mal?",
+     63.161,
+     63.349
+    ]
+   ]
+  }
+ ]
+};
