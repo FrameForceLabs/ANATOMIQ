@@ -1,1 +1,857 @@
-window.TIMING={"total": 61.69000000000011, "segments": [{"id": "h1", "scene": 0, "text": "Zwei Schlangen. Dieselbe Säge. Nur eine hat überlebt.", "start": 0.1, "end": 3.8899999999999997, "words": [["Zwei", 0.1, 0.41], ["Schlangen.", 0.41, 1.05], ["Dieselbe", 1.23, 1.76], ["Säge.", 1.76, 2.125], ["Nur", 2.305, 2.56], ["eine", 2.56, 2.87], ["hat", 2.87, 3.125], ["überlebt.", 3.125, 3.71]]}, {"id": "a1", "scene": 1, "text": "Die erste kriecht über das Blatt. Ein kleiner Schnitt. Sie zuckt.", "start": 4.51, "end": 9.065, "words": [["Die", 4.51, 4.765], ["erste", 4.765, 5.13], ["kriecht", 5.13, 5.605], ["über", 5.605, 5.915], ["das", 5.915, 6.17], ["Blatt.", 6.17, 6.59], ["Ein", 6.77, 7.025], ["kleiner", 7.025, 7.5], ["Schnitt.", 7.5, 8.03], ["Sie", 8.21, 8.465], ["zuckt.", 8.465, 8.885]]}, {"id": "a2", "scene": 1, "text": "Sie denkt: Autsch. Und kriecht weiter.", "start": 9.535, "end": 12.25, "words": [["Sie", 9.535, 9.79], ["denkt:", 9.79, 10.21], ["Autsch.", 10.21, 10.685], ["Und", 10.865, 11.12], ["kriecht", 11.12, 11.595], ["weiter.", 11.595, 12.07]]}, {"id": "b1", "scene": 2, "text": "Dann kommt die zweite. Dieselbe Säge. Derselbe Schnitt.", "start": 12.87, "end": 16.77, "words": [["Dann", 12.87, 13.18], ["kommt", 13.18, 13.545], ["die", 13.545, 13.8], ["zweite.", 13.8, 14.275], ["Dieselbe", 14.455, 14.985], ["Säge.", 14.985, 15.35], ["Derselbe", 15.53, 16.06], ["Schnitt.", 16.06, 16.59]]}, {"id": "b2", "scene": 2, "text": "Aber sie denkt: Das war Absicht.", "start": 17.29, "end": 19.494999999999997, "words": [["Aber", 17.29, 17.6], ["sie", 17.6, 17.855], ["denkt:", 17.855, 18.275], ["Das", 18.275, 18.53], ["war", 18.53, 18.785], ["Absicht.", 18.785, 19.315]]}, {"id": "b3", "scene": 2, "text": "Sie beißt zu. Jetzt tut es noch mehr weh. Also hat sie recht, denkt sie.", "start": 20.064999999999998, "end": 25.144999999999982, "words": [["Sie", 20.065, 20.32], ["beißt", 20.32, 20.685], ["zu.", 20.685, 20.94], ["Jetzt", 21.12, 21.485], ["tut", 21.485, 21.74], ["es", 21.74, 21.94], ["noch", 21.94, 22.25], ["mehr", 22.25, 22.56], ["weh.", 22.56, 22.87], ["Also", 23.05, 23.36], ["hat", 23.36, 23.615], ["sie", 23.615, 23.87], ["recht,", 23.87, 24.29], ["denkt", 24.29, 24.655], ["sie.", 24.655, 24.965]]}, {"id": "b4", "scene": 2, "text": "Sie wickelt sich darum. Und drückt. Immer fester.", "start": 25.714999999999982, "end": 29.284999999999982, "words": [["Sie", 25.715, 25.97], ["wickelt", 25.97, 26.445], ["sich", 26.445, 26.755], ["darum.", 26.755, 27.175], ["Und", 27.355, 27.61], ["drückt.", 27.61, 28.085], ["Immer", 28.265, 28.63], ["fester.", 28.63, 29.105]]}, {"id": "b5", "scene": 2, "text": "Am Morgen liegt die Säge noch da. Sie hat sich nie bewegt.", "start": 29.854999999999983, "end": 33.87999999999999, "words": [["Am", 29.855, 30.055], ["Morgen", 30.055, 30.475], ["liegt", 30.475, 30.84], ["die", 30.84, 31.095], ["Säge", 31.095, 31.405], ["noch", 31.405, 31.715], ["da.", 31.715, 31.97], ["Sie", 32.15, 32.405], ["hat", 32.405, 32.66], ["sich", 32.66, 32.97], ["nie", 32.97, 33.225], ["bewegt.", 33.225, 33.7]]}, {"id": "d1", "scene": 3, "text": "Das nennt man feindselige Zuschreibung. Es tut weh. Also muss es böse gemeint sein.", "start": 34.79999999999999, "end": 40.45000000000002, "words": [["Das", 34.8, 35.055], ["nennt", 35.055, 35.42], ["man", 35.42, 35.675], ["feindselige", 35.675, 36.37], ["Zuschreibung.", 36.37, 37.175], ["Es", 37.355, 37.555], ["tut", 37.555, 37.81], ["weh.", 37.81, 38.12], ["Also", 38.3, 38.61], ["muss", 38.61, 38.92], ["es", 38.92, 39.12], ["böse", 39.12, 39.43], ["gemeint", 39.43, 39.905], ["sein.", 39.905, 40.27]]}, {"id": "c1", "scene": 4, "text": "Er schreibt nur: Ok. Und du planst schon die Trennung.", "start": 41.070000000000014, "end": 44.805000000000035, "words": [["Er", 41.07, 41.27], ["schreibt", 41.27, 41.8], ["nur:", 41.8, 42.11], ["Ok.", 42.11, 42.365], ["Und", 42.545, 42.8], ["du", 42.8, 43.0], ["planst", 43.0, 43.42], ["schon", 43.42, 43.785], ["die", 43.785, 44.04], ["Trennung.", 44.04, 44.625]]}, {"id": "c2", "scene": 4, "text": "Als Kind hat Mama geseufzt. Und du dachtest: Wegen mir.", "start": 45.32500000000004, "end": 49.11500000000006, "words": [["Als", 45.325, 45.58], ["Kind", 45.58, 45.89], ["hat", 45.89, 46.145], ["Mama", 46.145, 46.455], ["geseufzt.", 46.455, 47.04], ["Und", 47.22, 47.475], ["du", 47.475, 47.675], ["dachtest:", 47.675, 48.26], ["Wegen", 48.26, 48.625], ["mir.", 48.625, 48.935]]}, {"id": "c3", "scene": 4, "text": "Die Kollegin grüßt nicht. Du bist sauer bis Freitag. Sie hatte Kopfhörer drin.", "start": 49.63500000000006, "end": 54.97500000000009, "words": [["Die", 49.635, 49.89], ["Kollegin", 49.89, 50.42], ["grüßt", 50.42, 50.785], ["nicht.", 50.785, 51.205], ["Du", 51.385, 51.585], ["bist", 51.585, 51.895], ["sauer", 51.895, 52.26], ["bis", 52.26, 52.515], ["Freitag.", 52.515, 53.045], ["Sie", 53.225, 53.48], ["hatte", 53.48, 53.845], ["Kopfhörer", 53.845, 54.43], ["drin.", 54.43, 54.795]]}, {"id": "e1", "scene": 5, "text": "Eigentlich hat er dich nur gestreift.", "start": 55.64500000000009, "end": 58.1250000000001, "words": [["Eigentlich", 55.645, 56.285], ["hat", 56.285, 56.54], ["er", 56.54, 56.74], ["dich", 56.74, 57.05], ["nur", 57.05, 57.305], ["gestreift.", 57.305, 57.945]]}, {"id": "k1", "scene": 6, "text": "Warum hältst du die Säge noch fest?", "start": 58.7450000000001, "end": 60.97000000000011, "words": [["Warum", 58.745, 59.11], ["hältst", 59.11, 59.53], ["du", 59.53, 59.73], ["die", 59.73, 59.985], ["Säge", 59.985, 60.295], ["noch", 60.295, 60.605], ["fest?", 60.605, 60.97]]}]};
+window.TIMING={
+ "total": 60.103,
+ "segments": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "cap": "Zwei Schlangen. Dieselbe Säge. Nur eine hat überlebt.",
+   "say": "Zwei Schlangen. Dieselbe Säge. Nur eine hat überlebt.",
+   "score": 1.0,
+   "asr": "Zwei Schlangen. Dieselbe Säge. Nur eine hat überlebt.",
+   "emph": [],
+   "start": 0.12,
+   "end": 3.659,
+   "words": [
+    [
+     "Zwei",
+     0.12,
+     0.34
+    ],
+    [
+     "Schlangen.",
+     0.35,
+     0.98
+    ],
+    [
+     "Dieselbe",
+     1.15,
+     1.7
+    ],
+    [
+     "Säge.",
+     1.71,
+     2.1
+    ],
+    [
+     "Nur",
+     2.27,
+     2.54
+    ],
+    [
+     "eine",
+     2.59,
+     2.83
+    ],
+    [
+     "hat",
+     2.83,
+     3.06
+    ],
+    [
+     "überlebt.",
+     3.07,
+     3.659
+    ]
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "cap": "Die erste kriecht über das Blatt. Ein kleiner Schnitt. Sie zuckt.",
+   "say": "Die erste kriecht über das Blatt. Ein kleiner Schnitt. Sie zuckt.",
+   "score": 1.0,
+   "asr": "Die erste kriecht über das Blatt. Ein kleiner Schnitt. Sie zuckt.",
+   "emph": [],
+   "start": 4.359,
+   "end": 8.792,
+   "words": [
+    [
+     "Die",
+     4.359,
+     4.419
+    ],
+    [
+     "erste",
+     4.429,
+     4.899
+    ],
+    [
+     "kriecht",
+     4.909,
+     5.389
+    ],
+    [
+     "über",
+     5.389,
+     5.549
+    ],
+    [
+     "das",
+     5.549,
+     5.709
+    ],
+    [
+     "Blatt.",
+     5.709,
+     6.179
+    ],
+    [
+     "Ein",
+     6.429,
+     6.659
+    ],
+    [
+     "kleiner",
+     6.669,
+     7.149
+    ],
+    [
+     "Schnitt.",
+     7.149,
+     7.699
+    ],
+    [
+     "Sie",
+     7.949,
+     8.179
+    ],
+    [
+     "zuckt.",
+     8.189,
+     8.779
+    ]
+   ]
+  },
+  {
+   "id": "a2",
+   "scene": 1,
+   "cap": "Sie denkt: Autsch. Und kriecht weiter.",
+   "say": "Sie denkt: Autsch. Und kriecht weiter.",
+   "score": 1.0,
+   "asr": "Sie denkt, Autsch, und kriecht weiter.",
+   "emph": [],
+   "start": 9.142,
+   "end": 11.974,
+   "words": [
+    [
+     "Sie",
+     9.142,
+     9.282
+    ],
+    [
+     "denkt:",
+     9.372,
+     9.802
+    ],
+    [
+     "Autsch.",
+     10.092,
+     10.669
+    ],
+    [
+     "Und",
+     10.892,
+     11.122
+    ],
+    [
+     "kriecht",
+     11.132,
+     11.612
+    ],
+    [
+     "weiter.",
+     11.612,
+     11.974
+    ]
+   ]
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "cap": "Dann kommt die zweite. Dieselbe Säge. Derselbe Schnitt.",
+   "say": "Dann kommt die zweite. Dieselbe Säge. Derselbe Schnitt.",
+   "score": 1.0,
+   "asr": "Dann kommt die zweite. Dieselbe Säge. Derselbe Schnitt.",
+   "emph": [],
+   "start": 12.674,
+   "end": 17.796,
+   "words": [
+    [
+     "Dann",
+     12.674,
+     13.027
+    ],
+    [
+     "kommt",
+     13.064,
+     13.374
+    ],
+    [
+     "die",
+     13.384,
+     13.614
+    ],
+    [
+     "zweite.",
+     13.624,
+     14.334
+    ],
+    [
+     "Dieselbe",
+     14.744,
+     15.414
+    ],
+    [
+     "Säge.",
+     15.464,
+     16.014
+    ],
+    [
+     "Derselbe",
+     16.584,
+     17.294
+    ],
+    [
+     "Schnitt.",
+     17.304,
+     17.796
+    ]
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "cap": "Aber sie denkt: Das war Absicht.",
+   "say": "Aber sie denkt: Das war Absicht.",
+   "score": 1.0,
+   "asr": "Aber sie denkt, das war Absicht.",
+   "emph": [],
+   "start": 18.196,
+   "end": 20.245,
+   "words": [
+    [
+     "Aber",
+     18.196,
+     18.376
+    ],
+    [
+     "sie",
+     18.426,
+     18.656
+    ],
+    [
+     "denkt:",
+     18.666,
+     19.016
+    ],
+    [
+     "Das",
+     19.226,
+     19.456
+    ],
+    [
+     "war",
+     19.466,
+     19.626
+    ],
+    [
+     "Absicht.",
+     19.626,
+     20.245
+    ]
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "cap": "Sie beißt zu. Jetzt tut es noch mehr weh. Also hat sie recht, denkt sie.",
+   "say": "Sie beißt zu. Jetzt tut es noch mehr weh. Also hat sie recht, denkt sie.",
+   "score": 0.991,
+   "asr": "Sie beiß zu, jetzt tut es noch mehr weh. Also hat sie recht, denkt sie.",
+   "emph": [],
+   "start": 20.695,
+   "end": 25.7,
+   "words": [
+    [
+     "Sie",
+     20.695,
+     20.968
+    ],
+    [
+     "beißt",
+     21.005,
+     21.435
+    ],
+    [
+     "zu.",
+     21.485,
+     21.675
+    ],
+    [
+     "Jetzt",
+     21.965,
+     22.285
+    ],
+    [
+     "tut",
+     22.285,
+     22.515
+    ],
+    [
+     "es",
+     22.525,
+     22.675
+    ],
+    [
+     "noch",
+     22.685,
+     22.845
+    ],
+    [
+     "mehr",
+     22.845,
+     23.155
+    ],
+    [
+     "weh.",
+     23.165,
+     23.475
+    ],
+    [
+     "Also",
+     23.725,
+     24.035
+    ],
+    [
+     "hat",
+     24.045,
+     24.328
+    ],
+    [
+     "sie",
+     24.365,
+     24.525
+    ],
+    [
+     "recht,",
+     24.525,
+     24.835
+    ],
+    [
+     "denkt",
+     25.085,
+     25.435
+    ],
+    [
+     "sie.",
+     25.485,
+     25.7
+    ]
+   ]
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "cap": "Sie wickelt sich darum. Und drückt. Immer fester.",
+   "say": "Sie wickelt sich darum. Und drückt. Immer fester.",
+   "score": 1.0,
+   "asr": "Sie wickelt sich darum und drückt immer fester.",
+   "emph": [],
+   "start": 26.15,
+   "end": 29.633,
+   "words": [
+    [
+     "Sie",
+     26.15,
+     26.29
+    ],
+    [
+     "wickelt",
+     26.3,
+     26.86
+    ],
+    [
+     "sich",
+     26.86,
+     27.02
+    ],
+    [
+     "darum.",
+     27.02,
+     27.49
+    ],
+    [
+     "Und",
+     27.58,
+     27.863
+    ],
+    [
+     "drückt.",
+     27.9,
+     28.61
+    ],
+    [
+     "Immer",
+     28.7,
+     29.02
+    ],
+    [
+     "fester.",
+     29.02,
+     29.522
+    ]
+   ]
+  },
+  {
+   "id": "b5",
+   "scene": 2,
+   "cap": "Am Morgen liegt die Säge noch da. Sie hat sich nie bewegt.",
+   "say": "Am Morgen liegt die Säge noch da. Sie hat sich nie bewegt.",
+   "score": 1.0,
+   "asr": "Am Morgen liegt die Säge noch da, sie hat sich nie bewegt.",
+   "emph": [],
+   "start": 30.083,
+   "end": 33.773,
+   "words": [
+    [
+     "Am",
+     30.083,
+     30.183
+    ],
+    [
+     "Morgen",
+     30.233,
+     30.703
+    ],
+    [
+     "liegt",
+     30.713,
+     31.023
+    ],
+    [
+     "die",
+     31.033,
+     31.193
+    ],
+    [
+     "Säge",
+     31.193,
+     31.623
+    ],
+    [
+     "noch",
+     31.673,
+     31.913
+    ],
+    [
+     "da.",
+     31.913,
+     32.103
+    ],
+    [
+     "Sie",
+     32.313,
+     32.543
+    ],
+    [
+     "hat",
+     32.553,
+     32.783
+    ],
+    [
+     "sich",
+     32.793,
+     32.953
+    ],
+    [
+     "nie",
+     32.953,
+     33.183
+    ],
+    [
+     "bewegt.",
+     33.193,
+     33.743
+    ]
+   ]
+  },
+  {
+   "id": "d1",
+   "scene": 3,
+   "cap": "Das nennt man feindselige Zuschreibung. Es tut weh. Also muss es böse gemeint sein.",
+   "say": "Das nennt man feindselige Zuschreibung. Es tut weh. Also muss es böse gemeint sein.",
+   "score": 1.0,
+   "asr": "Das nennt man feindselige Zuschreibung, es tut weh, also muss es böse gemeint sein.",
+   "emph": [],
+   "start": 34.773,
+   "end": 39.865,
+   "words": [
+    [
+     "Das",
+     34.773,
+     34.833
+    ],
+    [
+     "nennt",
+     34.843,
+     35.073
+    ],
+    [
+     "man",
+     35.083,
+     35.313
+    ],
+    [
+     "feindselige",
+     35.323,
+     36.203
+    ],
+    [
+     "Zuschreibung.",
+     36.203,
+     36.86
+    ],
+    [
+     "Es",
+     37.003,
+     37.193
+    ],
+    [
+     "tut",
+     37.243,
+     37.473
+    ],
+    [
+     "weh.",
+     37.483,
+     37.713
+    ],
+    [
+     "Also",
+     38.043,
+     38.283
+    ],
+    [
+     "muss",
+     38.283,
+     38.513
+    ],
+    [
+     "es",
+     38.603,
+     38.753
+    ],
+    [
+     "böse",
+     38.763,
+     39.233
+    ],
+    [
+     "gemeint",
+     39.243,
+     39.643
+    ],
+    [
+     "sein.",
+     39.643,
+     39.865
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "scene": 4,
+   "cap": "Er schreibt nur: Ok. Und du planst schon die Trennung.",
+   "say": "Er schreibt nur: Ok. Und du planst schon die Trennung.",
+   "score": 0.977,
+   "asr": "Er schreibt nur, okay, und du planst schon die Trennung.",
+   "emph": [],
+   "start": 40.565,
+   "end": 43.639,
+   "words": [
+    [
+     "Er",
+     40.565,
+     40.625
+    ],
+    [
+     "schreibt",
+     40.635,
+     41.105
+    ],
+    [
+     "nur:",
+     41.115,
+     41.292
+    ],
+    [
+     "Ok.",
+     41.515,
+     41.825
+    ],
+    [
+     "Und",
+     41.995,
+     42.225
+    ],
+    [
+     "du",
+     42.235,
+     42.385
+    ],
+    [
+     "planst",
+     42.395,
+     42.825
+    ],
+    [
+     "schon",
+     42.875,
+     43.035
+    ],
+    [
+     "die",
+     43.035,
+     43.195
+    ],
+    [
+     "Trennung.",
+     43.195,
+     43.639
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "scene": 4,
+   "cap": "Als Kind hat Mama geseufzt. Und du dachtest: Wegen mir.",
+   "say": "Als Kind hat Mama geseufzt. Und du dachtest: Wegen mir.",
+   "score": 0.953,
+   "asr": "Als Kind hat Mama gesäufst und du dachtest wegen mir.",
+   "emph": [],
+   "start": 44.038,
+   "end": 47.488,
+   "words": [
+    [
+     "Als",
+     44.038,
+     44.126
+    ],
+    [
+     "Kind",
+     44.188,
+     44.498
+    ],
+    [
+     "hat",
+     44.508,
+     44.739
+    ],
+    [
+     "Mama",
+     44.748,
+     45.069
+    ],
+    [
+     "geseufzt.",
+     45.069,
+     45.819
+    ],
+    [
+     "Und",
+     45.868,
+     46.029
+    ],
+    [
+     "du",
+     46.029,
+     46.218
+    ],
+    [
+     "dachtest:",
+     46.268,
+     46.819
+    ],
+    [
+     "Wegen",
+     46.828,
+     47.148
+    ],
+    [
+     "mir.",
+     47.148,
+     47.379
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "scene": 4,
+   "cap": "Die Kollegin grüßt nicht. Du bist sauer bis Freitag. Sie hatte Kopfhörer drin.",
+   "say": "Die Kollegin grüßt nicht. Du bist sauer bis Freitag. Sie hatte Kopfhörer drin.",
+   "score": 1.0,
+   "asr": "Die Kollegin grüßt nicht. Du bist sauer bis Freitag. Sie hatte Kopfhörer drin.",
+   "emph": [],
+   "start": 47.888,
+   "end": 52.453,
+   "words": [
+    [
+     "Die",
+     47.888,
+     47.948
+    ],
+    [
+     "Kollegin",
+     47.958,
+     48.508
+    ],
+    [
+     "grüßt",
+     48.518,
+     48.908
+    ],
+    [
+     "nicht.",
+     48.998,
+     49.26
+    ],
+    [
+     "Du",
+     49.398,
+     49.548
+    ],
+    [
+     "bist",
+     49.558,
+     49.878
+    ],
+    [
+     "sauer",
+     49.878,
+     50.268
+    ],
+    [
+     "bis",
+     50.278,
+     50.438
+    ],
+    [
+     "Freitag.",
+     50.438,
+     50.908
+    ],
+    [
+     "Sie",
+     51.078,
+     51.238
+    ],
+    [
+     "hatte",
+     51.238,
+     51.478
+    ],
+    [
+     "Kopfhörer",
+     51.478,
+     52.268
+    ],
+    [
+     "drin.",
+     52.278,
+     52.454
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 5,
+   "cap": "Eigentlich hat er dich nur gestreift.",
+   "say": "Eigentlich hat er dich nur gestreift.",
+   "score": 1.0,
+   "asr": "Eigentlich hat er dich nur gestreift.",
+   "emph": [],
+   "start": 53.203,
+   "end": 55.046,
+   "words": [
+    [
+     "Eigentlich",
+     53.203,
+     53.673
+    ],
+    [
+     "hat",
+     53.673,
+     53.834
+    ],
+    [
+     "er",
+     53.834,
+     53.983
+    ],
+    [
+     "dich",
+     53.993,
+     54.233
+    ],
+    [
+     "nur",
+     54.233,
+     54.393
+    ],
+    [
+     "gestreift.",
+     54.393,
+     55.046
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "scene": 6,
+   "cap": "Warum hältst du die Säge noch fest?",
+   "say": "Warum hältst du die Säge noch fest?",
+   "score": 1.0,
+   "asr": "Warum hältst du die Säge noch fest?",
+   "emph": [],
+   "start": 55.746,
+   "end": 57.503,
+   "words": [
+    [
+     "Warum",
+     55.746,
+     55.896
+    ],
+    [
+     "hältst",
+     55.896,
+     56.296
+    ],
+    [
+     "du",
+     56.296,
+     56.376
+    ],
+    [
+     "die",
+     56.376,
+     56.536
+    ],
+    [
+     "Säge",
+     56.536,
+     57.006
+    ],
+    [
+     "noch",
+     57.016,
+     57.176
+    ],
+    [
+     "fest?",
+     57.176,
+     57.503
+    ]
+   ]
+  }
+ ]
+};

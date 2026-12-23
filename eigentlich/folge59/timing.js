@@ -1,1 +1,897 @@
-window.TIMING={"total": 64.09500000000013, "segments": [{"id": "h1", "scene": 0, "text": "Der Haken war derselbe. Nur der Köder glänzte neu.", "start": 0.1, "end": 3.579999999999999, "words": [["Der", 0.1, 0.355], ["Haken", 0.355, 0.72], ["war", 0.72, 0.975], ["derselbe.", 0.975, 1.56], ["Nur", 1.74, 1.995], ["der", 1.995, 2.25], ["Köder", 2.25, 2.615], ["glänzte", 2.615, 3.09], ["neu.", 3.09, 3.4]]}, {"id": "a1", "scene": 1, "text": "Ein Fisch hängt am Haken. Er kämpft. Er reißt sich los.", "start": 4.199999999999999, "end": 8.205, "words": [["Ein", 4.2, 4.455], ["Fisch", 4.455, 4.82], ["hängt", 4.82, 5.185], ["am", 5.185, 5.385], ["Haken.", 5.385, 5.805], ["Er", 5.985, 6.185], ["kämpft.", 6.185, 6.66], ["Er", 6.84, 7.04], ["reißt", 7.04, 7.405], ["sich", 7.405, 7.715], ["los.", 7.715, 8.025]]}, {"id": "a2", "scene": 1, "text": "In seinem Maul bleibt eine Wunde. Er taucht ab. Dahin, wo es still ist.", "start": 8.725, "end": 13.714999999999998, "words": [["In", 8.725, 8.925], ["seinem", 8.925, 9.345], ["Maul", 9.345, 9.655], ["bleibt", 9.655, 10.075], ["eine", 10.075, 10.385], ["Wunde.", 10.385, 10.805], ["Er", 10.985, 11.185], ["taucht", 11.185, 11.605], ["ab.", 11.605, 11.86], ["Dahin,", 12.04, 12.46], ["wo", 12.46, 12.66], ["es", 12.66, 12.86], ["still", 12.86, 13.225], ["ist.", 13.225, 13.535]]}, {"id": "b1", "scene": 2, "text": "Tag eins. Es brennt. Er schwört: Nie wieder.", "start": 14.284999999999998, "end": 17.58, "words": [["Tag", 14.285, 14.54], ["eins.", 14.54, 14.905], ["Es", 15.085, 15.285], ["brennt.", 15.285, 15.76], ["Er", 15.94, 16.14], ["schwört:", 16.14, 16.67], ["Nie", 16.67, 16.925], ["wieder.", 16.925, 17.4]]}, {"id": "b2", "scene": 2, "text": "Tag sechs. Die Wunde schließt sich.", "start": 18.099999999999998, "end": 20.65, "words": [["Tag", 18.1, 18.355], ["sechs.", 18.355, 18.775], ["Die", 18.955, 19.21], ["Wunde", 19.21, 19.575], ["schließt", 19.575, 20.105], ["sich.", 20.105, 20.47]]}, {"id": "b3", "scene": 2, "text": "Tag neun. Über ihm glitzert etwas.", "start": 21.169999999999998, "end": 23.665, "words": [["Tag", 21.17, 21.425], ["neun.", 21.425, 21.79], ["Über", 21.97, 22.28], ["ihm", 22.28, 22.535], ["glitzert", 22.535, 23.065], ["etwas.", 23.065, 23.485]]}, {"id": "b4", "scene": 2, "text": "Er kennt die Schnur. Er kennt die Form. Aber diesmal ist es Gold.", "start": 24.235, "end": 28.859999999999992, "words": [["Er", 24.235, 24.435], ["kennt", 24.435, 24.8], ["die", 24.8, 25.055], ["Schnur.", 25.055, 25.53], ["Er", 25.71, 25.91], ["kennt", 25.91, 26.275], ["die", 26.275, 26.53], ["Form.", 26.53, 26.895], ["Aber", 27.075, 27.385], ["diesmal", 27.385, 27.86], ["ist", 27.86, 28.115], ["es", 28.115, 28.315], ["Gold.", 28.315, 28.68]]}, {"id": "b5", "scene": 2, "text": "Er denkt: Vielleicht ist es diesmal anders. Und beißt zu.", "start": 29.429999999999993, "end": 33.33, "words": [["Er", 29.43, 29.63], ["denkt:", 29.63, 30.05], ["Vielleicht", 30.05, 30.69], ["ist", 30.69, 30.945], ["es", 30.945, 31.145], ["diesmal", 31.145, 31.62], ["anders.", 31.62, 32.095], ["Und", 32.275, 32.53], ["beißt", 32.53, 32.895], ["zu.", 32.895, 33.15]]}, {"id": "d1", "scene": 3, "text": "So funktioniert eine On-Off-Beziehung. Du vermisst nicht den Haken. Du vermisst das Glitzern.", "start": 34.25, "end": 40.41500000000002, "words": [["So", 34.25, 34.45], ["funktioniert", 34.45, 35.2], ["eine", 35.2, 35.51], ["On-Off-Beziehung.", 35.51, 36.535], ["Du", 36.715, 36.915], ["vermisst", 36.915, 37.445], ["nicht", 37.445, 37.81], ["den", 37.81, 38.065], ["Haken.", 38.065, 38.485], ["Du", 38.665, 38.865], ["vermisst", 38.865, 39.395], ["das", 39.395, 39.65], ["Glitzern.", 39.65, 40.235]]}, {"id": "c1", "scene": 4, "text": "Drei Wochen Ruhe. Dann schreibt er: Ich hab mich geändert.", "start": 41.03500000000002, "end": 44.99000000000004, "words": [["Drei", 41.035, 41.345], ["Wochen", 41.345, 41.765], ["Ruhe.", 41.765, 42.13], ["Dann", 42.31, 42.62], ["schreibt", 42.62, 43.15], ["er:", 43.15, 43.405], ["Ich", 43.405, 43.66], ["hab", 43.66, 43.915], ["mich", 43.915, 44.225], ["geändert.", 44.225, 44.81]]}, {"id": "c2", "scene": 4, "text": "Als Kind hat Papa es versprochen. Am Samstag. Ganz sicher. Du saßt wieder am Fenster.", "start": 45.51000000000004, "end": 51.48500000000007, "words": [["Als", 45.51, 45.765], ["Kind", 45.765, 46.075], ["hat", 46.075, 46.33], ["Papa", 46.33, 46.64], ["es", 46.64, 46.84], ["versprochen.", 46.84, 47.59], ["Am", 47.77, 47.97], ["Samstag.", 47.97, 48.5], ["Ganz", 48.68, 48.99], ["sicher.", 48.99, 49.465], ["Du", 49.645, 49.845], ["saßt", 49.845, 50.155], ["wieder", 50.155, 50.575], ["am", 50.575, 50.775], ["Fenster.", 50.775, 51.305]]}, {"id": "c3", "scene": 4, "text": "Du willst kündigen. Da gibt es Blumen vom Chef. Du bleibst.", "start": 52.005000000000074, "end": 56.230000000000096, "words": [["Du", 52.005, 52.205], ["willst", 52.205, 52.625], ["kündigen.", 52.625, 53.21], ["Da", 53.39, 53.59], ["gibt", 53.59, 53.9], ["es", 53.9, 54.1], ["Blumen", 54.1, 54.52], ["vom", 54.52, 54.775], ["Chef.", 54.775, 55.14], ["Du", 55.32, 55.52], ["bleibst.", 55.52, 56.05]]}, {"id": "e1", "scene": 5, "text": "Eigentlich hat er sich gar nicht verändert.", "start": 56.9000000000001, "end": 59.74500000000011, "words": [["Eigentlich", 56.9, 57.54], ["hat", 57.54, 57.795], ["er", 57.795, 57.995], ["sich", 57.995, 58.305], ["gar", 58.305, 58.56], ["nicht", 58.56, 58.925], ["verändert.", 58.925, 59.565]]}, {"id": "k1", "scene": 6, "text": "Warum beißt du wieder zu, wenn du gerade heilst?", "start": 60.36500000000011, "end": 63.37500000000013, "words": [["Warum", 60.365, 60.73], ["beißt", 60.73, 61.095], ["du", 61.095, 61.295], ["wieder", 61.295, 61.715], ["zu,", 61.715, 61.97], ["wenn", 61.97, 62.28], ["du", 62.28, 62.48], ["gerade", 62.48, 62.9], ["heilst?", 62.9, 63.375]]}]};
+window.TIMING={
+ "total": 59.745,
+ "segments": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "cap": "Der Haken war derselbe. Nur der Köder glänzte neu.",
+   "say": "Der Haken war derselbe. Nur der Köder glänzte neu.",
+   "score": 1.0,
+   "asr": "Der Haken war derselbe. Nur der Köder glänzte neu.",
+   "emph": [],
+   "start": 0.12,
+   "end": 3.739,
+   "words": [
+    [
+     "Der",
+     0.12,
+     0.18
+    ],
+    [
+     "Haken",
+     0.19,
+     0.74
+    ],
+    [
+     "war",
+     0.75,
+     0.91
+    ],
+    [
+     "derselbe.",
+     0.91,
+     1.58
+    ],
+    [
+     "Nur",
+     1.87,
+     2.1
+    ],
+    [
+     "der",
+     2.11,
+     2.34
+    ],
+    [
+     "Köder",
+     2.35,
+     2.9
+    ],
+    [
+     "glänzte",
+     2.91,
+     3.46
+    ],
+    [
+     "neu.",
+     3.47,
+     3.7
+    ]
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "cap": "Ein Fisch hängt am Haken. Er kämpft. Er reißt sich los.",
+   "say": "Ein Fisch hängt am Haken. Er kämpft. Er reißt sich los.",
+   "score": 1.0,
+   "asr": "Ein Fisch hängt am Haken, er kämpft, er reißt sich los.",
+   "emph": [],
+   "start": 4.439,
+   "end": 8.079,
+   "words": [
+    [
+     "Ein",
+     4.439,
+     4.526
+    ],
+    [
+     "Fisch",
+     4.589,
+     4.909
+    ],
+    [
+     "hängt",
+     4.909,
+     5.229
+    ],
+    [
+     "am",
+     5.229,
+     5.419
+    ],
+    [
+     "Haken.",
+     5.469,
+     5.899
+    ],
+    [
+     "Er",
+     6.029,
+     6.179
+    ],
+    [
+     "kämpft.",
+     6.189,
+     6.659
+    ],
+    [
+     "Er",
+     6.829,
+     7.019
+    ],
+    [
+     "reißt",
+     7.069,
+     7.459
+    ],
+    [
+     "sich",
+     7.549,
+     7.709
+    ],
+    [
+     "los.",
+     7.709,
+     7.992
+    ]
+   ]
+  },
+  {
+   "id": "a2",
+   "scene": 1,
+   "cap": "In seinem Maul bleibt eine Wunde. Er taucht ab. Dahin, wo es still ist.",
+   "say": "In seinem Maul bleibt eine Wunde. Er taucht ab. Dahin, wo es still ist.",
+   "score": 1.0,
+   "asr": "In seinem Maul bleibt eine Wunde, er taucht ab, dahin, wo es still ist.",
+   "emph": [],
+   "start": 8.479,
+   "end": 12.654,
+   "words": [
+    [
+     "In",
+     8.479,
+     8.539
+    ],
+    [
+     "seinem",
+     8.549,
+     8.859
+    ],
+    [
+     "Maul",
+     8.869,
+     9.259
+    ],
+    [
+     "bleibt",
+     9.269,
+     9.589
+    ],
+    [
+     "eine",
+     9.589,
+     9.829
+    ],
+    [
+     "Wunde.",
+     9.829,
+     10.179
+    ],
+    [
+     "Er",
+     10.309,
+     10.459
+    ],
+    [
+     "taucht",
+     10.469,
+     10.869
+    ],
+    [
+     "ab.",
+     10.869,
+     11.019
+    ],
+    [
+     "Dahin,",
+     11.189,
+     11.526
+    ],
+    [
+     "wo",
+     11.669,
+     11.819
+    ],
+    [
+     "es",
+     11.829,
+     11.979
+    ],
+    [
+     "still",
+     11.989,
+     12.379
+    ],
+    [
+     "ist.",
+     12.389,
+     12.654
+    ]
+   ]
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "cap": "Tag eins. Es brennt. Er schwört: Nie wieder.",
+   "say": "Tag eins. Es brennt. Er schwört: Nie wieder.",
+   "score": 1.0,
+   "asr": "Tag 1. Es brennt, er schwört nie wieder.",
+   "emph": [],
+   "start": 13.304,
+   "end": 17.068,
+   "words": [
+    [
+     "Tag",
+     13.304,
+     13.604
+    ],
+    [
+     "eins.",
+     13.934,
+     14.244
+    ],
+    [
+     "Es",
+     14.494,
+     14.684
+    ],
+    [
+     "brennt.",
+     14.734,
+     15.204
+    ],
+    [
+     "Er",
+     15.534,
+     15.684
+    ],
+    [
+     "schwört:",
+     15.694,
+     16.404
+    ],
+    [
+     "Nie",
+     16.494,
+     16.724
+    ],
+    [
+     "wieder.",
+     16.734,
+     17.068
+    ]
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "cap": "Tag sechs. Die Wunde schließt sich.",
+   "say": "Tag sechs. Die Wunde schließt sich.",
+   "score": 1.0,
+   "asr": "Tag 6. Die Wunde schließt sich.",
+   "emph": [],
+   "start": 17.468,
+   "end": 19.695,
+   "words": [
+    [
+     "Tag",
+     17.468,
+     17.715
+    ],
+    [
+     "sechs.",
+     17.938,
+     18.2
+    ],
+    [
+     "Die",
+     18.418,
+     18.578
+    ],
+    [
+     "Wunde",
+     18.578,
+     19.058
+    ],
+    [
+     "schließt",
+     19.058,
+     19.448
+    ],
+    [
+     "sich.",
+     19.538,
+     19.696
+    ]
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "cap": "Tag neun. Über ihm glitzert etwas.",
+   "say": "Tag neun. Über ihm glitzert etwas.",
+   "score": 1.0,
+   "asr": "Tag 9. Über ihm glitzert etwas.",
+   "emph": [],
+   "start": 20.095,
+   "end": 22.699,
+   "words": [
+    [
+     "Tag",
+     20.095,
+     20.342
+    ],
+    [
+     "neun.",
+     20.565,
+     20.815
+    ],
+    [
+     "Über",
+     21.045,
+     21.355
+    ],
+    [
+     "ihm",
+     21.365,
+     21.525
+    ],
+    [
+     "glitzert",
+     21.525,
+     22.315
+    ],
+    [
+     "etwas.",
+     22.325,
+     22.698
+    ]
+   ]
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "cap": "Er kennt die Schnur. Er kennt die Form. Aber diesmal ist es Gold.",
+   "say": "Er kennt die Schnur. Er kennt die Form. Aber diesmal ist es Gold.",
+   "score": 1.0,
+   "asr": "Er kennt die Schnur, er kennt die Form, aber diesmal ist es Gold.",
+   "emph": [],
+   "start": 23.149,
+   "end": 26.746,
+   "words": [
+    [
+     "Er",
+     23.149,
+     23.209
+    ],
+    [
+     "kennt",
+     23.219,
+     23.529
+    ],
+    [
+     "die",
+     23.539,
+     23.699
+    ],
+    [
+     "Schnur.",
+     23.699,
+     24.169
+    ],
+    [
+     "Er",
+     24.259,
+     24.409
+    ],
+    [
+     "kennt",
+     24.419,
+     24.649
+    ],
+    [
+     "die",
+     24.659,
+     24.819
+    ],
+    [
+     "Form.",
+     24.819,
+     25.049
+    ],
+    [
+     "Aber",
+     25.299,
+     25.459
+    ],
+    [
+     "diesmal",
+     25.459,
+     25.859
+    ],
+    [
+     "ist",
+     25.859,
+     26.089
+    ],
+    [
+     "es",
+     26.099,
+     26.289
+    ],
+    [
+     "Gold.",
+     26.339,
+     26.747
+    ]
+   ]
+  },
+  {
+   "id": "b5",
+   "scene": 2,
+   "cap": "Er denkt: Vielleicht ist es diesmal anders. Und beißt zu.",
+   "say": "Er denkt: Vielleicht ist es diesmal anders. Und beißt zu.",
+   "score": 1.0,
+   "asr": "Er denkt, vielleicht ist es diesmal anders, und beißt zu.",
+   "emph": [],
+   "start": 27.196,
+   "end": 30.835,
+   "words": [
+    [
+     "Er",
+     27.196,
+     27.256
+    ],
+    [
+     "denkt:",
+     27.266,
+     27.776
+    ],
+    [
+     "Vielleicht",
+     27.986,
+     28.466
+    ],
+    [
+     "ist",
+     28.466,
+     28.626
+    ],
+    [
+     "es",
+     28.626,
+     28.816
+    ],
+    [
+     "diesmal",
+     28.866,
+     29.266
+    ],
+    [
+     "anders.",
+     29.266,
+     29.656
+    ],
+    [
+     "Und",
+     29.826,
+     30.056
+    ],
+    [
+     "beißt",
+     30.066,
+     30.536
+    ],
+    [
+     "zu.",
+     30.626,
+     30.816
+    ]
+   ]
+  },
+  {
+   "id": "d1",
+   "scene": 3,
+   "cap": "So funktioniert eine On-Off-Beziehung. Du vermisst nicht den Haken. Du vermisst das Glitzern.",
+   "say": "So funktioniert eine On-Off-Beziehung. Du vermisst nicht den Haken. Du vermisst das Glitzern.",
+   "score": 1.0,
+   "asr": "So funktioniert eine On-Off-Beziehung. Du vermisst nicht den Haken, du vermisst das Glitzern.",
+   "emph": [],
+   "start": 31.835,
+   "end": 37.007,
+   "words": [
+    [
+     "So",
+     31.835,
+     32.055
+    ],
+    [
+     "funktioniert",
+     32.145,
+     32.785
+    ],
+    [
+     "eine",
+     32.785,
+     33.025
+    ],
+    [
+     "On-Off-Beziehung.",
+     33.025,
+     34.108
+    ],
+    [
+     "Du",
+     34.225,
+     34.375
+    ],
+    [
+     "vermisst",
+     34.385,
+     34.815
+    ],
+    [
+     "nicht",
+     34.865,
+     34.945
+    ],
+    [
+     "den",
+     34.945,
+     35.175
+    ],
+    [
+     "Haken.",
+     35.185,
+     35.655
+    ],
+    [
+     "Du",
+     35.745,
+     35.895
+    ],
+    [
+     "vermisst",
+     35.905,
+     36.215
+    ],
+    [
+     "das",
+     36.225,
+     36.385
+    ],
+    [
+     "Glitzern.",
+     36.385,
+     36.988
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "scene": 4,
+   "cap": "Drei Wochen Ruhe. Dann schreibt er: Ich hab mich geändert.",
+   "say": "Drei Wochen Ruhe. Dann schreibt er: Ich hab mich geändert.",
+   "score": 0.989,
+   "asr": "Drei Wochen Ruhe, dann schreibt er, ich habe mich geändert.",
+   "emph": [],
+   "start": 37.707,
+   "end": 41.06,
+   "words": [
+    [
+     "Drei",
+     37.707,
+     38.017
+    ],
+    [
+     "Wochen",
+     38.017,
+     38.417
+    ],
+    [
+     "Ruhe.",
+     38.417,
+     38.767
+    ],
+    [
+     "Dann",
+     38.897,
+     39.137
+    ],
+    [
+     "schreibt",
+     39.137,
+     39.537
+    ],
+    [
+     "er:",
+     39.537,
+     39.687
+    ],
+    [
+     "Ich",
+     39.937,
+     40.097
+    ],
+    [
+     "hab",
+     40.097,
+     40.247
+    ],
+    [
+     "mich",
+     40.257,
+     40.497
+    ],
+    [
+     "geändert.",
+     40.497,
+     40.967
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "scene": 4,
+   "cap": "Als Kind hat Papa es versprochen. Am Samstag. Ganz sicher. Du saßt wieder am Fenster.",
+   "say": "Als Kind hat Papa es versprochen. Am Samstag. Ganz sicher. Du saßt wieder am Fenster.",
+   "score": 1.0,
+   "asr": "Als Kind hat Papa es versprochen, am Samstag, ganz sicher, du saßt wieder am Fenster.",
+   "emph": [],
+   "start": 41.46,
+   "end": 46.495,
+   "words": [
+    [
+     "Als",
+     41.46,
+     41.547
+    ],
+    [
+     "Kind",
+     41.61,
+     41.92
+    ],
+    [
+     "hat",
+     41.93,
+     42.16
+    ],
+    [
+     "Papa",
+     42.17,
+     42.533
+    ],
+    [
+     "es",
+     42.57,
+     42.72
+    ],
+    [
+     "versprochen.",
+     42.73,
+     43.24
+    ],
+    [
+     "Am",
+     43.37,
+     43.52
+    ],
+    [
+     "Samstag.",
+     43.53,
+     44.08
+    ],
+    [
+     "Ganz",
+     44.33,
+     44.48
+    ],
+    [
+     "sicher.",
+     44.57,
+     44.88
+    ],
+    [
+     "Du",
+     45.05,
+     45.2
+    ],
+    [
+     "saßt",
+     45.21,
+     45.52
+    ],
+    [
+     "wieder",
+     45.61,
+     45.85
+    ],
+    [
+     "am",
+     45.85,
+     46.0
+    ],
+    [
+     "Fenster.",
+     46.01,
+     46.495
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "scene": 4,
+   "cap": "Du willst kündigen. Da gibt es Blumen vom Chef. Du bleibst.",
+   "say": "Du willst kündigen. Da gibt es Blumen vom Chef. Du bleibst.",
+   "score": 1.0,
+   "asr": "Du willst kündigen. Da gibt es Blumen vom Chef. Du bleibst.",
+   "emph": [],
+   "start": 46.895,
+   "end": 50.949,
+   "words": [
+    [
+     "Du",
+     46.895,
+     46.955
+    ],
+    [
+     "willst",
+     47.125,
+     47.435
+    ],
+    [
+     "kündigen.",
+     47.445,
+     48.035
+    ],
+    [
+     "Da",
+     48.165,
+     48.315
+    ],
+    [
+     "gibt",
+     48.325,
+     48.565
+    ],
+    [
+     "es",
+     48.565,
+     48.715
+    ],
+    [
+     "Blumen",
+     48.725,
+     49.195
+    ],
+    [
+     "vom",
+     49.205,
+     49.435
+    ],
+    [
+     "Chef.",
+     49.445,
+     49.675
+    ],
+    [
+     "Du",
+     50.085,
+     50.275
+    ],
+    [
+     "bleibst.",
+     50.325,
+     50.915
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 5,
+   "cap": "Eigentlich hat er sich gar nicht verändert.",
+   "say": "Eigentlich hat er sich gar nicht verändert.",
+   "score": 1.0,
+   "asr": "Eigentlich hat er sich gar nicht verändert.",
+   "emph": [],
+   "start": 51.699,
+   "end": 53.606,
+   "words": [
+    [
+     "Eigentlich",
+     51.699,
+     52.169
+    ],
+    [
+     "hat",
+     52.169,
+     52.329
+    ],
+    [
+     "er",
+     52.329,
+     52.519
+    ],
+    [
+     "sich",
+     52.569,
+     52.729
+    ],
+    [
+     "gar",
+     52.729,
+     52.889
+    ],
+    [
+     "nicht",
+     52.889,
+     53.049
+    ],
+    [
+     "verändert.",
+     53.049,
+     53.599
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "scene": 6,
+   "cap": "Warum beißt du wieder zu, wenn du gerade heilst?",
+   "say": "Warum beißt du wieder zu, wenn du gerade heilst?",
+   "score": 1.0,
+   "asr": "Warum beißt du wieder zu, wenn du gerade heilst?",
+   "emph": [],
+   "start": 54.306,
+   "end": 57.145,
+   "words": [
+    [
+     "Warum",
+     54.306,
+     54.726
+    ],
+    [
+     "beißt",
+     54.776,
+     55.166
+    ],
+    [
+     "du",
+     55.176,
+     55.326
+    ],
+    [
+     "wieder",
+     55.336,
+     55.646
+    ],
+    [
+     "zu,",
+     55.656,
+     55.806
+    ],
+    [
+     "wenn",
+     55.896,
+     56.056
+    ],
+    [
+     "du",
+     56.056,
+     56.206
+    ],
+    [
+     "gerade",
+     56.216,
+     56.606
+    ],
+    [
+     "heilst?",
+     56.616,
+     57.145
+    ]
+   ]
+  }
+ ]
+};
