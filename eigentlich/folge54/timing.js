@@ -1,1 +1,867 @@
-window.TIMING={"total": 60.515000000000114, "segments": [{"id": "h1", "scene": 0, "text": "Er griff sie an. Zehn Minuten später entschuldigte sie sich bei ihm.", "start": 0.1, "end": 4.675000000000001, "words": [["Er", 0.1, 0.3], ["griff", 0.3, 0.665], ["sie", 0.665, 0.92], ["an.", 0.92, 1.175], ["Zehn", 1.355, 1.665], ["Minuten", 1.665, 2.14], ["später", 2.14, 2.56], ["entschuldigte", 2.56, 3.365], ["sie", 3.365, 3.62], ["sich", 3.62, 3.93], ["bei", 3.93, 4.185], ["ihm.", 4.185, 4.495]]}, {"id": "a1", "scene": 1, "text": "Im Hühnerhof schnappt der Fuchs nach der kleinsten Henne.", "start": 5.245000000000001, "end": 8.930000000000001, "words": [["Im", 5.245, 5.445], ["Hühnerhof", 5.445, 6.03], ["schnappt", 6.03, 6.56], ["der", 6.56, 6.815], ["Fuchs", 6.815, 7.18], ["nach", 7.18, 7.49], ["der", 7.49, 7.745], ["kleinsten", 7.745, 8.33], ["Henne.", 8.33, 8.75]]}, {"id": "a2", "scene": 1, "text": "Sie wehrt sich. Einmal. Auf die Nase.", "start": 9.400000000000002, "end": 12.275000000000004, "words": [["Sie", 9.4, 9.655], ["wehrt", 9.655, 10.02], ["sich.", 10.02, 10.385], ["Einmal.", 10.565, 11.04], ["Auf", 11.22, 11.475], ["die", 11.475, 11.73], ["Nase.", 11.73, 12.095]]}, {"id": "b1", "scene": 2, "text": "Der Fuchs fängt an zu weinen. „Ich hab doch gar nichts gemacht!“", "start": 12.845000000000004, "end": 17.200000000000006, "words": [["Der", 12.845, 13.1], ["Fuchs", 13.1, 13.465], ["fängt", 13.465, 13.83], ["an", 13.83, 14.03], ["zu", 14.03, 14.23], ["weinen.", 14.23, 14.705], ["„Ich", 14.885, 15.195], ["hab", 15.195, 15.45], ["doch", 15.45, 15.76], ["gar", 15.76, 16.015], ["nichts", 16.015, 16.435], ["gemacht!“", 16.435, 17.02]]}, {"id": "b2", "scene": 2, "text": "Er zeigt allen seine blutige Nase. „Seht ihr, wie aggressiv sie ist?“", "start": 17.770000000000007, "end": 22.4, "words": [["Er", 17.77, 17.97], ["zeigt", 17.97, 18.335], ["allen", 18.335, 18.7], ["seine", 18.7, 19.065], ["blutige", 19.065, 19.54], ["Nase.", 19.54, 19.905], ["„Seht", 20.085, 20.45], ["ihr,", 20.45, 20.76], ["wie", 20.76, 21.015], ["aggressiv", 21.015, 21.6], ["sie", 21.6, 21.855], ["ist?“", 21.855, 22.22]]}, {"id": "b3", "scene": 2, "text": "Die Hühner schauen zu ihm. Dann schauen sie zu ihr.", "start": 22.97, "end": 26.539999999999996, "words": [["Die", 22.97, 23.225], ["Hühner", 23.225, 23.645], ["schauen", 23.645, 24.12], ["zu", 24.12, 24.32], ["ihm.", 24.32, 24.63], ["Dann", 24.81, 25.12], ["schauen", 25.12, 25.595], ["sie", 25.595, 25.85], ["zu", 25.85, 26.05], ["ihr.", 26.05, 26.36]]}, {"id": "b4", "scene": 2, "text": "Niemand fragt, wo ihre Federn sind.", "start": 27.109999999999996, "end": 29.479999999999997, "words": [["Niemand", 27.11, 27.585], ["fragt,", 27.585, 28.005], ["wo", 28.005, 28.205], ["ihre", 28.205, 28.515], ["Federn", 28.515, 28.935], ["sind.", 28.935, 29.3]]}, {"id": "b5", "scene": 2, "text": "Und dann sagt sie: „Es tut mir leid.“", "start": 30.099999999999998, "end": 32.64999999999999, "words": [["Und", 30.1, 30.355], ["dann", 30.355, 30.665], ["sagt", 30.665, 30.975], ["sie:", 30.975, 31.285], ["„Es", 31.285, 31.54], ["tut", 31.54, 31.795], ["mir", 31.795, 32.05], ["leid.“", 32.05, 32.47]]}, {"id": "d1", "scene": 3, "text": "Das Muster heißt Darvo. Leugnen. Angreifen. Und dann das Opfer spielen.", "start": 33.56999999999999, "end": 38.63500000000001, "words": [["Das", 33.57, 33.825], ["Muster", 33.825, 34.245], ["heißt", 34.245, 34.61], ["Darvo.", 34.61, 35.03], ["Leugnen.", 35.21, 35.74], ["Angreifen.", 35.92, 36.56], ["Und", 36.74, 36.995], ["dann", 36.995, 37.305], ["das", 37.305, 37.56], ["Opfer", 37.56, 37.925], ["spielen.", 37.925, 38.455]]}, {"id": "c1", "scene": 4, "text": "Du sagst: Das hat mir wehgetan. Er sagt: Wie redest du mit mir?", "start": 39.25500000000001, "end": 43.41000000000004, "words": [["Du", 39.255, 39.455], ["sagst:", 39.455, 39.875], ["Das", 39.875, 40.13], ["hat", 40.13, 40.385], ["mir", 40.385, 40.64], ["wehgetan.", 40.64, 41.225], ["Er", 41.405, 41.605], ["sagt:", 41.605, 41.97], ["Wie", 41.97, 42.225], ["redest", 42.225, 42.645], ["du", 42.645, 42.845], ["mit", 42.845, 43.1], ["mir?", 43.1, 43.41]]}, {"id": "c2", "scene": 4, "text": "Als Kind hast du geweint. Und danach Mama getröstet.", "start": 43.93000000000004, "end": 47.52000000000006, "words": [["Als", 43.93, 44.185], ["Kind", 44.185, 44.495], ["hast", 44.495, 44.805], ["du", 44.805, 45.005], ["geweint.", 45.005, 45.535], ["Und", 45.715, 45.97], ["danach", 45.97, 46.39], ["Mama", 46.39, 46.7], ["getröstet.", 46.7, 47.34]]}, {"id": "c3", "scene": 4, "text": "Der Kollege klaut deine Idee. Du sprichst es an. Jetzt bist du schwierig.", "start": 48.04000000000006, "end": 53.10500000000009, "words": [["Der", 48.04, 48.295], ["Kollege", 48.295, 48.77], ["klaut", 48.77, 49.135], ["deine", 49.135, 49.5], ["Idee.", 49.5, 49.865], ["Du", 50.045, 50.245], ["sprichst", 50.245, 50.775], ["es", 50.775, 50.975], ["an.", 50.975, 51.23], ["Jetzt", 51.41, 51.775], ["bist", 51.775, 52.085], ["du", 52.085, 52.285], ["schwierig.", 52.285, 52.925]]}, {"id": "e1", "scene": 5, "text": "Eigentlich wolltest du nur sagen, dass es wehtut.", "start": 53.77500000000009, "end": 56.985000000000106, "words": [["Eigentlich", 53.775, 54.415], ["wolltest", 54.415, 54.945], ["du", 54.945, 55.145], ["nur", 55.145, 55.4], ["sagen,", 55.4, 55.82], ["dass", 55.82, 56.13], ["es", 56.13, 56.33], ["wehtut.", 56.33, 56.805]]}, {"id": "k1", "scene": 6, "text": "Warum erklärst du jetzt deinen Ton?", "start": 57.6050000000001, "end": 59.795000000000115, "words": [["Warum", 57.605, 57.97], ["erklärst", 57.97, 58.5], ["du", 58.5, 58.7], ["jetzt", 58.7, 59.065], ["deinen", 59.065, 59.485], ["Ton?", 59.485, 59.795]]}]};
+window.TIMING={
+ "total": 55.724,
+ "segments": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "cap": "Er griff sie an. Zehn Minuten später entschuldigte sie sich bei ihm.",
+   "say": "Er griff sie an. Zehn Minuten später entschuldigte sie sich bei ihm.",
+   "score": 1.0,
+   "asr": "Er griff sie an. Zehn Minuten später entschuldigte sie sich bei ihm.",
+   "emph": [],
+   "start": 0.12,
+   "end": 4.448,
+   "words": [
+    [
+     "Er",
+     0.12,
+     0.18
+    ],
+    [
+     "griff",
+     0.19,
+     0.58
+    ],
+    [
+     "sie",
+     0.59,
+     0.873
+    ],
+    [
+     "an.",
+     0.91,
+     1.18
+    ],
+    [
+     "Zehn",
+     1.63,
+     2.06
+    ],
+    [
+     "Minuten",
+     2.11,
+     2.51
+    ],
+    [
+     "später",
+     2.51,
+     2.91
+    ],
+    [
+     "entschuldigte",
+     2.91,
+     3.7
+    ],
+    [
+     "sie",
+     3.71,
+     3.87
+    ],
+    [
+     "sich",
+     3.87,
+     4.03
+    ],
+    [
+     "bei",
+     4.03,
+     4.26
+    ],
+    [
+     "ihm.",
+     4.27,
+     4.448
+    ]
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "cap": "Im Hühnerhof schnappt der Fuchs nach der kleinsten Henne.",
+   "say": "Im Hühnerhof schnappt der Fuchs nach der kleinsten Henne.",
+   "score": 1.0,
+   "asr": "Im Hühnerhof schnappt der Fuchs nach der kleinsten Henne.",
+   "emph": [],
+   "start": 5.098,
+   "end": 7.847,
+   "words": [
+    [
+     "Im",
+     5.098,
+     5.158
+    ],
+    [
+     "Hühnerhof",
+     5.168,
+     5.798
+    ],
+    [
+     "schnappt",
+     5.888,
+     6.278
+    ],
+    [
+     "der",
+     6.288,
+     6.368
+    ],
+    [
+     "Fuchs",
+     6.368,
+     6.758
+    ],
+    [
+     "nach",
+     6.768,
+     6.928
+    ],
+    [
+     "der",
+     6.928,
+     7.008
+    ],
+    [
+     "kleinsten",
+     7.008,
+     7.488
+    ],
+    [
+     "Henne.",
+     7.488,
+     7.847
+    ]
+   ]
+  },
+  {
+   "id": "a2",
+   "scene": 1,
+   "cap": "Sie wehrt sich. Einmal. Auf die Nase.",
+   "say": "Sie wehrt sich. Einmal. Auf die Nase.",
+   "score": 1.0,
+   "asr": "Sie wehrt sich einmal auf die Nase.",
+   "emph": [],
+   "start": 8.197,
+   "end": 11.383,
+   "words": [
+    [
+     "Sie",
+     8.197,
+     8.337
+    ],
+    [
+     "wehrt",
+     8.427,
+     8.817
+    ],
+    [
+     "sich.",
+     8.987,
+     9.297
+    ],
+    [
+     "Einmal.",
+     9.307,
+     10.23
+    ],
+    [
+     "Auf",
+     10.427,
+     10.657
+    ],
+    [
+     "die",
+     10.667,
+     10.897
+    ],
+    [
+     "Nase.",
+     10.907,
+     11.383
+    ]
+   ]
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "cap": "Der Fuchs fängt an zu weinen. „Ich hab doch gar nichts gemacht!“",
+   "say": "Der Fuchs fängt an zu weinen. „Ich hab doch gar nichts gemacht!“",
+   "score": 1.0,
+   "asr": "Der Fuchs fängt an zu weinen. Ich hab doch gar nichts gemacht.",
+   "emph": [],
+   "start": 12.033,
+   "end": 15.366,
+   "words": [
+    [
+     "Der",
+     12.033,
+     12.093
+    ],
+    [
+     "Fuchs",
+     12.103,
+     12.493
+    ],
+    [
+     "fängt",
+     12.583,
+     12.903
+    ],
+    [
+     "an",
+     12.903,
+     13.053
+    ],
+    [
+     "zu",
+     13.063,
+     13.213
+    ],
+    [
+     "weinen.",
+     13.223,
+     13.713
+    ],
+    [
+     "„Ich",
+     13.863,
+     14.023
+    ],
+    [
+     "hab",
+     14.023,
+     14.183
+    ],
+    [
+     "doch",
+     14.183,
+     14.423
+    ],
+    [
+     "gar",
+     14.423,
+     14.653
+    ],
+    [
+     "nichts",
+     14.663,
+     14.813
+    ],
+    [
+     "gemacht!“",
+     14.903,
+     15.366
+    ]
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "cap": "Er zeigt allen seine blutige Nase. „Seht ihr, wie aggressiv sie ist?“",
+   "say": "Er zeigt allen seine blutige Nase. „Seht ihr, wie aggressiv sie ist?“",
+   "score": 1.0,
+   "asr": "Er zeigt allen seine blutige Nase. Seht ihr, wie aggressiv sie ist.",
+   "emph": [],
+   "start": 15.766,
+   "end": 19.975,
+   "words": [
+    [
+     "Er",
+     15.766,
+     15.826
+    ],
+    [
+     "zeigt",
+     15.836,
+     16.236
+    ],
+    [
+     "allen",
+     16.236,
+     16.556
+    ],
+    [
+     "seine",
+     16.556,
+     16.716
+    ],
+    [
+     "blutige",
+     16.716,
+     17.356
+    ],
+    [
+     "Nase.",
+     17.356,
+     17.746
+    ],
+    [
+     "„Seht",
+     17.996,
+     18.346
+    ],
+    [
+     "ihr,",
+     18.396,
+     18.573
+    ],
+    [
+     "wie",
+     18.636,
+     18.796
+    ],
+    [
+     "aggressiv",
+     18.796,
+     19.426
+    ],
+    [
+     "sie",
+     19.516,
+     19.676
+    ],
+    [
+     "ist?“",
+     19.676,
+     19.959
+    ]
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "cap": "Die Hühner schauen zu ihm. Dann schauen sie zu ihr.",
+   "say": "Die Hühner schauen zu ihm. Dann schauen sie zu ihr.",
+   "score": 1.0,
+   "asr": "Die Hühner schauen zu ihm, dann schauen sie zu ihr.",
+   "emph": [],
+   "start": 20.375,
+   "end": 23.222,
+   "words": [
+    [
+     "Die",
+     20.375,
+     20.435
+    ],
+    [
+     "Hühner",
+     20.445,
+     21.075
+    ],
+    [
+     "schauen",
+     21.085,
+     21.395
+    ],
+    [
+     "zu",
+     21.405,
+     21.555
+    ],
+    [
+     "ihm.",
+     21.565,
+     21.795
+    ],
+    [
+     "Dann",
+     21.965,
+     22.205
+    ],
+    [
+     "schauen",
+     22.205,
+     22.595
+    ],
+    [
+     "sie",
+     22.605,
+     22.765
+    ],
+    [
+     "zu",
+     22.765,
+     22.955
+    ],
+    [
+     "ihr.",
+     23.005,
+     23.222
+    ]
+   ]
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "cap": "Niemand fragt, wo ihre Federn sind.",
+   "say": "Niemand fragt, wo ihre Federn sind.",
+   "score": 1.0,
+   "asr": "Niemand fragt, wo ihre Federn sind.",
+   "emph": [],
+   "start": 23.672,
+   "end": 25.936,
+   "words": [
+    [
+     "Niemand",
+     23.672,
+     24.142
+    ],
+    [
+     "fragt,",
+     24.142,
+     24.532
+    ],
+    [
+     "wo",
+     24.702,
+     24.852
+    ],
+    [
+     "ihre",
+     24.862,
+     25.102
+    ],
+    [
+     "Federn",
+     25.102,
+     25.732
+    ],
+    [
+     "sind.",
+     25.742,
+     25.936
+    ]
+   ]
+  },
+  {
+   "id": "b5",
+   "scene": 2,
+   "cap": "Und dann sagt sie: „Es tut mir leid.“",
+   "say": "Und dann sagt sie: „Es tut mir leid.“",
+   "score": 1.0,
+   "asr": "Und dann sagt sie, es tut mir leid.",
+   "emph": [],
+   "start": 26.436,
+   "end": 28.969,
+   "words": [
+    [
+     "Und",
+     26.436,
+     26.549
+    ],
+    [
+     "dann",
+     26.586,
+     26.826
+    ],
+    [
+     "sagt",
+     26.826,
+     27.136
+    ],
+    [
+     "sie:",
+     27.226,
+     27.456
+    ],
+    [
+     "„Es",
+     27.706,
+     27.936
+    ],
+    [
+     "tut",
+     28.026,
+     28.309
+    ],
+    [
+     "mir",
+     28.346,
+     28.576
+    ],
+    [
+     "leid.“",
+     28.586,
+     28.836
+    ]
+   ]
+  },
+  {
+   "id": "d1",
+   "scene": 3,
+   "cap": "Das Muster heißt Darvo. Leugnen. Angreifen. Und dann das Opfer spielen.",
+   "say": "Das Muster heißt Darvo. Leugnen. Angreifen. Und dann das Opfer spielen.",
+   "score": 0.991,
+   "asr": "Das Muster heißt Davo, Leugnen, Angreifen und Dann das Opferspielen.",
+   "emph": [],
+   "start": 29.969,
+   "end": 34.508,
+   "words": [
+    [
+     "Das",
+     29.969,
+     30.029
+    ],
+    [
+     "Muster",
+     30.039,
+     30.519
+    ],
+    [
+     "heißt",
+     30.519,
+     30.749
+    ],
+    [
+     "Darvo.",
+     30.919,
+     31.469
+    ],
+    [
+     "Leugnen.",
+     31.719,
+     32.296
+    ],
+    [
+     "Angreifen.",
+     32.439,
+     33.189
+    ],
+    [
+     "Und",
+     33.239,
+     33.399
+    ],
+    [
+     "dann",
+     33.399,
+     33.559
+    ],
+    [
+     "das",
+     33.559,
+     33.789
+    ],
+    [
+     "Opfer",
+     33.799,
+     34.172
+    ],
+    [
+     "spielen.",
+     34.172,
+     34.508
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "scene": 4,
+   "cap": "Du sagst: Das hat mir wehgetan. Er sagt: Wie redest du mit mir?",
+   "say": "Du sagst: Das hat mir wehgetan. Er sagt: Wie redest du mit mir?",
+   "score": 1.0,
+   "asr": "Du sagst, Das hat mir wehgetan, er sagt, Wie redest du mit mir?",
+   "emph": [],
+   "start": 35.208,
+   "end": 39.448,
+   "words": [
+    [
+     "Du",
+     35.208,
+     35.268
+    ],
+    [
+     "sagst:",
+     35.278,
+     35.788
+    ],
+    [
+     "Das",
+     36.078,
+     36.238
+    ],
+    [
+     "hat",
+     36.238,
+     36.398
+    ],
+    [
+     "mir",
+     36.398,
+     36.628
+    ],
+    [
+     "wehgetan.",
+     36.638,
+     37.268
+    ],
+    [
+     "Er",
+     37.438,
+     37.588
+    ],
+    [
+     "sagt:",
+     37.598,
+     37.988
+    ],
+    [
+     "Wie",
+     38.078,
+     38.361
+    ],
+    [
+     "redest",
+     38.398,
+     38.798
+    ],
+    [
+     "du",
+     38.798,
+     38.948
+    ],
+    [
+     "mit",
+     38.958,
+     39.188
+    ],
+    [
+     "mir?",
+     39.198,
+     39.428
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "scene": 4,
+   "cap": "Als Kind hast du geweint. Und danach Mama getröstet.",
+   "say": "Als Kind hast du geweint. Und danach Mama getröstet.",
+   "score": 1.0,
+   "asr": "Als Kind hast du geweint und danach Mama getröstet.",
+   "emph": [],
+   "start": 39.848,
+   "end": 43.008,
+   "words": [
+    [
+     "Als",
+     39.848,
+     39.935
+    ],
+    [
+     "Kind",
+     39.998,
+     40.318
+    ],
+    [
+     "hast",
+     40.318,
+     40.558
+    ],
+    [
+     "du",
+     40.558,
+     40.708
+    ],
+    [
+     "geweint.",
+     40.718,
+     41.268
+    ],
+    [
+     "Und",
+     41.278,
+     41.438
+    ],
+    [
+     "danach",
+     41.438,
+     41.828
+    ],
+    [
+     "Mama",
+     41.838,
+     42.228
+    ],
+    [
+     "getröstet.",
+     42.238,
+     43.008
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "scene": 4,
+   "cap": "Der Kollege klaut deine Idee. Du sprichst es an. Jetzt bist du schwierig.",
+   "say": "Der Kollege klaut deine Idee. Du sprichst es an. Jetzt bist du schwierig.",
+   "score": 1.0,
+   "asr": "Der Kollege klaut deine Idee. Du sprichst es an, jetzt bist du schwierig.",
+   "emph": [],
+   "start": 43.408,
+   "end": 47.65,
+   "words": [
+    [
+     "Der",
+     43.408,
+     43.468
+    ],
+    [
+     "Kollege",
+     43.478,
+     44.038
+    ],
+    [
+     "klaut",
+     44.038,
+     44.468
+    ],
+    [
+     "deine",
+     44.518,
+     44.758
+    ],
+    [
+     "Idee.",
+     44.758,
+     44.988
+    ],
+    [
+     "Du",
+     45.238,
+     45.388
+    ],
+    [
+     "sprichst",
+     45.398,
+     45.798
+    ],
+    [
+     "es",
+     45.798,
+     45.988
+    ],
+    [
+     "an.",
+     46.038,
+     46.188
+    ],
+    [
+     "Jetzt",
+     46.358,
+     46.598
+    ],
+    [
+     "bist",
+     46.598,
+     46.918
+    ],
+    [
+     "du",
+     46.918,
+     47.068
+    ],
+    [
+     "schwierig.",
+     47.078,
+     47.65
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 5,
+   "cap": "Eigentlich wolltest du nur sagen, dass es wehtut.",
+   "say": "Eigentlich wolltest du nur sagen, dass es wehtut.",
+   "score": 1.0,
+   "asr": "Eigentlich wolltest du nur sagen, dass es weh tut.",
+   "emph": [],
+   "start": 48.4,
+   "end": 50.632,
+   "words": [
+    [
+     "Eigentlich",
+     48.4,
+     48.79
+    ],
+    [
+     "wolltest",
+     48.79,
+     49.19
+    ],
+    [
+     "du",
+     49.19,
+     49.34
+    ],
+    [
+     "nur",
+     49.35,
+     49.51
+    ],
+    [
+     "sagen,",
+     49.51,
+     49.7
+    ],
+    [
+     "dass",
+     49.75,
+     49.91
+    ],
+    [
+     "es",
+     49.91,
+     50.06
+    ],
+    [
+     "wehtut.",
+     50.07,
+     50.632
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "scene": 6,
+   "cap": "Warum erklärst du jetzt deinen Ton?",
+   "say": "Warum erklärst du jetzt deinen Ton?",
+   "score": 1.0,
+   "asr": "Warum erklärst du jetzt deinen Ton?",
+   "emph": [],
+   "start": 51.332,
+   "end": 53.124,
+   "words": [
+    [
+     "Warum",
+     51.332,
+     51.552
+    ],
+    [
+     "erklärst",
+     51.562,
+     52.112
+    ],
+    [
+     "du",
+     52.122,
+     52.202
+    ],
+    [
+     "jetzt",
+     52.202,
+     52.442
+    ],
+    [
+     "deinen",
+     52.442,
+     52.762
+    ],
+    [
+     "Ton?",
+     52.762,
+     53.112
+    ]
+   ]
+  }
+ ]
+};
