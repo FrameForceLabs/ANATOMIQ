@@ -1,0 +1,107 @@
+{
+ "titel": "Der Bär und das Reh",
+ "zeilen": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "text": "Er bricht ihr das Bein. Danach versorgt nur er sie.",
+   "hold": 0.4
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "text": "Der Bär trägt das Reh in seine Höhle.",
+   "hold": 0.15
+  },
+  {
+   "id": "a2",
+   "scene": 1,
+   "text": "Er bringt Beeren. Nachts hält er sie warm.",
+   "hold": 0.25
+  },
+  {
+   "id": "a3",
+   "scene": 1,
+   "text": "„Ohne mich wärst du tot“, sagt er.",
+   "hold": 0.4
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "text": "Das Bein heilt. Sie läuft zurück zu ihrer Familie.",
+   "hold": 0.25
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "text": "Aber dort kann sie nachts nicht schlafen.",
+   "hold": 0.25
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "text": "Also geht sie zurück. Nur für eine Nacht.",
+   "hold": 0.5
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "text": "Wieder bricht das Bein. Wieder bringt er Beeren.",
+   "hold": 0.3
+  },
+  {
+   "id": "b5",
+   "scene": 2,
+   "text": "Dreimal läuft sie weg. Dreimal kommt sie wieder.",
+   "hold": 0.4
+  },
+  {
+   "id": "b6",
+   "scene": 2,
+   "text": "Dann kommt der Winter. Es gibt keine Beeren mehr.",
+   "hold": 0.5
+  },
+  {
+   "id": "b7",
+   "scene": 2,
+   "text": "In der Höhle leuchten zwei rote Augen.",
+   "hold": 1.0
+  },
+  {
+   "id": "c1",
+   "scene": 3,
+   "text": "Er schreit sie an. Dann weint er. Dann kommen Blumen.",
+   "hold": 0.25
+  },
+  {
+   "id": "c2",
+   "scene": 3,
+   "text": "Am Ende tröstet sie ihn.",
+   "hold": 0.6
+  },
+  {
+   "id": "d1",
+   "scene": 4,
+   "text": "Das heißt traumatische Bindung. Schmerz und Trost kommen von derselben Hand.",
+   "hold": 0.4
+  },
+  {
+   "id": "e1",
+   "scene": 5,
+   "text": "Eigentlich bleibst du nicht wegen der guten Tage.",
+   "hold": 0.3
+  },
+  {
+   "id": "e2",
+   "scene": 5,
+   "text": "Du bleibst, weil nur er den Schmerz wegnimmt, den er macht.",
+   "hold": 0.5
+  },
+  {
+   "id": "k1",
+   "scene": 6,
+   "text": "Wer tut dir weh und tröstet dich danach?",
+   "hold": 0.5
+  }
+ ]
+}

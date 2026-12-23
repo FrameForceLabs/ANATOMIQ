@@ -1,1 +1,853 @@
-window.TIMING={"total": 60.23000000000011, "segments": [{"id": "h1", "scene": 0, "text": "Ihr Rauchmelder piept. Sie nimmt die Batterie heraus.", "start": 0.1, "end": 3.71, "words": [["Ihr", 0.1, 0.355], ["Rauchmelder", 0.355, 1.05], ["piept.", 1.05, 1.47], ["Sie", 1.65, 1.905], ["nimmt", 1.905, 2.27], ["die", 2.27, 2.525], ["Batterie", 2.525, 3.055], ["heraus.", 3.055, 3.53]]}, {"id": "a1", "scene": 1, "text": "Drei Uhr nachts. Ein Ton, alle vierzig Sekunden.", "start": 4.28, "end": 7.614999999999998, "words": [["Drei", 4.28, 4.59], ["Uhr", 4.59, 4.845], ["nachts.", 4.845, 5.32], ["Ein", 5.5, 5.755], ["Ton,", 5.755, 6.065], ["alle", 6.065, 6.375], ["vierzig", 6.375, 6.85], ["Sekunden.", 6.85, 7.435]]}, {"id": "a2", "scene": 1, "text": "Sie steigt auf den Stuhl. Klick. Endlich Ruhe.", "start": 7.9849999999999985, "end": 11.389999999999999, "words": [["Sie", 7.985, 8.24], ["steigt", 8.24, 8.66], ["auf", 8.66, 8.915], ["den", 8.915, 9.17], ["Stuhl.", 9.17, 9.59], ["Klick.", 9.77, 10.19], ["Endlich", 10.37, 10.845], ["Ruhe.", 10.845, 11.21]]}, {"id": "a3", "scene": 1, "text": "„Morgen kaufe ich eine neue“, sagt sie.", "start": 11.959999999999999, "end": 14.585, "words": [["„Morgen", 11.96, 12.435], ["kaufe", 12.435, 12.8], ["ich", 12.8, 13.055], ["eine", 13.055, 13.365], ["neue“,", 13.365, 13.785], ["sagt", 13.785, 14.095], ["sie.", 14.095, 14.405]]}, {"id": "b1", "scene": 2, "text": "Tag zwölf. Die leere Batterie liegt in der Schublade.", "start": 15.005, "end": 18.65, "words": [["Tag", 15.005, 15.26], ["zwölf.", 15.26, 15.68], ["Die", 15.86, 16.115], ["leere", 16.115, 16.48], ["Batterie", 16.48, 17.01], ["liegt", 17.01, 17.375], ["in", 17.375, 17.575], ["der", 17.575, 17.83], ["Schublade.", 17.83, 18.47]]}, {"id": "b2", "scene": 2, "text": "Tag neunzig. Sie schaut nicht einmal mehr hoch.", "start": 19.02, "end": 22.299999999999997, "words": [["Tag", 19.02, 19.275], ["neunzig.", 19.275, 19.805], ["Sie", 19.985, 20.24], ["schaut", 20.24, 20.66], ["nicht", 20.66, 21.025], ["einmal", 21.025, 21.445], ["mehr", 21.445, 21.755], ["hoch.", 21.755, 22.12]]}, {"id": "b3", "scene": 2, "text": "Tag zweihundert. In der Wand schmort ein Kabel.", "start": 22.72, "end": 25.999999999999996, "words": [["Tag", 22.72, 22.975], ["zweihundert.", 22.975, 23.725], ["In", 23.905, 24.105], ["der", 24.105, 24.36], ["Wand", 24.36, 24.67], ["schmort", 24.67, 25.145], ["ein", 25.145, 25.4], ["Kabel.", 25.4, 25.82]]}, {"id": "b4", "scene": 2, "text": "Ganz leise. Nichts piept. Sie schläft wunderbar.", "start": 26.469999999999995, "end": 29.95, "words": [["Ganz", 26.47, 26.78], ["leise.", 26.78, 27.2], ["Nichts", 27.38, 27.8], ["piept.", 27.8, 28.22], ["Sie", 28.4, 28.655], ["schläft", 28.655, 29.13], ["wunderbar.", 29.13, 29.77]]}, {"id": "b5", "scene": 2, "text": "Ihr Hund weckt sie. Hinter ihr brennt der Flur.", "start": 30.869999999999997, "end": 34.185, "words": [["Ihr", 30.87, 31.125], ["Hund", 31.125, 31.435], ["weckt", 31.435, 31.8], ["sie.", 31.8, 32.11], ["Hinter", 32.29, 32.71], ["ihr", 32.71, 32.965], ["brennt", 32.965, 33.385], ["der", 33.385, 33.64], ["Flur.", 33.64, 34.005]]}, {"id": "c1", "scene": 3, "text": "Im Frühling hat eine Freundin gefragt: „Geht es dir gut?“", "start": 34.855000000000004, "end": 38.575000000000024, "words": [["Im", 34.855, 35.055], ["Frühling", 35.055, 35.585], ["hat", 35.585, 35.84], ["eine", 35.84, 36.15], ["Freundin", 36.15, 36.68], ["gefragt:", 36.68, 37.21], ["„Geht", 37.21, 37.575], ["es", 37.575, 37.775], ["dir", 37.775, 38.03], ["gut?“", 38.03, 38.395]]}, {"id": "c2", "scene": 3, "text": "Das hat sie genervt. Sie rief einfach nicht mehr zurück.", "start": 38.94500000000002, "end": 42.79000000000004, "words": [["Das", 38.945, 39.2], ["hat", 39.2, 39.455], ["sie", 39.455, 39.71], ["genervt.", 39.71, 40.24], ["Sie", 40.42, 40.675], ["rief", 40.675, 40.985], ["einfach", 40.985, 41.46], ["nicht", 41.46, 41.825], ["mehr", 41.825, 42.135], ["zurück.", 42.135, 42.61]]}, {"id": "c3", "scene": 3, "text": "Klick. Endlich Ruhe.", "start": 43.21000000000004, "end": 44.83000000000005, "words": [["Klick.", 43.21, 43.63], ["Endlich", 43.81, 44.285], ["Ruhe.", 44.285, 44.65]]}, {"id": "c4", "scene": 3, "text": "Abends raste ihr Herz. Sie stellte den Fernseher lauter.", "start": 45.450000000000045, "end": 49.26000000000006, "words": [["Abends", 45.45, 45.87], ["raste", 45.87, 46.235], ["ihr", 46.235, 46.49], ["Herz.", 46.49, 46.855], ["Sie", 47.035, 47.29], ["stellte", 47.29, 47.765], ["den", 47.765, 48.02], ["Fernseher", 48.02, 48.605], ["lauter.", 48.605, 49.08]]}, {"id": "d1", "scene": 4, "text": "Sie hat jeden Ton gehört.", "start": 49.680000000000064, "end": 51.465000000000074, "words": [["Sie", 49.68, 49.935], ["hat", 49.935, 50.19], ["jeden", 50.19, 50.555], ["Ton", 50.555, 50.81], ["gehört.", 50.81, 51.285]]}, {"id": "e1", "scene": 5, "text": "Eigentlich war es nie ruhig. Du hast nur den Ton ausgemacht.", "start": 52.08500000000007, "end": 56.185000000000095, "words": [["Eigentlich", 52.085, 52.725], ["war", 52.725, 52.98], ["es", 52.98, 53.18], ["nie", 53.18, 53.435], ["ruhig.", 53.435, 53.855], ["Du", 54.035, 54.235], ["hast", 54.235, 54.545], ["nur", 54.545, 54.8], ["den", 54.8, 55.055], ["Ton", 55.055, 55.31], ["ausgemacht.", 55.31, 56.005]]}, {"id": "k1", "scene": 6, "text": "Wen hast du abgestellt, weil er recht hatte?", "start": 56.755000000000095, "end": 59.51000000000011, "words": [["Wen", 56.755, 57.01], ["hast", 57.01, 57.32], ["du", 57.32, 57.52], ["abgestellt,", 57.52, 58.215], ["weil", 58.215, 58.525], ["er", 58.525, 58.725], ["recht", 58.725, 59.09], ["hatte?", 59.09, 59.51]]}]};
+window.TIMING={
+ "total": 56.567,
+ "segments": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "cap": "Ihr Rauchmelder piept. Sie nimmt die Batterie heraus.",
+   "say": "Ihr Rauchmelder piept. Sie nimmt die Batterie heraus.",
+   "score": 1.0,
+   "asr": "Ihr Rauchmelder piept. Sie nimmt die Batterie heraus.",
+   "emph": [],
+   "start": 0.12,
+   "end": 3.327,
+   "words": [
+    [
+     "Ihr",
+     0.12,
+     0.18
+    ],
+    [
+     "Rauchmelder",
+     0.19,
+     0.99
+    ],
+    [
+     "piept.",
+     0.99,
+     1.38
+    ],
+    [
+     "Sie",
+     1.63,
+     1.79
+    ],
+    [
+     "nimmt",
+     1.79,
+     2.14
+    ],
+    [
+     "die",
+     2.19,
+     2.27
+    ],
+    [
+     "Batterie",
+     2.27,
+     2.82
+    ],
+    [
+     "heraus.",
+     2.83,
+     3.327
+    ]
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "cap": "Drei Uhr nachts. Ein Ton, alle vierzig Sekunden.",
+   "say": "Drei Uhr nachts. Ein Ton, alle vierzig Sekunden.",
+   "score": 1.0,
+   "asr": "3 Uhr nachts, ein Ton, alle 40 Sekunden.",
+   "emph": [],
+   "start": 3.977,
+   "end": 7.325,
+   "words": [
+    [
+     "Drei",
+     4.047,
+     4.207
+    ],
+    [
+     "Uhr",
+     4.207,
+     4.517
+    ],
+    [
+     "nachts.",
+     4.527,
+     4.837
+    ],
+    [
+     "Ein",
+     5.167,
+     5.397
+    ],
+    [
+     "Ton,",
+     5.407,
+     5.797
+    ],
+    [
+     "alle",
+     6.047,
+     6.297
+    ],
+    [
+     "vierzig",
+     6.447,
+     6.637
+    ],
+    [
+     "Sekunden.",
+     6.847,
+     7.325
+    ]
+   ]
+  },
+  {
+   "id": "a2",
+   "scene": 1,
+   "cap": "Sie steigt auf den Stuhl. Klick. Endlich Ruhe.",
+   "say": "Sie steigt auf den Stuhl. Klick. Endlich Ruhe.",
+   "score": 1.0,
+   "asr": "Sie steigt auf den Stuhl. Klick. Endlich Ruhe.",
+   "emph": [],
+   "start": 7.575,
+   "end": 11.248,
+   "words": [
+    [
+     "Sie",
+     7.575,
+     7.715
+    ],
+    [
+     "steigt",
+     7.805,
+     8.275
+    ],
+    [
+     "auf",
+     8.285,
+     8.515
+    ],
+    [
+     "den",
+     8.525,
+     8.685
+    ],
+    [
+     "Stuhl.",
+     8.685,
+     9.155
+    ],
+    [
+     "Klick.",
+     9.405,
+     9.995
+    ],
+    [
+     "Endlich",
+     10.205,
+     10.765
+    ],
+    [
+     "Ruhe.",
+     10.765,
+     11.248
+    ]
+   ]
+  },
+  {
+   "id": "a3",
+   "scene": 1,
+   "cap": "„Morgen kaufe ich eine neue“, sagt sie.",
+   "say": "„Morgen kaufe ich eine neue“, sagt sie.",
+   "score": 1.0,
+   "asr": "Morgen kaufe ich eine neue, sagt sie.",
+   "emph": [],
+   "start": 11.698,
+   "end": 14.034,
+   "words": [
+    [
+     "„Morgen",
+     11.698,
+     12.051
+    ],
+    [
+     "kaufe",
+     12.088,
+     12.438
+    ],
+    [
+     "ich",
+     12.488,
+     12.648
+    ],
+    [
+     "eine",
+     12.648,
+     12.808
+    ],
+    [
+     "neue“,",
+     12.808,
+     13.158
+    ],
+    [
+     "sagt",
+     13.448,
+     13.678
+    ],
+    [
+     "sie.",
+     13.848,
+     14.033
+    ]
+   ]
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "cap": "Tag zwölf. Die leere Batterie liegt in der Schublade.",
+   "say": "Tag zwölf. Die leere Batterie liegt in der Schublade.",
+   "score": 1.0,
+   "asr": "Tag 12 Die leere Batterie liegt in der Schublade.",
+   "emph": [],
+   "start": 14.534,
+   "end": 18.852,
+   "words": [
+    [
+     "Tag",
+     14.534,
+     14.834
+    ],
+    [
+     "zwölf.",
+     15.323,
+     15.633
+    ],
+    [
+     "Die",
+     16.284,
+     16.514
+    ],
+    [
+     "leere",
+     16.523,
+     17.127
+    ],
+    [
+     "Batterie",
+     17.163,
+     17.634
+    ],
+    [
+     "liegt",
+     17.643,
+     17.803
+    ],
+    [
+     "in",
+     17.803,
+     17.884
+    ],
+    [
+     "der",
+     17.884,
+     18.044
+    ],
+    [
+     "Schublade.",
+     18.044,
+     18.852
+    ]
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "cap": "Tag neunzig. Sie schaut nicht einmal mehr hoch.",
+   "say": "Tag neunzig. Sie schaut nicht einmal mehr hoch.",
+   "score": 1.0,
+   "asr": "Tag 90. Sie schaut nicht einmal mehr hoch.",
+   "emph": [],
+   "start": 19.102,
+   "end": 22.034,
+   "words": [
+    [
+     "Tag",
+     19.102,
+     19.429
+    ],
+    [
+     "neunzig.",
+     19.572,
+     19.762
+    ],
+    [
+     "Sie",
+     20.212,
+     20.442
+    ],
+    [
+     "schaut",
+     20.452,
+     20.895
+    ],
+    [
+     "nicht",
+     20.932,
+     21.092
+    ],
+    [
+     "einmal",
+     21.092,
+     21.492
+    ],
+    [
+     "mehr",
+     21.492,
+     21.732
+    ],
+    [
+     "hoch.",
+     21.732,
+     22.034
+    ]
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "cap": "Tag zweihundert. In der Wand schmort ein Kabel.",
+   "say": "Tag zweihundert. In der Wand schmort ein Kabel.",
+   "score": 1.0,
+   "asr": "Tag 200 In der Wand schmort ein Kabel.",
+   "emph": [],
+   "start": 22.334,
+   "end": 25.129,
+   "words": [
+    [
+     "Tag",
+     22.334,
+     22.634
+    ],
+    [
+     "zweihundert.",
+     22.804,
+     23.194
+    ],
+    [
+     "In",
+     23.444,
+     23.594
+    ],
+    [
+     "der",
+     23.604,
+     23.764
+    ],
+    [
+     "Wand",
+     23.764,
+     24.084
+    ],
+    [
+     "schmort",
+     24.084,
+     24.554
+    ],
+    [
+     "ein",
+     24.564,
+     24.724
+    ],
+    [
+     "Kabel.",
+     24.724,
+     25.129
+    ]
+   ]
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "cap": "Ganz leise. Nichts piept. Sie schläft wunderbar.",
+   "say": "Ganz leise. Nichts piept. Sie schläft wunderbar.",
+   "score": 1.0,
+   "asr": "Ganz leise, nichts piept, sie schläft wunderbar.",
+   "emph": [],
+   "start": 25.479,
+   "end": 28.555,
+   "words": [
+    [
+     "Ganz",
+     25.479,
+     25.779
+    ],
+    [
+     "leise.",
+     25.789,
+     26.206
+    ],
+    [
+     "Nichts",
+     26.349,
+     26.659
+    ],
+    [
+     "piept.",
+     26.749,
+     27.139
+    ],
+    [
+     "Sie",
+     27.309,
+     27.469
+    ],
+    [
+     "schläft",
+     27.469,
+     27.899
+    ],
+    [
+     "wunderbar.",
+     27.949,
+     28.555
+    ]
+   ]
+  },
+  {
+   "id": "b5",
+   "scene": 2,
+   "cap": "Ihr Hund weckt sie. Hinter ihr brennt der Flur.",
+   "say": "Ihr Hund weckt sie. Hinter ihr brennt der Flur.",
+   "score": 1.0,
+   "asr": "Ihr Hund weckt sie, hinter ihr brennt der Flur.",
+   "emph": [],
+   "start": 29.355,
+   "end": 32.363,
+   "words": [
+    [
+     "Ihr",
+     29.355,
+     29.505
+    ],
+    [
+     "Hund",
+     29.505,
+     29.948
+    ],
+    [
+     "weckt",
+     29.985,
+     30.455
+    ],
+    [
+     "sie.",
+     30.465,
+     30.642
+    ],
+    [
+     "Hinter",
+     30.785,
+     31.105
+    ],
+    [
+     "ihr",
+     31.105,
+     31.335
+    ],
+    [
+     "brennt",
+     31.345,
+     31.735
+    ],
+    [
+     "der",
+     31.825,
+     31.985
+    ],
+    [
+     "Flur.",
+     31.985,
+     32.295
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "scene": 3,
+   "cap": "Im Frühling hat eine Freundin gefragt: „Geht es dir gut?“",
+   "say": "Im Frühling hat eine Freundin gefragt: „Geht es dir gut?“",
+   "score": 1.0,
+   "asr": "Im Frühling hat eine Freundin gefragt: Geht es dir gut?",
+   "emph": [],
+   "start": 33.113,
+   "end": 36.233,
+   "words": [
+    [
+     "Im",
+     33.113,
+     33.173
+    ],
+    [
+     "Frühling",
+     33.183,
+     33.743
+    ],
+    [
+     "hat",
+     33.743,
+     33.973
+    ],
+    [
+     "eine",
+     33.983,
+     34.143
+    ],
+    [
+     "Freundin",
+     34.143,
+     34.533
+    ],
+    [
+     "gefragt:",
+     34.543,
+     34.933
+    ],
+    [
+     "„Geht",
+     35.183,
+     35.493
+    ],
+    [
+     "es",
+     35.503,
+     35.653
+    ],
+    [
+     "dir",
+     35.663,
+     35.946
+    ],
+    [
+     "gut?“",
+     35.983,
+     36.233
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "scene": 3,
+   "cap": "Das hat sie genervt. Sie rief einfach nicht mehr zurück.",
+   "say": "Das hat sie genervt. Sie rief einfach nicht mehr zurück.",
+   "score": 1.0,
+   "asr": "Das hat sie genervt, sie rief einfach nicht mehr zurück.",
+   "emph": [],
+   "start": 36.433,
+   "end": 39.337,
+   "words": [
+    [
+     "Das",
+     36.433,
+     36.493
+    ],
+    [
+     "hat",
+     36.503,
+     36.733
+    ],
+    [
+     "sie",
+     36.743,
+     36.903
+    ],
+    [
+     "genervt.",
+     36.903,
+     37.453
+    ],
+    [
+     "Sie",
+     37.623,
+     37.853
+    ],
+    [
+     "rief",
+     37.863,
+     38.253
+    ],
+    [
+     "einfach",
+     38.263,
+     38.503
+    ],
+    [
+     "nicht",
+     38.503,
+     38.743
+    ],
+    [
+     "mehr",
+     38.743,
+     38.903
+    ],
+    [
+     "zurück.",
+     38.903,
+     39.337
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "scene": 3,
+   "cap": "Klick. Endlich Ruhe.",
+   "say": "Klick. Endlich Ruhe.",
+   "score": 1.0,
+   "asr": "Klick. Endlich Ruhe.",
+   "emph": [],
+   "start": 39.637,
+   "end": 41.225,
+   "words": [
+    [
+     "Klick.",
+     39.637,
+     40.057
+    ],
+    [
+     "Endlich",
+     40.267,
+     40.827
+    ],
+    [
+     "Ruhe.",
+     40.827,
+     41.225
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "scene": 3,
+   "cap": "Abends raste ihr Herz. Sie stellte den Fernseher lauter.",
+   "say": "Abends raste ihr Herz. Sie stellte den Fernseher lauter.",
+   "score": 1.0,
+   "asr": "Abends raste ihr Herz, sie stellte den Fernseher lauter.",
+   "emph": [],
+   "start": 41.725,
+   "end": 44.787,
+   "words": [
+    [
+     "Abends",
+     41.725,
+     42.025
+    ],
+    [
+     "raste",
+     42.115,
+     42.465
+    ],
+    [
+     "ihr",
+     42.515,
+     42.675
+    ],
+    [
+     "Herz.",
+     42.675,
+     42.905
+    ],
+    [
+     "Sie",
+     43.075,
+     43.235
+    ],
+    [
+     "stellte",
+     43.235,
+     43.635
+    ],
+    [
+     "den",
+     43.635,
+     43.795
+    ],
+    [
+     "Fernseher",
+     43.795,
+     44.435
+    ],
+    [
+     "lauter.",
+     44.435,
+     44.785
+    ]
+   ]
+  },
+  {
+   "id": "d1",
+   "scene": 4,
+   "cap": "Sie hat jeden Ton gehört.",
+   "say": "Sie hat jeden Ton gehört.",
+   "score": 1.0,
+   "asr": "Sie hat jeden Ton gehört.",
+   "emph": [],
+   "start": 45.287,
+   "end": 47.157,
+   "words": [
+    [
+     "Sie",
+     45.287,
+     45.48
+    ],
+    [
+     "hat",
+     45.597,
+     45.88
+    ],
+    [
+     "jeden",
+     45.917,
+     46.307
+    ],
+    [
+     "Ton",
+     46.317,
+     46.627
+    ],
+    [
+     "gehört.",
+     46.637,
+     47.157
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 5,
+   "cap": "Eigentlich war es nie ruhig. Du hast nur den Ton ausgemacht.",
+   "say": "Eigentlich war es nie ruhig. Du hast nur den Ton ausgemacht.",
+   "score": 1.0,
+   "asr": "Eigentlich war es nie ruhig, du hast nur den Ton ausgemacht.",
+   "emph": [],
+   "start": 47.857,
+   "end": 51.252,
+   "words": [
+    [
+     "Eigentlich",
+     47.857,
+     48.407
+    ],
+    [
+     "war",
+     48.407,
+     48.567
+    ],
+    [
+     "es",
+     48.567,
+     48.717
+    ],
+    [
+     "nie",
+     48.727,
+     48.957
+    ],
+    [
+     "ruhig.",
+     48.967,
+     49.397
+    ],
+    [
+     "Du",
+     49.527,
+     49.677
+    ],
+    [
+     "hast",
+     49.687,
+     49.927
+    ],
+    [
+     "nur",
+     49.927,
+     50.087
+    ],
+    [
+     "den",
+     50.087,
+     50.317
+    ],
+    [
+     "Ton",
+     50.327,
+     50.637
+    ],
+    [
+     "ausgemacht.",
+     50.647,
+     51.252
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "scene": 6,
+   "cap": "Wen hast du abgestellt, weil er recht hatte?",
+   "say": "Wen hast du abgestellt, weil er recht hatte?",
+   "score": 1.0,
+   "asr": "Wen hast du abgestellt, weil er recht hatte?",
+   "emph": [],
+   "start": 51.902,
+   "end": 53.967,
+   "words": [
+    [
+     "Wen",
+     51.902,
+     52.042
+    ],
+    [
+     "hast",
+     52.052,
+     52.292
+    ],
+    [
+     "du",
+     52.292,
+     52.442
+    ],
+    [
+     "abgestellt,",
+     52.452,
+     52.922
+    ],
+    [
+     "weil",
+     53.092,
+     53.252
+    ],
+    [
+     "er",
+     53.252,
+     53.402
+    ],
+    [
+     "recht",
+     53.412,
+     53.652
+    ],
+    [
+     "hatte?",
+     53.652,
+     53.967
+    ]
+   ]
+  }
+ ]
+};

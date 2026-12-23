@@ -1,17 +1,17 @@
 # Graph Report - ANATOMIQ  (2026-12-23)
 
 ## Corpus Check
-- 331 files · ~541,204 words
+- 344 files · ~556,667 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 4 file(s) not represented in the graph (top: (none) 2, .otf 2)
 
 ## Summary
-- 2749 nodes · 4115 edges · 228 communities (160 shown, 68 thin omitted)
-- Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 51 edges (avg confidence: 0.85)
+- 2824 nodes · 4181 edges · 241 communities (167 shown, 74 thin omitted)
+- Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 55 edges (avg confidence: 0.85)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `a0909980`
+- Built from commit: `27dba848`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -228,9 +228,21 @@
 - Folge 28: Zwei Teller
 - folge27/schnitt.js
 - folge28/schnitt.js
+- folge29/szenen.js
+- folge31/szenen.js
+- folge30/szenen.js
+- Folge 32: Der Leopard und der Skorpion
+- Folge 29: Das Krokodil ohne Zähne
+- Folge 30: Die rote Tür
+- Folge 31: Der Bär und das Reh
+- folge30/schnitt.js
+- folge32/szenen.js
+- folge29/schnitt.js
+- folge31/schnitt.js
+- folge32/schnitt.js
 
 ## God Nodes (most connected - your core abstractions)
-1. `Weitere Geschichten (ab Folge 16)` - 14 edges
+1. `Weitere Geschichten (ab Folge 16)` - 18 edges
 2. `el()` - 14 edges
 3. `el()` - 14 edges
 4. `el()` - 14 edges
@@ -256,7 +268,7 @@
 ## Import Cycles
 - None detected.
 
-## Communities (228 total, 68 thin omitted)
+## Communities (241 total, 74 thin omitted)
 
 ### Community 0 - "main.mjs"
 Cohesion: 0.11
@@ -839,8 +851,8 @@ Cohesion: 0.29
 Nodes (4): DU, ERM, SIE, SZENEN
 
 ### Community 198 - "Weitere Geschichten (ab Folge 16)"
-Cohesion: 0.40
-Nodes (5): Bildunterschrift, Folge 17: Der zwölfte Zettel, Hooks, Skript mit Satzprüfung, Themenprüfung
+Cohesion: 0.29
+Nodes (6): Bildunterschrift, Folge 17: Der zwölfte Zettel, Hooks, Skript mit Satzprüfung, Themenprüfung, Weitere Geschichten (ab Folge 16)
 
 ### Community 199 - "Folge 16: Die Stimme am Gleis"
 Cohesion: 0.33
@@ -875,8 +887,8 @@ Cohesion: 0.40
 Nodes (5): Bildunterschrift, Folge 19: Der Rauchmelder, Hooks, Skript mit Satzprüfung, Themenprüfung
 
 ### Community 207 - "Folge 20: Entschuldigung"
-Cohesion: 0.29
-Nodes (6): Bildunterschrift, Folge 20: Entschuldigung, Hooks, Skript mit Satzprüfung, Themenprüfung, Weitere Geschichten (ab Folge 16)
+Cohesion: 0.40
+Nodes (5): Bildunterschrift, Folge 20: Entschuldigung, Hooks, Skript mit Satzprüfung, Themenprüfung
 
 ### Community 208 - "Folge 23: Der Brief in der Schublade"
 Cohesion: 0.40
@@ -898,25 +910,53 @@ Nodes (6): Bildunterschrift, Folge 27: Der Wal, der anders klingt, Hooks, Quelle
 Cohesion: 0.40
 Nodes (5): Bildunterschrift, Folge 28: Zwei Teller, Hooks, Skript mit Satzprüfung, Themenprüfung
 
+### Community 228 - "folge29/szenen.js"
+Cohesion: 0.25
+Nodes (3): DU, KOLL, SZENEN
+
+### Community 229 - "folge31/szenen.js"
+Cohesion: 0.25
+Nodes (3): ER, SIE, SZENEN
+
+### Community 232 - "Folge 32: Der Leopard und der Skorpion"
+Cohesion: 0.33
+Nodes (6): Bildunterschrift, Folge 32: Der Leopard und der Skorpion, Hooks, Quellen, Skript mit Satzprüfung, Themenprüfung
+
+### Community 233 - "Folge 29: Das Krokodil ohne Zähne"
+Cohesion: 0.33
+Nodes (6): Bildunterschrift, Folge 29: Das Krokodil ohne Zähne, Hooks, Quellen, Skript mit Satzprüfung, Themenprüfung
+
+### Community 234 - "Folge 30: Die rote Tür"
+Cohesion: 0.33
+Nodes (6): Bildunterschrift, Folge 30: Die rote Tür, Hooks, Quellen, Skript mit Satzprüfung, Themenprüfung
+
+### Community 235 - "Folge 31: Der Bär und das Reh"
+Cohesion: 0.33
+Nodes (6): Bildunterschrift, Folge 31: Der Bär und das Reh, Hooks, Quellen, Skript mit Satzprüfung, Themenprüfung
+
+### Community 236 - "folge30/schnitt.js"
+Cohesion: 0.40
+Nodes (3): FA, FOLGE, N
+
 ## Knowledge Gaps
 - **9 isolated node(s):** `HF_HOME`, `OMNIVOICE_ANALYTICS_DISABLED`, `OMNIVOICE_DATA_DIR`, `OMNIVOICE_DEVICE`, `OMNIVOICE_DIAGNOSTICS_DISABLED` (+4 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 1548 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **68 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 1610 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **74 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `check_dossier()` connect `check_dossiers.py` to `re`?**
-  _High betweenness centrality (0.000) - this node is a cross-community bridge._
+- **Why does `Weitere Geschichten (ab Folge 16)` connect `Weitere Geschichten (ab Folge 16)` to `Folge 16: Die Stimme am Gleis`, `Folge 18: Die Mutter im Dunkeln`, `Folge 21: Im All`, `Folge 22: Der Kompass`, `Folge 24: Der längste Lauf`, `Folge 25: Der Arzt mit der Schüssel`, `Folge 26: Elf Tage Luft`, `Folge 19: Der Rauchmelder`, `Folge 20: Entschuldigung`, `Folge 23: Der Brief in der Schublade`, `Folge 27: Der Wal, der anders klingt`, `Folge 28: Zwei Teller`, `Folge 32: Der Leopard und der Skorpion`, `Folge 29: Das Krokodil ohne Zähne`, `Folge 30: Die rote Tür`, `Folge 31: Der Bär und das Reh`?**
+  _High betweenness centrality (0.002) - this node is a cross-community bridge._
 - **What connects `HF_HOME`, `OMNIVOICE_ANALYTICS_DISABLED`, `OMNIVOICE_DATA_DIR` to the rest of the system?**
   _9 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `main.mjs` be split into smaller, more focused modules?**
   _Cohesion score 0.1054421768707483 - nodes in this community are weakly interconnected._
+- **Why does `Folge 29: Das Krokodil ohne Zähne` connect `Folge 29: Das Krokodil ohne Zähne` to `Weitere Geschichten (ab Folge 16)`?**
+  _High betweenness centrality (0.001) - this node is a cross-community bridge._
 - **Should `main_check.mjs` be split into smaller, more focused modules?**
   _Cohesion score 0.1054421768707483 - nodes in this community are weakly interconnected._
 - **Should `anabolika/web/kit.js` be split into smaller, more focused modules?**
   _Cohesion score 0.06747638326585695 - nodes in this community are weakly interconnected._
 - **Should `ref_playwright` be split into smaller, more focused modules?**
   _Cohesion score 0.06685633001422475 - nodes in this community are weakly interconnected._
-- **Should `anabolika/web/lib.js` be split into smaller, more focused modules?**
-  _Cohesion score 0.1411764705882353 - nodes in this community are weakly interconnected._

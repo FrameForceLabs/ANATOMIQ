@@ -806,3 +806,259 @@ Drei Jahre lang deckt sie abends zwei Teller. Dann räumt sie einen weg.
 Nach wem hat dich lange niemand mehr gefragt?
 
 `#eigentlich #psychologie #trauer #familie #vermissen`
+
+## Folge 29: Das Krokodil ohne Zähne
+
+**Säule:** 1 (Wissen gegen Handeln)  
+**Roter Faden im Bild:** Monate, 1 bis 6, erst in der Höhle, dann im Büro
+
+### Themenprüfung
+
+1. **Sichtbare Szene:** Ein zahnloses Krokodil lässt sich von einer ganzen Höhle Frösche füttern.
+2. **Widerspruch:** Alle sehen das leere Maul, alle gehorchen.
+3. **Falsche Erklärung:** Die anderen glauben wohl daran, also stimmt es.
+4. **Verborgene Wahrheit:** Jeder zweifelt, und jeder denkt, er sei der Einzige.
+5. **Alltagsspiegel:** Ein Plan im Meeting, der nicht funktioniert. Alle nicken.
+6. **Endfrage:** Was sehen alle, aber keiner sagt es laut?
+
+### Quellen
+
+- Wunschgeschichte des Nutzers, eine Fabel: [eigene Fassung](https://www.simplypsychology.org/pluralistic-ignorance.html)
+- Begriff: Fast alle zweifeln still und glauben, die anderen seien einverstanden (Prentice und Miller): [Stanford](https://www.gsb.stanford.edu/index%2Ephp/faculty-research/publications/pluralistic-ignorance-perpetuation-social-norms-unwitting-actors)
+
+### Hooks
+
+| Hook | Bild | Widerspruch | Betroffenheit | Warum | Kürze | Summe |
+|---|---|---|---|---|---|---|
+| **Das Krokodil hat keine Zähne. Trotzdem bringen ihm alle Futter.** | 5 | 5 | 5 | 4 | 5 | 24 |
+| Hundert Frösche. Ein zahnloses Maul. Keiner sagt etwas. | 5 | 4 | 4 | 4 | 4 | 21 |
+| Jeder sieht es. Jeder bringt trotzdem Fisch. | 4 | 4 | 4 | 4 | 5 | 21 |
+| Der kleinste Frosch sagt den Satz, den alle denken. | 4 | 4 | 4 | 4 | 4 | 20 |
+| Alle nicken. Alle wissen, dass es falsch ist. | 3 | 5 | 5 | 4 | 5 | 22 |
+| Monatelang füttern sie das, wovor sie Angst haben. | 4 | 4 | 4 | 4 | 4 | 20 |
+| Das Maul ist leer. Die Angst ist voll. | 4 | 4 | 3 | 4 | 5 | 20 |
+| Sie hätten nur einmal laut lachen müssen. | 3 | 4 | 4 | 4 | 4 | 19 |
+| Ein Satz hätte gereicht. Er kam zu spät. | 2 | 5 | 4 | 5 | 5 | 21 |
+| Keine Zähne. Und alle rennen. | 5 | 4 | 3 | 4 | 5 | 21 |
+
+### Skript mit Satzprüfung
+
+| Satz | Beantwortet | Öffnet |
+|---|---|---|
+| Das Krokodil hat keine Zähne. Trotzdem bringen ihm alle Futter. | Was passiert hier? | Warum gehorchen sie? |
+| Es fällt in eine Höhle voller Frösche. | So beginnt es. | Was passiert beim Sturz? |
+| Beim Aufprall brechen alle Zähne ab. | Es kann nicht mehr beißen. | Was macht es jetzt? |
+| „Bringt mir Fisch“, sagt es. Und alle rennen. | Es tut so, als wäre nichts. | Merkt das keiner? |
+| Monat eins. Jeder Frosch sieht das leere Maul. | Doch, jeder. | Warum sagt keiner etwas? |
+| Keiner sagt etwas. Die anderen bringen ja auch Fisch. | Weil die anderen mitmachen. | Wie lange geht das? |
+| Monat sechs. Der kleinste Frosch bleibt stehen. | Sechs Monate. | Was macht er? |
+| „Das hat ja gar keine Zähne.“ | Er sagt es laut. | Wie reagieren die anderen? |
+| Alle nicken. Alle haben es die ganze Zeit gewusst. | Sie wussten es. | Ist jetzt alles gut? |
+| Da macht das Krokodil langsam das Maul auf. | Nein. | Was ist darin? |
+| Die Zähne sind nachgewachsen. | Neue Zähne. | Und bei mir? |
+| Montag, neun Uhr. Auf der Folie steht ein Plan. | Ein Meeting. | Was stimmt damit nicht? |
+| Alle sehen, dass er nicht funktioniert. Alle nicken. | Er geht nicht auf. | Was wird daraus? |
+| Sechs Monate später ist das kleine Problem riesig. | Es wächst Zähne. | Wie nennt man das? |
+| Das heißt pluralistische Ignoranz. Jeder zweifelt. Jeder denkt, nur er. | Alle schweigen aus demselben Grund. | Was heißt das für mich? |
+| Eigentlich warst du mit dem Gedanken nie allein. | Die anderen denken es auch. | Wo ist das bei mir so? |
+| Was sehen alle, aber keiner sagt es laut? | – | Persönliche Endfrage |
+
+### Bildunterschrift
+
+Hundert Frösche sehen das leere Maul. Und alle bringen weiter Fisch.
+
+Was sehen bei dir alle, aber keiner sagt es laut?
+
+`#eigentlich #psychologie #arbeit #gruppenzwang #fabel`
+
+## Folge 30: Die rote Tür
+
+**Säule:** 1 (Wissen gegen Handeln)  
+**Roter Faden im Bild:** Tauben, 12 bis 0
+
+### Themenprüfung
+
+1. **Sichtbare Szene:** Eine alte Katze liegt vor einer roten Tür und verrät nicht, was dahinter ist.
+2. **Widerspruch:** Je mehr verschwinden, desto mehr wollen hinein.
+3. **Falsche Erklärung:** Die Tauben sind dumm.
+4. **Verborgene Wahrheit:** Nicht zu wissen hält man schlechter aus als die Gefahr.
+5. **Alltagsspiegel:** Ein fremdes Handy leuchtet auf dem Tisch auf.
+6. **Endfrage:** Was musstest du wissen, obwohl du es besser nicht wüsstest?
+
+### Quellen
+
+- Wunschgeschichte des Nutzers, eine Fabel; der Versuch mit den Stiften ist echt (Hsee und Ruan 2016): [Chicago Booth Review](https://www.chicagobooth.edu/review/why-curiosity-gets-better-us)
+- Im Schnitt rund fünf Stifte mit ungewissem Ausgang gedrückt, deutlich weniger bei bekanntem Ausgang: [Psychological Science](https://journals.sagepub.com/doi/10.1177/0956797616631733)
+
+### Hooks
+
+| Hook | Bild | Widerspruch | Betroffenheit | Warum | Kürze | Summe |
+|---|---|---|---|---|---|---|
+| **Die Katze kann nicht mehr jagen. Also kommen die Tauben zu ihr.** | 5 | 5 | 4 | 4 | 5 | 23 |
+| Eine rote Tür. Zwölf Tauben. Keine kommt zurück. | 5 | 4 | 3 | 4 | 5 | 21 |
+| „Das darf ich euch nicht sagen.“ Mehr braucht sie nicht. | 4 | 4 | 4 | 4 | 5 | 21 |
+| Sie wissen, dass es gefährlich ist. Sie gehen hinein. | 3 | 5 | 5 | 4 | 4 | 21 |
+| Vor der Tür liegen Federn. Die nächste klopft. | 5 | 4 | 3 | 4 | 4 | 20 |
+| Die Katze steht nie auf. Sie wird trotzdem satt. | 4 | 5 | 3 | 4 | 4 | 20 |
+| Ein Geheimnis fängt mehr als jede Kralle. | 3 | 4 | 4 | 4 | 4 | 19 |
+| Nur kurz schauen, denkt die Taube. | 4 | 3 | 5 | 4 | 5 | 21 |
+| Das Handy leuchtet. Du weißt, du solltest nicht. | 4 | 4 | 5 | 4 | 4 | 21 |
+| Ehrlich, du hättest auch geschaut. | 3 | 4 | 5 | 4 | 5 | 21 |
+
+### Skript mit Satzprüfung
+
+| Satz | Beantwortet | Öffnet |
+|---|---|---|
+| Die Katze kann nicht mehr jagen. Also kommen die Tauben zu ihr. | Was passiert hier? | Warum kommen sie freiwillig? |
+| Sie ist alt. Sie ist vom Dach gefallen. | Darum jagt sie nicht mehr. | Was tut sie stattdessen? |
+| Jetzt liegt sie vor einer roten Tür. | Sie wartet. | Was ist hinter der Tür? |
+| „Was ist dahinter?“, fragen die Tauben. | Das fragen alle. | Was antwortet sie? |
+| „Das darf ich euch nicht sagen.“ | Nichts. Genau das wirkt. | Was machen die Tauben? |
+| In der ersten Nacht geht eine hinein. Nur kurz schauen. | Eine schaut nach. | Kommt sie zurück? |
+| Sie kommt nicht zurück. | Nein. | Sind die anderen jetzt gewarnt? |
+| Jetzt wollen es die anderen erst recht wissen. | Im Gegenteil. | Wie viele gehen? |
+| Nacht für Nacht geht eine. Immer allein. | Eine nach der anderen. | Wie endet das? |
+| Am Ende liegen vor der Tür nur noch Federn. | Alle weg. | Würde ich das auch tun? |
+| In einem Versuch liegen Stifte. Manche geben einen Stromschlag. | Das wurde getestet. | Welche nehmen die Leute? |
+| Am liebsten drücken die Leute die, bei denen sie es nicht wissen. | Die ungewissen. | Wie nennt man das? |
+| Das heißt Pandora Effekt. | Neugier trotz Gefahr. | Und im Alltag? |
+| Ein fremdes Handy leuchtet auf. Du weißt, es kann wehtun. | Ich kenne das. | Lese ich es? |
+| Du liest es trotzdem. | Ja. | Warum? |
+| Eigentlich wolltest du es nie wissen. Du wolltest nur nicht mehr rätseln. | Das Rätseln tut auch weh. | Bin ich damit allein? |
+| Ehrlich, du hättest auch geschaut. | Nein, fast jeder. | Wann war das bei mir? |
+| Was musstest du wissen, obwohl du es besser nicht wüsstest? | – | Persönliche Endfrage |
+
+### Bildunterschrift
+
+Zwölf Tauben. Eine Tür. Und eine Katze, die nur sagt: Das darf ich euch nicht verraten.
+
+Hättest du nachgeschaut? Sei ehrlich.
+
+`#eigentlich #psychologie #neugier #geheimnis #fabel`
+
+## Folge 31: Der Bär und das Reh
+
+**Säule:** 2 (Nähe gegen Schutz)  
+**Roter Faden im Bild:** Runden, 1 bis 3: Schmerz, Pflege, Flucht, Rückkehr
+
+### Themenprüfung
+
+1. **Sichtbare Szene:** Ein Bär bricht einem Reh das Bein und pflegt es danach.
+2. **Widerspruch:** Der Trost kommt von dem, der verletzt.
+3. **Falsche Erklärung:** Er meint es doch gut, er kümmert sich ja.
+4. **Verborgene Wahrheit:** Der Trost ist die Fessel, nicht der Schmerz.
+5. **Alltagsspiegel:** Erst Geschrei, dann Tränen, dann Blumen.
+6. **Endfrage:** Wer tut dir weh und tröstet dich danach?
+
+### Quellen
+
+- Wunschgeschichte des Nutzers, eine Fabel; Begriff traumatische Bindung (Dutton und Painter 1993): [OJP](https://www.ojp.gov/ncjrs/virtual-library/abstracts/emotional-attachments-abusive-relationships-test-traumatic-bonding)
+- Hilfetelefon Gewalt gegen Frauen 116 016, kostenlos, anonym, rund um die Uhr: [Bundesministerium](https://www.bmbfsfj.bund.de/bmbfsfj/themen/gleichstellung/frauen-vor-gewalt-schuetzen/hilfe-und-beratung-bei-gewalt-80640)
+
+### Hooks
+
+| Hook | Bild | Widerspruch | Betroffenheit | Warum | Kürze | Summe |
+|---|---|---|---|---|---|---|
+| **Er bricht ihr das Bein. Danach versorgt nur er sie.** | 5 | 5 | 5 | 4 | 5 | 24 |
+| Er bringt ihr Beeren. Er hat ihr das Bein gebrochen. | 5 | 5 | 4 | 4 | 4 | 22 |
+| Das Bein heilt. Sie kommt trotzdem zurück. | 4 | 5 | 4 | 4 | 5 | 22 |
+| Dreimal läuft sie weg. Dreimal kommt sie wieder. | 4 | 4 | 5 | 4 | 5 | 22 |
+| Nachts hält er sie warm. Morgens hat sie Angst. | 4 | 5 | 5 | 4 | 4 | 22 |
+| Ohne mich wärst du tot, sagt der Bär. | 4 | 4 | 5 | 3 | 4 | 20 |
+| Die Tür ist offen. Sie bleibt liegen. | 4 | 4 | 4 | 4 | 5 | 21 |
+| Erst der Schlag. Dann die Blumen. | 4 | 5 | 5 | 4 | 5 | 23 |
+| Am Ende tröstet sie ihn. | 3 | 5 | 5 | 5 | 5 | 23 |
+| Im Winter gibt es keine Beeren mehr. | 4 | 3 | 3 | 4 | 5 | 19 |
+
+### Skript mit Satzprüfung
+
+| Satz | Beantwortet | Öffnet |
+|---|---|---|
+| Er bricht ihr das Bein. Danach versorgt nur er sie. | Was passiert hier? | Warum tut er das? |
+| Der Bär trägt das Reh in seine Höhle. | Er nimmt sie mit. | Ist er grausam zu ihr? |
+| Er bringt Beeren. Nachts hält er sie warm. | Nein, er ist lieb. | Was sagt er dazu? |
+| „Ohne mich wärst du tot“, sagt er. | Er macht sich zum Retter. | Bleibt sie? |
+| Das Bein heilt. Sie läuft zurück zu ihrer Familie. | Nein, sie geht. | Ist sie jetzt frei? |
+| Aber dort kann sie nachts nicht schlafen. | Nicht ganz. | Was macht sie? |
+| Also geht sie zurück. Nur für eine Nacht. | Sie kehrt um. | Was macht der Bär? |
+| Wieder bricht das Bein. Wieder bringt er Beeren. | Dasselbe noch einmal. | Wie oft geht das? |
+| Dreimal läuft sie weg. Dreimal kommt sie wieder. | Immer wieder. | Wie endet es? |
+| Dann kommt der Winter. Es gibt keine Beeren mehr. | Mit Hunger. | Wovon lebt der Bär jetzt? |
+| In der Höhle leuchten zwei rote Augen. | Sie versteht es. | Gibt es das bei Menschen? |
+| Er schreit sie an. Dann weint er. Dann kommen Blumen. | Ja. | Und was macht sie? |
+| Am Ende tröstet sie ihn. | Sie tröstet den, der verletzt. | Wie nennt man das? |
+| Das heißt traumatische Bindung. Schmerz und Trost kommen von derselben Hand. | Der Trost bindet. | Warum gehe ich nicht einfach? |
+| Eigentlich bleibst du nicht wegen der guten Tage. | Es liegt nicht am Guten. | Woran dann? |
+| Du bleibst, weil nur er den Schmerz wegnimmt, den er macht. | Am Trost nach dem Schmerz. | Wer ist das bei mir? |
+| Wer tut dir weh und tröstet dich danach? | – | Persönliche Endfrage |
+
+### Bildunterschrift
+
+Er bricht ihr das Bein und bringt ihr danach Beeren. Und sie nennt es Fürsorge.
+
+Wer tut dir weh und tröstet dich danach? Hilfe, kostenlos und anonym, rund um die Uhr: 116 016.
+
+`#eigentlich #psychologie #traumabonding #toxischebeziehung #fabel`
+
+## Folge 32: Der Leopard und der Skorpion
+
+**Säule:** 3 (Fremde Stimme im eigenen Kopf)  
+**Roter Faden im Bild:** Tage, 1 bis 3
+
+### Themenprüfung
+
+1. **Sichtbare Szene:** Ein winziger Skorpion sticht einen Leoparden und sagt ihm drei Tage voraus.
+2. **Widerspruch:** Es war kein Gift im Stich, er stirbt trotzdem.
+3. **Falsche Erklärung:** Das Gift bringt ihn um.
+4. **Verborgene Wahrheit:** Der Satz bringt ihn um, nicht der Stich.
+5. **Alltagsspiegel:** Beipackzettel gelesen, danach klopft das Herz.
+6. **Endfrage:** Welchen Satz glaubt dein Körper schon?
+
+### Quellen
+
+- Wunschgeschichte des Nutzers, eine Fabel; Beschwerden durch Erwartung sind gemessen (SAMSON Studie, 60 Teilnehmende): [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8453640)
+- Beschwerden unter Scheintabletten fast so stark wie unter dem echten Mittel: [British Heart Foundation](https://www.bhf.org.uk/what-we-do/news-from-the-bhf/news-archive/2020/november/no-difference-in-side-effects-with-a-statin-or-dummy-pill)
+
+### Hooks
+
+| Hook | Bild | Widerspruch | Betroffenheit | Warum | Kürze | Summe |
+|---|---|---|---|---|---|---|
+| **Der Skorpion hat gar kein Gift. Der Leopard stirbt trotzdem pünktlich.** | 5 | 5 | 4 | 4 | 4 | 22 |
+| Du hast noch drei Tage, sagt der Skorpion. | 4 | 5 | 4 | 4 | 4 | 21 |
+| Er lacht. Am nächsten Tag lacht er nicht mehr. | 4 | 4 | 4 | 4 | 5 | 21 |
+| Drei Tage. Kein Gift. Ein toter Leopard. | 4 | 5 | 3 | 4 | 5 | 21 |
+| Die Zebras kommen und verabschieden sich. | 5 | 4 | 3 | 4 | 5 | 21 |
+| Ein Satz sticht tiefer als der Stachel. | 3 | 4 | 4 | 5 | 4 | 20 |
+| Sein Bein wird taub. In ihm ist nichts. | 4 | 5 | 4 | 4 | 4 | 21 |
+| Du liest den Zettel. Eine Stunde später klopft dein Herz. | 4 | 5 | 5 | 4 | 4 | 22 |
+| Er stirbt genau zur Uhrzeit, die ihm einer sagt. | 4 | 5 | 4 | 4 | 4 | 21 |
+| Der Stachel war leer. Der Satz nicht. | 4 | 4 | 3 | 4 | 5 | 20 |
+
+### Skript mit Satzprüfung
+
+| Satz | Beantwortet | Öffnet |
+|---|---|---|
+| Der Skorpion hat gar kein Gift. Der Leopard stirbt trotzdem pünktlich. | Was passiert hier? | Wie kann das sein? |
+| Am Wasserloch sticht ihn ein winziger Skorpion. | Ein kleiner Stich. | Und dann? |
+| „Du hast noch drei Tage“, sagt er. | Er sagt es voraus. | Glaubt der Leopard das? |
+| Der Leopard lacht. Der Skorpion ist kleiner als seine Kralle. | Nein, erst nicht. | Bleibt das so? |
+| Tag eins. Sein Bein wird taub. Er lacht nicht mehr. | Nein. | Wird es schlimmer? |
+| Tag zwei. Sein Herz rast. Er kann kaum stehen. | Ja. | Merken es die anderen? |
+| Die Zebras kommen und verabschieden sich. | Alle glauben es. | Stirbt er wirklich? |
+| Tag drei. Er legt sich ans Wasser und wartet. | Er wartet darauf. | Kommt es so? |
+| Die Sonne geht unter. Er atmet nicht mehr. | Pünktlich. | Woran ist er gestorben? |
+| Im Stachel war nichts. Nur im Satz. | Am Satz. | Gibt es das bei Menschen? |
+| Du liest einen Beipackzettel. Schwindel. Herzklopfen. | Ich kenne das. | Was passiert dann? |
+| Eine Stunde später hörst du in dich hinein. | Ich suche danach. | Finde ich etwas? |
+| Da ist es. Dein Herz klopft wirklich. | Ja. | Bilde ich mir das ein? |
+| Das heißt Nocebo Effekt. Schon die Erwartung kann echte Beschwerden machen. | Nein, es ist echt. | Woher kommt es dann? |
+| Eigentlich hat dich nichts gestochen. Nur ein Satz. | Von einem Satz. | Welcher ist das bei mir? |
+| Welchen Satz glaubt dein Körper schon? | – | Persönliche Endfrage |
+
+### Bildunterschrift
+
+Ein winziger Stich, kein Gift, drei Tage. Am dritten legt sich der Leopard hin.
+
+Welchen Satz glaubt dein Körper schon? (Echte Nebenwirkungen gibt es natürlich auch: Medikamente nie ohne Arzt absetzen.)
+
+`#eigentlich #psychologie #nocebo #kopfsache #fabel`

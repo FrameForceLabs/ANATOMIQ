@@ -1,0 +1,113 @@
+{
+ "titel": "Die rote Tür",
+ "zeilen": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "text": "Die Katze kann nicht mehr jagen. Also kommen die Tauben zu ihr.",
+   "hold": 0.35
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "text": "Sie ist alt. Sie ist vom Dach gefallen.",
+   "hold": 0.2
+  },
+  {
+   "id": "a2",
+   "scene": 1,
+   "text": "Jetzt liegt sie vor einer roten Tür.",
+   "hold": 0.25
+  },
+  {
+   "id": "a3",
+   "scene": 1,
+   "text": "„Was ist dahinter?“, fragen die Tauben.",
+   "hold": 0.2
+  },
+  {
+   "id": "a4",
+   "scene": 1,
+   "text": "„Das darf ich euch nicht sagen.“",
+   "hold": 0.6
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "text": "In der ersten Nacht geht eine hinein. Nur kurz schauen.",
+   "hold": 0.4
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "text": "Sie kommt nicht zurück.",
+   "hold": 0.5
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "text": "Jetzt wollen es die anderen erst recht wissen.",
+   "hold": 0.25
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "text": "Nacht für Nacht geht eine. Immer allein.",
+   "hold": 0.35
+  },
+  {
+   "id": "b5",
+   "scene": 2,
+   "text": "Am Ende liegen vor der Tür nur noch Federn.",
+   "hold": 0.9
+  },
+  {
+   "id": "c1",
+   "scene": 3,
+   "text": "In einem Versuch liegen Stifte. Manche geben einen Stromschlag.",
+   "hold": 0.2
+  },
+  {
+   "id": "c2",
+   "scene": 3,
+   "text": "Am liebsten drücken die Leute die, bei denen sie es nicht wissen.",
+   "hold": 0.4
+  },
+  {
+   "id": "c3",
+   "scene": 3,
+   "text": "Das heißt Pandora Effekt.",
+   "hold": 0.35
+  },
+  {
+   "id": "d1",
+   "scene": 4,
+   "text": "Ein fremdes Handy leuchtet auf. Du weißt, es kann wehtun.",
+   "hold": 0.2
+  },
+  {
+   "id": "d2",
+   "scene": 4,
+   "text": "Du liest es trotzdem.",
+   "hold": 0.7
+  },
+  {
+   "id": "e1",
+   "scene": 5,
+   "text": "Eigentlich wolltest du es nie wissen. Du wolltest nur nicht mehr rätseln.",
+   "hold": 0.4
+  },
+  {
+   "id": "e2",
+   "scene": 5,
+   "text": "Ehrlich, du hättest auch geschaut.",
+   "hold": 0.35
+  },
+  {
+   "id": "k1",
+   "scene": 6,
+   "text": "Was musstest du wissen, obwohl du es besser nicht wüsstest?",
+   "hold": 0.5
+  }
+ ]
+}
