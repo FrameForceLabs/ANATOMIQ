@@ -1,1 +1,1045 @@
-window.TIMING={"total": 71.61000000000013, "segments": [{"id": "h1", "scene": 0, "text": "Die Säge hat sich nie bewegt. Trotzdem ist die Schlange tot.", "start": 0.1, "end": 4.2, "words": [["Die", 0.1, 0.355], ["Säge", 0.355, 0.665], ["hat", 0.665, 0.92], ["sich", 0.92, 1.23], ["nie", 1.23, 1.485], ["bewegt.", 1.485, 1.96], ["Trotzdem", 2.14, 2.67], ["ist", 2.67, 2.925], ["die", 2.925, 3.18], ["Schlange", 3.18, 3.71], ["tot.", 3.71, 4.02]]}, {"id": "a1", "scene": 1, "text": "Es beginnt mit einem winzigen Schnitt.", "start": 4.82, "end": 7.355, "words": [["Es", 4.82, 5.02], ["beginnt", 5.02, 5.495], ["mit", 5.495, 5.75], ["einem", 5.75, 6.115], ["winzigen", 6.115, 6.645], ["Schnitt.", 6.645, 7.175]]}, {"id": "a2", "scene": 1, "text": "Ein Tropfen Blut. Die Tür steht offen.", "start": 7.675000000000001, "end": 10.425000000000002, "words": [["Ein", 7.675, 7.93], ["Tropfen", 7.93, 8.405], ["Blut.", 8.405, 8.77], ["Die", 8.95, 9.205], ["Tür", 9.205, 9.46], ["steht", 9.46, 9.825], ["offen.", 9.825, 10.245]]}, {"id": "a3", "scene": 1, "text": "Sie könnte weiterkriechen. Sie dreht um.", "start": 10.845000000000002, "end": 13.670000000000005, "words": [["Sie", 10.845, 11.1], ["könnte", 11.1, 11.52], ["weiterkriechen.", 11.52, 12.435], ["Sie", 12.615, 12.87], ["dreht", 12.87, 13.235], ["um.", 13.235, 13.49]]}, {"id": "b1", "scene": 2, "text": "Sie beißt in das Blatt. Jetzt blutet auch ihr Maul.", "start": 14.290000000000004, "end": 17.860000000000007, "words": [["Sie", 14.29, 14.545], ["beißt", 14.545, 14.91], ["in", 14.91, 15.11], ["das", 15.11, 15.365], ["Blatt.", 15.365, 15.785], ["Jetzt", 15.965, 16.33], ["blutet", 16.33, 16.75], ["auch", 16.75, 17.06], ["ihr", 17.06, 17.315], ["Maul.", 17.315, 17.68]]}, {"id": "b2", "scene": 2, "text": "Für sie heißt das: Die Säge wehrt sich.", "start": 18.28000000000001, "end": 20.939999999999998, "words": [["Für", 18.28, 18.535], ["sie", 18.535, 18.79], ["heißt", 18.79, 19.155], ["das:", 19.155, 19.465], ["Die", 19.465, 19.72], ["Säge", 19.72, 20.03], ["wehrt", 20.03, 20.395], ["sich.", 20.395, 20.76]]}, {"id": "b3", "scene": 2, "text": "Also wickelt sie sich darum und drückt zu.", "start": 21.459999999999997, "end": 24.284999999999993, "words": [["Also", 21.46, 21.77], ["wickelt", 21.77, 22.245], ["sie", 22.245, 22.5], ["sich", 22.5, 22.81], ["darum", 22.81, 23.175], ["und", 23.175, 23.43], ["drückt", 23.43, 23.85], ["zu.", 23.85, 24.105]]}, {"id": "b4", "scene": 2, "text": "Je fester sie drückt, desto tiefer schneidet es.", "start": 24.754999999999992, "end": 27.909999999999993, "words": [["Je", 24.755, 24.955], ["fester", 24.955, 25.375], ["sie", 25.375, 25.63], ["drückt,", 25.63, 26.105], ["desto", 26.105, 26.47], ["tiefer", 26.47, 26.89], ["schneidet", 26.89, 27.475], ["es.", 27.475, 27.73]]}, {"id": "b5", "scene": 2, "text": "Je tiefer es schneidet, desto fester drückt sie.", "start": 28.229999999999993, "end": 31.384999999999994, "words": [["Je", 28.23, 28.43], ["tiefer", 28.43, 28.85], ["es", 28.85, 29.05], ["schneidet,", 29.05, 29.69], ["desto", 29.69, 30.055], ["fester", 30.055, 30.475], ["drückt", 30.475, 30.895], ["sie.", 30.895, 31.205]]}, {"id": "b6", "scene": 2, "text": "Die Säge liegt einfach nur da.", "start": 32.105, "end": 34.20000000000001, "words": [["Die", 32.105, 32.36], ["Säge", 32.36, 32.67], ["liegt", 32.67, 33.035], ["einfach", 33.035, 33.51], ["nur", 33.51, 33.765], ["da.", 33.765, 34.02]]}, {"id": "c1", "scene": 3, "text": "Ein Wildpferd tritt in einen Dorn und rennt los.", "start": 35.32000000000001, "end": 38.510000000000026, "words": [["Ein", 35.32, 35.575], ["Wildpferd", 35.575, 36.16], ["tritt", 36.16, 36.525], ["in", 36.525, 36.725], ["einen", 36.725, 37.09], ["Dorn", 37.09, 37.4], ["und", 37.4, 37.655], ["rennt", 37.655, 38.02], ["los.", 38.02, 38.33]]}, {"id": "c2", "scene": 3, "text": "Es rennt vor dem Schmerz davon, bis es zusammenbricht.", "start": 38.83000000000003, "end": 42.350000000000044, "words": [["Es", 38.83, 39.03], ["rennt", 39.03, 39.395], ["vor", 39.395, 39.65], ["dem", 39.65, 39.905], ["Schmerz", 39.905, 40.38], ["davon,", 40.38, 40.8], ["bis", 40.8, 41.055], ["es", 41.055, 41.255], ["zusammenbricht.", 41.255, 42.17]]}, {"id": "c3", "scene": 3, "text": "Der Dorn war klein. Das Rennen hat es umgebracht.", "start": 42.87000000000005, "end": 46.295000000000066, "words": [["Der", 42.87, 43.125], ["Dorn", 43.125, 43.435], ["war", 43.435, 43.69], ["klein.", 43.69, 44.11], ["Das", 44.29, 44.545], ["Rennen", 44.545, 44.965], ["hat", 44.965, 45.22], ["es", 45.22, 45.42], ["umgebracht.", 45.42, 46.115]]}, {"id": "d1", "scene": 4, "text": "Dreiundzwanzig Uhr. Unter deinem Bild steht ein Kommentar.", "start": 46.91500000000006, "end": 50.800000000000075, "words": [["Dreiundzwanzig", 46.915, 47.775], ["Uhr.", 47.775, 48.085], ["Unter", 48.265, 48.63], ["deinem", 48.63, 49.05], ["Bild", 49.05, 49.36], ["steht", 49.36, 49.725], ["ein", 49.725, 49.98], ["Kommentar.", 49.98, 50.62]]}, {"id": "d2", "scene": 4, "text": "Vier Wörter, von einem Fremden.", "start": 51.120000000000076, "end": 53.235000000000085, "words": [["Vier", 51.12, 51.43], ["Wörter,", 51.43, 51.905], ["von", 51.905, 52.16], ["einem", 52.16, 52.525], ["Fremden.", 52.525, 53.055]]}, {"id": "d3", "scene": 4, "text": "Du könntest das Handy weglegen. Du antwortest.", "start": 53.655000000000086, "end": 56.8450000000001, "words": [["Du", 53.655, 53.855], ["könntest", 53.855, 54.385], ["das", 54.385, 54.64], ["Handy", 54.64, 55.005], ["weglegen.", 55.005, 55.59], ["Du", 55.77, 55.97], ["antwortest.", 55.97, 56.665]]}, {"id": "d4", "scene": 4, "text": "Ein Uhr. Du liest seine Antwort zum neunten Mal.", "start": 57.4150000000001, "end": 60.78500000000012, "words": [["Ein", 57.415, 57.67], ["Uhr.", 57.67, 57.98], ["Du", 58.16, 58.36], ["liest", 58.36, 58.725], ["seine", 58.725, 59.09], ["Antwort", 59.09, 59.565], ["zum", 59.565, 59.82], ["neunten", 59.82, 60.295], ["Mal.", 60.295, 60.605]]}, {"id": "d5", "scene": 4, "text": "Drei Uhr. Er schläft längst. Du drückst noch zu.", "start": 61.155000000000115, "end": 64.70500000000013, "words": [["Drei", 61.155, 61.465], ["Uhr.", 61.465, 61.775], ["Er", 61.955, 62.155], ["schläft", 62.155, 62.63], ["längst.", 62.63, 63.105], ["Du", 63.285, 63.485], ["drückst", 63.485, 63.96], ["noch", 63.96, 64.27], ["zu.", 64.27, 64.525]]}, {"id": "e1", "scene": 5, "text": "Eigentlich hat er dich nur einmal geschnitten.", "start": 65.42500000000013, "end": 68.43500000000013, "words": [["Eigentlich", 65.425, 66.065], ["hat", 66.065, 66.32], ["er", 66.32, 66.52], ["dich", 66.52, 66.83], ["nur", 66.83, 67.085], ["einmal", 67.085, 67.505], ["geschnitten.", 67.505, 68.255]]}, {"id": "k1", "scene": 7, "text": "Welche Säge hältst du gerade fest?", "start": 69.25500000000012, "end": 71.39000000000013, "words": [["Welche", 69.255, 69.675], ["Säge", 69.675, 69.985], ["hältst", 69.985, 70.405], ["du", 70.405, 70.605], ["gerade", 70.605, 71.025], ["fest?", 71.025, 71.39]]}]};
+window.TIMING={
+ "total": 67.163,
+ "segments": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "cap": "Die Säge hat sich nie bewegt. Trotzdem ist die Schlange tot.",
+   "say": "Die Säge hat sich nie bewegt. Trotzdem ist die Schlange tot.",
+   "score": 1.0,
+   "asr": "Die Säge hat sich nie bewegt, trotzdem ist die Schlange tot.",
+   "emph": [],
+   "start": 0.12,
+   "end": 3.789,
+   "words": [
+    [
+     "Die",
+     0.12,
+     0.18
+    ],
+    [
+     "Säge",
+     0.19,
+     0.74
+    ],
+    [
+     "hat",
+     0.75,
+     0.98
+    ],
+    [
+     "sich",
+     0.99,
+     1.15
+    ],
+    [
+     "nie",
+     1.15,
+     1.38
+    ],
+    [
+     "bewegt.",
+     1.39,
+     1.86
+    ],
+    [
+     "Trotzdem",
+     2.11,
+     2.58
+    ],
+    [
+     "ist",
+     2.59,
+     2.75
+    ],
+    [
+     "die",
+     2.75,
+     2.91
+    ],
+    [
+     "Schlange",
+     2.91,
+     3.5
+    ],
+    [
+     "tot.",
+     3.55,
+     3.789
+    ]
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "cap": "Es beginnt mit einem winzigen Schnitt.",
+   "say": "Es beginnt mit einem winzigen Schnitt.",
+   "score": 1.0,
+   "asr": "Es beginnt mit einem winzigen Schnitt.",
+   "emph": [],
+   "start": 4.489,
+   "end": 6.581,
+   "words": [
+    [
+     "Es",
+     4.489,
+     4.549
+    ],
+    [
+     "beginnt",
+     4.639,
+     5.109
+    ],
+    [
+     "mit",
+     5.119,
+     5.349
+    ],
+    [
+     "einem",
+     5.359,
+     5.599
+    ],
+    [
+     "winzigen",
+     5.599,
+     6.159
+    ],
+    [
+     "Schnitt.",
+     6.159,
+     6.581
+    ]
+   ]
+  },
+  {
+   "id": "a2",
+   "scene": 1,
+   "cap": "Ein Tropfen Blut. Die Tür steht offen.",
+   "say": "Ein Tropfen Blut. Die Tür steht offen.",
+   "score": 1.0,
+   "asr": "Ein Tropfen Blut. Die Tür steht offen.",
+   "emph": [],
+   "start": 6.781,
+   "end": 9.731,
+   "words": [
+    [
+     "Ein",
+     6.781,
+     6.921
+    ],
+    [
+     "Tropfen",
+     6.931,
+     7.561
+    ],
+    [
+     "Blut.",
+     7.571,
+     8.041
+    ],
+    [
+     "Die",
+     8.211,
+     8.441
+    ],
+    [
+     "Tür",
+     8.451,
+     8.881
+    ],
+    [
+     "steht",
+     8.931,
+     9.321
+    ],
+    [
+     "offen.",
+     9.331,
+     9.731
+    ]
+   ]
+  },
+  {
+   "id": "a3",
+   "scene": 1,
+   "cap": "Sie könnte weiterkriechen. Sie dreht um.",
+   "say": "Sie könnte weiterkriechen. Sie dreht um.",
+   "score": 1.0,
+   "asr": "Sie könnte weiterkriechen. Sie dreht um.",
+   "emph": [],
+   "start": 10.031,
+   "end": 12.758,
+   "words": [
+    [
+     "Sie",
+     10.031,
+     10.304
+    ],
+    [
+     "könnte",
+     10.341,
+     10.741
+    ],
+    [
+     "weiterkriechen.",
+     10.741,
+     11.571
+    ],
+    [
+     "Sie",
+     11.781,
+     12.011
+    ],
+    [
+     "dreht",
+     12.021,
+     12.531
+    ],
+    [
+     "um.",
+     12.581,
+     12.757
+    ]
+   ]
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "cap": "Sie beißt in das Blatt. Jetzt blutet auch ihr Maul.",
+   "say": "Sie beißt in das Blatt. Jetzt blutet auch ihr Maul.",
+   "score": 1.0,
+   "asr": "Sie beißt in das Blatt, jetzt blutet auch ihr Maul.",
+   "emph": [],
+   "start": 13.458,
+   "end": 16.696,
+   "words": [
+    [
+     "Sie",
+     13.458,
+     13.651
+    ],
+    [
+     "beißt",
+     13.688,
+     14.158
+    ],
+    [
+     "in",
+     14.168,
+     14.318
+    ],
+    [
+     "das",
+     14.328,
+     14.488
+    ],
+    [
+     "Blatt.",
+     14.488,
+     14.878
+    ],
+    [
+     "Jetzt",
+     15.048,
+     15.288
+    ],
+    [
+     "blutet",
+     15.288,
+     15.918
+    ],
+    [
+     "auch",
+     15.928,
+     16.088
+    ],
+    [
+     "ihr",
+     16.088,
+     16.318
+    ],
+    [
+     "Maul.",
+     16.328,
+     16.697
+    ]
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "cap": "Für sie heißt das: Die Säge wehrt sich.",
+   "say": "Für sie heißt das: Die Säge wehrt sich.",
+   "score": 1.0,
+   "asr": "Für sie heißt das, die Säge wehrt sich.",
+   "emph": [],
+   "start": 16.996,
+   "end": 19.565,
+   "words": [
+    [
+     "Für",
+     16.996,
+     17.096
+    ],
+    [
+     "sie",
+     17.146,
+     17.306
+    ],
+    [
+     "heißt",
+     17.306,
+     17.616
+    ],
+    [
+     "das:",
+     17.626,
+     17.856
+    ],
+    [
+     "Die",
+     18.026,
+     18.309
+    ],
+    [
+     "Säge",
+     18.346,
+     18.776
+    ],
+    [
+     "wehrt",
+     18.826,
+     19.216
+    ],
+    [
+     "sich.",
+     19.306,
+     19.565
+    ]
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "cap": "Also wickelt sie sich darum und drückt zu.",
+   "say": "Also wickelt sie sich darum und drückt zu.",
+   "score": 1.0,
+   "asr": "Also wickelt sie sich darum und drückt zu.",
+   "emph": [],
+   "start": 19.965,
+   "end": 22.428,
+   "words": [
+    [
+     "Also",
+     19.965,
+     20.225
+    ],
+    [
+     "wickelt",
+     20.275,
+     20.835
+    ],
+    [
+     "sie",
+     20.835,
+     20.995
+    ],
+    [
+     "sich",
+     20.995,
+     21.155
+    ],
+    [
+     "darum",
+     21.155,
+     21.545
+    ],
+    [
+     "und",
+     21.555,
+     21.715
+    ],
+    [
+     "drückt",
+     21.715,
+     22.145
+    ],
+    [
+     "zu.",
+     22.195,
+     22.385
+    ]
+   ]
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "cap": "Je fester sie drückt, desto tiefer schneidet es.",
+   "say": "Je fester sie drückt, desto tiefer schneidet es.",
+   "score": 1.0,
+   "asr": "Je fester sie drückt, desto tiefer schneidet es.",
+   "emph": [],
+   "start": 22.778,
+   "end": 25.632,
+   "words": [
+    [
+     "Je",
+     22.778,
+     22.838
+    ],
+    [
+     "fester",
+     22.928,
+     23.408
+    ],
+    [
+     "sie",
+     23.408,
+     23.568
+    ],
+    [
+     "drückt,",
+     23.568,
+     23.918
+    ],
+    [
+     "desto",
+     24.048,
+     24.448
+    ],
+    [
+     "tiefer",
+     24.448,
+     24.848
+    ],
+    [
+     "schneidet",
+     24.848,
+     25.398
+    ],
+    [
+     "es.",
+     25.408,
+     25.598
+    ]
+   ]
+  },
+  {
+   "id": "b5",
+   "scene": 2,
+   "cap": "Je tiefer es schneidet, desto fester drückt sie.",
+   "say": "Je tiefer es schneidet, desto fester drückt sie.",
+   "score": 1.0,
+   "asr": "Je tiefer es schneidet, desto fester drückt sie.",
+   "emph": [],
+   "start": 25.832,
+   "end": 28.605,
+   "words": [
+    [
+     "Je",
+     25.832,
+     25.892
+    ],
+    [
+     "tiefer",
+     25.982,
+     26.382
+    ],
+    [
+     "es",
+     26.382,
+     26.532
+    ],
+    [
+     "schneidet,",
+     26.542,
+     27.092
+    ],
+    [
+     "desto",
+     27.182,
+     27.582
+    ],
+    [
+     "fester",
+     27.582,
+     27.982
+    ],
+    [
+     "drückt",
+     27.982,
+     28.452
+    ],
+    [
+     "sie.",
+     28.462,
+     28.605
+    ]
+   ]
+  },
+  {
+   "id": "b6",
+   "scene": 2,
+   "cap": "Die Säge liegt einfach nur da.",
+   "say": "Die Säge liegt einfach nur da.",
+   "score": 1.0,
+   "asr": "Die Säge liegt einfach nur da.",
+   "emph": [],
+   "start": 29.205,
+   "end": 31.372,
+   "words": [
+    [
+     "Die",
+     29.205,
+     29.265
+    ],
+    [
+     "Säge",
+     29.275,
+     29.945
+    ],
+    [
+     "liegt",
+     29.995,
+     30.385
+    ],
+    [
+     "einfach",
+     30.475,
+     30.795
+    ],
+    [
+     "nur",
+     30.795,
+     31.078
+    ],
+    [
+     "da.",
+     31.115,
+     31.345
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "scene": 3,
+   "cap": "Ein Wildpferd tritt in einen Dorn und rennt los.",
+   "say": "Ein Wildpferd tritt in einen Dorn und rennt los.",
+   "score": 1.0,
+   "asr": "Ein Wildpferd tritt in einen Dorn und rennt los.",
+   "emph": [],
+   "start": 32.572,
+   "end": 35.262,
+   "words": [
+    [
+     "Ein",
+     32.572,
+     32.632
+    ],
+    [
+     "Wildpferd",
+     32.642,
+     33.352
+    ],
+    [
+     "tritt",
+     33.362,
+     33.602
+    ],
+    [
+     "in",
+     33.602,
+     33.752
+    ],
+    [
+     "einen",
+     33.762,
+     33.922
+    ],
+    [
+     "Dorn",
+     33.922,
+     34.312
+    ],
+    [
+     "und",
+     34.322,
+     34.482
+    ],
+    [
+     "rennt",
+     34.482,
+     34.792
+    ],
+    [
+     "los.",
+     34.962,
+     35.245
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "scene": 3,
+   "cap": "Es rennt vor dem Schmerz davon, bis es zusammenbricht.",
+   "say": "Es rennt vor dem Schmerz davon, bis es zusammenbricht.",
+   "score": 1.0,
+   "asr": "Es rennt vor dem Schmerz davon, bis es zusammenbricht.",
+   "emph": [],
+   "start": 35.462,
+   "end": 37.961,
+   "words": [
+    [
+     "Es",
+     35.462,
+     35.522
+    ],
+    [
+     "rennt",
+     35.532,
+     35.922
+    ],
+    [
+     "vor",
+     36.012,
+     36.172
+    ],
+    [
+     "dem",
+     36.172,
+     36.252
+    ],
+    [
+     "Schmerz",
+     36.252,
+     36.562
+    ],
+    [
+     "davon,",
+     36.652,
+     36.882
+    ],
+    [
+     "bis",
+     36.972,
+     37.132
+    ],
+    [
+     "es",
+     37.132,
+     37.282
+    ],
+    [
+     "zusammenbricht.",
+     37.292,
+     37.961
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "scene": 3,
+   "cap": "Der Dorn war klein. Das Rennen hat es umgebracht.",
+   "say": "Der Dorn war klein. Das Rennen hat es umgebracht.",
+   "score": 1.0,
+   "asr": "Der Dorn war klein, das Rennen hat es umgebracht.",
+   "emph": [],
+   "start": 38.361,
+   "end": 41.335,
+   "words": [
+    [
+     "Der",
+     38.361,
+     38.421
+    ],
+    [
+     "Dorn",
+     38.431,
+     38.954
+    ],
+    [
+     "war",
+     38.991,
+     39.151
+    ],
+    [
+     "klein.",
+     39.151,
+     39.461
+    ],
+    [
+     "Das",
+     39.711,
+     39.871
+    ],
+    [
+     "Rennen",
+     39.871,
+     40.271
+    ],
+    [
+     "hat",
+     40.271,
+     40.431
+    ],
+    [
+     "es",
+     40.431,
+     40.621
+    ],
+    [
+     "umgebracht.",
+     40.671,
+     41.335
+    ]
+   ]
+  },
+  {
+   "id": "d1",
+   "scene": 4,
+   "cap": "Dreiundzwanzig Uhr. Unter deinem Bild steht ein Kommentar.",
+   "say": "Dreiundzwanzig Uhr. Unter deinem Bild steht ein Kommentar.",
+   "score": 1.0,
+   "asr": "23 Uhr. Unter deinem Bild steht ein Kommentar.",
+   "emph": [],
+   "start": 42.035,
+   "end": 45.306,
+   "words": [
+    [
+     "Dreiundzwanzig",
+     42.585,
+     42.825
+    ],
+    [
+     "Uhr.",
+     42.825,
+     43.055
+    ],
+    [
+     "Unter",
+     43.305,
+     43.545
+    ],
+    [
+     "deinem",
+     43.545,
+     43.865
+    ],
+    [
+     "Bild",
+     43.865,
+     44.255
+    ],
+    [
+     "steht",
+     44.265,
+     44.575
+    ],
+    [
+     "ein",
+     44.585,
+     44.745
+    ],
+    [
+     "Kommentar.",
+     44.745,
+     45.306
+    ]
+   ]
+  },
+  {
+   "id": "d2",
+   "scene": 4,
+   "cap": "Vier Wörter, von einem Fremden.",
+   "say": "Vier Wörter, von einem Fremden.",
+   "score": 1.0,
+   "asr": "Vier Wörter. Von einem Fremden",
+   "emph": [],
+   "start": 45.506,
+   "end": 47.78,
+   "words": [
+    [
+     "Vier",
+     45.506,
+     45.806
+    ],
+    [
+     "Wörter,",
+     45.816,
+     46.393
+    ],
+    [
+     "von",
+     46.616,
+     46.886
+    ],
+    [
+     "einem",
+     46.936,
+     47.176
+    ],
+    [
+     "Fremden.",
+     47.176,
+     47.756
+    ]
+   ]
+  },
+  {
+   "id": "d3",
+   "scene": 4,
+   "cap": "Du könntest das Handy weglegen. Du antwortest.",
+   "say": "Du könntest das Handy weglegen. Du antwortest.",
+   "score": 1.0,
+   "asr": "Du könntest das Handy weglegen, du antwortest.",
+   "emph": [],
+   "start": 48.08,
+   "end": 51.226,
+   "words": [
+    [
+     "Du",
+     48.08,
+     48.14
+    ],
+    [
+     "könntest",
+     48.23,
+     48.79
+    ],
+    [
+     "das",
+     48.79,
+     48.95
+    ],
+    [
+     "Handy",
+     48.95,
+     49.26
+    ],
+    [
+     "weglegen.",
+     49.35,
+     49.927
+    ],
+    [
+     "Du",
+     50.15,
+     50.34
+    ],
+    [
+     "antwortest.",
+     50.39,
+     51.226
+    ]
+   ]
+  },
+  {
+   "id": "d4",
+   "scene": 4,
+   "cap": "Ein Uhr. Du liest seine Antwort zum neunten Mal.",
+   "say": "Ein Uhr. Du liest seine Antwort zum neunten Mal.",
+   "score": 0.987,
+   "asr": "1 Uhr. Du liest seine Antwort zum neunten Mal.",
+   "emph": [],
+   "start": 51.676,
+   "end": 54.585,
+   "words": [
+    [
+     "Ein",
+     51.746,
+     51.896
+    ],
+    [
+     "Uhr.",
+     51.906,
+     52.256
+    ],
+    [
+     "Du",
+     52.466,
+     52.616
+    ],
+    [
+     "liest",
+     52.626,
+     53.026
+    ],
+    [
+     "seine",
+     53.026,
+     53.266
+    ],
+    [
+     "Antwort",
+     53.266,
+     53.666
+    ],
+    [
+     "zum",
+     53.666,
+     53.826
+    ],
+    [
+     "neunten",
+     53.826,
+     54.376
+    ],
+    [
+     "Mal.",
+     54.386,
+     54.585
+    ]
+   ]
+  },
+  {
+   "id": "d5",
+   "scene": 4,
+   "cap": "Drei Uhr. Er schläft längst. Du drückst noch zu.",
+   "say": "Drei Uhr. Er schläft längst. Du drückst noch zu.",
+   "score": 1.0,
+   "asr": "3 Uhr. Er schläft längst. Du drückst noch zu.",
+   "emph": [],
+   "start": 54.835,
+   "end": 58.546,
+   "words": [
+    [
+     "Drei",
+     54.985,
+     55.225
+    ],
+    [
+     "Uhr.",
+     55.225,
+     55.575
+    ],
+    [
+     "Er",
+     55.785,
+     55.975
+    ],
+    [
+     "schläft",
+     56.025,
+     56.535
+    ],
+    [
+     "längst.",
+     56.585,
+     57.015
+    ],
+    [
+     "Du",
+     57.225,
+     57.455
+    ],
+    [
+     "drückst",
+     57.545,
+     58.055
+    ],
+    [
+     "noch",
+     58.105,
+     58.345
+    ],
+    [
+     "zu.",
+     58.345,
+     58.535
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 5,
+   "cap": "Eigentlich hat er dich nur einmal geschnitten.",
+   "say": "Eigentlich hat er dich nur einmal geschnitten.",
+   "score": 1.0,
+   "asr": "Eigentlich hat er dich nur einmal geschnitten.",
+   "emph": [],
+   "start": 59.346,
+   "end": 61.372,
+   "words": [
+    [
+     "Eigentlich",
+     59.346,
+     59.736
+    ],
+    [
+     "hat",
+     59.736,
+     59.896
+    ],
+    [
+     "er",
+     59.896,
+     60.046
+    ],
+    [
+     "dich",
+     60.056,
+     60.296
+    ],
+    [
+     "nur",
+     60.296,
+     60.456
+    ],
+    [
+     "einmal",
+     60.456,
+     60.776
+    ],
+    [
+     "geschnitten.",
+     60.776,
+     61.372
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "scene": 7,
+   "cap": "Welche Säge hältst du gerade fest?",
+   "say": "Welche Säge hältst du gerade fest?",
+   "score": 1.0,
+   "asr": "Welche Säge hältst du gerade fest?",
+   "emph": [],
+   "start": 62.272,
+   "end": 64.563,
+   "words": [
+    [
+     "Welche",
+     62.272,
+     62.732
+    ],
+    [
+     "Säge",
+     62.742,
+     63.212
+    ],
+    [
+     "hältst",
+     63.222,
+     63.692
+    ],
+    [
+     "du",
+     63.702,
+     63.782
+    ],
+    [
+     "gerade",
+     63.782,
+     64.172
+    ],
+    [
+     "fest?",
+     64.182,
+     64.519
+    ]
+   ]
+  }
+ ]
+};

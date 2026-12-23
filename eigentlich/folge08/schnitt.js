@@ -13,7 +13,7 @@ const FOLGE = {
     { ...FA, ab: ['a2', 0], s: 'bank', raum: 'nacht', kam: [[430, 1380, 1.5], [430, 1400, 1.6]], c: { kriecht: ['a1', 0], ab: 160, ritzt: ['a1', 4] } },
     { ...FA, ab: ['a2', 3], s: 'bank', raum: 'nacht', kam: [[400, 960, 1.05], [330, 760, 1.35]], c: { kriecht: ['a1', 0], ab: 160, ritzt: ['a1', 4], tuer: 1 } },
     { ...FA, ab: ['a3', 0], s: 'bank', raum: 'nacht', kam: [[500, 1160, 1.05], [360, 1340, 1.35]], c: { kriecht: ['a3', 0], ritzt: ['a1', 4], dreht: ['a3', 3] } },
-    { ...FA, ab: ['b1', 0], s: 'bank', raum: 'nacht', kam: [[420, 1260, 1.4], [400, 1290, 1.65]], c: { dreht: ['b1', 0, -2], ritzt: ['a1', 4], beisst: ['b1', 1] } },
+    { ...FA, ab: ['b1', 0], s: 'bank', raum: 'nacht', kam: [[420, 1200, 1.4], [400, 1200, 1.65]], c: { dreht: ['b1', 0, -2], ritzt: ['a1', 4], beisst: ['b1', 1] } },
     { ...FA, ab: ['b2', 0], s: 'bank', raum: 'nacht', kam: [[640, 1180, 1.2], [560, 1190, 1.3]], c: { dreht: ['b1', 0, -2], ritzt: ['a1', 4], beisst: ['b1', 1] } },
     { ...FA, ab: ['b3', 0], s: 'bank', raum: 'nacht', kam: [[540, 1160, 1.05], [500, 1200, 1.2]], c: { wickelt: ['b3', 0, -.6] } },
     { ...FA, ab: ['b4', 0], s: 'bank', raum: 'still', kam: [[500, 1220, 1.4], [500, 1230, 1.6]], c: { wickelt: ['b3', 0], eng: ['b4', 1], dauer: 5 } },
