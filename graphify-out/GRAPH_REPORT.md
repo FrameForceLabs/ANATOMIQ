@@ -1,17 +1,17 @@
 # Graph Report - ANATOMIQ  (2026-12-23)
 
 ## Corpus Check
-- 542 files · ~703,913 words
+- 566 files · ~720,004 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 4 file(s) not represented in the graph (top: (none) 2, .otf 2)
 
 ## Summary
-- 3530 nodes · 4817 edges · 395 communities (185 shown, 210 thin omitted)
+- 3607 nodes · 4870 edges · 419 communities (187 shown, 232 thin omitted)
 - Extraction: 98% EXTRACTED · 2% INFERRED · 0% AMBIGUOUS · INFERRED: 86 edges (avg confidence: 0.85)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `4a01348d`
+- Built from commit: `95a07556`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -393,6 +393,30 @@
 - 97 Alle wussten es
 - 98 Das rote Kleid
 - 99 Ich halte dich fest
+- folge91/szenen.js
+- folge99/szenen.js
+- folge89/szenen.js
+- folge94/szenen.js
+- folge100/szenen.js
+- folge92/szenen.js
+- folge95/szenen.js
+- folge96/szenen.js
+- folge97/szenen.js
+- folge98/szenen.js
+- folge90/szenen.js
+- folge93/szenen.js
+- folge100/schnitt.js
+- folge89/schnitt.js
+- folge90/schnitt.js
+- folge91/schnitt.js
+- folge92/schnitt.js
+- folge93/schnitt.js
+- folge94/schnitt.js
+- folge95/schnitt.js
+- folge96/schnitt.js
+- folge97/schnitt.js
+- folge98/schnitt.js
+- folge99/schnitt.js
 
 ## God Nodes (most connected - your core abstractions)
 1. `Geschichten 65 bis 100 (gebaut nach den Zahlen der ersten Videos)` - 39 edges
@@ -421,7 +445,7 @@
 ## Import Cycles
 - None detected.
 
-## Communities (395 total, 210 thin omitted)
+## Communities (419 total, 232 thin omitted)
 
 ### Community 0 - "main.mjs"
 Cohesion: 0.11
@@ -1163,10 +1187,18 @@ Nodes (9): 100 Bildunterschrift, 100 Der Kern, 82 Bildunterschrift, 82 Das Gesic
 Cohesion: 0.29
 Nodes (4): baum67, faelltL(), lemming(), SZENEN
 
+### Community 395 - "folge91/szenen.js"
+Cohesion: 0.29
+Nodes (3): brille, frau, SZENEN
+
+### Community 396 - "folge99/szenen.js"
+Cohesion: 0.33
+Nodes (4): gross99, maed, SZENEN, vater
+
 ## Knowledge Gaps
 - **9 isolated node(s):** `HF_HOME`, `OMNIVOICE_ANALYTICS_DISABLED`, `OMNIVOICE_DATA_DIR`, `OMNIVOICE_DEVICE`, `OMNIVOICE_DIAGNOSTICS_DISABLED` (+4 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 2134 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **210 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 2199 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **232 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
@@ -1177,11 +1209,11 @@ _Questions this graph is uniquely positioned to answer:_
   _9 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `main.mjs` be split into smaller, more focused modules?**
   _Cohesion score 0.1054421768707483 - nodes in this community are weakly interconnected._
-- **Why does `Geschichten 65 bis 100 (gebaut nach den Zahlen der ersten Videos)` connect `Geschichten 65 bis 100 (gebaut nach den Zahlen der ersten Videos)` to `65 Das gefrorene Herz`, `66 Der Vater im Eis`, `67 Der Sprung, den es nie gab`, `68 Das falsche Licht`, `69 Der Kreis der Ameisen`, `70 Die dritte Nacht`, `71 Was die Eidechse zurücklässt`, `72 Der Vogel und die Wunde`, `73 Der Hund und der Postbote`, `74 Der Baum und der Draht`, `75 Dreizehntausend Kilometer`, `76 Die auf dem Hügel`, `77 Der letzte Halm`, `78 Es stellt sich nicht tot`, `79 Das Licht im Gesicht`, `80 Dreißig Männer an Deck`, `81 Der Baum in der Schale`, `84 Das Chamäleon versteckt sich nicht`, `85 Die vergessene Nuss`, `86 Das Telefon ohne Kabel`, `87 Der Vogel, der schrie`, `88 Der Käfer und die Sterne`, `89 Der Igel, der nur schlief`, `90 Neun Tage im Wasser`, `91 Der Hund ohne Aufgabe`, `92 Zehn Jahre rudern`, `93 Die Gans und der Gummistiefel`, `94 Die große Schere`, `95 Der Kopf im Sand`, `96 Der Biber und das Rauschen`, `97 Alle wussten es`, `98 Das rote Kleid`, `99 Ich halte dich fest`?**
+- **Why does `Folge 18: Die Mutter im Dunkeln` connect `Folge 18: Die Mutter im Dunkeln` to `Weitere Geschichten (ab Folge 16)`?**
   _High betweenness centrality (0.000) - this node is a cross-community bridge._
 - **Should `main_check.mjs` be split into smaller, more focused modules?**
   _Cohesion score 0.1054421768707483 - nodes in this community are weakly interconnected._
+- **Why does `Folge 27: Der Wal, der anders klingt` connect `Folge 27: Der Wal, der anders klingt` to `Weitere Geschichten (ab Folge 16)`?**
+  _High betweenness centrality (0.000) - this node is a cross-community bridge._
 - **Should `anabolika/web/kit.js` be split into smaller, more focused modules?**
   _Cohesion score 0.06747638326585695 - nodes in this community are weakly interconnected._
-- **Should `ref_playwright` be split into smaller, more focused modules?**
-  _Cohesion score 0.06685633001422475 - nodes in this community are weakly interconnected._
