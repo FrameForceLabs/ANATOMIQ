@@ -1,1 +1,847 @@
-window.TIMING={"total": 59.91500000000013, "segments": [{"id": "h1", "scene": 0, "text": "Als Küken wurde er gebissen. Jahre später biss er selbst.", "start": 0.1, "end": 4.0, "words": [["Als", 0.1, 0.355], ["Küken", 0.355, 0.72], ["wurde", 0.72, 1.085], ["er", 1.085, 1.285], ["gebissen.", 1.285, 1.87], ["Jahre", 2.05, 2.415], ["später", 2.415, 2.835], ["biss", 2.835, 3.145], ["er", 3.145, 3.345], ["selbst.", 3.345, 3.82]]}, {"id": "a1", "scene": 1, "text": "Auf den Galápagos-Inseln brüten Nazca-Tölpel. Ein Küken pro Nest.", "start": 4.57, "end": 8.875, "words": [["Auf", 4.57, 4.825], ["den", 4.825, 5.08], ["Galápagos-Inseln", 5.08, 6.05], ["brüten", 6.05, 6.47], ["Nazca-Tölpel.", 6.47, 7.275], ["Ein", 7.455, 7.71], ["Küken", 7.71, 8.075], ["pro", 8.075, 8.33], ["Nest.", 8.33, 8.695]]}, {"id": "a2", "scene": 1, "text": "Die Eltern fliegen zum Fischen. Das Küken bleibt allein.", "start": 9.345, "end": 13.155000000000001, "words": [["Die", 9.345, 9.6], ["Eltern", 9.6, 10.02], ["fliegen", 10.02, 10.495], ["zum", 10.495, 10.75], ["Fischen.", 10.75, 11.28], ["Das", 11.46, 11.715], ["Küken", 11.715, 12.08], ["bleibt", 12.08, 12.5], ["allein.", 12.5, 12.975]]}, {"id": "b1", "scene": 2, "text": "Da kommt ein fremder Erwachsener. Ohne eigenes Nest.", "start": 13.725000000000001, "end": 17.28, "words": [["Da", 13.725, 13.925], ["kommt", 13.925, 14.29], ["ein", 14.29, 14.545], ["fremder", 14.545, 15.02], ["Erwachsener.", 15.02, 15.77], ["Ohne", 15.95, 16.26], ["eigenes", 16.26, 16.735], ["Nest.", 16.735, 17.1]]}, {"id": "b2", "scene": 2, "text": "Er stellt sich daneben. Und hackt auf das Küken ein.", "start": 17.8, "end": 21.424999999999994, "words": [["Er", 17.8, 18.0], ["stellt", 18.0, 18.42], ["sich", 18.42, 18.73], ["daneben.", 18.73, 19.26], ["Und", 19.44, 19.695], ["hackt", 19.695, 20.06], ["auf", 20.06, 20.315], ["das", 20.315, 20.57], ["Küken", 20.57, 20.935], ["ein.", 20.935, 21.245]]}, {"id": "b3", "scene": 2, "text": "Am nächsten Tag wieder. Und am übernächsten.", "start": 21.994999999999994, "end": 25.074999999999992, "words": [["Am", 21.995, 22.195], ["nächsten", 22.195, 22.725], ["Tag", 22.725, 22.98], ["wieder.", 22.98, 23.455], ["Und", 23.635, 23.89], ["am", 23.89, 24.09], ["übernächsten.", 24.09, 24.895]]}, {"id": "b4", "scene": 2, "text": "Forscher haben die Tiere jahrelang begleitet.", "start": 25.694999999999993, "end": 28.61499999999999, "words": [["Forscher", 25.695, 26.225], ["haben", 26.225, 26.59], ["die", 26.59, 26.845], ["Tiere", 26.845, 27.21], ["jahrelang", 27.21, 27.795], ["begleitet.", 27.795, 28.435]]}, {"id": "b5", "scene": 2, "text": "Wer als Küken oft misshandelt wurde, tat es später öfter selbst.", "start": 29.13499999999999, "end": 33.27499999999999, "words": [["Wer", 29.135, 29.39], ["als", 29.39, 29.645], ["Küken", 29.645, 30.01], ["oft", 30.01, 30.265], ["misshandelt", 30.265, 30.96], ["wurde,", 30.96, 31.38], ["tat", 31.38, 31.635], ["es", 31.635, 31.835], ["später", 31.835, 32.255], ["öfter", 32.255, 32.62], ["selbst.", 32.62, 33.095]]}, {"id": "d1", "scene": 3, "text": "Man nennt es den Kreislauf der Gewalt. Er ist kein Schicksal. Aber er ist ein Sog.", "start": 34.19499999999999, "end": 39.86000000000003, "words": [["Man", 34.195, 34.45], ["nennt", 34.45, 34.815], ["es", 34.815, 35.015], ["den", 35.015, 35.27], ["Kreislauf", 35.27, 35.855], ["der", 35.855, 36.11], ["Gewalt.", 36.11, 36.585], ["Er", 36.765, 36.965], ["ist", 36.965, 37.22], ["kein", 37.22, 37.53], ["Schicksal.", 37.53, 38.17], ["Aber", 38.35, 38.66], ["er", 38.66, 38.86], ["ist", 38.86, 39.115], ["ein", 39.115, 39.37], ["Sog.", 39.37, 39.68]]}, {"id": "c1", "scene": 4, "text": "Im Streit hörst du dich plötzlich reden. Es ist der Satz von deinem Vater.", "start": 40.480000000000025, "end": 45.455000000000055, "words": [["Im", 40.48, 40.68], ["Streit", 40.68, 41.1], ["hörst", 41.1, 41.465], ["du", 41.465, 41.665], ["dich", 41.665, 41.975], ["plötzlich", 41.975, 42.56], ["reden.", 42.56, 42.98], ["Es", 43.16, 43.36], ["ist", 43.36, 43.615], ["der", 43.615, 43.87], ["Satz", 43.87, 44.18], ["von", 44.18, 44.435], ["deinem", 44.435, 44.855], ["Vater.", 44.855, 45.275]]}, {"id": "c2", "scene": 4, "text": "Als Kind hast du geschworen: So werde ich nie.", "start": 45.97500000000006, "end": 49.05500000000008, "words": [["Als", 45.975, 46.23], ["Kind", 46.23, 46.54], ["hast", 46.54, 46.85], ["du", 46.85, 47.05], ["geschworen:", 47.05, 47.745], ["So", 47.745, 47.945], ["werde", 47.945, 48.31], ["ich", 48.31, 48.565], ["nie.", 48.565, 48.875]]}, {"id": "c3", "scene": 4, "text": "Heute kippt dein Kind ein Glas um. Und deine Hand zuckt.", "start": 49.57500000000008, "end": 53.455000000000105, "words": [["Heute", 49.575, 49.94], ["kippt", 49.94, 50.305], ["dein", 50.305, 50.615], ["Kind", 50.615, 50.925], ["ein", 50.925, 51.18], ["Glas", 51.18, 51.49], ["um.", 51.49, 51.745], ["Und", 51.925, 52.18], ["deine", 52.18, 52.545], ["Hand", 52.545, 52.855], ["zuckt.", 52.855, 53.275]]}, {"id": "e1", "scene": 5, "text": "Eigentlich wolltest du nie so werden.", "start": 54.12500000000011, "end": 56.60500000000012, "words": [["Eigentlich", 54.125, 54.765], ["wolltest", 54.765, 55.295], ["du", 55.295, 55.495], ["nie", 55.495, 55.75], ["so", 55.75, 55.95], ["werden.", 55.95, 56.425]]}, {"id": "k1", "scene": 6, "text": "Wo endet der Kreislauf bei dir?", "start": 57.225000000000115, "end": 59.19500000000013, "words": [["Wo", 57.225, 57.425], ["endet", 57.425, 57.79], ["der", 57.79, 58.045], ["Kreislauf", 58.045, 58.63], ["bei", 58.63, 58.885], ["dir?", 58.885, 59.195]]}]};
+window.TIMING={
+ "total": 58.355,
+ "segments": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "cap": "Als Küken wurde er gebissen. Jahre später biss er selbst.",
+   "say": "Als Küken wurde er gebissen. Jahre später biss er selbst.",
+   "score": 0.989,
+   "asr": "Als Küken wurde er gebissen, Jahre später bis er selbst.",
+   "emph": [],
+   "start": 0.12,
+   "end": 4.222,
+   "words": [
+    [
+     "Als",
+     0.12,
+     0.26
+    ],
+    [
+     "Küken",
+     0.35,
+     1.033
+    ],
+    [
+     "wurde",
+     1.07,
+     1.31
+    ],
+    [
+     "er",
+     1.31,
+     1.46
+    ],
+    [
+     "gebissen.",
+     1.47,
+     2.036
+    ],
+    [
+     "Jahre",
+     2.19,
+     2.58
+    ],
+    [
+     "später",
+     2.59,
+     3.14
+    ],
+    [
+     "biss",
+     3.15,
+     3.433
+    ],
+    [
+     "er",
+     3.47,
+     3.62
+    ],
+    [
+     "selbst.",
+     3.63,
+     4.22
+    ]
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "cap": "Auf den Galápagos-Inseln brüten Nazca-Tölpel. Ein Küken pro Nest.",
+   "say": "Auf den Galápagos-Inseln brüten Nazca-Tölpel. Ein Küken pro Nest.",
+   "score": 0.99,
+   "asr": "Auf den Galapagosinseln brüten Nazca-Tölpel, ein Küken pro Nest.",
+   "emph": [],
+   "start": 4.872,
+   "end": 9.498,
+   "words": [
+    [
+     "Auf",
+     4.872,
+     4.932
+    ],
+    [
+     "den",
+     4.942,
+     5.102
+    ],
+    [
+     "Galápagos-Inseln",
+     5.102,
+     6.452
+    ],
+    [
+     "brüten",
+     6.462,
+     6.862
+    ],
+    [
+     "Nazca-Tölpel.",
+     6.862,
+     7.892
+    ],
+    [
+     "Ein",
+     7.982,
+     8.212
+    ],
+    [
+     "Küken",
+     8.222,
+     8.772
+    ],
+    [
+     "pro",
+     8.782,
+     9.065
+    ],
+    [
+     "Nest.",
+     9.102,
+     9.497
+    ]
+   ]
+  },
+  {
+   "id": "a2",
+   "scene": 1,
+   "cap": "Die Eltern fliegen zum Fischen. Das Küken bleibt allein.",
+   "say": "Die Eltern fliegen zum Fischen. Das Küken bleibt allein.",
+   "score": 1.0,
+   "asr": "Die Eltern fliegen zum Fischen, das Küken bleibt allein.",
+   "emph": [],
+   "start": 9.848,
+   "end": 13.377,
+   "words": [
+    [
+     "Die",
+     9.848,
+     9.908
+    ],
+    [
+     "Eltern",
+     9.918,
+     10.478
+    ],
+    [
+     "fliegen",
+     10.478,
+     10.958
+    ],
+    [
+     "zum",
+     10.958,
+     11.118
+    ],
+    [
+     "Fischen.",
+     11.118,
+     11.548
+    ],
+    [
+     "Das",
+     11.678,
+     11.838
+    ],
+    [
+     "Küken",
+     11.838,
+     12.388
+    ],
+    [
+     "bleibt",
+     12.398,
+     12.868
+    ],
+    [
+     "allein.",
+     12.878,
+     13.377
+    ]
+   ]
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "cap": "Da kommt ein fremder Erwachsener. Ohne eigenes Nest.",
+   "say": "Da kommt ein fremder Erwachsener. Ohne eigenes Nest.",
+   "score": 1.0,
+   "asr": "Da kommt ein fremder Erwachsener. Ohne eigenes Nest.",
+   "emph": [],
+   "start": 14.027,
+   "end": 17.785,
+   "words": [
+    [
+     "Da",
+     14.027,
+     14.087
+    ],
+    [
+     "kommt",
+     14.257,
+     14.567
+    ],
+    [
+     "ein",
+     14.577,
+     14.737
+    ],
+    [
+     "fremder",
+     14.737,
+     15.297
+    ],
+    [
+     "Erwachsener.",
+     15.297,
+     16.047
+    ],
+    [
+     "Ohne",
+     16.417,
+     16.767
+    ],
+    [
+     "eigenes",
+     16.817,
+     17.327
+    ],
+    [
+     "Nest.",
+     17.377,
+     17.785
+    ]
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "cap": "Er stellt sich daneben. Und hackt auf das Küken ein.",
+   "say": "Er stellt sich daneben. Und hackt auf das Küken ein.",
+   "score": 1.0,
+   "asr": "Er stellt sich daneben und hackt auf das Küken ein.",
+   "emph": [],
+   "start": 18.185,
+   "end": 21.009,
+   "words": [
+    [
+     "Er",
+     18.185,
+     18.245
+    ],
+    [
+     "stellt",
+     18.255,
+     18.645
+    ],
+    [
+     "sich",
+     18.655,
+     18.815
+    ],
+    [
+     "daneben.",
+     18.815,
+     19.295
+    ],
+    [
+     "Und",
+     19.295,
+     19.525
+    ],
+    [
+     "hackt",
+     19.535,
+     19.885
+    ],
+    [
+     "auf",
+     19.935,
+     20.095
+    ],
+    [
+     "das",
+     20.095,
+     20.175
+    ],
+    [
+     "Küken",
+     20.175,
+     20.805
+    ],
+    [
+     "ein.",
+     20.815,
+     21.009
+    ]
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "cap": "Am nächsten Tag wieder. Und am übernächsten.",
+   "say": "Am nächsten Tag wieder. Und am übernächsten.",
+   "score": 1.0,
+   "asr": "Am nächsten Tag wieder und am übernächsten.",
+   "emph": [],
+   "start": 21.459,
+   "end": 24.267,
+   "words": [
+    [
+     "Am",
+     21.459,
+     21.639
+    ],
+    [
+     "nächsten",
+     21.689,
+     22.249
+    ],
+    [
+     "Tag",
+     22.249,
+     22.479
+    ],
+    [
+     "wieder.",
+     22.489,
+     22.986
+    ],
+    [
+     "Und",
+     23.049,
+     23.279
+    ],
+    [
+     "am",
+     23.289,
+     23.439
+    ],
+    [
+     "übernächsten.",
+     23.449,
+     24.267
+    ]
+   ]
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "cap": "Forscher haben die Tiere jahrelang begleitet.",
+   "say": "Forscher haben die Tiere jahrelang begleitet.",
+   "score": 1.0,
+   "asr": "Forscher haben die Tiere jahrelang begleitet.",
+   "emph": [],
+   "start": 24.767,
+   "end": 27.186,
+   "words": [
+    [
+     "Forscher",
+     24.767,
+     25.307
+    ],
+    [
+     "haben",
+     25.317,
+     25.477
+    ],
+    [
+     "die",
+     25.477,
+     25.637
+    ],
+    [
+     "Tiere",
+     25.637,
+     26.037
+    ],
+    [
+     "jahrelang",
+     26.037,
+     26.597
+    ],
+    [
+     "begleitet.",
+     26.597,
+     27.186
+    ]
+   ]
+  },
+  {
+   "id": "b5",
+   "scene": 2,
+   "cap": "Wer als Küken oft misshandelt wurde, tat es später öfter selbst.",
+   "say": "Wer als Küken oft misshandelt wurde, tat es später öfter selbst.",
+   "score": 1.0,
+   "asr": "Wer als Küken oft misshandelt wurde, tat es später öfter selbst.",
+   "emph": [],
+   "start": 27.586,
+   "end": 31.331,
+   "words": [
+    [
+     "Wer",
+     27.586,
+     27.726
+    ],
+    [
+     "als",
+     27.736,
+     27.896
+    ],
+    [
+     "Küken",
+     27.896,
+     28.456
+    ],
+    [
+     "oft",
+     28.456,
+     28.606
+    ],
+    [
+     "misshandelt",
+     28.696,
+     29.256
+    ],
+    [
+     "wurde,",
+     29.256,
+     29.454
+    ],
+    [
+     "tat",
+     29.576,
+     29.859
+    ],
+    [
+     "es",
+     29.896,
+     30.046
+    ],
+    [
+     "später",
+     30.056,
+     30.456
+    ],
+    [
+     "öfter",
+     30.456,
+     30.846
+    ],
+    [
+     "selbst.",
+     30.856,
+     31.331
+    ]
+   ]
+  },
+  {
+   "id": "d1",
+   "scene": 3,
+   "cap": "Man nennt es den Kreislauf der Gewalt. Er ist kein Schicksal. Aber er ist ein Sog.",
+   "say": "Man nennt es den Kreislauf der Gewalt. Er ist kein Schicksal. Aber er ist ein Sog.",
+   "score": 1.0,
+   "asr": "Man nennt es den Kreislauf der Gewalt, er ist kein Schicksal, aber er ist ein Sog.",
+   "emph": [],
+   "start": 32.331,
+   "end": 37.715,
+   "words": [
+    [
+     "Man",
+     32.331,
+     32.551
+    ],
+    [
+     "nennt",
+     32.561,
+     32.871
+    ],
+    [
+     "es",
+     32.961,
+     33.111
+    ],
+    [
+     "den",
+     33.121,
+     33.281
+    ],
+    [
+     "Kreislauf",
+     33.281,
+     33.991
+    ],
+    [
+     "der",
+     34.001,
+     34.161
+    ],
+    [
+     "Gewalt.",
+     34.161,
+     34.578
+    ],
+    [
+     "Er",
+     34.721,
+     34.911
+    ],
+    [
+     "ist",
+     34.961,
+     35.121
+    ],
+    [
+     "kein",
+     35.121,
+     35.391
+    ],
+    [
+     "Schicksal.",
+     35.441,
+     36.231
+    ],
+    [
+     "Aber",
+     36.401,
+     36.561
+    ],
+    [
+     "er",
+     36.561,
+     36.711
+    ],
+    [
+     "ist",
+     36.721,
+     36.951
+    ],
+    [
+     "ein",
+     36.961,
+     37.191
+    ],
+    [
+     "Sog.",
+     37.201,
+     37.671
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "scene": 4,
+   "cap": "Im Streit hörst du dich plötzlich reden. Es ist der Satz von deinem Vater.",
+   "say": "Im Streit hörst du dich plötzlich reden. Es ist der Satz von deinem Vater.",
+   "score": 1.0,
+   "asr": "Im Streit hörst du dich plötzlich reden, es ist der Satz von deinem Vater.",
+   "emph": [],
+   "start": 38.415,
+   "end": 42.421,
+   "words": [
+    [
+     "Im",
+     38.415,
+     38.475
+    ],
+    [
+     "Streit",
+     38.485,
+     38.955
+    ],
+    [
+     "hörst",
+     39.045,
+     39.355
+    ],
+    [
+     "du",
+     39.365,
+     39.445
+    ],
+    [
+     "dich",
+     39.445,
+     39.605
+    ],
+    [
+     "plötzlich",
+     39.605,
+     40.005
+    ],
+    [
+     "reden.",
+     40.005,
+     40.395
+    ],
+    [
+     "Es",
+     40.565,
+     40.715
+    ],
+    [
+     "ist",
+     40.725,
+     40.955
+    ],
+    [
+     "der",
+     40.965,
+     41.125
+    ],
+    [
+     "Satz",
+     41.125,
+     41.435
+    ],
+    [
+     "von",
+     41.445,
+     41.605
+    ],
+    [
+     "deinem",
+     41.605,
+     41.925
+    ],
+    [
+     "Vater.",
+     41.925,
+     42.421
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "scene": 4,
+   "cap": "Als Kind hast du geschworen: So werde ich nie.",
+   "say": "Als Kind hast du geschworen: So werde ich nie.",
+   "score": 1.0,
+   "asr": "Als Kind hast du geschworen, so werde ich nie.",
+   "emph": [],
+   "start": 42.821,
+   "end": 45.625,
+   "words": [
+    [
+     "Als",
+     42.821,
+     42.961
+    ],
+    [
+     "Kind",
+     42.971,
+     43.291
+    ],
+    [
+     "hast",
+     43.291,
+     43.531
+    ],
+    [
+     "du",
+     43.531,
+     43.681
+    ],
+    [
+     "geschworen:",
+     43.691,
+     44.281
+    ],
+    [
+     "So",
+     44.491,
+     44.681
+    ],
+    [
+     "werde",
+     44.731,
+     45.081
+    ],
+    [
+     "ich",
+     45.131,
+     45.361
+    ],
+    [
+     "nie.",
+     45.371,
+     45.625
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "scene": 4,
+   "cap": "Heute kippt dein Kind ein Glas um. Und deine Hand zuckt.",
+   "say": "Heute kippt dein Kind ein Glas um. Und deine Hand zuckt.",
+   "score": 1.0,
+   "asr": "Heute kippt dein Kind ein Glas um, und deine Hand zuckt.",
+   "emph": [],
+   "start": 46.025,
+   "end": 50.212,
+   "words": [
+    [
+     "Heute",
+     46.025,
+     46.378
+    ],
+    [
+     "kippt",
+     46.415,
+     46.885
+    ],
+    [
+     "dein",
+     46.975,
+     47.205
+    ],
+    [
+     "Kind",
+     47.215,
+     47.605
+    ],
+    [
+     "ein",
+     47.615,
+     47.775
+    ],
+    [
+     "Glas",
+     47.775,
+     48.298
+    ],
+    [
+     "um.",
+     48.335,
+     48.485
+    ],
+    [
+     "Und",
+     48.735,
+     49.018
+    ],
+    [
+     "deine",
+     49.055,
+     49.375
+    ],
+    [
+     "Hand",
+     49.375,
+     49.695
+    ],
+    [
+     "zuckt.",
+     49.695,
+     50.213
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 5,
+   "cap": "Eigentlich wolltest du nie so werden.",
+   "say": "Eigentlich wolltest du nie so werden.",
+   "score": 1.0,
+   "asr": "Eigentlich wolltest du nie so werden.",
+   "emph": [],
+   "start": 50.962,
+   "end": 53.059,
+   "words": [
+    [
+     "Eigentlich",
+     50.962,
+     51.512
+    ],
+    [
+     "wolltest",
+     51.512,
+     52.072
+    ],
+    [
+     "du",
+     52.072,
+     52.222
+    ],
+    [
+     "nie",
+     52.232,
+     52.515
+    ],
+    [
+     "so",
+     52.552,
+     52.742
+    ],
+    [
+     "werden.",
+     52.792,
+     53.058
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "scene": 6,
+   "cap": "Wo endet der Kreislauf bei dir?",
+   "say": "Wo endet der Kreislauf bei dir?",
+   "score": 1.0,
+   "asr": "Wo endet der Kreislauf bei dir?",
+   "emph": [],
+   "start": 53.759,
+   "end": 55.755,
+   "words": [
+    [
+     "Wo",
+     53.759,
+     53.859
+    ],
+    [
+     "endet",
+     54.069,
+     54.379
+    ],
+    [
+     "der",
+     54.389,
+     54.549
+    ],
+    [
+     "Kreislauf",
+     54.549,
+     55.259
+    ],
+    [
+     "bei",
+     55.269,
+     55.499
+    ],
+    [
+     "dir?",
+     55.509,
+     55.756
+    ]
+   ]
+  }
+ ]
+};

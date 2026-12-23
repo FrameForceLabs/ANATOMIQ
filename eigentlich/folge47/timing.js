@@ -1,1 +1,887 @@
-window.TIMING={"total": 62.27000000000013, "segments": [{"id": "h1", "scene": 0, "text": "Der gemeinste Fisch am Riff war nicht der Hai. Er sah aus wie Hilfe.", "start": 0.1, "end": 4.744999999999999, "words": [["Der", 0.1, 0.355], ["gemeinste", 0.355, 0.94], ["Fisch", 0.94, 1.305], ["am", 1.305, 1.505], ["Riff", 1.505, 1.815], ["war", 1.815, 2.07], ["nicht", 2.07, 2.435], ["der", 2.435, 2.69], ["Hai.", 2.69, 3.0], ["Er", 3.18, 3.38], ["sah", 3.38, 3.635], ["aus", 3.635, 3.89], ["wie", 3.89, 4.145], ["Hilfe.", 4.145, 4.565]]}, {"id": "a1", "scene": 1, "text": "Am Riff gibt es Putzerfische. Sie fressen großen Fischen die Parasiten von der Haut.", "start": 5.3149999999999995, "end": 10.840000000000002, "words": [["Am", 5.315, 5.515], ["Riff", 5.515, 5.825], ["gibt", 5.825, 6.135], ["es", 6.135, 6.335], ["Putzerfische.", 6.335, 7.14], ["Sie", 7.32, 7.575], ["fressen", 7.575, 8.05], ["großen", 8.05, 8.47], ["Fischen", 8.47, 8.945], ["die", 8.945, 9.2], ["Parasiten", 9.2, 9.785], ["von", 9.785, 10.04], ["der", 10.04, 10.295], ["Haut.", 10.295, 10.66]]}, {"id": "a2", "scene": 1, "text": "Der große Fisch hält still. Er macht sogar das Maul auf.", "start": 11.310000000000002, "end": 15.190000000000005, "words": [["Der", 11.31, 11.565], ["große", 11.565, 11.93], ["Fisch", 11.93, 12.295], ["hält", 12.295, 12.605], ["still.", 12.605, 13.025], ["Er", 13.205, 13.405], ["macht", 13.405, 13.77], ["sogar", 13.77, 14.135], ["das", 14.135, 14.39], ["Maul", 14.39, 14.7], ["auf.", 14.7, 15.01]]}, {"id": "b1", "scene": 2, "text": "Dann kommt ein anderer. Gleiche Farbe. Gleicher Streifen.", "start": 15.760000000000005, "end": 19.770000000000007, "words": [["Dann", 15.76, 16.07], ["kommt", 16.07, 16.435], ["ein", 16.435, 16.69], ["anderer.", 16.69, 17.22], ["Gleiche", 17.4, 17.875], ["Farbe.", 17.875, 18.295], ["Gleicher", 18.475, 19.005], ["Streifen.", 19.005, 19.59]]}, {"id": "b2", "scene": 2, "text": "Er tanzt sogar denselben Tanz.", "start": 20.290000000000006, "end": 22.35, "words": [["Er", 20.29, 20.49], ["tanzt", 20.49, 20.855], ["sogar", 20.855, 21.22], ["denselben", 21.22, 21.805], ["Tanz.", 21.805, 22.17]]}, {"id": "b3", "scene": 2, "text": "Der große Fisch hält wieder still.", "start": 22.87, "end": 25.185, "words": [["Der", 22.87, 23.125], ["große", 23.125, 23.49], ["Fisch", 23.49, 23.855], ["hält", 23.855, 24.165], ["wieder", 24.165, 24.585], ["still.", 24.585, 25.005]]}, {"id": "b4", "scene": 2, "text": "Und der Kleine beißt ihm ein Stück Fleisch heraus.", "start": 25.805, "end": 29.104999999999997, "words": [["Und", 25.805, 26.06], ["der", 26.06, 26.315], ["Kleine", 26.315, 26.735], ["beißt", 26.735, 27.1], ["ihm", 27.1, 27.355], ["ein", 27.355, 27.61], ["Stück", 27.61, 27.975], ["Fleisch", 27.975, 28.45], ["heraus.", 28.45, 28.925]]}, {"id": "b5", "scene": 2, "text": "Seitdem zuckt er zusammen. Auch bei den echten.", "start": 29.824999999999996, "end": 33.105, "words": [["Seitdem", 29.825, 30.3], ["zuckt", 30.3, 30.665], ["er", 30.665, 30.865], ["zusammen.", 30.865, 31.45], ["Auch", 31.63, 31.94], ["bei", 31.94, 32.195], ["den", 32.195, 32.45], ["echten.", 32.45, 32.925]]}, {"id": "d1", "scene": 3, "text": "Das ist falsche Vertrautheit. Dich verletzt kein Fremder. Sondern jemand, der sich anfühlt wie Hilfe.", "start": 34.025, "end": 40.700000000000024, "words": [["Das", 34.025, 34.28], ["ist", 34.28, 34.535], ["falsche", 34.535, 35.01], ["Vertrautheit.", 35.01, 35.815], ["Dich", 35.995, 36.305], ["verletzt", 36.305, 36.835], ["kein", 36.835, 37.145], ["Fremder.", 37.145, 37.675], ["Sondern", 37.855, 38.33], ["jemand,", 38.33, 38.805], ["der", 38.805, 39.06], ["sich", 39.06, 39.37], ["anfühlt", 39.37, 39.845], ["wie", 39.845, 40.1], ["Hilfe.", 40.1, 40.52]]}, {"id": "c1", "scene": 4, "text": "Er hat zugehört, als es dir schlecht ging. Im Streit benutzt er jedes Wort.", "start": 41.32000000000002, "end": 46.35000000000005, "words": [["Er", 41.32, 41.52], ["hat", 41.52, 41.775], ["zugehört,", 41.775, 42.36], ["als", 42.36, 42.615], ["es", 42.615, 42.815], ["dir", 42.815, 43.07], ["schlecht", 43.07, 43.6], ["ging.", 43.6, 43.965], ["Im", 44.145, 44.345], ["Streit", 44.345, 44.765], ["benutzt", 44.765, 45.24], ["er", 45.24, 45.44], ["jedes", 45.44, 45.805], ["Wort.", 45.805, 46.17]]}, {"id": "c2", "scene": 4, "text": "Als Kind hast du ein Geheimnis erzählt. Am Abend lachte die ganze Familie.", "start": 46.870000000000054, "end": 51.81000000000008, "words": [["Als", 46.87, 47.125], ["Kind", 47.125, 47.435], ["hast", 47.435, 47.745], ["du", 47.745, 47.945], ["ein", 47.945, 48.2], ["Geheimnis", 48.2, 48.785], ["erzählt.", 48.785, 49.315], ["Am", 49.495, 49.695], ["Abend", 49.695, 50.06], ["lachte", 50.06, 50.48], ["die", 50.48, 50.735], ["ganze", 50.735, 51.1], ["Familie.", 51.1, 51.63]]}, {"id": "c3", "scene": 4, "text": "Heute fragt jemand: Wie geht es dir? Und du sagst: Gut.", "start": 52.330000000000084, "end": 55.97500000000011, "words": [["Heute", 52.33, 52.695], ["fragt", 52.695, 53.06], ["jemand:", 53.06, 53.535], ["Wie", 53.535, 53.79], ["geht", 53.79, 54.1], ["es", 54.1, 54.3], ["dir?", 54.3, 54.61], ["Und", 54.61, 54.865], ["du", 54.865, 55.065], ["sagst:", 55.065, 55.485], ["Gut.", 55.485, 55.795]]}, {"id": "e1", "scene": 5, "text": "Eigentlich sah er aus wie Hilfe.", "start": 56.64500000000011, "end": 58.85000000000012, "words": [["Eigentlich", 56.645, 57.285], ["sah", 57.285, 57.54], ["er", 57.54, 57.74], ["aus", 57.74, 57.995], ["wie", 57.995, 58.25], ["Hilfe.", 58.25, 58.67]]}, {"id": "k1", "scene": 6, "text": "Wem traust du seitdem nicht mehr?", "start": 59.47000000000012, "end": 61.55000000000013, "words": [["Wem", 59.47, 59.725], ["traust", 59.725, 60.145], ["du", 60.145, 60.345], ["seitdem", 60.345, 60.82], ["nicht", 60.82, 61.185], ["mehr?", 61.185, 61.55]]}]};
+window.TIMING={
+ "total": 56.374,
+ "segments": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "cap": "Der gemeinste Fisch am Riff war nicht der Hai. Er sah aus wie Hilfe.",
+   "say": "Der gemeinste Fisch am Riff war nicht der Hai. Er sah aus wie Hilfe.",
+   "score": 1.0,
+   "asr": "Der gemeinste Fisch am Riff war nicht der Hai, er sah aus wie Hilfe.",
+   "emph": [],
+   "start": 0.12,
+   "end": 3.646,
+   "words": [
+    [
+     "Der",
+     0.12,
+     0.18
+    ],
+    [
+     "gemeinste",
+     0.16,
+     0.75
+    ],
+    [
+     "Fisch",
+     0.75,
+     0.99
+    ],
+    [
+     "am",
+     0.99,
+     1.14
+    ],
+    [
+     "Riff",
+     1.15,
+     1.47
+    ],
+    [
+     "war",
+     1.47,
+     1.55
+    ],
+    [
+     "nicht",
+     1.55,
+     1.71
+    ],
+    [
+     "der",
+     1.71,
+     1.94
+    ],
+    [
+     "Hai.",
+     1.95,
+     2.26
+    ],
+    [
+     "Er",
+     2.43,
+     2.58
+    ],
+    [
+     "sah",
+     2.59,
+     2.74
+    ],
+    [
+     "aus",
+     2.83,
+     2.99
+    ],
+    [
+     "wie",
+     2.99,
+     3.15
+    ],
+    [
+     "Hilfe.",
+     3.15,
+     3.646
+    ]
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "cap": "Am Riff gibt es Putzerfische. Sie fressen großen Fischen die Parasiten von der Haut.",
+   "say": "Am Riff gibt es Putzerfische. Sie fressen großen Fischen die Parasiten von der Haut.",
+   "score": 0.985,
+   "asr": "Am Ri gibt es Putzerfische, sie fressen großen Fischen die Parasiten von der Haut.",
+   "emph": [],
+   "start": 4.296,
+   "end": 8.721,
+   "words": [
+    [
+     "Am",
+     4.296,
+     4.356
+    ],
+    [
+     "Riff",
+     4.366,
+     4.676
+    ],
+    [
+     "gibt",
+     4.846,
+     5.006
+    ],
+    [
+     "es",
+     5.006,
+     5.156
+    ],
+    [
+     "Putzerfische.",
+     5.166,
+     6.004
+    ],
+    [
+     "Sie",
+     6.046,
+     6.206
+    ],
+    [
+     "fressen",
+     6.206,
+     6.676
+    ],
+    [
+     "großen",
+     6.686,
+     6.996
+    ],
+    [
+     "Fischen",
+     7.006,
+     7.326
+    ],
+    [
+     "die",
+     7.326,
+     7.486
+    ],
+    [
+     "Parasiten",
+     7.486,
+     8.126
+    ],
+    [
+     "von",
+     8.126,
+     8.206
+    ],
+    [
+     "der",
+     8.206,
+     8.366
+    ],
+    [
+     "Haut.",
+     8.366,
+     8.721
+    ]
+   ]
+  },
+  {
+   "id": "a2",
+   "scene": 1,
+   "cap": "Der große Fisch hält still. Er macht sogar das Maul auf.",
+   "say": "Der große Fisch hält still. Er macht sogar das Maul auf.",
+   "score": 1.0,
+   "asr": "Der große Fisch hält still, er macht sogar das Maul auf.",
+   "emph": [],
+   "start": 9.071,
+   "end": 12.317,
+   "words": [
+    [
+     "Der",
+     9.071,
+     9.131
+    ],
+    [
+     "große",
+     9.141,
+     9.531
+    ],
+    [
+     "Fisch",
+     9.541,
+     9.941
+    ],
+    [
+     "hält",
+     9.941,
+     10.251
+    ],
+    [
+     "still.",
+     10.261,
+     10.544
+    ],
+    [
+     "Er",
+     10.661,
+     10.851
+    ],
+    [
+     "macht",
+     10.901,
+     11.141
+    ],
+    [
+     "sogar",
+     11.141,
+     11.461
+    ],
+    [
+     "das",
+     11.461,
+     11.621
+    ],
+    [
+     "Maul",
+     11.621,
+     12.051
+    ],
+    [
+     "auf.",
+     12.101,
+     12.316
+    ]
+   ]
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "cap": "Dann kommt ein anderer. Gleiche Farbe. Gleicher Streifen.",
+   "say": "Dann kommt ein anderer. Gleiche Farbe. Gleicher Streifen.",
+   "score": 1.0,
+   "asr": "Dann kommt ein anderer. Gleiche Farbe, gleicher Streifen.",
+   "emph": [],
+   "start": 12.967,
+   "end": 17.519,
+   "words": [
+    [
+     "Dann",
+     12.967,
+     13.24
+    ],
+    [
+     "kommt",
+     13.277,
+     13.627
+    ],
+    [
+     "ein",
+     13.677,
+     13.907
+    ],
+    [
+     "anderer.",
+     13.917,
+     14.547
+    ],
+    [
+     "Gleiche",
+     14.957,
+     15.597
+    ],
+    [
+     "Farbe.",
+     15.597,
+     16.067
+    ],
+    [
+     "Gleicher",
+     16.317,
+     16.867
+    ],
+    [
+     "Streifen.",
+     16.877,
+     17.507
+    ]
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "cap": "Er tanzt sogar denselben Tanz.",
+   "say": "Er tanzt sogar denselben Tanz.",
+   "score": 1.0,
+   "asr": "Er tanzt sogar denselben Tanz.",
+   "emph": [],
+   "start": 17.919,
+   "end": 20.024,
+   "words": [
+    [
+     "Er",
+     17.919,
+     18.059
+    ],
+    [
+     "tanzt",
+     18.149,
+     18.579
+    ],
+    [
+     "sogar",
+     18.629,
+     18.939
+    ],
+    [
+     "denselben",
+     18.949,
+     19.509
+    ],
+    [
+     "Tanz.",
+     19.509,
+     20.024
+    ]
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "cap": "Der große Fisch hält wieder still.",
+   "say": "Der große Fisch hält wieder still.",
+   "score": 1.0,
+   "asr": "Der große Fisch hält wieder still.",
+   "emph": [],
+   "start": 20.424,
+   "end": 22.285,
+   "words": [
+    [
+     "Der",
+     20.424,
+     20.484
+    ],
+    [
+     "große",
+     20.494,
+     20.884
+    ],
+    [
+     "Fisch",
+     20.894,
+     21.294
+    ],
+    [
+     "hält",
+     21.294,
+     21.604
+    ],
+    [
+     "wieder",
+     21.614,
+     21.934
+    ],
+    [
+     "still.",
+     21.934,
+     22.286
+    ]
+   ]
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "cap": "Und der Kleine beißt ihm ein Stück Fleisch heraus.",
+   "say": "Und der Kleine beißt ihm ein Stück Fleisch heraus.",
+   "score": 1.0,
+   "asr": "Und der Kleine beißt ihm ein Stück Fleisch heraus.",
+   "emph": [],
+   "start": 22.785,
+   "end": 25.308,
+   "words": [
+    [
+     "Und",
+     22.785,
+     22.845
+    ],
+    [
+     "der",
+     22.855,
+     23.015
+    ],
+    [
+     "Kleine",
+     23.015,
+     23.485
+    ],
+    [
+     "beißt",
+     23.495,
+     23.885
+    ],
+    [
+     "ihm",
+     23.975,
+     24.135
+    ],
+    [
+     "ein",
+     24.135,
+     24.215
+    ],
+    [
+     "Stück",
+     24.215,
+     24.535
+    ],
+    [
+     "Fleisch",
+     24.535,
+     24.855
+    ],
+    [
+     "heraus.",
+     24.855,
+     25.308
+    ]
+   ]
+  },
+  {
+   "id": "b5",
+   "scene": 2,
+   "cap": "Seitdem zuckt er zusammen. Auch bei den echten.",
+   "say": "Seitdem zuckt er zusammen. Auch bei den echten.",
+   "score": 1.0,
+   "asr": "Seitdem zuckt er zusammen, auch bei den Echten.",
+   "emph": [],
+   "start": 25.908,
+   "end": 28.813,
+   "words": [
+    [
+     "Seitdem",
+     25.908,
+     26.448
+    ],
+    [
+     "zuckt",
+     26.458,
+     26.928
+    ],
+    [
+     "er",
+     26.938,
+     27.088
+    ],
+    [
+     "zusammen.",
+     27.098,
+     27.541
+    ],
+    [
+     "Auch",
+     27.738,
+     27.898
+    ],
+    [
+     "bei",
+     27.898,
+     28.128
+    ],
+    [
+     "den",
+     28.138,
+     28.368
+    ],
+    [
+     "echten.",
+     28.378,
+     28.813
+    ]
+   ]
+  },
+  {
+   "id": "d1",
+   "scene": 3,
+   "cap": "Das ist falsche Vertrautheit. Dich verletzt kein Fremder. Sondern jemand, der sich anfühlt wie Hilfe.",
+   "say": "Das ist falsche Vertrautheit. Dich verletzt kein Fremder. Sondern jemand, der sich anfühlt wie Hilfe.",
+   "score": 1.0,
+   "asr": "Das ist falsche Vertrautheit. Dich verletzt kein Fremder, sondern jemand, der sich anfühlt wie Hilfe.",
+   "emph": [],
+   "start": 29.813,
+   "end": 35.174,
+   "words": [
+    [
+     "Das",
+     29.813,
+     29.873
+    ],
+    [
+     "ist",
+     29.883,
+     30.113
+    ],
+    [
+     "falsche",
+     30.123,
+     30.603
+    ],
+    [
+     "Vertrautheit.",
+     30.603,
+     31.213
+    ],
+    [
+     "Dich",
+     31.403,
+     31.643
+    ],
+    [
+     "verletzt",
+     31.643,
+     32.113
+    ],
+    [
+     "kein",
+     32.123,
+     32.353
+    ],
+    [
+     "Fremder.",
+     32.363,
+     32.86
+    ],
+    [
+     "Sondern",
+     33.003,
+     33.323
+    ],
+    [
+     "jemand,",
+     33.323,
+     33.606
+    ],
+    [
+     "der",
+     33.643,
+     33.803
+    ],
+    [
+     "sich",
+     33.803,
+     33.963
+    ],
+    [
+     "anfühlt",
+     33.963,
+     34.433
+    ],
+    [
+     "wie",
+     34.523,
+     34.683
+    ],
+    [
+     "Hilfe.",
+     34.683,
+     35.174
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "scene": 4,
+   "cap": "Er hat zugehört, als es dir schlecht ging. Im Streit benutzt er jedes Wort.",
+   "say": "Er hat zugehört, als es dir schlecht ging. Im Streit benutzt er jedes Wort.",
+   "score": 1.0,
+   "asr": "Er hat zugehört, als es dir schlecht ging. Im Streit benutzt er jedes Wort.",
+   "emph": [],
+   "start": 35.874,
+   "end": 39.921,
+   "words": [
+    [
+     "Er",
+     35.874,
+     35.934
+    ],
+    [
+     "hat",
+     35.944,
+     36.227
+    ],
+    [
+     "zugehört,",
+     36.264,
+     36.787
+    ],
+    [
+     "als",
+     36.824,
+     36.984
+    ],
+    [
+     "es",
+     36.984,
+     37.134
+    ],
+    [
+     "dir",
+     37.144,
+     37.374
+    ],
+    [
+     "schlecht",
+     37.384,
+     37.624
+    ],
+    [
+     "ging.",
+     37.624,
+     37.907
+    ],
+    [
+     "Im",
+     38.104,
+     38.254
+    ],
+    [
+     "Streit",
+     38.264,
+     38.654
+    ],
+    [
+     "benutzt",
+     38.664,
+     39.064
+    ],
+    [
+     "er",
+     39.064,
+     39.214
+    ],
+    [
+     "jedes",
+     39.224,
+     39.534
+    ],
+    [
+     "Wort.",
+     39.544,
+     39.92
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "scene": 4,
+   "cap": "Als Kind hast du ein Geheimnis erzählt. Am Abend lachte die ganze Familie.",
+   "say": "Als Kind hast du ein Geheimnis erzählt. Am Abend lachte die ganze Familie.",
+   "score": 1.0,
+   "asr": "Als Kind hast du ein Geheimnis erzählt, am Abend lachte die ganze Familie.",
+   "emph": [],
+   "start": 40.321,
+   "end": 44.565,
+   "words": [
+    [
+     "Als",
+     40.321,
+     40.408
+    ],
+    [
+     "Kind",
+     40.471,
+     40.861
+    ],
+    [
+     "hast",
+     40.871,
+     41.111
+    ],
+    [
+     "du",
+     41.111,
+     41.261
+    ],
+    [
+     "ein",
+     41.271,
+     41.431
+    ],
+    [
+     "Geheimnis",
+     41.431,
+     41.991
+    ],
+    [
+     "erzählt.",
+     41.991,
+     42.341
+    ],
+    [
+     "Am",
+     42.551,
+     42.701
+    ],
+    [
+     "Abend",
+     42.711,
+     43.111
+    ],
+    [
+     "lachte",
+     43.111,
+     43.591
+    ],
+    [
+     "die",
+     43.591,
+     43.671
+    ],
+    [
+     "ganze",
+     43.671,
+     43.981
+    ],
+    [
+     "Familie.",
+     43.991,
+     44.566
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "scene": 4,
+   "cap": "Heute fragt jemand: Wie geht es dir? Und du sagst: Gut.",
+   "say": "Heute fragt jemand: Wie geht es dir? Und du sagst: Gut.",
+   "score": 1.0,
+   "asr": "Heute fragt jemand, wie geht es dir? und du sagst, gut.",
+   "emph": [],
+   "start": 44.965,
+   "end": 48.806,
+   "words": [
+    [
+     "Heute",
+     44.965,
+     45.265
+    ],
+    [
+     "fragt",
+     45.275,
+     45.665
+    ],
+    [
+     "jemand:",
+     45.755,
+     46.118
+    ],
+    [
+     "Wie",
+     46.315,
+     46.475
+    ],
+    [
+     "geht",
+     46.475,
+     46.785
+    ],
+    [
+     "es",
+     46.795,
+     46.945
+    ],
+    [
+     "dir?",
+     46.955,
+     47.132
+    ],
+    [
+     "Und",
+     47.355,
+     47.515
+    ],
+    [
+     "du",
+     47.515,
+     47.705
+    ],
+    [
+     "sagst:",
+     47.755,
+     48.145
+    ],
+    [
+     "Gut.",
+     48.395,
+     48.625
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 5,
+   "cap": "Eigentlich sah er aus wie Hilfe.",
+   "say": "Eigentlich sah er aus wie Hilfe.",
+   "score": 1.0,
+   "asr": "Eigentlich sah er aus wie Hilfe.",
+   "emph": [],
+   "start": 49.556,
+   "end": 51.376,
+   "words": [
+    [
+     "Eigentlich",
+     49.556,
+     50.026
+    ],
+    [
+     "sah",
+     50.026,
+     50.256
+    ],
+    [
+     "er",
+     50.346,
+     50.496
+    ],
+    [
+     "aus",
+     50.506,
+     50.736
+    ],
+    [
+     "wie",
+     50.746,
+     50.906
+    ],
+    [
+     "Hilfe.",
+     50.906,
+     51.376
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "scene": 6,
+   "cap": "Wem traust du seitdem nicht mehr?",
+   "say": "Wem traust du seitdem nicht mehr?",
+   "score": 1.0,
+   "asr": "Wem traust du seitdem nicht mehr?",
+   "emph": [],
+   "start": 52.076,
+   "end": 53.774,
+   "words": [
+    [
+     "Wem",
+     52.076,
+     52.296
+    ],
+    [
+     "traust",
+     52.386,
+     52.786
+    ],
+    [
+     "du",
+     52.786,
+     52.936
+    ],
+    [
+     "seitdem",
+     52.946,
+     53.346
+    ],
+    [
+     "nicht",
+     53.346,
+     53.586
+    ],
+    [
+     "mehr?",
+     53.586,
+     53.773
+    ]
+   ]
+  }
+ ]
+};

@@ -1,1 +1,867 @@
-window.TIMING={"total": 60.36500000000013, "segments": [{"id": "h1", "scene": 0, "text": "Niemand hielt ihn fest. Nur seine eigene Hand.", "start": 0.1, "end": 3.3249999999999993, "words": [["Niemand", 0.1, 0.575], ["hielt", 0.575, 0.94], ["ihn", 0.94, 1.195], ["fest.", 1.195, 1.56], ["Nur", 1.74, 1.995], ["seine", 1.995, 2.36], ["eigene", 2.36, 2.78], ["Hand.", 2.78, 3.145]]}, {"id": "a1", "scene": 1, "text": "Eine Kokosnuss hängt an einer Kette. Darin liegt Reis.", "start": 3.894999999999999, "end": 7.595000000000001, "words": [["Eine", 3.895, 4.205], ["Kokosnuss", 4.205, 4.79], ["hängt", 4.79, 5.155], ["an", 5.155, 5.355], ["einer", 5.355, 5.72], ["Kette.", 5.72, 6.14], ["Darin", 6.32, 6.685], ["liegt", 6.685, 7.05], ["Reis.", 7.05, 7.415]]}, {"id": "a2", "scene": 1, "text": "Das Loch ist klein. Eine offene Hand passt hinein.", "start": 8.065000000000001, "end": 11.545000000000003, "words": [["Das", 8.065, 8.32], ["Loch", 8.32, 8.63], ["ist", 8.63, 8.885], ["klein.", 8.885, 9.305], ["Eine", 9.485, 9.795], ["offene", 9.795, 10.215], ["Hand", 10.215, 10.525], ["passt", 10.525, 10.89], ["hinein.", 10.89, 11.365]]}, {"id": "a3", "scene": 1, "text": "Der Affe greift zu. Aber die Faust passt nicht mehr heraus.", "start": 12.065000000000003, "end": 16.110000000000007, "words": [["Der", 12.065, 12.32], ["Affe", 12.32, 12.63], ["greift", 12.63, 13.05], ["zu.", 13.05, 13.305], ["Aber", 13.485, 13.795], ["die", 13.795, 14.05], ["Faust", 14.05, 14.415], ["passt", 14.415, 14.78], ["nicht", 14.78, 15.145], ["mehr", 15.145, 15.455], ["heraus.", 15.455, 15.93]]}, {"id": "b1", "scene": 2, "text": "Er zieht. Er zerrt. Er schreit.", "start": 16.730000000000008, "end": 19.24000000000001, "words": [["Er", 16.73, 16.93], ["zieht.", 16.93, 17.35], ["Er", 17.53, 17.73], ["zerrt.", 17.73, 18.15], ["Er", 18.33, 18.53], ["schreit.", 18.53, 19.06]]}, {"id": "b2", "scene": 2, "text": "In der Ferne hört er Schritte. Er müsste nur die Hand öffnen.", "start": 19.81000000000001, "end": 24.000000000000004, "words": [["In", 19.81, 20.01], ["der", 20.01, 20.265], ["Ferne", 20.265, 20.63], ["hört", 20.63, 20.94], ["er", 20.94, 21.14], ["Schritte.", 21.14, 21.725], ["Er", 21.905, 22.105], ["müsste", 22.105, 22.525], ["nur", 22.525, 22.78], ["die", 22.78, 23.035], ["Hand", 23.035, 23.345], ["öffnen.", 23.345, 23.82]]}, {"id": "b3", "scene": 2, "text": "Die Schritte kommen näher. Er denkt: Dann war alles umsonst.", "start": 24.620000000000005, "end": 28.685000000000006, "words": [["Die", 24.62, 24.875], ["Schritte", 24.875, 25.405], ["kommen", 25.405, 25.825], ["näher.", 25.825, 26.245], ["Er", 26.425, 26.625], ["denkt:", 26.625, 27.045], ["Dann", 27.045, 27.355], ["war", 27.355, 27.61], ["alles", 27.61, 27.975], ["umsonst.", 27.975, 28.505]]}, {"id": "b4", "scene": 2, "text": "Er hält den Reis noch fester. Und dann fällt das Netz.", "start": 29.255000000000006, "end": 33.025000000000006, "words": [["Er", 29.255, 29.455], ["hält", 29.455, 29.765], ["den", 29.765, 30.02], ["Reis", 30.02, 30.33], ["noch", 30.33, 30.64], ["fester.", 30.64, 31.115], ["Und", 31.295, 31.55], ["dann", 31.55, 31.86], ["fällt", 31.86, 32.225], ["das", 32.225, 32.48], ["Netz.", 32.48, 32.845]]}, {"id": "d1", "scene": 3, "text": "Das nennt man Verlustaversion. Was du verlierst, wiegt schwerer als das, was du gewinnst.", "start": 33.94500000000001, "end": 39.74500000000003, "words": [["Das", 33.945, 34.2], ["nennt", 34.2, 34.565], ["man", 34.565, 34.82], ["Verlustaversion.", 34.82, 35.79], ["Was", 35.97, 36.225], ["du", 36.225, 36.425], ["verlierst,", 36.425, 37.065], ["wiegt", 37.065, 37.43], ["schwerer", 37.43, 37.96], ["als", 37.96, 38.215], ["das,", 38.215, 38.525], ["was", 38.525, 38.78], ["du", 38.78, 38.98], ["gewinnst.", 38.98, 39.565]]}, {"id": "c1", "scene": 4, "text": "Du bleibst bei ihm. Wegen der sieben Jahre, die schon weg sind.", "start": 40.36500000000003, "end": 44.665000000000056, "words": [["Du", 40.365, 40.565], ["bleibst", 40.565, 41.04], ["bei", 41.04, 41.295], ["ihm.", 41.295, 41.605], ["Wegen", 41.785, 42.15], ["der", 42.15, 42.405], ["sieben", 42.405, 42.825], ["Jahre,", 42.825, 43.245], ["die", 43.245, 43.5], ["schon", 43.5, 43.865], ["weg", 43.865, 44.12], ["sind.", 44.12, 44.485]]}, {"id": "c2", "scene": 4, "text": "Als Kind durftest du nie aufhören. Der Kurs war doch bezahlt.", "start": 45.18500000000006, "end": 49.34000000000008, "words": [["Als", 45.185, 45.44], ["Kind", 45.44, 45.75], ["durftest", 45.75, 46.28], ["du", 46.28, 46.48], ["nie", 46.48, 46.735], ["aufhören.", 46.735, 47.32], ["Der", 47.5, 47.755], ["Kurs", 47.755, 48.065], ["war", 48.065, 48.32], ["doch", 48.32, 48.63], ["bezahlt.", 48.63, 49.16]]}, {"id": "c3", "scene": 4, "text": "Heute sitzt du im falschen Job. Weil du so lange dafür gelernt hast.", "start": 49.860000000000085, "end": 54.47000000000011, "words": [["Heute", 49.86, 50.225], ["sitzt", 50.225, 50.59], ["du", 50.59, 50.79], ["im", 50.79, 50.99], ["falschen", 50.99, 51.52], ["Job.", 51.52, 51.83], ["Weil", 52.01, 52.32], ["du", 52.32, 52.52], ["so", 52.52, 52.72], ["lange", 52.72, 53.085], ["dafür", 53.085, 53.45], ["gelernt", 53.45, 53.925], ["hast.", 53.925, 54.29]]}, {"id": "e1", "scene": 5, "text": "Eigentlich könntest du gehen.", "start": 55.140000000000114, "end": 57.11000000000012, "words": [["Eigentlich", 55.14, 55.78], ["könntest", 55.78, 56.31], ["du", 56.31, 56.51], ["gehen.", 56.51, 56.93]]}, {"id": "k1", "scene": 6, "text": "Was hält deine Hand noch fest?", "start": 57.73000000000012, "end": 59.64500000000013, "words": [["Was", 57.73, 57.985], ["hält", 57.985, 58.295], ["deine", 58.295, 58.66], ["Hand", 58.66, 58.97], ["noch", 58.97, 59.28], ["fest?", 59.28, 59.645]]}]};
+window.TIMING={
+ "total": 55.817,
+ "segments": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "cap": "Niemand hielt ihn fest. Nur seine eigene Hand.",
+   "say": "Niemand hielt ihn fest. Nur seine eigene Hand.",
+   "score": 1.0,
+   "asr": "Niemand hielt ihn fest, nur seine eigene Hand.",
+   "emph": [],
+   "start": 0.12,
+   "end": 3.421,
+   "words": [
+    [
+     "Niemand",
+     0.12,
+     0.58
+    ],
+    [
+     "hielt",
+     0.59,
+     0.98
+    ],
+    [
+     "ihn",
+     0.99,
+     1.15
+    ],
+    [
+     "fest.",
+     1.15,
+     1.567
+    ],
+    [
+     "Nur",
+     1.87,
+     2.153
+    ],
+    [
+     "seine",
+     2.19,
+     2.51
+    ],
+    [
+     "eigene",
+     2.51,
+     3.06
+    ],
+    [
+     "Hand.",
+     3.07,
+     3.421
+    ]
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "cap": "Eine Kokosnuss hängt an einer Kette. Darin liegt Reis.",
+   "say": "Eine Kokosnuss hängt an einer Kette. Darin liegt Reis.",
+   "score": 1.0,
+   "asr": "Eine Kokosnuss hängt an einer Kette, darin liegt Reis.",
+   "emph": [],
+   "start": 4.071,
+   "end": 7.712,
+   "words": [
+    [
+     "Eine",
+     4.071,
+     4.221
+    ],
+    [
+     "Kokosnuss",
+     4.221,
+     5.251
+    ],
+    [
+     "hängt",
+     5.261,
+     5.571
+    ],
+    [
+     "an",
+     5.581,
+     5.731
+    ],
+    [
+     "einer",
+     5.741,
+     5.901
+    ],
+    [
+     "Kette.",
+     5.901,
+     6.371
+    ],
+    [
+     "Darin",
+     6.461,
+     6.851
+    ],
+    [
+     "liegt",
+     6.861,
+     7.211
+    ],
+    [
+     "Reis.",
+     7.261,
+     7.691
+    ]
+   ]
+  },
+  {
+   "id": "a2",
+   "scene": 1,
+   "cap": "Das Loch ist klein. Eine offene Hand passt hinein.",
+   "say": "Das Loch ist klein. Eine offene Hand passt hinein.",
+   "score": 1.0,
+   "asr": "Das Loch ist klein, eine offene Hand passt hinein.",
+   "emph": [],
+   "start": 8.062,
+   "end": 10.989,
+   "words": [
+    [
+     "Das",
+     8.062,
+     8.122
+    ],
+    [
+     "Loch",
+     8.132,
+     8.602
+    ],
+    [
+     "ist",
+     8.612,
+     8.772
+    ],
+    [
+     "klein.",
+     8.772,
+     9.082
+    ],
+    [
+     "Eine",
+     9.332,
+     9.492
+    ],
+    [
+     "offene",
+     9.492,
+     9.882
+    ],
+    [
+     "Hand",
+     9.892,
+     10.212
+    ],
+    [
+     "passt",
+     10.212,
+     10.562
+    ],
+    [
+     "hinein.",
+     10.612,
+     10.989
+    ]
+   ]
+  },
+  {
+   "id": "a3",
+   "scene": 1,
+   "cap": "Der Affe greift zu. Aber die Faust passt nicht mehr heraus.",
+   "say": "Der Affe greift zu. Aber die Faust passt nicht mehr heraus.",
+   "score": 1.0,
+   "asr": "Der Affe greift zu, aber die Faust passt nicht mehr heraus.",
+   "emph": [],
+   "start": 11.389,
+   "end": 14.813,
+   "words": [
+    [
+     "Der",
+     11.389,
+     11.449
+    ],
+    [
+     "Affe",
+     11.459,
+     11.849
+    ],
+    [
+     "greift",
+     11.939,
+     12.329
+    ],
+    [
+     "zu.",
+     12.339,
+     12.489
+    ],
+    [
+     "Aber",
+     12.659,
+     12.819
+    ],
+    [
+     "die",
+     12.819,
+     12.979
+    ],
+    [
+     "Faust",
+     12.979,
+     13.609
+    ],
+    [
+     "passt",
+     13.619,
+     13.929
+    ],
+    [
+     "nicht",
+     13.939,
+     14.099
+    ],
+    [
+     "mehr",
+     14.099,
+     14.259
+    ],
+    [
+     "heraus.",
+     14.259,
+     14.769
+    ]
+   ]
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "cap": "Er zieht. Er zerrt. Er schreit.",
+   "say": "Er zieht. Er zerrt. Er schreit.",
+   "score": 1.0,
+   "asr": "Er zieht, er zerrt. Er schreit.",
+   "emph": [],
+   "start": 15.513,
+   "end": 18.227,
+   "words": [
+    [
+     "Er",
+     15.513,
+     15.653
+    ],
+    [
+     "zieht.",
+     15.743,
+     16.253
+    ],
+    [
+     "Er",
+     16.463,
+     16.653
+    ],
+    [
+     "zerrt.",
+     16.703,
+     17.253
+    ],
+    [
+     "Er",
+     17.423,
+     17.613
+    ],
+    [
+     "schreit.",
+     17.663,
+     18.226
+    ]
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "cap": "In der Ferne hört er Schritte. Er müsste nur die Hand öffnen.",
+   "say": "In der Ferne hört er Schritte. Er müsste nur die Hand öffnen.",
+   "score": 1.0,
+   "asr": "In der Ferne hört er Schritte, er müsste nur die Hand öffnen.",
+   "emph": [],
+   "start": 18.677,
+   "end": 22.153,
+   "words": [
+    [
+     "In",
+     18.677,
+     18.737
+    ],
+    [
+     "der",
+     18.747,
+     18.907
+    ],
+    [
+     "Ferne",
+     18.907,
+     19.377
+    ],
+    [
+     "hört",
+     19.387,
+     19.627
+    ],
+    [
+     "er",
+     19.627,
+     19.777
+    ],
+    [
+     "Schritte.",
+     19.787,
+     20.257
+    ],
+    [
+     "Er",
+     20.427,
+     20.617
+    ],
+    [
+     "müsste",
+     20.667,
+     20.987
+    ],
+    [
+     "nur",
+     20.987,
+     21.147
+    ],
+    [
+     "die",
+     21.147,
+     21.307
+    ],
+    [
+     "Hand",
+     21.307,
+     21.627
+    ],
+    [
+     "öffnen.",
+     21.627,
+     22.153
+    ]
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "cap": "Die Schritte kommen näher. Er denkt: Dann war alles umsonst.",
+   "say": "Die Schritte kommen näher. Er denkt: Dann war alles umsonst.",
+   "score": 1.0,
+   "asr": "Die Schritte kommen näher, er denkt, dann war alles umsonst.",
+   "emph": [],
+   "start": 22.653,
+   "end": 26.091,
+   "words": [
+    [
+     "Die",
+     22.653,
+     22.713
+    ],
+    [
+     "Schritte",
+     22.723,
+     23.193
+    ],
+    [
+     "kommen",
+     23.203,
+     23.523
+    ],
+    [
+     "näher.",
+     23.523,
+     23.833
+    ],
+    [
+     "Er",
+     24.003,
+     24.153
+    ],
+    [
+     "denkt:",
+     24.163,
+     24.473
+    ],
+    [
+     "Dann",
+     24.643,
+     24.953
+    ],
+    [
+     "war",
+     24.963,
+     25.193
+    ],
+    [
+     "alles",
+     25.203,
+     25.443
+    ],
+    [
+     "umsonst.",
+     25.443,
+     26.091
+    ]
+   ]
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "cap": "Er hält den Reis noch fester. Und dann fällt das Netz.",
+   "say": "Er hält den Reis noch fester. Und dann fällt das Netz.",
+   "score": 1.0,
+   "asr": "Er hält den Reis noch fester und dann fällt das Netz.",
+   "emph": [],
+   "start": 26.541,
+   "end": 29.605,
+   "words": [
+    [
+     "Er",
+     26.541,
+     26.601
+    ],
+    [
+     "hält",
+     26.611,
+     26.921
+    ],
+    [
+     "den",
+     26.931,
+     27.161
+    ],
+    [
+     "Reis",
+     27.171,
+     27.481
+    ],
+    [
+     "noch",
+     27.491,
+     27.731
+    ],
+    [
+     "fester.",
+     27.731,
+     28.211
+    ],
+    [
+     "Und",
+     28.211,
+     28.441
+    ],
+    [
+     "dann",
+     28.451,
+     28.611
+    ],
+    [
+     "fällt",
+     28.611,
+     29.011
+    ],
+    [
+     "das",
+     29.011,
+     29.241
+    ],
+    [
+     "Netz.",
+     29.251,
+     29.481
+    ]
+   ]
+  },
+  {
+   "id": "d1",
+   "scene": 3,
+   "cap": "Das nennt man Verlustaversion. Was du verlierst, wiegt schwerer als das, was du gewinnst.",
+   "say": "Das nennt man Verlustaversion. Was du verlierst, wiegt schwerer als das, was du gewinnst.",
+   "score": 1.0,
+   "asr": "Das nennt man Verlustaversion. Was du verlierst, wiegt schwerer als das, was du gewinnst.",
+   "emph": [],
+   "start": 30.605,
+   "end": 35.379,
+   "words": [
+    [
+     "Das",
+     30.605,
+     30.665
+    ],
+    [
+     "nennt",
+     30.675,
+     30.985
+    ],
+    [
+     "man",
+     30.995,
+     31.225
+    ],
+    [
+     "Verlustaversion.",
+     31.235,
+     32.265
+    ],
+    [
+     "Was",
+     32.435,
+     32.665
+    ],
+    [
+     "du",
+     32.675,
+     32.825
+    ],
+    [
+     "verlierst,",
+     32.835,
+     33.325
+    ],
+    [
+     "wiegt",
+     33.395,
+     33.705
+    ],
+    [
+     "schwerer",
+     33.715,
+     34.145
+    ],
+    [
+     "als",
+     34.195,
+     34.355
+    ],
+    [
+     "das,",
+     34.355,
+     34.478
+    ],
+    [
+     "was",
+     34.515,
+     34.675
+    ],
+    [
+     "du",
+     34.675,
+     34.825
+    ],
+    [
+     "gewinnst.",
+     34.835,
+     35.378
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "scene": 4,
+   "cap": "Du bleibst bei ihm. Wegen der sieben Jahre, die schon weg sind.",
+   "say": "Du bleibst bei ihm. Wegen der sieben Jahre, die schon weg sind.",
+   "score": 1.0,
+   "asr": "Du bleibst bei ihm, wegen der sieben Jahre, die schon weg sind.",
+   "emph": [],
+   "start": 36.079,
+   "end": 39.744,
+   "words": [
+    [
+     "Du",
+     36.079,
+     36.139
+    ],
+    [
+     "bleibst",
+     36.309,
+     36.779
+    ],
+    [
+     "bei",
+     36.789,
+     37.019
+    ],
+    [
+     "ihm.",
+     37.029,
+     37.206
+    ],
+    [
+     "Wegen",
+     37.349,
+     37.669
+    ],
+    [
+     "der",
+     37.669,
+     37.829
+    ],
+    [
+     "sieben",
+     37.829,
+     38.149
+    ],
+    [
+     "Jahre,",
+     38.149,
+     38.459
+    ],
+    [
+     "die",
+     38.629,
+     38.859
+    ],
+    [
+     "schon",
+     38.869,
+     39.179
+    ],
+    [
+     "weg",
+     39.189,
+     39.472
+    ],
+    [
+     "sind.",
+     39.509,
+     39.744
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "scene": 4,
+   "cap": "Als Kind durftest du nie aufhören. Der Kurs war doch bezahlt.",
+   "say": "Als Kind durftest du nie aufhören. Der Kurs war doch bezahlt.",
+   "score": 1.0,
+   "asr": "Als Kind durftest du nie aufhören, der Kurs war doch bezahlt.",
+   "emph": [],
+   "start": 40.144,
+   "end": 43.823,
+   "words": [
+    [
+     "Als",
+     40.144,
+     40.284
+    ],
+    [
+     "Kind",
+     40.374,
+     40.764
+    ],
+    [
+     "durftest",
+     40.774,
+     41.334
+    ],
+    [
+     "du",
+     41.334,
+     41.484
+    ],
+    [
+     "nie",
+     41.494,
+     41.724
+    ],
+    [
+     "aufhören.",
+     41.734,
+     42.244
+    ],
+    [
+     "Der",
+     42.374,
+     42.534
+    ],
+    [
+     "Kurs",
+     42.534,
+     42.924
+    ],
+    [
+     "war",
+     42.934,
+     43.094
+    ],
+    [
+     "doch",
+     43.094,
+     43.254
+    ],
+    [
+     "bezahlt.",
+     43.254,
+     43.804
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "scene": 4,
+   "cap": "Heute sitzt du im falschen Job. Weil du so lange dafür gelernt hast.",
+   "say": "Heute sitzt du im falschen Job. Weil du so lange dafür gelernt hast.",
+   "score": 1.0,
+   "asr": "Heute sitzt du im falschen Job, weil du so lange dafür gelernt hast.",
+   "emph": [],
+   "start": 44.223,
+   "end": 48.361,
+   "words": [
+    [
+     "Heute",
+     44.223,
+     44.576
+    ],
+    [
+     "sitzt",
+     44.613,
+     44.843
+    ],
+    [
+     "du",
+     44.853,
+     45.003
+    ],
+    [
+     "im",
+     45.013,
+     45.203
+    ],
+    [
+     "falschen",
+     45.253,
+     45.653
+    ],
+    [
+     "Job.",
+     45.653,
+     46.043
+    ],
+    [
+     "Weil",
+     46.293,
+     46.533
+    ],
+    [
+     "du",
+     46.533,
+     46.683
+    ],
+    [
+     "so",
+     46.693,
+     46.843
+    ],
+    [
+     "lange",
+     46.853,
+     47.163
+    ],
+    [
+     "dafür",
+     47.173,
+     47.573
+    ],
+    [
+     "gelernt",
+     47.573,
+     47.963
+    ],
+    [
+     "hast.",
+     48.053,
+     48.36
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 5,
+   "cap": "Eigentlich könntest du gehen.",
+   "say": "Eigentlich könntest du gehen.",
+   "score": 1.0,
+   "asr": "Eigentlich könntest du gehen.",
+   "emph": [],
+   "start": 49.111,
+   "end": 50.685,
+   "words": [
+    [
+     "Eigentlich",
+     49.111,
+     49.661
+    ],
+    [
+     "könntest",
+     49.661,
+     50.141
+    ],
+    [
+     "du",
+     50.141,
+     50.291
+    ],
+    [
+     "gehen.",
+     50.301,
+     50.685
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "scene": 6,
+   "cap": "Was hält deine Hand noch fest?",
+   "say": "Was hält deine Hand noch fest?",
+   "score": 1.0,
+   "asr": "Was hält deine Hand noch fest?",
+   "emph": [],
+   "start": 51.385,
+   "end": 53.217,
+   "words": [
+    [
+     "Was",
+     51.385,
+     51.525
+    ],
+    [
+     "hält",
+     51.615,
+     51.925
+    ],
+    [
+     "deine",
+     52.015,
+     52.255
+    ],
+    [
+     "Hand",
+     52.255,
+     52.645
+    ],
+    [
+     "noch",
+     52.655,
+     52.815
+    ],
+    [
+     "fest?",
+     52.815,
+     53.217
+    ]
+   ]
+  }
+ ]
+};
