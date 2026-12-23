@@ -1,17 +1,17 @@
 # Graph Report - ANATOMIQ  (2026-12-23)
 
 ## Corpus Check
-- 345 files · ~558,462 words
+- 344 files · ~556,667 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 4 file(s) not represented in the graph (top: (none) 2, .otf 2)
 
 ## Summary
-- 2844 nodes · 4226 edges · 239 communities (165 shown, 74 thin omitted)
+- 2824 nodes · 4181 edges · 241 communities (167 shown, 74 thin omitted)
 - Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 55 edges (avg confidence: 0.85)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `b87cc158`
+- Built from commit: `78a85a2b`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -96,7 +96,7 @@
 - niere/web/engine.js
 - kreatin/web/engine.js
 - engine/engine.js
-- _tmp_neu.py
+- ref_child_process
 - organs.js
 - scenes1.js
 - mitochondrien/web/cells_b.js
@@ -188,6 +188,7 @@
 - folge15/schnitt.js
 - folge20/szenen.js
 - folge24/szenen.js
+- check_pubmed.py
 - folge17/szenen.js
 - folge19/szenen.js
 - folge18/szenen.js
@@ -221,6 +222,7 @@
 - folge25/schnitt.js
 - folge26/schnitt.js
 - folge28/szenen.js
+- check_dossiers.py
 - folge27/szenen.js
 - Folge 27: Der Wal, der anders klingt
 - Folge 28: Zwei Teller
@@ -266,7 +268,7 @@
 ## Import Cycles
 - None detected.
 
-## Communities (239 total, 74 thin omitted)
+## Communities (241 total, 74 thin omitted)
 
 ### Community 0 - "main.mjs"
 Cohesion: 0.11
@@ -361,20 +363,20 @@ Cohesion: 0.11
 Nodes (22): author, dependencies, @fontsource/ibm-plex-mono@^5.3.2, @fontsource/ibm-plex-sans-condensed@^5.3.1, @fontsource/ibm-plex-serif@^5.3.1, @ibm/plex-mono@^2.5.0, @ibm/plex-sans-condensed@^3.0.0, @ibm/plex-serif@^2.0.0 (+14 more)
 
 ### Community 28 - "json"
-Cohesion: 0.09
-Nodes (13): ausfuehren(), _get(), modelle(), verfuegbar(), check_dossier(), load(), main(), texts() (+5 more)
+Cohesion: 0.12
+Nodes (9): ausfuehren(), _get(), modelle(), verfuegbar(), load(), load(), load(), epmc() (+1 more)
 
 ### Community 29 - "stimme.py"
-Cohesion: 0.17
+Cohesion: 0.16
 Nodes (13): asr(), cap_words(), chain(), hint_ok(), line(), norm(), recognizer(), score() (+5 more)
 
 ### Community 30 - "re"
-Cohesion: 0.11
-Nodes (17): lufs(), run(), run(), run(), run(), run(), run(), run() (+9 more)
+Cohesion: 0.14
+Nodes (10): lufs(), run(), run(), run(), run(), run(), run(), run() (+2 more)
 
 ### Community 31 - "ref_path"
-Cohesion: 0.11
-Nodes (13): { chromium }, fs, { chromium }, path, { chromium }, fs, path, { spawnSync } (+5 more)
+Cohesion: 0.15
+Nodes (9): { chromium }, fs, { chromium }, path, fs, http, path, TYPES (+1 more)
 
 ### Community 32 - "cells_v6.js"
 Cohesion: 0.16
@@ -389,8 +391,8 @@ Cohesion: 0.15
 Nodes (10): agent(), { chromium }, close(), fs, log, open(), serve, src (+2 more)
 
 ### Community 35 - "soundfile"
-Cohesion: 0.13
-Nodes (11): f0(), load(), f0(), load(), f0(), load(), f0(), load() (+3 more)
+Cohesion: 0.15
+Nodes (12): f0(), load(), f0(), load(), f0(), load(), f0(), load() (+4 more)
 
 ### Community 37 - "anabolika/audio/sfx.py"
 Cohesion: 0.29
@@ -461,7 +463,7 @@ Cohesion: 0.18
 Nodes (7): { chromium }, fs, log, open(), src, tab(), wait()
 
 ### Community 54 - "geruest.py"
-Cohesion: 0.17
+Cohesion: 0.18
 Nodes (3): fit(), word_vars(), run()
 
 ### Community 55 - "Fünf Geschichten (Folge 4 bis 8)"
@@ -564,9 +566,9 @@ Nodes (5): buildCaptions(), FL, init(), SHAKES, stage
 Cohesion: 0.29
 Nodes (5): buildCaptions(), FL, init(), SHAKES, stage
 
-### Community 80 - "_tmp_neu.py"
-Cohesion: 0.16
-Nodes (13): asr(), cap_words(), chain(), hint_ok(), line(), norm(), recognizer(), score() (+5 more)
+### Community 80 - "ref_child_process"
+Cohesion: 0.15
+Nodes (8): { chromium }, fs, path, { spawnSync }, { chromium }, fs, path, { spawnSync }
 
 ### Community 81 - "organs.js"
 Cohesion: 0.48
@@ -729,8 +731,8 @@ Cohesion: 0.15
 Nodes (11): adler(), adlerflug(), adlerkopf(), baum(), farbmisch(), frosch(), hex(), schlange() (+3 more)
 
 ### Community 151 - "eigentlich/web/render.js"
-Cohesion: 0.12
-Nodes (10): { chromium }, fs, [ordner, was, ziel, ...rest], os, path, { spawn }, { chromium }, fs (+2 more)
+Cohesion: 0.20
+Nodes (6): { chromium }, fs, [ordner, was, ziel, ...rest], os, path, { spawn }
 
 ### Community 152 - "szenen.js"
 Cohesion: 0.29
@@ -812,6 +814,10 @@ Nodes (8): alteKueche, CHEFIN, FREUND, KELLNER, KLEIN, MANN, SIE, SZENEN
 Cohesion: 0.17
 Nodes (6): ALT, BAUER, DU, JUNG, MITTE, SZENEN
 
+### Community 188 - "check_pubmed.py"
+Cohesion: 0.26
+Nodes (6): load(), main(), norm(), page_title(), fetch(), load()
+
 ### Community 189 - "folge17/szenen.js"
 Cohesion: 0.18
 Nodes (7): FREUND, KIND, saal, SIE, SZENEN, VATER, ZF
@@ -892,6 +898,10 @@ Nodes (5): Bildunterschrift, Folge 23: Der Brief in der Schublade, Hooks, Skript
 Cohesion: 0.18
 Nodes (6): DU, OMA, SZENEN, teller(), tischklein(), TOCHTER
 
+### Community 222 - "check_dossiers.py"
+Cohesion: 0.27
+Nodes (4): check_dossier(), load(), main(), texts()
+
 ### Community 224 - "Folge 27: Der Wal, der anders klingt"
 Cohesion: 0.33
 Nodes (6): Bildunterschrift, Folge 27: Der Wal, der anders klingt, Hooks, Quellen, Skript mit Satzprüfung, Themenprüfung
@@ -930,23 +940,23 @@ Nodes (3): FA, FOLGE, N
 
 ## Knowledge Gaps
 - **9 isolated node(s):** `HF_HOME`, `OMNIVOICE_ANALYTICS_DISABLED`, `OMNIVOICE_DATA_DIR`, `OMNIVOICE_DEVICE`, `OMNIVOICE_DIAGNOSTICS_DISABLED` (+4 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 1615 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 1610 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
 - **74 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `Weitere Geschichten (ab Folge 16)` connect `Weitere Geschichten (ab Folge 16)` to `Folge 16: Die Stimme am Gleis`, `Folge 18: Die Mutter im Dunkeln`, `Folge 21: Im All`, `Folge 22: Der Kompass`, `Folge 24: Der längste Lauf`, `Folge 25: Der Arzt mit der Schüssel`, `Folge 26: Elf Tage Luft`, `Folge 19: Der Rauchmelder`, `Folge 20: Entschuldigung`, `Folge 23: Der Brief in der Schublade`, `Folge 27: Der Wal, der anders klingt`, `Folge 28: Zwei Teller`, `Folge 32: Der Leopard und der Skorpion`, `Folge 29: Das Krokodil ohne Zähne`, `Folge 30: Die rote Tür`, `Folge 31: Der Bär und das Reh`?**
-  _High betweenness centrality (0.001) - this node is a cross-community bridge._
+- **Why does `check_dossier()` connect `check_dossiers.py` to `re`?**
+  _High betweenness centrality (0.003) - this node is a cross-community bridge._
 - **What connects `HF_HOME`, `OMNIVOICE_ANALYTICS_DISABLED`, `OMNIVOICE_DATA_DIR` to the rest of the system?**
   _9 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `main.mjs` be split into smaller, more focused modules?**
   _Cohesion score 0.1054421768707483 - nodes in this community are weakly interconnected._
-- **Why does `Folge 26: Elf Tage Luft` connect `Folge 26: Elf Tage Luft` to `Weitere Geschichten (ab Folge 16)`?**
-  _High betweenness centrality (0.000) - this node is a cross-community bridge._
+- **Why does `Weitere Geschichten (ab Folge 16)` connect `Weitere Geschichten (ab Folge 16)` to `Folge 16: Die Stimme am Gleis`, `Folge 18: Die Mutter im Dunkeln`, `Folge 21: Im All`, `Folge 22: Der Kompass`, `Folge 24: Der längste Lauf`, `Folge 25: Der Arzt mit der Schüssel`, `Folge 26: Elf Tage Luft`, `Folge 19: Der Rauchmelder`, `Folge 20: Entschuldigung`, `Folge 23: Der Brief in der Schublade`, `Folge 27: Der Wal, der anders klingt`, `Folge 28: Zwei Teller`, `Folge 32: Der Leopard und der Skorpion`, `Folge 29: Das Krokodil ohne Zähne`, `Folge 30: Die rote Tür`, `Folge 31: Der Bär und das Reh`?**
+  _High betweenness centrality (0.001) - this node is a cross-community bridge._
 - **Should `main_check.mjs` be split into smaller, more focused modules?**
   _Cohesion score 0.1054421768707483 - nodes in this community are weakly interconnected._
-- **Why does `Folge 31: Der Bär und das Reh` connect `Folge 31: Der Bär und das Reh` to `Weitere Geschichten (ab Folge 16)`?**
+- **Why does `texts()` connect `check_dossiers.py` to `json`?**
   _High betweenness centrality (0.000) - this node is a cross-community bridge._
 - **Should `anabolika/web/kit.js` be split into smaller, more focused modules?**
   _Cohesion score 0.06747638326585695 - nodes in this community are weakly interconnected._
