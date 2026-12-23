@@ -1,1 +1,1170 @@
-window.TIMING={"total": 80.72000000000006, "segments": [{"id": "h1", "scene": 0, "text": "Der Krieg ist vorbei. Er kämpft noch neunundzwanzig Jahre weiter.", "start": 0.1, "end": 4.44, "words": [["Der", 0.1, 0.355], ["Krieg", 0.355, 0.72], ["ist", 0.72, 0.975], ["vorbei.", 0.975, 1.45], ["Er", 1.63, 1.83], ["kämpft", 1.83, 2.25], ["noch", 2.25, 2.56], ["neunundzwanzig", 2.56, 3.42], ["Jahre", 3.42, 3.785], ["weiter.", 3.785, 4.26]]}, {"id": "a1", "scene": 1, "text": "Das ist wirklich passiert. Hiroo Onoda, Soldat, auf einer philippinischen Insel.", "start": 5.010000000000001, "end": 10.21, "words": [["Das", 5.01, 5.265], ["ist", 5.265, 5.52], ["wirklich", 5.52, 6.05], ["passiert.", 6.05, 6.635], ["Hiroo", 6.815, 7.18], ["Onoda,", 7.18, 7.6], ["Soldat,", 7.6, 8.075], ["auf", 8.075, 8.33], ["einer", 8.33, 8.695], ["philippinischen", 8.695, 9.61], ["Insel.", 9.61, 10.03]]}, {"id": "a2", "scene": 1, "text": "Sein Befehl lautet: Gib niemals auf.", "start": 10.530000000000001, "end": 12.955000000000002, "words": [["Sein", 10.53, 10.84], ["Befehl", 10.84, 11.26], ["lautet:", 11.26, 11.735], ["Gib", 11.735, 11.99], ["niemals", 11.99, 12.465], ["auf.", 12.465, 12.775]]}, {"id": "a3", "scene": 1, "text": "Nach ein paar Monaten fallen Flugblätter vom Himmel. Der Krieg ist aus.", "start": 13.325000000000001, "end": 18.064999999999998, "words": [["Nach", 13.325, 13.635], ["ein", 13.635, 13.89], ["paar", 13.89, 14.2], ["Monaten", 14.2, 14.675], ["fallen", 14.675, 15.095], ["Flugblätter", 15.095, 15.79], ["vom", 15.79, 16.045], ["Himmel.", 16.045, 16.52], ["Der", 16.7, 16.955], ["Krieg", 16.955, 17.32], ["ist", 17.32, 17.575], ["aus.", 17.575, 17.885]]}, {"id": "a4", "scene": 1, "text": "Er prüft jedes Wort. „Eine Falle“, sagt er.", "start": 18.485, "end": 21.54499999999999, "words": [["Er", 18.485, 18.685], ["prüft", 18.685, 19.05], ["jedes", 19.05, 19.415], ["Wort.", 19.415, 19.78], ["„Eine", 19.96, 20.325], ["Falle“,", 20.325, 20.8], ["sagt", 20.8, 21.11], ["er.", 21.11, 21.365]]}, {"id": "b1", "scene": 2, "text": "Jahr fünf. Er putzt jeden Tag sein Gewehr.", "start": 22.164999999999992, "end": 25.169999999999984, "words": [["Jahr", 22.165, 22.475], ["fünf.", 22.475, 22.84], ["Er", 23.02, 23.22], ["putzt", 23.22, 23.585], ["jeden", 23.585, 23.95], ["Tag", 23.95, 24.205], ["sein", 24.205, 24.515], ["Gewehr.", 24.515, 24.99]]}, {"id": "b2", "scene": 2, "text": "Jahr zehn. Menschen rufen im Wald seinen Namen. Er versteckt sich tiefer.", "start": 25.489999999999984, "end": 30.519999999999985, "words": [["Jahr", 25.49, 25.8], ["zehn.", 25.8, 26.165], ["Menschen", 26.345, 26.875], ["rufen", 26.875, 27.24], ["im", 27.24, 27.44], ["Wald", 27.44, 27.75], ["seinen", 27.75, 28.17], ["Namen.", 28.17, 28.59], ["Er", 28.77, 28.97], ["versteckt", 28.97, 29.555], ["sich", 29.555, 29.865], ["tiefer.", 29.865, 30.34]]}, {"id": "b3", "scene": 2, "text": "Bauern sterben in einem Krieg, den nur er noch führt.", "start": 30.839999999999986, "end": 34.34, "words": [["Bauern", 30.84, 31.26], ["sterben", 31.26, 31.735], ["in", 31.735, 31.935], ["einem", 31.935, 32.3], ["Krieg,", 32.3, 32.72], ["den", 32.72, 32.975], ["nur", 32.975, 33.23], ["er", 33.23, 33.43], ["noch", 33.43, 33.74], ["führt.", 33.74, 34.16]]}, {"id": "b4", "scene": 2, "text": "Jahr neunundzwanzig. Sein alter Vorgesetzter kommt und liest den letzten Befehl vor.", "start": 35.160000000000004, "end": 40.61500000000002, "words": [["Jahr", 35.16, 35.47], ["neunundzwanzig.", 35.47, 36.385], ["Sein", 36.565, 36.875], ["alter", 36.875, 37.24], ["Vorgesetzter", 37.24, 37.99], ["kommt", 37.99, 38.355], ["und", 38.355, 38.61], ["liest", 38.61, 38.975], ["den", 38.975, 39.23], ["letzten", 39.23, 39.705], ["Befehl", 39.705, 40.125], ["vor.", 40.125, 40.435]]}, {"id": "b5", "scene": 2, "text": "Er legt das Gewehr hin. Dann weint er.", "start": 41.135000000000026, "end": 43.920000000000044, "words": [["Er", 41.135, 41.335], ["legt", 41.335, 41.645], ["das", 41.645, 41.9], ["Gewehr", 41.9, 42.32], ["hin.", 42.32, 42.63], ["Dann", 42.81, 43.12], ["weint", 43.12, 43.485], ["er.", 43.485, 43.74]]}, {"id": "c1", "scene": 3, "text": "Wäre es wahr gewesen, waren all die Jahre umsonst.", "start": 44.840000000000046, "end": 48.140000000000065, "words": [["Wäre", 44.84, 45.15], ["es", 45.15, 45.35], ["wahr", 45.35, 45.66], ["gewesen,", 45.66, 46.19], ["waren", 46.19, 46.555], ["all", 46.555, 46.81], ["die", 46.81, 47.065], ["Jahre", 47.065, 47.43], ["umsonst.", 47.43, 47.96]]}, {"id": "c2", "scene": 3, "text": "Also musste es eine Falle sein.", "start": 48.560000000000066, "end": 50.71000000000008, "words": [["Also", 48.56, 48.87], ["musste", 48.87, 49.29], ["es", 49.29, 49.49], ["eine", 49.49, 49.8], ["Falle", 49.8, 50.165], ["sein.", 50.165, 50.53]]}, {"id": "d1", "scene": 4, "text": "Eine Frau räumt abends die Spülmaschine ein.", "start": 51.33000000000008, "end": 54.23000000000009, "words": [["Eine", 51.33, 51.64], ["Frau", 51.64, 51.95], ["räumt", 51.95, 52.315], ["abends", 52.315, 52.735], ["die", 52.735, 52.99], ["Spülmaschine", 52.99, 53.74], ["ein.", 53.74, 54.05]]}, {"id": "d2", "scene": 4, "text": "„Lass, ich mach das“, sagt ihr Mann freundlich.", "start": 54.45000000000009, "end": 57.550000000000104, "words": [["„Lass,", 54.45, 54.87], ["ich", 54.87, 55.125], ["mach", 55.125, 55.435], ["das“,", 55.435, 55.8], ["sagt", 55.8, 56.11], ["ihr", 56.11, 56.365], ["Mann", 56.365, 56.675], ["freundlich.", 56.675, 57.37]]}, {"id": "d3", "scene": 4, "text": "Sie hört: „Nicht mal das kannst du.“", "start": 57.970000000000105, "end": 60.43000000000012, "words": [["Sie", 57.97, 58.225], ["hört:", 58.225, 58.59], ["„Nicht", 58.59, 59.01], ["mal", 59.01, 59.265], ["das", 59.265, 59.52], ["kannst", 59.52, 59.94], ["du.“", 59.94, 60.25]]}, {"id": "d4", "scene": 4, "text": "Sie schreit ihn an. Er steht da, mit einem Teller.", "start": 61.00000000000012, "end": 64.51500000000014, "words": [["Sie", 61.0, 61.255], ["schreit", 61.255, 61.73], ["ihn", 61.73, 61.985], ["an.", 61.985, 62.24], ["Er", 62.42, 62.62], ["steht", 62.62, 62.985], ["da,", 62.985, 63.24], ["mit", 63.24, 63.495], ["einem", 63.495, 63.86], ["Teller.", 63.86, 64.335]]}, {"id": "d5", "scene": 4, "text": "Der Satz ist von ihrem Vater. Er ist seit elf Jahren tot.", "start": 65.03500000000014, "end": 69.00500000000011, "words": [["Der", 65.035, 65.29], ["Satz", 65.29, 65.6], ["ist", 65.6, 65.855], ["von", 65.855, 66.11], ["ihrem", 66.11, 66.475], ["Vater.", 66.475, 66.895], ["Er", 67.075, 67.275], ["ist", 67.275, 67.53], ["seit", 67.53, 67.84], ["elf", 67.84, 68.095], ["Jahren", 68.095, 68.515], ["tot.", 68.515, 68.825]]}, {"id": "e1", "scene": 5, "text": "Eigentlich ist auch dein Krieg längst vorbei.", "start": 69.92500000000011, "end": 72.88000000000011, "words": [["Eigentlich", 69.925, 70.565], ["ist", 70.565, 70.82], ["auch", 70.82, 71.13], ["dein", 71.13, 71.44], ["Krieg", 71.44, 71.805], ["längst", 71.805, 72.225], ["vorbei.", 72.225, 72.7]]}, {"id": "e2", "scene": 5, "text": "Dir hat nur niemand den letzten Befehl vorgelesen.", "start": 73.4000000000001, "end": 76.66500000000008, "words": [["Dir", 73.4, 73.655], ["hat", 73.655, 73.91], ["nur", 73.91, 74.165], ["niemand", 74.165, 74.64], ["den", 74.64, 74.895], ["letzten", 74.895, 75.37], ["Befehl", 75.37, 75.79], ["vorgelesen.", 75.79, 76.485]]}, {"id": "k1", "scene": 7, "text": "Gegen wen kämpfst du noch, obwohl er längst weg ist?", "start": 77.23500000000007, "end": 80.50000000000006, "words": [["Gegen", 77.235, 77.6], ["wen", 77.6, 77.855], ["kämpfst", 77.855, 78.33], ["du", 78.33, 78.53], ["noch,", 78.53, 78.895], ["obwohl", 78.895, 79.315], ["er", 79.315, 79.515], ["längst", 79.515, 79.935], ["weg", 79.935, 80.19], ["ist?", 80.19, 80.5]]}]};
+window.TIMING={
+ "total": 74.636,
+ "segments": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "cap": "Der Krieg ist vorbei. Er kämpft noch neunundzwanzig Jahre weiter.",
+   "say": "Der Krieg ist vorbei. Er kämpft noch neunundzwanzig Jahre weiter.",
+   "score": 1.0,
+   "asr": "Der Krieg ist vorbei. Er kämpft noch 29 Jahre weiter.",
+   "emph": [],
+   "start": 0.12,
+   "end": 3.889,
+   "words": [
+    [
+     "Der",
+     0.12,
+     0.18
+    ],
+    [
+     "Krieg",
+     0.19,
+     0.58
+    ],
+    [
+     "ist",
+     0.67,
+     0.83
+    ],
+    [
+     "vorbei.",
+     0.83,
+     1.14
+    ],
+    [
+     "Er",
+     1.47,
+     1.62
+    ],
+    [
+     "kämpft",
+     1.63,
+     2.1
+    ],
+    [
+     "noch",
+     2.11,
+     2.36
+    ],
+    [
+     "neunundzwanzig",
+     2.91,
+     3.15
+    ],
+    [
+     "Jahre",
+     3.15,
+     3.46
+    ],
+    [
+     "weiter.",
+     3.47,
+     3.889
+    ]
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "cap": "Das ist wirklich passiert. Hiroo Onoda, Soldat, auf einer philippinischen Insel.",
+   "say": "Das ist wirklich passiert. Hiroo Onoda, Soldat, auf einer philippinischen Insel.",
+   "score": 0.992,
+   "asr": "Das ist wirklich passiert. Hiro Onoda, Soldat, auf einer philippinischen Insel.",
+   "emph": [],
+   "start": 4.539,
+   "end": 9.95,
+   "words": [
+    [
+     "Das",
+     4.539,
+     4.759
+    ],
+    [
+     "ist",
+     4.769,
+     5.052
+    ],
+    [
+     "wirklich",
+     5.089,
+     5.409
+    ],
+    [
+     "passiert.",
+     5.409,
+     5.826
+    ],
+    [
+     "Hiroo",
+     6.049,
+     6.546
+    ],
+    [
+     "Onoda,",
+     6.609,
+     7.132
+    ],
+    [
+     "Soldat,",
+     7.329,
+     7.879
+    ],
+    [
+     "auf",
+     8.049,
+     8.279
+    ],
+    [
+     "einer",
+     8.289,
+     8.449
+    ],
+    [
+     "philippinischen",
+     8.449,
+     9.409
+    ],
+    [
+     "Insel.",
+     9.409,
+     9.932
+    ]
+   ]
+  },
+  {
+   "id": "a2",
+   "scene": 1,
+   "cap": "Sein Befehl lautet: Gib niemals auf.",
+   "say": "Sein Befehl lautet: Gib niemals auf.",
+   "score": 1.0,
+   "asr": "Sein Befehl lautet, Gib niemals auf.",
+   "emph": [],
+   "start": 10.15,
+   "end": 13.176,
+   "words": [
+    [
+     "Sein",
+     10.15,
+     10.29
+    ],
+    [
+     "Befehl",
+     10.3,
+     10.85
+    ],
+    [
+     "lautet:",
+     10.86,
+     11.33
+    ],
+    [
+     "Gib",
+     11.5,
+     11.97
+    ],
+    [
+     "niemals",
+     12.14,
+     12.823
+    ],
+    [
+     "auf.",
+     12.86,
+     13.143
+    ]
+   ]
+  },
+  {
+   "id": "a3",
+   "scene": 1,
+   "cap": "Nach ein paar Monaten fallen Flugblätter vom Himmel. Der Krieg ist aus.",
+   "say": "Nach ein paar Monaten fallen Flugblätter vom Himmel. Der Krieg ist aus.",
+   "score": 1.0,
+   "asr": "Nach ein paar Monaten fallen Flugblätter vom Himmel. Der Krieg ist aus.",
+   "emph": [],
+   "start": 13.426,
+   "end": 17.609,
+   "words": [
+    [
+     "Nach",
+     13.426,
+     13.566
+    ],
+    [
+     "ein",
+     13.576,
+     13.806
+    ],
+    [
+     "paar",
+     13.816,
+     13.976
+    ],
+    [
+     "Monaten",
+     13.976,
+     14.376
+    ],
+    [
+     "fallen",
+     14.376,
+     14.776
+    ],
+    [
+     "Flugblätter",
+     14.776,
+     15.576
+    ],
+    [
+     "vom",
+     15.576,
+     15.736
+    ],
+    [
+     "Himmel.",
+     15.736,
+     16.153
+    ],
+    [
+     "Der",
+     16.376,
+     16.536
+    ],
+    [
+     "Krieg",
+     16.536,
+     16.846
+    ],
+    [
+     "ist",
+     17.016,
+     17.299
+    ],
+    [
+     "aus.",
+     17.336,
+     17.566
+    ]
+   ]
+  },
+  {
+   "id": "a4",
+   "scene": 1,
+   "cap": "Er prüft jedes Wort. „Eine Falle“, sagt er.",
+   "say": "Er prüft jedes Wort. „Eine Falle“, sagt er.",
+   "score": 1.0,
+   "asr": "Er prüft jedes Wort, eine Falle, sagt er.",
+   "emph": [],
+   "start": 17.909,
+   "end": 21.012,
+   "words": [
+    [
+     "Er",
+     17.909,
+     17.969
+    ],
+    [
+     "prüft",
+     18.059,
+     18.569
+    ],
+    [
+     "jedes",
+     18.619,
+     18.929
+    ],
+    [
+     "Wort.",
+     18.939,
+     19.276
+    ],
+    [
+     "„Eine",
+     19.499,
+     19.809
+    ],
+    [
+     "Falle“,",
+     19.819,
+     20.249
+    ],
+    [
+     "sagt",
+     20.459,
+     20.689
+    ],
+    [
+     "er.",
+     20.779,
+     20.969
+    ]
+   ]
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "cap": "Jahr fünf. Er putzt jeden Tag sein Gewehr.",
+   "say": "Jahr fünf. Er putzt jeden Tag sein Gewehr.",
+   "score": 1.0,
+   "asr": "Jahr 5. Er putzt jeden Tag sein Gewehr.",
+   "emph": [],
+   "start": 21.712,
+   "end": 24.895,
+   "words": [
+    [
+     "Jahr",
+     21.712,
+     22.012
+    ],
+    [
+     "fünf.",
+     22.182,
+     22.432
+    ],
+    [
+     "Er",
+     22.742,
+     22.892
+    ],
+    [
+     "putzt",
+     22.902,
+     23.412
+    ],
+    [
+     "jeden",
+     23.542,
+     23.782
+    ],
+    [
+     "Tag",
+     23.782,
+     24.065
+    ],
+    [
+     "sein",
+     24.102,
+     24.342
+    ],
+    [
+     "Gewehr.",
+     24.342,
+     24.852
+    ]
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "cap": "Jahr zehn. Menschen rufen im Wald seinen Namen. Er versteckt sich tiefer.",
+   "say": "Jahr zehn. Menschen rufen im Wald seinen Namen. Er versteckt sich tiefer.",
+   "score": 1.0,
+   "asr": "Jahr 10. Menschen rufen im Wald seinen Namen. Er versteckt sich tiefer.",
+   "emph": [],
+   "start": 25.095,
+   "end": 29.499,
+   "words": [
+    [
+     "Jahr",
+     25.095,
+     25.435
+    ],
+    [
+     "zehn.",
+     25.565,
+     25.675
+    ],
+    [
+     "Menschen",
+     26.045,
+     26.445
+    ],
+    [
+     "rufen",
+     26.445,
+     26.845
+    ],
+    [
+     "im",
+     26.845,
+     26.995
+    ],
+    [
+     "Wald",
+     27.005,
+     27.325
+    ],
+    [
+     "seinen",
+     27.325,
+     27.645
+    ],
+    [
+     "Namen.",
+     27.645,
+     27.995
+    ],
+    [
+     "Er",
+     28.125,
+     28.275
+    ],
+    [
+     "versteckt",
+     28.285,
+     28.915
+    ],
+    [
+     "sich",
+     28.925,
+     29.085
+    ],
+    [
+     "tiefer.",
+     29.085,
+     29.499
+    ]
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "cap": "Bauern sterben in einem Krieg, den nur er noch führt.",
+   "say": "Bauern sterben in einem Krieg, den nur er noch führt.",
+   "score": 1.0,
+   "asr": "Bauern sterben in einem Krieg, den nur er noch führt.",
+   "emph": [],
+   "start": 29.699,
+   "end": 32.552,
+   "words": [
+    [
+     "Bauern",
+     29.699,
+     30.239
+    ],
+    [
+     "sterben",
+     30.249,
+     30.649
+    ],
+    [
+     "in",
+     30.649,
+     30.799
+    ],
+    [
+     "einem",
+     30.809,
+     30.969
+    ],
+    [
+     "Krieg,",
+     30.969,
+     31.199
+    ],
+    [
+     "den",
+     31.369,
+     31.529
+    ],
+    [
+     "nur",
+     31.529,
+     31.759
+    ],
+    [
+     "er",
+     31.769,
+     31.959
+    ],
+    [
+     "noch",
+     32.009,
+     32.169
+    ],
+    [
+     "führt.",
+     32.169,
+     32.552
+    ]
+   ]
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "cap": "Jahr neunundzwanzig. Sein alter Vorgesetzter kommt und liest den letzten Befehl vor.",
+   "say": "Jahr neunundzwanzig. Sein alter Vorgesetzter kommt und liest den letzten Befehl vor.",
+   "score": 0.986,
+   "asr": "Ja 29. Sein alter Vorgesetzter kommt und liest den letzten Befehl vor.",
+   "emph": [],
+   "start": 33.252,
+   "end": 38.129,
+   "words": [
+    [
+     "Jahr",
+     33.252,
+     33.512
+    ],
+    [
+     "neunundzwanzig.",
+     34.202,
+     34.452
+    ],
+    [
+     "Sein",
+     34.602,
+     34.832
+    ],
+    [
+     "alter",
+     34.842,
+     35.162
+    ],
+    [
+     "Vorgesetzter",
+     35.162,
+     35.962
+    ],
+    [
+     "kommt",
+     35.962,
+     36.192
+    ],
+    [
+     "und",
+     36.202,
+     36.432
+    ],
+    [
+     "liest",
+     36.442,
+     36.762
+    ],
+    [
+     "den",
+     36.762,
+     36.922
+    ],
+    [
+     "letzten",
+     36.922,
+     37.322
+    ],
+    [
+     "Befehl",
+     37.322,
+     37.832
+    ],
+    [
+     "vor.",
+     37.882,
+     38.129
+    ]
+   ]
+  },
+  {
+   "id": "b5",
+   "scene": 2,
+   "cap": "Er legt das Gewehr hin. Dann weint er.",
+   "say": "Er legt das Gewehr hin. Dann weint er.",
+   "score": 1.0,
+   "asr": "Er legt das Gewehr hin, dann weint er.",
+   "emph": [],
+   "start": 38.529,
+   "end": 40.927,
+   "words": [
+    [
+     "Er",
+     38.529,
+     38.589
+    ],
+    [
+     "legt",
+     38.599,
+     38.909
+    ],
+    [
+     "das",
+     38.999,
+     39.159
+    ],
+    [
+     "Gewehr",
+     39.159,
+     39.629
+    ],
+    [
+     "hin.",
+     39.639,
+     39.816
+    ],
+    [
+     "Dann",
+     39.959,
+     40.199
+    ],
+    [
+     "weint",
+     40.199,
+     40.669
+    ],
+    [
+     "er.",
+     40.679,
+     40.909
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "scene": 3,
+   "cap": "Wäre es wahr gewesen, waren all die Jahre umsonst.",
+   "say": "Wäre es wahr gewesen, waren all die Jahre umsonst.",
+   "score": 1.0,
+   "asr": "Wäre es wahr gewesen, waren all die Jahre umsonst.",
+   "emph": [],
+   "start": 41.927,
+   "end": 44.582,
+   "words": [
+    [
+     "Wäre",
+     41.927,
+     42.157
+    ],
+    [
+     "es",
+     42.157,
+     42.307
+    ],
+    [
+     "wahr",
+     42.317,
+     42.547
+    ],
+    [
+     "gewesen,",
+     42.557,
+     42.907
+    ],
+    [
+     "waren",
+     42.957,
+     43.277
+    ],
+    [
+     "all",
+     43.277,
+     43.437
+    ],
+    [
+     "die",
+     43.437,
+     43.597
+    ],
+    [
+     "Jahre",
+     43.597,
+     43.947
+    ],
+    [
+     "umsonst.",
+     43.997,
+     44.582
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "scene": 3,
+   "cap": "Also musste es eine Falle sein.",
+   "say": "Also musste es eine Falle sein.",
+   "score": 1.0,
+   "asr": "Also musste es eine Falle sein.",
+   "emph": [],
+   "start": 44.882,
+   "end": 46.849,
+   "words": [
+    [
+     "Also",
+     44.882,
+     45.182
+    ],
+    [
+     "musste",
+     45.272,
+     45.672
+    ],
+    [
+     "es",
+     45.672,
+     45.902
+    ],
+    [
+     "eine",
+     45.992,
+     46.152
+    ],
+    [
+     "Falle",
+     46.152,
+     46.622
+    ],
+    [
+     "sein.",
+     46.632,
+     46.85
+    ]
+   ]
+  },
+  {
+   "id": "d1",
+   "scene": 4,
+   "cap": "Eine Frau räumt abends die Spülmaschine ein.",
+   "say": "Eine Frau räumt abends die Spülmaschine ein.",
+   "score": 1.0,
+   "asr": "Eine Frau räumt abends die Spülmaschine ein.",
+   "emph": [],
+   "start": 47.549,
+   "end": 50.009,
+   "words": [
+    [
+     "Eine",
+     47.549,
+     47.699
+    ],
+    [
+     "Frau",
+     47.699,
+     47.939
+    ],
+    [
+     "räumt",
+     47.939,
+     48.329
+    ],
+    [
+     "abends",
+     48.419,
+     48.729
+    ],
+    [
+     "die",
+     48.819,
+     48.899
+    ],
+    [
+     "Spülmaschine",
+     48.899,
+     49.769
+    ],
+    [
+     "ein.",
+     49.779,
+     50.009
+    ]
+   ]
+  },
+  {
+   "id": "d2",
+   "scene": 4,
+   "cap": "„Lass, ich mach das“, sagt ihr Mann freundlich.",
+   "say": "„Lass, ich mach das“, sagt ihr Mann freundlich.",
+   "score": 1.0,
+   "asr": "Lass, ich mach das, sagt ihr Mann freundlich.",
+   "emph": [],
+   "start": 50.109,
+   "end": 52.647,
+   "words": [
+    [
+     "„Lass,",
+     50.109,
+     50.569
+    ],
+    [
+     "ich",
+     50.739,
+     50.899
+    ],
+    [
+     "mach",
+     50.899,
+     51.129
+    ],
+    [
+     "das“,",
+     51.139,
+     51.316
+    ],
+    [
+     "sagt",
+     51.459,
+     51.689
+    ],
+    [
+     "ihr",
+     51.699,
+     51.859
+    ],
+    [
+     "Mann",
+     51.859,
+     52.179
+    ],
+    [
+     "freundlich.",
+     52.179,
+     52.646
+    ]
+   ]
+  },
+  {
+   "id": "d3",
+   "scene": 4,
+   "cap": "Sie hört: „Nicht mal das kannst du.“",
+   "say": "Sie hört: „Nicht mal das kannst du.“",
+   "score": 1.0,
+   "asr": "Sie hört, nicht mal, das kannst du.",
+   "emph": [],
+   "start": 52.947,
+   "end": 55.06,
+   "words": [
+    [
+     "Sie",
+     52.947,
+     53.097
+    ],
+    [
+     "hört:",
+     53.097,
+     53.514
+    ],
+    [
+     "„Nicht",
+     53.737,
+     54.057
+    ],
+    [
+     "mal",
+     54.057,
+     54.234
+    ],
+    [
+     "das",
+     54.377,
+     54.537
+    ],
+    [
+     "kannst",
+     54.537,
+     54.847
+    ],
+    [
+     "du.“",
+     54.857,
+     55.007
+    ]
+   ]
+  },
+  {
+   "id": "d4",
+   "scene": 4,
+   "cap": "Sie schreit ihn an. Er steht da, mit einem Teller.",
+   "say": "Sie schreit ihn an. Er steht da, mit einem Teller.",
+   "score": 1.0,
+   "asr": "Sie schreit ihn an, er steht da mit einem Teller.",
+   "emph": [],
+   "start": 55.46,
+   "end": 58.434,
+   "words": [
+    [
+     "Sie",
+     55.46,
+     55.547
+    ],
+    [
+     "schreit",
+     55.61,
+     56.08
+    ],
+    [
+     "ihn",
+     56.09,
+     56.32
+    ],
+    [
+     "an.",
+     56.33,
+     56.48
+    ],
+    [
+     "Er",
+     56.73,
+     56.92
+    ],
+    [
+     "steht",
+     56.97,
+     57.28
+    ],
+    [
+     "da,",
+     57.29,
+     57.48
+    ],
+    [
+     "mit",
+     57.53,
+     57.76
+    ],
+    [
+     "einem",
+     57.77,
+     58.01
+    ],
+    [
+     "Teller.",
+     58.01,
+     58.434
+    ]
+   ]
+  },
+  {
+   "id": "d5",
+   "scene": 4,
+   "cap": "Der Satz ist von ihrem Vater. Er ist seit elf Jahren tot.",
+   "say": "Der Satz ist von ihrem Vater. Er ist seit elf Jahren tot.",
+   "score": 1.0,
+   "asr": "Der Satz ist von ihrem Vater, er ist seit elf Jahren tot.",
+   "emph": [],
+   "start": 58.834,
+   "end": 62.414,
+   "words": [
+    [
+     "Der",
+     58.834,
+     58.894
+    ],
+    [
+     "Satz",
+     58.904,
+     59.294
+    ],
+    [
+     "ist",
+     59.384,
+     59.614
+    ],
+    [
+     "von",
+     59.624,
+     59.784
+    ],
+    [
+     "ihrem",
+     59.784,
+     60.104
+    ],
+    [
+     "Vater.",
+     60.104,
+     60.514
+    ],
+    [
+     "Er",
+     60.664,
+     60.854
+    ],
+    [
+     "ist",
+     60.904,
+     61.064
+    ],
+    [
+     "seit",
+     61.064,
+     61.294
+    ],
+    [
+     "elf",
+     61.304,
+     61.534
+    ],
+    [
+     "Jahren",
+     61.704,
+     62.104
+    ],
+    [
+     "tot.",
+     62.104,
+     62.387
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 5,
+   "cap": "Eigentlich ist auch dein Krieg längst vorbei.",
+   "say": "Eigentlich ist auch dein Krieg längst vorbei.",
+   "score": 1.0,
+   "asr": "Eigentlich ist auch dein Krieg längst vorbei.",
+   "emph": [],
+   "start": 63.414,
+   "end": 65.742,
+   "words": [
+    [
+     "Eigentlich",
+     63.414,
+     63.884
+    ],
+    [
+     "ist",
+     63.884,
+     64.114
+    ],
+    [
+     "auch",
+     64.124,
+     64.284
+    ],
+    [
+     "dein",
+     64.284,
+     64.524
+    ],
+    [
+     "Krieg",
+     64.524,
+     64.834
+    ],
+    [
+     "längst",
+     64.924,
+     65.314
+    ],
+    [
+     "vorbei.",
+     65.324,
+     65.714
+    ]
+   ]
+  },
+  {
+   "id": "e2",
+   "scene": 5,
+   "cap": "Dir hat nur niemand den letzten Befehl vorgelesen.",
+   "say": "Dir hat nur niemand den letzten Befehl vorgelesen.",
+   "score": 1.0,
+   "asr": "Dir hat nur niemand den letzten Befehl vorgelesen.",
+   "emph": [],
+   "start": 66.142,
+   "end": 69.057,
+   "words": [
+    [
+     "Dir",
+     66.142,
+     66.362
+    ],
+    [
+     "hat",
+     66.452,
+     66.612
+    ],
+    [
+     "nur",
+     66.612,
+     66.842
+    ],
+    [
+     "niemand",
+     66.852,
+     67.252
+    ],
+    [
+     "den",
+     67.252,
+     67.412
+    ],
+    [
+     "letzten",
+     67.412,
+     67.812
+    ],
+    [
+     "Befehl",
+     67.812,
+     68.362
+    ],
+    [
+     "vorgelesen.",
+     68.372,
+     69.057
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "scene": 7,
+   "cap": "Gegen wen kämpfst du noch, obwohl er längst weg ist?",
+   "say": "Gegen wen kämpfst du noch, obwohl er längst weg ist?",
+   "score": 1.0,
+   "asr": "Gegen wen kämpfst du noch, obwohl er längst weg ist?",
+   "emph": [],
+   "start": 69.707,
+   "end": 72.036,
+   "words": [
+    [
+     "Gegen",
+     69.707,
+     69.857
+    ],
+    [
+     "wen",
+     69.857,
+     70.167
+    ],
+    [
+     "kämpfst",
+     70.177,
+     70.497
+    ],
+    [
+     "du",
+     70.497,
+     70.577
+    ],
+    [
+     "noch,",
+     70.577,
+     70.767
+    ],
+    [
+     "obwohl",
+     70.817,
+     71.137
+    ],
+    [
+     "er",
+     71.137,
+     71.287
+    ],
+    [
+     "längst",
+     71.297,
+     71.617
+    ],
+    [
+     "weg",
+     71.617,
+     71.777
+    ],
+    [
+     "ist?",
+     71.777,
+     71.954
+    ]
+   ]
+  }
+ ]
+};

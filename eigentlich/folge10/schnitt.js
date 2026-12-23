@@ -10,7 +10,7 @@ const FOLGE = {
     { ab: ['a1', 0], s: 'insel', raum: 'see', ohne: 1, kam: [[540, 960, 1.0], [540, 1090, 1.3]] },
     { ab: ['a2', 0], s: 'befehl', raum: 'garten', ohne: 1, kam: [[540, 960, 1.0], [520, 930, 1.05]], c: { redet: ['a2', 0], sagt: ['a2', 3] } },
     { ab: ['a3', 0], s: 'wald', raum: 'wind', ohne: 1, kam: [[540, 960, 1.0], [480, 910, 1.1]], c: { tut: 'schaut', zettel: ['a3', 0, -1], jahr: 1 } },
-    { ab: ['a3', 7], s: 'blatt', raum: 'still', ohne: 1, kam: [[540, 900, 1.1], [540, 860, 1.2]] },
+    { ab: ['a3', 7], s: 'blatt', raum: 'still', ohne: 1, kam: [[540, 1010, 1.1], [540, 1015, 1.18]] },
     { ab: ['a4', 0], s: 'blatt', raum: 'still', ohne: 1, kam: [[540, 1020, 1.15], [540, 1060, 1.3]], c: { liest: ['a4', 0], stempel: ['a4', 5] } },
     { ab: ['b1', 0], s: 'wald', raum: 'garten', kam: [[500, 960, 1.0], [470, 940, 1.08]], c: { tut: 'putzt', luft: 'abend' } },
     { ab: ['b2', 0], s: 'wald', raum: 'nacht', kam: [[540, 960, 1.0], [520, 940, 1.05]], c: { tut: 'lauscht', luft: 'nacht', sucht: ['b2', 2] } },
