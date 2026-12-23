@@ -1,1 +1,863 @@
-window.TIMING={"total": 63.06500000000009, "segments": [{"id": "h1", "scene": 0, "text": "Der Skorpion hat gar kein Gift. Der Leopard stirbt trotzdem pünktlich.", "start": 0.1, "end": 4.75, "words": [["Der", 0.1, 0.355], ["Skorpion", 0.355, 0.885], ["hat", 0.885, 1.14], ["gar", 1.14, 1.395], ["kein", 1.395, 1.705], ["Gift.", 1.705, 2.07], ["Der", 2.25, 2.505], ["Leopard", 2.505, 2.98], ["stirbt", 2.98, 3.4], ["trotzdem", 3.4, 3.93], ["pünktlich.", 3.93, 4.57]]}, {"id": "a1", "scene": 1, "text": "Am Wasserloch sticht ihn ein winziger Skorpion.", "start": 5.32, "end": 8.385, "words": [["Am", 5.32, 5.52], ["Wasserloch", 5.52, 6.16], ["sticht", 6.16, 6.58], ["ihn", 6.58, 6.835], ["ein", 6.835, 7.09], ["winziger", 7.09, 7.62], ["Skorpion.", 7.62, 8.205]]}, {"id": "a2", "scene": 1, "text": "„Du hast noch drei Tage“, sagt er.", "start": 8.805, "end": 11.155000000000003, "words": [["„Du", 8.805, 9.06], ["hast", 9.06, 9.37], ["noch", 9.37, 9.68], ["drei", 9.68, 9.99], ["Tage“,", 9.99, 10.41], ["sagt", 10.41, 10.72], ["er.", 10.72, 10.975]]}, {"id": "a3", "scene": 1, "text": "Der Leopard lacht. Der Skorpion ist kleiner als seine Kralle.", "start": 11.725000000000003, "end": 15.845000000000004, "words": [["Der", 11.725, 11.98], ["Leopard", 11.98, 12.455], ["lacht.", 12.455, 12.875], ["Der", 13.055, 13.31], ["Skorpion", 13.31, 13.84], ["ist", 13.84, 14.095], ["kleiner", 14.095, 14.57], ["als", 14.57, 14.825], ["seine", 14.825, 15.19], ["Kralle.", 15.19, 15.665]]}, {"id": "b1", "scene": 2, "text": "Tag eins. Sein Bein wird taub. Er lacht nicht mehr.", "start": 16.415000000000003, "end": 20.164999999999992, "words": [["Tag", 16.415, 16.67], ["eins.", 16.67, 17.035], ["Sein", 17.215, 17.525], ["Bein", 17.525, 17.835], ["wird", 17.835, 18.145], ["taub.", 18.145, 18.51], ["Er", 18.69, 18.89], ["lacht", 18.89, 19.255], ["nicht", 19.255, 19.62], ["mehr.", 19.62, 19.985]]}, {"id": "b2", "scene": 2, "text": "Tag zwei. Sein Herz rast. Er kann kaum stehen.", "start": 20.63499999999999, "end": 24.074999999999985, "words": [["Tag", 20.635, 20.89], ["zwei.", 20.89, 21.255], ["Sein", 21.435, 21.745], ["Herz", 21.745, 22.055], ["rast.", 22.055, 22.42], ["Er", 22.6, 22.8], ["kann", 22.8, 23.11], ["kaum", 23.11, 23.42], ["stehen.", 23.42, 23.895]]}, {"id": "b3", "scene": 2, "text": "Die Zebras kommen und verabschieden sich.", "start": 24.494999999999987, "end": 27.194999999999986, "words": [["Die", 24.495, 24.75], ["Zebras", 24.75, 25.17], ["kommen", 25.17, 25.59], ["und", 25.59, 25.845], ["verabschieden", 25.845, 26.65], ["sich.", 26.65, 27.015]]}, {"id": "b4", "scene": 2, "text": "Tag drei. Er legt sich ans Wasser und wartet.", "start": 27.864999999999988, "end": 31.069999999999983, "words": [["Tag", 27.865, 28.12], ["drei.", 28.12, 28.485], ["Er", 28.665, 28.865], ["legt", 28.865, 29.175], ["sich", 29.175, 29.485], ["ans", 29.485, 29.74], ["Wasser", 29.74, 30.16], ["und", 30.16, 30.415], ["wartet.", 30.415, 30.89]]}, {"id": "b5", "scene": 2, "text": "Die Sonne geht unter. Er atmet nicht mehr.", "start": 31.639999999999983, "end": 34.644999999999996, "words": [["Die", 31.64, 31.895], ["Sonne", 31.895, 32.26], ["geht", 32.26, 32.57], ["unter.", 32.57, 32.99], ["Er", 33.17, 33.37], ["atmet", 33.37, 33.735], ["nicht", 33.735, 34.1], ["mehr.", 34.1, 34.465]]}, {"id": "b6", "scene": 2, "text": "Im Stachel war nichts. Nur im Satz.", "start": 35.76499999999999, "end": 38.35000000000001, "words": [["Im", 35.765, 35.965], ["Stachel", 35.965, 36.44], ["war", 36.44, 36.695], ["nichts.", 36.695, 37.17], ["Nur", 37.35, 37.605], ["im", 37.605, 37.805], ["Satz.", 37.805, 38.17]]}, {"id": "c1", "scene": 3, "text": "Du liest einen Beipackzettel. Schwindel. Herzklopfen.", "start": 39.27000000000001, "end": 42.990000000000016, "words": [["Du", 39.27, 39.47], ["liest", 39.47, 39.835], ["einen", 39.835, 40.2], ["Beipackzettel.", 40.2, 41.06], ["Schwindel.", 41.24, 41.88], ["Herzklopfen.", 42.06, 42.81]]}, {"id": "c2", "scene": 3, "text": "Eine Stunde später hörst du in dich hinein.", "start": 43.51000000000002, "end": 46.390000000000036, "words": [["Eine", 43.51, 43.82], ["Stunde", 43.82, 44.24], ["später", 44.24, 44.66], ["hörst", 44.66, 45.025], ["du", 45.025, 45.225], ["in", 45.225, 45.425], ["dich", 45.425, 45.735], ["hinein.", 45.735, 46.21]]}, {"id": "c3", "scene": 3, "text": "Da ist es. Dein Herz klopft wirklich.", "start": 46.91000000000004, "end": 49.605000000000054, "words": [["Da", 46.91, 47.11], ["ist", 47.11, 47.365], ["es.", 47.365, 47.62], ["Dein", 47.8, 48.11], ["Herz", 48.11, 48.42], ["klopft", 48.42, 48.84], ["wirklich.", 48.84, 49.425]]}, {"id": "d1", "scene": 4, "text": "Das heißt Nocebo Effekt. Schon die Erwartung kann echte Beschwerden machen.", "start": 50.32500000000005, "end": 55.25000000000007, "words": [["Das", 50.325, 50.58], ["heißt", 50.58, 50.945], ["Nocebo", 50.945, 51.365], ["Effekt.", 51.365, 51.84], ["Schon", 52.02, 52.385], ["die", 52.385, 52.64], ["Erwartung", 52.64, 53.225], ["kann", 53.225, 53.535], ["echte", 53.535, 53.9], ["Beschwerden", 53.9, 54.595], ["machen.", 54.595, 55.07]]}, {"id": "e1", "scene": 5, "text": "Eigentlich hat dich nichts gestochen. Nur ein Satz.", "start": 55.87000000000007, "end": 59.37000000000008, "words": [["Eigentlich", 55.87, 56.51], ["hat", 56.51, 56.765], ["dich", 56.765, 57.075], ["nichts", 57.075, 57.495], ["gestochen.", 57.495, 58.135], ["Nur", 58.315, 58.57], ["ein", 58.57, 58.825], ["Satz.", 58.825, 59.19]]}, {"id": "k1", "scene": 6, "text": "Welchen Satz glaubt dein Körper schon?", "start": 59.99000000000008, "end": 62.34500000000009, "words": [["Welchen", 59.99, 60.465], ["Satz", 60.465, 60.775], ["glaubt", 60.775, 61.195], ["dein", 61.195, 61.505], ["Körper", 61.505, 61.925], ["schon?", 61.925, 62.345]]}]};
+window.TIMING={
+ "total": 58.772,
+ "segments": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "cap": "Der Skorpion hat gar kein Gift. Der Leopard stirbt trotzdem pünktlich.",
+   "say": "Der Skorpion hat gar kein Gift. Der Leopard stirbt trotzdem pünktlich.",
+   "score": 1.0,
+   "asr": "Der Skorpion hat gar kein Gift, der Leopard stirbt trotzdem pünktlich.",
+   "emph": [],
+   "start": 0.12,
+   "end": 4.27,
+   "words": [
+    [
+     "Der",
+     0.12,
+     0.18
+    ],
+    [
+     "Skorpion",
+     0.19,
+     0.91
+    ],
+    [
+     "hat",
+     0.91,
+     1.07
+    ],
+    [
+     "gar",
+     1.07,
+     1.23
+    ],
+    [
+     "kein",
+     1.23,
+     1.46
+    ],
+    [
+     "Gift.",
+     1.47,
+     1.82
+    ],
+    [
+     "Der",
+     1.95,
+     2.11
+    ],
+    [
+     "Leopard",
+     2.11,
+     2.74
+    ],
+    [
+     "stirbt",
+     2.75,
+     3.18
+    ],
+    [
+     "trotzdem",
+     3.23,
+     3.62
+    ],
+    [
+     "pünktlich.",
+     3.63,
+     4.27
+    ]
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "cap": "Am Wasserloch sticht ihn ein winziger Skorpion.",
+   "say": "Am Wasserloch sticht ihn ein winziger Skorpion.",
+   "score": 1.0,
+   "asr": "Am Wasserloch sticht ihn ein winziger Skorpion.",
+   "emph": [],
+   "start": 4.92,
+   "end": 7.634,
+   "words": [
+    [
+     "Am",
+     4.92,
+     4.98
+    ],
+    [
+     "Wasserloch",
+     4.99,
+     5.7
+    ],
+    [
+     "sticht",
+     5.71,
+     6.03
+    ],
+    [
+     "ihn",
+     6.03,
+     6.26
+    ],
+    [
+     "ein",
+     6.27,
+     6.43
+    ],
+    [
+     "winziger",
+     6.43,
+     6.99
+    ],
+    [
+     "Skorpion.",
+     6.99,
+     7.633
+    ]
+   ]
+  },
+  {
+   "id": "a2",
+   "scene": 1,
+   "cap": "„Du hast noch drei Tage“, sagt er.",
+   "say": "„Du hast noch drei Tage“, sagt er.",
+   "score": 1.0,
+   "asr": "Du hast noch drei Tage, sagt er.",
+   "emph": [],
+   "start": 7.934,
+   "end": 9.94,
+   "words": [
+    [
+     "„Du",
+     7.934,
+     7.994
+    ],
+    [
+     "hast",
+     8.084,
+     8.394
+    ],
+    [
+     "noch",
+     8.404,
+     8.564
+    ],
+    [
+     "drei",
+     8.564,
+     8.884
+    ],
+    [
+     "Tage“,",
+     8.884,
+     9.194
+    ],
+    [
+     "sagt",
+     9.364,
+     9.594
+    ],
+    [
+     "er.",
+     9.764,
+     9.94
+    ]
+   ]
+  },
+  {
+   "id": "a3",
+   "scene": 1,
+   "cap": "Der Leopard lacht. Der Skorpion ist kleiner als seine Kralle.",
+   "say": "Der Leopard lacht. Der Skorpion ist kleiner als seine Kralle.",
+   "score": 1.0,
+   "asr": "Der Leopard lacht, der Skorpion ist kleiner als seine Kralle.",
+   "emph": [],
+   "start": 10.39,
+   "end": 14.108,
+   "words": [
+    [
+     "Der",
+     10.39,
+     10.45
+    ],
+    [
+     "Leopard",
+     10.46,
+     11.17
+    ],
+    [
+     "lacht.",
+     11.18,
+     11.597
+    ],
+    [
+     "Der",
+     11.74,
+     11.9
+    ],
+    [
+     "Skorpion",
+     11.9,
+     12.62
+    ],
+    [
+     "ist",
+     12.62,
+     12.78
+    ],
+    [
+     "kleiner",
+     12.78,
+     13.18
+    ],
+    [
+     "als",
+     13.18,
+     13.34
+    ],
+    [
+     "seine",
+     13.34,
+     13.58
+    ],
+    [
+     "Kralle.",
+     13.58,
+     14.108
+    ]
+   ]
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "cap": "Tag eins. Sein Bein wird taub. Er lacht nicht mehr.",
+   "say": "Tag eins. Sein Bein wird taub. Er lacht nicht mehr.",
+   "score": 1.0,
+   "asr": "Tag 1. Sein Bein wird taub, er lacht nicht mehr.",
+   "emph": [],
+   "start": 14.758,
+   "end": 18.633,
+   "words": [
+    [
+     "Tag",
+     14.758,
+     15.085
+    ],
+    [
+     "eins.",
+     15.308,
+     15.558
+    ],
+    [
+     "Sein",
+     15.788,
+     16.138
+    ],
+    [
+     "Bein",
+     16.188,
+     16.618
+    ],
+    [
+     "wird",
+     16.668,
+     16.908
+    ],
+    [
+     "taub.",
+     16.908,
+     17.338
+    ],
+    [
+     "Er",
+     17.548,
+     17.698
+    ],
+    [
+     "lacht",
+     17.708,
+     18.188
+    ],
+    [
+     "nicht",
+     18.188,
+     18.428
+    ],
+    [
+     "mehr.",
+     18.428,
+     18.633
+    ]
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "cap": "Tag zwei. Sein Herz rast. Er kann kaum stehen.",
+   "say": "Tag zwei. Sein Herz rast. Er kann kaum stehen.",
+   "score": 1.0,
+   "asr": "Tag 2. Sein Herz rast, er kann kaum stehen.",
+   "emph": [],
+   "start": 18.983,
+   "end": 22.583,
+   "words": [
+    [
+     "Tag",
+     18.983,
+     19.23
+    ],
+    [
+     "zwei.",
+     19.453,
+     19.703
+    ],
+    [
+     "Sein",
+     19.853,
+     20.163
+    ],
+    [
+     "Herz",
+     20.173,
+     20.483
+    ],
+    [
+     "rast.",
+     20.653,
+     21.083
+    ],
+    [
+     "Er",
+     21.373,
+     21.563
+    ],
+    [
+     "kann",
+     21.613,
+     21.773
+    ],
+    [
+     "kaum",
+     21.773,
+     22.123
+    ],
+    [
+     "stehen.",
+     22.173,
+     22.582
+    ]
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "cap": "Die Zebras kommen und verabschieden sich.",
+   "say": "Die Zebras kommen und verabschieden sich.",
+   "score": 1.0,
+   "asr": "Die Zebras kommen und verabschieden sich.",
+   "emph": [],
+   "start": 22.883,
+   "end": 25.247,
+   "words": [
+    [
+     "Die",
+     22.883,
+     22.943
+    ],
+    [
+     "Zebras",
+     22.953,
+     23.716
+    ],
+    [
+     "kommen",
+     23.753,
+     24.073
+    ],
+    [
+     "und",
+     24.073,
+     24.233
+    ],
+    [
+     "verabschieden",
+     24.233,
+     25.033
+    ],
+    [
+     "sich.",
+     25.033,
+     25.247
+    ]
+   ]
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "cap": "Tag drei. Er legt sich ans Wasser und wartet.",
+   "say": "Tag drei. Er legt sich ans Wasser und wartet.",
+   "score": 1.0,
+   "asr": "Tag 3. Er legt sich ans Wasser und wartet.",
+   "emph": [],
+   "start": 25.797,
+   "end": 28.546,
+   "words": [
+    [
+     "Tag",
+     25.797,
+     25.99
+    ],
+    [
+     "drei.",
+     26.187,
+     26.377
+    ],
+    [
+     "Er",
+     26.507,
+     26.697
+    ],
+    [
+     "legt",
+     26.747,
+     27.057
+    ],
+    [
+     "sich",
+     27.067,
+     27.227
+    ],
+    [
+     "ans",
+     27.227,
+     27.457
+    ],
+    [
+     "Wasser",
+     27.467,
+     27.857
+    ],
+    [
+     "und",
+     27.867,
+     28.027
+    ],
+    [
+     "wartet.",
+     28.027,
+     28.537
+    ]
+   ]
+  },
+  {
+   "id": "b5",
+   "scene": 2,
+   "cap": "Die Sonne geht unter. Er atmet nicht mehr.",
+   "say": "Die Sonne geht unter. Er atmet nicht mehr.",
+   "score": 1.0,
+   "asr": "Die Sonne geht unter, er atmet nicht mehr.",
+   "emph": [],
+   "start": 28.996,
+   "end": 31.307,
+   "words": [
+    [
+     "Die",
+     28.996,
+     29.056
+    ],
+    [
+     "Sonne",
+     29.066,
+     29.456
+    ],
+    [
+     "geht",
+     29.466,
+     29.736
+    ],
+    [
+     "unter.",
+     29.786,
+     29.984
+    ],
+    [
+     "Er",
+     30.186,
+     30.336
+    ],
+    [
+     "atmet",
+     30.346,
+     30.949
+    ],
+    [
+     "nicht",
+     30.986,
+     31.146
+    ],
+    [
+     "mehr.",
+     31.146,
+     31.308
+    ]
+   ]
+  },
+  {
+   "id": "b6",
+   "scene": 2,
+   "cap": "Im Stachel war nichts. Nur im Satz.",
+   "say": "Im Stachel war nichts. Nur im Satz.",
+   "score": 1.0,
+   "asr": "Im Stachel war nichts, nur im Satz.",
+   "emph": [],
+   "start": 32.307,
+   "end": 34.749,
+   "words": [
+    [
+     "Im",
+     32.307,
+     32.367
+    ],
+    [
+     "Stachel",
+     32.377,
+     32.967
+    ],
+    [
+     "war",
+     33.017,
+     33.177
+    ],
+    [
+     "nichts.",
+     33.177,
+     33.487
+    ],
+    [
+     "Nur",
+     33.737,
+     34.02
+    ],
+    [
+     "im",
+     34.057,
+     34.247
+    ],
+    [
+     "Satz.",
+     34.297,
+     34.687
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "scene": 3,
+   "cap": "Du liest einen Beipackzettel. Schwindel. Herzklopfen.",
+   "say": "Du liest einen Beipackzettel. Schwindel. Herzklopfen.",
+   "score": 1.0,
+   "asr": "Du liest einen Beipackzettel, Schwindel, Herzklopfen.",
+   "emph": [],
+   "start": 35.749,
+   "end": 39.127,
+   "words": [
+    [
+     "Du",
+     35.749,
+     35.809
+    ],
+    [
+     "liest",
+     35.819,
+     36.139
+    ],
+    [
+     "einen",
+     36.139,
+     36.379
+    ],
+    [
+     "Beipackzettel.",
+     36.379,
+     37.409
+    ],
+    [
+     "Schwindel.",
+     37.579,
+     38.129
+    ],
+    [
+     "Herzklopfen.",
+     38.219,
+     39.127
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "scene": 3,
+   "cap": "Eine Stunde später hörst du in dich hinein.",
+   "say": "Eine Stunde später hörst du in dich hinein.",
+   "score": 1.0,
+   "asr": "Eine Stunde später hörst du in dich hinein.",
+   "emph": [],
+   "start": 39.527,
+   "end": 41.856,
+   "words": [
+    [
+     "Eine",
+     39.527,
+     39.747
+    ],
+    [
+     "Stunde",
+     39.757,
+     40.077
+    ],
+    [
+     "später",
+     40.077,
+     40.467
+    ],
+    [
+     "hörst",
+     40.477,
+     40.797
+    ],
+    [
+     "du",
+     40.797,
+     40.947
+    ],
+    [
+     "in",
+     40.957,
+     41.107
+    ],
+    [
+     "dich",
+     41.117,
+     41.427
+    ],
+    [
+     "hinein.",
+     41.437,
+     41.856
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "scene": 3,
+   "cap": "Da ist es. Dein Herz klopft wirklich.",
+   "say": "Da ist es. Dein Herz klopft wirklich.",
+   "score": 1.0,
+   "asr": "Da ist es, dein Herz klopft wirklich.",
+   "emph": [],
+   "start": 42.256,
+   "end": 44.654,
+   "words": [
+    [
+     "Da",
+     42.256,
+     42.316
+    ],
+    [
+     "ist",
+     42.486,
+     42.716
+    ],
+    [
+     "es.",
+     42.726,
+     42.876
+    ],
+    [
+     "Dein",
+     43.046,
+     43.356
+    ],
+    [
+     "Herz",
+     43.366,
+     43.596
+    ],
+    [
+     "klopft",
+     43.686,
+     44.276
+    ],
+    [
+     "wirklich.",
+     44.326,
+     44.653
+    ]
+   ]
+  },
+  {
+   "id": "d1",
+   "scene": 4,
+   "cap": "Das heißt Nocebo Effekt. Schon die Erwartung kann echte Beschwerden machen.",
+   "say": "Das heißt Nocebo Effekt. Schon die Erwartung kann echte Beschwerden machen.",
+   "score": 1.0,
+   "asr": "Das heißt Nocebo-Effekt. Schon die Erwartung kann echte Beschwerden machen.",
+   "emph": [],
+   "start": 45.454,
+   "end": 49.749,
+   "words": [
+    [
+     "Das",
+     45.454,
+     45.514
+    ],
+    [
+     "heißt",
+     45.494,
+     45.674
+    ],
+    [
+     "Nocebo",
+     45.924,
+     46.674
+    ],
+    [
+     "Effekt.",
+     46.804,
+     47.221
+    ],
+    [
+     "Schon",
+     47.364,
+     47.594
+    ],
+    [
+     "die",
+     47.604,
+     47.764
+    ],
+    [
+     "Erwartung",
+     47.764,
+     48.324
+    ],
+    [
+     "kann",
+     48.324,
+     48.564
+    ],
+    [
+     "echte",
+     48.564,
+     48.884
+    ],
+    [
+     "Beschwerden",
+     48.884,
+     49.444
+    ],
+    [
+     "machen.",
+     49.444,
+     49.749
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 5,
+   "cap": "Eigentlich hat dich nichts gestochen. Nur ein Satz.",
+   "say": "Eigentlich hat dich nichts gestochen. Nur ein Satz.",
+   "score": 0.943,
+   "asr": "Eigentlich hatte ich nichts gestochen, nur einen Satz.",
+   "emph": [],
+   "start": 50.449,
+   "end": 53.387,
+   "words": [
+    [
+     "Eigentlich",
+     50.449,
+     50.919
+    ],
+    [
+     "hat",
+     50.919,
+     51.085
+    ],
+    [
+     "dich",
+     51.159,
+     51.319
+    ],
+    [
+     "nichts",
+     51.319,
+     51.549
+    ],
+    [
+     "gestochen.",
+     51.639,
+     52.289
+    ],
+    [
+     "Nur",
+     52.439,
+     52.669
+    ],
+    [
+     "ein",
+     52.679,
+     52.845
+    ],
+    [
+     "Satz.",
+     52.919,
+     53.309
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "scene": 6,
+   "cap": "Welchen Satz glaubt dein Körper schon?",
+   "say": "Welchen Satz glaubt dein Körper schon?",
+   "score": 1.0,
+   "asr": "Welchen Satz glaubt dein Körper schon?",
+   "emph": [],
+   "start": 54.087,
+   "end": 56.172,
+   "words": [
+    [
+     "Welchen",
+     54.087,
+     54.477
+    ],
+    [
+     "Satz",
+     54.477,
+     54.707
+    ],
+    [
+     "glaubt",
+     54.797,
+     55.187
+    ],
+    [
+     "dein",
+     55.277,
+     55.507
+    ],
+    [
+     "Körper",
+     55.517,
+     55.917
+    ],
+    [
+     "schon?",
+     55.917,
+     56.172
+    ]
+   ]
+  }
+ ]
+};
