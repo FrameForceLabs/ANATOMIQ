@@ -1,1 +1,784 @@
-window.TIMING={"total": 55.765000000000086, "segments": [{"id": "h1", "scene": 0, "text": "Hundert Nächte lässt sie das Licht an. Er kommt nur viermal.", "start": 0.1, "end": 4.199999999999999, "words": [["Hundert", 0.1, 0.575], ["Nächte", 0.575, 0.995], ["lässt", 0.995, 1.36], ["sie", 1.36, 1.615], ["das", 1.615, 1.87], ["Licht", 1.87, 2.235], ["an.", 2.235, 2.49], ["Er", 2.67, 2.87], ["kommt", 2.87, 3.235], ["nur", 3.235, 3.49], ["viermal.", 3.49, 4.02]]}, {"id": "a1", "scene": 1, "text": "Nacht eins. Sie stellt eine Lampe ins Fenster. Damit er findet.", "start": 4.819999999999999, "end": 9.264999999999997, "words": [["Nacht", 4.82, 5.185], ["eins.", 5.185, 5.55], ["Sie", 5.73, 5.985], ["stellt", 5.985, 6.405], ["eine", 6.405, 6.715], ["Lampe", 6.715, 7.08], ["ins", 7.08, 7.335], ["Fenster.", 7.335, 7.865], ["Damit", 8.045, 8.41], ["er", 8.41, 8.61], ["findet.", 8.61, 9.085]]}, {"id": "b1", "scene": 2, "text": "Nacht zwölf. Es klingelt. Er hatte einen schlimmen Tag.", "start": 9.834999999999997, "end": 13.769999999999998, "words": [["Nacht", 9.835, 10.2], ["zwölf.", 10.2, 10.62], ["Es", 10.8, 11.0], ["klingelt.", 11.0, 11.585], ["Er", 11.765, 11.965], ["hatte", 11.965, 12.33], ["einen", 12.33, 12.695], ["schlimmen", 12.695, 13.28], ["Tag.", 13.28, 13.59]]}, {"id": "b2", "scene": 2, "text": "Er schläft bei ihr ein. Sie liegt wach und ist glücklich.", "start": 14.339999999999998, "end": 18.27499999999999, "words": [["Er", 14.34, 14.54], ["schläft", 14.54, 15.015], ["bei", 15.015, 15.27], ["ihr", 15.27, 15.525], ["ein.", 15.525, 15.835], ["Sie", 16.015, 16.27], ["liegt", 16.27, 16.635], ["wach", 16.635, 16.945], ["und", 16.945, 17.2], ["ist", 17.2, 17.455], ["glücklich.", 17.455, 18.095]]}, {"id": "b3", "scene": 2, "text": "Als es hell wird, ist er weg.", "start": 18.84499999999999, "end": 20.919999999999984, "words": [["Als", 18.845, 19.1], ["es", 19.1, 19.3], ["hell", 19.3, 19.61], ["wird,", 19.61, 19.975], ["ist", 19.975, 20.23], ["er", 20.23, 20.43], ["weg.", 20.43, 20.74]]}, {"id": "b4", "scene": 2, "text": "Nacht fünfzig. Es stürmt. Sie bleibt am Fenster.", "start": 21.739999999999984, "end": 25.254999999999985, "words": [["Nacht", 21.74, 22.105], ["fünfzig.", 22.105, 22.635], ["Es", 22.815, 23.015], ["stürmt.", 23.015, 23.49], ["Sie", 23.67, 23.925], ["bleibt", 23.925, 24.345], ["am", 24.345, 24.545], ["Fenster.", 24.545, 25.075]]}, {"id": "b5", "scene": 2, "text": "Nacht siebzig. Seine Freunde feiern. Er kommt nicht.", "start": 25.824999999999985, "end": 29.559999999999985, "words": [["Nacht", 25.825, 26.19], ["siebzig.", 26.19, 26.72], ["Seine", 26.9, 27.265], ["Freunde", 27.265, 27.74], ["feiern.", 27.74, 28.215], ["Er", 28.395, 28.595], ["kommt", 28.595, 28.96], ["nicht.", 28.96, 29.38]]}, {"id": "c1", "scene": 3, "text": "Er kommt nur, wenn er selbst Angst im Dunkeln hat.", "start": 30.129999999999985, "end": 33.46499999999999, "words": [["Er", 30.13, 30.33], ["kommt", 30.33, 30.695], ["nur,", 30.695, 31.005], ["wenn", 31.005, 31.315], ["er", 31.315, 31.515], ["selbst", 31.515, 31.935], ["Angst", 31.935, 32.3], ["im", 32.3, 32.5], ["Dunkeln", 32.5, 32.975], ["hat.", 32.975, 33.285]]}, {"id": "d1", "scene": 4, "text": "Als Kind hast du auf Papas Auto gehorcht. Mit offenen Augen.", "start": 34.28499999999999, "end": 38.38500000000001, "words": [["Als", 34.285, 34.54], ["Kind", 34.54, 34.85], ["hast", 34.85, 35.16], ["du", 35.16, 35.36], ["auf", 35.36, 35.615], ["Papas", 35.615, 35.98], ["Auto", 35.98, 36.29], ["gehorcht.", 36.29, 36.875], ["Mit", 37.055, 37.31], ["offenen", 37.31, 37.785], ["Augen.", 37.785, 38.205]]}, {"id": "d2", "scene": 4, "text": "Heute lässt du das Handy laut. Jede Nacht. Falls er schreibt.", "start": 38.95500000000001, "end": 43.290000000000035, "words": [["Heute", 38.955, 39.32], ["lässt", 39.32, 39.685], ["du", 39.685, 39.885], ["das", 39.885, 40.14], ["Handy", 40.14, 40.505], ["laut.", 40.505, 40.87], ["Jede", 41.05, 41.36], ["Nacht.", 41.36, 41.78], ["Falls", 41.96, 42.325], ["er", 42.325, 42.525], ["schreibt.", 42.525, 43.11]]}, {"id": "g1", "scene": 5, "text": "Das ist keine Liebe mehr. Das ist Gewohnheit.", "start": 43.860000000000035, "end": 47.03000000000005, "words": [["Das", 43.86, 44.115], ["ist", 44.115, 44.37], ["keine", 44.37, 44.735], ["Liebe", 44.735, 45.1], ["mehr.", 45.1, 45.465], ["Das", 45.645, 45.9], ["ist", 45.9, 46.155], ["Gewohnheit.", 46.155, 46.85]]}, {"id": "e1", "scene": 6, "text": "Eigentlich leuchtest du für jemanden, der nur im Dunkeln kommt.", "start": 47.75000000000005, "end": 51.80000000000007, "words": [["Eigentlich", 47.75, 48.39], ["leuchtest", 48.39, 48.975], ["du", 48.975, 49.175], ["für", 49.175, 49.43], ["jemanden,", 49.43, 50.015], ["der", 50.015, 50.27], ["nur", 50.27, 50.525], ["im", 50.525, 50.725], ["Dunkeln", 50.725, 51.2], ["kommt.", 51.2, 51.62]]}, {"id": "k1", "scene": 7, "text": "Würde er dich auch am Tag besuchen?", "start": 52.52000000000007, "end": 54.74500000000008, "words": [["Würde", 52.52, 52.885], ["er", 52.885, 53.085], ["dich", 53.085, 53.395], ["auch", 53.395, 53.705], ["am", 53.705, 53.905], ["Tag", 53.905, 54.16], ["besuchen?", 54.16, 54.745]]}]};
+window.TIMING={
+ "total": 53.791,
+ "segments": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "cap": "Hundert Nächte lässt sie das Licht an. Er kommt nur viermal.",
+   "say": "Hundert Nächte lässt sie das Licht an. Er kommt nur viermal.",
+   "score": 1.0,
+   "asr": "Hundert Nächte lässt sie das Licht an. Er kommt nur viermal.",
+   "emph": [],
+   "start": 0.12,
+   "end": 3.704,
+   "words": [
+    [
+     "Hundert",
+     0.12,
+     0.43
+    ],
+    [
+     "Nächte",
+     0.43,
+     0.82
+    ],
+    [
+     "lässt",
+     0.83,
+     1.07
+    ],
+    [
+     "sie",
+     1.07,
+     1.23
+    ],
+    [
+     "das",
+     1.23,
+     1.39
+    ],
+    [
+     "Licht",
+     1.39,
+     1.78
+    ],
+    [
+     "an.",
+     1.79,
+     1.94
+    ],
+    [
+     "Er",
+     2.19,
+     2.42
+    ],
+    [
+     "kommt",
+     2.51,
+     2.82
+    ],
+    [
+     "nur",
+     2.83,
+     3.06
+    ],
+    [
+     "viermal.",
+     3.07,
+     3.673
+    ]
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "cap": "Nacht eins. Sie stellt eine Lampe ins Fenster. Damit er findet.",
+   "say": "Nacht eins. Sie stellt eine Lampe ins Fenster. Damit er findet.",
+   "score": 1.0,
+   "asr": "Nacht 1. Sie stellt eine Lampe ins Fenster, damit er findet.",
+   "emph": [],
+   "start": 4.404,
+   "end": 8.804,
+   "words": [
+    [
+     "Nacht",
+     4.404,
+     4.864
+    ],
+    [
+     "eins.",
+     5.034,
+     5.284
+    ],
+    [
+     "Sie",
+     5.594,
+     5.754
+    ],
+    [
+     "stellt",
+     5.754,
+     6.144
+    ],
+    [
+     "eine",
+     6.234,
+     6.394
+    ],
+    [
+     "Lampe",
+     6.394,
+     6.784
+    ],
+    [
+     "ins",
+     6.794,
+     7.024
+    ],
+    [
+     "Fenster.",
+     7.034,
+     7.524
+    ],
+    [
+     "Damit",
+     7.754,
+     8.104
+    ],
+    [
+     "er",
+     8.154,
+     8.304
+    ],
+    [
+     "findet.",
+     8.314,
+     8.805
+    ]
+   ]
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "cap": "Nacht zwölf. Es klingelt. Er hatte einen schlimmen Tag.",
+   "say": "Nacht zwölf. Es klingelt. Er hatte einen schlimmen Tag.",
+   "score": 1.0,
+   "asr": "Nacht 12. Es klingelt. Er hatte einen schlimmen Tag.",
+   "emph": [],
+   "start": 9.454,
+   "end": 13.934,
+   "words": [
+    [
+     "Nacht",
+     9.454,
+     9.834
+    ],
+    [
+     "zwölf.",
+     10.164,
+     10.314
+    ],
+    [
+     "Es",
+     10.724,
+     10.914
+    ],
+    [
+     "klingelt.",
+     10.964,
+     11.807
+    ],
+    [
+     "Er",
+     12.164,
+     12.394
+    ],
+    [
+     "hatte",
+     12.484,
+     12.804
+    ],
+    [
+     "einen",
+     12.804,
+     12.964
+    ],
+    [
+     "schlimmen",
+     12.964,
+     13.594
+    ],
+    [
+     "Tag.",
+     13.604,
+     13.887
+    ]
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "cap": "Er schläft bei ihr ein. Sie liegt wach und ist glücklich.",
+   "say": "Er schläft bei ihr ein. Sie liegt wach und ist glücklich.",
+   "score": 1.0,
+   "asr": "Er schläft bei ihr ein, sie liegt wach und ist glücklich.",
+   "emph": [],
+   "start": 14.384,
+   "end": 17.586,
+   "words": [
+    [
+     "Er",
+     14.384,
+     14.444
+    ],
+    [
+     "schläft",
+     14.454,
+     14.964
+    ],
+    [
+     "bei",
+     15.014,
+     15.174
+    ],
+    [
+     "ihr",
+     15.174,
+     15.334
+    ],
+    [
+     "ein.",
+     15.334,
+     15.564
+    ],
+    [
+     "Sie",
+     15.734,
+     15.894
+    ],
+    [
+     "liegt",
+     15.894,
+     16.204
+    ],
+    [
+     "wach",
+     16.214,
+     16.564
+    ],
+    [
+     "und",
+     16.614,
+     16.774
+    ],
+    [
+     "ist",
+     16.774,
+     17.004
+    ],
+    [
+     "glücklich.",
+     17.014,
+     17.586
+    ]
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "cap": "Als es hell wird, ist er weg.",
+   "say": "Als es hell wird, ist er weg.",
+   "score": 1.0,
+   "asr": "Als es hell wird, ist er weg.",
+   "emph": [],
+   "start": 18.036,
+   "end": 19.857,
+   "words": [
+    [
+     "Als",
+     18.036,
+     18.096
+    ],
+    [
+     "es",
+     18.106,
+     18.336
+    ],
+    [
+     "hell",
+     18.426,
+     18.816
+    ],
+    [
+     "wird,",
+     18.826,
+     19.076
+    ],
+    [
+     "ist",
+     19.146,
+     19.376
+    ],
+    [
+     "er",
+     19.386,
+     19.576
+    ],
+    [
+     "weg.",
+     19.626,
+     19.856
+    ]
+   ]
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "cap": "Nacht fünfzig. Es stürmt. Sie bleibt am Fenster.",
+   "say": "Nacht fünfzig. Es stürmt. Sie bleibt am Fenster.",
+   "score": 1.0,
+   "asr": "Nacht 50. Es stürmt. Sie bleibt am Fenster.",
+   "emph": [],
+   "start": 20.557,
+   "end": 24.198,
+   "words": [
+    [
+     "Nacht",
+     20.557,
+     20.99
+    ],
+    [
+     "fünfzig.",
+     21.107,
+     21.297
+    ],
+    [
+     "Es",
+     21.827,
+     22.017
+    ],
+    [
+     "stürmt.",
+     22.067,
+     22.617
+    ],
+    [
+     "Sie",
+     22.867,
+     23.027
+    ],
+    [
+     "bleibt",
+     23.027,
+     23.427
+    ],
+    [
+     "am",
+     23.427,
+     23.577
+    ],
+    [
+     "Fenster.",
+     23.587,
+     24.198
+    ]
+   ]
+  },
+  {
+   "id": "b5",
+   "scene": 2,
+   "cap": "Nacht siebzig. Seine Freunde feiern. Er kommt nicht.",
+   "say": "Nacht siebzig. Seine Freunde feiern. Er kommt nicht.",
+   "score": 1.0,
+   "asr": "Nacht 70. Seine Freunde feiern, er kommt nicht.",
+   "emph": [],
+   "start": 24.648,
+   "end": 28.638,
+   "words": [
+    [
+     "Nacht",
+     24.718,
+     25.295
+    ],
+    [
+     "siebzig.",
+     25.518,
+     25.668
+    ],
+    [
+     "Seine",
+     26.158,
+     26.558
+    ],
+    [
+     "Freunde",
+     26.558,
+     27.038
+    ],
+    [
+     "feiern.",
+     27.038,
+     27.428
+    ],
+    [
+     "Er",
+     27.758,
+     27.948
+    ],
+    [
+     "kommt",
+     27.998,
+     28.348
+    ],
+    [
+     "nicht.",
+     28.398,
+     28.638
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "scene": 3,
+   "cap": "Er kommt nur, wenn er selbst Angst im Dunkeln hat.",
+   "say": "Er kommt nur, wenn er selbst Angst im Dunkeln hat.",
+   "score": 1.0,
+   "asr": "Er kommt nur, wenn er selbst Angst im Dunkeln hat.",
+   "emph": [],
+   "start": 29.288,
+   "end": 31.915,
+   "words": [
+    [
+     "Er",
+     29.288,
+     29.348
+    ],
+    [
+     "kommt",
+     29.438,
+     29.748
+    ],
+    [
+     "nur,",
+     29.758,
+     29.935
+    ],
+    [
+     "wenn",
+     29.998,
+     30.238
+    ],
+    [
+     "er",
+     30.238,
+     30.388
+    ],
+    [
+     "selbst",
+     30.398,
+     30.708
+    ],
+    [
+     "Angst",
+     30.718,
+     31.038
+    ],
+    [
+     "im",
+     31.038,
+     31.188
+    ],
+    [
+     "Dunkeln",
+     31.198,
+     31.748
+    ],
+    [
+     "hat.",
+     31.758,
+     31.916
+    ]
+   ]
+  },
+  {
+   "id": "d1",
+   "scene": 4,
+   "cap": "Als Kind hast du auf Papas Auto gehorcht. Mit offenen Augen.",
+   "say": "Als Kind hast du auf Papas Auto gehorcht. Mit offenen Augen.",
+   "score": 1.0,
+   "asr": "Als Kind hast du auf Papas Auto gehorcht, mit offenen Augen.",
+   "emph": [],
+   "start": 32.815,
+   "end": 36.179,
+   "words": [
+    [
+     "Als",
+     32.815,
+     32.902
+    ],
+    [
+     "Kind",
+     32.965,
+     33.275
+    ],
+    [
+     "hast",
+     33.285,
+     33.525
+    ],
+    [
+     "du",
+     33.525,
+     33.605
+    ],
+    [
+     "auf",
+     33.605,
+     33.765
+    ],
+    [
+     "Papas",
+     33.765,
+     34.195
+    ],
+    [
+     "Auto",
+     34.245,
+     34.485
+    ],
+    [
+     "gehorcht.",
+     34.485,
+     35.062
+    ],
+    [
+     "Mit",
+     35.205,
+     35.365
+    ],
+    [
+     "offenen",
+     35.365,
+     35.765
+    ],
+    [
+     "Augen.",
+     35.765,
+     36.179
+    ]
+   ]
+  },
+  {
+   "id": "d2",
+   "scene": 4,
+   "cap": "Heute lässt du das Handy laut. Jede Nacht. Falls er schreibt.",
+   "say": "Heute lässt du das Handy laut. Jede Nacht. Falls er schreibt.",
+   "score": 1.0,
+   "asr": "Heute lässt du das Handy laut, jede Nacht, falls er schreibt.",
+   "emph": [],
+   "start": 36.629,
+   "end": 40.527,
+   "words": [
+    [
+     "Heute",
+     36.629,
+     36.982
+    ],
+    [
+     "lässt",
+     37.019,
+     37.339
+    ],
+    [
+     "du",
+     37.339,
+     37.489
+    ],
+    [
+     "das",
+     37.499,
+     37.659
+    ],
+    [
+     "Handy",
+     37.659,
+     37.969
+    ],
+    [
+     "laut.",
+     38.139,
+     38.449
+    ],
+    [
+     "Jede",
+     38.699,
+     39.019
+    ],
+    [
+     "Nacht.",
+     39.019,
+     39.356
+    ],
+    [
+     "Falls",
+     39.499,
+     39.809
+    ],
+    [
+     "er",
+     39.819,
+     39.969
+    ],
+    [
+     "schreibt.",
+     39.979,
+     40.526
+    ]
+   ]
+  },
+  {
+   "id": "g1",
+   "scene": 5,
+   "cap": "Das ist keine Liebe mehr. Das ist Gewohnheit.",
+   "say": "Das ist keine Liebe mehr. Das ist Gewohnheit.",
+   "score": 1.0,
+   "asr": "Das ist keine Liebe mehr, das ist Gewohnheit.",
+   "emph": [],
+   "start": 41.177,
+   "end": 44.595,
+   "words": [
+    [
+     "Das",
+     41.177,
+     41.37
+    ],
+    [
+     "ist",
+     41.487,
+     41.77
+    ],
+    [
+     "keine",
+     41.807,
+     42.127
+    ],
+    [
+     "Liebe",
+     42.127,
+     42.597
+    ],
+    [
+     "mehr.",
+     42.607,
+     42.917
+    ],
+    [
+     "Das",
+     43.167,
+     43.45
+    ],
+    [
+     "ist",
+     43.487,
+     43.717
+    ],
+    [
+     "Gewohnheit.",
+     43.727,
+     44.595
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 6,
+   "cap": "Eigentlich leuchtest du für jemanden, der nur im Dunkeln kommt.",
+   "say": "Eigentlich leuchtest du für jemanden, der nur im Dunkeln kommt.",
+   "score": 1.0,
+   "asr": "Eigentlich leuchtest du für jemanden, der nur im Dunkeln kommt.",
+   "emph": [],
+   "start": 45.395,
+   "end": 48.454,
+   "words": [
+    [
+     "Eigentlich",
+     45.395,
+     45.865
+    ],
+    [
+     "leuchtest",
+     45.865,
+     46.425
+    ],
+    [
+     "du",
+     46.425,
+     46.575
+    ],
+    [
+     "für",
+     46.585,
+     46.745
+    ],
+    [
+     "jemanden,",
+     46.745,
+     47.119
+    ],
+    [
+     "der",
+     47.145,
+     47.305
+    ],
+    [
+     "nur",
+     47.305,
+     47.465
+    ],
+    [
+     "im",
+     47.465,
+     47.615
+    ],
+    [
+     "Dunkeln",
+     47.625,
+     48.105
+    ],
+    [
+     "kommt.",
+     48.105,
+     48.454
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "scene": 7,
+   "cap": "Würde er dich auch am Tag besuchen?",
+   "say": "Würde er dich auch am Tag besuchen?",
+   "score": 1.0,
+   "asr": "Würde er dich auch am Tag besuchen?",
+   "emph": [],
+   "start": 49.254,
+   "end": 51.191,
+   "words": [
+    [
+     "Würde",
+     49.254,
+     49.554
+    ],
+    [
+     "er",
+     49.564,
+     49.714
+    ],
+    [
+     "dich",
+     49.724,
+     49.964
+    ],
+    [
+     "auch",
+     49.964,
+     50.124
+    ],
+    [
+     "am",
+     50.124,
+     50.314
+    ],
+    [
+     "Tag",
+     50.364,
+     50.594
+    ],
+    [
+     "besuchen?",
+     50.604,
+     51.191
+    ]
+   ]
+  }
+ ]
+};

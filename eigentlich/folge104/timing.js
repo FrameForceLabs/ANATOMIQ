@@ -1,1 +1,706 @@
-window.TIMING={"total": 51.42500000000007, "segments": [{"id": "h1", "scene": 0, "text": "Jeden Abend deckt sie zwei Teller. Er wohnt längst woanders.", "start": 0.1, "end": 4.165, "words": [["Jeden", 0.1, 0.465], ["Abend", 0.465, 0.83], ["deckt", 0.83, 1.195], ["sie", 1.195, 1.45], ["zwei", 1.45, 1.76], ["Teller.", 1.76, 2.235], ["Er", 2.415, 2.615], ["wohnt", 2.615, 2.98], ["längst", 2.98, 3.4], ["woanders.", 3.4, 3.985]]}, {"id": "a1", "scene": 1, "text": "Abend eins. Sie kocht aus Versehen zu viel.", "start": 4.785, "end": 7.845000000000001, "words": [["Abend", 4.785, 5.15], ["eins.", 5.15, 5.515], ["Sie", 5.695, 5.95], ["kocht", 5.95, 6.315], ["aus", 6.315, 6.57], ["Versehen", 6.57, 7.1], ["zu", 7.1, 7.3], ["viel.", 7.3, 7.665]]}, {"id": "b1", "scene": 2, "text": "Abend dreißig. Sie kauft seinen Käse. Sie mag ihn nicht mal.", "start": 8.415000000000001, "end": 12.695000000000006, "words": [["Abend", 8.415, 8.78], ["dreißig.", 8.78, 9.31], ["Sie", 9.49, 9.745], ["kauft", 9.745, 10.11], ["seinen", 10.11, 10.53], ["Käse.", 10.53, 10.895], ["Sie", 11.075, 11.33], ["mag", 11.33, 11.585], ["ihn", 11.585, 11.84], ["nicht", 11.84, 12.205], ["mal.", 12.205, 12.515]]}, {"id": "b2", "scene": 2, "text": "Abend hundert. Ihre Freundin fragt: Für wen ist der zweite Teller?", "start": 13.265000000000006, "end": 17.515000000000008, "words": [["Abend", 13.265, 13.63], ["hundert.", 13.63, 14.16], ["Ihre", 14.34, 14.65], ["Freundin", 14.65, 15.18], ["fragt:", 15.18, 15.6], ["Für", 15.6, 15.855], ["wen", 15.855, 16.11], ["ist", 16.11, 16.365], ["der", 16.365, 16.62], ["zweite", 16.62, 17.04], ["Teller?", 17.04, 17.515]]}, {"id": "b3", "scene": 2, "text": "Sie sagt: Für mittags. Und isst ihn nie.", "start": 18.085000000000008, "end": 20.98, "words": [["Sie", 18.085, 18.34], ["sagt:", 18.34, 18.705], ["Für", 18.705, 18.96], ["mittags.", 18.96, 19.49], ["Und", 19.67, 19.925], ["isst", 19.925, 20.235], ["ihn", 20.235, 20.49], ["nie.", 20.49, 20.8]]}, {"id": "b4", "scene": 2, "text": "Abend zweihundert. Sie rückt seinen Stuhl gerade. Ganz leise.", "start": 21.8, "end": 26.064999999999998, "words": [["Abend", 21.8, 22.165], ["zweihundert.", 22.165, 22.915], ["Sie", 23.095, 23.35], ["rückt", 23.35, 23.715], ["seinen", 23.715, 24.135], ["Stuhl", 24.135, 24.5], ["gerade.", 24.5, 24.975], ["Ganz", 25.155, 25.465], ["leise.", 25.465, 25.885]]}, {"id": "b5", "scene": 2, "text": "Er isst gerade woanders. Und lacht.", "start": 26.634999999999998, "end": 29.185, "words": [["Er", 26.635, 26.835], ["isst", 26.835, 27.145], ["gerade", 27.145, 27.565], ["woanders.", 27.565, 28.15], ["Und", 28.33, 28.585], ["lacht.", 28.585, 29.005]]}, {"id": "d1", "scene": 3, "text": "Mama kocht auch noch für vier. Du bist seit Jahren ausgezogen.", "start": 30.104999999999997, "end": 34.315, "words": [["Mama", 30.105, 30.415], ["kocht", 30.415, 30.78], ["auch", 30.78, 31.09], ["noch", 31.09, 31.4], ["für", 31.4, 31.655], ["vier.", 31.655, 32.02], ["Du", 32.2, 32.4], ["bist", 32.4, 32.71], ["seit", 32.71, 33.02], ["Jahren", 33.02, 33.44], ["ausgezogen.", 33.44, 34.135]]}, {"id": "d2", "scene": 3, "text": "Und dein Daumen findet seine Nummer noch im Schlaf.", "start": 34.885, "end": 38.240000000000016, "words": [["Und", 34.885, 35.14], ["dein", 35.14, 35.45], ["Daumen", 35.45, 35.87], ["findet", 35.87, 36.29], ["seine", 36.29, 36.655], ["Nummer", 36.655, 37.075], ["noch", 37.075, 37.385], ["im", 37.385, 37.585], ["Schlaf.", 37.585, 38.06]]}, {"id": "g1", "scene": 4, "text": "Der Kopf hat losgelassen. Die Hände noch nicht.", "start": 38.81000000000002, "end": 42.09000000000003, "words": [["Der", 38.81, 39.065], ["Kopf", 39.065, 39.375], ["hat", 39.375, 39.63], ["losgelassen.", 39.63, 40.38], ["Die", 40.56, 40.815], ["Hände", 40.815, 41.18], ["noch", 41.18, 41.49], ["nicht.", 41.49, 41.91]]}, {"id": "e1", "scene": 5, "text": "Eigentlich kochst du nicht für ihn. Du kochst gegen die Stille.", "start": 42.81000000000003, "end": 47.07500000000005, "words": [["Eigentlich", 42.81, 43.45], ["kochst", 43.45, 43.87], ["du", 43.87, 44.07], ["nicht", 44.07, 44.435], ["für", 44.435, 44.69], ["ihn.", 44.69, 45.0], ["Du", 45.18, 45.38], ["kochst", 45.38, 45.8], ["gegen", 45.8, 46.165], ["die", 46.165, 46.42], ["Stille.", 46.42, 46.895]]}, {"id": "k1", "scene": 6, "text": "Wen könntest du auf diesen Stuhl einladen?", "start": 47.79500000000005, "end": 50.405000000000065, "words": [["Wen", 47.795, 48.05], ["könntest", 48.05, 48.58], ["du", 48.58, 48.78], ["auf", 48.78, 49.035], ["diesen", 49.035, 49.455], ["Stuhl", 49.455, 49.82], ["einladen?", 49.82, 50.405]]}]};
+window.TIMING={
+ "total": 48.999,
+ "segments": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "cap": "Jeden Abend deckt sie zwei Teller. Er wohnt längst woanders.",
+   "say": "Jeden Abend deckt sie zwei Teller. Er wohnt längst woanders.",
+   "score": 1.0,
+   "asr": "Jeden Abend deckt sie zwei Teller, er wohnt längst woanders.",
+   "emph": [],
+   "start": 0.12,
+   "end": 3.695,
+   "words": [
+    [
+     "Jeden",
+     0.12,
+     0.43
+    ],
+    [
+     "Abend",
+     0.43,
+     0.953
+    ],
+    [
+     "deckt",
+     0.99,
+     1.31
+    ],
+    [
+     "sie",
+     1.31,
+     1.54
+    ],
+    [
+     "zwei",
+     1.55,
+     1.7
+    ],
+    [
+     "Teller.",
+     1.79,
+     2.212
+    ],
+    [
+     "Er",
+     2.27,
+     2.42
+    ],
+    [
+     "wohnt",
+     2.43,
+     2.74
+    ],
+    [
+     "längst",
+     2.75,
+     3.06
+    ],
+    [
+     "woanders.",
+     3.07,
+     3.695
+    ]
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "cap": "Abend eins. Sie kocht aus Versehen zu viel.",
+   "say": "Abend eins. Sie kocht aus Versehen zu viel.",
+   "score": 1.0,
+   "asr": "Abend 1. Sie kocht aus Versehen zu viel.",
+   "emph": [],
+   "start": 4.395,
+   "end": 7.444,
+   "words": [
+    [
+     "Abend",
+     4.395,
+     4.775
+    ],
+    [
+     "eins.",
+     4.945,
+     5.195
+    ],
+    [
+     "Sie",
+     5.425,
+     5.655
+    ],
+    [
+     "kocht",
+     5.665,
+     6.065
+    ],
+    [
+     "aus",
+     6.065,
+     6.295
+    ],
+    [
+     "Versehen",
+     6.305,
+     6.935
+    ],
+    [
+     "zu",
+     6.945,
+     7.135
+    ],
+    [
+     "viel.",
+     7.185,
+     7.444
+    ]
+   ]
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "cap": "Abend dreißig. Sie kauft seinen Käse. Sie mag ihn nicht mal.",
+   "say": "Abend dreißig. Sie kauft seinen Käse. Sie mag ihn nicht mal.",
+   "score": 1.0,
+   "asr": "Abend 30. Sie kauft seinen Käse. Sie mag ihn nicht mal.",
+   "emph": [],
+   "start": 8.094,
+   "end": 11.924,
+   "words": [
+    [
+     "Abend",
+     8.094,
+     8.554
+    ],
+    [
+     "dreißig.",
+     8.644,
+     8.834
+    ],
+    [
+     "Sie",
+     9.284,
+     9.444
+    ],
+    [
+     "kauft",
+     9.444,
+     9.754
+    ],
+    [
+     "seinen",
+     9.844,
+     10.164
+    ],
+    [
+     "Käse.",
+     10.164,
+     10.594
+    ],
+    [
+     "Sie",
+     10.804,
+     10.964
+    ],
+    [
+     "mag",
+     10.964,
+     11.247
+    ],
+    [
+     "ihn",
+     11.284,
+     11.444
+    ],
+    [
+     "nicht",
+     11.444,
+     11.684
+    ],
+    [
+     "mal.",
+     11.684,
+     11.924
+    ]
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "cap": "Abend hundert. Ihre Freundin fragt: Für wen ist der zweite Teller?",
+   "say": "Abend hundert. Ihre Freundin fragt: Für wen ist der zweite Teller?",
+   "score": 1.0,
+   "asr": "Abendhundert Ihre Freundin fragt, für wen ist der zweite Teller?",
+   "emph": [],
+   "start": 12.374,
+   "end": 16.46,
+   "words": [
+    [
+     "Abend",
+     12.374,
+     12.807
+    ],
+    [
+     "hundert.",
+     12.844,
+     13.421
+    ],
+    [
+     "Ihre",
+     13.484,
+     13.714
+    ],
+    [
+     "Freundin",
+     13.724,
+     14.194
+    ],
+    [
+     "fragt:",
+     14.204,
+     14.554
+    ],
+    [
+     "Für",
+     14.764,
+     15.047
+    ],
+    [
+     "wen",
+     15.084,
+     15.404
+    ],
+    [
+     "ist",
+     15.404,
+     15.564
+    ],
+    [
+     "der",
+     15.564,
+     15.724
+    ],
+    [
+     "zweite",
+     15.724,
+     16.044
+    ],
+    [
+     "Teller?",
+     16.044,
+     16.459
+    ]
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "cap": "Sie sagt: Für mittags. Und isst ihn nie.",
+   "say": "Sie sagt: Für mittags. Und isst ihn nie.",
+   "score": 1.0,
+   "asr": "Sie sagt, für mittags und isst ihn nie.",
+   "emph": [],
+   "start": 16.91,
+   "end": 19.922,
+   "words": [
+    [
+     "Sie",
+     16.91,
+     17.183
+    ],
+    [
+     "sagt:",
+     17.22,
+     17.61
+    ],
+    [
+     "Für",
+     17.78,
+     18.063
+    ],
+    [
+     "mittags.",
+     18.1,
+     18.77
+    ],
+    [
+     "Und",
+     18.82,
+     19.05
+    ],
+    [
+     "isst",
+     19.06,
+     19.37
+    ],
+    [
+     "ihn",
+     19.38,
+     19.61
+    ],
+    [
+     "nie.",
+     19.62,
+     19.903
+    ]
+   ]
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "cap": "Abend zweihundert. Sie rückt seinen Stuhl gerade. Ganz leise.",
+   "say": "Abend zweihundert. Sie rückt seinen Stuhl gerade. Ganz leise.",
+   "score": 1.0,
+   "asr": "Abend 200. Sie rückt seinen Stuhl gerade. Ganz leise.",
+   "emph": [],
+   "start": 20.622,
+   "end": 24.894,
+   "words": [
+    [
+     "Abend",
+     20.622,
+     21.082
+    ],
+    [
+     "zweihundert.",
+     21.172,
+     21.562
+    ],
+    [
+     "Sie",
+     21.892,
+     22.122
+    ],
+    [
+     "rückt",
+     22.132,
+     22.522
+    ],
+    [
+     "seinen",
+     22.532,
+     22.852
+    ],
+    [
+     "Stuhl",
+     22.852,
+     23.242
+    ],
+    [
+     "gerade.",
+     23.252,
+     23.722
+    ],
+    [
+     "Ganz",
+     23.972,
+     24.362
+    ],
+    [
+     "leise.",
+     24.372,
+     24.894
+    ]
+   ]
+  },
+  {
+   "id": "b5",
+   "scene": 2,
+   "cap": "Er isst gerade woanders. Und lacht.",
+   "say": "Er isst gerade woanders. Und lacht.",
+   "score": 1.0,
+   "asr": "Er isst gerade woanders und lacht.",
+   "emph": [],
+   "start": 25.344,
+   "end": 27.934,
+   "words": [
+    [
+     "Er",
+     25.344,
+     25.404
+    ],
+    [
+     "isst",
+     25.494,
+     25.804
+    ],
+    [
+     "gerade",
+     25.814,
+     26.204
+    ],
+    [
+     "woanders.",
+     26.214,
+     27.031
+    ],
+    [
+     "Und",
+     27.094,
+     27.377
+    ],
+    [
+     "lacht.",
+     27.414,
+     27.934
+    ]
+   ]
+  },
+  {
+   "id": "d1",
+   "scene": 3,
+   "cap": "Mama kocht auch noch für vier. Du bist seit Jahren ausgezogen.",
+   "say": "Mama kocht auch noch für vier. Du bist seit Jahren ausgezogen.",
+   "score": 1.0,
+   "asr": "Mama kocht auch noch für vier, du bist seit Jahren ausgezogen.",
+   "emph": [],
+   "start": 28.934,
+   "end": 32.704,
+   "words": [
+    [
+     "Mama",
+     28.934,
+     29.394
+    ],
+    [
+     "kocht",
+     29.404,
+     29.884
+    ],
+    [
+     "auch",
+     29.884,
+     30.044
+    ],
+    [
+     "noch",
+     30.044,
+     30.204
+    ],
+    [
+     "für",
+     30.204,
+     30.434
+    ],
+    [
+     "vier.",
+     30.444,
+     30.754
+    ],
+    [
+     "Du",
+     30.924,
+     31.074
+    ],
+    [
+     "bist",
+     31.084,
+     31.324
+    ],
+    [
+     "seit",
+     31.324,
+     31.554
+    ],
+    [
+     "Jahren",
+     31.564,
+     31.884
+    ],
+    [
+     "ausgezogen.",
+     31.884,
+     32.705
+    ]
+   ]
+  },
+  {
+   "id": "d2",
+   "scene": 3,
+   "cap": "Und dein Daumen findet seine Nummer noch im Schlaf.",
+   "say": "Und dein Daumen findet seine Nummer noch im Schlaf.",
+   "score": 1.0,
+   "asr": "Und dein Daumen findet seine Nummer noch im Schlaf.",
+   "emph": [],
+   "start": 33.154,
+   "end": 35.762,
+   "words": [
+    [
+     "Und",
+     33.154,
+     33.214
+    ],
+    [
+     "dein",
+     33.224,
+     33.614
+    ],
+    [
+     "Daumen",
+     33.624,
+     34.174
+    ],
+    [
+     "findet",
+     34.184,
+     34.424
+    ],
+    [
+     "seine",
+     34.424,
+     34.664
+    ],
+    [
+     "Nummer",
+     34.664,
+     35.064
+    ],
+    [
+     "noch",
+     35.064,
+     35.224
+    ],
+    [
+     "im",
+     35.224,
+     35.374
+    ],
+    [
+     "Schlaf.",
+     35.384,
+     35.694
+    ]
+   ]
+  },
+  {
+   "id": "g1",
+   "scene": 4,
+   "cap": "Der Kopf hat losgelassen. Die Hände noch nicht.",
+   "say": "Der Kopf hat losgelassen. Die Hände noch nicht.",
+   "score": 1.0,
+   "asr": "Der Kopf hat losgelassen, die Hände noch nicht.",
+   "emph": [],
+   "start": 36.412,
+   "end": 39.229,
+   "words": [
+    [
+     "Der",
+     36.412,
+     36.472
+    ],
+    [
+     "Kopf",
+     36.482,
+     36.792
+    ],
+    [
+     "hat",
+     36.882,
+     37.112
+    ],
+    [
+     "losgelassen.",
+     37.122,
+     37.859
+    ],
+    [
+     "Die",
+     38.002,
+     38.162
+    ],
+    [
+     "Hände",
+     38.162,
+     38.592
+    ],
+    [
+     "noch",
+     38.642,
+     38.882
+    ],
+    [
+     "nicht.",
+     38.882,
+     39.208
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 5,
+   "cap": "Eigentlich kochst du nicht für ihn. Du kochst gegen die Stille.",
+   "say": "Eigentlich kochst du nicht für ihn. Du kochst gegen die Stille.",
+   "score": 1.0,
+   "asr": "Eigentlich kochst du nicht für ihn, du kochst gegen die Stille.",
+   "emph": [],
+   "start": 40.029,
+   "end": 43.267,
+   "words": [
+    [
+     "Eigentlich",
+     40.029,
+     40.499
+    ],
+    [
+     "kochst",
+     40.499,
+     40.899
+    ],
+    [
+     "du",
+     40.899,
+     41.049
+    ],
+    [
+     "nicht",
+     41.059,
+     41.219
+    ],
+    [
+     "für",
+     41.219,
+     41.449
+    ],
+    [
+     "ihn.",
+     41.459,
+     41.636
+    ],
+    [
+     "Du",
+     41.779,
+     41.929
+    ],
+    [
+     "kochst",
+     41.939,
+     42.409
+    ],
+    [
+     "gegen",
+     42.419,
+     42.659
+    ],
+    [
+     "die",
+     42.659,
+     42.819
+    ],
+    [
+     "Stille.",
+     42.819,
+     43.266
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "scene": 6,
+   "cap": "Wen könntest du auf diesen Stuhl einladen?",
+   "say": "Wen könntest du auf diesen Stuhl einladen?",
+   "score": 1.0,
+   "asr": "Wen könntest du auf diesen Stuhl einladen?",
+   "emph": [],
+   "start": 44.067,
+   "end": 46.399,
+   "words": [
+    [
+     "Wen",
+     44.067,
+     44.327
+    ],
+    [
+     "könntest",
+     44.377,
+     44.777
+    ],
+    [
+     "du",
+     44.777,
+     44.927
+    ],
+    [
+     "auf",
+     44.937,
+     45.097
+    ],
+    [
+     "diesen",
+     45.097,
+     45.337
+    ],
+    [
+     "Stuhl",
+     45.337,
+     45.807
+    ],
+    [
+     "einladen?",
+     45.817,
+     46.4
+    ]
+   ]
+  }
+ ]
+};

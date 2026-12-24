@@ -1,1 +1,731 @@
-window.TIMING={"total": 51.740000000000094, "segments": [{"id": "h1", "scene": 0, "text": "Sie ist fast über ihn weg. Genau dann schreibt er wieder.", "start": 0.1, "end": 4.035, "words": [["Sie", 0.1, 0.355], ["ist", 0.355, 0.61], ["fast", 0.61, 0.92], ["über", 0.92, 1.23], ["ihn", 1.23, 1.485], ["weg.", 1.485, 1.795], ["Genau", 1.975, 2.34], ["dann", 2.34, 2.65], ["schreibt", 2.65, 3.18], ["er", 3.18, 3.38], ["wieder.", 3.38, 3.855]]}, {"id": "a1", "scene": 1, "text": "Tag eins. Sie löscht seine Nummer. Sie weint.", "start": 4.655, "end": 8.005, "words": [["Tag", 4.655, 4.91], ["eins.", 4.91, 5.275], ["Sie", 5.455, 5.71], ["löscht", 5.71, 6.13], ["seine", 6.13, 6.495], ["Nummer.", 6.495, 6.97], ["Sie", 7.15, 7.405], ["weint.", 7.405, 7.825]]}, {"id": "b1", "scene": 2, "text": "Tag zehn. Sie isst wieder richtig.", "start": 8.575000000000001, "end": 11.070000000000004, "words": [["Tag", 8.575, 8.83], ["zehn.", 8.83, 9.195], ["Sie", 9.375, 9.63], ["isst", 9.63, 9.94], ["wieder", 9.94, 10.36], ["richtig.", 10.36, 10.89]]}, {"id": "b2", "scene": 2, "text": "Tag zwanzig. Sie lacht wieder. Richtig laut.", "start": 11.640000000000004, "end": 14.900000000000004, "words": [["Tag", 11.64, 11.895], ["zwanzig.", 11.895, 12.425], ["Sie", 12.605, 12.86], ["lacht", 12.86, 13.225], ["wieder.", 13.225, 13.7], ["Richtig", 13.88, 14.355], ["laut.", 14.355, 14.72]]}, {"id": "b3", "scene": 2, "text": "Tag neunundzwanzig. Den ganzen Tag nicht an ihn gedacht.", "start": 15.470000000000004, "end": 19.28, "words": [["Tag", 15.47, 15.725], ["neunundzwanzig.", 15.725, 16.64], ["Den", 16.82, 17.075], ["ganzen", 17.075, 17.495], ["Tag", 17.495, 17.75], ["nicht", 17.75, 18.115], ["an", 18.115, 18.315], ["ihn", 18.315, 18.57], ["gedacht.", 18.57, 19.1]]}, {"id": "b4", "scene": 2, "text": "Tag dreißig. Er schreibt: Musste gerade an dich denken.", "start": 20.1, "end": 23.855000000000004, "words": [["Tag", 20.1, 20.355], ["dreißig.", 20.355, 20.885], ["Er", 21.065, 21.265], ["schreibt:", 21.265, 21.85], ["Musste", 21.85, 22.27], ["gerade", 22.27, 22.69], ["an", 22.69, 22.89], ["dich", 22.89, 23.2], ["denken.", 23.2, 23.675]]}, {"id": "b5", "scene": 2, "text": "Sie antwortet nach vier Minuten. Er antwortet nicht mehr.", "start": 24.425000000000004, "end": 28.29, "words": [["Sie", 24.425, 24.68], ["antwortet", 24.68, 25.265], ["nach", 25.265, 25.575], ["vier", 25.575, 25.885], ["Minuten.", 25.885, 26.415], ["Er", 26.595, 26.795], ["antwortet", 26.795, 27.38], ["nicht", 27.38, 27.745], ["mehr.", 27.745, 28.11]]}, {"id": "d1", "scene": 3, "text": "Kennst du das aus der Schule? Du gehst weg, plötzlich ist sie nett.", "start": 29.21, "end": 33.585, "words": [["Kennst", 29.21, 29.63], ["du", 29.63, 29.83], ["das", 29.83, 30.085], ["aus", 30.085, 30.34], ["der", 30.34, 30.595], ["Schule?", 30.595, 31.07], ["Du", 31.07, 31.27], ["gehst", 31.27, 31.635], ["weg,", 31.635, 31.945], ["plötzlich", 31.945, 32.53], ["ist", 32.53, 32.785], ["sie", 32.785, 33.04], ["nett.", 33.04, 33.405]]}, {"id": "d2", "scene": 3, "text": "Du kündigst. Und auf einmal bist du ganz wichtig.", "start": 34.155, "end": 37.58000000000002, "words": [["Du", 34.155, 34.355], ["kündigst.", 34.355, 34.94], ["Und", 35.12, 35.375], ["auf", 35.375, 35.63], ["einmal", 35.63, 36.05], ["bist", 36.05, 36.36], ["du", 36.36, 36.56], ["ganz", 36.56, 36.87], ["wichtig.", 36.87, 37.4]]}, {"id": "g1", "scene": 4, "text": "Man nennt es On-Off. An, wenn du gehst. Aus, wenn du bleibst.", "start": 38.15000000000002, "end": 42.520000000000046, "words": [["Man", 38.15, 38.405], ["nennt", 38.405, 38.77], ["es", 38.77, 38.97], ["On-Off.", 38.97, 39.445], ["An,", 39.625, 39.88], ["wenn", 39.88, 40.19], ["du", 40.19, 40.39], ["gehst.", 40.39, 40.81], ["Aus,", 40.99, 41.3], ["wenn", 41.3, 41.61], ["du", 41.61, 41.81], ["bleibst.", 41.81, 42.34]]}, {"id": "e1", "scene": 5, "text": "Eigentlich kommt er nicht zurück. Er schaut nur, ob du noch da bist.", "start": 43.240000000000045, "end": 47.85000000000007, "words": [["Eigentlich", 43.24, 43.88], ["kommt", 43.88, 44.245], ["er", 44.245, 44.445], ["nicht", 44.445, 44.81], ["zurück.", 44.81, 45.285], ["Er", 45.465, 45.665], ["schaut", 45.665, 46.085], ["nur,", 46.085, 46.395], ["ob", 46.395, 46.595], ["du", 46.595, 46.795], ["noch", 46.795, 47.105], ["da", 47.105, 47.305], ["bist.", 47.305, 47.67]]}, {"id": "k1", "scene": 6, "text": "Wer macht die Tür zu: er oder du?", "start": 48.57000000000007, "end": 50.72000000000009, "words": [["Wer", 48.57, 48.825], ["macht", 48.825, 49.19], ["die", 49.19, 49.445], ["Tür", 49.445, 49.7], ["zu:", 49.7, 49.955], ["er", 49.955, 50.155], ["oder", 50.155, 50.465], ["du?", 50.465, 50.72]]}]};
+window.TIMING={
+ "total": 50.353,
+ "segments": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "cap": "Sie ist fast über ihn weg. Genau dann schreibt er wieder.",
+   "say": "Sie ist fast über ihn weg. Genau dann schreibt er wieder.",
+   "score": 1.0,
+   "asr": "Sie ist fast über ihn weg. Genau dann schreibt er wieder.",
+   "emph": [],
+   "start": 0.12,
+   "end": 3.323,
+   "words": [
+    [
+     "Sie",
+     0.12,
+     0.18
+    ],
+    [
+     "ist",
+     0.19,
+     0.473
+    ],
+    [
+     "fast",
+     0.51,
+     0.82
+    ],
+    [
+     "über",
+     0.83,
+     1.07
+    ],
+    [
+     "ihn",
+     1.07,
+     1.3
+    ],
+    [
+     "weg.",
+     1.31,
+     1.54
+    ],
+    [
+     "Genau",
+     1.79,
+     2.18
+    ],
+    [
+     "dann",
+     2.19,
+     2.43
+    ],
+    [
+     "schreibt",
+     2.43,
+     2.83
+    ],
+    [
+     "er",
+     2.83,
+     2.98
+    ],
+    [
+     "wieder.",
+     2.99,
+     3.323
+    ]
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "cap": "Tag eins. Sie löscht seine Nummer. Sie weint.",
+   "say": "Tag eins. Sie löscht seine Nummer. Sie weint.",
+   "score": 1.0,
+   "asr": "Tag 1. Sie löscht seine Nummer. Sie weint.",
+   "emph": [],
+   "start": 4.023,
+   "end": 7.174,
+   "words": [
+    [
+     "Tag",
+     4.023,
+     4.27
+    ],
+    [
+     "eins.",
+     4.493,
+     4.743
+    ],
+    [
+     "Sie",
+     4.893,
+     5.123
+    ],
+    [
+     "löscht",
+     5.133,
+     5.613
+    ],
+    [
+     "seine",
+     5.613,
+     5.853
+    ],
+    [
+     "Nummer.",
+     5.853,
+     6.27
+    ],
+    [
+     "Sie",
+     6.413,
+     6.643
+    ],
+    [
+     "weint.",
+     6.653,
+     7.174
+    ]
+   ]
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "cap": "Tag zehn. Sie isst wieder richtig.",
+   "say": "Tag zehn. Sie isst wieder richtig.",
+   "score": 0.981,
+   "asr": "Tag 10 Sie ist wieder richtig.",
+   "emph": [],
+   "start": 7.824,
+   "end": 10.927,
+   "words": [
+    [
+     "Tag",
+     7.824,
+     8.124
+    ],
+    [
+     "zehn.",
+     8.374,
+     8.564
+    ],
+    [
+     "Sie",
+     9.574,
+     9.857
+    ],
+    [
+     "isst",
+     9.894,
+     10.124
+    ],
+    [
+     "wieder",
+     10.134,
+     10.454
+    ],
+    [
+     "richtig.",
+     10.454,
+     10.924
+    ]
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "cap": "Tag zwanzig. Sie lacht wieder. Richtig laut.",
+   "say": "Tag zwanzig. Sie lacht wieder. Richtig laut.",
+   "score": 1.0,
+   "asr": "Tag 20. Sie lacht wieder, richtig laut.",
+   "emph": [],
+   "start": 11.377,
+   "end": 14.414,
+   "words": [
+    [
+     "Tag",
+     11.377,
+     11.624
+    ],
+    [
+     "zwanzig.",
+     11.847,
+     12.077
+    ],
+    [
+     "Sie",
+     12.487,
+     12.647
+    ],
+    [
+     "lacht",
+     12.647,
+     13.127
+    ],
+    [
+     "wieder.",
+     13.127,
+     13.464
+    ],
+    [
+     "Richtig",
+     13.607,
+     14.077
+    ],
+    [
+     "laut.",
+     14.087,
+     14.414
+    ]
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "cap": "Tag neunundzwanzig. Den ganzen Tag nicht an ihn gedacht.",
+   "say": "Tag neunundzwanzig. Den ganzen Tag nicht an ihn gedacht.",
+   "score": 1.0,
+   "asr": "Tag 29. Den ganzen Tag nicht an ihn gedacht.",
+   "emph": [],
+   "start": 14.864,
+   "end": 18.479,
+   "words": [
+    [
+     "Tag",
+     14.864,
+     15.191
+    ],
+    [
+     "neunundzwanzig.",
+     15.814,
+     16.124
+    ],
+    [
+     "Den",
+     16.374,
+     16.604
+    ],
+    [
+     "ganzen",
+     16.614,
+     17.084
+    ],
+    [
+     "Tag",
+     17.094,
+     17.324
+    ],
+    [
+     "nicht",
+     17.334,
+     17.574
+    ],
+    [
+     "an",
+     17.574,
+     17.764
+    ],
+    [
+     "ihn",
+     17.814,
+     18.044
+    ],
+    [
+     "gedacht.",
+     18.054,
+     18.479
+    ]
+   ]
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "cap": "Tag dreißig. Er schreibt: Musste gerade an dich denken.",
+   "say": "Tag dreißig. Er schreibt: Musste gerade an dich denken.",
+   "score": 1.0,
+   "asr": "Tag 30 Er schreibt, musste gerade an dich denken.",
+   "emph": [],
+   "start": 19.179,
+   "end": 22.423,
+   "words": [
+    [
+     "Tag",
+     19.179,
+     19.426
+    ],
+    [
+     "dreißig.",
+     19.569,
+     19.759
+    ],
+    [
+     "Er",
+     20.049,
+     20.199
+    ],
+    [
+     "schreibt:",
+     20.209,
+     20.626
+    ],
+    [
+     "Musste",
+     20.849,
+     21.319
+    ],
+    [
+     "gerade",
+     21.329,
+     21.569
+    ],
+    [
+     "an",
+     21.569,
+     21.759
+    ],
+    [
+     "dich",
+     21.809,
+     22.039
+    ],
+    [
+     "denken.",
+     22.049,
+     22.423
+    ]
+   ]
+  },
+  {
+   "id": "b5",
+   "scene": 2,
+   "cap": "Sie antwortet nach vier Minuten. Er antwortet nicht mehr.",
+   "say": "Sie antwortet nach vier Minuten. Er antwortet nicht mehr.",
+   "score": 1.0,
+   "asr": "Sie antwortet nach vier Minuten, er antwortet nicht mehr.",
+   "emph": [],
+   "start": 22.873,
+   "end": 26.285,
+   "words": [
+    [
+     "Sie",
+     22.873,
+     23.093
+    ],
+    [
+     "antwortet",
+     23.103,
+     23.733
+    ],
+    [
+     "nach",
+     23.743,
+     24.053
+    ],
+    [
+     "vier",
+     24.063,
+     24.303
+    ],
+    [
+     "Minuten.",
+     24.303,
+     24.713
+    ],
+    [
+     "Er",
+     24.943,
+     25.133
+    ],
+    [
+     "antwortet",
+     25.183,
+     25.733
+    ],
+    [
+     "nicht",
+     25.743,
+     26.063
+    ],
+    [
+     "mehr.",
+     26.063,
+     26.285
+    ]
+   ]
+  },
+  {
+   "id": "d1",
+   "scene": 3,
+   "cap": "Kennst du das aus der Schule? Du gehst weg, plötzlich ist sie nett.",
+   "say": "Kennst du das aus der Schule? Du gehst weg, plötzlich ist sie nett.",
+   "score": 1.0,
+   "asr": "Kennst du das aus der Schule? Du gehst weg, plötzlich ist sie nett.",
+   "emph": [],
+   "start": 27.285,
+   "end": 30.733,
+   "words": [
+    [
+     "Kennst",
+     27.285,
+     27.545
+    ],
+    [
+     "du",
+     27.595,
+     27.745
+    ],
+    [
+     "das",
+     27.755,
+     27.915
+    ],
+    [
+     "aus",
+     27.915,
+     28.075
+    ],
+    [
+     "der",
+     28.075,
+     28.235
+    ],
+    [
+     "Schule?",
+     28.235,
+     28.572
+    ],
+    [
+     "Du",
+     28.715,
+     28.865
+    ],
+    [
+     "gehst",
+     28.875,
+     29.195
+    ],
+    [
+     "weg,",
+     29.195,
+     29.425
+    ],
+    [
+     "plötzlich",
+     29.595,
+     29.995
+    ],
+    [
+     "ist",
+     29.995,
+     30.225
+    ],
+    [
+     "sie",
+     30.235,
+     30.465
+    ],
+    [
+     "nett.",
+     30.475,
+     30.733
+    ]
+   ]
+  },
+  {
+   "id": "d2",
+   "scene": 3,
+   "cap": "Du kündigst. Und auf einmal bist du ganz wichtig.",
+   "say": "Du kündigst. Und auf einmal bist du ganz wichtig.",
+   "score": 1.0,
+   "asr": "Du kündigst. Und auf einmal bist du ganz wichtig.",
+   "emph": [],
+   "start": 31.183,
+   "end": 34.195,
+   "words": [
+    [
+     "Du",
+     31.183,
+     31.403
+    ],
+    [
+     "kündigst.",
+     31.493,
+     32.203
+    ],
+    [
+     "Und",
+     32.373,
+     32.533
+    ],
+    [
+     "auf",
+     32.533,
+     32.763
+    ],
+    [
+     "einmal",
+     32.773,
+     33.093
+    ],
+    [
+     "bist",
+     33.093,
+     33.253
+    ],
+    [
+     "du",
+     33.253,
+     33.403
+    ],
+    [
+     "ganz",
+     33.413,
+     33.643
+    ],
+    [
+     "wichtig.",
+     33.733,
+     34.195
+    ]
+   ]
+  },
+  {
+   "id": "g1",
+   "scene": 4,
+   "cap": "Man nennt es On-Off. An, wenn du gehst. Aus, wenn du bleibst.",
+   "say": "Man nennt es On-Off. An, wenn du gehst. Aus, wenn du bleibst.",
+   "score": 1.0,
+   "asr": "Man nennt es on-off, an, wenn du gehst, aus, wenn du bleibst.",
+   "emph": [],
+   "start": 34.845,
+   "end": 40.189,
+   "words": [
+    [
+     "Man",
+     34.845,
+     35.172
+    ],
+    [
+     "nennt",
+     35.235,
+     35.545
+    ],
+    [
+     "es",
+     35.635,
+     35.825
+    ],
+    [
+     "On-Off.",
+     35.875,
+     36.665
+    ],
+    [
+     "An,",
+     36.995,
+     37.265
+    ],
+    [
+     "wenn",
+     37.555,
+     37.795
+    ],
+    [
+     "du",
+     37.795,
+     37.945
+    ],
+    [
+     "gehst.",
+     37.955,
+     38.425
+    ],
+    [
+     "Aus,",
+     38.755,
+     39.038
+    ],
+    [
+     "wenn",
+     39.235,
+     39.475
+    ],
+    [
+     "du",
+     39.475,
+     39.625
+    ],
+    [
+     "bleibst.",
+     39.635,
+     40.105
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 5,
+   "cap": "Eigentlich kommt er nicht zurück. Er schaut nur, ob du noch da bist.",
+   "say": "Eigentlich kommt er nicht zurück. Er schaut nur, ob du noch da bist.",
+   "score": 1.0,
+   "asr": "Eigentlich kommt er nicht zurück, er schaut nur, ob du noch da bist.",
+   "emph": [],
+   "start": 40.989,
+   "end": 44.584,
+   "words": [
+    [
+     "Eigentlich",
+     40.989,
+     41.379
+    ],
+    [
+     "kommt",
+     41.379,
+     41.689
+    ],
+    [
+     "er",
+     41.699,
+     41.849
+    ],
+    [
+     "nicht",
+     41.859,
+     42.099
+    ],
+    [
+     "zurück.",
+     42.099,
+     42.436
+    ],
+    [
+     "Er",
+     42.579,
+     42.729
+    ],
+    [
+     "schaut",
+     42.739,
+     43.129
+    ],
+    [
+     "nur,",
+     43.139,
+     43.316
+    ],
+    [
+     "ob",
+     43.379,
+     43.569
+    ],
+    [
+     "du",
+     43.619,
+     43.769
+    ],
+    [
+     "noch",
+     43.779,
+     44.019
+    ],
+    [
+     "da",
+     44.019,
+     44.209
+    ],
+    [
+     "bist.",
+     44.259,
+     44.584
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "scene": 6,
+   "cap": "Wer macht die Tür zu: er oder du?",
+   "say": "Wer macht die Tür zu: er oder du?",
+   "score": 1.0,
+   "asr": "Wer macht die Tür zu, er oder du?",
+   "emph": [],
+   "start": 45.384,
+   "end": 47.753,
+   "words": [
+    [
+     "Wer",
+     45.384,
+     45.604
+    ],
+    [
+     "macht",
+     45.614,
+     45.934
+    ],
+    [
+     "die",
+     45.934,
+     46.094
+    ],
+    [
+     "Tür",
+     46.094,
+     46.404
+    ],
+    [
+     "zu:",
+     46.414,
+     46.604
+    ],
+    [
+     "er",
+     46.894,
+     47.124
+    ],
+    [
+     "oder",
+     47.214,
+     47.524
+    ],
+    [
+     "du?",
+     47.534,
+     47.724
+    ]
+   ]
+  }
+ ]
+};
