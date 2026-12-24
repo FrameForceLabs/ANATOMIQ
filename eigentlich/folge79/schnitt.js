@@ -13,7 +13,7 @@ const FOLGE = {
     { ab: ['b5', 0], s: 'strasse', raum: 'nacht', kam: [[540, 1200, 1.08], [600, 1240, 1.14]], c: { auto: 150, starr: 1, rx: 850, aus: ['b5', 3] } },
     { ab: ['c1', 0], s: 'strasse', raum: 'nacht', ohne: 1, kam: [[600, 1200, 1.1], [540, 1000, 1.02]], c: { auto: 150, licht: 0, rx: 700, springt: ['c1', 5] } },
     { ab: ['d1', 0], s: 'mathe', raum: 'wohnzimmer', ohne: 1, kam: [[540, 960, 1.0], [540, 1000, 1.03]], c: { z: 'Das ist doch|einfach.', sagt: ['d1', 7], zettel: ['d1', 4] } },
-    { ab: ['d2', 0], s: 'mathe', raum: 'wohnzimmer', ohne: 1, kam: [[540, 980, 1.03], [420, 1040, 1.16]], c: { laut: 1, z: 'SIEBEN MAL|ACHT!', sagt: ['d2', 5], gr: 74 } },
+    { ab: ['d2', 0], s: 'mathe', raum: 'wohnzimmer', ohne: 1, kam: [[540, 980, 1.03], [540, 1040, 1.1]], c: { laut: 1, z: 'SIEBEN MAL|ACHT!', sagt: ['d2', 5], gr: 74 } },
     { ab: ['d3', 0], s: 'mathe', raum: 'still', ohne: 1, kam: [[540, 960, 1.0], [560, 980, 1.03]], c: { laut: 1, z: 'Er will|einfach nicht.', sagt: ['d3', 2] } },
     { ab: ['e1', 0], s: 'blende', raum: 'still', ohne: 1, kam: [[540, 960, 1.0], [560, 900, 1.12]], c: {} },
     { ab: ['k1', 0], s: 'blende', raum: 'wohnzimmer', ohne: 1, kam: [[560, 900, 1.08], [560, 1100, 1.1]], c: { frage: ['k1', 5] } },
