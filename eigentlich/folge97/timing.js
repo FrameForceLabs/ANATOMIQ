@@ -1,1 +1,802 @@
-window.TIMING={"total": 57.5250000000001, "segments": [{"id": "h1", "scene": 0, "text": "Alle wussten, dass sie nicht zurückkommt. Nur sie wusste es nicht.", "start": 0.1, "end": 4.529999999999999, "words": [["Alle", 0.1, 0.41], ["wussten,", 0.41, 0.94], ["dass", 0.94, 1.25], ["sie", 1.25, 1.505], ["nicht", 1.505, 1.87], ["zurückkommt.", 1.87, 2.62], ["Nur", 2.8, 3.055], ["sie", 3.055, 3.31], ["wusste", 3.31, 3.73], ["es", 3.73, 3.93], ["nicht.", 3.93, 4.35]]}, {"id": "a1", "scene": 1, "text": "Das ist echt. Eine Straßenhündin soll als Erste um die Erde fliegen.", "start": 5.249999999999999, "end": 9.825, "words": [["Das", 5.25, 5.505], ["ist", 5.505, 5.76], ["echt.", 5.76, 6.125], ["Eine", 6.305, 6.615], ["Straßenhündin", 6.615, 7.42], ["soll", 7.42, 7.73], ["als", 7.73, 7.985], ["Erste", 7.985, 8.35], ["um", 8.35, 8.55], ["die", 8.55, 8.805], ["Erde", 8.805, 9.115], ["fliegen.", 9.115, 9.645]]}, {"id": "a2", "scene": 1, "text": "Ein Rückflug ist nie geplant.", "start": 10.395, "end": 12.400000000000002, "words": [["Ein", 10.395, 10.65], ["Rückflug", 10.65, 11.18], ["ist", 11.18, 11.435], ["nie", 11.435, 11.69], ["geplant.", 11.69, 12.22]]}, {"id": "b1", "scene": 2, "text": "Kurz davor nimmt ein Arzt sie mit nach Hause.", "start": 13.220000000000002, "end": 16.245000000000008, "words": [["Kurz", 13.22, 13.53], ["davor", 13.53, 13.895], ["nimmt", 13.895, 14.26], ["ein", 14.26, 14.515], ["Arzt", 14.515, 14.825], ["sie", 14.825, 15.08], ["mit", 15.08, 15.335], ["nach", 15.335, 15.645], ["Hause.", 15.645, 16.065]]}, {"id": "b2", "scene": 2, "text": "Sie darf mit seinen Kindern spielen. Alle sind lieb zu ihr.", "start": 16.81500000000001, "end": 20.860000000000003, "words": [["Sie", 16.815, 17.07], ["darf", 17.07, 17.38], ["mit", 17.38, 17.635], ["seinen", 17.635, 18.055], ["Kindern", 18.055, 18.53], ["spielen.", 18.53, 19.06], ["Alle", 19.24, 19.55], ["sind", 19.55, 19.86], ["lieb", 19.86, 20.17], ["zu", 20.17, 20.37], ["ihr.", 20.37, 20.68]]}, {"id": "b3", "scene": 2, "text": "Dann der Start. Stunde eins. Es wird heiß. Stunde drei. Heißer.", "start": 21.580000000000002, "end": 26.385000000000005, "words": [["Dann", 21.58, 21.89], ["der", 21.89, 22.145], ["Start.", 22.145, 22.565], ["Stunde", 22.745, 23.165], ["eins.", 23.165, 23.53], ["Es", 23.71, 23.91], ["wird", 23.91, 24.22], ["heiß.", 24.22, 24.585], ["Stunde", 24.765, 25.185], ["drei.", 25.185, 25.55], ["Heißer.", 25.73, 26.205]]}, {"id": "b4", "scene": 2, "text": "Nach wenigen Stunden ist sie tot.", "start": 26.955000000000005, "end": 29.215000000000003, "words": [["Nach", 26.955, 27.265], ["wenigen", 27.265, 27.74], ["Stunden", 27.74, 28.215], ["ist", 28.215, 28.47], ["sie", 28.47, 28.725], ["tot.", 28.725, 29.035]]}, {"id": "b5", "scene": 2, "text": "Der Welt erzählen sie: Es geht ihr gut.", "start": 29.785000000000004, "end": 32.445, "words": [["Der", 29.785, 30.04], ["Welt", 30.04, 30.35], ["erzählen", 30.35, 30.88], ["sie:", 30.88, 31.19], ["Es", 31.19, 31.39], ["geht", 31.39, 31.7], ["ihr", 31.7, 31.955], ["gut.", 31.955, 32.265]]}, {"id": "c1", "scene": 3, "text": "Die Wahrheit kommt erst fünfundvierzig Jahre später.", "start": 33.265, "end": 36.60500000000001, "words": [["Die", 33.265, 33.52], ["Wahrheit", 33.52, 34.05], ["kommt", 34.05, 34.415], ["erst", 34.415, 34.725], ["fünfundvierzig", 34.725, 35.585], ["Jahre", 35.585, 35.95], ["später.", 35.95, 36.425]]}, {"id": "d1", "scene": 4, "text": "In deiner Firma wissen alle, dass Tom gehen muss.", "start": 37.32500000000001, "end": 40.57000000000003, "words": [["In", 37.325, 37.525], ["deiner", 37.525, 37.945], ["Firma", 37.945, 38.31], ["wissen", 38.31, 38.73], ["alle,", 38.73, 39.095], ["dass", 39.095, 39.405], ["Tom", 39.405, 39.66], ["gehen", 39.66, 40.025], ["muss.", 40.025, 40.39]]}, {"id": "d2", "scene": 4, "text": "Alle sind auf einmal nett zu ihm. Einer bringt Kuchen.", "start": 41.14000000000003, "end": 44.87500000000005, "words": [["Alle", 41.14, 41.45], ["sind", 41.45, 41.76], ["auf", 41.76, 42.015], ["einmal", 42.015, 42.435], ["nett", 42.435, 42.745], ["zu", 42.745, 42.945], ["ihm.", 42.945, 43.255], ["Einer", 43.435, 43.8], ["bringt", 43.8, 44.22], ["Kuchen.", 44.22, 44.695]]}, {"id": "d3", "scene": 4, "text": "Tom fragt: Ist irgendwas? Alle sagen: Nein, nein.", "start": 45.44500000000005, "end": 48.655000000000065, "words": [["Tom", 45.445, 45.7], ["fragt:", 45.7, 46.12], ["Ist", 46.12, 46.375], ["irgendwas?", 46.375, 47.015], ["Alle", 47.015, 47.325], ["sagen:", 47.325, 47.745], ["Nein,", 47.745, 48.11], ["nein.", 48.11, 48.475]]}, {"id": "e1", "scene": 5, "text": "Eigentlich wollte ihm keiner wehtun. Genau das tut weh.", "start": 49.57500000000007, "end": 53.330000000000084, "words": [["Eigentlich", 49.575, 50.215], ["wollte", 50.215, 50.635], ["ihm", 50.635, 50.89], ["keiner", 50.89, 51.31], ["wehtun.", 51.31, 51.785], ["Genau", 51.965, 52.33], ["das", 52.33, 52.585], ["tut", 52.585, 52.84], ["weh.", 52.84, 53.15]]}, {"id": "k1", "scene": 6, "text": "Wem bist du gerade die Wahrheit schuldig?", "start": 54.05000000000008, "end": 56.605000000000096, "words": [["Wem", 54.05, 54.305], ["bist", 54.305, 54.615], ["du", 54.615, 54.815], ["gerade", 54.815, 55.235], ["die", 55.235, 55.49], ["Wahrheit", 55.49, 56.02], ["schuldig?", 56.02, 56.605]]}]};
+window.TIMING={
+ "total": 53.676,
+ "segments": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "cap": "Alle wussten, dass sie nicht zurückkommt. Nur sie wusste es nicht.",
+   "say": "Alle wussten, dass sie nicht zurückkommt. Nur sie wusste es nicht.",
+   "score": 1.0,
+   "asr": "Alle wussten, dass sie nicht zurückkommt, nur sie wusste es nicht.",
+   "emph": [],
+   "start": 0.12,
+   "end": 3.613,
+   "words": [
+    [
+     "Alle",
+     0.12,
+     0.34
+    ],
+    [
+     "wussten,",
+     0.35,
+     0.78
+    ],
+    [
+     "dass",
+     0.83,
+     0.99
+    ],
+    [
+     "sie",
+     0.99,
+     1.22
+    ],
+    [
+     "nicht",
+     1.23,
+     1.39
+    ],
+    [
+     "zurückkommt.",
+     1.39,
+     2.02
+    ],
+    [
+     "Nur",
+     2.19,
+     2.473
+    ],
+    [
+     "sie",
+     2.51,
+     2.67
+    ],
+    [
+     "wusste",
+     2.67,
+     3.14
+    ],
+    [
+     "es",
+     3.15,
+     3.34
+    ],
+    [
+     "nicht.",
+     3.39,
+     3.613
+    ]
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "cap": "Das ist echt. Eine Straßenhündin soll als Erste um die Erde fliegen.",
+   "say": "Das ist echt. Eine Straßenhündin soll als Erste um die Erde fliegen.",
+   "score": 1.0,
+   "asr": "Das ist echt. Eine Straßenhündin soll als erste um die Erde fliegen.",
+   "emph": [],
+   "start": 4.413,
+   "end": 8.506,
+   "words": [
+    [
+     "Das",
+     4.413,
+     4.553
+    ],
+    [
+     "ist",
+     4.643,
+     4.873
+    ],
+    [
+     "echt.",
+     4.883,
+     5.193
+    ],
+    [
+     "Eine",
+     5.443,
+     5.683
+    ],
+    [
+     "Straßenhündin",
+     5.683,
+     6.673
+    ],
+    [
+     "soll",
+     6.723,
+     6.963
+    ],
+    [
+     "als",
+     6.963,
+     7.123
+    ],
+    [
+     "Erste",
+     7.123,
+     7.513
+    ],
+    [
+     "um",
+     7.523,
+     7.673
+    ],
+    [
+     "die",
+     7.683,
+     7.763
+    ],
+    [
+     "Erde",
+     7.763,
+     8.153
+    ],
+    [
+     "fliegen.",
+     8.163,
+     8.506
+    ]
+   ]
+  },
+  {
+   "id": "a2",
+   "scene": 1,
+   "cap": "Ein Rückflug ist nie geplant.",
+   "say": "Ein Rückflug ist nie geplant.",
+   "score": 1.0,
+   "asr": "Ein Rückflug ist nie geplant.",
+   "emph": [],
+   "start": 8.956,
+   "end": 10.699,
+   "words": [
+    [
+     "Ein",
+     8.956,
+     9.016
+    ],
+    [
+     "Rückflug",
+     9.026,
+     9.736
+    ],
+    [
+     "ist",
+     9.746,
+     9.906
+    ],
+    [
+     "nie",
+     9.906,
+     10.136
+    ],
+    [
+     "geplant.",
+     10.146,
+     10.699
+    ]
+   ]
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "cap": "Kurz davor nimmt ein Arzt sie mit nach Hause.",
+   "say": "Kurz davor nimmt ein Arzt sie mit nach Hause.",
+   "score": 1.0,
+   "asr": "Kurz davor nimmt ein Arzt sie mit nach Hause.",
+   "emph": [],
+   "start": 11.599,
+   "end": 14.314,
+   "words": [
+    [
+     "Kurz",
+     11.599,
+     11.979
+    ],
+    [
+     "davor",
+     12.069,
+     12.419
+    ],
+    [
+     "nimmt",
+     12.469,
+     12.779
+    ],
+    [
+     "ein",
+     12.789,
+     12.949
+    ],
+    [
+     "Arzt",
+     12.949,
+     13.379
+    ],
+    [
+     "sie",
+     13.429,
+     13.589
+    ],
+    [
+     "mit",
+     13.589,
+     13.819
+    ],
+    [
+     "nach",
+     13.829,
+     13.989
+    ],
+    [
+     "Hause.",
+     13.989,
+     14.314
+    ]
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "cap": "Sie darf mit seinen Kindern spielen. Alle sind lieb zu ihr.",
+   "say": "Sie darf mit seinen Kindern spielen. Alle sind lieb zu ihr.",
+   "score": 1.0,
+   "asr": "Sie darf mit seinen Kindern spielen, alle sind lieb zu ihr.",
+   "emph": [],
+   "start": 14.764,
+   "end": 18.0,
+   "words": [
+    [
+     "Sie",
+     14.764,
+     14.904
+    ],
+    [
+     "darf",
+     14.994,
+     15.304
+    ],
+    [
+     "mit",
+     15.394,
+     15.554
+    ],
+    [
+     "seinen",
+     15.554,
+     15.874
+    ],
+    [
+     "Kindern",
+     15.874,
+     16.274
+    ],
+    [
+     "spielen.",
+     16.274,
+     16.704
+    ],
+    [
+     "Alle",
+     16.834,
+     17.074
+    ],
+    [
+     "sind",
+     17.074,
+     17.314
+    ],
+    [
+     "lieb",
+     17.314,
+     17.544
+    ],
+    [
+     "zu",
+     17.634,
+     17.784
+    ],
+    [
+     "ihr.",
+     17.794,
+     18.0
+    ]
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "cap": "Dann der Start. Stunde eins. Es wird heiß. Stunde drei. Heißer.",
+   "say": "Dann der Start. Stunde eins. Es wird heiß. Stunde drei. Heißer.",
+   "score": 1.0,
+   "asr": "Dann der Start. Stunde 1, es wird heiß. Stunde 3, heißer.",
+   "emph": [],
+   "start": 18.6,
+   "end": 22.889,
+   "words": [
+    [
+     "Dann",
+     18.6,
+     18.873
+    ],
+    [
+     "der",
+     18.91,
+     19.07
+    ],
+    [
+     "Start.",
+     19.07,
+     19.487
+    ],
+    [
+     "Stunde",
+     19.63,
+     20.12
+    ],
+    [
+     "eins.",
+     20.19,
+     20.44
+    ],
+    [
+     "Es",
+     20.59,
+     20.74
+    ],
+    [
+     "wird",
+     20.75,
+     20.99
+    ],
+    [
+     "heiß.",
+     20.99,
+     21.3
+    ],
+    [
+     "Stunde",
+     21.47,
+     21.9
+    ],
+    [
+     "drei.",
+     21.95,
+     22.2
+    ],
+    [
+     "Heißer.",
+     22.35,
+     22.889
+    ]
+   ]
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "cap": "Nach wenigen Stunden ist sie tot.",
+   "say": "Nach wenigen Stunden ist sie tot.",
+   "score": 1.0,
+   "asr": "Nach wenigen Stunden ist sie tot.",
+   "emph": [],
+   "start": 23.339,
+   "end": 25.544,
+   "words": [
+    [
+     "Nach",
+     23.339,
+     23.559
+    ],
+    [
+     "wenigen",
+     23.569,
+     24.049
+    ],
+    [
+     "Stunden",
+     24.049,
+     24.689
+    ],
+    [
+     "ist",
+     24.689,
+     24.919
+    ],
+    [
+     "sie",
+     24.929,
+     25.212
+    ],
+    [
+     "tot.",
+     25.249,
+     25.532
+    ]
+   ]
+  },
+  {
+   "id": "b5",
+   "scene": 2,
+   "cap": "Der Welt erzählen sie: Es geht ihr gut.",
+   "say": "Der Welt erzählen sie: Es geht ihr gut.",
+   "score": 1.0,
+   "asr": "Der Welt erzählen Sie, es geht ihr gut.",
+   "emph": [],
+   "start": 25.994,
+   "end": 28.311,
+   "words": [
+    [
+     "Der",
+     25.994,
+     26.081
+    ],
+    [
+     "Welt",
+     26.144,
+     26.464
+    ],
+    [
+     "erzählen",
+     26.464,
+     27.024
+    ],
+    [
+     "sie:",
+     27.024,
+     27.201
+    ],
+    [
+     "Es",
+     27.344,
+     27.494
+    ],
+    [
+     "geht",
+     27.504,
+     27.814
+    ],
+    [
+     "ihr",
+     27.824,
+     28.107
+    ],
+    [
+     "gut.",
+     28.144,
+     28.311
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "scene": 3,
+   "cap": "Die Wahrheit kommt erst fünfundvierzig Jahre später.",
+   "say": "Die Wahrheit kommt erst fünfundvierzig Jahre später.",
+   "score": 1.0,
+   "asr": "Die Wahrheit kommt erst 45 Jahre später.",
+   "emph": [],
+   "start": 29.211,
+   "end": 32.164,
+   "words": [
+    [
+     "Die",
+     29.211,
+     29.271
+    ],
+    [
+     "Wahrheit",
+     29.281,
+     29.921
+    ],
+    [
+     "kommt",
+     29.921,
+     30.151
+    ],
+    [
+     "erst",
+     30.161,
+     30.471
+    ],
+    [
+     "fünfundvierzig",
+     31.041,
+     31.351
+    ],
+    [
+     "Jahre",
+     31.361,
+     31.671
+    ],
+    [
+     "später.",
+     31.681,
+     32.164
+    ]
+   ]
+  },
+  {
+   "id": "d1",
+   "scene": 4,
+   "cap": "In deiner Firma wissen alle, dass Tom gehen muss.",
+   "say": "In deiner Firma wissen alle, dass Tom gehen muss.",
+   "score": 1.0,
+   "asr": "In deiner Firma wissen alle, dass Tom gehen muss.",
+   "emph": [],
+   "start": 32.964,
+   "end": 35.672,
+   "words": [
+    [
+     "In",
+     32.964,
+     33.024
+    ],
+    [
+     "deiner",
+     33.034,
+     33.434
+    ],
+    [
+     "Firma",
+     33.434,
+     33.784
+    ],
+    [
+     "wissen",
+     33.834,
+     34.154
+    ],
+    [
+     "alle,",
+     34.154,
+     34.344
+    ],
+    [
+     "dass",
+     34.474,
+     34.714
+    ],
+    [
+     "Tom",
+     34.714,
+     35.051
+    ],
+    [
+     "gehen",
+     35.114,
+     35.434
+    ],
+    [
+     "muss.",
+     35.434,
+     35.664
+    ]
+   ]
+  },
+  {
+   "id": "d2",
+   "scene": 4,
+   "cap": "Alle sind auf einmal nett zu ihm. Einer bringt Kuchen.",
+   "say": "Alle sind auf einmal nett zu ihm. Einer bringt Kuchen.",
+   "score": 1.0,
+   "asr": "Alle sind auf einmal nett zu ihm. Einer bringt Kuchen.",
+   "emph": [],
+   "start": 36.122,
+   "end": 39.351,
+   "words": [
+    [
+     "Alle",
+     36.122,
+     36.342
+    ],
+    [
+     "sind",
+     36.352,
+     36.592
+    ],
+    [
+     "auf",
+     36.592,
+     36.752
+    ],
+    [
+     "einmal",
+     36.752,
+     37.152
+    ],
+    [
+     "nett",
+     37.152,
+     37.472
+    ],
+    [
+     "zu",
+     37.472,
+     37.662
+    ],
+    [
+     "ihm.",
+     37.712,
+     37.889
+    ],
+    [
+     "Einer",
+     38.112,
+     38.432
+    ],
+    [
+     "bringt",
+     38.432,
+     38.742
+    ],
+    [
+     "Kuchen.",
+     38.912,
+     39.351
+    ]
+   ]
+  },
+  {
+   "id": "d3",
+   "scene": 4,
+   "cap": "Tom fragt: Ist irgendwas? Alle sagen: Nein, nein.",
+   "say": "Tom fragt: Ist irgendwas? Alle sagen: Nein, nein.",
+   "score": 1.0,
+   "asr": "Tom fragt, ist irgendwas? Alle sagen, nein, nein.",
+   "emph": [],
+   "start": 39.801,
+   "end": 43.527,
+   "words": [
+    [
+     "Tom",
+     39.801,
+     39.968
+    ],
+    [
+     "fragt:",
+     40.031,
+     40.421
+    ],
+    [
+     "Ist",
+     40.751,
+     41.088
+    ],
+    [
+     "irgendwas?",
+     41.151,
+     41.621
+    ],
+    [
+     "Alle",
+     41.871,
+     42.181
+    ],
+    [
+     "sagen:",
+     42.191,
+     42.501
+    ],
+    [
+     "Nein,",
+     42.671,
+     43.021
+    ],
+    [
+     "nein.",
+     43.151,
+     43.501
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 5,
+   "cap": "Eigentlich wollte ihm keiner wehtun. Genau das tut weh.",
+   "say": "Eigentlich wollte ihm keiner wehtun. Genau das tut weh.",
+   "score": 0.977,
+   "asr": "Eigentlich wollte ihm keiner wehtun. Gen das tut weh.",
+   "emph": [],
+   "start": 44.527,
+   "end": 48.158,
+   "words": [
+    [
+     "Eigentlich",
+     44.527,
+     44.917
+    ],
+    [
+     "wollte",
+     44.917,
+     45.347
+    ],
+    [
+     "ihm",
+     45.397,
+     45.557
+    ],
+    [
+     "keiner",
+     45.557,
+     45.957
+    ],
+    [
+     "wehtun.",
+     45.957,
+     46.467
+    ],
+    [
+     "Genau",
+     46.677,
+     47.107
+    ],
+    [
+     "das",
+     47.157,
+     47.44
+    ],
+    [
+     "tut",
+     47.477,
+     47.76
+    ],
+    [
+     "weh.",
+     47.797,
+     48.107
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "scene": 6,
+   "cap": "Wem bist du gerade die Wahrheit schuldig?",
+   "say": "Wem bist du gerade die Wahrheit schuldig?",
+   "score": 1.0,
+   "asr": "Wem bist du gerade die Wahrheit schuldig?",
+   "emph": [],
+   "start": 48.958,
+   "end": 51.076,
+   "words": [
+    [
+     "Wem",
+     48.958,
+     49.138
+    ],
+    [
+     "bist",
+     49.188,
+     49.428
+    ],
+    [
+     "du",
+     49.428,
+     49.578
+    ],
+    [
+     "gerade",
+     49.588,
+     49.908
+    ],
+    [
+     "die",
+     49.908,
+     50.068
+    ],
+    [
+     "Wahrheit",
+     50.068,
+     50.548
+    ],
+    [
+     "schuldig?",
+     50.548,
+     51.058
+    ]
+   ]
+  }
+ ]
+};

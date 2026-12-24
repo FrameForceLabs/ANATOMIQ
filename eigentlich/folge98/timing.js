@@ -1,1 +1,769 @@
-window.TIMING={"total": 55.5950000000001, "segments": [{"id": "h1", "scene": 0, "text": "Vierzig Jahre hängt das Kleid im Schrank. Das Preisschild ist noch dran.", "start": 0.1, "end": 4.895, "words": [["Vierzig", 0.1, 0.575], ["Jahre", 0.575, 0.94], ["hängt", 0.94, 1.305], ["das", 1.305, 1.56], ["Kleid", 1.56, 1.925], ["im", 1.925, 2.125], ["Schrank.", 2.125, 2.655], ["Das", 2.835, 3.09], ["Preisschild", 3.09, 3.785], ["ist", 3.785, 4.04], ["noch", 4.04, 4.35], ["dran.", 4.35, 4.715]]}, {"id": "a1", "scene": 1, "text": "Eine Geschichte. Oma kauft ein rotes Kleid. Für einen besonderen Tag.", "start": 5.515, "end": 10.290000000000001, "words": [["Eine", 5.515, 5.825], ["Geschichte.", 5.825, 6.52], ["Oma", 6.7, 6.955], ["kauft", 6.955, 7.32], ["ein", 7.32, 7.575], ["rotes", 7.575, 7.94], ["Kleid.", 7.94, 8.36], ["Für", 8.54, 8.795], ["einen", 8.795, 9.16], ["besonderen", 9.16, 9.8], ["Tag.", 9.8, 10.11]]}, {"id": "a2", "scene": 1, "text": "Jahr eins. Ein Geburtstag. Sie sagt: Dafür ist es zu schade.", "start": 10.860000000000001, "end": 15.140000000000002, "words": [["Jahr", 10.86, 11.17], ["eins.", 11.17, 11.535], ["Ein", 11.715, 11.97], ["Geburtstag.", 11.97, 12.665], ["Sie", 12.845, 13.1], ["sagt:", 13.1, 13.465], ["Dafür", 13.465, 13.83], ["ist", 13.83, 14.085], ["es", 14.085, 14.285], ["zu", 14.285, 14.485], ["schade.", 14.485, 14.96]]}, {"id": "b1", "scene": 2, "text": "Jahr zehn. Eine Hochzeit. Sie sagt: Vielleicht beim nächsten Mal.", "start": 15.710000000000003, "end": 20.23, "words": [["Jahr", 15.71, 16.02], ["zehn.", 16.02, 16.385], ["Eine", 16.565, 16.875], ["Hochzeit.", 16.875, 17.46], ["Sie", 17.64, 17.895], ["sagt:", 17.895, 18.26], ["Vielleicht", 18.26, 18.9], ["beim", 18.9, 19.21], ["nächsten", 19.21, 19.74], ["Mal.", 19.74, 20.05]]}, {"id": "b2", "scene": 2, "text": "Jahr zwanzig. Opa fragt: Ziehst du es heute an? Ach, morgen.", "start": 20.8, "end": 24.9, "words": [["Jahr", 20.8, 21.11], ["zwanzig.", 21.11, 21.64], ["Opa", 21.82, 22.075], ["fragt:", 22.075, 22.495], ["Ziehst", 22.495, 22.915], ["du", 22.915, 23.115], ["es", 23.115, 23.315], ["heute", 23.315, 23.68], ["an?", 23.68, 23.935], ["Ach,", 23.935, 24.245], ["morgen.", 24.245, 24.72]]}, {"id": "b3", "scene": 2, "text": "Jahr dreißig. Opa fragt nicht mehr.", "start": 25.47, "end": 28.019999999999996, "words": [["Jahr", 25.47, 25.78], ["dreißig.", 25.78, 26.31], ["Opa", 26.49, 26.745], ["fragt", 26.745, 27.11], ["nicht", 27.11, 27.475], ["mehr.", 27.475, 27.84]]}, {"id": "b4", "scene": 2, "text": "Jahr vierzig. Ihre Enkelin räumt den Schrank aus.", "start": 29.139999999999997, "end": 32.529999999999994, "words": [["Jahr", 29.14, 29.45], ["vierzig.", 29.45, 29.98], ["Ihre", 30.16, 30.47], ["Enkelin", 30.47, 30.945], ["räumt", 30.945, 31.31], ["den", 31.31, 31.565], ["Schrank", 31.565, 32.04], ["aus.", 32.04, 32.35]]}, {"id": "c1", "scene": 3, "text": "Sie schneidet das Preisschild ab. Und geht im Kleid Brot kaufen.", "start": 33.099999999999994, "end": 37.420000000000016, "words": [["Sie", 33.1, 33.355], ["schneidet", 33.355, 33.94], ["das", 33.94, 34.195], ["Preisschild", 34.195, 34.89], ["ab.", 34.89, 35.145], ["Und", 35.325, 35.58], ["geht", 35.58, 35.89], ["im", 35.89, 36.09], ["Kleid", 36.09, 36.455], ["Brot", 36.455, 36.765], ["kaufen.", 36.765, 37.24]]}, {"id": "d1", "scene": 4, "text": "Bei dir steht das gute Geschirr ganz hinten im Schrank.", "start": 38.240000000000016, "end": 41.85000000000004, "words": [["Bei", 38.24, 38.495], ["dir", 38.495, 38.75], ["steht", 38.75, 39.115], ["das", 39.115, 39.37], ["gute", 39.37, 39.68], ["Geschirr", 39.68, 40.21], ["ganz", 40.21, 40.52], ["hinten", 40.52, 40.94], ["im", 40.94, 41.14], ["Schrank.", 41.14, 41.67]]}, {"id": "d2", "scene": 4, "text": "Die teure Kerze hast du nie angezündet.", "start": 42.42000000000004, "end": 45.04500000000005, "words": [["Die", 42.42, 42.675], ["teure", 42.675, 43.04], ["Kerze", 43.04, 43.405], ["hast", 43.405, 43.715], ["du", 43.715, 43.915], ["nie", 43.915, 44.17], ["angezündet.", 44.17, 44.865]]}, {"id": "d3", "scene": 4, "text": "Du sagst: Das hebe ich mir auf.", "start": 45.61500000000005, "end": 47.80000000000007, "words": [["Du", 45.615, 45.815], ["sagst:", 45.815, 46.235], ["Das", 46.235, 46.49], ["hebe", 46.49, 46.8], ["ich", 46.8, 47.055], ["mir", 47.055, 47.31], ["auf.", 47.31, 47.62]]}, {"id": "e1", "scene": 5, "text": "Eigentlich war der besondere Tag jedes Mal schon da.", "start": 48.52000000000007, "end": 51.930000000000085, "words": [["Eigentlich", 48.52, 49.16], ["war", 49.16, 49.415], ["der", 49.415, 49.67], ["besondere", 49.67, 50.255], ["Tag", 50.255, 50.51], ["jedes", 50.51, 50.875], ["Mal", 50.875, 51.13], ["schon", 51.13, 51.495], ["da.", 51.495, 51.75]]}, {"id": "k1", "scene": 6, "text": "Was ziehst du morgen einfach an?", "start": 52.650000000000084, "end": 54.6750000000001, "words": [["Was", 52.65, 52.905], ["ziehst", 52.905, 53.325], ["du", 53.325, 53.525], ["morgen", 53.525, 53.945], ["einfach", 53.945, 54.42], ["an?", 54.42, 54.675]]}]};
+window.TIMING={
+ "total": 54.533,
+ "segments": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "cap": "Vierzig Jahre hängt das Kleid im Schrank. Das Preisschild ist noch dran.",
+   "say": "Vierzig Jahre hängt das Kleid im Schrank. Das Preisschild ist noch dran.",
+   "score": 1.0,
+   "asr": "40 Jahre hängt das Kleid im Schrank. Das Preisschild ist noch dran.",
+   "emph": [],
+   "start": 0.12,
+   "end": 4.37,
+   "words": [
+    [
+     "Vierzig",
+     0.19,
+     0.38
+    ],
+    [
+     "Jahre",
+     0.51,
+     0.82
+    ],
+    [
+     "hängt",
+     0.83,
+     1.07
+    ],
+    [
+     "das",
+     1.07,
+     1.23
+    ],
+    [
+     "Kleid",
+     1.23,
+     1.62
+    ],
+    [
+     "im",
+     1.63,
+     1.78
+    ],
+    [
+     "Schrank.",
+     1.79,
+     2.1
+    ],
+    [
+     "Das",
+     2.43,
+     2.59
+    ],
+    [
+     "Preisschild",
+     2.59,
+     3.513
+    ],
+    [
+     "ist",
+     3.55,
+     3.78
+    ],
+    [
+     "noch",
+     3.79,
+     4.03
+    ],
+    [
+     "dran.",
+     4.03,
+     4.37
+    ]
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "cap": "Eine Geschichte. Oma kauft ein rotes Kleid. Für einen besonderen Tag.",
+   "say": "Eine Geschichte. Oma kauft ein rotes Kleid. Für einen besonderen Tag.",
+   "score": 1.0,
+   "asr": "Eine Geschichte. Oma kauft ein rotes Kleid für einen besonderen Tag.",
+   "emph": [],
+   "start": 5.07,
+   "end": 9.851,
+   "words": [
+    [
+     "Eine",
+     5.07,
+     5.37
+    ],
+    [
+     "Geschichte.",
+     5.38,
+     5.97
+    ],
+    [
+     "Oma",
+     6.26,
+     6.69
+    ],
+    [
+     "kauft",
+     6.74,
+     7.01
+    ],
+    [
+     "ein",
+     7.06,
+     7.22
+    ],
+    [
+     "rotes",
+     7.22,
+     7.61
+    ],
+    [
+     "Kleid.",
+     7.62,
+     8.17
+    ],
+    [
+     "Für",
+     8.26,
+     8.49
+    ],
+    [
+     "einen",
+     8.5,
+     8.74
+    ],
+    [
+     "besonderen",
+     8.74,
+     9.46
+    ],
+    [
+     "Tag.",
+     9.46,
+     9.743
+    ]
+   ]
+  },
+  {
+   "id": "a2",
+   "scene": 1,
+   "cap": "Jahr eins. Ein Geburtstag. Sie sagt: Dafür ist es zu schade.",
+   "say": "Jahr eins. Ein Geburtstag. Sie sagt: Dafür ist es zu schade.",
+   "score": 0.978,
+   "asr": "Ja1. Ein Geburtstag. Sie sagt, dafür ist es zu schade.",
+   "emph": [],
+   "start": 10.301,
+   "end": 14.943,
+   "words": [
+    [
+     "Jahr",
+     10.301,
+     10.481
+    ],
+    [
+     "eins.",
+     10.611,
+     10.981
+    ],
+    [
+     "Ein",
+     11.251,
+     11.481
+    ],
+    [
+     "Geburtstag.",
+     11.491,
+     12.334
+    ],
+    [
+     "Sie",
+     12.611,
+     12.894
+    ],
+    [
+     "sagt:",
+     12.931,
+     13.321
+    ],
+    [
+     "Dafür",
+     13.491,
+     13.961
+    ],
+    [
+     "ist",
+     13.971,
+     14.131
+    ],
+    [
+     "es",
+     14.131,
+     14.321
+    ],
+    [
+     "zu",
+     14.371,
+     14.521
+    ],
+    [
+     "schade.",
+     14.531,
+     14.943
+    ]
+   ]
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "cap": "Jahr zehn. Eine Hochzeit. Sie sagt: Vielleicht beim nächsten Mal.",
+   "say": "Jahr zehn. Eine Hochzeit. Sie sagt: Vielleicht beim nächsten Mal.",
+   "score": 0.99,
+   "asr": "Jahrzehnt. Eine Hochzeit. Sie sagt vielleicht beim nächsten Mal.",
+   "emph": [],
+   "start": 15.593,
+   "end": 20.083,
+   "words": [
+    [
+     "Jahr",
+     15.593,
+     15.903
+    ],
+    [
+     "zehn.",
+     15.903,
+     16.133
+    ],
+    [
+     "Eine",
+     16.543,
+     16.853
+    ],
+    [
+     "Hochzeit.",
+     16.863,
+     17.493
+    ],
+    [
+     "Sie",
+     17.743,
+     17.973
+    ],
+    [
+     "sagt:",
+     17.983,
+     18.373
+    ],
+    [
+     "Vielleicht",
+     18.543,
+     19.023
+    ],
+    [
+     "beim",
+     19.023,
+     19.333
+    ],
+    [
+     "nächsten",
+     19.343,
+     19.823
+    ],
+    [
+     "Mal.",
+     19.823,
+     20.083
+    ]
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "cap": "Jahr zwanzig. Opa fragt: Ziehst du es heute an? Ach, morgen.",
+   "say": "Jahr zwanzig. Opa fragt: Ziehst du es heute an? Ach, morgen.",
+   "score": 1.0,
+   "asr": "Jahr 20. Opa fragt: Ziehst du es heute an? Ach, morgen.",
+   "emph": [],
+   "start": 20.533,
+   "end": 24.671,
+   "words": [
+    [
+     "Jahr",
+     20.533,
+     20.833
+    ],
+    [
+     "zwanzig.",
+     20.923,
+     21.073
+    ],
+    [
+     "Opa",
+     21.483,
+     21.833
+    ],
+    [
+     "fragt:",
+     21.883,
+     22.193
+    ],
+    [
+     "Ziehst",
+     22.363,
+     22.763
+    ],
+    [
+     "du",
+     22.763,
+     22.913
+    ],
+    [
+     "es",
+     22.923,
+     23.073
+    ],
+    [
+     "heute",
+     23.083,
+     23.323
+    ],
+    [
+     "an?",
+     23.323,
+     23.513
+    ],
+    [
+     "Ach,",
+     23.723,
+     24.033
+    ],
+    [
+     "morgen.",
+     24.203,
+     24.62
+    ]
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "cap": "Jahr dreißig. Opa fragt nicht mehr.",
+   "say": "Jahr dreißig. Opa fragt nicht mehr.",
+   "score": 1.0,
+   "asr": "Jahr 30. Opa fragt nicht mehr.",
+   "emph": [],
+   "start": 25.121,
+   "end": 27.584,
+   "words": [
+    [
+     "Jahr",
+     25.121,
+     25.421
+    ],
+    [
+     "dreißig.",
+     25.511,
+     25.701
+    ],
+    [
+     "Opa",
+     26.231,
+     26.661
+    ],
+    [
+     "fragt",
+     26.711,
+     27.101
+    ],
+    [
+     "nicht",
+     27.111,
+     27.351
+    ],
+    [
+     "mehr.",
+     27.351,
+     27.584
+    ]
+   ]
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "cap": "Jahr vierzig. Ihre Enkelin räumt den Schrank aus.",
+   "say": "Jahr vierzig. Ihre Enkelin räumt den Schrank aus.",
+   "score": 1.0,
+   "asr": "Jahr 40. Ihre Enkelin räumt den Schrank aus.",
+   "emph": [],
+   "start": 28.584,
+   "end": 32.014,
+   "words": [
+    [
+     "Jahr",
+     28.584,
+     28.964
+    ],
+    [
+     "vierzig.",
+     29.054,
+     29.304
+    ],
+    [
+     "Ihre",
+     29.774,
+     30.044
+    ],
+    [
+     "Enkelin",
+     30.094,
+     30.724
+    ],
+    [
+     "räumt",
+     30.734,
+     31.124
+    ],
+    [
+     "den",
+     31.134,
+     31.294
+    ],
+    [
+     "Schrank",
+     31.294,
+     31.604
+    ],
+    [
+     "aus.",
+     31.774,
+     32.014
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "scene": 3,
+   "cap": "Sie schneidet das Preisschild ab. Und geht im Kleid Brot kaufen.",
+   "say": "Sie schneidet das Preisschild ab. Und geht im Kleid Brot kaufen.",
+   "score": 1.0,
+   "asr": "Sie schneidet das Preisschild ab und geht im Kleid Brot kaufen.",
+   "emph": [],
+   "start": 32.664,
+   "end": 36.734,
+   "words": [
+    [
+     "Sie",
+     32.664,
+     32.884
+    ],
+    [
+     "schneidet",
+     32.894,
+     33.444
+    ],
+    [
+     "das",
+     33.454,
+     33.614
+    ],
+    [
+     "Preisschild",
+     33.614,
+     34.404
+    ],
+    [
+     "ab.",
+     34.414,
+     34.604
+    ],
+    [
+     "Und",
+     34.654,
+     34.884
+    ],
+    [
+     "geht",
+     34.894,
+     35.204
+    ],
+    [
+     "im",
+     35.214,
+     35.364
+    ],
+    [
+     "Kleid",
+     35.374,
+     35.884
+    ],
+    [
+     "Brot",
+     35.934,
+     36.334
+    ],
+    [
+     "kaufen.",
+     36.334,
+     36.735
+    ]
+   ]
+  },
+  {
+   "id": "d1",
+   "scene": 4,
+   "cap": "Bei dir steht das gute Geschirr ganz hinten im Schrank.",
+   "say": "Bei dir steht das gute Geschirr ganz hinten im Schrank.",
+   "score": 1.0,
+   "asr": "Bei dir steht das gute Geschirr ganz hinten im Schrank.",
+   "emph": [],
+   "start": 37.634,
+   "end": 40.6,
+   "words": [
+    [
+     "Bei",
+     37.634,
+     37.694
+    ],
+    [
+     "dir",
+     37.784,
+     38.014
+    ],
+    [
+     "steht",
+     38.024,
+     38.334
+    ],
+    [
+     "das",
+     38.344,
+     38.504
+    ],
+    [
+     "gute",
+     38.504,
+     38.814
+    ],
+    [
+     "Geschirr",
+     38.824,
+     39.374
+    ],
+    [
+     "ganz",
+     39.464,
+     39.694
+    ],
+    [
+     "hinten",
+     39.704,
+     40.024
+    ],
+    [
+     "im",
+     40.024,
+     40.174
+    ],
+    [
+     "Schrank.",
+     40.184,
+     40.574
+    ]
+   ]
+  },
+  {
+   "id": "d2",
+   "scene": 4,
+   "cap": "Die teure Kerze hast du nie angezündet.",
+   "say": "Die teure Kerze hast du nie angezündet.",
+   "score": 1.0,
+   "asr": "Die teure Kerze hast du nie angezündet.",
+   "emph": [],
+   "start": 41.05,
+   "end": 43.434,
+   "words": [
+    [
+     "Die",
+     41.05,
+     41.11
+    ],
+    [
+     "teure",
+     41.12,
+     41.59
+    ],
+    [
+     "Kerze",
+     41.6,
+     41.99
+    ],
+    [
+     "hast",
+     42.0,
+     42.24
+    ],
+    [
+     "du",
+     42.24,
+     42.39
+    ],
+    [
+     "nie",
+     42.4,
+     42.56
+    ],
+    [
+     "angezündet.",
+     42.56,
+     43.43
+    ]
+   ]
+  },
+  {
+   "id": "d3",
+   "scene": 4,
+   "cap": "Du sagst: Das hebe ich mir auf.",
+   "say": "Du sagst: Das hebe ich mir auf.",
+   "score": 1.0,
+   "asr": "Du sagst, das hebe ich mir auf.",
+   "emph": [],
+   "start": 43.884,
+   "end": 45.904,
+   "words": [
+    [
+     "Du",
+     43.884,
+     43.944
+    ],
+    [
+     "sagst:",
+     43.954,
+     44.424
+    ],
+    [
+     "Das",
+     44.594,
+     44.824
+    ],
+    [
+     "hebe",
+     44.834,
+     45.144
+    ],
+    [
+     "ich",
+     45.314,
+     45.394
+    ],
+    [
+     "mir",
+     45.394,
+     45.624
+    ],
+    [
+     "auf.",
+     45.634,
+     45.904
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 5,
+   "cap": "Eigentlich war der besondere Tag jedes Mal schon da.",
+   "say": "Eigentlich war der besondere Tag jedes Mal schon da.",
+   "score": 1.0,
+   "asr": "Eigentlich war der besondere Tag jedes Mal schon da.",
+   "emph": [],
+   "start": 46.704,
+   "end": 49.395,
+   "words": [
+    [
+     "Eigentlich",
+     46.704,
+     47.174
+    ],
+    [
+     "war",
+     47.174,
+     47.334
+    ],
+    [
+     "der",
+     47.334,
+     47.494
+    ],
+    [
+     "besondere",
+     47.494,
+     48.054
+    ],
+    [
+     "Tag",
+     48.054,
+     48.284
+    ],
+    [
+     "jedes",
+     48.294,
+     48.684
+    ],
+    [
+     "Mal",
+     48.694,
+     48.854
+    ],
+    [
+     "schon",
+     48.854,
+     49.124
+    ],
+    [
+     "da.",
+     49.174,
+     49.364
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "scene": 6,
+   "cap": "Was ziehst du morgen einfach an?",
+   "say": "Was ziehst du morgen einfach an?",
+   "score": 1.0,
+   "asr": "Was ziehst du morgen einfach an?",
+   "emph": [],
+   "start": 50.195,
+   "end": 51.933,
+   "words": [
+    [
+     "Was",
+     50.195,
+     50.335
+    ],
+    [
+     "ziehst",
+     50.425,
+     50.825
+    ],
+    [
+     "du",
+     50.825,
+     50.975
+    ],
+    [
+     "morgen",
+     50.985,
+     51.375
+    ],
+    [
+     "einfach",
+     51.385,
+     51.705
+    ],
+    [
+     "an?",
+     51.705,
+     51.895
+    ]
+   ]
+  }
+ ]
+};
