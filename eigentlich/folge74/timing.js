@@ -1,1 +1,807 @@
-window.TIMING={"total": 57.490000000000094, "segments": [{"id": "h1", "scene": 0, "text": "Der Draht steckt noch in ihm. Er ist trotzdem weitergewachsen.", "start": 0.1, "end": 4.275, "words": [["Der", 0.1, 0.355], ["Draht", 0.355, 0.72], ["steckt", 0.72, 1.14], ["noch", 1.14, 1.45], ["in", 1.45, 1.65], ["ihm.", 1.65, 1.96], ["Er", 2.14, 2.34], ["ist", 2.34, 2.595], ["trotzdem", 2.595, 3.125], ["weitergewachsen.", 3.125, 4.095]]}, {"id": "a1", "scene": 1, "text": "Das gibt es wirklich. Ein junger Baum steht neben einem Zaun.", "start": 4.8950000000000005, "end": 9.049999999999999, "words": [["Das", 4.895, 5.15], ["gibt", 5.15, 5.46], ["es", 5.46, 5.66], ["wirklich.", 5.66, 6.245], ["Ein", 6.425, 6.68], ["junger", 6.68, 7.1], ["Baum", 7.1, 7.41], ["steht", 7.41, 7.775], ["neben", 7.775, 8.14], ["einem", 8.14, 8.505], ["Zaun.", 8.505, 8.87]]}, {"id": "a2", "scene": 1, "text": "Jahr eins. Der Draht berührt ihn nur.", "start": 9.62, "end": 12.315000000000001, "words": [["Jahr", 9.62, 9.93], ["eins.", 9.93, 10.295], ["Der", 10.475, 10.73], ["Draht", 10.73, 11.095], ["berührt", 11.095, 11.57], ["ihn", 11.57, 11.825], ["nur.", 11.825, 12.135]]}, {"id": "b1", "scene": 2, "text": "Jahr fünf. Der Draht drückt in die Rinde.", "start": 12.885000000000002, "end": 15.835000000000003, "words": [["Jahr", 12.885, 13.195], ["fünf.", 13.195, 13.56], ["Der", 13.74, 13.995], ["Draht", 13.995, 14.36], ["drückt", 14.36, 14.78], ["in", 14.78, 14.98], ["die", 14.98, 15.235], ["Rinde.", 15.235, 15.655]]}, {"id": "b2", "scene": 2, "text": "Jahr zehn. Er schneidet hinein. Harz läuft heraus.", "start": 16.405, "end": 20.029999999999998, "words": [["Jahr", 16.405, 16.715], ["zehn.", 16.715, 17.08], ["Er", 17.26, 17.46], ["schneidet", 17.46, 18.045], ["hinein.", 18.045, 18.52], ["Harz", 18.7, 19.01], ["läuft", 19.01, 19.375], ["heraus.", 19.375, 19.85]]}, {"id": "b3", "scene": 2, "text": "Weglaufen kann er nicht. Und keiner zieht den Draht heraus.", "start": 20.599999999999998, "end": 24.609999999999996, "words": [["Weglaufen", 20.6, 21.185], ["kann", 21.185, 21.495], ["er", 21.495, 21.695], ["nicht.", 21.695, 22.115], ["Und", 22.295, 22.55], ["keiner", 22.55, 22.97], ["zieht", 22.97, 23.335], ["den", 23.335, 23.59], ["Draht", 23.59, 23.955], ["heraus.", 23.955, 24.43]]}, {"id": "b4", "scene": 2, "text": "Also macht er das Einzige, was er kann. Er wächst.", "start": 25.429999999999996, "end": 28.94499999999999, "words": [["Also", 25.43, 25.74], ["macht", 25.74, 26.105], ["er", 26.105, 26.305], ["das", 26.305, 26.56], ["Einzige,", 26.56, 27.09], ["was", 27.09, 27.345], ["er", 27.345, 27.545], ["kann.", 27.545, 27.91], ["Er", 28.09, 28.29], ["wächst.", 28.29, 28.765]]}, {"id": "c1", "scene": 3, "text": "Jahr zwanzig. Sein Holz legt sich langsam um den Draht.", "start": 29.51499999999999, "end": 33.30499999999999, "words": [["Jahr", 29.515, 29.825], ["zwanzig.", 29.825, 30.355], ["Sein", 30.535, 30.845], ["Holz", 30.845, 31.155], ["legt", 31.155, 31.465], ["sich", 31.465, 31.775], ["langsam", 31.775, 32.25], ["um", 32.25, 32.45], ["den", 32.45, 32.705], ["Draht.", 32.705, 33.125]]}, {"id": "c2", "scene": 3, "text": "Jahr vierzig. Der Zaun ist verrostet. Der Baum steht.", "start": 33.87499999999999, "end": 37.70000000000001, "words": [["Jahr", 33.875, 34.185], ["vierzig.", 34.185, 34.715], ["Der", 34.895, 35.15], ["Zaun", 35.15, 35.46], ["ist", 35.46, 35.715], ["verrostet.", 35.715, 36.355], ["Der", 36.535, 36.79], ["Baum", 36.79, 37.1], ["steht.", 37.1, 37.52]]}, {"id": "d1", "scene": 4, "text": "Deine Mutter ist seit acht Jahren tot.", "start": 38.52000000000001, "end": 41.090000000000025, "words": [["Deine", 38.52, 38.885], ["Mutter", 38.885, 39.305], ["ist", 39.305, 39.56], ["seit", 39.56, 39.87], ["acht", 39.87, 40.18], ["Jahren", 40.18, 40.6], ["tot.", 40.6, 40.91]]}, {"id": "d2", "scene": 4, "text": "Die Leute fragen, ob du endlich drüber weg bist.", "start": 41.660000000000025, "end": 44.850000000000044, "words": [["Die", 41.66, 41.915], ["Leute", 41.915, 42.28], ["fragen,", 42.28, 42.755], ["ob", 42.755, 42.955], ["du", 42.955, 43.155], ["endlich", 43.155, 43.63], ["drüber", 43.63, 44.05], ["weg", 44.05, 44.305], ["bist.", 44.305, 44.67]]}, {"id": "d3", "scene": 4, "text": "An ihrem Geburtstag kochst du immer noch ihre Suppe.", "start": 45.420000000000044, "end": 48.83000000000006, "words": [["An", 45.42, 45.62], ["ihrem", 45.62, 45.985], ["Geburtstag", 45.985, 46.625], ["kochst", 46.625, 47.045], ["du", 47.045, 47.245], ["immer", 47.245, 47.61], ["noch", 47.61, 47.92], ["ihre", 47.92, 48.23], ["Suppe.", 48.23, 48.65]]}, {"id": "e1", "scene": 5, "text": "Eigentlich muss es gar nicht weggehen. Du bist darum herumgewachsen.", "start": 49.65000000000006, "end": 54.15500000000008, "words": [["Eigentlich", 49.65, 50.29], ["muss", 50.29, 50.6], ["es", 50.6, 50.8], ["gar", 50.8, 51.055], ["nicht", 51.055, 51.42], ["weggehen.", 51.42, 52.005], ["Du", 52.185, 52.385], ["bist", 52.385, 52.695], ["darum", 52.695, 53.06], ["herumgewachsen.", 53.06, 53.975]]}, {"id": "k1", "scene": 6, "text": "Wen trägst du noch in dir?", "start": 54.87500000000008, "end": 56.57000000000009, "words": [["Wen", 54.875, 55.13], ["trägst", 55.13, 55.55], ["du", 55.55, 55.75], ["noch", 55.75, 56.06], ["in", 56.06, 56.26], ["dir?", 56.26, 56.57]]}]};
+window.TIMING={
+ "total": 52.776,
+ "segments": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "cap": "Der Draht steckt noch in ihm. Er ist trotzdem weitergewachsen.",
+   "say": "Der Draht steckt noch in ihm. Er ist trotzdem weitergewachsen.",
+   "score": 1.0,
+   "asr": "Der Draht steckt noch in ihm, er ist trotzdem weitergewachsen.",
+   "emph": [],
+   "start": 0.12,
+   "end": 3.384,
+   "words": [
+    [
+     "Der",
+     0.12,
+     0.18
+    ],
+    [
+     "Draht",
+     0.19,
+     0.66
+    ],
+    [
+     "steckt",
+     0.67,
+     0.99
+    ],
+    [
+     "noch",
+     0.99,
+     1.15
+    ],
+    [
+     "in",
+     1.15,
+     1.3
+    ],
+    [
+     "ihm.",
+     1.31,
+     1.487
+    ],
+    [
+     "Er",
+     1.63,
+     1.82
+    ],
+    [
+     "ist",
+     1.87,
+     2.03
+    ],
+    [
+     "trotzdem",
+     2.03,
+     2.5
+    ],
+    [
+     "weitergewachsen.",
+     2.51,
+     3.384
+    ]
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "cap": "Das gibt es wirklich. Ein junger Baum steht neben einem Zaun.",
+   "say": "Das gibt es wirklich. Ein junger Baum steht neben einem Zaun.",
+   "score": 1.0,
+   "asr": "Das gibt es wirklich. Ein junger Baum steht neben einem Zaun.",
+   "emph": [],
+   "start": 4.084,
+   "end": 7.594,
+   "words": [
+    [
+     "Das",
+     4.084,
+     4.144
+    ],
+    [
+     "gibt",
+     4.154,
+     4.464
+    ],
+    [
+     "es",
+     4.474,
+     4.704
+    ],
+    [
+     "wirklich.",
+     4.794,
+     5.144
+    ],
+    [
+     "Ein",
+     5.274,
+     5.504
+    ],
+    [
+     "junger",
+     5.514,
+     5.904
+    ],
+    [
+     "Baum",
+     5.914,
+     6.304
+    ],
+    [
+     "steht",
+     6.314,
+     6.624
+    ],
+    [
+     "neben",
+     6.634,
+     6.874
+    ],
+    [
+     "einem",
+     6.874,
+     7.114
+    ],
+    [
+     "Zaun.",
+     7.114,
+     7.594
+    ]
+   ]
+  },
+  {
+   "id": "a2",
+   "scene": 1,
+   "cap": "Jahr eins. Der Draht berührt ihn nur.",
+   "say": "Jahr eins. Der Draht berührt ihn nur.",
+   "score": 0.964,
+   "asr": "Ja 1. Der Draht berührt ihn nur.",
+   "emph": [],
+   "start": 8.044,
+   "end": 10.614,
+   "words": [
+    [
+     "Jahr",
+     8.044,
+     8.184
+    ],
+    [
+     "eins.",
+     8.434,
+     8.684
+    ],
+    [
+     "Der",
+     8.834,
+     8.994
+    ],
+    [
+     "Draht",
+     8.994,
+     9.584
+    ],
+    [
+     "berührt",
+     9.634,
+     10.104
+    ],
+    [
+     "ihn",
+     10.194,
+     10.424
+    ],
+    [
+     "nur.",
+     10.434,
+     10.614
+    ]
+   ]
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "cap": "Jahr fünf. Der Draht drückt in die Rinde.",
+   "say": "Jahr fünf. Der Draht drückt in die Rinde.",
+   "score": 1.0,
+   "asr": "Jahr 5. Der Draht drückt in die Rinde.",
+   "emph": [],
+   "start": 11.264,
+   "end": 14.163,
+   "words": [
+    [
+     "Jahr",
+     11.264,
+     11.564
+    ],
+    [
+     "fünf.",
+     11.734,
+     12.044
+    ],
+    [
+     "Der",
+     12.214,
+     12.444
+    ],
+    [
+     "Draht",
+     12.454,
+     13.004
+    ],
+    [
+     "drückt",
+     13.014,
+     13.404
+    ],
+    [
+     "in",
+     13.414,
+     13.564
+    ],
+    [
+     "die",
+     13.574,
+     13.734
+    ],
+    [
+     "Rinde.",
+     13.734,
+     14.163
+    ]
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "cap": "Jahr zehn. Er schneidet hinein. Harz läuft heraus.",
+   "say": "Jahr zehn. Er schneidet hinein. Harz läuft heraus.",
+   "score": 1.0,
+   "asr": "Jahr 10. Er schneidet hinein, Harz läuft heraus.",
+   "emph": [],
+   "start": 14.613,
+   "end": 18.137,
+   "words": [
+    [
+     "Jahr",
+     14.613,
+     14.993
+    ],
+    [
+     "zehn.",
+     15.083,
+     15.193
+    ],
+    [
+     "Er",
+     15.563,
+     15.713
+    ],
+    [
+     "schneidet",
+     15.723,
+     16.273
+    ],
+    [
+     "hinein.",
+     16.283,
+     16.633
+    ],
+    [
+     "Harz",
+     16.843,
+     17.233
+    ],
+    [
+     "läuft",
+     17.323,
+     17.713
+    ],
+    [
+     "heraus.",
+     17.723,
+     18.136
+    ]
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "cap": "Weglaufen kann er nicht. Und keiner zieht den Draht heraus.",
+   "say": "Weglaufen kann er nicht. Und keiner zieht den Draht heraus.",
+   "score": 1.0,
+   "asr": "Weglaufen kann er nicht, und keiner zieht den Draht heraus.",
+   "emph": [],
+   "start": 18.587,
+   "end": 22.156,
+   "words": [
+    [
+     "Weglaufen",
+     18.587,
+     19.297
+    ],
+    [
+     "kann",
+     19.297,
+     19.457
+    ],
+    [
+     "er",
+     19.457,
+     19.646
+    ],
+    [
+     "nicht.",
+     19.697,
+     19.895
+    ],
+    [
+     "Und",
+     20.097,
+     20.257
+    ],
+    [
+     "keiner",
+     20.257,
+     20.657
+    ],
+    [
+     "zieht",
+     20.657,
+     21.047
+    ],
+    [
+     "den",
+     21.056,
+     21.216
+    ],
+    [
+     "Draht",
+     21.216,
+     21.687
+    ],
+    [
+     "heraus.",
+     21.697,
+     22.157
+    ]
+   ]
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "cap": "Also macht er das Einzige, was er kann. Er wächst.",
+   "say": "Also macht er das Einzige, was er kann. Er wächst.",
+   "score": 1.0,
+   "asr": "Also macht er das Einzige, was er kann. Er wächst.",
+   "emph": [],
+   "start": 22.856,
+   "end": 25.965,
+   "words": [
+    [
+     "Also",
+     22.856,
+     23.156
+    ],
+    [
+     "macht",
+     23.246,
+     23.566
+    ],
+    [
+     "er",
+     23.566,
+     23.756
+    ],
+    [
+     "das",
+     23.806,
+     23.966
+    ],
+    [
+     "Einzige,",
+     23.966,
+     24.383
+    ],
+    [
+     "was",
+     24.446,
+     24.606
+    ],
+    [
+     "er",
+     24.606,
+     24.756
+    ],
+    [
+     "kann.",
+     24.766,
+     25.016
+    ],
+    [
+     "Er",
+     25.166,
+     25.356
+    ],
+    [
+     "wächst.",
+     25.406,
+     25.965
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "scene": 3,
+   "cap": "Jahr zwanzig. Sein Holz legt sich langsam um den Draht.",
+   "say": "Jahr zwanzig. Sein Holz legt sich langsam um den Draht.",
+   "score": 1.0,
+   "asr": "Jahr 20. Sein Holz legt sich langsam um den Draht.",
+   "emph": [],
+   "start": 26.615,
+   "end": 30.091,
+   "words": [
+    [
+     "Jahr",
+     26.615,
+     26.995
+    ],
+    [
+     "zwanzig.",
+     27.085,
+     27.315
+    ],
+    [
+     "Sein",
+     27.725,
+     27.955
+    ],
+    [
+     "Holz",
+     27.965,
+     28.275
+    ],
+    [
+     "legt",
+     28.445,
+     28.675
+    ],
+    [
+     "sich",
+     28.685,
+     28.845
+    ],
+    [
+     "langsam",
+     28.845,
+     29.235
+    ],
+    [
+     "um",
+     29.245,
+     29.395
+    ],
+    [
+     "den",
+     29.405,
+     29.565
+    ],
+    [
+     "Draht.",
+     29.565,
+     30.091
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "scene": 3,
+   "cap": "Jahr vierzig. Der Zaun ist verrostet. Der Baum steht.",
+   "say": "Jahr vierzig. Der Zaun ist verrostet. Der Baum steht.",
+   "score": 1.0,
+   "asr": "Jahr 40. Der Zaun ist verrostet. Der Baum steht.",
+   "emph": [],
+   "start": 30.541,
+   "end": 34.171,
+   "words": [
+    [
+     "Jahr",
+     30.541,
+     30.841
+    ],
+    [
+     "vierzig.",
+     30.931,
+     31.121
+    ],
+    [
+     "Der",
+     31.571,
+     31.731
+    ],
+    [
+     "Zaun",
+     31.731,
+     32.121
+    ],
+    [
+     "ist",
+     32.131,
+     32.291
+    ],
+    [
+     "verrostet.",
+     32.291,
+     32.921
+    ],
+    [
+     "Der",
+     33.091,
+     33.251
+    ],
+    [
+     "Baum",
+     33.251,
+     33.721
+    ],
+    [
+     "steht.",
+     33.731,
+     34.161
+    ]
+   ]
+  },
+  {
+   "id": "d1",
+   "scene": 4,
+   "cap": "Deine Mutter ist seit acht Jahren tot.",
+   "say": "Deine Mutter ist seit acht Jahren tot.",
+   "score": 1.0,
+   "asr": "Deine Mutter ist seit acht Jahren tot.",
+   "emph": [],
+   "start": 35.071,
+   "end": 37.352,
+   "words": [
+    [
+     "Deine",
+     35.071,
+     35.371
+    ],
+    [
+     "Mutter",
+     35.381,
+     35.781
+    ],
+    [
+     "ist",
+     35.781,
+     36.011
+    ],
+    [
+     "seit",
+     36.021,
+     36.251
+    ],
+    [
+     "acht",
+     36.261,
+     36.651
+    ],
+    [
+     "Jahren",
+     36.661,
+     37.061
+    ],
+    [
+     "tot.",
+     37.061,
+     37.344
+    ]
+   ]
+  },
+  {
+   "id": "d2",
+   "scene": 4,
+   "cap": "Die Leute fragen, ob du endlich drüber weg bist.",
+   "say": "Die Leute fragen, ob du endlich drüber weg bist.",
+   "score": 1.0,
+   "asr": "Die Leute fragen, ob du endlich drüber weg bist.",
+   "emph": [],
+   "start": 37.802,
+   "end": 40.477,
+   "words": [
+    [
+     "Die",
+     37.802,
+     37.862
+    ],
+    [
+     "Leute",
+     37.872,
+     38.262
+    ],
+    [
+     "fragen,",
+     38.272,
+     38.689
+    ],
+    [
+     "ob",
+     38.752,
+     38.942
+    ],
+    [
+     "du",
+     38.992,
+     39.142
+    ],
+    [
+     "endlich",
+     39.152,
+     39.552
+    ],
+    [
+     "drüber",
+     39.552,
+     39.872
+    ],
+    [
+     "weg",
+     39.872,
+     40.102
+    ],
+    [
+     "bist.",
+     40.112,
+     40.477
+    ]
+   ]
+  },
+  {
+   "id": "d3",
+   "scene": 4,
+   "cap": "An ihrem Geburtstag kochst du immer noch ihre Suppe.",
+   "say": "An ihrem Geburtstag kochst du immer noch ihre Suppe.",
+   "score": 1.0,
+   "asr": "An ihrem Geburtstag kochst du immer noch ihre Suppe.",
+   "emph": [],
+   "start": 40.927,
+   "end": 43.903,
+   "words": [
+    [
+     "An",
+     40.927,
+     40.987
+    ],
+    [
+     "ihrem",
+     40.997,
+     41.397
+    ],
+    [
+     "Geburtstag",
+     41.397,
+     42.16
+    ],
+    [
+     "kochst",
+     42.197,
+     42.597
+    ],
+    [
+     "du",
+     42.597,
+     42.787
+    ],
+    [
+     "immer",
+     42.837,
+     42.997
+    ],
+    [
+     "noch",
+     42.997,
+     43.157
+    ],
+    [
+     "ihre",
+     43.157,
+     43.467
+    ],
+    [
+     "Suppe.",
+     43.477,
+     43.903
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 5,
+   "cap": "Eigentlich muss es gar nicht weggehen. Du bist darum herumgewachsen.",
+   "say": "Eigentlich muss es gar nicht weggehen. Du bist darum herumgewachsen.",
+   "score": 1.0,
+   "asr": "Eigentlich muss es gar nicht weggehen, du bist darum herumgewachsen.",
+   "emph": [],
+   "start": 44.803,
+   "end": 47.838,
+   "words": [
+    [
+     "Eigentlich",
+     44.803,
+     45.113
+    ],
+    [
+     "muss",
+     45.113,
+     45.263
+    ],
+    [
+     "es",
+     45.353,
+     45.503
+    ],
+    [
+     "gar",
+     45.513,
+     45.673
+    ],
+    [
+     "nicht",
+     45.673,
+     45.833
+    ],
+    [
+     "weggehen.",
+     45.833,
+     46.276
+    ],
+    [
+     "Du",
+     46.393,
+     46.543
+    ],
+    [
+     "bist",
+     46.553,
+     46.713
+    ],
+    [
+     "darum",
+     46.713,
+     47.023
+    ],
+    [
+     "herumgewachsen.",
+     47.033,
+     47.838
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "scene": 6,
+   "cap": "Wen trägst du noch in dir?",
+   "say": "Wen trägst du noch in dir?",
+   "score": 1.0,
+   "asr": "Wen trägst du noch in dir?",
+   "emph": [],
+   "start": 48.638,
+   "end": 50.176,
+   "words": [
+    [
+     "Wen",
+     48.638,
+     48.938
+    ],
+    [
+     "trägst",
+     48.948,
+     49.418
+    ],
+    [
+     "du",
+     49.428,
+     49.508
+    ],
+    [
+     "noch",
+     49.508,
+     49.748
+    ],
+    [
+     "in",
+     49.748,
+     49.938
+    ],
+    [
+     "dir?",
+     49.988,
+     50.175
+    ]
+   ]
+  }
+ ]
+};

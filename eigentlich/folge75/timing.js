@@ -1,1 +1,782 @@
-window.TIMING={"total": 56.46500000000008, "segments": [{"id": "h1", "scene": 0, "text": "Er fliegt dreizehntausend Kilometer. Zu einer, die nicht fliegen kann.", "start": 0.1, "end": 4.715, "words": [["Er", 0.1, 0.3], ["fliegt", 0.3, 0.72], ["dreizehntausend", 0.72, 1.635], ["Kilometer.", 1.635, 2.275], ["Zu", 2.455, 2.655], ["einer,", 2.655, 3.075], ["die", 3.075, 3.33], ["nicht", 3.33, 3.695], ["fliegen", 3.695, 4.17], ["kann.", 4.17, 4.535]]}, {"id": "a1", "scene": 1, "text": "Das ist echt. Ein Dorf in Kroatien.", "start": 5.335, "end": 7.919999999999999, "words": [["Das", 5.335, 5.59], ["ist", 5.59, 5.845], ["echt.", 5.845, 6.21], ["Ein", 6.39, 6.645], ["Dorf", 6.645, 6.955], ["in", 6.955, 7.155], ["Kroatien.", 7.155, 7.74]]}, {"id": "a2", "scene": 1, "text": "Malena wurde angeschossen. Sie wird nie wieder weit fliegen.", "start": 8.489999999999998, "end": 12.52, "words": [["Malena", 8.49, 8.91], ["wurde", 8.91, 9.275], ["angeschossen.", 9.275, 10.08], ["Sie", 10.26, 10.515], ["wird", 10.515, 10.825], ["nie", 10.825, 11.08], ["wieder", 11.08, 11.5], ["weit", 11.5, 11.81], ["fliegen.", 11.81, 12.34]]}, {"id": "a3", "scene": 1, "text": "Ein Hausmeister pflegt sie. Auf seinem Dach baut er ihr ein Nest.", "start": 13.09, "end": 17.5, "words": [["Ein", 13.09, 13.345], ["Hausmeister", 13.345, 14.04], ["pflegt", 14.04, 14.46], ["sie.", 14.46, 14.77], ["Auf", 14.95, 15.205], ["seinem", 15.205, 15.625], ["Dach", 15.625, 15.935], ["baut", 15.935, 16.245], ["er", 16.245, 16.445], ["ihr", 16.445, 16.7], ["ein", 16.7, 16.955], ["Nest.", 16.955, 17.32]]}, {"id": "b1", "scene": 2, "text": "Eines Tages landet ein Storch neben ihr. Klepetan.", "start": 18.07, "end": 21.514999999999997, "words": [["Eines", 18.07, 18.435], ["Tages", 18.435, 18.8], ["landet", 18.8, 19.22], ["ein", 19.22, 19.475], ["Storch", 19.475, 19.895], ["neben", 19.895, 20.26], ["ihr.", 20.26, 20.57], ["Klepetan.", 20.75, 21.335]]}, {"id": "b2", "scene": 2, "text": "Im Sommer muss er fort, bis nach Südafrika. Sie kann nicht mit.", "start": 22.084999999999997, "end": 26.384999999999987, "words": [["Im", 22.085, 22.285], ["Sommer", 22.285, 22.705], ["muss", 22.705, 23.015], ["er", 23.015, 23.215], ["fort,", 23.215, 23.58], ["bis", 23.58, 23.835], ["nach", 23.835, 24.145], ["Südafrika.", 24.145, 24.785], ["Sie", 24.965, 25.22], ["kann", 25.22, 25.53], ["nicht", 25.53, 25.895], ["mit.", 25.895, 26.205]]}, {"id": "b3", "scene": 2, "text": "Im Frühling steht er wieder auf ihrem Dach.", "start": 26.954999999999988, "end": 29.834999999999987, "words": [["Im", 26.955, 27.155], ["Frühling", 27.155, 27.685], ["steht", 27.685, 28.05], ["er", 28.05, 28.25], ["wieder", 28.25, 28.67], ["auf", 28.67, 28.925], ["ihrem", 28.925, 29.29], ["Dach.", 29.29, 29.655]]}, {"id": "b4", "scene": 2, "text": "Jahr zwei. Jahr zehn. Jahr neunzehn.", "start": 30.404999999999987, "end": 33.18999999999998, "words": [["Jahr", 30.405, 30.715], ["zwei.", 30.715, 31.08], ["Jahr", 31.26, 31.57], ["zehn.", 31.57, 31.935], ["Jahr", 32.115, 32.425], ["neunzehn.", 32.425, 33.01]]}, {"id": "b5", "scene": 2, "text": "Einmal sagen alle, er ist tot. Dann landet er.", "start": 33.759999999999984, "end": 37.02, "words": [["Einmal", 33.76, 34.18], ["sagen", 34.18, 34.545], ["alle,", 34.545, 34.91], ["er", 34.91, 35.11], ["ist", 35.11, 35.365], ["tot.", 35.365, 35.675], ["Dann", 35.855, 36.165], ["landet", 36.165, 36.585], ["er.", 36.585, 36.84]]}, {"id": "c1", "scene": 3, "text": "Zwanzig Jahre lang. Bis sie stirbt. Er ist bei ihr.", "start": 37.940000000000005, "end": 41.690000000000026, "words": [["Zwanzig", 37.94, 38.415], ["Jahre", 38.415, 38.78], ["lang.", 38.78, 39.145], ["Bis", 39.325, 39.58], ["sie", 39.58, 39.835], ["stirbt.", 39.835, 40.31], ["Er", 40.49, 40.69], ["ist", 40.69, 40.945], ["bei", 40.945, 41.2], ["ihr.", 41.2, 41.51]]}, {"id": "d1", "scene": 4, "text": "Er wohnt vierzig Minuten von dir entfernt.", "start": 42.510000000000026, "end": 45.30000000000004, "words": [["Er", 42.51, 42.71], ["wohnt", 42.71, 43.075], ["vierzig", 43.075, 43.55], ["Minuten", 43.55, 44.025], ["von", 44.025, 44.28], ["dir", 44.28, 44.535], ["entfernt.", 44.535, 45.12]]}, {"id": "d2", "scene": 4, "text": "Er schreibt: Diese Woche schaffe ich es leider nicht.", "start": 45.87000000000004, "end": 49.33500000000006, "words": [["Er", 45.87, 46.07], ["schreibt:", 46.07, 46.655], ["Diese", 46.655, 47.02], ["Woche", 47.02, 47.385], ["schaffe", 47.385, 47.86], ["ich", 47.86, 48.115], ["es", 48.115, 48.315], ["leider", 48.315, 48.735], ["nicht.", 48.735, 49.155]]}, {"id": "e1", "scene": 5, "text": "Eigentlich liegt es nie an der Entfernung.", "start": 50.15500000000006, "end": 52.94500000000007, "words": [["Eigentlich", 50.155, 50.795], ["liegt", 50.795, 51.16], ["es", 51.16, 51.36], ["nie", 51.36, 51.615], ["an", 51.615, 51.815], ["der", 51.815, 52.07], ["Entfernung.", 52.07, 52.765]]}, {"id": "k1", "scene": 6, "text": "Für wen würdest du losfliegen?", "start": 53.66500000000007, "end": 55.54500000000008, "words": [["Für", 53.665, 53.92], ["wen", 53.92, 54.175], ["würdest", 54.175, 54.65], ["du", 54.65, 54.85], ["losfliegen?", 54.85, 55.545]]}]};
+window.TIMING={
+ "total": 50.901,
+ "segments": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "cap": "Er fliegt dreizehntausend Kilometer. Zu einer, die nicht fliegen kann.",
+   "say": "Er fliegt dreizehntausend Kilometer. Zu einer, die nicht fliegen kann.",
+   "score": 0.92,
+   "asr": "Er fliegt 13.000 Kilometer zu einer, die nicht fliegen kann.",
+   "emph": [],
+   "start": 0.12,
+   "end": 3.679,
+   "words": [
+    [
+     "Er",
+     0.12,
+     0.18
+    ],
+    [
+     "fliegt",
+     0.19,
+     0.66
+    ],
+    [
+     "dreizehntausend",
+     0.83,
+     1.38
+    ],
+    [
+     "Kilometer.",
+     1.47,
+     2.11
+    ],
+    [
+     "Zu",
+     2.11,
+     2.34
+    ],
+    [
+     "einer,",
+     2.43,
+     2.628
+    ],
+    [
+     "die",
+     2.67,
+     2.83
+    ],
+    [
+     "nicht",
+     2.83,
+     3.07
+    ],
+    [
+     "fliegen",
+     3.07,
+     3.47
+    ],
+    [
+     "kann.",
+     3.47,
+     3.679
+    ]
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "cap": "Das ist echt. Ein Dorf in Kroatien.",
+   "say": "Das ist echt. Ein Dorf in Kroatien.",
+   "score": 1.0,
+   "asr": "Das ist echt ein Dorf in Kroatien.",
+   "emph": [],
+   "start": 4.379,
+   "end": 6.967,
+   "words": [
+    [
+     "Das",
+     4.379,
+     4.439
+    ],
+    [
+     "ist",
+     4.449,
+     4.732
+    ],
+    [
+     "echt.",
+     4.769,
+     5.319
+    ],
+    [
+     "Ein",
+     5.409,
+     5.639
+    ],
+    [
+     "Dorf",
+     5.649,
+     5.959
+    ],
+    [
+     "in",
+     6.049,
+     6.199
+    ],
+    [
+     "Kroatien.",
+     6.209,
+     6.967
+    ]
+   ]
+  },
+  {
+   "id": "a2",
+   "scene": 1,
+   "cap": "Malena wurde angeschossen. Sie wird nie wieder weit fliegen.",
+   "say": "Malena wurde angeschossen. Sie wird nie wieder weit fliegen.",
+   "score": 1.0,
+   "asr": "Malena wurde angeschossen. Sie wird nie wieder weit fliegen.",
+   "emph": [],
+   "start": 7.417,
+   "end": 11.126,
+   "words": [
+    [
+     "Malena",
+     7.417,
+     8.09
+    ],
+    [
+     "wurde",
+     8.127,
+     8.367
+    ],
+    [
+     "angeschossen.",
+     8.367,
+     9.184
+    ],
+    [
+     "Sie",
+     9.407,
+     9.637
+    ],
+    [
+     "wird",
+     9.647,
+     9.887
+    ],
+    [
+     "nie",
+     9.887,
+     10.047
+    ],
+    [
+     "wieder",
+     10.047,
+     10.367
+    ],
+    [
+     "weit",
+     10.367,
+     10.677
+    ],
+    [
+     "fliegen.",
+     10.687,
+     11.126
+    ]
+   ]
+  },
+  {
+   "id": "a3",
+   "scene": 1,
+   "cap": "Ein Hausmeister pflegt sie. Auf seinem Dach baut er ihr ein Nest.",
+   "say": "Ein Hausmeister pflegt sie. Auf seinem Dach baut er ihr ein Nest.",
+   "score": 0.99,
+   "asr": "Ein Hausmeister pflegt sie, auf seinem Dach baute ihr ein Nest.",
+   "emph": [],
+   "start": 11.576,
+   "end": 15.223,
+   "words": [
+    [
+     "Ein",
+     11.576,
+     11.636
+    ],
+    [
+     "Hausmeister",
+     11.646,
+     12.366
+    ],
+    [
+     "pflegt",
+     12.366,
+     12.846
+    ],
+    [
+     "sie.",
+     12.846,
+     13.023
+    ],
+    [
+     "Auf",
+     13.166,
+     13.326
+    ],
+    [
+     "seinem",
+     13.326,
+     13.636
+    ],
+    [
+     "Dach",
+     13.646,
+     13.996
+    ],
+    [
+     "baut",
+     14.046,
+     14.356
+    ],
+    [
+     "er",
+     14.366,
+     14.436
+    ],
+    [
+     "ihr",
+     14.446,
+     14.676
+    ],
+    [
+     "ein",
+     14.686,
+     14.846
+    ],
+    [
+     "Nest.",
+     14.846,
+     15.223
+    ]
+   ]
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "cap": "Eines Tages landet ein Storch neben ihr. Klepetan.",
+   "say": "Eines Tages landet ein Storch neben ihr. Klepetan.",
+   "score": 1.0,
+   "asr": "Eines Tages landet ein Storch neben ihr, Klepetan.",
+   "emph": [],
+   "start": 15.873,
+   "end": 19.364,
+   "words": [
+    [
+     "Eines",
+     15.873,
+     16.103
+    ],
+    [
+     "Tages",
+     16.103,
+     16.493
+    ],
+    [
+     "landet",
+     16.503,
+     16.973
+    ],
+    [
+     "ein",
+     16.983,
+     17.143
+    ],
+    [
+     "Storch",
+     17.143,
+     17.693
+    ],
+    [
+     "neben",
+     17.703,
+     17.943
+    ],
+    [
+     "ihr.",
+     17.943,
+     18.173
+    ],
+    [
+     "Klepetan.",
+     18.343,
+     19.333
+    ]
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "cap": "Im Sommer muss er fort, bis nach Südafrika. Sie kann nicht mit.",
+   "say": "Im Sommer muss er fort, bis nach Südafrika. Sie kann nicht mit.",
+   "score": 1.0,
+   "asr": "Im Sommer muss er fort bis nach Südafrika. Sie kann nicht mit.",
+   "emph": [],
+   "start": 19.814,
+   "end": 23.087,
+   "words": [
+    [
+     "Im",
+     19.814,
+     19.874
+    ],
+    [
+     "Sommer",
+     19.884,
+     20.204
+    ],
+    [
+     "muss",
+     20.204,
+     20.434
+    ],
+    [
+     "er",
+     20.524,
+     20.674
+    ],
+    [
+     "fort,",
+     20.684,
+     20.994
+    ],
+    [
+     "bis",
+     21.004,
+     21.164
+    ],
+    [
+     "nach",
+     21.164,
+     21.324
+    ],
+    [
+     "Südafrika.",
+     21.324,
+     22.074
+    ],
+    [
+     "Sie",
+     22.284,
+     22.444
+    ],
+    [
+     "kann",
+     22.444,
+     22.604
+    ],
+    [
+     "nicht",
+     22.604,
+     22.844
+    ],
+    [
+     "mit.",
+     22.844,
+     23.087
+    ]
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "cap": "Im Frühling steht er wieder auf ihrem Dach.",
+   "say": "Im Frühling steht er wieder auf ihrem Dach.",
+   "score": 1.0,
+   "asr": "Im Frühling steht er wieder auf ihrem Dach.",
+   "emph": [],
+   "start": 23.537,
+   "end": 25.622,
+   "words": [
+    [
+     "Im",
+     23.537,
+     23.597
+    ],
+    [
+     "Frühling",
+     23.607,
+     24.247
+    ],
+    [
+     "steht",
+     24.247,
+     24.477
+    ],
+    [
+     "er",
+     24.487,
+     24.637
+    ],
+    [
+     "wieder",
+     24.647,
+     24.807
+    ],
+    [
+     "auf",
+     24.807,
+     25.037
+    ],
+    [
+     "ihrem",
+     25.047,
+     25.287
+    ],
+    [
+     "Dach.",
+     25.287,
+     25.622
+    ]
+   ]
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "cap": "Jahr zwei. Jahr zehn. Jahr neunzehn.",
+   "say": "Jahr zwei. Jahr zehn. Jahr neunzehn.",
+   "score": 0.982,
+   "asr": "Jahr 2, Jahrzehnt, Jahr neunzehn.",
+   "emph": [],
+   "start": 26.072,
+   "end": 28.468,
+   "words": [
+    [
+     "Jahr",
+     26.072,
+     26.372
+    ],
+    [
+     "zwei.",
+     26.462,
+     26.712
+    ],
+    [
+     "Jahr",
+     26.862,
+     27.102
+    ],
+    [
+     "zehn.",
+     27.102,
+     27.292
+    ],
+    [
+     "Jahr",
+     27.662,
+     27.892
+    ],
+    [
+     "neunzehn.",
+     27.902,
+     28.468
+    ]
+   ]
+  },
+  {
+   "id": "b5",
+   "scene": 2,
+   "cap": "Einmal sagen alle, er ist tot. Dann landet er.",
+   "say": "Einmal sagen alle, er ist tot. Dann landet er.",
+   "score": 1.0,
+   "asr": "Einmal sagen alle, er ist tot, dann landet er.",
+   "emph": [],
+   "start": 28.918,
+   "end": 32.358,
+   "words": [
+    [
+     "Einmal",
+     28.918,
+     29.458
+    ],
+    [
+     "sagen",
+     29.468,
+     29.818
+    ],
+    [
+     "alle,",
+     29.868,
+     30.118
+    ],
+    [
+     "er",
+     30.268,
+     30.418
+    ],
+    [
+     "ist",
+     30.428,
+     30.711
+    ],
+    [
+     "tot.",
+     30.748,
+     30.978
+    ],
+    [
+     "Dann",
+     31.228,
+     31.598
+    ],
+    [
+     "landet",
+     31.628,
+     32.138
+    ],
+    [
+     "er.",
+     32.188,
+     32.358
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "scene": 3,
+   "cap": "Zwanzig Jahre lang. Bis sie stirbt. Er ist bei ihr.",
+   "say": "Zwanzig Jahre lang. Bis sie stirbt. Er ist bei ihr.",
+   "score": 1.0,
+   "asr": "20 Jahre lang, bis sie stirbt, er ist bei ihr.",
+   "emph": [],
+   "start": 33.358,
+   "end": 36.185,
+   "words": [
+    [
+     "Zwanzig",
+     33.428,
+     33.658
+    ],
+    [
+     "Jahre",
+     33.828,
+     34.059
+    ],
+    [
+     "lang.",
+     34.069,
+     34.319
+    ],
+    [
+     "Bis",
+     34.389,
+     34.618
+    ],
+    [
+     "sie",
+     34.629,
+     34.788
+    ],
+    [
+     "stirbt.",
+     34.788,
+     35.178
+    ],
+    [
+     "Er",
+     35.349,
+     35.538
+    ],
+    [
+     "ist",
+     35.588,
+     35.748
+    ],
+    [
+     "bei",
+     35.748,
+     35.978
+    ],
+    [
+     "ihr.",
+     35.989,
+     36.185
+    ]
+   ]
+  },
+  {
+   "id": "d1",
+   "scene": 4,
+   "cap": "Er wohnt vierzig Minuten von dir entfernt.",
+   "say": "Er wohnt vierzig Minuten von dir entfernt.",
+   "score": 1.0,
+   "asr": "Er wohnt 40 Minuten von dir entfernt.",
+   "emph": [],
+   "start": 37.085,
+   "end": 39.406,
+   "words": [
+    [
+     "Er",
+     37.085,
+     37.145
+    ],
+    [
+     "wohnt",
+     37.155,
+     37.545
+    ],
+    [
+     "vierzig",
+     37.715,
+     37.905
+    ],
+    [
+     "Minuten",
+     38.035,
+     38.435
+    ],
+    [
+     "von",
+     38.435,
+     38.595
+    ],
+    [
+     "dir",
+     38.595,
+     38.825
+    ],
+    [
+     "entfernt.",
+     38.835,
+     39.385
+    ]
+   ]
+  },
+  {
+   "id": "d2",
+   "scene": 4,
+   "cap": "Er schreibt: Diese Woche schaffe ich es leider nicht.",
+   "say": "Er schreibt: Diese Woche schaffe ich es leider nicht.",
+   "score": 1.0,
+   "asr": "Er schreibt, diese Woche schaffe ich es leider nicht.",
+   "emph": [],
+   "start": 39.856,
+   "end": 42.705,
+   "words": [
+    [
+     "Er",
+     39.856,
+     39.916
+    ],
+    [
+     "schreibt:",
+     39.926,
+     40.423
+    ],
+    [
+     "Diese",
+     40.646,
+     40.966
+    ],
+    [
+     "Woche",
+     40.966,
+     41.366
+    ],
+    [
+     "schaffe",
+     41.366,
+     41.676
+    ],
+    [
+     "ich",
+     41.766,
+     41.846
+    ],
+    [
+     "es",
+     41.846,
+     41.996
+    ],
+    [
+     "leider",
+     42.006,
+     42.486
+    ],
+    [
+     "nicht.",
+     42.486,
+     42.705
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 5,
+   "cap": "Eigentlich liegt es nie an der Entfernung.",
+   "say": "Eigentlich liegt es nie an der Entfernung.",
+   "score": 1.0,
+   "asr": "Eigentlich liegt es nie an der Entfernung.",
+   "emph": [],
+   "start": 43.605,
+   "end": 45.796,
+   "words": [
+    [
+     "Eigentlich",
+     43.605,
+     44.075
+    ],
+    [
+     "liegt",
+     44.075,
+     44.425
+    ],
+    [
+     "es",
+     44.475,
+     44.625
+    ],
+    [
+     "nie",
+     44.635,
+     44.865
+    ],
+    [
+     "an",
+     44.875,
+     45.025
+    ],
+    [
+     "der",
+     45.035,
+     45.195
+    ],
+    [
+     "Entfernung.",
+     45.195,
+     45.796
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "scene": 6,
+   "cap": "Für wen würdest du losfliegen?",
+   "say": "Für wen würdest du losfliegen?",
+   "score": 1.0,
+   "asr": "Für wen würdest du losfliegen?",
+   "emph": [],
+   "start": 46.596,
+   "end": 48.301,
+   "words": [
+    [
+     "Für",
+     46.596,
+     46.776
+    ],
+    [
+     "wen",
+     46.826,
+     47.136
+    ],
+    [
+     "würdest",
+     47.146,
+     47.466
+    ],
+    [
+     "du",
+     47.466,
+     47.616
+    ],
+    [
+     "losfliegen?",
+     47.626,
+     48.301
+    ]
+   ]
+  }
+ ]
+};
