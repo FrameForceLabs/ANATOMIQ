@@ -1,1 +1,577 @@
-window.TIMING={"total": 40.65000000000002, "segments": [{"id": "h0", "scene": 0, "text": "Das hast du nie gesagt.", "start": 0.1, "end": 1.7750000000000001, "words": [["Das", 0.1, 0.355], ["hast", 0.355, 0.665], ["du", 0.665, 0.865], ["nie", 0.865, 1.12], ["gesagt.", 1.12, 1.595]]}, {"id": "h1", "scene": 0, "text": "Er hat sie verletzt. Fünf Minuten später tröstet sie ihn.", "start": 2.345, "end": 6.244999999999999, "words": [["Er", 2.345, 2.545], ["hat", 2.545, 2.8], ["sie", 2.8, 3.055], ["verletzt.", 3.055, 3.64], ["Fünf", 3.82, 4.13], ["Minuten", 4.13, 4.605], ["später", 4.605, 5.025], ["tröstet", 5.025, 5.5], ["sie", 5.5, 5.755], ["ihn.", 5.755, 6.065]]}, {"id": "a1", "scene": 1, "text": "Das erste Gespräch. Sie sagt: Das hat mir weh getan. Er weint.", "start": 6.964999999999999, "end": 11.390000000000002, "words": [["Das", 6.965, 7.22], ["erste", 7.22, 7.585], ["Gespräch.", 7.585, 8.17], ["Sie", 8.35, 8.605], ["sagt:", 8.605, 8.97], ["Das", 8.97, 9.225], ["hat", 9.225, 9.48], ["mir", 9.48, 9.735], ["weh", 9.735, 9.99], ["getan.", 9.99, 10.41], ["Er", 10.59, 10.79], ["weint.", 10.79, 11.21]]}, {"id": "b1", "scene": 2, "text": "Er sagt: Ich bin der schlechteste Mensch der Welt. Sie sagt: Nein!", "start": 11.960000000000003, "end": 16.245000000000005, "words": [["Er", 11.96, 12.16], ["sagt:", 12.16, 12.525], ["Ich", 12.525, 12.78], ["bin", 12.78, 13.035], ["der", 13.035, 13.29], ["schlechteste", 13.29, 14.04], ["Mensch", 14.04, 14.46], ["der", 14.46, 14.715], ["Welt.", 14.715, 15.08], ["Sie", 15.26, 15.515], ["sagt:", 15.515, 15.88], ["Nein!", 15.88, 16.245]]}, {"id": "b3", "scene": 2, "text": "Beim fünften Mal sagt sie: Ist schon gut. Bevor er weint.", "start": 16.965000000000003, "end": 20.899999999999995, "words": [["Beim", 16.965, 17.275], ["fünften", 17.275, 17.75], ["Mal", 17.75, 18.005], ["sagt", 18.005, 18.315], ["sie:", 18.315, 18.625], ["Ist", 18.625, 18.88], ["schon", 18.88, 19.245], ["gut.", 19.245, 19.555], ["Bevor", 19.735, 20.1], ["er", 20.1, 20.3], ["weint.", 20.3, 20.72]]}, {"id": "d1", "scene": 3, "text": "Mama hatte immer Kopfweh, wenn du etwas falsch fandest.", "start": 21.819999999999993, "end": 25.39499999999999, "words": [["Mama", 21.82, 22.13], ["hatte", 22.13, 22.495], ["immer", 22.495, 22.86], ["Kopfweh,", 22.86, 23.39], ["wenn", 23.39, 23.7], ["du", 23.7, 23.9], ["etwas", 23.9, 24.265], ["falsch", 24.265, 24.685], ["fandest.", 24.685, 25.215]]}, {"id": "e1", "scene": 4, "text": "Eigentlich hast du ihn getröstet. Und keiner hat gefragt, wie es dir geht.", "start": 25.96499999999999, "end": 30.904999999999987, "words": [["Eigentlich", 25.965, 26.605], ["hast", 26.605, 26.915], ["du", 26.915, 27.115], ["ihn", 27.115, 27.37], ["getröstet.", 27.37, 28.01], ["Und", 28.19, 28.445], ["keiner", 28.445, 28.865], ["hat", 28.865, 29.12], ["gefragt,", 29.12, 29.65], ["wie", 29.65, 29.905], ["es", 29.905, 30.105], ["dir", 30.105, 30.36], ["geht.", 30.36, 30.725]]}, {"id": "g1", "scene": 5, "text": "Man nennt es Opferrolle. Wer weint, muss nichts erklären.", "start": 31.724999999999987, "end": 35.589999999999996, "words": [["Man", 31.725, 31.98], ["nennt", 31.98, 32.345], ["es", 32.345, 32.545], ["Opferrolle.", 32.545, 33.24], ["Wer", 33.42, 33.675], ["weint,", 33.675, 34.095], ["muss", 34.095, 34.405], ["nichts", 34.405, 34.825], ["erklären.", 34.825, 35.41]]}, {"id": "k1", "scene": 6, "text": "Bist du die, die tröstet? Oder der, der zuerst weint?", "start": 36.309999999999995, "end": 39.63000000000002, "words": [["Bist", 36.31, 36.62], ["du", 36.62, 36.82], ["die,", 36.82, 37.13], ["die", 37.13, 37.385], ["tröstet?", 37.385, 37.915], ["Oder", 37.915, 38.225], ["der,", 38.225, 38.535], ["der", 38.535, 38.79], ["zuerst", 38.79, 39.21], ["weint?", 39.21, 39.63]]}]};
+window.TIMING={
+ "total": 40.68,
+ "segments": [
+  {
+   "id": "h0",
+   "scene": 0,
+   "cap": "Das hast du nie gesagt.",
+   "say": "Das hast du nie gesagt.",
+   "score": 1.0,
+   "asr": "Das hast du nie gesagt.",
+   "emph": [],
+   "start": 0.12,
+   "end": 1.646,
+   "words": [
+    [
+     "Das",
+     0.12,
+     0.26
+    ],
+    [
+     "hast",
+     0.35,
+     0.67
+    ],
+    [
+     "du",
+     0.67,
+     0.86
+    ],
+    [
+     "nie",
+     0.91,
+     1.14
+    ],
+    [
+     "gesagt.",
+     1.15,
+     1.646
+    ]
+   ]
+  },
+  {
+   "id": "h1",
+   "scene": 0,
+   "cap": "Er hat sie verletzt. Fünf Minuten später tröstet sie ihn.",
+   "say": "Er hat sie verletzt. Fünf Minuten später tröstet sie ihn.",
+   "score": 1.0,
+   "asr": "Er hat sie verletzt. Fünf Minuten später tröstet sie ihn.",
+   "emph": [],
+   "start": 2.096,
+   "end": 5.572,
+   "words": [
+    [
+     "Er",
+     2.096,
+     2.156
+    ],
+    [
+     "hat",
+     2.246,
+     2.476
+    ],
+    [
+     "sie",
+     2.486,
+     2.646
+    ],
+    [
+     "verletzt.",
+     2.646,
+     3.196
+    ],
+    [
+     "Fünf",
+     3.366,
+     3.676
+    ],
+    [
+     "Minuten",
+     3.766,
+     4.166
+    ],
+    [
+     "später",
+     4.166,
+     4.566
+    ],
+    [
+     "tröstet",
+     4.566,
+     5.196
+    ],
+    [
+     "sie",
+     5.206,
+     5.436
+    ],
+    [
+     "ihn.",
+     5.446,
+     5.572
+    ]
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "cap": "Das erste Gespräch. Sie sagt: Das hat mir weh getan. Er weint.",
+   "say": "Das erste Gespräch. Sie sagt: Das hat mir weh getan. Er weint.",
+   "score": 1.0,
+   "asr": "Das erste Gespräch, sie sagt, das hat mir wehgetan. Er weint.",
+   "emph": [],
+   "start": 6.372,
+   "end": 10.408,
+   "words": [
+    [
+     "Das",
+     6.442,
+     6.672
+    ],
+    [
+     "erste",
+     6.682,
+     7.152
+    ],
+    [
+     "Gespräch.",
+     7.162,
+     7.659
+    ],
+    [
+     "Sie",
+     7.802,
+     7.962
+    ],
+    [
+     "sagt:",
+     7.962,
+     8.192
+    ],
+    [
+     "Das",
+     8.442,
+     8.602
+    ],
+    [
+     "hat",
+     8.602,
+     8.762
+    ],
+    [
+     "mir",
+     8.762,
+     8.922
+    ],
+    [
+     "weh",
+     8.922,
+     9.152
+    ],
+    [
+     "getan.",
+     9.242,
+     9.552
+    ],
+    [
+     "Er",
+     9.722,
+     9.912
+    ],
+    [
+     "weint.",
+     9.962,
+     10.408
+    ]
+   ]
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "cap": "Er sagt: Ich bin der schlechteste Mensch der Welt. Sie sagt: Nein!",
+   "say": "Er sagt: Ich bin der schlechteste Mensch der Welt. Sie sagt: Nein!",
+   "score": 1.0,
+   "asr": "Er sagt, ich bin der schlechteste Mensch der Welt. Sie sagt, nein.",
+   "emph": [],
+   "start": 11.058,
+   "end": 15.744,
+   "words": [
+    [
+     "Er",
+     11.058,
+     11.118
+    ],
+    [
+     "sagt:",
+     11.288,
+     11.518
+    ],
+    [
+     "Ich",
+     11.848,
+     12.131
+    ],
+    [
+     "bin",
+     12.168,
+     12.398
+    ],
+    [
+     "der",
+     12.408,
+     12.638
+    ],
+    [
+     "schlechteste",
+     12.648,
+     13.368
+    ],
+    [
+     "Mensch",
+     13.368,
+     13.718
+    ],
+    [
+     "der",
+     13.768,
+     13.928
+    ],
+    [
+     "Welt.",
+     13.928,
+     14.185
+    ],
+    [
+     "Sie",
+     14.408,
+     14.638
+    ],
+    [
+     "sagt:",
+     14.648,
+     14.958
+    ],
+    [
+     "Nein!",
+     15.288,
+     15.598
+    ]
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "cap": "Beim fünften Mal sagt sie: Ist schon gut. Bevor er weint.",
+   "say": "Beim fünften Mal sagt sie: Ist schon gut. Bevor er weint.",
+   "score": 1.0,
+   "asr": "Beim fünften Mal sagt sie, ist schon gut, bevor er weint.",
+   "emph": [],
+   "start": 16.344,
+   "end": 20.237,
+   "words": [
+    [
+     "Beim",
+     16.344,
+     16.564
+    ],
+    [
+     "fünften",
+     16.574,
+     17.124
+    ],
+    [
+     "Mal",
+     17.134,
+     17.364
+    ],
+    [
+     "sagt",
+     17.374,
+     17.604
+    ],
+    [
+     "sie:",
+     17.694,
+     17.871
+    ],
+    [
+     "Ist",
+     18.094,
+     18.377
+    ],
+    [
+     "schon",
+     18.414,
+     18.724
+    ],
+    [
+     "gut.",
+     18.734,
+     18.964
+    ],
+    [
+     "Bevor",
+     19.214,
+     19.534
+    ],
+    [
+     "er",
+     19.534,
+     19.724
+    ],
+    [
+     "weint.",
+     19.774,
+     20.164
+    ]
+   ]
+  },
+  {
+   "id": "d1",
+   "scene": 3,
+   "cap": "Mama hatte immer Kopfweh, wenn du etwas falsch fandest.",
+   "say": "Mama hatte immer Kopfweh, wenn du etwas falsch fandest.",
+   "score": 1.0,
+   "asr": "Mama hatte immer Kopf weh, wenn du etwas falsch fandest.",
+   "emph": [],
+   "start": 21.237,
+   "end": 24.249,
+   "words": [
+    [
+     "Mama",
+     21.237,
+     21.617
+    ],
+    [
+     "hatte",
+     21.627,
+     21.867
+    ],
+    [
+     "immer",
+     21.867,
+     22.107
+    ],
+    [
+     "Kopfweh,",
+     22.107,
+     22.737
+    ],
+    [
+     "wenn",
+     22.827,
+     22.987
+    ],
+    [
+     "du",
+     22.987,
+     23.137
+    ],
+    [
+     "etwas",
+     23.147,
+     23.387
+    ],
+    [
+     "falsch",
+     23.387,
+     23.697
+    ],
+    [
+     "fandest.",
+     23.707,
+     24.249
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 4,
+   "cap": "Eigentlich hast du ihn getröstet. Und keiner hat gefragt, wie es dir geht.",
+   "say": "Eigentlich hast du ihn getröstet. Und keiner hat gefragt, wie es dir geht.",
+   "score": 1.0,
+   "asr": "Eigentlich hast du ihn getröstet, und keiner hat gefragt, wie es dir geht.",
+   "emph": [],
+   "start": 24.899,
+   "end": 28.888,
+   "words": [
+    [
+     "Eigentlich",
+     24.899,
+     25.289
+    ],
+    [
+     "hast",
+     25.289,
+     25.529
+    ],
+    [
+     "du",
+     25.529,
+     25.679
+    ],
+    [
+     "ihn",
+     25.689,
+     25.849
+    ],
+    [
+     "getröstet.",
+     25.849,
+     26.639
+    ],
+    [
+     "Und",
+     26.729,
+     26.959
+    ],
+    [
+     "keiner",
+     26.969,
+     27.289
+    ],
+    [
+     "hat",
+     27.289,
+     27.449
+    ],
+    [
+     "gefragt,",
+     27.449,
+     27.879
+    ],
+    [
+     "wie",
+     28.009,
+     28.169
+    ],
+    [
+     "es",
+     28.169,
+     28.319
+    ],
+    [
+     "dir",
+     28.329,
+     28.559
+    ],
+    [
+     "geht.",
+     28.569,
+     28.888
+    ]
+   ]
+  },
+  {
+   "id": "g1",
+   "scene": 5,
+   "cap": "Man nennt es Opferrolle. Wer weint, muss nichts erklären.",
+   "say": "Man nennt es Opferrolle. Wer weint, muss nichts erklären.",
+   "score": 1.0,
+   "asr": "Man nennt es Opferrolle, wer weint, muss nichts erklären.",
+   "emph": [],
+   "start": 29.788,
+   "end": 33.745,
+   "words": [
+    [
+     "Man",
+     29.788,
+     30.061
+    ],
+    [
+     "nennt",
+     30.098,
+     30.408
+    ],
+    [
+     "es",
+     30.498,
+     30.648
+    ],
+    [
+     "Opferrolle.",
+     30.658,
+     31.448
+    ],
+    [
+     "Wer",
+     31.698,
+     31.981
+    ],
+    [
+     "weint,",
+     32.018,
+     32.408
+    ],
+    [
+     "muss",
+     32.658,
+     32.808
+    ],
+    [
+     "nichts",
+     32.898,
+     33.128
+    ],
+    [
+     "erklären.",
+     33.218,
+     33.745
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "scene": 6,
+   "cap": "Bist du die, die tröstet? Oder der, der zuerst weint?",
+   "say": "Bist du die, die tröstet? Oder der, der zuerst weint?",
+   "score": 1.0,
+   "asr": "Bist du die, die tröstet, oder der, der zuerst weint?",
+   "emph": [],
+   "start": 34.545,
+   "end": 38.08,
+   "words": [
+    [
+     "Bist",
+     34.545,
+     34.695
+    ],
+    [
+     "du",
+     34.695,
+     34.885
+    ],
+    [
+     "die,",
+     34.935,
+     35.112
+    ],
+    [
+     "die",
+     35.175,
+     35.335
+    ],
+    [
+     "tröstet?",
+     35.335,
+     36.005
+    ],
+    [
+     "Oder",
+     36.215,
+     36.525
+    ],
+    [
+     "der,",
+     36.535,
+     36.765
+    ],
+    [
+     "der",
+     36.855,
+     37.085
+    ],
+    [
+     "zuerst",
+     37.095,
+     37.575
+    ],
+    [
+     "weint?",
+     37.575,
+     38.045
+    ]
+   ]
+  }
+ ]
+};

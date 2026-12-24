@@ -1,1 +1,602 @@
-window.TIMING={"total": 51.34500000000006, "segments": [{"id": "h1", "scene": 0, "text": "Er verbietet ihr keine einzige Freundin. Am Ende ist trotzdem keine mehr da.", "start": 0.1, "end": 5.1499999999999995, "words": [["Er", 0.1, 0.3], ["verbietet", 0.3, 0.885], ["ihr", 0.885, 1.14], ["keine", 1.14, 1.505], ["einzige", 1.505, 1.98], ["Freundin.", 1.98, 2.565], ["Am", 2.745, 2.945], ["Ende", 2.945, 3.255], ["ist", 3.255, 3.51], ["trotzdem", 3.51, 4.04], ["keine", 4.04, 4.405], ["mehr", 4.405, 4.715], ["da.", 4.715, 4.97]]}, {"id": "a1", "scene": 1, "text": "Fünf sind es am Anfang. Dann sagt er: Lea ist so laut.", "start": 5.869999999999999, "end": 9.675, "words": [["Fünf", 5.87, 6.18], ["sind", 6.18, 6.49], ["es", 6.49, 6.69], ["am", 6.69, 6.89], ["Anfang.", 6.89, 7.365], ["Dann", 7.545, 7.855], ["sagt", 7.855, 8.165], ["er:", 8.165, 8.42], ["Lea", 8.42, 8.675], ["ist", 8.675, 8.93], ["so", 8.93, 9.13], ["laut.", 9.13, 9.495]]}, {"id": "b1", "scene": 2, "text": "Vier. Er sagt: Nina redet schlecht über dich.", "start": 10.245000000000001, "end": 13.415000000000001, "words": [["Vier.", 10.245, 10.61], ["Er", 10.79, 10.99], ["sagt:", 10.99, 11.355], ["Nina", 11.355, 11.665], ["redet", 11.665, 12.03], ["schlecht", 12.03, 12.56], ["über", 12.56, 12.87], ["dich.", 12.87, 13.235]]}, {"id": "b2", "scene": 2, "text": "Zwei. Vor jedem Treffen gibt es Streit. Also sagt sie ab.", "start": 14.135000000000002, "end": 18.249999999999996, "words": [["Zwei.", 14.135, 14.5], ["Vor", 14.68, 14.935], ["jedem", 14.935, 15.3], ["Treffen", 15.3, 15.775], ["gibt", 15.775, 16.085], ["es", 16.085, 16.285], ["Streit.", 16.285, 16.76], ["Also", 16.94, 17.25], ["sagt", 17.25, 17.56], ["sie", 17.56, 17.815], ["ab.", 17.815, 18.07]]}, {"id": "b3", "scene": 2, "text": "Eine. Mira sagt: Der tut dir nicht gut.", "start": 18.819999999999997, "end": 21.659999999999986, "words": [["Eine.", 18.82, 19.185], ["Mira", 19.365, 19.675], ["sagt:", 19.675, 20.04], ["Der", 20.04, 20.295], ["tut", 20.295, 20.55], ["dir", 20.55, 20.805], ["nicht", 20.805, 21.17], ["gut.", 21.17, 21.48]]}, {"id": "b4", "scene": 2, "text": "Er sagt: Die ist nur neidisch. Und Anna glaubt ihm.", "start": 22.479999999999986, "end": 26.04999999999998, "words": [["Er", 22.48, 22.68], ["sagt:", 22.68, 23.045], ["Die", 23.045, 23.3], ["ist", 23.3, 23.555], ["nur", 23.555, 23.81], ["neidisch.", 23.81, 24.395], ["Und", 24.575, 24.83], ["Anna", 24.83, 25.14], ["glaubt", 25.14, 25.56], ["ihm.", 25.56, 25.87]]}, {"id": "d1", "scene": 3, "text": "Als Kind hieß es: Was hier passiert, bleibt hier.", "start": 27.06999999999998, "end": 30.314999999999976, "words": [["Als", 27.07, 27.325], ["Kind", 27.325, 27.635], ["hieß", 27.635, 27.945], ["es:", 27.945, 28.2], ["Was", 28.2, 28.455], ["hier", 28.455, 28.765], ["passiert,", 28.765, 29.35], ["bleibt", 29.35, 29.77], ["hier.", 29.77, 30.135]]}, {"id": "d2", "scene": 3, "text": "Heute wechselst du das Thema, wenn deine Schwester fragt, wie es dir geht.", "start": 30.884999999999977, "end": 35.644999999999996, "words": [["Heute", 30.885, 31.25], ["wechselst", 31.25, 31.835], ["du", 31.835, 32.035], ["das", 32.035, 32.29], ["Thema,", 32.29, 32.71], ["wenn", 32.71, 33.02], ["deine", 33.02, 33.385], ["Schwester", 33.385, 33.97], ["fragt,", 33.97, 34.39], ["wie", 34.39, 34.645], ["es", 34.645, 34.845], ["dir", 34.845, 35.1], ["geht.", 35.1, 35.465]]}, {"id": "g1", "scene": 4, "text": "Das ist Isolation. Er nimmt dir nicht die Freunde. Er nimmt dir die Zeugen.", "start": 36.214999999999996, "end": 41.425000000000026, "words": [["Das", 36.215, 36.47], ["ist", 36.47, 36.725], ["Isolation.", 36.725, 37.365], ["Er", 37.545, 37.745], ["nimmt", 37.745, 38.11], ["dir", 38.11, 38.365], ["nicht", 38.365, 38.73], ["die", 38.73, 38.985], ["Freunde.", 38.985, 39.515], ["Er", 39.695, 39.895], ["nimmt", 39.895, 40.26], ["dir", 40.26, 40.515], ["die", 40.515, 40.77], ["Zeugen.", 40.77, 41.245]]}, {"id": "e1", "scene": 5, "text": "Eigentlich hatte er keine Angst vor deinen Freundinnen. Nur vor ihren Augen.", "start": 42.245000000000026, "end": 47.26000000000005, "words": [["Eigentlich", 42.245, 42.885], ["hatte", 42.885, 43.25], ["er", 43.25, 43.45], ["keine", 43.45, 43.815], ["Angst", 43.815, 44.18], ["vor", 44.18, 44.435], ["deinen", 44.435, 44.855], ["Freundinnen.", 44.855, 45.605], ["Nur", 45.785, 46.04], ["vor", 46.04, 46.295], ["ihren", 46.295, 46.66], ["Augen.", 46.66, 47.08]]}, {"id": "k1", "scene": 6, "text": "Welche Mira hat dich damals gewarnt?", "start": 48.08000000000005, "end": 50.32500000000006, "words": [["Welche", 48.08, 48.5], ["Mira", 48.5, 48.81], ["hat", 48.81, 49.065], ["dich", 49.065, 49.375], ["damals", 49.375, 49.795], ["gewarnt?", 49.795, 50.325]]}]};
+window.TIMING={
+ "total": 41.678,
+ "segments": [
+  {
+   "id": "h0",
+   "scene": 0,
+   "cap": "Das hast du nie gesagt.",
+   "say": "Das hast du nie gesagt.",
+   "score": 1.0,
+   "asr": "Das hast du nie gesagt.",
+   "emph": [],
+   "start": 0.12,
+   "end": 1.646,
+   "words": [
+    [
+     "Das",
+     0.12,
+     0.26
+    ],
+    [
+     "hast",
+     0.35,
+     0.67
+    ],
+    [
+     "du",
+     0.67,
+     0.86
+    ],
+    [
+     "nie",
+     0.91,
+     1.14
+    ],
+    [
+     "gesagt.",
+     1.15,
+     1.646
+    ]
+   ]
+  },
+  {
+   "id": "h1",
+   "scene": 0,
+   "cap": "Er verbietet ihr keine einzige Freundin. Am Ende ist trotzdem keine mehr da.",
+   "say": "Er verbietet ihr keine einzige Freundin. Am Ende ist trotzdem keine mehr da.",
+   "score": 1.0,
+   "asr": "Er verbietet ihr keine einzige Freundin, am Ende ist trotzdem keine mehr da.",
+   "emph": [],
+   "start": 2.096,
+   "end": 6.702,
+   "words": [
+    [
+     "Er",
+     2.096,
+     2.156
+    ],
+    [
+     "verbietet",
+     2.166,
+     2.716
+    ],
+    [
+     "ihr",
+     2.726,
+     2.956
+    ],
+    [
+     "keine",
+     2.966,
+     3.206
+    ],
+    [
+     "einzige",
+     3.206,
+     3.686
+    ],
+    [
+     "Freundin.",
+     3.686,
+     4.156
+    ],
+    [
+     "Am",
+     4.326,
+     4.476
+    ],
+    [
+     "Ende",
+     4.486,
+     4.836
+    ],
+    [
+     "ist",
+     4.886,
+     5.116
+    ],
+    [
+     "trotzdem",
+     5.126,
+     5.716
+    ],
+    [
+     "keine",
+     5.766,
+     6.086
+    ],
+    [
+     "mehr",
+     6.086,
+     6.396
+    ],
+    [
+     "da.",
+     6.406,
+     6.636
+    ]
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "cap": "Fünf sind es am Anfang. Dann sagt er: Lea ist so laut.",
+   "say": "Fünf sind es am Anfang. Dann sagt er: Lea ist so laut.",
+   "score": 1.0,
+   "asr": "Fünf sind es am Anfang. Dann sagt er, Lea ist so laut.",
+   "emph": [],
+   "start": 7.502,
+   "end": 12.234,
+   "words": [
+    [
+     "Fünf",
+     7.502,
+     7.802
+    ],
+    [
+     "sind",
+     7.972,
+     8.212
+    ],
+    [
+     "es",
+     8.212,
+     8.402
+    ],
+    [
+     "am",
+     8.452,
+     8.602
+    ],
+    [
+     "Anfang.",
+     8.612,
+     9.295
+    ],
+    [
+     "Dann",
+     9.572,
+     9.962
+    ],
+    [
+     "sagt",
+     9.972,
+     10.202
+    ],
+    [
+     "er:",
+     10.292,
+     10.482
+    ],
+    [
+     "Lea",
+     10.852,
+     11.162
+    ],
+    [
+     "ist",
+     11.332,
+     11.615
+    ],
+    [
+     "so",
+     11.652,
+     11.802
+    ],
+    [
+     "laut.",
+     11.812,
+     12.234
+    ]
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "cap": "Zwei. Vor jedem Treffen gibt es Streit. Also sagt sie ab.",
+   "say": "Zwei. Vor jedem Treffen gibt es Streit. Also sagt sie ab.",
+   "score": 1.0,
+   "asr": "2. Vor jedem Treffen gibt es Streit, also sagt sie ab.",
+   "emph": [],
+   "start": 12.884,
+   "end": 16.629,
+   "words": [
+    [
+     "Zwei.",
+     13.034,
+     13.284
+    ],
+    [
+     "Vor",
+     13.434,
+     13.664
+    ],
+    [
+     "jedem",
+     13.674,
+     13.984
+    ],
+    [
+     "Treffen",
+     13.994,
+     14.394
+    ],
+    [
+     "gibt",
+     14.394,
+     14.634
+    ],
+    [
+     "es",
+     14.634,
+     14.784
+    ],
+    [
+     "Streit.",
+     14.794,
+     15.184
+    ],
+    [
+     "Also",
+     15.434,
+     15.744
+    ],
+    [
+     "sagt",
+     15.754,
+     16.064
+    ],
+    [
+     "sie",
+     16.154,
+     16.384
+    ],
+    [
+     "ab.",
+     16.394,
+     16.584
+    ]
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "cap": "Eine. Mira sagt: Der tut dir nicht gut.",
+   "say": "Eine. Mira sagt: Der tut dir nicht gut.",
+   "score": 0.966,
+   "asr": "Eine, Mera sagt, der tut dir nicht gut.",
+   "emph": [],
+   "start": 17.079,
+   "end": 19.929,
+   "words": [
+    [
+     "Eine.",
+     17.079,
+     17.379
+    ],
+    [
+     "Mira",
+     17.629,
+     18.152
+    ],
+    [
+     "sagt:",
+     18.189,
+     18.419
+    ],
+    [
+     "Der",
+     18.669,
+     18.899
+    ],
+    [
+     "tut",
+     18.909,
+     19.139
+    ],
+    [
+     "dir",
+     19.149,
+     19.379
+    ],
+    [
+     "nicht",
+     19.389,
+     19.629
+    ],
+    [
+     "gut.",
+     19.629,
+     19.912
+    ]
+   ]
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "cap": "Er sagt: Die ist nur neidisch. Und Anna glaubt ihm.",
+   "say": "Er sagt: Die ist nur neidisch. Und Anna glaubt ihm.",
+   "score": 1.0,
+   "asr": "Er sagt, die ist nur neidisch, und Anna glaubt ihm.",
+   "emph": [],
+   "start": 20.629,
+   "end": 24.101,
+   "words": [
+    [
+     "Er",
+     20.629,
+     20.689
+    ],
+    [
+     "sagt:",
+     20.699,
+     21.249
+    ],
+    [
+     "Die",
+     21.339,
+     21.569
+    ],
+    [
+     "ist",
+     21.579,
+     21.739
+    ],
+    [
+     "nur",
+     21.739,
+     21.969
+    ],
+    [
+     "neidisch.",
+     21.979,
+     22.649
+    ],
+    [
+     "Und",
+     22.699,
+     22.929
+    ],
+    [
+     "Anna",
+     22.939,
+     23.369
+    ],
+    [
+     "glaubt",
+     23.419,
+     23.809
+    ],
+    [
+     "ihm.",
+     23.899,
+     24.101
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 3,
+   "cap": "Eigentlich hatte er keine Angst vor deinen Freundinnen. Nur vor ihren Augen.",
+   "say": "Eigentlich hatte er keine Angst vor deinen Freundinnen. Nur vor ihren Augen.",
+   "score": 1.0,
+   "asr": "Eigentlich hatte er keine Angst vor deinen Freundinnen, nur vor ihren Augen.",
+   "emph": [],
+   "start": 25.201,
+   "end": 29.096,
+   "words": [
+    [
+     "Eigentlich",
+     25.201,
+     25.671
+    ],
+    [
+     "hatte",
+     25.671,
+     25.991
+    ],
+    [
+     "er",
+     25.991,
+     26.141
+    ],
+    [
+     "keine",
+     26.151,
+     26.391
+    ],
+    [
+     "Angst",
+     26.391,
+     26.711
+    ],
+    [
+     "vor",
+     26.711,
+     26.871
+    ],
+    [
+     "deinen",
+     26.871,
+     27.111
+    ],
+    [
+     "Freundinnen.",
+     27.111,
+     27.688
+    ],
+    [
+     "Nur",
+     27.911,
+     28.141
+    ],
+    [
+     "vor",
+     28.151,
+     28.381
+    ],
+    [
+     "ihren",
+     28.391,
+     28.631
+    ],
+    [
+     "Augen.",
+     28.631,
+     29.096
+    ]
+   ]
+  },
+  {
+   "id": "g1",
+   "scene": 4,
+   "cap": "Das ist Isolation. Er nimmt dir nicht die Freunde. Er nimmt dir die Zeugen.",
+   "say": "Das ist Isolation. Er nimmt dir nicht die Freunde. Er nimmt dir die Zeugen.",
+   "score": 1.0,
+   "asr": "Das ist Isolation. Er nimmt dir nicht die Freunde, er nimmt dir die Zeugen.",
+   "emph": [],
+   "start": 29.996,
+   "end": 34.626,
+   "words": [
+    [
+     "Das",
+     29.996,
+     30.243
+    ],
+    [
+     "ist",
+     30.386,
+     30.669
+    ],
+    [
+     "Isolation.",
+     30.706,
+     31.528
+    ],
+    [
+     "Er",
+     31.746,
+     31.936
+    ],
+    [
+     "nimmt",
+     31.986,
+     32.296
+    ],
+    [
+     "dir",
+     32.306,
+     32.466
+    ],
+    [
+     "nicht",
+     32.466,
+     32.626
+    ],
+    [
+     "die",
+     32.626,
+     32.706
+    ],
+    [
+     "Freunde.",
+     32.706,
+     33.196
+    ],
+    [
+     "Er",
+     33.346,
+     33.496
+    ],
+    [
+     "nimmt",
+     33.506,
+     33.816
+    ],
+    [
+     "dir",
+     33.826,
+     33.986
+    ],
+    [
+     "die",
+     33.986,
+     34.146
+    ],
+    [
+     "Zeugen.",
+     34.146,
+     34.627
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "scene": 5,
+   "cap": "Bist du die, die geblieben ist? Oder Mira, die gewarnt hat?",
+   "say": "Bist du die, die geblieben ist? Oder Mira, die gewarnt hat?",
+   "score": 1.0,
+   "asr": "Bist du die, die geblieben ist, oder Mira, die gewarnt hat?",
+   "emph": [],
+   "start": 35.526,
+   "end": 39.078,
+   "words": [
+    [
+     "Bist",
+     35.526,
+     35.756
+    ],
+    [
+     "du",
+     35.756,
+     35.946
+    ],
+    [
+     "die,",
+     35.996,
+     36.173
+    ],
+    [
+     "die",
+     36.236,
+     36.396
+    ],
+    [
+     "geblieben",
+     36.396,
+     36.866
+    ],
+    [
+     "ist?",
+     36.876,
+     37.106
+    ],
+    [
+     "Oder",
+     37.276,
+     37.586
+    ],
+    [
+     "Mira,",
+     37.596,
+     38.013
+    ],
+    [
+     "die",
+     38.156,
+     38.386
+    ],
+    [
+     "gewarnt",
+     38.396,
+     38.866
+    ],
+    [
+     "hat?",
+     38.956,
+     39.078
+    ]
+   ]
+  }
+ ]
+};
