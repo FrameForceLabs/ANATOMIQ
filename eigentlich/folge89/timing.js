@@ -1,1 +1,804 @@
-window.TIMING={"total": 57.17500000000009, "segments": [{"id": "h1", "scene": 0, "text": "Ein Kind will den Igel retten. Das bringt ihn fast um.", "start": 0.1, "end": 3.87, "words": [["Ein", 0.1, 0.355], ["Kind", 0.355, 0.665], ["will", 0.665, 0.975], ["den", 0.975, 1.23], ["Igel", 1.23, 1.54], ["retten.", 1.54, 2.015], ["Das", 2.195, 2.45], ["bringt", 2.45, 2.87], ["ihn", 2.87, 3.125], ["fast", 3.125, 3.435], ["um.", 3.435, 3.69]]}, {"id": "a1", "scene": 1, "text": "Der Igel schläft. Sein Herz schlägt fünfmal in der Minute.", "start": 4.49, "end": 8.444999999999999, "words": [["Der", 4.49, 4.745], ["Igel", 4.745, 5.055], ["schläft.", 5.055, 5.585], ["Sein", 5.765, 6.075], ["Herz", 6.075, 6.385], ["schlägt", 6.385, 6.86], ["fünfmal", 6.86, 7.335], ["in", 7.335, 7.535], ["der", 7.535, 7.79], ["Minute.", 7.79, 8.265]]}, {"id": "a2", "scene": 1, "text": "Das ist echt. So kommt er durch den Winter.", "start": 9.014999999999999, "end": 12.11, "words": [["Das", 9.015, 9.27], ["ist", 9.27, 9.525], ["echt.", 9.525, 9.89], ["So", 10.07, 10.27], ["kommt", 10.27, 10.635], ["er", 10.635, 10.835], ["durch", 10.835, 11.2], ["den", 11.2, 11.455], ["Winter.", 11.455, 11.93]]}, {"id": "b1", "scene": 2, "text": "Da findet ihn ein Kind. Er ist ja ganz kalt!", "start": 12.68, "end": 15.685, "words": [["Da", 12.68, 12.88], ["findet", 12.88, 13.3], ["ihn", 13.3, 13.555], ["ein", 13.555, 13.81], ["Kind.", 13.81, 14.175], ["Er", 14.355, 14.555], ["ist", 14.555, 14.81], ["ja", 14.81, 15.01], ["ganz", 15.01, 15.32], ["kalt!", 15.32, 15.685]]}, {"id": "b2", "scene": 2, "text": "Es hebt ihn hoch. Zwanzig Schläge. Fünfzig.", "start": 16.255, "end": 19.46, "words": [["Es", 16.255, 16.455], ["hebt", 16.455, 16.765], ["ihn", 16.765, 17.02], ["hoch.", 17.02, 17.385], ["Zwanzig", 17.565, 18.04], ["Schläge.", 18.04, 18.57], ["Fünfzig.", 18.75, 19.28]]}, {"id": "b3", "scene": 2, "text": "Es trägt ihn ins Warme. Hundert. Zweihundert. Er ist wach.", "start": 20.03, "end": 24.345, "words": [["Es", 20.03, 20.23], ["trägt", 20.23, 20.595], ["ihn", 20.595, 20.85], ["ins", 20.85, 21.105], ["Warme.", 21.105, 21.525], ["Hundert.", 21.705, 22.235], ["Zweihundert.", 22.415, 23.165], ["Er", 23.345, 23.545], ["ist", 23.545, 23.8], ["wach.", 23.8, 24.165]]}, {"id": "b4", "scene": 2, "text": "Dabei verbrennt er das Fett, das bis März reichen sollte.", "start": 24.915, "end": 28.634999999999994, "words": [["Dabei", 24.915, 25.28], ["verbrennt", 25.28, 25.865], ["er", 25.865, 26.065], ["das", 26.065, 26.32], ["Fett,", 26.32, 26.685], ["das", 26.685, 26.94], ["bis", 26.94, 27.195], ["März", 27.195, 27.505], ["reichen", 27.505, 27.98], ["sollte.", 27.98, 28.455]]}, {"id": "c1", "scene": 3, "text": "Die Oma bringt ihn zurück. Und legt das Laub wieder über ihn.", "start": 29.454999999999995, "end": 33.645, "words": [["Die", 29.455, 29.71], ["Oma", 29.71, 29.965], ["bringt", 29.965, 30.385], ["ihn", 30.385, 30.64], ["zurück.", 30.64, 31.115], ["Und", 31.295, 31.55], ["legt", 31.55, 31.86], ["das", 31.86, 32.115], ["Laub", 32.115, 32.425], ["wieder", 32.425, 32.845], ["über", 32.845, 33.155], ["ihn.", 33.155, 33.465]]}, {"id": "d1", "scene": 4, "text": "Deine Freundin meldet sich nicht. Sie schreibt: Ich brauche Ruhe.", "start": 34.365, "end": 38.70500000000002, "words": [["Deine", 34.365, 34.73], ["Freundin", 34.73, 35.26], ["meldet", 35.26, 35.68], ["sich", 35.68, 35.99], ["nicht.", 35.99, 36.41], ["Sie", 36.59, 36.845], ["schreibt:", 36.845, 37.43], ["Ich", 37.43, 37.685], ["brauche", 37.685, 38.16], ["Ruhe.", 38.16, 38.525]]}, {"id": "d2", "scene": 4, "text": "Du klingelst trotzdem. Mit Kuchen. Du willst sie aufmuntern.", "start": 39.27500000000002, "end": 43.485000000000035, "words": [["Du", 39.275, 39.475], ["klingelst", 39.475, 40.06], ["trotzdem.", 40.06, 40.645], ["Mit", 40.825, 41.08], ["Kuchen.", 41.08, 41.555], ["Du", 41.735, 41.935], ["willst", 41.935, 42.355], ["sie", 42.355, 42.61], ["aufmuntern.", 42.61, 43.305]]}, {"id": "d3", "scene": 4, "text": "Sie macht auf und lächelt. Danach ist sie noch müder.", "start": 44.055000000000035, "end": 47.735000000000056, "words": [["Sie", 44.055, 44.31], ["macht", 44.31, 44.675], ["auf", 44.675, 44.93], ["und", 44.93, 45.185], ["lächelt.", 45.185, 45.715], ["Danach", 45.895, 46.315], ["ist", 46.315, 46.57], ["sie", 46.57, 46.825], ["noch", 46.825, 47.135], ["müder.", 47.135, 47.555]]}, {"id": "e1", "scene": 5, "text": "Eigentlich hätte sie nur jemanden gebraucht, der das Laub zurücklegt.", "start": 48.455000000000055, "end": 52.83500000000007, "words": [["Eigentlich", 48.455, 49.095], ["hätte", 49.095, 49.46], ["sie", 49.46, 49.715], ["nur", 49.715, 49.97], ["jemanden", 49.97, 50.5], ["gebraucht,", 50.5, 51.14], ["der", 51.14, 51.395], ["das", 51.395, 51.65], ["Laub", 51.65, 51.96], ["zurücklegt.", 51.96, 52.655]]}, {"id": "k1", "scene": 6, "text": "Wem reicht heute ein einfaches: Ich bin da?", "start": 53.55500000000007, "end": 56.25500000000009, "words": [["Wem", 53.555, 53.81], ["reicht", 53.81, 54.23], ["heute", 54.23, 54.595], ["ein", 54.595, 54.85], ["einfaches:", 54.85, 55.49], ["Ich", 55.49, 55.745], ["bin", 55.745, 56.0], ["da?", 56.0, 56.255]]}]};
+window.TIMING={
+ "total": 53.969,
+ "segments": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "cap": "Ein Kind will den Igel retten. Das bringt ihn fast um.",
+   "say": "Ein Kind will den Igel retten. Das bringt ihn fast um.",
+   "score": 1.0,
+   "asr": "Ein Kind will den Igel retten, das bringt ihn fast um.",
+   "emph": [],
+   "start": 0.12,
+   "end": 3.289,
+   "words": [
+    [
+     "Ein",
+     0.12,
+     0.207
+    ],
+    [
+     "Kind",
+     0.27,
+     0.58
+    ],
+    [
+     "will",
+     0.59,
+     0.83
+    ],
+    [
+     "den",
+     0.83,
+     0.99
+    ],
+    [
+     "Igel",
+     0.99,
+     1.38
+    ],
+    [
+     "retten.",
+     1.39,
+     1.807
+    ],
+    [
+     "Das",
+     1.95,
+     2.18
+    ],
+    [
+     "bringt",
+     2.19,
+     2.5
+    ],
+    [
+     "ihn",
+     2.59,
+     2.75
+    ],
+    [
+     "fast",
+     2.75,
+     3.06
+    ],
+    [
+     "um.",
+     3.07,
+     3.26
+    ]
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "cap": "Der Igel schläft. Sein Herz schlägt fünfmal in der Minute.",
+   "say": "Der Igel schläft. Sein Herz schlägt fünfmal in der Minute.",
+   "score": 1.0,
+   "asr": "Der Igel schläft, sein Herz schlägt fünfmal in der Minute.",
+   "emph": [],
+   "start": 3.989,
+   "end": 7.323,
+   "words": [
+    [
+     "Der",
+     3.989,
+     4.049
+    ],
+    [
+     "Igel",
+     4.059,
+     4.449
+    ],
+    [
+     "schläft.",
+     4.459,
+     4.929
+    ],
+    [
+     "Sein",
+     5.099,
+     5.339
+    ],
+    [
+     "Herz",
+     5.339,
+     5.569
+    ],
+    [
+     "schlägt",
+     5.659,
+     6.129
+    ],
+    [
+     "fünfmal",
+     6.139,
+     6.619
+    ],
+    [
+     "in",
+     6.619,
+     6.769
+    ],
+    [
+     "der",
+     6.779,
+     6.939
+    ],
+    [
+     "Minute.",
+     6.939,
+     7.323
+    ]
+   ]
+  },
+  {
+   "id": "a2",
+   "scene": 1,
+   "cap": "Das ist echt. So kommt er durch den Winter.",
+   "say": "Das ist echt. So kommt er durch den Winter.",
+   "score": 1.0,
+   "asr": "Das ist echt. So kommt er durch den Winter.",
+   "emph": [],
+   "start": 7.773,
+   "end": 11.457,
+   "words": [
+    [
+     "Das",
+     7.843,
+     8.126
+    ],
+    [
+     "ist",
+     8.163,
+     8.446
+    ],
+    [
+     "echt.",
+     8.483,
+     9.333
+    ],
+    [
+     "So",
+     9.843,
+     10.073
+    ],
+    [
+     "kommt",
+     10.163,
+     10.473
+    ],
+    [
+     "er",
+     10.483,
+     10.633
+    ],
+    [
+     "durch",
+     10.643,
+     10.883
+    ],
+    [
+     "den",
+     10.883,
+     11.043
+    ],
+    [
+     "Winter.",
+     11.043,
+     11.457
+    ]
+   ]
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "cap": "Da findet ihn ein Kind. Er ist ja ganz kalt!",
+   "say": "Da findet ihn ein Kind. Er ist ja ganz kalt!",
+   "score": 1.0,
+   "asr": "Da findet ihn ein Kind. Er ist ja ganz kalt.",
+   "emph": [],
+   "start": 12.107,
+   "end": 15.069,
+   "words": [
+    [
+     "Da",
+     12.107,
+     12.207
+    ],
+    [
+     "findet",
+     12.257,
+     12.647
+    ],
+    [
+     "ihn",
+     12.657,
+     12.887
+    ],
+    [
+     "ein",
+     12.897,
+     13.057
+    ],
+    [
+     "Kind.",
+     13.057,
+     13.474
+    ],
+    [
+     "Er",
+     13.697,
+     13.887
+    ],
+    [
+     "ist",
+     13.937,
+     14.167
+    ],
+    [
+     "ja",
+     14.177,
+     14.327
+    ],
+    [
+     "ganz",
+     14.337,
+     14.487
+    ],
+    [
+     "kalt!",
+     14.577,
+     15.069
+    ]
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "cap": "Es hebt ihn hoch. Zwanzig Schläge. Fünfzig.",
+   "say": "Es hebt ihn hoch. Zwanzig Schläge. Fünfzig.",
+   "score": 1.0,
+   "asr": "Es hebt ihn hoch, 20 Schläge, 50.",
+   "emph": [],
+   "start": 15.519,
+   "end": 18.585,
+   "words": [
+    [
+     "Es",
+     15.519,
+     15.579
+    ],
+    [
+     "hebt",
+     15.669,
+     15.979
+    ],
+    [
+     "ihn",
+     16.149,
+     16.309
+    ],
+    [
+     "hoch.",
+     16.309,
+     16.539
+    ],
+    [
+     "Zwanzig",
+     16.869,
+     17.099
+    ],
+    [
+     "Schläge.",
+     17.269,
+     17.699
+    ],
+    [
+     "Fünfzig.",
+     18.069,
+     18.319
+    ]
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "cap": "Es trägt ihn ins Warme. Hundert. Zweihundert. Er ist wach.",
+   "say": "Es trägt ihn ins Warme. Hundert. Zweihundert. Er ist wach.",
+   "score": 0.968,
+   "asr": "Es trägt ihn ins Warme. 100, 200, er ist wach.",
+   "emph": [],
+   "start": 19.035,
+   "end": 22.749,
+   "words": [
+    [
+     "Es",
+     19.035,
+     19.095
+    ],
+    [
+     "trägt",
+     19.185,
+     19.575
+    ],
+    [
+     "ihn",
+     19.585,
+     19.745
+    ],
+    [
+     "ins",
+     19.745,
+     19.975
+    ],
+    [
+     "Warme.",
+     19.985,
+     20.375
+    ],
+    [
+     "Hundert.",
+     20.665,
+     20.855
+    ],
+    [
+     "Zweihundert.",
+     21.265,
+     21.655
+    ],
+    [
+     "Er",
+     21.985,
+     22.135
+    ],
+    [
+     "ist",
+     22.145,
+     22.375
+    ],
+    [
+     "wach.",
+     22.385,
+     22.735
+    ]
+   ]
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "cap": "Dabei verbrennt er das Fett, das bis März reichen sollte.",
+   "say": "Dabei verbrennt er das Fett, das bis März reichen sollte.",
+   "score": 1.0,
+   "asr": "Dabei verbrennt er das Fett, das bis März reichen sollte.",
+   "emph": [],
+   "start": 23.199,
+   "end": 26.373,
+   "words": [
+    [
+     "Dabei",
+     23.199,
+     23.339
+    ],
+    [
+     "verbrennt",
+     23.429,
+     24.059
+    ],
+    [
+     "er",
+     24.069,
+     24.219
+    ],
+    [
+     "das",
+     24.229,
+     24.389
+    ],
+    [
+     "Fett,",
+     24.389,
+     24.726
+    ],
+    [
+     "das",
+     24.789,
+     24.949
+    ],
+    [
+     "bis",
+     24.949,
+     25.179
+    ],
+    [
+     "März",
+     25.189,
+     25.499
+    ],
+    [
+     "reichen",
+     25.589,
+     25.979
+    ],
+    [
+     "sollte.",
+     25.989,
+     26.373
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "scene": 3,
+   "cap": "Die Oma bringt ihn zurück. Und legt das Laub wieder über ihn.",
+   "say": "Die Oma bringt ihn zurück. Und legt das Laub wieder über ihn.",
+   "score": 1.0,
+   "asr": "Die Oma bringt ihn zurück und legt das Laub wieder über ihn.",
+   "emph": [],
+   "start": 27.273,
+   "end": 30.565,
+   "words": [
+    [
+     "Die",
+     27.273,
+     27.333
+    ],
+    [
+     "Oma",
+     27.343,
+     27.813
+    ],
+    [
+     "bringt",
+     27.823,
+     28.053
+    ],
+    [
+     "ihn",
+     28.143,
+     28.303
+    ],
+    [
+     "zurück.",
+     28.303,
+     28.703
+    ],
+    [
+     "Und",
+     28.703,
+     28.933
+    ],
+    [
+     "legt",
+     28.943,
+     29.173
+    ],
+    [
+     "das",
+     29.183,
+     29.343
+    ],
+    [
+     "Laub",
+     29.343,
+     29.733
+    ],
+    [
+     "wieder",
+     29.823,
+     30.133
+    ],
+    [
+     "über",
+     30.143,
+     30.383
+    ],
+    [
+     "ihn.",
+     30.383,
+     30.565
+    ]
+   ]
+  },
+  {
+   "id": "d1",
+   "scene": 4,
+   "cap": "Deine Freundin meldet sich nicht. Sie schreibt: Ich brauche Ruhe.",
+   "say": "Deine Freundin meldet sich nicht. Sie schreibt: Ich brauche Ruhe.",
+   "score": 1.0,
+   "asr": "Deine Freundin meldet sich nicht, sie schreibt, ich brauche Ruhe.",
+   "emph": [],
+   "start": 31.365,
+   "end": 35.122,
+   "words": [
+    [
+     "Deine",
+     31.365,
+     31.595
+    ],
+    [
+     "Freundin",
+     31.595,
+     32.105
+    ],
+    [
+     "meldet",
+     32.155,
+     32.625
+    ],
+    [
+     "sich",
+     32.635,
+     32.795
+    ],
+    [
+     "nicht.",
+     32.795,
+     33.057
+    ],
+    [
+     "Sie",
+     33.275,
+     33.435
+    ],
+    [
+     "schreibt:",
+     33.435,
+     33.852
+    ],
+    [
+     "Ich",
+     34.075,
+     34.235
+    ],
+    [
+     "brauche",
+     34.235,
+     34.715
+    ],
+    [
+     "Ruhe.",
+     34.715,
+     35.122
+    ]
+   ]
+  },
+  {
+   "id": "d2",
+   "scene": 4,
+   "cap": "Du klingelst trotzdem. Mit Kuchen. Du willst sie aufmuntern.",
+   "say": "Du klingelst trotzdem. Mit Kuchen. Du willst sie aufmuntern.",
+   "score": 1.0,
+   "asr": "Du klingelst trotzdem. Mit Kuchen. Du willst sie aufmuntern.",
+   "emph": [],
+   "start": 35.572,
+   "end": 39.89,
+   "words": [
+    [
+     "Du",
+     35.572,
+     35.672
+    ],
+    [
+     "klingelst",
+     35.722,
+     36.432
+    ],
+    [
+     "trotzdem.",
+     36.442,
+     36.952
+    ],
+    [
+     "Mit",
+     37.162,
+     37.445
+    ],
+    [
+     "Kuchen.",
+     37.482,
+     38.032
+    ],
+    [
+     "Du",
+     38.282,
+     38.472
+    ],
+    [
+     "willst",
+     38.522,
+     38.912
+    ],
+    [
+     "sie",
+     38.922,
+     39.082
+    ],
+    [
+     "aufmuntern.",
+     39.082,
+     39.89
+    ]
+   ]
+  },
+  {
+   "id": "d3",
+   "scene": 4,
+   "cap": "Sie macht auf und lächelt. Danach ist sie noch müder.",
+   "say": "Sie macht auf und lächelt. Danach ist sie noch müder.",
+   "score": 1.0,
+   "asr": "Sie macht auf und lächelt, danach ist sie noch müder.",
+   "emph": [],
+   "start": 40.34,
+   "end": 43.687,
+   "words": [
+    [
+     "Sie",
+     40.34,
+     40.613
+    ],
+    [
+     "macht",
+     40.65,
+     40.97
+    ],
+    [
+     "auf",
+     40.97,
+     41.2
+    ],
+    [
+     "und",
+     41.21,
+     41.44
+    ],
+    [
+     "lächelt.",
+     41.45,
+     42.027
+    ],
+    [
+     "Danach",
+     42.17,
+     42.64
+    ],
+    [
+     "ist",
+     42.65,
+     42.88
+    ],
+    [
+     "sie",
+     42.89,
+     43.05
+    ],
+    [
+     "noch",
+     43.05,
+     43.21
+    ],
+    [
+     "müder.",
+     43.21,
+     43.687
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 5,
+   "cap": "Eigentlich hätte sie nur jemanden gebraucht, der das Laub zurücklegt.",
+   "say": "Eigentlich hätte sie nur jemanden gebraucht, der das Laub zurücklegt.",
+   "score": 1.0,
+   "asr": "Eigentlich hätte sie nur jemanden gebraucht, der das Laub zurücklegt.",
+   "emph": [],
+   "start": 44.487,
+   "end": 47.927,
+   "words": [
+    [
+     "Eigentlich",
+     44.487,
+     44.957
+    ],
+    [
+     "hätte",
+     44.957,
+     45.267
+    ],
+    [
+     "sie",
+     45.277,
+     45.437
+    ],
+    [
+     "nur",
+     45.437,
+     45.597
+    ],
+    [
+     "jemanden",
+     45.597,
+     46.077
+    ],
+    [
+     "gebraucht,",
+     46.077,
+     46.44
+    ],
+    [
+     "der",
+     46.477,
+     46.637
+    ],
+    [
+     "das",
+     46.637,
+     46.797
+    ],
+    [
+     "Laub",
+     46.797,
+     47.107
+    ],
+    [
+     "zurücklegt.",
+     47.197,
+     47.928
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "scene": 6,
+   "cap": "Wem reicht heute ein einfaches: Ich bin da?",
+   "say": "Wem reicht heute ein einfaches: Ich bin da?",
+   "score": 1.0,
+   "asr": "Wem reicht heute ein einfaches? Ich bin da?",
+   "emph": [],
+   "start": 48.727,
+   "end": 51.369,
+   "words": [
+    [
+     "Wem",
+     48.727,
+     48.947
+    ],
+    [
+     "reicht",
+     48.957,
+     49.357
+    ],
+    [
+     "heute",
+     49.357,
+     49.667
+    ],
+    [
+     "ein",
+     49.677,
+     49.837
+    ],
+    [
+     "einfaches:",
+     49.837,
+     50.347
+    ],
+    [
+     "Ich",
+     50.557,
+     50.787
+    ],
+    [
+     "bin",
+     50.797,
+     51.027
+    ],
+    [
+     "da?",
+     51.037,
+     51.187
+    ]
+   ]
+  }
+ ]
+};
