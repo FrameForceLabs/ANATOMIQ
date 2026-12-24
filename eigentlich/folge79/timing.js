@@ -1,1 +1,782 @@
-window.TIMING={"total": 54.49000000000009, "segments": [{"id": "h1", "scene": 0, "text": "Das Auto rast auf das Reh zu. Es bleibt einfach stehen.", "start": 0.1, "end": 3.925, "words": [["Das", 0.1, 0.355], ["Auto", 0.355, 0.665], ["rast", 0.665, 0.975], ["auf", 0.975, 1.23], ["das", 1.23, 1.485], ["Reh", 1.485, 1.74], ["zu.", 1.74, 1.995], ["Es", 2.175, 2.375], ["bleibt", 2.375, 2.795], ["einfach", 2.795, 3.27], ["stehen.", 3.27, 3.745]]}, {"id": "a1", "scene": 1, "text": "Das ist echt. Nachts sind Rehaugen ganz weit offen.", "start": 4.545, "end": 8.079999999999998, "words": [["Das", 4.545, 4.8], ["ist", 4.8, 5.055], ["echt.", 5.055, 5.42], ["Nachts", 5.6, 6.02], ["sind", 6.02, 6.33], ["Rehaugen", 6.33, 6.86], ["ganz", 6.86, 7.17], ["weit", 7.17, 7.48], ["offen.", 7.48, 7.9]]}, {"id": "a2", "scene": 1, "text": "Im Dunkeln sehen sie damit fast alles.", "start": 8.649999999999999, "end": 11.219999999999999, "words": [["Im", 8.65, 8.85], ["Dunkeln", 8.85, 9.325], ["sehen", 9.325, 9.69], ["sie", 9.69, 9.945], ["damit", 9.945, 10.31], ["fast", 10.31, 10.62], ["alles.", 10.62, 11.04]]}, {"id": "b1", "scene": 2, "text": "Hundert Meter. Zwei Lichter tauchen auf. Viel zu hell.", "start": 11.79, "end": 15.669999999999998, "words": [["Hundert", 11.79, 12.265], ["Meter.", 12.265, 12.685], ["Zwei", 12.865, 13.175], ["Lichter", 13.175, 13.65], ["tauchen", 13.65, 14.125], ["auf.", 14.125, 14.435], ["Viel", 14.615, 14.925], ["zu", 14.925, 15.125], ["hell.", 15.125, 15.49]]}, {"id": "b2", "scene": 2, "text": "Siebzig Meter. Alles wird weiß.", "start": 16.24, "end": 18.534999999999997, "words": [["Siebzig", 16.24, 16.715], ["Meter.", 16.715, 17.135], ["Alles", 17.315, 17.68], ["wird", 17.68, 17.99], ["weiß.", 17.99, 18.355]]}, {"id": "b3", "scene": 2, "text": "Fünfzig Meter. Links oder rechts? Es weiß es nicht.", "start": 19.104999999999997, "end": 22.639999999999997, "words": [["Fünfzig", 19.105, 19.58], ["Meter.", 19.58, 20.0], ["Links", 20.18, 20.545], ["oder", 20.545, 20.855], ["rechts?", 20.855, 21.33], ["Es", 21.33, 21.53], ["weiß", 21.53, 21.84], ["es", 21.84, 22.04], ["nicht.", 22.04, 22.46]]}, {"id": "b4", "scene": 2, "text": "Dreißig Meter. Er hupt. Er ruft: Lauf doch!", "start": 23.209999999999997, "end": 26.269999999999996, "words": [["Dreißig", 23.21, 23.685], ["Meter.", 23.685, 24.105], ["Er", 24.285, 24.485], ["hupt.", 24.485, 24.85], ["Er", 25.03, 25.23], ["ruft:", 25.23, 25.595], ["Lauf", 25.595, 25.905], ["doch!", 25.905, 26.27]]}, {"id": "b5", "scene": 2, "text": "Zehn Meter. Da macht er das Licht aus.", "start": 26.989999999999995, "end": 29.774999999999988, "words": [["Zehn", 26.99, 27.3], ["Meter.", 27.3, 27.72], ["Da", 27.9, 28.1], ["macht", 28.1, 28.465], ["er", 28.465, 28.665], ["das", 28.665, 28.92], ["Licht", 28.92, 29.285], ["aus.", 29.285, 29.595]]}, {"id": "c1", "scene": 3, "text": "Es sieht wieder etwas. Und springt in den Wald.", "start": 30.594999999999988, "end": 33.91, "words": [["Es", 30.595, 30.795], ["sieht", 30.795, 31.16], ["wieder", 31.16, 31.58], ["etwas.", 31.58, 32.0], ["Und", 32.18, 32.435], ["springt", 32.435, 32.91], ["in", 32.91, 33.11], ["den", 33.11, 33.365], ["Wald.", 33.365, 33.73]]}, {"id": "d1", "scene": 4, "text": "Dein Sohn sitzt an Mathe. Du sagst: Das ist doch einfach.", "start": 34.48, "end": 38.41500000000002, "words": [["Dein", 34.48, 34.79], ["Sohn", 34.79, 35.1], ["sitzt", 35.1, 35.465], ["an", 35.465, 35.665], ["Mathe.", 35.665, 36.085], ["Du", 36.265, 36.465], ["sagst:", 36.465, 36.885], ["Das", 36.885, 37.14], ["ist", 37.14, 37.395], ["doch", 37.395, 37.705], ["einfach.", 37.705, 38.235]]}, {"id": "d2", "scene": 4, "text": "Er sagt nichts. Du wirst lauter. Er starrt aufs Blatt.", "start": 38.98500000000002, "end": 42.90000000000004, "words": [["Er", 38.985, 39.185], ["sagt", 39.185, 39.495], ["nichts.", 39.495, 39.97], ["Du", 40.15, 40.35], ["wirst", 40.35, 40.715], ["lauter.", 40.715, 41.19], ["Er", 41.37, 41.57], ["starrt", 41.57, 41.99], ["aufs", 41.99, 42.3], ["Blatt.", 42.3, 42.72]]}, {"id": "d3", "scene": 4, "text": "Du denkst: Er will einfach nicht.", "start": 43.47000000000004, "end": 45.730000000000054, "words": [["Du", 43.47, 43.67], ["denkst:", 43.67, 44.145], ["Er", 44.145, 44.345], ["will", 44.345, 44.655], ["einfach", 44.655, 45.13], ["nicht.", 45.13, 45.55]]}, {"id": "e1", "scene": 5, "text": "Eigentlich sieht er gar nichts mehr. Nur noch dich.", "start": 46.45000000000005, "end": 49.98500000000007, "words": [["Eigentlich", 46.45, 47.09], ["sieht", 47.09, 47.455], ["er", 47.455, 47.655], ["gar", 47.655, 47.91], ["nichts", 47.91, 48.33], ["mehr.", 48.33, 48.695], ["Nur", 48.875, 49.13], ["noch", 49.13, 49.44], ["dich.", 49.44, 49.805]]}, {"id": "k1", "scene": 6, "text": "Bei wem könntest du heute das Licht ausmachen?", "start": 50.70500000000007, "end": 53.570000000000086, "words": [["Bei", 50.705, 50.96], ["wem", 50.96, 51.215], ["könntest", 51.215, 51.745], ["du", 51.745, 51.945], ["heute", 51.945, 52.31], ["das", 52.31, 52.565], ["Licht", 52.565, 52.93], ["ausmachen?", 52.93, 53.57]]}]};
+window.TIMING={
+ "total": 53.225,
+ "segments": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "cap": "Das Auto rast auf das Reh zu. Es bleibt einfach stehen.",
+   "say": "Das Auto rast auf das Reh zu. Es bleibt einfach stehen.",
+   "score": 1.0,
+   "asr": "Das Auto rast auf das Reh zu, es bleibt einfach stehen.",
+   "emph": [],
+   "start": 0.12,
+   "end": 3.898,
+   "words": [
+    [
+     "Das",
+     0.12,
+     0.18
+    ],
+    [
+     "Auto",
+     0.19,
+     0.713
+    ],
+    [
+     "rast",
+     0.75,
+     1.12
+    ],
+    [
+     "auf",
+     1.15,
+     1.31
+    ],
+    [
+     "das",
+     1.31,
+     1.47
+    ],
+    [
+     "Reh",
+     1.47,
+     1.78
+    ],
+    [
+     "zu.",
+     1.95,
+     2.14
+    ],
+    [
+     "Es",
+     2.35,
+     2.5
+    ],
+    [
+     "bleibt",
+     2.51,
+     3.06
+    ],
+    [
+     "einfach",
+     3.07,
+     3.39
+    ],
+    [
+     "stehen.",
+     3.39,
+     3.898
+    ]
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "cap": "Das ist echt. Nachts sind Rehaugen ganz weit offen.",
+   "say": "Das ist echt. Nachts sind Rehaugen ganz weit offen.",
+   "score": 0.988,
+   "asr": "Das ist echt. Nachts sind Drehaugen ganz weit offen.",
+   "emph": [],
+   "start": 4.598,
+   "end": 7.938,
+   "words": [
+    [
+     "Das",
+     4.598,
+     4.738
+    ],
+    [
+     "ist",
+     4.828,
+     5.058
+    ],
+    [
+     "echt.",
+     5.068,
+     5.378
+    ],
+    [
+     "Nachts",
+     5.628,
+     5.938
+    ],
+    [
+     "sind",
+     6.028,
+     6.258
+    ],
+    [
+     "Rehaugen",
+     6.348,
+     7.068
+    ],
+    [
+     "ganz",
+     7.068,
+     7.218
+    ],
+    [
+     "weit",
+     7.308,
+     7.538
+    ],
+    [
+     "offen.",
+     7.548,
+     7.938
+    ]
+   ]
+  },
+  {
+   "id": "a2",
+   "scene": 1,
+   "cap": "Im Dunkeln sehen sie damit fast alles.",
+   "say": "Im Dunkeln sehen sie damit fast alles.",
+   "score": 1.0,
+   "asr": "Im Dunkeln sehen Sie damit fast alles.",
+   "emph": [],
+   "start": 8.388,
+   "end": 10.578,
+   "words": [
+    [
+     "Im",
+     8.388,
+     8.448
+    ],
+    [
+     "Dunkeln",
+     8.458,
+     9.008
+    ],
+    [
+     "sehen",
+     9.018,
+     9.338
+    ],
+    [
+     "sie",
+     9.338,
+     9.498
+    ],
+    [
+     "damit",
+     9.498,
+     9.808
+    ],
+    [
+     "fast",
+     9.818,
+     10.128
+    ],
+    [
+     "alles.",
+     10.138,
+     10.464
+    ]
+   ]
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "cap": "Hundert Meter. Zwei Lichter tauchen auf. Viel zu hell.",
+   "say": "Hundert Meter. Zwei Lichter tauchen auf. Viel zu hell.",
+   "score": 0.966,
+   "asr": "100 Meter, zwei Lichter tauchen auf, viel zu hell.",
+   "emph": [],
+   "start": 11.228,
+   "end": 14.591,
+   "words": [
+    [
+     "Hundert",
+     11.338,
+     11.528
+    ],
+    [
+     "Meter.",
+     11.618,
+     12.048
+    ],
+    [
+     "Zwei",
+     12.178,
+     12.328
+    ],
+    [
+     "Lichter",
+     12.418,
+     12.898
+    ],
+    [
+     "tauchen",
+     12.898,
+     13.378
+    ],
+    [
+     "auf.",
+     13.378,
+     13.555
+    ],
+    [
+     "Viel",
+     13.778,
+     14.088
+    ],
+    [
+     "zu",
+     14.098,
+     14.248
+    ],
+    [
+     "hell.",
+     14.258,
+     14.592
+    ]
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "cap": "Siebzig Meter. Alles wird weiß.",
+   "say": "Siebzig Meter. Alles wird weiß.",
+   "score": 1.0,
+   "asr": "70 Meter, alles wird weiß.",
+   "emph": [],
+   "start": 15.041,
+   "end": 17.42,
+   "words": [
+    [
+     "Siebzig",
+     15.271,
+     15.461
+    ],
+    [
+     "Meter.",
+     15.751,
+     16.161
+    ],
+    [
+     "Alles",
+     16.391,
+     16.711
+    ],
+    [
+     "wird",
+     16.711,
+     17.021
+    ],
+    [
+     "weiß.",
+     17.031,
+     17.341
+    ]
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "cap": "Fünfzig Meter. Links oder rechts? Es weiß es nicht.",
+   "say": "Fünfzig Meter. Links oder rechts? Es weiß es nicht.",
+   "score": 1.0,
+   "asr": "50 Meter, links oder rechts, es weiß es nicht.",
+   "emph": [],
+   "start": 17.87,
+   "end": 20.843,
+   "words": [
+    [
+     "Fünfzig",
+     17.94,
+     18.19
+    ],
+    [
+     "Meter.",
+     18.42,
+     18.77
+    ],
+    [
+     "Links",
+     18.9,
+     19.25
+    ],
+    [
+     "oder",
+     19.3,
+     19.46
+    ],
+    [
+     "rechts?",
+     19.46,
+     19.69
+    ],
+    [
+     "Es",
+     19.94,
+     20.13
+    ],
+    [
+     "weiß",
+     20.18,
+     20.42
+    ],
+    [
+     "es",
+     20.42,
+     20.61
+    ],
+    [
+     "nicht.",
+     20.66,
+     20.843
+    ]
+   ]
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "cap": "Dreißig Meter. Er hupt. Er ruft: Lauf doch!",
+   "say": "Dreißig Meter. Er hupt. Er ruft: Lauf doch!",
+   "score": 1.0,
+   "asr": "30 Meter, er hupt, er ruft, lauf doch!",
+   "emph": [],
+   "start": 21.293,
+   "end": 24.844,
+   "words": [
+    [
+     "Dreißig",
+     21.363,
+     21.553
+    ],
+    [
+     "Meter.",
+     21.763,
+     22.193
+    ],
+    [
+     "Er",
+     22.323,
+     22.513
+    ],
+    [
+     "hupt.",
+     22.563,
+     22.953
+    ],
+    [
+     "Er",
+     23.203,
+     23.393
+    ],
+    [
+     "ruft:",
+     23.443,
+     23.793
+    ],
+    [
+     "Lauf",
+     24.083,
+     24.393
+    ],
+    [
+     "doch!",
+     24.483,
+     24.793
+    ]
+   ]
+  },
+  {
+   "id": "b5",
+   "scene": 2,
+   "cap": "Zehn Meter. Da macht er das Licht aus.",
+   "say": "Zehn Meter. Da macht er das Licht aus.",
+   "score": 1.0,
+   "asr": "10 Meter, da macht er das Licht aus.",
+   "emph": [],
+   "start": 25.444,
+   "end": 28.015,
+   "words": [
+    [
+     "Zehn",
+     25.594,
+     25.664
+    ],
+    [
+     "Meter.",
+     25.834,
+     26.244
+    ],
+    [
+     "Da",
+     26.394,
+     26.584
+    ],
+    [
+     "macht",
+     26.634,
+     26.954
+    ],
+    [
+     "er",
+     26.954,
+     27.104
+    ],
+    [
+     "das",
+     27.114,
+     27.344
+    ],
+    [
+     "Licht",
+     27.354,
+     27.744
+    ],
+    [
+     "aus.",
+     27.754,
+     28.015
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "scene": 3,
+   "cap": "Es sieht wieder etwas. Und springt in den Wald.",
+   "say": "Es sieht wieder etwas. Und springt in den Wald.",
+   "score": 1.0,
+   "asr": "Es sieht wieder etwas und springt in den Wald.",
+   "emph": [],
+   "start": 28.915,
+   "end": 32.329,
+   "words": [
+    [
+     "Es",
+     28.915,
+     28.975
+    ],
+    [
+     "sieht",
+     29.145,
+     29.455
+    ],
+    [
+     "wieder",
+     29.465,
+     29.908
+    ],
+    [
+     "etwas.",
+     29.945,
+     30.399
+    ],
+    [
+     "Und",
+     30.425,
+     30.655
+    ],
+    [
+     "springt",
+     30.665,
+     31.215
+    ],
+    [
+     "in",
+     31.465,
+     31.615
+    ],
+    [
+     "den",
+     31.625,
+     31.785
+    ],
+    [
+     "Wald.",
+     31.785,
+     32.329
+    ]
+   ]
+  },
+  {
+   "id": "d1",
+   "scene": 4,
+   "cap": "Dein Sohn sitzt an Mathe. Du sagst: Das ist doch einfach.",
+   "say": "Dein Sohn sitzt an Mathe. Du sagst: Das ist doch einfach.",
+   "score": 1.0,
+   "asr": "Dein Sohn sitzt an Mathe, du sagst, das ist doch einfach.",
+   "emph": [],
+   "start": 32.979,
+   "end": 36.786,
+   "words": [
+    [
+     "Dein",
+     32.979,
+     33.239
+    ],
+    [
+     "Sohn",
+     33.289,
+     33.599
+    ],
+    [
+     "sitzt",
+     33.609,
+     33.919
+    ],
+    [
+     "an",
+     33.929,
+     34.119
+    ],
+    [
+     "Mathe.",
+     34.169,
+     34.559
+    ],
+    [
+     "Du",
+     34.729,
+     34.919
+    ],
+    [
+     "sagst:",
+     34.969,
+     35.359
+    ],
+    [
+     "Das",
+     35.609,
+     35.839
+    ],
+    [
+     "ist",
+     35.849,
+     36.009
+    ],
+    [
+     "doch",
+     36.009,
+     36.319
+    ],
+    [
+     "einfach.",
+     36.329,
+     36.673
+    ]
+   ]
+  },
+  {
+   "id": "d2",
+   "scene": 4,
+   "cap": "Er sagt nichts. Du wirst lauter. Er starrt aufs Blatt.",
+   "say": "Er sagt nichts. Du wirst lauter. Er starrt aufs Blatt.",
+   "score": 1.0,
+   "asr": "Er sagt nichts, du wirst lauter, er starrt aufs Blatt.",
+   "emph": [],
+   "start": 37.236,
+   "end": 41.41,
+   "words": [
+    [
+     "Er",
+     37.236,
+     37.376
+    ],
+    [
+     "sagt",
+     37.466,
+     37.696
+    ],
+    [
+     "nichts.",
+     37.866,
+     38.096
+    ],
+    [
+     "Du",
+     38.426,
+     38.616
+    ],
+    [
+     "wirst",
+     38.666,
+     39.016
+    ],
+    [
+     "lauter.",
+     39.066,
+     39.616
+    ],
+    [
+     "Er",
+     39.866,
+     40.056
+    ],
+    [
+     "starrt",
+     40.106,
+     40.576
+    ],
+    [
+     "aufs",
+     40.666,
+     40.896
+    ],
+    [
+     "Blatt.",
+     40.986,
+     41.376
+    ]
+   ]
+  },
+  {
+   "id": "d3",
+   "scene": 4,
+   "cap": "Du denkst: Er will einfach nicht.",
+   "say": "Du denkst: Er will einfach nicht.",
+   "score": 1.0,
+   "asr": "Du denkst, er will einfach nicht.",
+   "emph": [],
+   "start": 41.86,
+   "end": 43.882,
+   "words": [
+    [
+     "Du",
+     41.86,
+     41.92
+    ],
+    [
+     "denkst:",
+     41.93,
+     42.373
+    ],
+    [
+     "Er",
+     42.65,
+     42.84
+    ],
+    [
+     "will",
+     42.89,
+     43.2
+    ],
+    [
+     "einfach",
+     43.21,
+     43.53
+    ],
+    [
+     "nicht.",
+     43.53,
+     43.856
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 5,
+   "cap": "Eigentlich sieht er gar nichts mehr. Nur noch dich.",
+   "say": "Eigentlich sieht er gar nichts mehr. Nur noch dich.",
+   "score": 1.0,
+   "asr": "Eigentlich sieht er gar nichts mehr, nur noch dich.",
+   "emph": [],
+   "start": 44.682,
+   "end": 47.587,
+   "words": [
+    [
+     "Eigentlich",
+     44.682,
+     45.152
+    ],
+    [
+     "sieht",
+     45.152,
+     45.462
+    ],
+    [
+     "er",
+     45.472,
+     45.662
+    ],
+    [
+     "gar",
+     45.712,
+     45.872
+    ],
+    [
+     "nichts",
+     45.872,
+     46.102
+    ],
+    [
+     "mehr.",
+     46.192,
+     46.442
+    ],
+    [
+     "Nur",
+     46.672,
+     46.902
+    ],
+    [
+     "noch",
+     46.912,
+     47.222
+    ],
+    [
+     "dich.",
+     47.232,
+     47.582
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "scene": 6,
+   "cap": "Bei wem könntest du heute das Licht ausmachen?",
+   "say": "Bei wem könntest du heute das Licht ausmachen?",
+   "score": 1.0,
+   "asr": "Bei wem könntest du heute das Licht ausmachen?",
+   "emph": [],
+   "start": 48.387,
+   "end": 50.625,
+   "words": [
+    [
+     "Bei",
+     48.387,
+     48.447
+    ],
+    [
+     "wem",
+     48.537,
+     48.767
+    ],
+    [
+     "könntest",
+     48.777,
+     49.177
+    ],
+    [
+     "du",
+     49.177,
+     49.327
+    ],
+    [
+     "heute",
+     49.337,
+     49.577
+    ],
+    [
+     "das",
+     49.577,
+     49.737
+    ],
+    [
+     "Licht",
+     49.737,
+     50.057
+    ],
+    [
+     "ausmachen?",
+     50.057,
+     50.625
+    ]
+   ]
+  }
+ ]
+};
