@@ -1,1 +1,761 @@
-window.TIMING={"total": 53.990000000000094, "segments": [{"id": "h1", "scene": 0, "text": "Gewinnt er, wird er umarmt. Verliert er, redet keiner mit ihm.", "start": 0.1, "end": 4.31, "words": [["Gewinnt", 0.1, 0.575], ["er,", 0.575, 0.83], ["wird", 0.83, 1.14], ["er", 1.14, 1.34], ["umarmt.", 1.34, 1.815], ["Verliert", 1.995, 2.525], ["er,", 2.525, 2.78], ["redet", 2.78, 3.145], ["keiner", 3.145, 3.565], ["mit", 3.565, 3.82], ["ihm.", 3.82, 4.13]]}, {"id": "a1", "scene": 1, "text": "Mit sieben holt er seinen ersten Pokal. Papa trägt ihn auf den Schultern.", "start": 4.93, "end": 9.815000000000001, "words": [["Mit", 4.93, 5.185], ["sieben", 5.185, 5.605], ["holt", 5.605, 5.915], ["er", 5.915, 6.115], ["seinen", 6.115, 6.535], ["ersten", 6.535, 6.955], ["Pokal.", 6.955, 7.375], ["Papa", 7.555, 7.865], ["trägt", 7.865, 8.23], ["ihn", 8.23, 8.485], ["auf", 8.485, 8.74], ["den", 8.74, 8.995], ["Schultern.", 8.995, 9.635]]}, {"id": "b1", "scene": 2, "text": "Ein Tor zu wenig. Vierzig Minuten Autofahrt. Kein Wort.", "start": 10.385000000000002, "end": 14.320000000000002, "words": [["Ein", 10.385, 10.64], ["Tor", 10.64, 10.895], ["zu", 10.895, 11.095], ["wenig.", 11.095, 11.515], ["Vierzig", 11.695, 12.17], ["Minuten", 12.17, 12.645], ["Autofahrt.", 12.645, 13.285], ["Kein", 13.465, 13.775], ["Wort.", 13.775, 14.14]]}, {"id": "b2", "scene": 2, "text": "Mit zwölf hat er neun Pokale. Und jede Nacht Bauchweh.", "start": 15.140000000000002, "end": 18.875, "words": [["Mit", 15.14, 15.395], ["zwölf", 15.395, 15.76], ["hat", 15.76, 16.015], ["er", 16.015, 16.215], ["neun", 16.215, 16.525], ["Pokale.", 16.525, 17.0], ["Und", 17.18, 17.435], ["jede", 17.435, 17.745], ["Nacht", 17.745, 18.11], ["Bauchweh.", 18.11, 18.695]]}, {"id": "b3", "scene": 2, "text": "Er wird Zweiter. Er versteckt die Medaille im Schuh.", "start": 19.445, "end": 23.035, "words": [["Er", 19.445, 19.645], ["wird", 19.645, 19.955], ["Zweiter.", 19.955, 20.485], ["Er", 20.665, 20.865], ["versteckt", 20.865, 21.45], ["die", 21.45, 21.705], ["Medaille", 21.705, 22.235], ["im", 22.235, 22.435], ["Schuh.", 22.435, 22.855]]}, {"id": "b4", "scene": 2, "text": "Mit dreißig wird er befördert. Er freut sich eine Minute.", "start": 23.855, "end": 27.754999999999995, "words": [["Mit", 23.855, 24.11], ["dreißig", 24.11, 24.585], ["wird", 24.585, 24.895], ["er", 24.895, 25.095], ["befördert.", 25.095, 25.735], ["Er", 25.915, 26.115], ["freut", 26.115, 26.48], ["sich", 26.48, 26.79], ["eine", 26.79, 27.1], ["Minute.", 27.1, 27.575]]}, {"id": "b5", "scene": 2, "text": "Dann fragt er sich, was als Nächstes kommt.", "start": 28.324999999999996, "end": 31.20499999999999, "words": [["Dann", 28.325, 28.635], ["fragt", 28.635, 29.0], ["er", 29.0, 29.2], ["sich,", 29.2, 29.565], ["was", 29.565, 29.82], ["als", 29.82, 30.075], ["Nächstes", 30.075, 30.605], ["kommt.", 30.605, 31.025]]}, {"id": "d1", "scene": 3, "text": "Seiner Freundin erzählt er nur, was gut lief.", "start": 31.77499999999999, "end": 34.76500000000001, "words": [["Seiner", 31.775, 32.195], ["Freundin", 32.195, 32.725], ["erzählt", 32.725, 33.2], ["er", 33.2, 33.4], ["nur,", 33.4, 33.71], ["was", 33.71, 33.965], ["gut", 33.965, 34.22], ["lief.", 34.22, 34.585]]}, {"id": "d2", "scene": 3, "text": "Ein freier Sonntag fühlt sich für ihn an wie Schwänzen.", "start": 35.33500000000001, "end": 38.94500000000003, "words": [["Ein", 35.335, 35.59], ["freier", 35.59, 36.01], ["Sonntag", 36.01, 36.485], ["fühlt", 36.485, 36.85], ["sich", 36.85, 37.16], ["für", 37.16, 37.415], ["ihn", 37.415, 37.67], ["an", 37.67, 37.87], ["wie", 37.87, 38.125], ["Schwänzen.", 38.125, 38.765]]}, {"id": "g1", "scene": 4, "text": "Man nennt das bedingte Liebe. Erst liefern, dann Arme auf.", "start": 39.51500000000003, "end": 43.47000000000005, "words": [["Man", 39.515, 39.77], ["nennt", 39.77, 40.135], ["das", 40.135, 40.39], ["bedingte", 40.39, 40.92], ["Liebe.", 40.92, 41.34], ["Erst", 41.52, 41.83], ["liefern,", 41.83, 42.36], ["dann", 42.36, 42.67], ["Arme", 42.67, 42.98], ["auf.", 42.98, 43.29]]}, {"id": "e1", "scene": 5, "text": "Eigentlich hat er nie um Pokale gekämpft. Sondern um die Fahrt nach Hause.", "start": 44.19000000000005, "end": 49.130000000000074, "words": [["Eigentlich", 44.19, 44.83], ["hat", 44.83, 45.085], ["er", 45.085, 45.285], ["nie", 45.285, 45.54], ["um", 45.54, 45.74], ["Pokale", 45.74, 46.16], ["gekämpft.", 46.16, 46.745], ["Sondern", 46.925, 47.4], ["um", 47.4, 47.6], ["die", 47.6, 47.855], ["Fahrt", 47.855, 48.22], ["nach", 48.22, 48.53], ["Hause.", 48.53, 48.95]]}, {"id": "k1", "scene": 6, "text": "Wer hat dich zuletzt umarmt, als du verloren hast?", "start": 49.85000000000007, "end": 52.97000000000009, "words": [["Wer", 49.85, 50.105], ["hat", 50.105, 50.36], ["dich", 50.36, 50.67], ["zuletzt", 50.67, 51.145], ["umarmt,", 51.145, 51.62], ["als", 51.62, 51.875], ["du", 51.875, 52.075], ["verloren", 52.075, 52.605], ["hast?", 52.605, 52.97]]}]};
+window.TIMING={
+ "total": 51.561,
+ "segments": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "cap": "Gewinnt er, wird er umarmt. Verliert er, redet keiner mit ihm.",
+   "say": "Gewinnt er, wird er umarmt. Verliert er, redet keiner mit ihm.",
+   "score": 1.0,
+   "asr": "Gewinnt er, wird er umarmt, verliert er, redet keiner mit ihm.",
+   "emph": [],
+   "start": 0.12,
+   "end": 3.95,
+   "words": [
+    [
+     "Gewinnt",
+     0.12,
+     0.42
+    ],
+    [
+     "er,",
+     0.51,
+     0.66
+    ],
+    [
+     "wird",
+     0.83,
+     1.07
+    ],
+    [
+     "er",
+     1.07,
+     1.22
+    ],
+    [
+     "umarmt.",
+     1.23,
+     1.74
+    ],
+    [
+     "Verliert",
+     2.03,
+     2.51
+    ],
+    [
+     "er,",
+     2.51,
+     2.66
+    ],
+    [
+     "redet",
+     2.83,
+     3.22
+    ],
+    [
+     "keiner",
+     3.23,
+     3.55
+    ],
+    [
+     "mit",
+     3.55,
+     3.78
+    ],
+    [
+     "ihm.",
+     3.79,
+     3.95
+    ]
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "cap": "Mit sieben holt er seinen ersten Pokal. Papa trägt ihn auf den Schultern.",
+   "say": "Mit sieben holt er seinen ersten Pokal. Papa trägt ihn auf den Schultern.",
+   "score": 1.0,
+   "asr": "Mit sieben holt er seinen ersten Pokal, Papa trägt ihn auf den Schultern.",
+   "emph": [],
+   "start": 4.65,
+   "end": 8.936,
+   "words": [
+    [
+     "Mit",
+     4.65,
+     4.79
+    ],
+    [
+     "sieben",
+     4.88,
+     5.35
+    ],
+    [
+     "holt",
+     5.36,
+     5.67
+    ],
+    [
+     "er",
+     5.68,
+     5.83
+    ],
+    [
+     "seinen",
+     5.84,
+     6.16
+    ],
+    [
+     "ersten",
+     6.16,
+     6.56
+    ],
+    [
+     "Pokal.",
+     6.56,
+     7.03
+    ],
+    [
+     "Papa",
+     7.2,
+     7.643
+    ],
+    [
+     "trägt",
+     7.68,
+     8.0
+    ],
+    [
+     "ihn",
+     8.0,
+     8.16
+    ],
+    [
+     "auf",
+     8.16,
+     8.32
+    ],
+    [
+     "den",
+     8.32,
+     8.48
+    ],
+    [
+     "Schultern.",
+     8.48,
+     8.937
+    ]
+   ]
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "cap": "Ein Tor zu wenig. Vierzig Minuten Autofahrt. Kein Wort.",
+   "say": "Ein Tor zu wenig. Vierzig Minuten Autofahrt. Kein Wort.",
+   "score": 1.0,
+   "asr": "Ein Tor zu wenig. 40 Minuten Autofahrt, kein Wort.",
+   "emph": [],
+   "start": 9.586,
+   "end": 13.519,
+   "words": [
+    [
+     "Ein",
+     9.586,
+     9.779
+    ],
+    [
+     "Tor",
+     9.816,
+     10.099
+    ],
+    [
+     "zu",
+     10.136,
+     10.326
+    ],
+    [
+     "wenig.",
+     10.376,
+     10.726
+    ],
+    [
+     "Vierzig",
+     11.176,
+     11.366
+    ],
+    [
+     "Minuten",
+     11.496,
+     11.896
+    ],
+    [
+     "Autofahrt.",
+     11.896,
+     12.606
+    ],
+    [
+     "Kein",
+     12.856,
+     13.166
+    ],
+    [
+     "Wort.",
+     13.176,
+     13.518
+    ]
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "cap": "Mit zwölf hat er neun Pokale. Und jede Nacht Bauchweh.",
+   "say": "Mit zwölf hat er neun Pokale. Und jede Nacht Bauchweh.",
+   "score": 1.0,
+   "asr": "Mit zwölf hat er neun Pokale und jede Nacht Bauchweh.",
+   "emph": [],
+   "start": 14.219,
+   "end": 17.686,
+   "words": [
+    [
+     "Mit",
+     14.219,
+     14.306
+    ],
+    [
+     "zwölf",
+     14.369,
+     14.679
+    ],
+    [
+     "hat",
+     14.849,
+     14.929
+    ],
+    [
+     "er",
+     14.929,
+     15.079
+    ],
+    [
+     "neun",
+     15.089,
+     15.399
+    ],
+    [
+     "Pokale.",
+     15.409,
+     16.092
+    ],
+    [
+     "Und",
+     16.129,
+     16.359
+    ],
+    [
+     "jede",
+     16.369,
+     16.609
+    ],
+    [
+     "Nacht",
+     16.609,
+     16.929
+    ],
+    [
+     "Bauchweh.",
+     16.929,
+     17.686
+    ]
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "cap": "Er wird Zweiter. Er versteckt die Medaille im Schuh.",
+   "say": "Er wird Zweiter. Er versteckt die Medaille im Schuh.",
+   "score": 1.0,
+   "asr": "Er wird zweiter, er versteckt die Medaille im Schuh.",
+   "emph": [],
+   "start": 18.136,
+   "end": 20.786,
+   "words": [
+    [
+     "Er",
+     18.136,
+     18.196
+    ],
+    [
+     "wird",
+     18.206,
+     18.516
+    ],
+    [
+     "Zweiter.",
+     18.526,
+     18.956
+    ],
+    [
+     "Er",
+     19.006,
+     19.156
+    ],
+    [
+     "versteckt",
+     19.166,
+     19.726
+    ],
+    [
+     "die",
+     19.726,
+     19.806
+    ],
+    [
+     "Medaille",
+     19.806,
+     20.286
+    ],
+    [
+     "im",
+     20.286,
+     20.436
+    ],
+    [
+     "Schuh.",
+     20.446,
+     20.786
+    ]
+   ]
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "cap": "Mit dreißig wird er befördert. Er freut sich eine Minute.",
+   "say": "Mit dreißig wird er befördert. Er freut sich eine Minute.",
+   "score": 1.0,
+   "asr": "Mit 30 wird er befördert, er freut sich eine Minute.",
+   "emph": [],
+   "start": 21.486,
+   "end": 25.058,
+   "words": [
+    [
+     "Mit",
+     21.486,
+     21.573
+    ],
+    [
+     "dreißig",
+     21.716,
+     21.906
+    ],
+    [
+     "wird",
+     22.196,
+     22.436
+    ],
+    [
+     "er",
+     22.436,
+     22.586
+    ],
+    [
+     "befördert.",
+     22.596,
+     23.066
+    ],
+    [
+     "Er",
+     23.396,
+     23.546
+    ],
+    [
+     "freut",
+     23.556,
+     23.986
+    ],
+    [
+     "sich",
+     24.036,
+     24.276
+    ],
+    [
+     "eine",
+     24.276,
+     24.516
+    ],
+    [
+     "Minute.",
+     24.516,
+     25.026
+    ]
+   ]
+  },
+  {
+   "id": "b5",
+   "scene": 2,
+   "cap": "Dann fragt er sich, was als Nächstes kommt.",
+   "say": "Dann fragt er sich, was als Nächstes kommt.",
+   "score": 1.0,
+   "asr": "Dann fragt er sich, was als nächstes kommt.",
+   "emph": [],
+   "start": 25.508,
+   "end": 28.2,
+   "words": [
+    [
+     "Dann",
+     25.508,
+     25.728
+    ],
+    [
+     "fragt",
+     25.738,
+     26.088
+    ],
+    [
+     "er",
+     26.138,
+     26.328
+    ],
+    [
+     "sich,",
+     26.378,
+     26.568
+    ],
+    [
+     "was",
+     26.778,
+     27.061
+    ],
+    [
+     "als",
+     27.098,
+     27.328
+    ],
+    [
+     "Nächstes",
+     27.338,
+     27.808
+    ],
+    [
+     "kommt.",
+     27.818,
+     28.168
+    ]
+   ]
+  },
+  {
+   "id": "d1",
+   "scene": 3,
+   "cap": "Seiner Freundin erzählt er nur, was gut lief.",
+   "say": "Seiner Freundin erzählt er nur, was gut lief.",
+   "score": 0.986,
+   "asr": "Seiner Freundin erzählte er nur, was gut lief.",
+   "emph": [],
+   "start": 28.85,
+   "end": 31.618,
+   "words": [
+    [
+     "Seiner",
+     28.85,
+     29.16
+    ],
+    [
+     "Freundin",
+     29.16,
+     29.63
+    ],
+    [
+     "erzählt",
+     29.64,
+     30.08
+    ],
+    [
+     "er",
+     30.08,
+     30.27
+    ],
+    [
+     "nur,",
+     30.28,
+     30.457
+    ],
+    [
+     "was",
+     30.68,
+     30.91
+    ],
+    [
+     "gut",
+     30.92,
+     31.203
+    ],
+    [
+     "lief.",
+     31.24,
+     31.47
+    ]
+   ]
+  },
+  {
+   "id": "d2",
+   "scene": 3,
+   "cap": "Ein freier Sonntag fühlt sich für ihn an wie Schwänzen.",
+   "say": "Ein freier Sonntag fühlt sich für ihn an wie Schwänzen.",
+   "score": 1.0,
+   "asr": "Ein freier Sonntag fühlt sich für ihn an wie Schwänzen.",
+   "emph": [],
+   "start": 32.068,
+   "end": 34.826,
+   "words": [
+    [
+     "Ein",
+     32.068,
+     32.155
+    ],
+    [
+     "freier",
+     32.218,
+     32.618
+    ],
+    [
+     "Sonntag",
+     32.618,
+     33.088
+    ],
+    [
+     "fühlt",
+     33.098,
+     33.408
+    ],
+    [
+     "sich",
+     33.418,
+     33.578
+    ],
+    [
+     "für",
+     33.578,
+     33.658
+    ],
+    [
+     "ihn",
+     33.658,
+     33.818
+    ],
+    [
+     "an",
+     33.818,
+     33.968
+    ],
+    [
+     "wie",
+     33.978,
+     34.208
+    ],
+    [
+     "Schwänzen.",
+     34.218,
+     34.795
+    ]
+   ]
+  },
+  {
+   "id": "g1",
+   "scene": 4,
+   "cap": "Man nennt das bedingte Liebe. Erst liefern, dann Arme auf.",
+   "say": "Man nennt das bedingte Liebe. Erst liefern, dann Arme auf.",
+   "score": 1.0,
+   "asr": "Man nennt das bedingte Liebe, erst liefern, dann Arme auf.",
+   "emph": [],
+   "start": 35.476,
+   "end": 40.244,
+   "words": [
+    [
+     "Man",
+     35.546,
+     35.829
+    ],
+    [
+     "nennt",
+     35.866,
+     36.256
+    ],
+    [
+     "das",
+     36.346,
+     36.576
+    ],
+    [
+     "bedingte",
+     36.586,
+     37.216
+    ],
+    [
+     "Liebe.",
+     37.226,
+     37.696
+    ],
+    [
+     "Erst",
+     37.866,
+     38.216
+    ],
+    [
+     "liefern,",
+     38.266,
+     38.843
+    ],
+    [
+     "dann",
+     39.066,
+     39.376
+    ],
+    [
+     "Arme",
+     39.386,
+     39.856
+    ],
+    [
+     "auf.",
+     39.946,
+     40.229
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 5,
+   "cap": "Eigentlich hat er nie um Pokale gekämpft. Sondern um die Fahrt nach Hause.",
+   "say": "Eigentlich hat er nie um Pokale gekämpft. Sondern um die Fahrt nach Hause.",
+   "score": 1.0,
+   "asr": "Eigentlich hat er nie um Pokale gekämpft, sondern um die Fahrt nach Hause.",
+   "emph": [],
+   "start": 41.044,
+   "end": 45.232,
+   "words": [
+    [
+     "Eigentlich",
+     41.044,
+     41.514
+    ],
+    [
+     "hat",
+     41.514,
+     41.674
+    ],
+    [
+     "er",
+     41.674,
+     41.824
+    ],
+    [
+     "nie",
+     41.834,
+     41.994
+    ],
+    [
+     "um",
+     41.994,
+     42.184
+    ],
+    [
+     "Pokale",
+     42.234,
+     42.864
+    ],
+    [
+     "gekämpft.",
+     42.874,
+     43.384
+    ],
+    [
+     "Sondern",
+     43.514,
+     43.914
+    ],
+    [
+     "um",
+     43.914,
+     44.064
+    ],
+    [
+     "die",
+     44.074,
+     44.234
+    ],
+    [
+     "Fahrt",
+     44.234,
+     44.544
+    ],
+    [
+     "nach",
+     44.634,
+     44.874
+    ],
+    [
+     "Hause.",
+     44.874,
+     45.232
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "scene": 6,
+   "cap": "Wer hat dich zuletzt umarmt, als du verloren hast?",
+   "say": "Wer hat dich zuletzt umarmt, als du verloren hast?",
+   "score": 1.0,
+   "asr": "Wer hat dich zuletzt umarmt, als du verloren hast?",
+   "emph": [],
+   "start": 46.032,
+   "end": 48.961,
+   "words": [
+    [
+     "Wer",
+     46.032,
+     46.212
+    ],
+    [
+     "hat",
+     46.262,
+     46.422
+    ],
+    [
+     "dich",
+     46.422,
+     46.652
+    ],
+    [
+     "zuletzt",
+     46.662,
+     47.062
+    ],
+    [
+     "umarmt,",
+     47.062,
+     47.652
+    ],
+    [
+     "als",
+     47.782,
+     48.012
+    ],
+    [
+     "du",
+     48.022,
+     48.172
+    ],
+    [
+     "verloren",
+     48.182,
+     48.662
+    ],
+    [
+     "hast?",
+     48.662,
+     48.961
+    ]
+   ]
+  }
+ ]
+};

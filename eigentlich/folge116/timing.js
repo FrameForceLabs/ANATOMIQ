@@ -1,1 +1,703 @@
-window.TIMING={"total": 49.96500000000006, "segments": [{"id": "h1", "scene": 0, "text": "Dreißig Jahre alt ist dieser Satz: Du schaffst das eh nicht.", "start": 0.1, "end": 4.02, "words": [["Dreißig", 0.1, 0.575], ["Jahre", 0.575, 0.94], ["alt", 0.94, 1.195], ["ist", 1.195, 1.45], ["dieser", 1.45, 1.87], ["Satz:", 1.87, 2.235], ["Du", 2.235, 2.435], ["schaffst", 2.435, 2.965], ["das", 2.965, 3.22], ["eh", 3.22, 3.42], ["nicht.", 3.42, 3.84]]}, {"id": "a1", "scene": 1, "text": "Er war acht und wollte Fußballer werden. Papa lachte nur.", "start": 4.739999999999999, "end": 8.639999999999999, "words": [["Er", 4.74, 4.94], ["war", 4.94, 5.195], ["acht", 5.195, 5.505], ["und", 5.505, 5.76], ["wollte", 5.76, 6.18], ["Fußballer", 6.18, 6.765], ["werden.", 6.765, 7.24], ["Papa", 7.42, 7.73], ["lachte", 7.73, 8.15], ["nur.", 8.15, 8.46]]}, {"id": "b1", "scene": 2, "text": "Mit fünfzehn will er singen. Der Satz ist schneller.", "start": 9.209999999999999, "end": 12.8, "words": [["Mit", 9.21, 9.465], ["fünfzehn", 9.465, 9.995], ["will", 9.995, 10.305], ["er", 10.305, 10.505], ["singen.", 10.505, 10.98], ["Der", 11.16, 11.415], ["Satz", 11.415, 11.725], ["ist", 11.725, 11.98], ["schneller.", 11.98, 12.62]]}, {"id": "b2", "scene": 2, "text": "Mit zwanzig will er sie ansprechen. Er geht an ihr vorbei.", "start": 13.370000000000001, "end": 17.36, "words": [["Mit", 13.37, 13.625], ["zwanzig", 13.625, 14.1], ["will", 14.1, 14.41], ["er", 14.41, 14.61], ["sie", 14.61, 14.865], ["ansprechen.", 14.865, 15.56], ["Er", 15.74, 15.94], ["geht", 15.94, 16.25], ["an", 16.25, 16.45], ["ihr", 16.45, 16.705], ["vorbei.", 16.705, 17.18]]}, {"id": "b3", "scene": 2, "text": "Mit achtunddreißig schreibt er eine Bewerbung. Fertig seit Mai.", "start": 18.18, "end": 22.374999999999996, "words": [["Mit", 18.18, 18.435], ["achtunddreißig", 18.435, 19.295], ["schreibt", 19.295, 19.825], ["er", 19.825, 20.025], ["eine", 20.025, 20.335], ["Bewerbung.", 20.335, 20.975], ["Fertig", 21.155, 21.575], ["seit", 21.575, 21.885], ["Mai.", 21.885, 22.195]]}, {"id": "b4", "scene": 2, "text": "Er löscht sie. Papa ist nicht mal im Raum.", "start": 22.944999999999997, "end": 25.984999999999992, "words": [["Er", 22.945, 23.145], ["löscht", 23.145, 23.565], ["sie.", 23.565, 23.875], ["Papa", 24.055, 24.365], ["ist", 24.365, 24.62], ["nicht", 24.62, 24.985], ["mal", 24.985, 25.24], ["im", 25.24, 25.44], ["Raum.", 25.44, 25.805]]}, {"id": "d1", "scene": 3, "text": "Sein Kleiner will auf den Baum klettern. Und Tom macht den Mund auf.", "start": 26.904999999999994, "end": 31.514999999999983, "words": [["Sein", 26.905, 27.215], ["Kleiner", 27.215, 27.69], ["will", 27.69, 28.0], ["auf", 28.0, 28.255], ["den", 28.255, 28.51], ["Baum", 28.51, 28.82], ["klettern.", 28.82, 29.405], ["Und", 29.585, 29.84], ["Tom", 29.84, 30.095], ["macht", 30.095, 30.46], ["den", 30.46, 30.715], ["Mund", 30.715, 31.025], ["auf.", 31.025, 31.335]]}, {"id": "d2", "scene": 3, "text": "Im letzten Moment beißt er sich auf die Zunge.", "start": 32.33499999999998, "end": 35.415, "words": [["Im", 32.335, 32.535], ["letzten", 32.535, 33.01], ["Moment", 33.01, 33.43], ["beißt", 33.43, 33.795], ["er", 33.795, 33.995], ["sich", 33.995, 34.305], ["auf", 34.305, 34.56], ["die", 34.56, 34.815], ["Zunge.", 34.815, 35.235]]}, {"id": "g1", "scene": 4, "text": "Das ist die innere Stimme. Nur geliehen. Seit dreißig Jahren.", "start": 35.985, "end": 40.28500000000002, "words": [["Das", 35.985, 36.24], ["ist", 36.24, 36.495], ["die", 36.495, 36.75], ["innere", 36.75, 37.17], ["Stimme.", 37.17, 37.645], ["Nur", 37.825, 38.08], ["geliehen.", 38.08, 38.665], ["Seit", 38.845, 39.155], ["dreißig", 39.155, 39.63], ["Jahren.", 39.63, 40.105]]}, {"id": "e1", "scene": 5, "text": "Eigentlich zweifelst nicht du an dir. Du sprichst nur nach.", "start": 41.00500000000002, "end": 45.015000000000036, "words": [["Eigentlich", 41.005, 41.645], ["zweifelst", 41.645, 42.23], ["nicht", 42.23, 42.595], ["du", 42.595, 42.795], ["an", 42.795, 42.995], ["dir.", 42.995, 43.305], ["Du", 43.485, 43.685], ["sprichst", 43.685, 44.215], ["nur", 44.215, 44.47], ["nach.", 44.47, 44.835]]}, {"id": "k1", "scene": 6, "text": "Wie heißt dein Satz? Und wer hat ihn zuerst gesagt?", "start": 45.735000000000035, "end": 48.94500000000006, "words": [["Wie", 45.735, 45.99], ["heißt", 45.99, 46.355], ["dein", 46.355, 46.665], ["Satz?", 46.665, 47.03], ["Und", 47.03, 47.285], ["wer", 47.285, 47.54], ["hat", 47.54, 47.795], ["ihn", 47.795, 48.05], ["zuerst", 48.05, 48.47], ["gesagt?", 48.47, 48.945]]}]};
+window.TIMING={
+ "total": 47.299,
+ "segments": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "cap": "Dreißig Jahre alt ist dieser Satz: Du schaffst das eh nicht.",
+   "say": "Dreißig Jahre alt ist dieser Satz: Du schaffst das eh nicht.",
+   "score": 1.0,
+   "asr": "30 Jahre alt ist dieser Satz, du schaffst das eh nicht.",
+   "emph": [],
+   "start": 0.12,
+   "end": 4.071,
+   "words": [
+    [
+     "Dreißig",
+     0.19,
+     0.44
+    ],
+    [
+     "Jahre",
+     0.67,
+     0.98
+    ],
+    [
+     "alt",
+     0.99,
+     1.273
+    ],
+    [
+     "ist",
+     1.31,
+     1.54
+    ],
+    [
+     "dieser",
+     1.55,
+     1.79
+    ],
+    [
+     "Satz:",
+     1.79,
+     2.02
+    ],
+    [
+     "Du",
+     2.35,
+     2.54
+    ],
+    [
+     "schaffst",
+     2.59,
+     3.06
+    ],
+    [
+     "das",
+     3.07,
+     3.353
+    ],
+    [
+     "eh",
+     3.39,
+     3.62
+    ],
+    [
+     "nicht.",
+     3.71,
+     4.036
+    ]
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "cap": "Er war acht und wollte Fußballer werden. Papa lachte nur.",
+   "say": "Er war acht und wollte Fußballer werden. Papa lachte nur.",
+   "score": 1.0,
+   "asr": "Er war acht und wollte Fußballer werden. Papa lachte nur.",
+   "emph": [],
+   "start": 4.871,
+   "end": 8.179,
+   "words": [
+    [
+     "Er",
+     4.871,
+     4.931
+    ],
+    [
+     "war",
+     4.941,
+     5.171
+    ],
+    [
+     "acht",
+     5.181,
+     5.571
+    ],
+    [
+     "und",
+     5.581,
+     5.741
+    ],
+    [
+     "wollte",
+     5.741,
+     6.051
+    ],
+    [
+     "Fußballer",
+     6.061,
+     6.691
+    ],
+    [
+     "werden.",
+     6.701,
+     6.971
+    ],
+    [
+     "Papa",
+     7.101,
+     7.464
+    ],
+    [
+     "lachte",
+     7.501,
+     7.981
+    ],
+    [
+     "nur.",
+     7.981,
+     8.179
+    ]
+   ]
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "cap": "Mit fünfzehn will er singen. Der Satz ist schneller.",
+   "say": "Mit fünfzehn will er singen. Der Satz ist schneller.",
+   "score": 1.0,
+   "asr": "Mit 15 will er singen. Der Satz ist schneller.",
+   "emph": [],
+   "start": 8.829,
+   "end": 12.449,
+   "words": [
+    [
+     "Mit",
+     8.829,
+     9.022
+    ],
+    [
+     "fünfzehn",
+     9.379,
+     9.689
+    ],
+    [
+     "will",
+     9.699,
+     9.939
+    ],
+    [
+     "er",
+     9.939,
+     10.129
+    ],
+    [
+     "singen.",
+     10.179,
+     10.601
+    ],
+    [
+     "Der",
+     10.739,
+     10.969
+    ],
+    [
+     "Satz",
+     10.979,
+     11.369
+    ],
+    [
+     "ist",
+     11.619,
+     11.849
+    ],
+    [
+     "schneller.",
+     11.859,
+     12.449
+    ]
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "cap": "Mit zwanzig will er sie ansprechen. Er geht an ihr vorbei.",
+   "say": "Mit zwanzig will er sie ansprechen. Er geht an ihr vorbei.",
+   "score": 1.0,
+   "asr": "Mit 20 will er sie ansprechen, er geht an ihr vorbei.",
+   "emph": [],
+   "start": 12.899,
+   "end": 16.41,
+   "words": [
+    [
+     "Mit",
+     12.899,
+     12.986
+    ],
+    [
+     "zwanzig",
+     13.129,
+     13.439
+    ],
+    [
+     "will",
+     13.609,
+     13.849
+    ],
+    [
+     "er",
+     13.849,
+     13.999
+    ],
+    [
+     "sie",
+     14.009,
+     14.169
+    ],
+    [
+     "ansprechen.",
+     14.169,
+     14.759
+    ],
+    [
+     "Er",
+     14.969,
+     15.119
+    ],
+    [
+     "geht",
+     15.129,
+     15.439
+    ],
+    [
+     "an",
+     15.449,
+     15.639
+    ],
+    [
+     "ihr",
+     15.689,
+     15.919
+    ],
+    [
+     "vorbei.",
+     15.929,
+     16.319
+    ]
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "cap": "Mit achtunddreißig schreibt er eine Bewerbung. Fertig seit Mai.",
+   "say": "Mit achtunddreißig schreibt er eine Bewerbung. Fertig seit Mai.",
+   "score": 1.0,
+   "asr": "Mit 38 schreibt er eine Bewerbung. Fertig seit Mai.",
+   "emph": [],
+   "start": 17.11,
+   "end": 21.177,
+   "words": [
+    [
+     "Mit",
+     17.11,
+     17.383
+    ],
+    [
+     "achtunddreißig",
+     18.059,
+     18.37
+    ],
+    [
+     "schreibt",
+     18.38,
+     18.779
+    ],
+    [
+     "er",
+     18.779,
+     18.97
+    ],
+    [
+     "eine",
+     19.02,
+     19.18
+    ],
+    [
+     "Bewerbung.",
+     19.18,
+     19.756
+    ],
+    [
+     "Fertig",
+     19.98,
+     20.45
+    ],
+    [
+     "seit",
+     20.46,
+     20.77
+    ],
+    [
+     "Mai.",
+     20.779,
+     21.13
+    ]
+   ]
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "cap": "Er löscht sie. Papa ist nicht mal im Raum.",
+   "say": "Er löscht sie. Papa ist nicht mal im Raum.",
+   "score": 1.0,
+   "asr": "Er löscht sie, Papa ist nicht mal im Raum.",
+   "emph": [],
+   "start": 21.627,
+   "end": 23.977,
+   "words": [
+    [
+     "Er",
+     21.627,
+     21.687
+    ],
+    [
+     "löscht",
+     21.697,
+     22.177
+    ],
+    [
+     "sie.",
+     22.177,
+     22.354
+    ],
+    [
+     "Papa",
+     22.497,
+     22.86
+    ],
+    [
+     "ist",
+     22.897,
+     23.057
+    ],
+    [
+     "nicht",
+     23.057,
+     23.217
+    ],
+    [
+     "mal",
+     23.217,
+     23.447
+    ],
+    [
+     "im",
+     23.457,
+     23.607
+    ],
+    [
+     "Raum.",
+     23.617,
+     23.978
+    ]
+   ]
+  },
+  {
+   "id": "d1",
+   "scene": 3,
+   "cap": "Sein Kleiner will auf den Baum klettern. Und Tom macht den Mund auf.",
+   "say": "Sein Kleiner will auf den Baum klettern. Und Tom macht den Mund auf.",
+   "score": 1.0,
+   "asr": "Sein Kleiner will auf den Baum klettern und Tom macht den Mund auf.",
+   "emph": [],
+   "start": 24.977,
+   "end": 28.611,
+   "words": [
+    [
+     "Sein",
+     24.977,
+     25.237
+    ],
+    [
+     "Kleiner",
+     25.287,
+     25.767
+    ],
+    [
+     "will",
+     25.767,
+     26.007
+    ],
+    [
+     "auf",
+     26.007,
+     26.087
+    ],
+    [
+     "den",
+     26.087,
+     26.247
+    ],
+    [
+     "Baum",
+     26.247,
+     26.557
+    ],
+    [
+     "klettern.",
+     26.567,
+     27.127
+    ],
+    [
+     "Und",
+     27.127,
+     27.287
+    ],
+    [
+     "Tom",
+     27.287,
+     27.57
+    ],
+    [
+     "macht",
+     27.607,
+     27.847
+    ],
+    [
+     "den",
+     27.847,
+     28.007
+    ],
+    [
+     "Mund",
+     28.007,
+     28.397
+    ],
+    [
+     "auf.",
+     28.407,
+     28.61
+    ]
+   ]
+  },
+  {
+   "id": "d2",
+   "scene": 3,
+   "cap": "Im letzten Moment beißt er sich auf die Zunge.",
+   "say": "Im letzten Moment beißt er sich auf die Zunge.",
+   "score": 1.0,
+   "asr": "Im letzten Moment beißt er sich auf die Zunge.",
+   "emph": [],
+   "start": 29.311,
+   "end": 31.831,
+   "words": [
+    [
+     "Im",
+     29.311,
+     29.371
+    ],
+    [
+     "letzten",
+     29.461,
+     29.861
+    ],
+    [
+     "Moment",
+     29.861,
+     30.331
+    ],
+    [
+     "beißt",
+     30.341,
+     30.731
+    ],
+    [
+     "er",
+     30.741,
+     30.891
+    ],
+    [
+     "sich",
+     30.901,
+     31.061
+    ],
+    [
+     "auf",
+     31.061,
+     31.221
+    ],
+    [
+     "die",
+     31.221,
+     31.381
+    ],
+    [
+     "Zunge.",
+     31.381,
+     31.831
+    ]
+   ]
+  },
+  {
+   "id": "g1",
+   "scene": 4,
+   "cap": "Das ist die innere Stimme. Nur geliehen. Seit dreißig Jahren.",
+   "say": "Das ist die innere Stimme. Nur geliehen. Seit dreißig Jahren.",
+   "score": 1.0,
+   "asr": "Das ist die innere Stimme. Nur geliehen. Seit 30 Jahren.",
+   "emph": [],
+   "start": 32.481,
+   "end": 36.715,
+   "words": [
+    [
+     "Das",
+     32.481,
+     32.674
+    ],
+    [
+     "ist",
+     32.791,
+     32.951
+    ],
+    [
+     "die",
+     32.951,
+     33.111
+    ],
+    [
+     "innere",
+     33.111,
+     33.591
+    ],
+    [
+     "Stimme.",
+     33.591,
+     34.061
+    ],
+    [
+     "Nur",
+     34.231,
+     34.581
+    ],
+    [
+     "geliehen.",
+     34.631,
+     35.288
+    ],
+    [
+     "Seit",
+     35.431,
+     35.741
+    ],
+    [
+     "dreißig",
+     35.911,
+     36.101
+    ],
+    [
+     "Jahren.",
+     36.391,
+     36.715
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 5,
+   "cap": "Eigentlich zweifelst nicht du an dir. Du sprichst nur nach.",
+   "say": "Eigentlich zweifelst nicht du an dir. Du sprichst nur nach.",
+   "score": 1.0,
+   "asr": "Eigentlich zweifelst nicht du an dir, du sprichst nur nach.",
+   "emph": [],
+   "start": 37.515,
+   "end": 40.965,
+   "words": [
+    [
+     "Eigentlich",
+     37.515,
+     37.985
+    ],
+    [
+     "zweifelst",
+     37.985,
+     38.695
+    ],
+    [
+     "nicht",
+     38.705,
+     38.865
+    ],
+    [
+     "du",
+     38.865,
+     39.015
+    ],
+    [
+     "an",
+     39.025,
+     39.215
+    ],
+    [
+     "dir.",
+     39.265,
+     39.442
+    ],
+    [
+     "Du",
+     39.585,
+     39.735
+    ],
+    [
+     "sprichst",
+     39.745,
+     40.415
+    ],
+    [
+     "nur",
+     40.465,
+     40.695
+    ],
+    [
+     "nach.",
+     40.705,
+     40.965
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "scene": 6,
+   "cap": "Wie heißt dein Satz? Und wer hat ihn zuerst gesagt?",
+   "say": "Wie heißt dein Satz? Und wer hat ihn zuerst gesagt?",
+   "score": 1.0,
+   "asr": "Wie heißt dein Satz und wer hat ihn zuerst gesagt?",
+   "emph": [],
+   "start": 41.765,
+   "end": 44.699,
+   "words": [
+    [
+     "Wie",
+     41.765,
+     41.825
+    ],
+    [
+     "heißt",
+     41.835,
+     42.225
+    ],
+    [
+     "dein",
+     42.235,
+     42.545
+    ],
+    [
+     "Satz?",
+     42.555,
+     42.865
+    ],
+    [
+     "Und",
+     42.955,
+     43.185
+    ],
+    [
+     "wer",
+     43.195,
+     43.355
+    ],
+    [
+     "hat",
+     43.355,
+     43.585
+    ],
+    [
+     "ihn",
+     43.595,
+     43.755
+    ],
+    [
+     "zuerst",
+     43.755,
+     44.225
+    ],
+    [
+     "gesagt?",
+     44.235,
+     44.625
+    ]
+   ]
+  }
+ ]
+};

@@ -1,1 +1,645 @@
-window.TIMING={"total": 47.01500000000005, "segments": [{"id": "h1", "scene": 0, "text": "Er hat sich das Knie aufgeschlagen. Er weint. Und sagt: Entschuldigung.", "start": 0.1, "end": 4.985, "words": [["Er", 0.1, 0.3], ["hat", 0.3, 0.555], ["sich", 0.555, 0.865], ["das", 0.865, 1.12], ["Knie", 1.12, 1.43], ["aufgeschlagen.", 1.43, 2.29], ["Er", 2.47, 2.67], ["weint.", 2.67, 3.09], ["Und", 3.27, 3.525], ["sagt:", 3.525, 3.89], ["Entschuldigung.", 3.89, 4.805]]}, {"id": "a1", "scene": 1, "text": "Mit fünf fiel er vom Rad. Opa sagte: Jungs weinen nicht.", "start": 5.705, "end": 9.584999999999999, "words": [["Mit", 5.705, 5.96], ["fünf", 5.96, 6.27], ["fiel", 6.27, 6.58], ["er", 6.58, 6.78], ["vom", 6.78, 7.035], ["Rad.", 7.035, 7.345], ["Opa", 7.525, 7.78], ["sagte:", 7.78, 8.2], ["Jungs", 8.2, 8.565], ["weinen", 8.565, 8.985], ["nicht.", 8.985, 9.405]]}, {"id": "b1", "scene": 2, "text": "Also sagt er Sorry. Beim Impfen. Beim Zeugnis. Bei Mamas Umzug.", "start": 10.155, "end": 14.78, "words": [["Also", 10.155, 10.465], ["sagt", 10.465, 10.775], ["er", 10.775, 10.975], ["Sorry.", 10.975, 11.395], ["Beim", 11.575, 11.885], ["Impfen.", 11.885, 12.36], ["Beim", 12.54, 12.85], ["Zeugnis.", 12.85, 13.38], ["Bei", 13.56, 13.815], ["Mamas", 13.815, 14.18], ["Umzug.", 14.18, 14.6]]}, {"id": "b2", "scene": 2, "text": "Mit sechzehn macht sie Schluss. Er sagt: Sorry, dass ich heule.", "start": 15.35, "end": 19.615, "words": [["Mit", 15.35, 15.605], ["sechzehn", 15.605, 16.135], ["macht", 16.135, 16.5], ["sie", 16.5, 16.755], ["Schluss.", 16.755, 17.285], ["Er", 17.465, 17.665], ["sagt:", 17.665, 18.03], ["Sorry,", 18.03, 18.45], ["dass", 18.45, 18.76], ["ich", 18.76, 19.015], ["heule.", 19.015, 19.435]]}, {"id": "b3", "scene": 2, "text": "Mit dreißig stirbt sein Hund. Er lacht: Ist ja nur ein Hund.", "start": 20.435, "end": 24.569999999999993, "words": [["Mit", 20.435, 20.69], ["dreißig", 20.69, 21.165], ["stirbt", 21.165, 21.585], ["sein", 21.585, 21.895], ["Hund.", 21.895, 22.26], ["Er", 22.44, 22.64], ["lacht:", 22.64, 23.06], ["Ist", 23.06, 23.315], ["ja", 23.315, 23.515], ["nur", 23.515, 23.77], ["ein", 23.77, 24.025], ["Hund.", 24.025, 24.39]]}, {"id": "d1", "scene": 3, "text": "Zu Hause sagt er: Sorry, bin heute anstrengend.", "start": 25.489999999999995, "end": 28.58999999999999, "words": [["Zu", 25.49, 25.69], ["Hause", 25.69, 26.055], ["sagt", 26.055, 26.365], ["er:", 26.365, 26.62], ["Sorry,", 26.62, 27.04], ["bin", 27.04, 27.295], ["heute", 27.295, 27.66], ["anstrengend.", 27.66, 28.41]]}, {"id": "d2", "scene": 3, "text": "Und wenn seine Stimme zittert, hustet er kurz.", "start": 29.15999999999999, "end": 32.20499999999999, "words": [["Und", 29.16, 29.415], ["wenn", 29.415, 29.725], ["seine", 29.725, 30.09], ["Stimme", 30.09, 30.51], ["zittert,", 30.51, 31.04], ["hustet", 31.04, 31.46], ["er", 31.46, 31.66], ["kurz.", 31.66, 32.025]]}, {"id": "g1", "scene": 4, "text": "Das ist Scham. Er schämt sich nicht für etwas. Er schämt sich fürs Fühlen.", "start": 32.77499999999999, "end": 37.93000000000002, "words": [["Das", 32.775, 33.03], ["ist", 33.03, 33.285], ["Scham.", 33.285, 33.705], ["Er", 33.885, 34.085], ["schämt", 34.085, 34.505], ["sich", 34.505, 34.815], ["nicht", 34.815, 35.18], ["für", 35.18, 35.435], ["etwas.", 35.435, 35.855], ["Er", 36.035, 36.235], ["schämt", 36.235, 36.655], ["sich", 36.655, 36.965], ["fürs", 36.965, 37.275], ["Fühlen.", 37.275, 37.75]]}, {"id": "e1", "scene": 5, "text": "Eigentlich sagst du Sorry, weil dein Herz funktioniert.", "start": 38.65000000000002, "end": 42.19000000000003, "words": [["Eigentlich", 38.65, 39.29], ["sagst", 39.29, 39.655], ["du", 39.655, 39.855], ["Sorry,", 39.855, 40.275], ["weil", 40.275, 40.585], ["dein", 40.585, 40.895], ["Herz", 40.895, 41.205], ["funktioniert.", 41.205, 42.01]]}, {"id": "k1", "scene": 6, "text": "Wer hat dir beigebracht, dass deine Tränen stören?", "start": 42.91000000000003, "end": 45.99500000000005, "words": [["Wer", 42.91, 43.165], ["hat", 43.165, 43.42], ["dir", 43.42, 43.675], ["beigebracht,", 43.675, 44.425], ["dass", 44.425, 44.735], ["deine", 44.735, 45.1], ["Tränen", 45.1, 45.52], ["stören?", 45.52, 45.995]]}]};
+window.TIMING={
+ "total": 45.619,
+ "segments": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "cap": "Er hat sich das Knie aufgeschlagen. Er weint. Und sagt: Entschuldigung.",
+   "say": "Er hat sich das Knie aufgeschlagen. Er weint. Und sagt: Entschuldigung.",
+   "score": 1.0,
+   "asr": "Er hat sich das Knie aufgeschlagen, er weint und sagt Entschuldigung.",
+   "emph": [],
+   "start": 0.12,
+   "end": 4.644,
+   "words": [
+    [
+     "Er",
+     0.12,
+     0.3
+    ],
+    [
+     "hat",
+     0.35,
+     0.51
+    ],
+    [
+     "sich",
+     0.51,
+     0.75
+    ],
+    [
+     "das",
+     0.75,
+     0.91
+    ],
+    [
+     "Knie",
+     0.91,
+     1.273
+    ],
+    [
+     "aufgeschlagen.",
+     1.31,
+     1.98
+    ],
+    [
+     "Er",
+     2.11,
+     2.3
+    ],
+    [
+     "weint.",
+     2.35,
+     2.927
+    ],
+    [
+     "Und",
+     2.99,
+     3.22
+    ],
+    [
+     "sagt:",
+     3.23,
+     3.62
+    ],
+    [
+     "Entschuldigung.",
+     3.79,
+     4.644
+    ]
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "cap": "Mit fünf fiel er vom Rad. Opa sagte: Jungs weinen nicht.",
+   "say": "Mit fünf fiel er vom Rad. Opa sagte: Jungs weinen nicht.",
+   "score": 0.977,
+   "asr": "Mit fünf fiel er vom Rat. Opa sagte, Jungs, weinen nicht.",
+   "emph": [],
+   "start": 5.444,
+   "end": 9.44,
+   "words": [
+    [
+     "Mit",
+     5.444,
+     5.531
+    ],
+    [
+     "fünf",
+     5.594,
+     5.904
+    ],
+    [
+     "fiel",
+     5.994,
+     6.304
+    ],
+    [
+     "er",
+     6.314,
+     6.464
+    ],
+    [
+     "vom",
+     6.474,
+     6.634
+    ],
+    [
+     "Rad.",
+     6.634,
+     6.784
+    ],
+    [
+     "Opa",
+     7.114,
+     7.464
+    ],
+    [
+     "sagte:",
+     7.514,
+     7.84
+    ],
+    [
+     "Jungs",
+     7.994,
+     8.464
+    ],
+    [
+     "weinen",
+     8.634,
+     9.244
+    ],
+    [
+     "nicht.",
+     9.274,
+     9.441
+    ]
+   ]
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "cap": "Also sagt er Sorry. Beim Impfen. Beim Zeugnis. Bei Mamas Umzug.",
+   "say": "Also sagt er Sorry. Beim Impfen. Beim Zeugnis. Bei Mamas Umzug.",
+   "score": 0.98,
+   "asr": "Also sagte er Sorry, beim Impfen, beim Zeugnis, beim Mamas Umzug.",
+   "emph": [],
+   "start": 10.09,
+   "end": 14.735,
+   "words": [
+    [
+     "Also",
+     10.09,
+     10.35
+    ],
+    [
+     "sagt",
+     10.4,
+     10.71
+    ],
+    [
+     "er",
+     10.8,
+     10.99
+    ],
+    [
+     "Sorry.",
+     11.04,
+     11.51
+    ],
+    [
+     "Beim",
+     11.68,
+     11.91
+    ],
+    [
+     "Impfen.",
+     11.92,
+     12.417
+    ],
+    [
+     "Beim",
+     12.56,
+     12.79
+    ],
+    [
+     "Zeugnis.",
+     12.8,
+     13.377
+    ],
+    [
+     "Bei",
+     13.52,
+     13.64
+    ],
+    [
+     "Mamas",
+     13.64,
+     14.15
+    ],
+    [
+     "Umzug.",
+     14.16,
+     14.735
+    ]
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "cap": "Mit sechzehn macht sie Schluss. Er sagt: Sorry, dass ich heule.",
+   "say": "Mit sechzehn macht sie Schluss. Er sagt: Sorry, dass ich heule.",
+   "score": 1.0,
+   "asr": "Mit 16 macht sie Schluss. Er sagt, Sorry, dass ich heule.",
+   "emph": [],
+   "start": 15.185,
+   "end": 18.878,
+   "words": [
+    [
+     "Mit",
+     15.185,
+     15.272
+    ],
+    [
+     "sechzehn",
+     15.575,
+     15.837
+    ],
+    [
+     "macht",
+     15.895,
+     16.205
+    ],
+    [
+     "sie",
+     16.215,
+     16.375
+    ],
+    [
+     "Schluss.",
+     16.375,
+     16.685
+    ],
+    [
+     "Er",
+     16.935,
+     17.125
+    ],
+    [
+     "sagt:",
+     17.175,
+     17.405
+    ],
+    [
+     "Sorry,",
+     17.655,
+     18.005
+    ],
+    [
+     "dass",
+     18.055,
+     18.215
+    ],
+    [
+     "ich",
+     18.215,
+     18.375
+    ],
+    [
+     "heule.",
+     18.375,
+     18.818
+    ]
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "cap": "Mit dreißig stirbt sein Hund. Er lacht: Ist ja nur ein Hund.",
+   "say": "Mit dreißig stirbt sein Hund. Er lacht: Ist ja nur ein Hund.",
+   "score": 1.0,
+   "asr": "Mit dreißig stirbt sein Hund, er lacht, ist ja nur ein Hund.",
+   "emph": [],
+   "start": 19.578,
+   "end": 23.507,
+   "words": [
+    [
+     "Mit",
+     19.578,
+     19.851
+    ],
+    [
+     "dreißig",
+     19.888,
+     20.398
+    ],
+    [
+     "stirbt",
+     20.448,
+     20.838
+    ],
+    [
+     "sein",
+     20.848,
+     21.088
+    ],
+    [
+     "Hund.",
+     21.088,
+     21.398
+    ],
+    [
+     "Er",
+     21.568,
+     21.718
+    ],
+    [
+     "lacht:",
+     21.728,
+     22.065
+    ],
+    [
+     "Ist",
+     22.288,
+     22.518
+    ],
+    [
+     "ja",
+     22.528,
+     22.678
+    ],
+    [
+     "nur",
+     22.688,
+     22.918
+    ],
+    [
+     "ein",
+     22.928,
+     23.088
+    ],
+    [
+     "Hund.",
+     23.088,
+     23.507
+    ]
+   ]
+  },
+  {
+   "id": "d1",
+   "scene": 3,
+   "cap": "Zu Hause sagt er: Sorry, bin heute anstrengend.",
+   "say": "Zu Hause sagt er: Sorry, bin heute anstrengend.",
+   "score": 1.0,
+   "asr": "Zu Hause sagt er, sorry, bin heute anstrengend.",
+   "emph": [],
+   "start": 24.507,
+   "end": 27.573,
+   "words": [
+    [
+     "Zu",
+     24.507,
+     24.567
+    ],
+    [
+     "Hause",
+     24.657,
+     25.047
+    ],
+    [
+     "sagt",
+     25.057,
+     25.287
+    ],
+    [
+     "er:",
+     25.377,
+     25.527
+    ],
+    [
+     "Sorry,",
+     25.777,
+     26.167
+    ],
+    [
+     "bin",
+     26.417,
+     26.647
+    ],
+    [
+     "heute",
+     26.657,
+     26.897
+    ],
+    [
+     "anstrengend.",
+     26.897,
+     27.573
+    ]
+   ]
+  },
+  {
+   "id": "d2",
+   "scene": 3,
+   "cap": "Und wenn seine Stimme zittert, hustet er kurz.",
+   "say": "Und wenn seine Stimme zittert, hustet er kurz.",
+   "score": 1.0,
+   "asr": "Und wenn seine Stimme zittert, hustet er kurz.",
+   "emph": [],
+   "start": 28.023,
+   "end": 30.693,
+   "words": [
+    [
+     "Und",
+     28.023,
+     28.083
+    ],
+    [
+     "wenn",
+     28.093,
+     28.403
+    ],
+    [
+     "seine",
+     28.413,
+     28.653
+    ],
+    [
+     "Stimme",
+     28.653,
+     28.973
+    ],
+    [
+     "zittert,",
+     28.973,
+     29.443
+    ],
+    [
+     "hustet",
+     29.613,
+     30.093
+    ],
+    [
+     "er",
+     30.093,
+     30.243
+    ],
+    [
+     "kurz.",
+     30.253,
+     30.643
+    ]
+   ]
+  },
+  {
+   "id": "g1",
+   "scene": 4,
+   "cap": "Das ist Scham. Er schämt sich nicht für etwas. Er schämt sich fürs Fühlen.",
+   "say": "Das ist Scham. Er schämt sich nicht für etwas. Er schämt sich fürs Fühlen.",
+   "score": 1.0,
+   "asr": "Das ist Scham, er schämt sich nicht für etwas, er schämt sich fürs Fühlen.",
+   "emph": [],
+   "start": 31.343,
+   "end": 35.911,
+   "words": [
+    [
+     "Das",
+     31.343,
+     31.536
+    ],
+    [
+     "ist",
+     31.653,
+     31.936
+    ],
+    [
+     "Scham.",
+     31.973,
+     32.403
+    ],
+    [
+     "Er",
+     32.613,
+     32.763
+    ],
+    [
+     "schämt",
+     32.773,
+     33.243
+    ],
+    [
+     "sich",
+     33.333,
+     33.493
+    ],
+    [
+     "nicht",
+     33.493,
+     33.733
+    ],
+    [
+     "für",
+     33.733,
+     33.963
+    ],
+    [
+     "etwas.",
+     33.973,
+     34.235
+    ],
+    [
+     "Er",
+     34.453,
+     34.603
+    ],
+    [
+     "schämt",
+     34.613,
+     35.003
+    ],
+    [
+     "sich",
+     35.013,
+     35.173
+    ],
+    [
+     "fürs",
+     35.173,
+     35.403
+    ],
+    [
+     "Fühlen.",
+     35.493,
+     35.911
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 5,
+   "cap": "Eigentlich sagst du Sorry, weil dein Herz funktioniert.",
+   "say": "Eigentlich sagst du Sorry, weil dein Herz funktioniert.",
+   "score": 1.0,
+   "asr": "Eigentlich sagst du sorry, weil dein Herz funktioniert.",
+   "emph": [],
+   "start": 36.711,
+   "end": 39.569,
+   "words": [
+    [
+     "Eigentlich",
+     36.711,
+     37.181
+    ],
+    [
+     "sagst",
+     37.181,
+     37.491
+    ],
+    [
+     "du",
+     37.501,
+     37.691
+    ],
+    [
+     "Sorry,",
+     37.741,
+     38.051
+    ],
+    [
+     "weil",
+     38.141,
+     38.381
+    ],
+    [
+     "dein",
+     38.381,
+     38.541
+    ],
+    [
+     "Herz",
+     38.541,
+     38.771
+    ],
+    [
+     "funktioniert.",
+     38.861,
+     39.569
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "scene": 6,
+   "cap": "Wer hat dir beigebracht, dass deine Tränen stören?",
+   "say": "Wer hat dir beigebracht, dass deine Tränen stören?",
+   "score": 1.0,
+   "asr": "Wer hat dir beigebracht, dass deine Tränen stören?",
+   "emph": [],
+   "start": 40.369,
+   "end": 43.019,
+   "words": [
+    [
+     "Wer",
+     40.369,
+     40.589
+    ],
+    [
+     "hat",
+     40.599,
+     40.759
+    ],
+    [
+     "dir",
+     40.759,
+     40.989
+    ],
+    [
+     "beigebracht,",
+     40.999,
+     41.522
+    ],
+    [
+     "dass",
+     41.559,
+     41.719
+    ],
+    [
+     "deine",
+     41.719,
+     42.039
+    ],
+    [
+     "Tränen",
+     42.039,
+     42.509
+    ],
+    [
+     "stören?",
+     42.519,
+     43.019
+    ]
+   ]
+  }
+ ]
+};

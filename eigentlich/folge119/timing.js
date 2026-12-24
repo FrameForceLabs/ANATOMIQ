@@ -1,1 +1,688 @@
-window.TIMING={"total": 49.26000000000006, "segments": [{"id": "h1", "scene": 0, "text": "Man merkt sie gar nicht. Das ist das schönste Lob ihrer Kindheit.", "start": 0.1, "end": 4.51, "words": [["Man", 0.1, 0.355], ["merkt", 0.355, 0.72], ["sie", 0.72, 0.975], ["gar", 0.975, 1.23], ["nicht.", 1.23, 1.65], ["Das", 1.83, 2.085], ["ist", 2.085, 2.34], ["das", 2.34, 2.595], ["schönste", 2.595, 3.125], ["Lob", 3.125, 3.38], ["ihrer", 3.38, 3.745], ["Kindheit.", 3.745, 4.33]]}, {"id": "a1", "scene": 1, "text": "Ihr Bruder schreit. Alle rennen. Sie räumt leise auf.", "start": 5.2299999999999995, "end": 9.055, "words": [["Ihr", 5.23, 5.485], ["Bruder", 5.485, 5.905], ["schreit.", 5.905, 6.435], ["Alle", 6.615, 6.925], ["rennen.", 6.925, 7.4], ["Sie", 7.58, 7.835], ["räumt", 7.835, 8.2], ["leise", 8.2, 8.565], ["auf.", 8.565, 8.875]]}, {"id": "b1", "scene": 2, "text": "Hundertmal hört sie: Mit dir hat man gar keine Arbeit.", "start": 9.625, "end": 13.180000000000005, "words": [["Hundertmal", 9.625, 10.265], ["hört", 10.265, 10.575], ["sie:", 10.575, 10.885], ["Mit", 10.885, 11.14], ["dir", 11.14, 11.395], ["hat", 11.395, 11.65], ["man", 11.65, 11.905], ["gar", 11.905, 12.16], ["keine", 12.16, 12.525], ["Arbeit.", 12.525, 13.0]]}, {"id": "b2", "scene": 2, "text": "Sie hat Hunger. Sie sagt nichts. Das wäre ja Arbeit.", "start": 13.750000000000005, "end": 17.555000000000007, "words": [["Sie", 13.75, 14.005], ["hat", 14.005, 14.26], ["Hunger.", 14.26, 14.735], ["Sie", 14.915, 15.17], ["sagt", 15.17, 15.48], ["nichts.", 15.48, 15.955], ["Das", 16.135, 16.39], ["wäre", 16.39, 16.7], ["ja", 16.7, 16.9], ["Arbeit.", 16.9, 17.375]]}, {"id": "b3", "scene": 2, "text": "Sie hat Fieber. Sie legt sich selbst ins Bett.", "start": 18.275000000000006, "end": 21.535000000000004, "words": [["Sie", 18.275, 18.53], ["hat", 18.53, 18.785], ["Fieber.", 18.785, 19.26], ["Sie", 19.44, 19.695], ["legt", 19.695, 20.005], ["sich", 20.005, 20.315], ["selbst", 20.315, 20.735], ["ins", 20.735, 20.99], ["Bett.", 20.99, 21.355]]}, {"id": "b4", "scene": 2, "text": "Mit dreißig fragt der Kellner: Und Sie? Sie schaut zu den anderen.", "start": 22.355000000000004, "end": 26.64, "words": [["Mit", 22.355, 22.61], ["dreißig", 22.61, 23.085], ["fragt", 23.085, 23.45], ["der", 23.45, 23.705], ["Kellner:", 23.705, 24.235], ["Und", 24.235, 24.49], ["Sie?", 24.49, 24.8], ["Sie", 24.8, 25.055], ["schaut", 25.055, 25.475], ["zu", 25.475, 25.675], ["den", 25.675, 25.93], ["anderen.", 25.93, 26.46]]}, {"id": "d1", "scene": 3, "text": "Ihr Freund fragt, wohin in den Urlaub. Sie sagt: Mir egal.", "start": 27.21, "end": 31.199999999999996, "words": [["Ihr", 27.21, 27.465], ["Freund", 27.465, 27.885], ["fragt,", 27.885, 28.305], ["wohin", 28.305, 28.67], ["in", 28.67, 28.87], ["den", 28.87, 29.125], ["Urlaub.", 29.125, 29.6], ["Sie", 29.78, 30.035], ["sagt:", 30.035, 30.4], ["Mir", 30.4, 30.655], ["egal.", 30.655, 31.02]]}, {"id": "d2", "scene": 3, "text": "Zum Geburtstag wünscht sie sich: nichts. Wie jedes Jahr.", "start": 31.769999999999996, "end": 35.58000000000001, "words": [["Zum", 31.77, 32.025], ["Geburtstag", 32.025, 32.665], ["wünscht", 32.665, 33.14], ["sie", 33.14, 33.395], ["sich:", 33.395, 33.76], ["nichts.", 33.76, 34.235], ["Wie", 34.415, 34.67], ["jedes", 34.67, 35.035], ["Jahr.", 35.035, 35.4]]}, {"id": "g1", "scene": 4, "text": "So entsteht das brave Kind. Geliebt fürs Verschwinden.", "start": 36.15000000000001, "end": 39.815000000000026, "words": [["So", 36.15, 36.35], ["entsteht", 36.35, 36.88], ["das", 36.88, 37.135], ["brave", 37.135, 37.5], ["Kind.", 37.5, 37.865], ["Geliebt", 38.045, 38.52], ["fürs", 38.52, 38.83], ["Verschwinden.", 38.83, 39.635]]}, {"id": "e1", "scene": 5, "text": "Eigentlich warst du nie einfach. Du hast dich nur leicht gemacht.", "start": 40.535000000000025, "end": 44.910000000000046, "words": [["Eigentlich", 40.535, 41.175], ["warst", 41.175, 41.54], ["du", 41.54, 41.74], ["nie", 41.74, 41.995], ["einfach.", 41.995, 42.525], ["Du", 42.705, 42.905], ["hast", 42.905, 43.215], ["dich", 43.215, 43.525], ["nur", 43.525, 43.78], ["leicht", 43.78, 44.2], ["gemacht.", 44.2, 44.73]]}, {"id": "k1", "scene": 6, "text": "Was willst du essen, wenn keiner zuschaut?", "start": 45.630000000000045, "end": 48.24000000000006, "words": [["Was", 45.63, 45.885], ["willst", 45.885, 46.305], ["du", 46.305, 46.505], ["essen,", 46.505, 46.925], ["wenn", 46.925, 47.235], ["keiner", 47.235, 47.655], ["zuschaut?", 47.655, 48.24]]}]};
+window.TIMING={
+ "total": 47.637,
+ "segments": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "cap": "Man merkt sie gar nicht. Das ist das schönste Lob ihrer Kindheit.",
+   "say": "Man merkt sie gar nicht. Das ist das schönste Lob ihrer Kindheit.",
+   "score": 1.0,
+   "asr": "Man merkt sie gar nicht. Das ist das schönste Lob ihrer Kindheit.",
+   "emph": [],
+   "start": 0.12,
+   "end": 4.42,
+   "words": [
+    [
+     "Man",
+     0.12,
+     0.393
+    ],
+    [
+     "merkt",
+     0.43,
+     0.86
+    ],
+    [
+     "sie",
+     0.91,
+     1.14
+    ],
+    [
+     "gar",
+     1.15,
+     1.38
+    ],
+    [
+     "nicht.",
+     1.39,
+     1.652
+    ],
+    [
+     "Das",
+     1.95,
+     2.233
+    ],
+    [
+     "ist",
+     2.27,
+     2.43
+    ],
+    [
+     "das",
+     2.43,
+     2.66
+    ],
+    [
+     "schönste",
+     2.67,
+     3.23
+    ],
+    [
+     "Lob",
+     3.23,
+     3.58
+    ],
+    [
+     "ihrer",
+     3.63,
+     3.87
+    ],
+    [
+     "Kindheit.",
+     3.87,
+     4.42
+    ]
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "cap": "Ihr Bruder schreit. Alle rennen. Sie räumt leise auf.",
+   "say": "Ihr Bruder schreit. Alle rennen. Sie räumt leise auf.",
+   "score": 1.0,
+   "asr": "Ihr Bruder schreit, alle rennen, sie räumt leise auf.",
+   "emph": [],
+   "start": 5.22,
+   "end": 8.548,
+   "words": [
+    [
+     "Ihr",
+     5.22,
+     5.36
+    ],
+    [
+     "Bruder",
+     5.37,
+     5.76
+    ],
+    [
+     "schreit.",
+     5.77,
+     6.16
+    ],
+    [
+     "Alle",
+     6.33,
+     6.64
+    ],
+    [
+     "rennen.",
+     6.65,
+     7.067
+    ],
+    [
+     "Sie",
+     7.21,
+     7.37
+    ],
+    [
+     "räumt",
+     7.37,
+     7.76
+    ],
+    [
+     "leise",
+     7.85,
+     8.293
+    ],
+    [
+     "auf.",
+     8.33,
+     8.548
+    ]
+   ]
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "cap": "Hundertmal hört sie: Mit dir hat man gar keine Arbeit.",
+   "say": "Hundertmal hört sie: Mit dir hat man gar keine Arbeit.",
+   "score": 1.0,
+   "asr": "Hundertmal hört sie, mit dir hat man gar keine Arbeit.",
+   "emph": [],
+   "start": 9.198,
+   "end": 12.974,
+   "words": [
+    [
+     "Hundertmal",
+     9.198,
+     9.791
+    ],
+    [
+     "hört",
+     9.828,
+     10.138
+    ],
+    [
+     "sie:",
+     10.148,
+     10.378
+    ],
+    [
+     "Mit",
+     10.628,
+     10.965
+    ],
+    [
+     "dir",
+     11.028,
+     11.311
+    ],
+    [
+     "hat",
+     11.348,
+     11.578
+    ],
+    [
+     "man",
+     11.588,
+     11.818
+    ],
+    [
+     "gar",
+     11.828,
+     12.111
+    ],
+    [
+     "keine",
+     12.148,
+     12.468
+    ],
+    [
+     "Arbeit.",
+     12.468,
+     12.938
+    ]
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "cap": "Sie hat Hunger. Sie sagt nichts. Das wäre ja Arbeit.",
+   "say": "Sie hat Hunger. Sie sagt nichts. Das wäre ja Arbeit.",
+   "score": 1.0,
+   "asr": "Sie hat Hunger. Sie sagt nichts. Das wäre ja Arbeit.",
+   "emph": [],
+   "start": 13.424,
+   "end": 17.018,
+   "words": [
+    [
+     "Sie",
+     13.424,
+     13.697
+    ],
+    [
+     "hat",
+     13.734,
+     13.964
+    ],
+    [
+     "Hunger.",
+     13.974,
+     14.364
+    ],
+    [
+     "Sie",
+     14.614,
+     14.774
+    ],
+    [
+     "sagt",
+     14.774,
+     15.004
+    ],
+    [
+     "nichts.",
+     15.174,
+     15.404
+    ],
+    [
+     "Das",
+     15.654,
+     15.884
+    ],
+    [
+     "wäre",
+     15.894,
+     16.204
+    ],
+    [
+     "ja",
+     16.214,
+     16.444
+    ],
+    [
+     "Arbeit.",
+     16.534,
+     17.018
+    ]
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "cap": "Sie hat Fieber. Sie legt sich selbst ins Bett.",
+   "say": "Sie hat Fieber. Sie legt sich selbst ins Bett.",
+   "score": 1.0,
+   "asr": "Sie hat Fieber, sie legt sich selbst ins Bett.",
+   "emph": [],
+   "start": 17.618,
+   "end": 20.619,
+   "words": [
+    [
+     "Sie",
+     17.618,
+     17.891
+    ],
+    [
+     "hat",
+     17.928,
+     18.158
+    ],
+    [
+     "Fieber.",
+     18.168,
+     18.718
+    ],
+    [
+     "Sie",
+     18.888,
+     19.118
+    ],
+    [
+     "legt",
+     19.128,
+     19.438
+    ],
+    [
+     "sich",
+     19.448,
+     19.608
+    ],
+    [
+     "selbst",
+     19.608,
+     19.998
+    ],
+    [
+     "ins",
+     20.008,
+     20.238
+    ],
+    [
+     "Bett.",
+     20.248,
+     20.619
+    ]
+   ]
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "cap": "Mit dreißig fragt der Kellner: Und Sie? Sie schaut zu den anderen.",
+   "say": "Mit dreißig fragt der Kellner: Und Sie? Sie schaut zu den anderen.",
+   "score": 1.0,
+   "asr": "Mit dreißig fragt der Kellner, und sie, sie schaut zu den anderen.",
+   "emph": [],
+   "start": 21.319,
+   "end": 25.216,
+   "words": [
+    [
+     "Mit",
+     21.319,
+     21.432
+    ],
+    [
+     "dreißig",
+     21.469,
+     21.899
+    ],
+    [
+     "fragt",
+     21.949,
+     22.259
+    ],
+    [
+     "der",
+     22.269,
+     22.349
+    ],
+    [
+     "Kellner:",
+     22.349,
+     22.926
+    ],
+    [
+     "Und",
+     23.069,
+     23.299
+    ],
+    [
+     "Sie?",
+     23.309,
+     23.539
+    ],
+    [
+     "Sie",
+     23.789,
+     23.949
+    ],
+    [
+     "schaut",
+     23.949,
+     24.392
+    ],
+    [
+     "zu",
+     24.429,
+     24.579
+    ],
+    [
+     "den",
+     24.589,
+     24.749
+    ],
+    [
+     "anderen.",
+     24.749,
+     25.216
+    ]
+   ]
+  },
+  {
+   "id": "d1",
+   "scene": 3,
+   "cap": "Ihr Freund fragt, wohin in den Urlaub. Sie sagt: Mir egal.",
+   "say": "Ihr Freund fragt, wohin in den Urlaub. Sie sagt: Mir egal.",
+   "score": 1.0,
+   "asr": "Ihr Freund fragt, wohin in den Urlaub, sie sagt, mir egal.",
+   "emph": [],
+   "start": 25.866,
+   "end": 29.622,
+   "words": [
+    [
+     "Ihr",
+     25.866,
+     26.006
+    ],
+    [
+     "Freund",
+     26.016,
+     26.336
+    ],
+    [
+     "fragt,",
+     26.336,
+     26.566
+    ],
+    [
+     "wohin",
+     26.736,
+     27.126
+    ],
+    [
+     "in",
+     27.136,
+     27.286
+    ],
+    [
+     "den",
+     27.296,
+     27.376
+    ],
+    [
+     "Urlaub.",
+     27.376,
+     27.926
+    ],
+    [
+     "Sie",
+     28.096,
+     28.256
+    ],
+    [
+     "sagt:",
+     28.256,
+     28.486
+    ],
+    [
+     "Mir",
+     28.816,
+     29.099
+    ],
+    [
+     "egal.",
+     29.136,
+     29.622
+    ]
+   ]
+  },
+  {
+   "id": "d2",
+   "scene": 3,
+   "cap": "Zum Geburtstag wünscht sie sich: nichts. Wie jedes Jahr.",
+   "say": "Zum Geburtstag wünscht sie sich: nichts. Wie jedes Jahr.",
+   "score": 1.0,
+   "asr": "Zum Geburtstag wünscht sie sich nichts, wie jedes Jahr.",
+   "emph": [],
+   "start": 30.072,
+   "end": 33.498,
+   "words": [
+    [
+     "Zum",
+     30.072,
+     30.212
+    ],
+    [
+     "Geburtstag",
+     30.222,
+     30.932
+    ],
+    [
+     "wünscht",
+     30.942,
+     31.342
+    ],
+    [
+     "sie",
+     31.342,
+     31.572
+    ],
+    [
+     "sich:",
+     31.582,
+     31.892
+    ],
+    [
+     "nichts.",
+     31.902,
+     32.212
+    ],
+    [
+     "Wie",
+     32.622,
+     32.852
+    ],
+    [
+     "jedes",
+     32.862,
+     33.212
+    ],
+    [
+     "Jahr.",
+     33.262,
+     33.498
+    ]
+   ]
+  },
+  {
+   "id": "g1",
+   "scene": 4,
+   "cap": "So entsteht das brave Kind. Geliebt fürs Verschwinden.",
+   "say": "So entsteht das brave Kind. Geliebt fürs Verschwinden.",
+   "score": 1.0,
+   "asr": "So entsteht das brave Kind, geliebt fürs Verschwinden.",
+   "emph": [],
+   "start": 34.148,
+   "end": 37.766,
+   "words": [
+    [
+     "So",
+     34.148,
+     34.208
+    ],
+    [
+     "entsteht",
+     34.377,
+     34.928
+    ],
+    [
+     "das",
+     34.938,
+     35.168
+    ],
+    [
+     "brave",
+     35.178,
+     35.608
+    ],
+    [
+     "Kind.",
+     35.657,
+     36.047
+    ],
+    [
+     "Geliebt",
+     36.218,
+     36.767
+    ],
+    [
+     "fürs",
+     36.778,
+     36.928
+    ],
+    [
+     "Verschwinden.",
+     37.098,
+     37.766
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 5,
+   "cap": "Eigentlich warst du nie einfach. Du hast dich nur leicht gemacht.",
+   "say": "Eigentlich warst du nie einfach. Du hast dich nur leicht gemacht.",
+   "score": 1.0,
+   "asr": "Eigentlich warst du nie einfach, du hast dich nur leicht gemacht.",
+   "emph": [],
+   "start": 38.566,
+   "end": 42.192,
+   "words": [
+    [
+     "Eigentlich",
+     38.566,
+     39.036
+    ],
+    [
+     "warst",
+     39.036,
+     39.426
+    ],
+    [
+     "du",
+     39.436,
+     39.586
+    ],
+    [
+     "nie",
+     39.596,
+     39.879
+    ],
+    [
+     "einfach.",
+     39.916,
+     40.329
+    ],
+    [
+     "Du",
+     40.476,
+     40.626
+    ],
+    [
+     "hast",
+     40.636,
+     40.876
+    ],
+    [
+     "dich",
+     40.876,
+     41.116
+    ],
+    [
+     "nur",
+     41.116,
+     41.346
+    ],
+    [
+     "leicht",
+     41.356,
+     41.756
+    ],
+    [
+     "gemacht.",
+     41.756,
+     42.193
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "scene": 6,
+   "cap": "Was willst du essen, wenn keiner zuschaut?",
+   "say": "Was willst du essen, wenn keiner zuschaut?",
+   "score": 1.0,
+   "asr": "Was willst du essen, wenn keiner zuschaut?",
+   "emph": [],
+   "start": 42.992,
+   "end": 45.037,
+   "words": [
+    [
+     "Was",
+     42.992,
+     43.052
+    ],
+    [
+     "willst",
+     43.062,
+     43.382
+    ],
+    [
+     "du",
+     43.382,
+     43.532
+    ],
+    [
+     "essen,",
+     43.542,
+     43.825
+    ],
+    [
+     "wenn",
+     43.942,
+     44.102
+    ],
+    [
+     "keiner",
+     44.102,
+     44.422
+    ],
+    [
+     "zuschaut?",
+     44.422,
+     45.012
+    ]
+   ]
+  }
+ ]
+};

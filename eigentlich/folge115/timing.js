@@ -1,1 +1,698 @@
-window.TIMING={"total": 48.45000000000007, "segments": [{"id": "h1", "scene": 0, "text": "Sie ist neun. Sie deckt ihre Mama zu und macht das Licht aus.", "start": 0.1, "end": 4.325, "words": [["Sie", 0.1, 0.355], ["ist", 0.355, 0.61], ["neun.", 0.61, 0.975], ["Sie", 1.155, 1.41], ["deckt", 1.41, 1.775], ["ihre", 1.775, 2.085], ["Mama", 2.085, 2.395], ["zu", 2.395, 2.595], ["und", 2.595, 2.85], ["macht", 2.85, 3.215], ["das", 3.215, 3.47], ["Licht", 3.47, 3.835], ["aus.", 3.835, 4.145]]}, {"id": "a1", "scene": 1, "text": "Papa ist weg. Mama weint in der Küche. Sie holt ein Taschentuch.", "start": 5.045, "end": 9.580000000000002, "words": [["Papa", 5.045, 5.355], ["ist", 5.355, 5.61], ["weg.", 5.61, 5.92], ["Mama", 6.1, 6.41], ["weint", 6.41, 6.775], ["in", 6.775, 6.975], ["der", 6.975, 7.23], ["Küche.", 7.23, 7.65], ["Sie", 7.83, 8.085], ["holt", 8.085, 8.395], ["ein", 8.395, 8.65], ["Taschentuch.", 8.65, 9.4]]}, {"id": "b1", "scene": 2, "text": "Sie kocht Nudeln. Auf einem Hocker, weil sie zu klein ist.", "start": 10.150000000000002, "end": 14.140000000000004, "words": [["Sie", 10.15, 10.405], ["kocht", 10.405, 10.77], ["Nudeln.", 10.77, 11.245], ["Auf", 11.425, 11.68], ["einem", 11.68, 12.045], ["Hocker,", 12.045, 12.52], ["weil", 12.52, 12.83], ["sie", 12.83, 13.085], ["zu", 13.085, 13.285], ["klein", 13.285, 13.65], ["ist.", 13.65, 13.96]]}, {"id": "b2", "scene": 2, "text": "Mit elf unterschreibt sie ihre Fünf selbst. Mama hat genug.", "start": 14.710000000000004, "end": 18.720000000000002, "words": [["Mit", 14.71, 14.965], ["elf", 14.965, 15.22], ["unterschreibt", 15.22, 16.025], ["sie", 16.025, 16.28], ["ihre", 16.28, 16.59], ["Fünf", 16.59, 16.9], ["selbst.", 16.9, 17.375], ["Mama", 17.555, 17.865], ["hat", 17.865, 18.12], ["genug.", 18.12, 18.54]]}, {"id": "b3", "scene": 2, "text": "Alle sagen: So reif für ihr Alter.", "start": 19.290000000000003, "end": 21.64, "words": [["Alle", 19.29, 19.6], ["sagen:", 19.6, 20.02], ["So", 20.02, 20.22], ["reif", 20.22, 20.53], ["für", 20.53, 20.785], ["ihr", 20.785, 21.04], ["Alter.", 21.04, 21.46]]}, {"id": "b4", "scene": 2, "text": "Mit dreißig hat sie Fieber. Sie fährt allein zum Arzt.", "start": 22.46, "end": 26.195, "words": [["Mit", 22.46, 22.715], ["dreißig", 22.715, 23.19], ["hat", 23.19, 23.445], ["sie", 23.445, 23.7], ["Fieber.", 23.7, 24.175], ["Sie", 24.355, 24.61], ["fährt", 24.61, 24.975], ["allein", 24.975, 25.395], ["zum", 25.395, 25.65], ["Arzt.", 25.65, 26.015]]}, {"id": "d1", "scene": 3, "text": "Ihr Freund fragt: Soll ich kommen? Sie schreibt: Geht schon.", "start": 26.765, "end": 30.650000000000002, "words": [["Ihr", 26.765, 27.02], ["Freund", 27.02, 27.44], ["fragt:", 27.44, 27.86], ["Soll", 27.86, 28.17], ["ich", 28.17, 28.425], ["kommen?", 28.425, 28.9], ["Sie", 28.9, 29.155], ["schreibt:", 29.155, 29.74], ["Geht", 29.74, 30.05], ["schon.", 30.05, 30.47]]}, {"id": "d2", "scene": 3, "text": "Beim Umzug hilft sie allen. Ihre Kisten trägt sie allein.", "start": 31.220000000000002, "end": 35.12000000000001, "words": [["Beim", 31.22, 31.53], ["Umzug", 31.53, 31.895], ["hilft", 31.895, 32.26], ["sie", 32.26, 32.515], ["allen.", 32.515, 32.935], ["Ihre", 33.115, 33.425], ["Kisten", 33.425, 33.845], ["trägt", 33.845, 34.21], ["sie", 34.21, 34.465], ["allein.", 34.465, 34.94]]}, {"id": "g1", "scene": 4, "text": "Man nennt es Parentifizierung. Das Kind wird zur Mutter der Mutter.", "start": 35.69000000000001, "end": 40.17500000000003, "words": [["Man", 35.69, 35.945], ["nennt", 35.945, 36.31], ["es", 36.31, 36.51], ["Parentifizierung.", 36.51, 37.535], ["Das", 37.715, 37.97], ["Kind", 37.97, 38.28], ["wird", 38.28, 38.59], ["zur", 38.59, 38.845], ["Mutter", 38.845, 39.265], ["der", 39.265, 39.52], ["Mutter.", 39.52, 39.995]]}, {"id": "e1", "scene": 5, "text": "Eigentlich warst du nie stark. Es war nur sonst keiner da.", "start": 40.89500000000003, "end": 44.885000000000055, "words": [["Eigentlich", 40.895, 41.535], ["warst", 41.535, 41.9], ["du", 41.9, 42.1], ["nie", 42.1, 42.355], ["stark.", 42.355, 42.775], ["Es", 42.955, 43.155], ["war", 43.155, 43.41], ["nur", 43.41, 43.665], ["sonst", 43.665, 44.03], ["keiner", 44.03, 44.45], ["da.", 44.45, 44.705]]}, {"id": "k1", "scene": 6, "text": "Wer darf dich heute zudecken?", "start": 45.605000000000054, "end": 47.430000000000064, "words": [["Wer", 45.605, 45.86], ["darf", 45.86, 46.17], ["dich", 46.17, 46.48], ["heute", 46.48, 46.845], ["zudecken?", 46.845, 47.43]]}]};
+window.TIMING={
+ "total": 46.463,
+ "segments": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "cap": "Sie ist neun. Sie deckt ihre Mama zu und macht das Licht aus.",
+   "say": "Sie ist neun. Sie deckt ihre Mama zu und macht das Licht aus.",
+   "score": 1.0,
+   "asr": "Sie ist neun, sie deckt ihre Mama zu und macht das Licht aus.",
+   "emph": [],
+   "start": 0.12,
+   "end": 3.648,
+   "words": [
+    [
+     "Sie",
+     0.12,
+     0.18
+    ],
+    [
+     "ist",
+     0.19,
+     0.42
+    ],
+    [
+     "neun.",
+     0.43,
+     0.78
+    ],
+    [
+     "Sie",
+     0.91,
+     1.14
+    ],
+    [
+     "deckt",
+     1.15,
+     1.42
+    ],
+    [
+     "ihre",
+     1.47,
+     1.71
+    ],
+    [
+     "Mama",
+     1.71,
+     2.1
+    ],
+    [
+     "zu",
+     2.11,
+     2.26
+    ],
+    [
+     "und",
+     2.27,
+     2.43
+    ],
+    [
+     "macht",
+     2.43,
+     2.75
+    ],
+    [
+     "das",
+     2.75,
+     2.98
+    ],
+    [
+     "Licht",
+     2.99,
+     3.38
+    ],
+    [
+     "aus.",
+     3.39,
+     3.648
+    ]
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "cap": "Papa ist weg. Mama weint in der Küche. Sie holt ein Taschentuch.",
+   "say": "Papa ist weg. Mama weint in der Küche. Sie holt ein Taschentuch.",
+   "score": 1.0,
+   "asr": "Papa ist weg. Mama weint in der Küche. Sie holt ein Taschentuch.",
+   "emph": [],
+   "start": 4.448,
+   "end": 9.258,
+   "words": [
+    [
+     "Papa",
+     4.518,
+     5.015
+    ],
+    [
+     "ist",
+     5.078,
+     5.308
+    ],
+    [
+     "weg.",
+     5.318,
+     5.548
+    ],
+    [
+     "Mama",
+     5.798,
+     6.321
+    ],
+    [
+     "weint",
+     6.358,
+     6.828
+    ],
+    [
+     "in",
+     6.838,
+     6.918
+    ],
+    [
+     "der",
+     6.918,
+     7.078
+    ],
+    [
+     "Küche.",
+     7.078,
+     7.495
+    ],
+    [
+     "Sie",
+     7.718,
+     7.878
+    ],
+    [
+     "holt",
+     7.878,
+     8.188
+    ],
+    [
+     "ein",
+     8.278,
+     8.438
+    ],
+    [
+     "Taschentuch.",
+     8.438,
+     9.257
+    ]
+   ]
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "cap": "Sie kocht Nudeln. Auf einem Hocker, weil sie zu klein ist.",
+   "say": "Sie kocht Nudeln. Auf einem Hocker, weil sie zu klein ist.",
+   "score": 1.0,
+   "asr": "Sie kocht Nudeln auf einem Hocker, weil sie zu klein ist.",
+   "emph": [],
+   "start": 9.908,
+   "end": 13.51,
+   "words": [
+    [
+     "Sie",
+     9.908,
+     10.101
+    ],
+    [
+     "kocht",
+     10.138,
+     10.608
+    ],
+    [
+     "Nudeln.",
+     10.618,
+     11.248
+    ],
+    [
+     "Auf",
+     11.258,
+     11.488
+    ],
+    [
+     "einem",
+     11.498,
+     11.738
+    ],
+    [
+     "Hocker,",
+     11.738,
+     12.228
+    ],
+    [
+     "weil",
+     12.378,
+     12.538
+    ],
+    [
+     "sie",
+     12.538,
+     12.698
+    ],
+    [
+     "zu",
+     12.698,
+     12.848
+    ],
+    [
+     "klein",
+     12.858,
+     13.288
+    ],
+    [
+     "ist.",
+     13.338,
+     13.511
+    ]
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "cap": "Mit elf unterschreibt sie ihre Fünf selbst. Mama hat genug.",
+   "say": "Mit elf unterschreibt sie ihre Fünf selbst. Mama hat genug.",
+   "score": 1.0,
+   "asr": "Mit elf unterschreibt sie ihre fünf selbst. Mama hat genug.",
+   "emph": [],
+   "start": 13.96,
+   "end": 17.742,
+   "words": [
+    [
+     "Mit",
+     13.96,
+     14.153
+    ],
+    [
+     "elf",
+     14.19,
+     14.42
+    ],
+    [
+     "unterschreibt",
+     14.75,
+     15.39
+    ],
+    [
+     "sie",
+     15.39,
+     15.55
+    ],
+    [
+     "ihre",
+     15.55,
+     15.71
+    ],
+    [
+     "Fünf",
+     15.71,
+     16.02
+    ],
+    [
+     "selbst.",
+     16.11,
+     16.42
+    ],
+    [
+     "Mama",
+     16.67,
+     17.033
+    ],
+    [
+     "hat",
+     17.07,
+     17.3
+    ],
+    [
+     "genug.",
+     17.31,
+     17.74
+    ]
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "cap": "Alle sagen: So reif für ihr Alter.",
+   "say": "Alle sagen: So reif für ihr Alter.",
+   "score": 1.0,
+   "asr": "Alle sagen, so reif für ihr Alter.",
+   "emph": [],
+   "start": 18.192,
+   "end": 20.33,
+   "words": [
+    [
+     "Alle",
+     18.192,
+     18.412
+    ],
+    [
+     "sagen:",
+     18.422,
+     18.732
+    ],
+    [
+     "So",
+     18.982,
+     19.172
+    ],
+    [
+     "reif",
+     19.222,
+     19.612
+    ],
+    [
+     "für",
+     19.622,
+     19.782
+    ],
+    [
+     "ihr",
+     19.782,
+     19.942
+    ],
+    [
+     "Alter.",
+     19.942,
+     20.33
+    ]
+   ]
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "cap": "Mit dreißig hat sie Fieber. Sie fährt allein zum Arzt.",
+   "say": "Mit dreißig hat sie Fieber. Sie fährt allein zum Arzt.",
+   "score": 1.0,
+   "asr": "Mit 30 hat sie Fieber, sie fährt allein zum Arzt.",
+   "emph": [],
+   "start": 21.03,
+   "end": 24.131,
+   "words": [
+    [
+     "Mit",
+     21.03,
+     21.117
+    ],
+    [
+     "dreißig",
+     21.26,
+     21.51
+    ],
+    [
+     "hat",
+     21.74,
+     21.9
+    ],
+    [
+     "sie",
+     21.9,
+     22.06
+    ],
+    [
+     "Fieber.",
+     22.06,
+     22.477
+    ],
+    [
+     "Sie",
+     22.62,
+     22.78
+    ],
+    [
+     "fährt",
+     22.78,
+     23.09
+    ],
+    [
+     "allein",
+     23.1,
+     23.49
+    ],
+    [
+     "zum",
+     23.5,
+     23.66
+    ],
+    [
+     "Arzt.",
+     23.66,
+     24.09
+    ]
+   ]
+  },
+  {
+   "id": "d1",
+   "scene": 3,
+   "cap": "Ihr Freund fragt: Soll ich kommen? Sie schreibt: Geht schon.",
+   "say": "Ihr Freund fragt: Soll ich kommen? Sie schreibt: Geht schon.",
+   "score": 1.0,
+   "asr": "Ihr Freund fragt, Soll ich kommen? Sie schreibt, geht schon.",
+   "emph": [],
+   "start": 24.781,
+   "end": 28.537,
+   "words": [
+    [
+     "Ihr",
+     24.781,
+     24.921
+    ],
+    [
+     "Freund",
+     24.931,
+     25.331
+    ],
+    [
+     "fragt:",
+     25.331,
+     25.681
+    ],
+    [
+     "Soll",
+     25.971,
+     26.291
+    ],
+    [
+     "ich",
+     26.291,
+     26.451
+    ],
+    [
+     "kommen?",
+     26.451,
+     26.708
+    ],
+    [
+     "Sie",
+     26.851,
+     27.081
+    ],
+    [
+     "schreibt:",
+     27.091,
+     27.508
+    ],
+    [
+     "Geht",
+     27.731,
+     28.121
+    ],
+    [
+     "schon.",
+     28.131,
+     28.537
+    ]
+   ]
+  },
+  {
+   "id": "d2",
+   "scene": 3,
+   "cap": "Beim Umzug hilft sie allen. Ihre Kisten trägt sie allein.",
+   "say": "Beim Umzug hilft sie allen. Ihre Kisten trägt sie allein.",
+   "score": 1.0,
+   "asr": "Beim Umzug hilft sie allen, ihre Kisten trägt sie allein.",
+   "emph": [],
+   "start": 28.987,
+   "end": 32.314,
+   "words": [
+    [
+     "Beim",
+     28.987,
+     29.127
+    ],
+    [
+     "Umzug",
+     29.137,
+     29.687
+    ],
+    [
+     "hilft",
+     29.697,
+     30.087
+    ],
+    [
+     "sie",
+     30.097,
+     30.257
+    ],
+    [
+     "allen.",
+     30.257,
+     30.514
+    ],
+    [
+     "Ihre",
+     30.657,
+     30.897
+    ],
+    [
+     "Kisten",
+     30.897,
+     31.297
+    ],
+    [
+     "trägt",
+     31.297,
+     31.697
+    ],
+    [
+     "sie",
+     31.697,
+     31.857
+    ],
+    [
+     "allein.",
+     31.857,
+     32.314
+    ]
+   ]
+  },
+  {
+   "id": "g1",
+   "scene": 4,
+   "cap": "Man nennt es Parentifizierung. Das Kind wird zur Mutter der Mutter.",
+   "say": "Man nennt es Parentifizierung. Das Kind wird zur Mutter der Mutter.",
+   "score": 1.0,
+   "asr": "Man nennt es Parentifizierung. Das Kind wird zur Mutter der Mutter.",
+   "emph": [],
+   "start": 32.964,
+   "end": 37.481,
+   "words": [
+    [
+     "Man",
+     32.964,
+     33.291
+    ],
+    [
+     "nennt",
+     33.354,
+     33.664
+    ],
+    [
+     "es",
+     33.674,
+     33.864
+    ],
+    [
+     "Parentifizierung.",
+     33.914,
+     35.104
+    ],
+    [
+     "Das",
+     35.354,
+     35.514
+    ],
+    [
+     "Kind",
+     35.514,
+     35.914
+    ],
+    [
+     "wird",
+     35.914,
+     36.224
+    ],
+    [
+     "zur",
+     36.234,
+     36.464
+    ],
+    [
+     "Mutter",
+     36.474,
+     36.864
+    ],
+    [
+     "der",
+     36.874,
+     37.034
+    ],
+    [
+     "Mutter.",
+     37.034,
+     37.481
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 5,
+   "cap": "Eigentlich warst du nie stark. Es war nur sonst keiner da.",
+   "say": "Eigentlich warst du nie stark. Es war nur sonst keiner da.",
+   "score": 1.0,
+   "asr": "Eigentlich warst du nie stark, es war nur sonst keiner da.",
+   "emph": [],
+   "start": 38.281,
+   "end": 41.366,
+   "words": [
+    [
+     "Eigentlich",
+     38.281,
+     38.751
+    ],
+    [
+     "warst",
+     38.751,
+     39.061
+    ],
+    [
+     "du",
+     39.071,
+     39.221
+    ],
+    [
+     "nie",
+     39.231,
+     39.461
+    ],
+    [
+     "stark.",
+     39.471,
+     39.701
+    ],
+    [
+     "Es",
+     39.951,
+     40.141
+    ],
+    [
+     "war",
+     40.191,
+     40.351
+    ],
+    [
+     "nur",
+     40.351,
+     40.511
+    ],
+    [
+     "sonst",
+     40.511,
+     40.781
+    ],
+    [
+     "keiner",
+     40.831,
+     41.151
+    ],
+    [
+     "da.",
+     41.151,
+     41.341
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "scene": 6,
+   "cap": "Wer darf dich heute zudecken?",
+   "say": "Wer darf dich heute zudecken?",
+   "score": 1.0,
+   "asr": "Wer darf dich heute zudecken?",
+   "emph": [],
+   "start": 42.166,
+   "end": 43.863,
+   "words": [
+    [
+     "Wer",
+     42.166,
+     42.386
+    ],
+    [
+     "darf",
+     42.396,
+     42.626
+    ],
+    [
+     "dich",
+     42.796,
+     42.956
+    ],
+    [
+     "heute",
+     42.956,
+     43.276
+    ],
+    [
+     "zudecken?",
+     43.276,
+     43.863
+    ]
+   ]
+  }
+ ]
+};
