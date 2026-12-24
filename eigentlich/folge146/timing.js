@@ -1,1 +1,635 @@
-window.TIMING={"total": 49.77500000000007, "segments": [{"id": "h1", "scene": 0, "text": "Du darfst alles, sagt er. Dann liest er ihr die Liste vor.", "start": 0.1, "end": 4.125000000000001, "words": [["Du", 0.1, 0.3], ["darfst", 0.3, 0.72], ["alles,", 0.72, 1.14], ["sagt", 1.14, 1.45], ["er.", 1.45, 1.705], ["Dann", 1.885, 2.195], ["liest", 2.195, 2.56], ["er", 2.56, 2.76], ["ihr", 2.76, 3.015], ["die", 3.015, 3.27], ["Liste", 3.27, 3.635], ["vor.", 3.635, 3.945]]}, {"id": "a1", "scene": 1, "text": "Regel eins: Das rote Kleid nur zu Hause. Sie lacht noch.", "start": 4.845000000000001, "end": 8.725, "words": [["Regel", 4.845, 5.21], ["eins:", 5.21, 5.575], ["Das", 5.575, 5.83], ["rote", 5.83, 6.14], ["Kleid", 6.14, 6.505], ["nur", 6.505, 6.76], ["zu", 6.76, 6.96], ["Hause.", 6.96, 7.38], ["Sie", 7.56, 7.815], ["lacht", 7.815, 8.18], ["noch.", 8.18, 8.545]]}, {"id": "b1", "scene": 2, "text": "Regel vier: Um zehn ist sie da. Sie ist einunddreißig.", "start": 9.295, "end": 13.030000000000005, "words": [["Regel", 9.295, 9.66], ["vier:", 9.66, 10.025], ["Um", 10.025, 10.225], ["zehn", 10.225, 10.535], ["ist", 10.535, 10.79], ["sie", 10.79, 11.045], ["da.", 11.045, 11.3], ["Sie", 11.48, 11.735], ["ist", 11.735, 11.99], ["einunddreißig.", 11.99, 12.85]]}, {"id": "b2", "scene": 2, "text": "Regel neun: Mit Mira nur, wenn er dabei ist.", "start": 13.600000000000005, "end": 16.570000000000004, "words": [["Regel", 13.6, 13.965], ["neun:", 13.965, 14.33], ["Mit", 14.33, 14.585], ["Mira", 14.585, 14.895], ["nur,", 14.895, 15.205], ["wenn", 15.205, 15.515], ["er", 15.515, 15.715], ["dabei", 15.715, 16.08], ["ist.", 16.08, 16.39]]}, {"id": "b3", "scene": 2, "text": "Regel vierzehn: Keine schlechte Laune wegen der Regeln.", "start": 17.140000000000004, "end": 20.68, "words": [["Regel", 17.14, 17.505], ["vierzehn:", 17.505, 18.09], ["Keine", 18.09, 18.455], ["schlechte", 18.455, 19.04], ["Laune", 19.04, 19.405], ["wegen", 19.405, 19.77], ["der", 19.77, 20.025], ["Regeln.", 20.025, 20.5]]}, {"id": "b4", "scene": 2, "text": "Und sie sagt: Danke, dass ich heute weg darf.", "start": 21.6, "end": 24.624999999999993, "words": [["Und", 21.6, 21.855], ["sie", 21.855, 22.11], ["sagt:", 22.11, 22.475], ["Danke,", 22.475, 22.895], ["dass", 22.895, 23.205], ["ich", 23.205, 23.46], ["heute", 23.46, 23.825], ["weg", 23.825, 24.08], ["darf.", 24.08, 24.445]]}, {"id": "d1", "scene": 3, "text": "Bei Mama durfte sie alle Freunde einladen. Mama suchte sie aus.", "start": 25.544999999999995, "end": 29.80999999999999, "words": [["Bei", 25.545, 25.8], ["Mama", 25.8, 26.11], ["durfte", 26.11, 26.53], ["sie", 26.53, 26.785], ["alle", 26.785, 27.095], ["Freunde", 27.095, 27.57], ["einladen.", 27.57, 28.155], ["Mama", 28.335, 28.645], ["suchte", 28.645, 29.065], ["sie", 29.065, 29.32], ["aus.", 29.32, 29.63]]}, {"id": "d2", "scene": 3, "text": "Und du? Du fragst: Ist es okay, wenn ich heute Pause mache?", "start": 30.379999999999992, "end": 34.1, "words": [["Und", 30.38, 30.635], ["du?", 30.635, 30.89], ["Du", 30.89, 31.09], ["fragst:", 31.09, 31.565], ["Ist", 31.565, 31.82], ["es", 31.82, 32.02], ["okay,", 32.02, 32.385], ["wenn", 32.385, 32.695], ["ich", 32.695, 32.95], ["heute", 32.95, 33.315], ["Pause", 33.315, 33.68], ["mache?", 33.68, 34.1]]}, {"id": "g1", "scene": 4, "text": "Das ist falsche Freiheit. Der Käfig hat nur eine schöne Lampe.", "start": 34.67, "end": 38.880000000000024, "words": [["Das", 34.67, 34.925], ["ist", 34.925, 35.18], ["falsche", 35.18, 35.655], ["Freiheit.", 35.655, 36.24], ["Der", 36.42, 36.675], ["Käfig", 36.675, 37.04], ["hat", 37.04, 37.295], ["nur", 37.295, 37.55], ["eine", 37.55, 37.86], ["schöne", 37.86, 38.28], ["Lampe.", 38.28, 38.7]]}, {"id": "e1", "scene": 5, "text": "Eigentlich ist Freiheit nichts, was man bekommt. Man hat sie schon.", "start": 39.60000000000002, "end": 44.08500000000004, "words": [["Eigentlich", 39.6, 40.24], ["ist", 40.24, 40.495], ["Freiheit", 40.495, 41.025], ["nichts,", 41.025, 41.5], ["was", 41.5, 41.755], ["man", 41.755, 42.01], ["bekommt.", 42.01, 42.54], ["Man", 42.72, 42.975], ["hat", 42.975, 43.23], ["sie", 43.23, 43.485], ["schon.", 43.485, 43.905]]}, {"id": "k1", "scene": 6, "text": "Wofür holst du dir noch eine Erlaubnis, die du nicht brauchst?", "start": 44.905000000000044, "end": 48.75500000000007, "words": [["Wofür", 44.905, 45.27], ["holst", 45.27, 45.635], ["du", 45.635, 45.835], ["dir", 45.835, 46.09], ["noch", 46.09, 46.4], ["eine", 46.4, 46.71], ["Erlaubnis,", 46.71, 47.35], ["die", 47.35, 47.605], ["du", 47.605, 47.805], ["nicht", 47.805, 48.17], ["brauchst?", 48.17, 48.755]]}]};
+window.TIMING={
+ "total": 43.174,
+ "segments": [
+  {
+   "id": "h0",
+   "scene": 0,
+   "cap": "Das hast du nie gesagt.",
+   "say": "Das hast du nie gesagt.",
+   "score": 1.0,
+   "asr": "Das hast du nie gesagt.",
+   "emph": [],
+   "start": 0.12,
+   "end": 1.646,
+   "words": [
+    [
+     "Das",
+     0.12,
+     0.26
+    ],
+    [
+     "hast",
+     0.35,
+     0.67
+    ],
+    [
+     "du",
+     0.67,
+     0.86
+    ],
+    [
+     "nie",
+     0.91,
+     1.14
+    ],
+    [
+     "gesagt.",
+     1.15,
+     1.646
+    ]
+   ]
+  },
+  {
+   "id": "h1",
+   "scene": 0,
+   "cap": "Du darfst alles, sagt er. Dann liest er ihr die Liste vor.",
+   "say": "Du darfst alles, sagt er. Dann liest er ihr die Liste vor.",
+   "score": 1.0,
+   "asr": "Du darfst alles, sagt er. Dann liest er ihr die Liste vor.",
+   "emph": [],
+   "start": 2.096,
+   "end": 6.121,
+   "words": [
+    [
+     "Du",
+     2.096,
+     2.196
+    ],
+    [
+     "darfst",
+     2.246,
+     2.796
+    ],
+    [
+     "alles,",
+     2.806,
+     3.132
+    ],
+    [
+     "sagt",
+     3.446,
+     3.676
+    ],
+    [
+     "er.",
+     3.766,
+     3.916
+    ],
+    [
+     "Dann",
+     4.166,
+     4.476
+    ],
+    [
+     "liest",
+     4.486,
+     4.806
+    ],
+    [
+     "er",
+     4.806,
+     4.996
+    ],
+    [
+     "ihr",
+     5.046,
+     5.206
+    ],
+    [
+     "die",
+     5.206,
+     5.366
+    ],
+    [
+     "Liste",
+     5.366,
+     5.836
+    ],
+    [
+     "vor.",
+     5.846,
+     6.121
+    ]
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "cap": "Regel eins: Das rote Kleid nur zu Hause. Sie lacht noch.",
+   "say": "Regel eins: Das rote Kleid nur zu Hause. Sie lacht noch.",
+   "score": 1.0,
+   "asr": "Regel 1. Das rote Kleid, nur zu Hause, sie lacht noch.",
+   "emph": [],
+   "start": 6.921,
+   "end": 10.894,
+   "words": [
+    [
+     "Regel",
+     6.921,
+     7.261
+    ],
+    [
+     "eins:",
+     7.471,
+     7.661
+    ],
+    [
+     "Das",
+     7.871,
+     8.031
+    ],
+    [
+     "rote",
+     8.031,
+     8.421
+    ],
+    [
+     "Kleid",
+     8.431,
+     8.901
+    ],
+    [
+     "nur",
+     9.071,
+     9.301
+    ],
+    [
+     "zu",
+     9.311,
+     9.461
+    ],
+    [
+     "Hause.",
+     9.471,
+     9.808
+    ],
+    [
+     "Sie",
+     10.031,
+     10.191
+    ],
+    [
+     "lacht",
+     10.191,
+     10.661
+    ],
+    [
+     "noch.",
+     10.671,
+     10.894
+    ]
+   ]
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "cap": "Regel vier: Um zehn ist sie da. Sie ist einunddreißig.",
+   "say": "Regel vier: Um zehn ist sie da. Sie ist einunddreißig.",
+   "score": 1.0,
+   "asr": "Regel 4. Um 10 ist sie da, sie ist 31.",
+   "emph": [],
+   "start": 11.544,
+   "end": 15.82,
+   "words": [
+    [
+     "Regel",
+     11.544,
+     11.964
+    ],
+    [
+     "vier:",
+     12.174,
+     12.484
+    ],
+    [
+     "Um",
+     12.814,
+     13.004
+    ],
+    [
+     "zehn",
+     13.214,
+     13.324
+    ],
+    [
+     "ist",
+     13.534,
+     13.764
+    ],
+    [
+     "sie",
+     13.774,
+     14.004
+    ],
+    [
+     "da.",
+     14.014,
+     14.164
+    ],
+    [
+     "Sie",
+     14.414,
+     14.574
+    ],
+    [
+     "ist",
+     14.574,
+     14.857
+    ],
+    [
+     "einunddreißig.",
+     15.214,
+     15.604
+    ]
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "cap": "Regel neun: Mit Mira nur, wenn er dabei ist.",
+   "say": "Regel neun: Mit Mira nur, wenn er dabei ist.",
+   "score": 1.0,
+   "asr": "Regel 9 Mit Mira nur wenn er dabei ist.",
+   "emph": [],
+   "start": 16.27,
+   "end": 19.401,
+   "words": [
+    [
+     "Regel",
+     16.27,
+     16.53
+    ],
+    [
+     "neun:",
+     16.74,
+     17.05
+    ],
+    [
+     "Mit",
+     17.06,
+     17.29
+    ],
+    [
+     "Mira",
+     17.3,
+     17.877
+    ],
+    [
+     "nur,",
+     17.94,
+     18.223
+    ],
+    [
+     "wenn",
+     18.26,
+     18.5
+    ],
+    [
+     "er",
+     18.5,
+     18.65
+    ],
+    [
+     "dabei",
+     18.66,
+     19.05
+    ],
+    [
+     "ist.",
+     19.14,
+     19.401
+    ]
+   ]
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "cap": "Und sie sagt: Danke, dass ich heute weg darf.",
+   "say": "Und sie sagt: Danke, dass ich heute weg darf.",
+   "score": 1.0,
+   "asr": "Und sie sagt, danke, dass ich heute weg darf.",
+   "emph": [],
+   "start": 19.851,
+   "end": 22.562,
+   "words": [
+    [
+     "Und",
+     19.851,
+     19.911
+    ],
+    [
+     "sie",
+     19.921,
+     20.204
+    ],
+    [
+     "sagt:",
+     20.241,
+     20.551
+    ],
+    [
+     "Danke,",
+     20.881,
+     21.191
+    ],
+    [
+     "dass",
+     21.361,
+     21.521
+    ],
+    [
+     "ich",
+     21.521,
+     21.681
+    ],
+    [
+     "heute",
+     21.681,
+     21.921
+    ],
+    [
+     "weg",
+     21.921,
+     22.204
+    ],
+    [
+     "darf.",
+     22.241,
+     22.471
+    ]
+   ]
+  },
+  {
+   "id": "d1",
+   "scene": 3,
+   "cap": "Bei Mama durfte sie Freunde einladen. Mama suchte sie aus.",
+   "say": "Bei Mama durfte sie Freunde einladen. Mama suchte sie aus.",
+   "score": 1.0,
+   "asr": "Bei Mama durfte sie Freunde einladen, Mama suchte sie aus.",
+   "emph": [],
+   "start": 23.562,
+   "end": 27.58,
+   "words": [
+    [
+     "Bei",
+     23.562,
+     23.622
+    ],
+    [
+     "Mama",
+     23.792,
+     24.235
+    ],
+    [
+     "durfte",
+     24.272,
+     24.715
+    ],
+    [
+     "sie",
+     24.752,
+     24.912
+    ],
+    [
+     "Freunde",
+     24.912,
+     25.392
+    ],
+    [
+     "einladen.",
+     25.392,
+     25.942
+    ],
+    [
+     "Mama",
+     26.112,
+     26.582
+    ],
+    [
+     "suchte",
+     26.592,
+     27.072
+    ],
+    [
+     "sie",
+     27.072,
+     27.302
+    ],
+    [
+     "aus.",
+     27.312,
+     27.58
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 4,
+   "cap": "Eigentlich ist Freiheit nichts, was man bekommt. Man hat sie schon.",
+   "say": "Eigentlich ist Freiheit nichts, was man bekommt. Man hat sie schon.",
+   "score": 1.0,
+   "asr": "Eigentlich ist Freiheit nichts, was man bekommt, man hat sie schon.",
+   "emph": [],
+   "start": 28.23,
+   "end": 31.481,
+   "words": [
+    [
+     "Eigentlich",
+     28.23,
+     28.62
+    ],
+    [
+     "ist",
+     28.62,
+     28.85
+    ],
+    [
+     "Freiheit",
+     28.86,
+     29.42
+    ],
+    [
+     "nichts,",
+     29.42,
+     29.57
+    ],
+    [
+     "was",
+     29.66,
+     29.82
+    ],
+    [
+     "man",
+     29.82,
+     29.98
+    ],
+    [
+     "bekommt.",
+     29.98,
+     30.45
+    ],
+    [
+     "Man",
+     30.62,
+     30.78
+    ],
+    [
+     "hat",
+     30.78,
+     31.01
+    ],
+    [
+     "sie",
+     31.02,
+     31.18
+    ],
+    [
+     "schon.",
+     31.18,
+     31.45
+    ]
+   ]
+  },
+  {
+   "id": "g1",
+   "scene": 5,
+   "cap": "Das ist falsche Freiheit. Der Käfig hat nur eine schöne Lampe.",
+   "say": "Das ist falsche Freiheit. Der Käfig hat nur eine schöne Lampe.",
+   "score": 1.0,
+   "asr": "Das ist falsche Freiheit. Der Käfig hat nur eine schöne Lampe.",
+   "emph": [],
+   "start": 32.381,
+   "end": 36.385,
+   "words": [
+    [
+     "Das",
+     32.381,
+     32.654
+    ],
+    [
+     "ist",
+     32.691,
+     32.974
+    ],
+    [
+     "falsche",
+     33.011,
+     33.561
+    ],
+    [
+     "Freiheit.",
+     33.571,
+     34.081
+    ],
+    [
+     "Der",
+     34.211,
+     34.371
+    ],
+    [
+     "Käfig",
+     34.371,
+     35.001
+    ],
+    [
+     "hat",
+     35.011,
+     35.171
+    ],
+    [
+     "nur",
+     35.171,
+     35.401
+    ],
+    [
+     "eine",
+     35.411,
+     35.571
+    ],
+    [
+     "schöne",
+     35.571,
+     35.961
+    ],
+    [
+     "Lampe.",
+     35.971,
+     36.385
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "scene": 6,
+   "cap": "Sagst du: Ich gehe heute weg? Oder fragst du, ob du darfst?",
+   "say": "Sagst du: Ich gehe heute weg? Oder fragst du, ob du darfst?",
+   "score": 0.989,
+   "asr": "Sagst du ich geh heute weg oder fragst du, ob du darfst?",
+   "emph": [],
+   "start": 37.185,
+   "end": 40.574,
+   "words": [
+    [
+     "Sagst",
+     37.185,
+     37.565
+    ],
+    [
+     "du:",
+     37.575,
+     37.765
+    ],
+    [
+     "Ich",
+     37.815,
+     37.975
+    ],
+    [
+     "gehe",
+     37.975,
+     38.205
+    ],
+    [
+     "heute",
+     38.215,
+     38.535
+    ],
+    [
+     "weg?",
+     38.535,
+     38.872
+    ],
+    [
+     "Oder",
+     38.935,
+     39.175
+    ],
+    [
+     "fragst",
+     39.175,
+     39.565
+    ],
+    [
+     "du,",
+     39.575,
+     39.685
+    ],
+    [
+     "ob",
+     39.735,
+     39.885
+    ],
+    [
+     "du",
+     39.895,
+     40.085
+    ],
+    [
+     "darfst?",
+     40.135,
+     40.525
+    ]
+   ]
+  }
+ ]
+};
