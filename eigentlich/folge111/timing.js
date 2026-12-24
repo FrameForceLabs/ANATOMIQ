@@ -1,1 +1,768 @@
-window.TIMING={"total": 53.450000000000074, "segments": [{"id": "h1", "scene": 0, "text": "Sein Stuhl ist seit Jahren leer. Sie flüstern immer noch.", "start": 0.1, "end": 4.0, "words": [["Sein", 0.1, 0.41], ["Stuhl", 0.41, 0.775], ["ist", 0.775, 1.03], ["seit", 1.03, 1.34], ["Jahren", 1.34, 1.76], ["leer.", 1.76, 2.125], ["Sie", 2.305, 2.56], ["flüstern", 2.56, 3.09], ["immer", 3.09, 3.455], ["noch.", 3.455, 3.82]]}, {"id": "a1", "scene": 1, "text": "Früher kam er um sechs. Dann wurde es still im Haus.", "start": 4.62, "end": 8.280000000000001, "words": [["Früher", 4.62, 5.04], ["kam", 5.04, 5.295], ["er", 5.295, 5.495], ["um", 5.495, 5.695], ["sechs.", 5.695, 6.115], ["Dann", 6.295, 6.605], ["wurde", 6.605, 6.97], ["es", 6.97, 7.17], ["still", 7.17, 7.535], ["im", 7.535, 7.735], ["Haus.", 7.735, 8.1]]}, {"id": "b1", "scene": 2, "text": "Null Jahre. Ben hört am Schlüssel, wie der Abend wird.", "start": 8.850000000000001, "end": 12.585000000000004, "words": [["Null", 8.85, 9.16], ["Jahre.", 9.16, 9.58], ["Ben", 9.76, 10.015], ["hört", 10.015, 10.325], ["am", 10.325, 10.525], ["Schlüssel,", 10.525, 11.165], ["wie", 11.165, 11.42], ["der", 11.42, 11.675], ["Abend", 11.675, 12.04], ["wird.", 12.04, 12.405]]}, {"id": "b2", "scene": 2, "text": "Zwei Jahre weg. Eine Gabel fällt. Alle halten den Atem an.", "start": 13.155000000000005, "end": 17.325000000000003, "words": [["Zwei", 13.155, 13.465], ["Jahre", 13.465, 13.83], ["weg.", 13.83, 14.14], ["Eine", 14.32, 14.63], ["Gabel", 14.63, 14.995], ["fällt.", 14.995, 15.415], ["Alle", 15.595, 15.905], ["halten", 15.905, 16.325], ["den", 16.325, 16.58], ["Atem", 16.58, 16.89], ["an.", 16.89, 17.145]]}, {"id": "b3", "scene": 2, "text": "Vier Jahre weg. Der Stuhl steht noch da. Keiner setzt sich drauf.", "start": 18.145000000000003, "end": 22.734999999999992, "words": [["Vier", 18.145, 18.455], ["Jahre", 18.455, 18.82], ["weg.", 18.82, 19.13], ["Der", 19.31, 19.565], ["Stuhl", 19.565, 19.93], ["steht", 19.93, 20.295], ["noch", 20.295, 20.605], ["da.", 20.605, 20.86], ["Keiner", 21.04, 21.46], ["setzt", 21.46, 21.825], ["sich", 21.825, 22.135], ["drauf.", 22.135, 22.555]]}, {"id": "b4", "scene": 2, "text": "Sechs Jahre weg. Ben ist erwachsen. Er macht Türen ganz leise zu.", "start": 23.304999999999993, "end": 27.89499999999998, "words": [["Sechs", 23.305, 23.67], ["Jahre", 23.67, 24.035], ["weg.", 24.035, 24.345], ["Ben", 24.525, 24.78], ["ist", 24.78, 25.035], ["erwachsen.", 25.035, 25.675], ["Er", 25.855, 26.055], ["macht", 26.055, 26.42], ["Türen", 26.42, 26.785], ["ganz", 26.785, 27.095], ["leise", 27.095, 27.46], ["zu.", 27.46, 27.715]]}, {"id": "d1", "scene": 3, "text": "Seine Freundin lässt einen Topf fallen. Sein Herz rast.", "start": 28.46499999999998, "end": 32.21999999999997, "words": [["Seine", 28.465, 28.83], ["Freundin", 28.83, 29.36], ["lässt", 29.36, 29.725], ["einen", 29.725, 30.09], ["Topf", 30.09, 30.4], ["fallen.", 30.4, 30.875], ["Sein", 31.055, 31.365], ["Herz", 31.365, 31.675], ["rast.", 31.675, 32.04]]}, {"id": "d2", "scene": 3, "text": "Der Chef ruft: Hast du kurz Zeit? Und du überlegst, was du falsch gemacht hast.", "start": 32.93999999999997, "end": 38.045, "words": [["Der", 32.94, 33.195], ["Chef", 33.195, 33.505], ["ruft:", 33.505, 33.87], ["Hast", 33.87, 34.18], ["du", 34.18, 34.38], ["kurz", 34.38, 34.69], ["Zeit?", 34.69, 35.055], ["Und", 35.055, 35.31], ["du", 35.31, 35.51], ["überlegst,", 35.51, 36.15], ["was", 36.15, 36.405], ["du", 36.405, 36.605], ["falsch", 36.605, 37.025], ["gemacht", 37.025, 37.5], ["hast.", 37.5, 37.865]]}, {"id": "g1", "scene": 4, "text": "Das ist alte Angst. Der Kopf weiß Bescheid. Der Körper noch nicht.", "start": 38.615, "end": 43.260000000000026, "words": [["Das", 38.615, 38.87], ["ist", 38.87, 39.125], ["alte", 39.125, 39.435], ["Angst.", 39.435, 39.855], ["Der", 40.035, 40.29], ["Kopf", 40.29, 40.6], ["weiß", 40.6, 40.91], ["Bescheid.", 40.91, 41.495], ["Der", 41.675, 41.93], ["Körper", 41.93, 42.35], ["noch", 42.35, 42.66], ["nicht.", 42.66, 43.08]]}, {"id": "e1", "scene": 5, "text": "Eigentlich ist er längst weg. Nur dein Körper hat es noch nicht gehört.", "start": 43.980000000000025, "end": 48.75500000000005, "words": [["Eigentlich", 43.98, 44.62], ["ist", 44.62, 44.875], ["er", 44.875, 45.075], ["längst", 45.075, 45.495], ["weg.", 45.495, 45.805], ["Nur", 45.985, 46.24], ["dein", 46.24, 46.55], ["Körper", 46.55, 46.97], ["hat", 46.97, 47.225], ["es", 47.225, 47.425], ["noch", 47.425, 47.735], ["nicht", 47.735, 48.1], ["gehört.", 48.1, 48.575]]}, {"id": "k1", "scene": 6, "text": "Wer sagt ihm, dass du heute laut lachen darfst?", "start": 49.47500000000005, "end": 52.43000000000007, "words": [["Wer", 49.475, 49.73], ["sagt", 49.73, 50.04], ["ihm,", 50.04, 50.35], ["dass", 50.35, 50.66], ["du", 50.66, 50.86], ["heute", 50.86, 51.225], ["laut", 51.225, 51.535], ["lachen", 51.535, 51.955], ["darfst?", 51.955, 52.43]]}]};
+window.TIMING={
+ "total": 49.214,
+ "segments": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "cap": "Sein Stuhl ist seit Jahren leer. Sie flüstern immer noch.",
+   "say": "Sein Stuhl ist seit Jahren leer. Sie flüstern immer noch.",
+   "score": 1.0,
+   "asr": "Sein Stuhl ist seit Jahren leer, sie flüstern immer noch.",
+   "emph": [],
+   "start": 0.12,
+   "end": 3.204,
+   "words": [
+    [
+     "Sein",
+     0.12,
+     0.34
+    ],
+    [
+     "Stuhl",
+     0.35,
+     0.74
+    ],
+    [
+     "ist",
+     0.75,
+     0.98
+    ],
+    [
+     "seit",
+     0.99,
+     1.22
+    ],
+    [
+     "Jahren",
+     1.23,
+     1.55
+    ],
+    [
+     "leer.",
+     1.55,
+     1.86
+    ],
+    [
+     "Sie",
+     1.95,
+     2.11
+    ],
+    [
+     "flüstern",
+     2.11,
+     2.74
+    ],
+    [
+     "immer",
+     2.75,
+     2.99
+    ],
+    [
+     "noch.",
+     2.99,
+     3.204
+    ]
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "cap": "Früher kam er um sechs. Dann wurde es still im Haus.",
+   "say": "Früher kam er um sechs. Dann wurde es still im Haus.",
+   "score": 1.0,
+   "asr": "Früher kam er um sechs, dann wurde es still im Haus.",
+   "emph": [],
+   "start": 3.904,
+   "end": 6.946,
+   "words": [
+    [
+     "Früher",
+     3.904,
+     4.214
+    ],
+    [
+     "kam",
+     4.214,
+     4.444
+    ],
+    [
+     "er",
+     4.454,
+     4.604
+    ],
+    [
+     "um",
+     4.614,
+     4.764
+    ],
+    [
+     "sechs.",
+     4.774,
+     5.084
+    ],
+    [
+     "Dann",
+     5.414,
+     5.724
+    ],
+    [
+     "wurde",
+     5.734,
+     5.974
+    ],
+    [
+     "es",
+     5.974,
+     6.124
+    ],
+    [
+     "still",
+     6.134,
+     6.454
+    ],
+    [
+     "im",
+     6.454,
+     6.604
+    ],
+    [
+     "Haus.",
+     6.614,
+     6.947
+    ]
+   ]
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "cap": "Null Jahre. Ben hört am Schlüssel, wie der Abend wird.",
+   "say": "Null Jahre. Ben hört am Schlüssel, wie der Abend wird.",
+   "score": 1.0,
+   "asr": "Null Jahre. Ben hört am Schlüssel, wie der Abend wird.",
+   "emph": [],
+   "start": 7.596,
+   "end": 11.066,
+   "words": [
+    [
+     "Null",
+     7.596,
+     8.109
+    ],
+    [
+     "Jahre.",
+     8.146,
+     8.536
+    ],
+    [
+     "Ben",
+     8.866,
+     9.149
+    ],
+    [
+     "hört",
+     9.186,
+     9.506
+    ],
+    [
+     "am",
+     9.506,
+     9.656
+    ],
+    [
+     "Schlüssel,",
+     9.666,
+     10.016
+    ],
+    [
+     "wie",
+     10.066,
+     10.226
+    ],
+    [
+     "der",
+     10.226,
+     10.386
+    ],
+    [
+     "Abend",
+     10.386,
+     10.786
+    ],
+    [
+     "wird.",
+     10.786,
+     11.066
+    ]
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "cap": "Zwei Jahre weg. Eine Gabel fällt. Alle halten den Atem an.",
+   "say": "Zwei Jahre weg. Eine Gabel fällt. Alle halten den Atem an.",
+   "score": 1.0,
+   "asr": "Zwei Jahre weg, eine Gabel fällt, alle halten den Atem an.",
+   "emph": [],
+   "start": 11.516,
+   "end": 15.393,
+   "words": [
+    [
+     "Zwei",
+     11.516,
+     11.736
+    ],
+    [
+     "Jahre",
+     11.826,
+     12.136
+    ],
+    [
+     "weg.",
+     12.146,
+     12.376
+    ],
+    [
+     "Eine",
+     12.546,
+     12.786
+    ],
+    [
+     "Gabel",
+     12.786,
+     13.266
+    ],
+    [
+     "fällt.",
+     13.266,
+     13.736
+    ],
+    [
+     "Alle",
+     13.906,
+     14.146
+    ],
+    [
+     "halten",
+     14.146,
+     14.616
+    ],
+    [
+     "den",
+     14.626,
+     14.786
+    ],
+    [
+     "Atem",
+     14.786,
+     15.216
+    ],
+    [
+     "an.",
+     15.266,
+     15.393
+    ]
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "cap": "Vier Jahre weg. Der Stuhl steht noch da. Keiner setzt sich drauf.",
+   "say": "Vier Jahre weg. Der Stuhl steht noch da. Keiner setzt sich drauf.",
+   "score": 1.0,
+   "asr": "Vier Jahre weg, der Stuhl steht noch da, keiner setzt sich drauf.",
+   "emph": [],
+   "start": 16.093,
+   "end": 19.576,
+   "words": [
+    [
+     "Vier",
+     16.093,
+     16.403
+    ],
+    [
+     "Jahre",
+     16.403,
+     16.713
+    ],
+    [
+     "weg.",
+     16.723,
+     16.9
+    ],
+    [
+     "Der",
+     17.043,
+     17.203
+    ],
+    [
+     "Stuhl",
+     17.203,
+     17.603
+    ],
+    [
+     "steht",
+     17.603,
+     17.843
+    ],
+    [
+     "noch",
+     17.843,
+     18.003
+    ],
+    [
+     "da.",
+     18.003,
+     18.153
+    ],
+    [
+     "Keiner",
+     18.323,
+     18.723
+    ],
+    [
+     "setzt",
+     18.723,
+     19.043
+    ],
+    [
+     "sich",
+     19.043,
+     19.203
+    ],
+    [
+     "drauf.",
+     19.203,
+     19.576
+    ]
+   ]
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "cap": "Sechs Jahre weg. Ben ist erwachsen. Er macht Türen ganz leise zu.",
+   "say": "Sechs Jahre weg. Ben ist erwachsen. Er macht Türen ganz leise zu.",
+   "score": 1.0,
+   "asr": "Sechs Jahre weg. Ben ist erwachsen, er macht Türen ganz leise zu.",
+   "emph": [],
+   "start": 20.026,
+   "end": 23.971,
+   "words": [
+    [
+     "Sechs",
+     20.026,
+     20.326
+    ],
+    [
+     "Jahre",
+     20.336,
+     20.646
+    ],
+    [
+     "weg.",
+     20.656,
+     20.886
+    ],
+    [
+     "Ben",
+     21.056,
+     21.393
+    ],
+    [
+     "ist",
+     21.456,
+     21.616
+    ],
+    [
+     "erwachsen.",
+     21.616,
+     22.059
+    ],
+    [
+     "Er",
+     22.176,
+     22.326
+    ],
+    [
+     "macht",
+     22.336,
+     22.576
+    ],
+    [
+     "Türen",
+     22.576,
+     23.046
+    ],
+    [
+     "ganz",
+     23.056,
+     23.206
+    ],
+    [
+     "leise",
+     23.296,
+     23.766
+    ],
+    [
+     "zu.",
+     23.776,
+     23.966
+    ]
+   ]
+  },
+  {
+   "id": "d1",
+   "scene": 3,
+   "cap": "Seine Freundin lässt einen Topf fallen. Sein Herz rast.",
+   "say": "Seine Freundin lässt einen Topf fallen. Sein Herz rast.",
+   "score": 1.0,
+   "asr": "Seine Freundin lässt einen Topf fallen, sein Herz rast.",
+   "emph": [],
+   "start": 24.621,
+   "end": 27.903,
+   "words": [
+    [
+     "Seine",
+     24.621,
+     24.921
+    ],
+    [
+     "Freundin",
+     24.931,
+     25.401
+    ],
+    [
+     "lässt",
+     25.411,
+     25.801
+    ],
+    [
+     "einen",
+     25.811,
+     26.051
+    ],
+    [
+     "Topf",
+     26.051,
+     26.361
+    ],
+    [
+     "fallen.",
+     26.371,
+     26.729
+    ],
+    [
+     "Sein",
+     26.851,
+     27.091
+    ],
+    [
+     "Herz",
+     27.091,
+     27.321
+    ],
+    [
+     "rast.",
+     27.491,
+     27.903
+    ]
+   ]
+  },
+  {
+   "id": "d2",
+   "scene": 3,
+   "cap": "Der Chef ruft: Hast du kurz Zeit? Und du überlegst, was du falsch gemacht hast.",
+   "say": "Der Chef ruft: Hast du kurz Zeit? Und du überlegst, was du falsch gemacht hast.",
+   "score": 1.0,
+   "asr": "Der Chef ruft: Hast du kurz Zeit, und du überlegst, was du falsch gemacht hast?",
+   "emph": [],
+   "start": 28.503,
+   "end": 33.477,
+   "words": [
+    [
+     "Der",
+     28.503,
+     28.563
+    ],
+    [
+     "Chef",
+     28.573,
+     28.883
+    ],
+    [
+     "ruft:",
+     28.973,
+     29.363
+    ],
+    [
+     "Hast",
+     29.613,
+     29.933
+    ],
+    [
+     "du",
+     29.933,
+     30.083
+    ],
+    [
+     "kurz",
+     30.093,
+     30.403
+    ],
+    [
+     "Zeit?",
+     30.573,
+     30.823
+    ],
+    [
+     "Und",
+     30.973,
+     31.133
+    ],
+    [
+     "du",
+     31.133,
+     31.283
+    ],
+    [
+     "überlegst,",
+     31.293,
+     31.963
+    ],
+    [
+     "was",
+     32.093,
+     32.253
+    ],
+    [
+     "du",
+     32.253,
+     32.403
+    ],
+    [
+     "falsch",
+     32.413,
+     32.803
+    ],
+    [
+     "gemacht",
+     32.813,
+     33.133
+    ],
+    [
+     "hast.",
+     33.133,
+     33.477
+    ]
+   ]
+  },
+  {
+   "id": "g1",
+   "scene": 4,
+   "cap": "Das ist alte Angst. Der Kopf weiß Bescheid. Der Körper noch nicht.",
+   "say": "Das ist alte Angst. Der Kopf weiß Bescheid. Der Körper noch nicht.",
+   "score": 1.0,
+   "asr": "Das ist alte Angst, der Kopf, weiß Bescheid, der Körper, noch nicht.",
+   "emph": [],
+   "start": 34.127,
+   "end": 38.955,
+   "words": [
+    [
+     "Das",
+     34.127,
+     34.32
+    ],
+    [
+     "ist",
+     34.437,
+     34.72
+    ],
+    [
+     "alte",
+     34.757,
+     35.147
+    ],
+    [
+     "Angst.",
+     35.157,
+     35.547
+    ],
+    [
+     "Der",
+     35.797,
+     35.957
+    ],
+    [
+     "Kopf",
+     35.957,
+     36.267
+    ],
+    [
+     "weiß",
+     36.517,
+     36.887
+    ],
+    [
+     "Bescheid.",
+     36.917,
+     37.427
+    ],
+    [
+     "Der",
+     37.557,
+     37.717
+    ],
+    [
+     "Körper",
+     37.717,
+     38.134
+    ],
+    [
+     "noch",
+     38.357,
+     38.667
+    ],
+    [
+     "nicht.",
+     38.677,
+     38.955
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 5,
+   "cap": "Eigentlich ist er längst weg. Nur dein Körper hat es noch nicht gehört.",
+   "say": "Eigentlich ist er längst weg. Nur dein Körper hat es noch nicht gehört.",
+   "score": 1.0,
+   "asr": "Eigentlich ist er längst weg, nur dein Körper hat es noch nicht gehört.",
+   "emph": [],
+   "start": 39.755,
+   "end": 43.475,
+   "words": [
+    [
+     "Eigentlich",
+     39.755,
+     40.145
+    ],
+    [
+     "ist",
+     40.145,
+     40.375
+    ],
+    [
+     "er",
+     40.385,
+     40.535
+    ],
+    [
+     "längst",
+     40.545,
+     40.935
+    ],
+    [
+     "weg.",
+     40.945,
+     41.175
+    ],
+    [
+     "Nur",
+     41.345,
+     41.575
+    ],
+    [
+     "dein",
+     41.585,
+     41.895
+    ],
+    [
+     "Körper",
+     41.905,
+     42.225
+    ],
+    [
+     "hat",
+     42.225,
+     42.455
+    ],
+    [
+     "es",
+     42.465,
+     42.615
+    ],
+    [
+     "noch",
+     42.625,
+     42.785
+    ],
+    [
+     "nicht",
+     42.785,
+     42.945
+    ],
+    [
+     "gehört.",
+     42.945,
+     43.476
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "scene": 6,
+   "cap": "Wer sagt ihm, dass du heute laut lachen darfst?",
+   "say": "Wer sagt ihm, dass du heute laut lachen darfst?",
+   "score": 1.0,
+   "asr": "Wer sagt ihm, dass du heute laut lachen darfst?",
+   "emph": [],
+   "start": 44.275,
+   "end": 46.614,
+   "words": [
+    [
+     "Wer",
+     44.275,
+     44.455
+    ],
+    [
+     "sagt",
+     44.505,
+     44.655
+    ],
+    [
+     "ihm,",
+     44.825,
+     44.948
+    ],
+    [
+     "dass",
+     44.985,
+     45.145
+    ],
+    [
+     "du",
+     45.145,
+     45.295
+    ],
+    [
+     "heute",
+     45.305,
+     45.545
+    ],
+    [
+     "laut",
+     45.545,
+     45.855
+    ],
+    [
+     "lachen",
+     45.865,
+     46.265
+    ],
+    [
+     "darfst?",
+     46.265,
+     46.614
+    ]
+   ]
+  }
+ ]
+};
