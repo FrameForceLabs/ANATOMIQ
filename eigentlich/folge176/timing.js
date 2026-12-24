@@ -1,1 +1,612 @@
-window.TIMING={"total": 57.115000000000094, "segments": [{"id": "h1", "scene": 0, "text": "Sein Konto ist voll. Sein Fotoalbum hat noch die Schutzfolie.", "start": 0.1, "end": 4.22, "words": [["Sein", 0.1, 0.41], ["Konto", 0.41, 0.775], ["ist", 0.775, 1.03], ["voll.", 1.03, 1.395], ["Sein", 1.575, 1.885], ["Fotoalbum", 1.885, 2.47], ["hat", 2.47, 2.725], ["noch", 2.725, 3.035], ["die", 3.035, 3.29], ["Schutzfolie.", 3.29, 4.04]]}, {"id": "a1", "scene": 1, "text": "Mit dreißig will er ans Meer. Neunzig Euro. Er sagt: Nächstes Jahr.", "start": 4.9399999999999995, "end": 9.639999999999997, "words": [["Mit", 4.94, 5.195], ["dreißig", 5.195, 5.67], ["will", 5.67, 5.98], ["er", 5.98, 6.18], ["ans", 6.18, 6.435], ["Meer.", 6.435, 6.8], ["Neunzig", 6.98, 7.455], ["Euro.", 7.455, 7.82], ["Er", 8.0, 8.2], ["sagt:", 8.2, 8.565], ["Nächstes", 8.565, 9.095], ["Jahr.", 9.095, 9.46]]}, {"id": "b1", "scene": 2, "text": "Mit vierzig fragen die Kinder. Er rechnet kurz. Und zeigt aufs Planschbecken.", "start": 10.209999999999997, "end": 15.459999999999997, "words": [["Mit", 10.21, 10.465], ["vierzig", 10.465, 10.94], ["fragen", 10.94, 11.36], ["die", 11.36, 11.615], ["Kinder.", 11.615, 12.09], ["Er", 12.27, 12.47], ["rechnet", 12.47, 12.945], ["kurz.", 12.945, 13.31], ["Und", 13.49, 13.745], ["zeigt", 13.745, 14.11], ["aufs", 14.11, 14.42], ["Planschbecken.", 14.42, 15.28]]}, {"id": "b2", "scene": 2, "text": "Mit fünfzig sagt sie: Dann fahr ich allein. Er hebt ihr die Quittung auf.", "start": 16.029999999999998, "end": 20.94999999999999, "words": [["Mit", 16.03, 16.285], ["fünfzig", 16.285, 16.76], ["sagt", 16.76, 17.07], ["sie:", 17.07, 17.38], ["Dann", 17.38, 17.69], ["fahr", 17.69, 18.0], ["ich", 18.0, 18.255], ["allein.", 18.255, 18.73], ["Er", 18.91, 19.11], ["hebt", 19.11, 19.42], ["ihr", 19.42, 19.675], ["die", 19.675, 19.93], ["Quittung", 19.93, 20.46], ["auf.", 20.46, 20.77]]}, {"id": "b3", "scene": 2, "text": "Mit siebzig ist das Konto voll. Der Arzt sagt: Fliegen lieber nicht mehr.", "start": 21.76999999999999, "end": 26.654999999999987, "words": [["Mit", 21.77, 22.025], ["siebzig", 22.025, 22.5], ["ist", 22.5, 22.755], ["das", 22.755, 23.01], ["Konto", 23.01, 23.375], ["voll.", 23.375, 23.74], ["Der", 23.92, 24.175], ["Arzt", 24.175, 24.485], ["sagt:", 24.485, 24.85], ["Fliegen", 24.85, 25.325], ["lieber", 25.325, 25.745], ["nicht", 25.745, 26.11], ["mehr.", 26.11, 26.475]]}, {"id": "b4", "scene": 2, "text": "Er blättert im Album. Seite für Seite. Weiß.", "start": 27.874999999999986, "end": 31.169999999999987, "words": [["Er", 27.875, 28.075], ["blättert", 28.075, 28.605], ["im", 28.605, 28.805], ["Album.", 28.805, 29.225], ["Seite", 29.405, 29.77], ["für", 29.77, 30.025], ["Seite.", 30.025, 30.445], ["Weiß.", 30.625, 30.99]]}, {"id": "d1", "scene": 3, "text": "Beim Essen nimmt sie das Zweitbilligste. Sie wollte so gern die Muscheln.", "start": 32.289999999999985, "end": 37.14000000000001, "words": [["Beim", 32.29, 32.6], ["Essen", 32.6, 32.965], ["nimmt", 32.965, 33.33], ["sie", 33.33, 33.585], ["das", 33.585, 33.84], ["Zweitbilligste.", 33.84, 34.755], ["Sie", 34.935, 35.19], ["wollte", 35.19, 35.61], ["so", 35.61, 35.81], ["gern", 35.81, 36.12], ["die", 36.12, 36.375], ["Muscheln.", 36.375, 36.96]]}, {"id": "d2", "scene": 3, "text": "Opa hatte Geld unter der Matratze. Und Löcher in den Schuhen.", "start": 37.71000000000001, "end": 41.86500000000003, "words": [["Opa", 37.71, 37.965], ["hatte", 37.965, 38.33], ["Geld", 38.33, 38.64], ["unter", 38.64, 39.005], ["der", 39.005, 39.26], ["Matratze.", 39.26, 39.845], ["Und", 40.025, 40.28], ["Löcher", 40.28, 40.7], ["in", 40.7, 40.9], ["den", 40.9, 41.155], ["Schuhen.", 41.155, 41.685]]}, {"id": "g1", "scene": 4, "text": "Verlustaversion heißt das. Verlieren tut mehr weh, als Verpassen auffällt.", "start": 42.58500000000003, "end": 47.420000000000044, "words": [["Verlustaversion", 42.585, 43.5], ["heißt", 43.5, 43.865], ["das.", 43.865, 44.175], ["Verlieren", 44.355, 44.94], ["tut", 44.94, 45.195], ["mehr", 45.195, 45.505], ["weh,", 45.505, 45.815], ["als", 45.815, 46.07], ["Verpassen", 46.07, 46.655], ["auffällt.", 46.655, 47.24]]}, {"id": "e1", "scene": 5, "text": "Eigentlich hat er nichts verloren. Er hat es nur nie gehabt.", "start": 48.14000000000004, "end": 52.240000000000066, "words": [["Eigentlich", 48.14, 48.78], ["hat", 48.78, 49.035], ["er", 49.035, 49.235], ["nichts", 49.235, 49.655], ["verloren.", 49.655, 50.24], ["Er", 50.42, 50.62], ["hat", 50.62, 50.875], ["es", 50.875, 51.075], ["nur", 51.075, 51.33], ["nie", 51.33, 51.585], ["gehabt.", 51.585, 52.06]]}, {"id": "k1", "scene": 6, "text": "Was war dir zu teuer und fehlt dir heute noch?", "start": 53.16000000000007, "end": 56.09500000000009, "words": [["Was", 53.16, 53.415], ["war", 53.415, 53.67], ["dir", 53.67, 53.925], ["zu", 53.925, 54.125], ["teuer", 54.125, 54.49], ["und", 54.49, 54.745], ["fehlt", 54.745, 55.11], ["dir", 55.11, 55.365], ["heute", 55.365, 55.73], ["noch?", 55.73, 56.095]]}]};
+window.TIMING={
+ "total": 43.438,
+ "segments": [
+  {
+   "id": "h0",
+   "scene": 0,
+   "cap": "Das hast du nie gesagt.",
+   "say": "Das hast du nie gesagt.",
+   "score": 1.0,
+   "asr": "Das hast du nie gesagt.",
+   "emph": [],
+   "start": 0.12,
+   "end": 1.646,
+   "words": [
+    [
+     "Das",
+     0.12,
+     0.26
+    ],
+    [
+     "hast",
+     0.35,
+     0.67
+    ],
+    [
+     "du",
+     0.67,
+     0.86
+    ],
+    [
+     "nie",
+     0.91,
+     1.14
+    ],
+    [
+     "gesagt.",
+     1.15,
+     1.646
+    ]
+   ]
+  },
+  {
+   "id": "h1",
+   "scene": 0,
+   "cap": "Sein Konto ist voll. Sein Fotoalbum hat noch die Schutzfolie.",
+   "say": "Sein Konto ist voll. Sein Fotoalbum hat noch die Schutzfolie.",
+   "score": 1.0,
+   "asr": "Sein Konto ist voll, sein Fotoalbum hat noch die Schutzfolie.",
+   "emph": [],
+   "start": 2.096,
+   "end": 6.099,
+   "words": [
+    [
+     "Sein",
+     2.096,
+     2.356
+    ],
+    [
+     "Konto",
+     2.406,
+     2.836
+    ],
+    [
+     "ist",
+     2.886,
+     3.116
+    ],
+    [
+     "voll.",
+     3.126,
+     3.436
+    ],
+    [
+     "Sein",
+     3.606,
+     3.916
+    ],
+    [
+     "Fotoalbum",
+     3.926,
+     4.716
+    ],
+    [
+     "hat",
+     4.726,
+     4.886
+    ],
+    [
+     "noch",
+     4.886,
+     5.046
+    ],
+    [
+     "die",
+     5.046,
+     5.206
+    ],
+    [
+     "Schutzfolie.",
+     5.206,
+     6.098
+    ]
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "cap": "Mit dreißig will er ans Meer. Neunzig Euro. Er sagt: Nächstes Jahr.",
+   "say": "Mit dreißig will er ans Meer. Neunzig Euro. Er sagt: Nächstes Jahr.",
+   "score": 1.0,
+   "asr": "Mit 30 will er ans Meer, 90 Euro. Er sagt, nächstes Jahr.",
+   "emph": [],
+   "start": 6.899,
+   "end": 12.273,
+   "words": [
+    [
+     "Mit",
+     6.899,
+     7.172
+    ],
+    [
+     "dreißig",
+     7.369,
+     7.559
+    ],
+    [
+     "will",
+     7.849,
+     8.089
+    ],
+    [
+     "er",
+     8.089,
+     8.239
+    ],
+    [
+     "ans",
+     8.249,
+     8.532
+    ],
+    [
+     "Meer.",
+     8.569,
+     8.879
+    ],
+    [
+     "Neunzig",
+     9.209,
+     9.399
+    ],
+    [
+     "Euro.",
+     9.689,
+     9.999
+    ],
+    [
+     "Er",
+     10.249,
+     10.439
+    ],
+    [
+     "sagt:",
+     10.489,
+     10.879
+    ],
+    [
+     "Nächstes",
+     11.289,
+     11.919
+    ],
+    [
+     "Jahr.",
+     11.929,
+     12.199
+    ]
+   ]
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "cap": "Mit vierzig fragen die Kinder. Er rechnet kurz. Und zeigt aufs Planschbecken.",
+   "say": "Mit vierzig fragen die Kinder. Er rechnet kurz. Und zeigt aufs Planschbecken.",
+   "score": 1.0,
+   "asr": "Mit 40 fragen die Kinder, er rechnet kurz und zeigt aufs Planschbecken.",
+   "emph": [],
+   "start": 12.923,
+   "end": 17.508,
+   "words": [
+    [
+     "Mit",
+     12.923,
+     13.196
+    ],
+    [
+     "vierzig",
+     13.393,
+     13.583
+    ],
+    [
+     "fragen",
+     13.873,
+     14.273
+    ],
+    [
+     "die",
+     14.273,
+     14.353
+    ],
+    [
+     "Kinder.",
+     14.353,
+     14.711
+    ],
+    [
+     "Er",
+     14.833,
+     14.983
+    ],
+    [
+     "rechnet",
+     14.993,
+     15.473
+    ],
+    [
+     "kurz.",
+     15.473,
+     15.703
+    ],
+    [
+     "Und",
+     15.873,
+     16.033
+    ],
+    [
+     "zeigt",
+     16.033,
+     16.433
+    ],
+    [
+     "aufs",
+     16.433,
+     16.663
+    ],
+    [
+     "Planschbecken.",
+     16.753,
+     17.508
+    ]
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "cap": "Mit fünfzig sagt sie: Dann fahr ich allein. Er hebt ihr die Quittung auf.",
+   "say": "Mit fünfzig sagt sie: Dann fahr ich allein. Er hebt ihr die Quittung auf.",
+   "score": 0.991,
+   "asr": "Mit fünfzig sagt sie, Dann fahre ich allein, er hebt ihr die Quittung auf.",
+   "emph": [],
+   "start": 17.958,
+   "end": 22.36,
+   "words": [
+    [
+     "Mit",
+     17.958,
+     18.071
+    ],
+    [
+     "fünfzig",
+     18.108,
+     18.698
+    ],
+    [
+     "sagt",
+     18.748,
+     18.978
+    ],
+    [
+     "sie:",
+     19.068,
+     19.245
+    ],
+    [
+     "Dann",
+     19.468,
+     19.788
+    ],
+    [
+     "fahr",
+     19.788,
+     20.018
+    ],
+    [
+     "ich",
+     20.028,
+     20.188
+    ],
+    [
+     "allein.",
+     20.188,
+     20.578
+    ],
+    [
+     "Er",
+     20.748,
+     20.898
+    ],
+    [
+     "hebt",
+     20.908,
+     21.298
+    ],
+    [
+     "ihr",
+     21.308,
+     21.468
+    ],
+    [
+     "die",
+     21.468,
+     21.628
+    ],
+    [
+     "Quittung",
+     21.628,
+     22.108
+    ],
+    [
+     "auf.",
+     22.108,
+     22.36
+    ]
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "cap": "Mit siebzig ist das Konto voll. Der Arzt sagt: Fliegen lieber nicht mehr.",
+   "say": "Mit siebzig ist das Konto voll. Der Arzt sagt: Fliegen lieber nicht mehr.",
+   "score": 1.0,
+   "asr": "Mit 70 ist das Konto voll, der Arzt sagt fliegen lieber nicht mehr.",
+   "emph": [],
+   "start": 23.06,
+   "end": 27.767,
+   "words": [
+    [
+     "Mit",
+     23.06,
+     23.253
+    ],
+    [
+     "siebzig",
+     23.45,
+     23.64
+    ],
+    [
+     "ist",
+     24.01,
+     24.24
+    ],
+    [
+     "das",
+     24.25,
+     24.48
+    ],
+    [
+     "Konto",
+     24.49,
+     24.92
+    ],
+    [
+     "voll.",
+     24.97,
+     25.28
+    ],
+    [
+     "Der",
+     25.45,
+     25.61
+    ],
+    [
+     "Arzt",
+     25.61,
+     25.96
+    ],
+    [
+     "sagt:",
+     26.01,
+     26.32
+    ],
+    [
+     "Fliegen",
+     26.49,
+     26.96
+    ],
+    [
+     "lieber",
+     26.97,
+     27.37
+    ],
+    [
+     "nicht",
+     27.37,
+     27.61
+    ],
+    [
+     "mehr.",
+     27.61,
+     27.767
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 3,
+   "cap": "Eigentlich hat er nichts verloren. Er hat es nur nie gehabt.",
+   "say": "Eigentlich hat er nichts verloren. Er hat es nur nie gehabt.",
+   "score": 1.0,
+   "asr": "Eigentlich hat er nichts verloren, er hat es nur nie gehabt.",
+   "emph": [],
+   "start": 29.067,
+   "end": 32.124,
+   "words": [
+    [
+     "Eigentlich",
+     29.067,
+     29.537
+    ],
+    [
+     "hat",
+     29.537,
+     29.697
+    ],
+    [
+     "er",
+     29.697,
+     29.847
+    ],
+    [
+     "nichts",
+     29.857,
+     30.087
+    ],
+    [
+     "verloren.",
+     30.177,
+     30.607
+    ],
+    [
+     "Er",
+     30.737,
+     30.887
+    ],
+    [
+     "hat",
+     30.897,
+     31.057
+    ],
+    [
+     "es",
+     31.057,
+     31.207
+    ],
+    [
+     "nur",
+     31.217,
+     31.447
+    ],
+    [
+     "nie",
+     31.457,
+     31.687
+    ],
+    [
+     "gehabt.",
+     31.697,
+     32.087
+    ]
+   ]
+  },
+  {
+   "id": "g1",
+   "scene": 4,
+   "cap": "Verlustaversion heißt das. Verlieren tut mehr weh, als Verpassen auffällt.",
+   "say": "Verlustaversion heißt das. Verlieren tut mehr weh, als Verpassen auffällt.",
+   "score": 0.976,
+   "asr": "Verlusterversion heißt das, verlieren tut mehr weh als Verpassen auffällt.",
+   "emph": [],
+   "start": 33.124,
+   "end": 37.358,
+   "words": [
+    [
+     "Verlustaversion",
+     33.124,
+     34.064
+    ],
+    [
+     "heißt",
+     34.074,
+     34.304
+    ],
+    [
+     "das.",
+     34.314,
+     34.491
+    ],
+    [
+     "Verlieren",
+     34.714,
+     35.274
+    ],
+    [
+     "tut",
+     35.274,
+     35.504
+    ],
+    [
+     "mehr",
+     35.514,
+     35.754
+    ],
+    [
+     "weh,",
+     35.754,
+     35.904
+    ],
+    [
+     "als",
+     36.074,
+     36.234
+    ],
+    [
+     "Verpassen",
+     36.234,
+     36.794
+    ],
+    [
+     "auffällt.",
+     36.794,
+     37.358
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "scene": 5,
+   "cap": "Rechnest du erst nach? Oder fährst du mit ihr ans Meer?",
+   "say": "Rechnest du erst nach? Oder fährst du mit ihr ans Meer?",
+   "score": 1.0,
+   "asr": "Rechnest du erst nach oder fährst du mit ihr ans Meer?",
+   "emph": [],
+   "start": 38.158,
+   "end": 40.838,
+   "words": [
+    [
+     "Rechnest",
+     38.158,
+     38.628
+    ],
+    [
+     "du",
+     38.628,
+     38.778
+    ],
+    [
+     "erst",
+     38.788,
+     39.018
+    ],
+    [
+     "nach?",
+     39.028,
+     39.268
+    ],
+    [
+     "Oder",
+     39.268,
+     39.508
+    ],
+    [
+     "fährst",
+     39.508,
+     39.908
+    ],
+    [
+     "du",
+     39.908,
+     39.988
+    ],
+    [
+     "mit",
+     39.988,
+     40.148
+    ],
+    [
+     "ihr",
+     40.148,
+     40.308
+    ],
+    [
+     "ans",
+     40.308,
+     40.538
+    ],
+    [
+     "Meer?",
+     40.548,
+     40.838
+    ]
+   ]
+  }
+ ]
+};

@@ -1,1 +1,557 @@
-window.TIMING={"total": 54.93500000000007, "segments": [{"id": "h1", "scene": 0, "text": "Neunzehn Versuche für ein glückliches Foto. Danach weint sie im Auto.", "start": 0.1, "end": 4.694999999999999, "words": [["Neunzehn", 0.1, 0.63], ["Versuche", 0.63, 1.16], ["für", 1.16, 1.415], ["ein", 1.415, 1.67], ["glückliches", 1.67, 2.365], ["Foto.", 2.365, 2.73], ["Danach", 2.91, 3.33], ["weint", 3.33, 3.695], ["sie", 3.695, 3.95], ["im", 3.95, 4.15], ["Auto.", 4.15, 4.515]]}, {"id": "a1", "scene": 1, "text": "Versuch eins. Der Strand ist schön. Sie schaut noch traurig.", "start": 5.414999999999999, "end": 9.66, "words": [["Versuch", 5.415, 5.89], ["eins.", 5.89, 6.255], ["Der", 6.435, 6.69], ["Strand", 6.69, 7.11], ["ist", 7.11, 7.365], ["schön.", 7.365, 7.785], ["Sie", 7.965, 8.22], ["schaut", 8.22, 8.64], ["noch", 8.64, 8.95], ["traurig.", 8.95, 9.48]]}, {"id": "b1", "scene": 2, "text": "Versuch acht. Sam soll den Arm um sie legen. Sie reden seit gestern nicht.", "start": 10.23, "end": 15.385000000000003, "words": [["Versuch", 10.23, 10.705], ["acht.", 10.705, 11.07], ["Sam", 11.25, 11.505], ["soll", 11.505, 11.815], ["den", 11.815, 12.07], ["Arm", 12.07, 12.325], ["um", 12.325, 12.525], ["sie", 12.525, 12.78], ["legen.", 12.78, 13.2], ["Sie", 13.38, 13.635], ["reden", 13.635, 14.0], ["seit", 14.0, 14.31], ["gestern", 14.31, 14.785], ["nicht.", 14.785, 15.205]]}, {"id": "b2", "scene": 2, "text": "Versuch neunzehn. Beide lächeln. Eine Sekunde lang.", "start": 15.955000000000004, "end": 19.6, "words": [["Versuch", 15.955, 16.43], ["neunzehn.", 16.43, 17.015], ["Beide", 17.195, 17.56], ["lächeln.", 17.56, 18.09], ["Eine", 18.27, 18.58], ["Sekunde", 18.58, 19.055], ["lang.", 19.055, 19.42]]}, {"id": "b3", "scene": 2, "text": "Sie schreibt: Mein Zuhause. Herz. Er steigt schon ins Auto.", "start": 20.42, "end": 24.61, "words": [["Sie", 20.42, 20.675], ["schreibt:", 20.675, 21.26], ["Mein", 21.26, 21.57], ["Zuhause.", 21.57, 22.1], ["Herz.", 22.28, 22.645], ["Er", 22.825, 23.025], ["steigt", 23.025, 23.445], ["schon", 23.445, 23.81], ["ins", 23.81, 24.065], ["Auto.", 24.065, 24.43]]}, {"id": "b4", "scene": 2, "text": "Eine Fremde sieht das Bild. Und fragt sich, was mit ihr nicht stimmt.", "start": 25.33, "end": 29.994999999999987, "words": [["Eine", 25.33, 25.64], ["Fremde", 25.64, 26.06], ["sieht", 26.06, 26.425], ["das", 26.425, 26.68], ["Bild.", 26.68, 27.045], ["Und", 27.225, 27.48], ["fragt", 27.48, 27.845], ["sich,", 27.845, 28.21], ["was", 28.21, 28.465], ["mit", 28.465, 28.72], ["ihr", 28.72, 28.975], ["nicht", 28.975, 29.34], ["stimmt.", 29.34, 29.815]]}, {"id": "d1", "scene": 3, "text": "Auf dem Familienfoto lachen alle. Papa hatte kurz davor geschrien.", "start": 31.014999999999986, "end": 35.41, "words": [["Auf", 31.015, 31.27], ["dem", 31.27, 31.525], ["Familienfoto", 31.525, 32.275], ["lachen", 32.275, 32.695], ["alle.", 32.695, 33.06], ["Papa", 33.24, 33.55], ["hatte", 33.55, 33.915], ["kurz", 33.915, 34.225], ["davor", 34.225, 34.59], ["geschrien.", 34.59, 35.23]]}, {"id": "d2", "scene": 3, "text": "Und die Kollegin postet ihren Morgenlauf. Es war ein Gang zum Bäcker.", "start": 35.98, "end": 40.61000000000002, "words": [["Und", 35.98, 36.235], ["die", 36.235, 36.49], ["Kollegin", 36.49, 37.02], ["postet", 37.02, 37.44], ["ihren", 37.44, 37.805], ["Morgenlauf.", 37.805, 38.5], ["Es", 38.68, 38.88], ["war", 38.88, 39.135], ["ein", 39.135, 39.39], ["Gang", 39.39, 39.7], ["zum", 39.7, 39.955], ["Bäcker.", 39.955, 40.43]]}, {"id": "g1", "scene": 4, "text": "Das ist Vergleich im Netz. Alle zeigen die Bühne. Keiner den Keller.", "start": 41.18000000000002, "end": 45.935000000000045, "words": [["Das", 41.18, 41.435], ["ist", 41.435, 41.69], ["Vergleich", 41.69, 42.275], ["im", 42.275, 42.475], ["Netz.", 42.475, 42.84], ["Alle", 43.02, 43.33], ["zeigen", 43.33, 43.75], ["die", 43.75, 44.005], ["Bühne.", 44.005, 44.425], ["Keiner", 44.605, 45.025], ["den", 45.025, 45.28], ["Keller.", 45.28, 45.755]]}, {"id": "e1", "scene": 5, "text": "Eigentlich beneidest du kein Leben. Du beneidest Versuch neunzehn.", "start": 46.655000000000044, "end": 51.01500000000006, "words": [["Eigentlich", 46.655, 47.295], ["beneidest", 47.295, 47.88], ["du", 47.88, 48.08], ["kein", 48.08, 48.39], ["Leben.", 48.39, 48.81], ["Du", 48.99, 49.19], ["beneidest", 49.19, 49.775], ["Versuch", 49.775, 50.25], ["neunzehn.", 50.25, 50.835]]}, {"id": "k1", "scene": 6, "text": "Welches Foto von dir hat gelogen?", "start": 51.83500000000006, "end": 53.91500000000007, "words": [["Welches", 51.835, 52.31], ["Foto", 52.31, 52.62], ["von", 52.62, 52.875], ["dir", 52.875, 53.13], ["hat", 53.13, 53.385], ["gelogen?", 53.385, 53.915]]}]};
+window.TIMING={
+ "total": 41.257,
+ "segments": [
+  {
+   "id": "h0",
+   "scene": 0,
+   "cap": "Das hast du nie gesagt.",
+   "say": "Das hast du nie gesagt.",
+   "score": 1.0,
+   "asr": "Das hast du nie gesagt.",
+   "emph": [],
+   "start": 0.12,
+   "end": 1.646,
+   "words": [
+    [
+     "Das",
+     0.12,
+     0.26
+    ],
+    [
+     "hast",
+     0.35,
+     0.67
+    ],
+    [
+     "du",
+     0.67,
+     0.86
+    ],
+    [
+     "nie",
+     0.91,
+     1.14
+    ],
+    [
+     "gesagt.",
+     1.15,
+     1.646
+    ]
+   ]
+  },
+  {
+   "id": "h1",
+   "scene": 0,
+   "cap": "Neunzehn Versuche für ein glückliches Foto. Danach weint sie im Auto.",
+   "say": "Neunzehn Versuche für ein glückliches Foto. Danach weint sie im Auto.",
+   "score": 1.0,
+   "asr": "19 Versuche für ein glückliches Foto, danach weint sie im Auto.",
+   "emph": [],
+   "start": 2.096,
+   "end": 6.274,
+   "words": [
+    [
+     "Neunzehn",
+     2.406,
+     2.646
+    ],
+    [
+     "Versuche",
+     2.646,
+     3.206
+    ],
+    [
+     "für",
+     3.206,
+     3.366
+    ],
+    [
+     "ein",
+     3.366,
+     3.526
+    ],
+    [
+     "glückliches",
+     3.526,
+     4.156
+    ],
+    [
+     "Foto.",
+     4.166,
+     4.503
+    ],
+    [
+     "Danach",
+     4.646,
+     5.076
+    ],
+    [
+     "weint",
+     5.126,
+     5.526
+    ],
+    [
+     "sie",
+     5.526,
+     5.756
+    ],
+    [
+     "im",
+     5.766,
+     5.916
+    ],
+    [
+     "Auto.",
+     5.926,
+     6.273
+    ]
+   ]
+  },
+  {
+   "id": "b1",
+   "scene": 1,
+   "cap": "Versuch acht. Sam soll den Arm um sie legen. Sie reden seit gestern nicht.",
+   "say": "Versuch acht. Sam soll den Arm um sie legen. Sie reden seit gestern nicht.",
+   "score": 1.0,
+   "asr": "Versuch 8. Sam soll den Arm um sie legen. Sie reden seit gestern nicht.",
+   "emph": [],
+   "start": 7.074,
+   "end": 11.744,
+   "words": [
+    [
+     "Versuch",
+     7.074,
+     7.534
+    ],
+    [
+     "acht.",
+     7.704,
+     7.954
+    ],
+    [
+     "Sam",
+     8.264,
+     8.654
+    ],
+    [
+     "soll",
+     8.744,
+     8.984
+    ],
+    [
+     "den",
+     8.984,
+     9.144
+    ],
+    [
+     "Arm",
+     9.144,
+     9.294
+    ],
+    [
+     "um",
+     9.384,
+     9.574
+    ],
+    [
+     "sie",
+     9.624,
+     9.784
+    ],
+    [
+     "legen.",
+     9.784,
+     10.094
+    ],
+    [
+     "Sie",
+     10.264,
+     10.424
+    ],
+    [
+     "reden",
+     10.424,
+     10.824
+    ],
+    [
+     "seit",
+     10.824,
+     11.054
+    ],
+    [
+     "gestern",
+     11.064,
+     11.534
+    ],
+    [
+     "nicht.",
+     11.544,
+     11.744
+    ]
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 1,
+   "cap": "Versuch neunzehn. Beide lächeln. Eine Sekunde lang.",
+   "say": "Versuch neunzehn. Beide lächeln. Eine Sekunde lang.",
+   "score": 1.0,
+   "asr": "Versuch 19. Beide lächeln. Eine Sekunde lang.",
+   "emph": [],
+   "start": 12.194,
+   "end": 15.712,
+   "words": [
+    [
+     "Versuch",
+     12.194,
+     12.654
+    ],
+    [
+     "neunzehn.",
+     12.904,
+     13.214
+    ],
+    [
+     "Beide",
+     13.384,
+     13.784
+    ],
+    [
+     "lächeln.",
+     13.784,
+     14.414
+    ],
+    [
+     "Eine",
+     14.664,
+     14.904
+    ],
+    [
+     "Sekunde",
+     14.904,
+     15.384
+    ],
+    [
+     "lang.",
+     15.384,
+     15.634
+    ]
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 1,
+   "cap": "Sie schreibt: Mein Zuhause. Herz. Er steigt schon ins Auto.",
+   "say": "Sie schreibt: Mein Zuhause. Herz. Er steigt schon ins Auto.",
+   "score": 1.0,
+   "asr": "Sie schreibt, mein Zuhause, Herz, er steigt schon ins Auto.",
+   "emph": [],
+   "start": 16.412,
+   "end": 20.699,
+   "words": [
+    [
+     "Sie",
+     16.412,
+     16.552
+    ],
+    [
+     "schreibt:",
+     16.562,
+     17.139
+    ],
+    [
+     "Mein",
+     17.362,
+     17.712
+    ],
+    [
+     "Zuhause.",
+     17.762,
+     18.339
+    ],
+    [
+     "Herz.",
+     18.482,
+     18.872
+    ],
+    [
+     "Er",
+     19.282,
+     19.472
+    ],
+    [
+     "steigt",
+     19.522,
+     19.922
+    ],
+    [
+     "schon",
+     19.922,
+     20.082
+    ],
+    [
+     "ins",
+     20.082,
+     20.312
+    ],
+    [
+     "Auto.",
+     20.322,
+     20.699
+    ]
+   ]
+  },
+  {
+   "id": "d1",
+   "scene": 2,
+   "cap": "Auf dem Familienfoto lachen alle. Papa hatte kurz davor geschrien.",
+   "say": "Auf dem Familienfoto lachen alle. Papa hatte kurz davor geschrien.",
+   "score": 1.0,
+   "asr": "Auf dem Familienfoto lachen alle, Papa hatte kurz davor geschrien.",
+   "emph": [],
+   "start": 21.499,
+   "end": 25.128,
+   "words": [
+    [
+     "Auf",
+     21.499,
+     21.559
+    ],
+    [
+     "dem",
+     21.649,
+     21.809
+    ],
+    [
+     "Familienfoto",
+     21.809,
+     22.679
+    ],
+    [
+     "lachen",
+     22.689,
+     23.009
+    ],
+    [
+     "alle.",
+     23.009,
+     23.259
+    ],
+    [
+     "Papa",
+     23.409,
+     23.772
+    ],
+    [
+     "hatte",
+     23.809,
+     24.049
+    ],
+    [
+     "kurz",
+     24.049,
+     24.279
+    ],
+    [
+     "davor",
+     24.289,
+     24.599
+    ],
+    [
+     "geschrien.",
+     24.609,
+     25.128
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 3,
+   "cap": "Eigentlich beneidest du kein Leben. Du beneidest Versuch neunzehn.",
+   "say": "Eigentlich beneidest du kein Leben. Du beneidest Versuch neunzehn.",
+   "score": 1.0,
+   "asr": "Eigentlich beneidest du kein Leben, du beneidest Versuch 19.",
+   "emph": [],
+   "start": 25.778,
+   "end": 29.454,
+   "words": [
+    [
+     "Eigentlich",
+     25.778,
+     26.168
+    ],
+    [
+     "beneidest",
+     26.168,
+     26.808
+    ],
+    [
+     "du",
+     26.808,
+     26.958
+    ],
+    [
+     "kein",
+     26.968,
+     27.198
+    ],
+    [
+     "Leben.",
+     27.208,
+     27.558
+    ],
+    [
+     "Du",
+     27.688,
+     27.838
+    ],
+    [
+     "beneidest",
+     27.848,
+     28.408
+    ],
+    [
+     "Versuch",
+     28.408,
+     28.838
+    ],
+    [
+     "neunzehn.",
+     29.128,
+     29.454
+    ]
+   ]
+  },
+  {
+   "id": "g1",
+   "scene": 4,
+   "cap": "Das ist Vergleich im Netz. Alle zeigen die Bühne. Keiner den Keller.",
+   "say": "Das ist Vergleich im Netz. Alle zeigen die Bühne. Keiner den Keller.",
+   "score": 1.0,
+   "asr": "Das ist Vergleich im Netz. Alle zeigen die Bühne, keiner den Keller.",
+   "emph": [],
+   "start": 30.354,
+   "end": 34.746,
+   "words": [
+    [
+     "Das",
+     30.354,
+     30.547
+    ],
+    [
+     "ist",
+     30.664,
+     30.894
+    ],
+    [
+     "Vergleich",
+     30.904,
+     31.534
+    ],
+    [
+     "im",
+     31.544,
+     31.694
+    ],
+    [
+     "Netz.",
+     31.704,
+     32.014
+    ],
+    [
+     "Alle",
+     32.344,
+     32.654
+    ],
+    [
+     "zeigen",
+     32.664,
+     32.984
+    ],
+    [
+     "die",
+     32.984,
+     33.144
+    ],
+    [
+     "Bühne.",
+     33.144,
+     33.534
+    ],
+    [
+     "Keiner",
+     33.704,
+     34.104
+    ],
+    [
+     "den",
+     34.104,
+     34.334
+    ],
+    [
+     "Keller.",
+     34.344,
+     34.747
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "scene": 5,
+   "cap": "Postest du das Foto? Oder redet ihr erst miteinander?",
+   "say": "Postest du das Foto? Oder redet ihr erst miteinander?",
+   "score": 1.0,
+   "asr": "Postest du das Foto oder redet ihr erst miteinander?",
+   "emph": [],
+   "start": 35.546,
+   "end": 38.657,
+   "words": [
+    [
+     "Postest",
+     35.546,
+     36.016
+    ],
+    [
+     "du",
+     36.016,
+     36.166
+    ],
+    [
+     "das",
+     36.176,
+     36.406
+    ],
+    [
+     "Foto?",
+     36.416,
+     36.859
+    ],
+    [
+     "Oder",
+     36.896,
+     37.136
+    ],
+    [
+     "redet",
+     37.136,
+     37.526
+    ],
+    [
+     "ihr",
+     37.536,
+     37.696
+    ],
+    [
+     "erst",
+     37.696,
+     37.926
+    ],
+    [
+     "miteinander?",
+     37.936,
+     38.657
+    ]
+   ]
+  }
+ ]
+};
