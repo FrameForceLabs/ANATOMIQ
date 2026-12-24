@@ -1,1 +1,802 @@
-window.TIMING={"total": 59.69000000000012, "segments": [{"id": "h1", "scene": 0, "text": "Dreißig Männer merken: Dieses Schiff kippt um. Es fährt trotzdem los.", "start": 0.1, "end": 4.695, "words": [["Dreißig", 0.1, 0.575], ["Männer", 0.575, 0.995], ["merken:", 0.995, 1.47], ["Dieses", 1.47, 1.89], ["Schiff", 1.89, 2.31], ["kippt", 2.31, 2.675], ["um.", 2.675, 2.93], ["Es", 3.11, 3.31], ["fährt", 3.31, 3.675], ["trotzdem", 3.675, 4.205], ["los.", 4.205, 4.515]]}, {"id": "a1", "scene": 1, "text": "Das ist echt. Schweden, vor fast vierhundert Jahren.", "start": 5.315, "end": 8.87, "words": [["Das", 5.315, 5.57], ["ist", 5.57, 5.825], ["echt.", 5.825, 6.19], ["Schweden,", 6.37, 6.955], ["vor", 6.955, 7.21], ["fast", 7.21, 7.52], ["vierhundert", 7.52, 8.215], ["Jahren.", 8.215, 8.69]]}, {"id": "a2", "scene": 1, "text": "Der König will ein riesiges Kriegsschiff. Und zwar schnell.", "start": 9.44, "end": 13.415000000000003, "words": [["Der", 9.44, 9.695], ["König", 9.695, 10.06], ["will", 10.06, 10.37], ["ein", 10.37, 10.625], ["riesiges", 10.625, 11.155], ["Kriegsschiff.", 11.155, 11.96], ["Und", 12.14, 12.395], ["zwar", 12.395, 12.705], ["schnell.", 12.705, 13.235]]}, {"id": "b1", "scene": 2, "text": "Vor der Fahrt gibt es einen Test. Dreißig Männer rennen hin und her.", "start": 13.985000000000003, "end": 18.595000000000006, "words": [["Vor", 13.985, 14.24], ["der", 14.24, 14.495], ["Fahrt", 14.495, 14.86], ["gibt", 14.86, 15.17], ["es", 15.17, 15.37], ["einen", 15.37, 15.735], ["Test.", 15.735, 16.1], ["Dreißig", 16.28, 16.755], ["Männer", 16.755, 17.175], ["rennen", 17.175, 17.595], ["hin", 17.595, 17.85], ["und", 17.85, 18.105], ["her.", 18.105, 18.415]]}, {"id": "b2", "scene": 2, "text": "Einmal. Zweimal. Dreimal. Das Schiff kippt fast um.", "start": 19.165000000000006, "end": 23.025000000000006, "words": [["Einmal.", 19.165, 19.64], ["Zweimal.", 19.82, 20.35], ["Dreimal.", 20.53, 21.06], ["Das", 21.24, 21.495], ["Schiff", 21.495, 21.915], ["kippt", 21.915, 22.28], ["fast", 22.28, 22.59], ["um.", 22.59, 22.845]]}, {"id": "b3", "scene": 2, "text": "Der Admiral bricht den Test ab. Gefahren wird trotzdem.", "start": 23.595000000000006, "end": 27.350000000000005, "words": [["Der", 23.595, 23.85], ["Admiral", 23.85, 24.325], ["bricht", 24.325, 24.745], ["den", 24.745, 25.0], ["Test", 25.0, 25.31], ["ab.", 25.31, 25.565], ["Gefahren", 25.745, 26.275], ["wird", 26.275, 26.585], ["trotzdem.", 26.585, 27.17]]}, {"id": "b4", "scene": 2, "text": "Hundert Meter. Am Ufer winken alle.", "start": 28.070000000000004, "end": 30.620000000000005, "words": [["Hundert", 28.07, 28.545], ["Meter.", 28.545, 28.965], ["Am", 29.145, 29.345], ["Ufer", 29.345, 29.655], ["winken", 29.655, 30.075], ["alle.", 30.075, 30.44]]}, {"id": "b5", "scene": 2, "text": "Tausend Meter. Ein Windstoß. Wasser läuft hinein.", "start": 31.190000000000005, "end": 34.725000000000016, "words": [["Tausend", 31.19, 31.665], ["Meter.", 31.665, 32.085], ["Ein", 32.265, 32.52], ["Windstoß.", 32.52, 33.105], ["Wasser", 33.285, 33.705], ["läuft", 33.705, 34.07], ["hinein.", 34.07, 34.545]]}, {"id": "b6", "scene": 2, "text": "Nach tausenddreihundert Metern liegt es am Grund.", "start": 35.295000000000016, "end": 38.47000000000003, "words": [["Nach", 35.295, 35.605], ["tausenddreihundert", 35.605, 36.685], ["Metern", 36.685, 37.105], ["liegt", 37.105, 37.47], ["es", 37.47, 37.67], ["am", 37.67, 37.87], ["Grund.", 37.87, 38.29]]}, {"id": "d1", "scene": 3, "text": "Im Meeting fragt der Chef: Hat noch jemand Bedenken?", "start": 39.29000000000003, "end": 42.520000000000046, "words": [["Im", 39.29, 39.49], ["Meeting", 39.49, 39.965], ["fragt", 39.965, 40.33], ["der", 40.33, 40.585], ["Chef:", 40.585, 40.95], ["Hat", 40.95, 41.205], ["noch", 41.205, 41.515], ["jemand", 41.515, 41.935], ["Bedenken?", 41.935, 42.52]]}, {"id": "d2", "scene": 3, "text": "Du schaust zu deiner Kollegin. Sie schaut auf den Tisch.", "start": 43.090000000000046, "end": 46.935000000000066, "words": [["Du", 43.09, 43.29], ["schaust", 43.29, 43.765], ["zu", 43.765, 43.965], ["deiner", 43.965, 44.385], ["Kollegin.", 44.385, 44.97], ["Sie", 45.15, 45.405], ["schaut", 45.405, 45.825], ["auf", 45.825, 46.08], ["den", 46.08, 46.335], ["Tisch.", 46.335, 46.755]]}, {"id": "d3", "scene": 3, "text": "Keiner sagt etwas. Der Chef sagt: Super. Dann los.", "start": 47.50500000000007, "end": 51.165000000000084, "words": [["Keiner", 47.505, 47.925], ["sagt", 47.925, 48.235], ["etwas.", 48.235, 48.655], ["Der", 48.835, 49.09], ["Chef", 49.09, 49.4], ["sagt:", 49.4, 49.765], ["Super.", 49.765, 50.185], ["Dann", 50.365, 50.675], ["los.", 50.675, 50.985]]}, {"id": "e1", "scene": 4, "text": "Eigentlich habt ihr das Schiff alle schon kippen sehen.", "start": 51.88500000000008, "end": 55.4600000000001, "words": [["Eigentlich", 51.885, 52.525], ["habt", 52.525, 52.835], ["ihr", 52.835, 53.09], ["das", 53.09, 53.345], ["Schiff", 53.345, 53.765], ["alle", 53.765, 54.075], ["schon", 54.075, 54.44], ["kippen", 54.44, 54.86], ["sehen.", 54.86, 55.28]]}, {"id": "k1", "scene": 5, "text": "Was weißt du gerade, das du keinem sagst?", "start": 56.1800000000001, "end": 58.77000000000012, "words": [["Was", 56.18, 56.435], ["weißt", 56.435, 56.8], ["du", 56.8, 57.0], ["gerade,", 57.0, 57.475], ["das", 57.475, 57.73], ["du", 57.73, 57.93], ["keinem", 57.93, 58.35], ["sagst?", 58.35, 58.77]]}]};
+window.TIMING={
+ "total": 56.04,
+ "segments": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "cap": "Dreißig Männer merken: Dieses Schiff kippt um. Es fährt trotzdem los.",
+   "say": "Dreißig Männer merken: Dieses Schiff kippt um. Es fährt trotzdem los.",
+   "score": 1.0,
+   "asr": "30 Männer merken, dieses Schiff kippt um, es fährt trotzdem los.",
+   "emph": [],
+   "start": 0.12,
+   "end": 4.27,
+   "words": [
+    [
+     "Dreißig",
+     0.12,
+     0.3
+    ],
+    [
+     "Männer",
+     0.51,
+     0.91
+    ],
+    [
+     "merken:",
+     0.91,
+     1.38
+    ],
+    [
+     "Dieses",
+     1.55,
+     1.87
+    ],
+    [
+     "Schiff",
+     1.87,
+     2.26
+    ],
+    [
+     "kippt",
+     2.27,
+     2.58
+    ],
+    [
+     "um.",
+     2.67,
+     2.82
+    ],
+    [
+     "Es",
+     2.99,
+     3.14
+    ],
+    [
+     "fährt",
+     3.15,
+     3.46
+    ],
+    [
+     "trotzdem",
+     3.47,
+     3.9
+    ],
+    [
+     "los.",
+     3.95,
+     4.233
+    ]
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "cap": "Das ist echt. Schweden, vor fast vierhundert Jahren.",
+   "say": "Das ist echt. Schweden, vor fast vierhundert Jahren.",
+   "score": 1.0,
+   "asr": "Das ist echt. Schweden vor fast 400 Jahren.",
+   "emph": [],
+   "start": 4.97,
+   "end": 8.181,
+   "words": [
+    [
+     "Das",
+     4.97,
+     5.11
+    ],
+    [
+     "ist",
+     5.2,
+     5.483
+    ],
+    [
+     "echt.",
+     5.52,
+     5.83
+    ],
+    [
+     "Schweden,",
+     6.08,
+     6.72
+    ],
+    [
+     "vor",
+     6.72,
+     6.95
+    ],
+    [
+     "fast",
+     6.96,
+     7.21
+    ],
+    [
+     "vierhundert",
+     7.36,
+     7.75
+    ],
+    [
+     "Jahren.",
+     7.84,
+     8.181
+    ]
+   ]
+  },
+  {
+   "id": "a2",
+   "scene": 1,
+   "cap": "Der König will ein riesiges Kriegsschiff. Und zwar schnell.",
+   "say": "Der König will ein riesiges Kriegsschiff. Und zwar schnell.",
+   "score": 1.0,
+   "asr": "Der König will ein riesiges Kriegsschiff, und zwar schnell.",
+   "emph": [],
+   "start": 8.631,
+   "end": 12.154,
+   "words": [
+    [
+     "Der",
+     8.631,
+     8.691
+    ],
+    [
+     "König",
+     8.701,
+     9.211
+    ],
+    [
+     "will",
+     9.261,
+     9.501
+    ],
+    [
+     "ein",
+     9.501,
+     9.661
+    ],
+    [
+     "riesiges",
+     9.661,
+     10.061
+    ],
+    [
+     "Kriegsschiff.",
+     10.061,
+     10.891
+    ],
+    [
+     "Und",
+     11.101,
+     11.261
+    ],
+    [
+     "zwar",
+     11.261,
+     11.651
+    ],
+    [
+     "schnell.",
+     11.661,
+     12.154
+    ]
+   ]
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "cap": "Vor der Fahrt gibt es einen Test. Dreißig Männer rennen hin und her.",
+   "say": "Vor der Fahrt gibt es einen Test. Dreißig Männer rennen hin und her.",
+   "score": 1.0,
+   "asr": "Vor der Fahrt gibt es einen Test. 30 Männer rennen hin und her.",
+   "emph": [],
+   "start": 12.804,
+   "end": 16.71,
+   "words": [
+    [
+     "Vor",
+     12.804,
+     12.864
+    ],
+    [
+     "der",
+     12.874,
+     13.104
+    ],
+    [
+     "Fahrt",
+     13.114,
+     13.424
+    ],
+    [
+     "gibt",
+     13.514,
+     13.754
+    ],
+    [
+     "es",
+     13.754,
+     13.944
+    ],
+    [
+     "einen",
+     13.994,
+     14.154
+    ],
+    [
+     "Test.",
+     14.154,
+     14.571
+    ],
+    [
+     "Dreißig",
+     14.954,
+     15.144
+    ],
+    [
+     "Männer",
+     15.274,
+     15.674
+    ],
+    [
+     "rennen",
+     15.674,
+     16.074
+    ],
+    [
+     "hin",
+     16.074,
+     16.304
+    ],
+    [
+     "und",
+     16.314,
+     16.474
+    ],
+    [
+     "her.",
+     16.474,
+     16.71
+    ]
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "cap": "Einmal. Zweimal. Dreimal. Das Schiff kippt fast um.",
+   "say": "Einmal. Zweimal. Dreimal. Das Schiff kippt fast um.",
+   "score": 1.0,
+   "asr": "Einmal, zweimal, dreimal, das Schiff kippt fast um.",
+   "emph": [],
+   "start": 17.16,
+   "end": 21.161,
+   "words": [
+    [
+     "Einmal.",
+     17.16,
+     17.727
+    ],
+    [
+     "Zweimal.",
+     18.03,
+     18.64
+    ],
+    [
+     "Dreimal.",
+     18.91,
+     19.44
+    ],
+    [
+     "Das",
+     19.63,
+     19.79
+    ],
+    [
+     "Schiff",
+     19.79,
+     20.22
+    ],
+    [
+     "kippt",
+     20.27,
+     20.66
+    ],
+    [
+     "fast",
+     20.67,
+     20.98
+    ],
+    [
+     "um.",
+     20.99,
+     21.161
+    ]
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "cap": "Der Admiral bricht den Test ab. Gefahren wird trotzdem.",
+   "say": "Der Admiral bricht den Test ab. Gefahren wird trotzdem.",
+   "score": 1.0,
+   "asr": "Der Admiral bricht den Test ab, gefahren wird trotzdem.",
+   "emph": [],
+   "start": 21.611,
+   "end": 25.117,
+   "words": [
+    [
+     "Der",
+     21.611,
+     21.671
+    ],
+    [
+     "Admiral",
+     21.681,
+     22.311
+    ],
+    [
+     "bricht",
+     22.321,
+     22.721
+    ],
+    [
+     "den",
+     22.721,
+     22.881
+    ],
+    [
+     "Test",
+     22.881,
+     23.201
+    ],
+    [
+     "ab.",
+     23.201,
+     23.351
+    ],
+    [
+     "Gefahren",
+     23.601,
+     24.321
+    ],
+    [
+     "wird",
+     24.321,
+     24.561
+    ],
+    [
+     "trotzdem.",
+     24.561,
+     25.118
+    ]
+   ]
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "cap": "Hundert Meter. Am Ufer winken alle.",
+   "say": "Hundert Meter. Am Ufer winken alle.",
+   "score": 0.949,
+   "asr": "100 Meter am Ufer winken alle.",
+   "emph": [],
+   "start": 25.717,
+   "end": 28.164,
+   "words": [
+    [
+     "Hundert",
+     25.847,
+     26.097
+    ],
+    [
+     "Meter.",
+     26.267,
+     26.737
+    ],
+    [
+     "Am",
+     26.747,
+     26.937
+    ],
+    [
+     "Ufer",
+     26.987,
+     27.377
+    ],
+    [
+     "winken",
+     27.387,
+     27.897
+    ],
+    [
+     "alle.",
+     27.947,
+     28.163
+    ]
+   ]
+  },
+  {
+   "id": "b5",
+   "scene": 2,
+   "cap": "Tausend Meter. Ein Windstoß. Wasser läuft hinein.",
+   "say": "Tausend Meter. Ein Windstoß. Wasser läuft hinein.",
+   "score": 0.964,
+   "asr": "1000 Meter, ein Windstoß, Wasser läuft hinein.",
+   "emph": [],
+   "start": 28.614,
+   "end": 32.043,
+   "words": [
+    [
+     "Tausend",
+     28.704,
+     28.834
+    ],
+    [
+     "Meter.",
+     29.084,
+     29.494
+    ],
+    [
+     "Ein",
+     29.644,
+     29.804
+    ],
+    [
+     "Windstoß.",
+     29.804,
+     30.354
+    ],
+    [
+     "Wasser",
+     30.764,
+     31.154
+    ],
+    [
+     "läuft",
+     31.164,
+     31.634
+    ],
+    [
+     "hinein.",
+     31.644,
+     32.043
+    ]
+   ]
+  },
+  {
+   "id": "b6",
+   "scene": 2,
+   "cap": "Nach tausenddreihundert Metern liegt es am Grund.",
+   "say": "Nach tausenddreihundert Metern liegt es am Grund.",
+   "score": 0.966,
+   "asr": "Nach 1300 Metern liegt es am Grund.",
+   "emph": [],
+   "start": 32.493,
+   "end": 35.147,
+   "words": [
+    [
+     "Nach",
+     32.493,
+     32.753
+    ],
+    [
+     "tausenddreihundert",
+     33.123,
+     33.593
+    ],
+    [
+     "Metern",
+     33.683,
+     34.083
+    ],
+    [
+     "liegt",
+     34.083,
+     34.323
+    ],
+    [
+     "es",
+     34.323,
+     34.513
+    ],
+    [
+     "am",
+     34.563,
+     34.713
+    ],
+    [
+     "Grund.",
+     34.723,
+     35.147
+    ]
+   ]
+  },
+  {
+   "id": "d1",
+   "scene": 3,
+   "cap": "Im Meeting fragt der Chef: Hat noch jemand Bedenken?",
+   "say": "Im Meeting fragt der Chef: Hat noch jemand Bedenken?",
+   "score": 1.0,
+   "asr": "Im Meeting fragt der Chef, hat noch jemand Bedenken?",
+   "emph": [],
+   "start": 36.047,
+   "end": 39.205,
+   "words": [
+    [
+     "Im",
+     36.047,
+     36.107
+    ],
+    [
+     "Meeting",
+     36.117,
+     36.597
+    ],
+    [
+     "fragt",
+     36.597,
+     36.907
+    ],
+    [
+     "der",
+     36.917,
+     37.077
+    ],
+    [
+     "Chef:",
+     37.077,
+     37.307
+    ],
+    [
+     "Hat",
+     37.717,
+     37.947
+    ],
+    [
+     "noch",
+     37.957,
+     38.197
+    ],
+    [
+     "jemand",
+     38.197,
+     38.597
+    ],
+    [
+     "Bedenken?",
+     38.597,
+     39.174
+    ]
+   ]
+  },
+  {
+   "id": "d2",
+   "scene": 3,
+   "cap": "Du schaust zu deiner Kollegin. Sie schaut auf den Tisch.",
+   "say": "Du schaust zu deiner Kollegin. Sie schaut auf den Tisch.",
+   "score": 1.0,
+   "asr": "Du schaust zu deiner Kollegin, sie schaut auf den Tisch.",
+   "emph": [],
+   "start": 39.655,
+   "end": 42.732,
+   "words": [
+    [
+     "Du",
+     39.655,
+     39.715
+    ],
+    [
+     "schaust",
+     39.805,
+     40.285
+    ],
+    [
+     "zu",
+     40.285,
+     40.435
+    ],
+    [
+     "deiner",
+     40.445,
+     40.765
+    ],
+    [
+     "Kollegin.",
+     40.765,
+     41.315
+    ],
+    [
+     "Sie",
+     41.565,
+     41.725
+    ],
+    [
+     "schaut",
+     41.725,
+     42.035
+    ],
+    [
+     "auf",
+     42.045,
+     42.205
+    ],
+    [
+     "den",
+     42.205,
+     42.365
+    ],
+    [
+     "Tisch.",
+     42.365,
+     42.732
+    ]
+   ]
+  },
+  {
+   "id": "d3",
+   "scene": 3,
+   "cap": "Keiner sagt etwas. Der Chef sagt: Super. Dann los.",
+   "say": "Keiner sagt etwas. Der Chef sagt: Super. Dann los.",
+   "score": 1.0,
+   "asr": "Keiner sagt etwas. Der Chef sagt: Super. Dann los.",
+   "emph": [],
+   "start": 43.182,
+   "end": 47.136,
+   "words": [
+    [
+     "Keiner",
+     43.182,
+     43.562
+    ],
+    [
+     "sagt",
+     43.572,
+     43.802
+    ],
+    [
+     "etwas.",
+     43.972,
+     44.234
+    ],
+    [
+     "Der",
+     44.452,
+     44.612
+    ],
+    [
+     "Chef",
+     44.612,
+     44.922
+    ],
+    [
+     "sagt:",
+     45.012,
+     45.242
+    ],
+    [
+     "Super.",
+     45.572,
+     46.042
+    ],
+    [
+     "Dann",
+     46.292,
+     46.682
+    ],
+    [
+     "los.",
+     46.692,
+     46.975
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 4,
+   "cap": "Eigentlich habt ihr das Schiff alle schon kippen sehen.",
+   "say": "Eigentlich habt ihr das Schiff alle schon kippen sehen.",
+   "score": 1.0,
+   "asr": "Eigentlich habt ihr das Schiff alle schon kippen sehen.",
+   "emph": [],
+   "start": 47.936,
+   "end": 50.25,
+   "words": [
+    [
+     "Eigentlich",
+     47.936,
+     48.326
+    ],
+    [
+     "habt",
+     48.326,
+     48.476
+    ],
+    [
+     "ihr",
+     48.566,
+     48.726
+    ],
+    [
+     "das",
+     48.726,
+     48.806
+    ],
+    [
+     "Schiff",
+     48.806,
+     49.116
+    ],
+    [
+     "alle",
+     49.126,
+     49.286
+    ],
+    [
+     "schon",
+     49.286,
+     49.516
+    ],
+    [
+     "kippen",
+     49.526,
+     49.996
+    ],
+    [
+     "sehen.",
+     50.006,
+     50.25
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "scene": 5,
+   "cap": "Was weißt du gerade, das du keinem sagst?",
+   "say": "Was weißt du gerade, das du keinem sagst?",
+   "score": 0.985,
+   "asr": "Was weißt du gerade, dass du keinem sagst?",
+   "emph": [],
+   "start": 51.05,
+   "end": 53.44,
+   "words": [
+    [
+     "Was",
+     51.05,
+     51.137
+    ],
+    [
+     "weißt",
+     51.2,
+     51.43
+    ],
+    [
+     "du",
+     51.52,
+     51.67
+    ],
+    [
+     "gerade,",
+     51.68,
+     52.017
+    ],
+    [
+     "das",
+     52.24,
+     52.39
+    ],
+    [
+     "du",
+     52.4,
+     52.55
+    ],
+    [
+     "keinem",
+     52.56,
+     52.95
+    ],
+    [
+     "sagst?",
+     52.96,
+     53.35
+    ]
+   ]
+  }
+ ]
+};
