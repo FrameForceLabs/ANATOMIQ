@@ -1,1 +1,822 @@
-window.TIMING={"total": 58.91000000000012, "segments": [{"id": "h1", "scene": 0, "text": "Der Esel bricht unter einem Strohhalm zusammen. Der Halm wiegt nichts.", "start": 0.1, "end": 4.75, "words": [["Der", 0.1, 0.355], ["Esel", 0.355, 0.665], ["bricht", 0.665, 1.085], ["unter", 1.085, 1.45], ["einem", 1.45, 1.815], ["Strohhalm", 1.815, 2.4], ["zusammen.", 2.4, 2.985], ["Der", 3.165, 3.42], ["Halm", 3.42, 3.73], ["wiegt", 3.73, 4.095], ["nichts.", 4.095, 4.57]]}, {"id": "a1", "scene": 1, "text": "Auf einem Hof lebt ein Esel, der nie Nein sagt.", "start": 5.37, "end": 8.54, "words": [["Auf", 5.37, 5.625], ["einem", 5.625, 5.99], ["Hof", 5.99, 6.245], ["lebt", 6.245, 6.555], ["ein", 6.555, 6.81], ["Esel,", 6.81, 7.175], ["der", 7.175, 7.43], ["nie", 7.43, 7.685], ["Nein", 7.685, 7.995], ["sagt.", 7.995, 8.36]]}, {"id": "a2", "scene": 1, "text": "Montag. Zwanzig Kilo Holz. Er trägt sie.", "start": 9.11, "end": 12.149999999999999, "words": [["Montag.", 9.11, 9.585], ["Zwanzig", 9.765, 10.24], ["Kilo", 10.24, 10.55], ["Holz.", 10.55, 10.915], ["Er", 11.095, 11.295], ["trägt", 11.295, 11.66], ["sie.", 11.66, 11.97]]}, {"id": "b1", "scene": 2, "text": "Dienstag. Vierzig Kilo. Der Bauer sagt: Du bist so stark.", "start": 12.719999999999999, "end": 16.8, "words": [["Dienstag.", 12.72, 13.305], ["Vierzig", 13.485, 13.96], ["Kilo.", 13.96, 14.325], ["Der", 14.505, 14.76], ["Bauer", 14.76, 15.125], ["sagt:", 15.125, 15.49], ["Du", 15.49, 15.69], ["bist", 15.69, 16.0], ["so", 16.0, 16.2], ["stark.", 16.2, 16.62]]}, {"id": "b2", "scene": 2, "text": "Mittwoch. Achtzig Kilo. Seine Beine zittern. Er sagt nichts.", "start": 17.37, "end": 21.759999999999998, "words": [["Mittwoch.", 17.37, 17.955], ["Achtzig", 18.135, 18.61], ["Kilo.", 18.61, 18.975], ["Seine", 19.155, 19.52], ["Beine", 19.52, 19.885], ["zittern.", 19.885, 20.415], ["Er", 20.595, 20.795], ["sagt", 20.795, 21.105], ["nichts.", 21.105, 21.58]]}, {"id": "b3", "scene": 2, "text": "Donnerstag. Hundert Kilo. Alle legen schnell noch etwas dazu.", "start": 22.33, "end": 26.595, "words": [["Donnerstag.", 22.33, 23.025], ["Hundert", 23.205, 23.68], ["Kilo.", 23.68, 24.045], ["Alle", 24.225, 24.535], ["legen", 24.535, 24.9], ["schnell", 24.9, 25.375], ["noch", 25.375, 25.685], ["etwas", 25.685, 26.05], ["dazu.", 26.05, 26.415]]}, {"id": "b4", "scene": 2, "text": "Freitag. Ein Kind legt einen Halm oben drauf.", "start": 27.165, "end": 30.334999999999994, "words": [["Freitag.", 27.165, 27.695], ["Ein", 27.875, 28.13], ["Kind", 28.13, 28.44], ["legt", 28.44, 28.75], ["einen", 28.75, 29.115], ["Halm", 29.115, 29.425], ["oben", 29.425, 29.735], ["drauf.", 29.735, 30.155]]}, {"id": "b5", "scene": 2, "text": "Der Esel bricht zusammen. Alle schauen auf das Kind.", "start": 31.154999999999994, "end": 34.745000000000005, "words": [["Der", 31.155, 31.41], ["Esel", 31.41, 31.72], ["bricht", 31.72, 32.14], ["zusammen.", 32.14, 32.725], ["Alle", 32.905, 33.215], ["schauen", 33.215, 33.69], ["auf", 33.69, 33.945], ["das", 33.945, 34.2], ["Kind.", 34.2, 34.565]]}, {"id": "c1", "scene": 3, "text": "Der Bauer sagt: So ein Theater wegen einem Halm.", "start": 35.315000000000005, "end": 38.505000000000024, "words": [["Der", 35.315, 35.57], ["Bauer", 35.57, 35.935], ["sagt:", 35.935, 36.3], ["So", 36.3, 36.5], ["ein", 36.5, 36.755], ["Theater", 36.755, 37.23], ["wegen", 37.23, 37.595], ["einem", 37.595, 37.96], ["Halm.", 37.96, 38.325]]}, {"id": "d1", "scene": 4, "text": "Du stehst in der Küche. Einer fragt: Wo ist meine Tasse?", "start": 39.22500000000002, "end": 42.92500000000005, "words": [["Du", 39.225, 39.425], ["stehst", 39.425, 39.845], ["in", 39.845, 40.045], ["der", 40.045, 40.3], ["Küche.", 40.3, 40.72], ["Einer", 40.9, 41.265], ["fragt:", 41.265, 41.685], ["Wo", 41.685, 41.885], ["ist", 41.885, 42.14], ["meine", 42.14, 42.505], ["Tasse?", 42.505, 42.925]]}, {"id": "d2", "scene": 4, "text": "Und du fängst an zu weinen. Wegen einer Tasse.", "start": 43.49500000000005, "end": 46.75500000000007, "words": [["Und", 43.495, 43.75], ["du", 43.75, 43.95], ["fängst", 43.95, 44.37], ["an", 44.37, 44.57], ["zu", 44.57, 44.77], ["weinen.", 44.77, 45.245], ["Wegen", 45.425, 45.79], ["einer", 45.79, 46.155], ["Tasse.", 46.155, 46.575]]}, {"id": "d3", "scene": 4, "text": "Alle schauen dich an. So ein Theater.", "start": 47.32500000000007, "end": 50.02000000000008, "words": [["Alle", 47.325, 47.635], ["schauen", 47.635, 48.11], ["dich", 48.11, 48.42], ["an.", 48.42, 48.675], ["So", 48.855, 49.055], ["ein", 49.055, 49.31], ["Theater.", 49.31, 49.84]]}, {"id": "e1", "scene": 5, "text": "Eigentlich hat keiner gefragt, was vorher schon auf dir lag.", "start": 50.74000000000008, "end": 54.6250000000001, "words": [["Eigentlich", 50.74, 51.38], ["hat", 51.38, 51.635], ["keiner", 51.635, 52.055], ["gefragt,", 52.055, 52.585], ["was", 52.585, 52.84], ["vorher", 52.84, 53.26], ["schon", 53.26, 53.625], ["auf", 53.625, 53.88], ["dir", 53.88, 54.135], ["lag.", 54.135, 54.445]]}, {"id": "k1", "scene": 6, "text": "Was trägst du gerade, von dem keiner weiß?", "start": 55.3450000000001, "end": 57.990000000000116, "words": [["Was", 55.345, 55.6], ["trägst", 55.6, 56.02], ["du", 56.02, 56.22], ["gerade,", 56.22, 56.695], ["von", 56.695, 56.95], ["dem", 56.95, 57.205], ["keiner", 57.205, 57.625], ["weiß?", 57.625, 57.99]]}]};
+window.TIMING={
+ "total": 59.507,
+ "segments": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "cap": "Der Esel bricht unter einem Strohhalm zusammen. Der Halm wiegt nichts.",
+   "say": "Der Esel bricht unter einem Strohhalm zusammen. Der Halm wiegt nichts.",
+   "score": 1.0,
+   "asr": "Der Esel bricht unter einem Strohhalm zusammen, der Halm wiegt nichts.",
+   "emph": [],
+   "start": 0.12,
+   "end": 3.713,
+   "words": [
+    [
+     "Der",
+     0.12,
+     0.18
+    ],
+    [
+     "Esel",
+     0.19,
+     0.58
+    ],
+    [
+     "bricht",
+     0.59,
+     0.99
+    ],
+    [
+     "unter",
+     0.99,
+     1.15
+    ],
+    [
+     "einem",
+     1.15,
+     1.39
+    ],
+    [
+     "Strohhalm",
+     1.39,
+     1.94
+    ],
+    [
+     "zusammen.",
+     2.03,
+     2.34
+    ],
+    [
+     "Der",
+     2.43,
+     2.59
+    ],
+    [
+     "Halm",
+     2.59,
+     2.9
+    ],
+    [
+     "wiegt",
+     2.99,
+     3.38
+    ],
+    [
+     "nichts.",
+     3.39,
+     3.62
+    ]
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "cap": "Auf einem Hof lebt ein Esel, der nie Nein sagt.",
+   "say": "Auf einem Hof lebt ein Esel, der nie Nein sagt.",
+   "score": 1.0,
+   "asr": "Auf einem Hof lebt ein Esel, der nie Nein sagt.",
+   "emph": [],
+   "start": 4.413,
+   "end": 7.95,
+   "words": [
+    [
+     "Auf",
+     4.413,
+     4.473
+    ],
+    [
+     "einem",
+     4.643,
+     4.883
+    ],
+    [
+     "Hof",
+     4.883,
+     5.193
+    ],
+    [
+     "lebt",
+     5.363,
+     5.673
+    ],
+    [
+     "ein",
+     5.683,
+     5.913
+    ],
+    [
+     "Esel,",
+     5.923,
+     6.353
+    ],
+    [
+     "der",
+     6.563,
+     6.846
+    ],
+    [
+     "nie",
+     6.883,
+     7.166
+    ],
+    [
+     "Nein",
+     7.203,
+     7.553
+    ],
+    [
+     "sagt.",
+     7.603,
+     7.913
+    ]
+   ]
+  },
+  {
+   "id": "a2",
+   "scene": 1,
+   "cap": "Montag. Zwanzig Kilo Holz. Er trägt sie.",
+   "say": "Montag. Zwanzig Kilo Holz. Er trägt sie.",
+   "score": 1.0,
+   "asr": "Montag. 20 Kilo Holz. Er trägt sie.",
+   "emph": [],
+   "start": 8.4,
+   "end": 12.191,
+   "words": [
+    [
+     "Montag.",
+     8.4,
+     9.153
+    ],
+    [
+     "Zwanzig",
+     9.67,
+     9.9
+    ],
+    [
+     "Kilo",
+     10.07,
+     10.513
+    ],
+    [
+     "Holz.",
+     10.55,
+     10.94
+    ],
+    [
+     "Er",
+     11.27,
+     11.46
+    ],
+    [
+     "trägt",
+     11.51,
+     12.02
+    ],
+    [
+     "sie.",
+     12.07,
+     12.19
+    ]
+   ]
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "cap": "Dienstag. Vierzig Kilo. Der Bauer sagt: Du bist so stark.",
+   "say": "Dienstag. Vierzig Kilo. Der Bauer sagt: Du bist so stark.",
+   "score": 1.0,
+   "asr": "Dienstag 40 Kilo. Der Bauer sagt, Du bist so stark.",
+   "emph": [],
+   "start": 12.841,
+   "end": 18.87,
+   "words": [
+    [
+     "Dienstag.",
+     12.841,
+     13.461
+    ],
+    [
+     "Vierzig",
+     14.191,
+     14.501
+    ],
+    [
+     "Kilo.",
+     14.831,
+     15.568
+    ],
+    [
+     "Der",
+     16.031,
+     16.261
+    ],
+    [
+     "Bauer",
+     16.271,
+     16.861
+    ],
+    [
+     "sagt:",
+     16.911,
+     17.301
+    ],
+    [
+     "Du",
+     17.551,
+     17.741
+    ],
+    [
+     "bist",
+     17.791,
+     18.261
+    ],
+    [
+     "so",
+     18.271,
+     18.421
+    ],
+    [
+     "stark.",
+     18.431,
+     18.661
+    ]
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "cap": "Mittwoch. Achtzig Kilo. Seine Beine zittern. Er sagt nichts.",
+   "say": "Mittwoch. Achtzig Kilo. Seine Beine zittern. Er sagt nichts.",
+   "score": 1.0,
+   "asr": "Mittwoch, 80 Kilo, seine Beine zittern, er sagt nichts.",
+   "emph": [],
+   "start": 19.32,
+   "end": 24.267,
+   "words": [
+    [
+     "Mittwoch.",
+     19.32,
+     20.02
+    ],
+    [
+     "Achtzig",
+     20.43,
+     20.62
+    ],
+    [
+     "Kilo.",
+     20.83,
+     21.327
+    ],
+    [
+     "Seine",
+     21.55,
+     21.94
+    ],
+    [
+     "Beine",
+     21.95,
+     22.34
+    ],
+    [
+     "zittern.",
+     22.35,
+     22.92
+    ],
+    [
+     "Er",
+     23.15,
+     23.34
+    ],
+    [
+     "sagt",
+     23.39,
+     23.62
+    ],
+    [
+     "nichts.",
+     23.79,
+     24.18
+    ]
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "cap": "Donnerstag. Hundert Kilo. Alle legen schnell noch etwas dazu.",
+   "say": "Donnerstag. Hundert Kilo. Alle legen schnell noch etwas dazu.",
+   "score": 0.971,
+   "asr": "Donnerstag, 100 Kilo, alle legen schnell noch etwas dazu.",
+   "emph": [],
+   "start": 24.717,
+   "end": 28.665,
+   "words": [
+    [
+     "Donnerstag.",
+     24.717,
+     25.497
+    ],
+    [
+     "Hundert",
+     25.867,
+     26.057
+    ],
+    [
+     "Kilo.",
+     26.147,
+     26.537
+    ],
+    [
+     "Alle",
+     26.707,
+     27.017
+    ],
+    [
+     "legen",
+     27.027,
+     27.417
+    ],
+    [
+     "schnell",
+     27.427,
+     27.747
+    ],
+    [
+     "noch",
+     27.747,
+     27.987
+    ],
+    [
+     "etwas",
+     27.987,
+     28.227
+    ],
+    [
+     "dazu.",
+     28.227,
+     28.657
+    ]
+   ]
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "cap": "Freitag. Ein Kind legt einen Halm oben drauf.",
+   "say": "Freitag. Ein Kind legt einen Halm oben drauf.",
+   "score": 1.0,
+   "asr": "Freitag. Ein Kind legt einen Halm obendrauf.",
+   "emph": [],
+   "start": 29.115,
+   "end": 32.036,
+   "words": [
+    [
+     "Freitag.",
+     29.115,
+     29.655
+    ],
+    [
+     "Ein",
+     29.905,
+     30.065
+    ],
+    [
+     "Kind",
+     30.065,
+     30.455
+    ],
+    [
+     "legt",
+     30.465,
+     30.775
+    ],
+    [
+     "einen",
+     30.785,
+     31.025
+    ],
+    [
+     "Halm",
+     31.025,
+     31.335
+    ],
+    [
+     "oben",
+     31.345,
+     31.612
+    ],
+    [
+     "drauf.",
+     31.612,
+     31.895
+    ]
+   ]
+  },
+  {
+   "id": "b5",
+   "scene": 2,
+   "cap": "Der Esel bricht zusammen. Alle schauen auf das Kind.",
+   "say": "Der Esel bricht zusammen. Alle schauen auf das Kind.",
+   "score": 1.0,
+   "asr": "Der Esel bricht zusammen. Alle schauen auf das Kind.",
+   "emph": [],
+   "start": 32.736,
+   "end": 35.759,
+   "words": [
+    [
+     "Der",
+     32.736,
+     32.823
+    ],
+    [
+     "Esel",
+     32.886,
+     33.276
+    ],
+    [
+     "bricht",
+     33.286,
+     33.766
+    ],
+    [
+     "zusammen.",
+     33.766,
+     34.183
+    ],
+    [
+     "Alle",
+     34.326,
+     34.556
+    ],
+    [
+     "schauen",
+     34.566,
+     34.996
+    ],
+    [
+     "auf",
+     35.046,
+     35.206
+    ],
+    [
+     "das",
+     35.206,
+     35.366
+    ],
+    [
+     "Kind.",
+     35.366,
+     35.756
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "scene": 3,
+   "cap": "Der Bauer sagt: So ein Theater wegen einem Halm.",
+   "say": "Der Bauer sagt: So ein Theater wegen einem Halm.",
+   "score": 1.0,
+   "asr": "Der Bauer sagt, so ein Theater wegen einem Halm.",
+   "emph": [],
+   "start": 36.409,
+   "end": 39.465,
+   "words": [
+    [
+     "Der",
+     36.409,
+     36.469
+    ],
+    [
+     "Bauer",
+     36.479,
+     36.909
+    ],
+    [
+     "sagt:",
+     36.959,
+     37.269
+    ],
+    [
+     "So",
+     37.439,
+     37.629
+    ],
+    [
+     "ein",
+     37.679,
+     37.909
+    ],
+    [
+     "Theater",
+     37.919,
+     38.399
+    ],
+    [
+     "wegen",
+     38.399,
+     38.719
+    ],
+    [
+     "einem",
+     38.719,
+     39.039
+    ],
+    [
+     "Halm.",
+     39.039,
+     39.429
+    ]
+   ]
+  },
+  {
+   "id": "d1",
+   "scene": 4,
+   "cap": "Du stehst in der Küche. Einer fragt: Wo ist meine Tasse?",
+   "say": "Du stehst in der Küche. Einer fragt: Wo ist meine Tasse?",
+   "score": 1.0,
+   "asr": "Du stehst in der Küche, einer fragt, Wo ist meine Tasse?",
+   "emph": [],
+   "start": 40.265,
+   "end": 43.398,
+   "words": [
+    [
+     "Du",
+     40.265,
+     40.325
+    ],
+    [
+     "stehst",
+     40.335,
+     40.805
+    ],
+    [
+     "in",
+     40.815,
+     40.895
+    ],
+    [
+     "der",
+     40.895,
+     40.975
+    ],
+    [
+     "Küche.",
+     40.975,
+     41.312
+    ],
+    [
+     "Einer",
+     41.535,
+     41.775
+    ],
+    [
+     "fragt:",
+     41.775,
+     42.125
+    ],
+    [
+     "Wo",
+     42.335,
+     42.525
+    ],
+    [
+     "ist",
+     42.575,
+     42.735
+    ],
+    [
+     "meine",
+     42.735,
+     42.975
+    ],
+    [
+     "Tasse?",
+     42.975,
+     43.399
+    ]
+   ]
+  },
+  {
+   "id": "d2",
+   "scene": 4,
+   "cap": "Und du fängst an zu weinen. Wegen einer Tasse.",
+   "say": "Und du fängst an zu weinen. Wegen einer Tasse.",
+   "score": 1.0,
+   "asr": "Und du fängst an zu weinen, wegen einer Tasse.",
+   "emph": [],
+   "start": 43.848,
+   "end": 47.284,
+   "words": [
+    [
+     "Und",
+     43.848,
+     44.041
+    ],
+    [
+     "du",
+     44.078,
+     44.268
+    ],
+    [
+     "fängst",
+     44.318,
+     44.868
+    ],
+    [
+     "an",
+     44.958,
+     45.148
+    ],
+    [
+     "zu",
+     45.198,
+     45.388
+    ],
+    [
+     "weinen.",
+     45.438,
+     45.928
+    ],
+    [
+     "Wegen",
+     46.078,
+     46.478
+    ],
+    [
+     "einer",
+     46.478,
+     46.798
+    ],
+    [
+     "Tasse.",
+     46.798,
+     47.284
+    ]
+   ]
+  },
+  {
+   "id": "d3",
+   "scene": 4,
+   "cap": "Alle schauen dich an. So ein Theater.",
+   "say": "Alle schauen dich an. So ein Theater.",
+   "score": 1.0,
+   "asr": "Alle schauen dich an. So ein Theater.",
+   "emph": [],
+   "start": 47.734,
+   "end": 49.985,
+   "words": [
+    [
+     "Alle",
+     47.734,
+     47.954
+    ],
+    [
+     "schauen",
+     47.964,
+     48.354
+    ],
+    [
+     "dich",
+     48.364,
+     48.594
+    ],
+    [
+     "an.",
+     48.604,
+     48.794
+    ],
+    [
+     "So",
+     49.004,
+     49.194
+    ],
+    [
+     "ein",
+     49.244,
+     49.474
+    ],
+    [
+     "Theater.",
+     49.484,
+     49.984
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 5,
+   "cap": "Eigentlich hat keiner gefragt, was vorher schon auf dir lag.",
+   "say": "Eigentlich hat keiner gefragt, was vorher schon auf dir lag.",
+   "score": 1.0,
+   "asr": "Eigentlich hat keiner gefragt, was vorher schon auf dir lag.",
+   "emph": [],
+   "start": 50.785,
+   "end": 53.692,
+   "words": [
+    [
+     "Eigentlich",
+     50.785,
+     51.255
+    ],
+    [
+     "hat",
+     51.255,
+     51.415
+    ],
+    [
+     "keiner",
+     51.415,
+     51.735
+    ],
+    [
+     "gefragt,",
+     51.735,
+     52.165
+    ],
+    [
+     "was",
+     52.295,
+     52.455
+    ],
+    [
+     "vorher",
+     52.455,
+     52.775
+    ],
+    [
+     "schon",
+     52.775,
+     52.935
+    ],
+    [
+     "auf",
+     52.935,
+     53.165
+    ],
+    [
+     "dir",
+     53.175,
+     53.405
+    ],
+    [
+     "lag.",
+     53.415,
+     53.693
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "scene": 6,
+   "cap": "Was trägst du gerade, von dem keiner weiß?",
+   "say": "Was trägst du gerade, von dem keiner weiß?",
+   "score": 1.0,
+   "asr": "Was trägst du gerade, von dem keiner weiß?",
+   "emph": [],
+   "start": 54.492,
+   "end": 56.907,
+   "words": [
+    [
+     "Was",
+     54.492,
+     54.685
+    ],
+    [
+     "trägst",
+     54.722,
+     55.272
+    ],
+    [
+     "du",
+     55.282,
+     55.362
+    ],
+    [
+     "gerade,",
+     55.362,
+     55.619
+    ],
+    [
+     "von",
+     55.682,
+     55.912
+    ],
+    [
+     "dem",
+     55.922,
+     56.152
+    ],
+    [
+     "keiner",
+     56.162,
+     56.482
+    ],
+    [
+     "weiß?",
+     56.482,
+     56.792
+    ]
+   ]
+  }
+ ]
+};

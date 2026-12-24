@@ -1,0 +1,8 @@
+{
+  "eingang": "eingang",
+  "dienste": ["instagram", "tiktok"],
+  "modus": "warteschlange",
+  "abstand_minuten": 30,
+  "max_wartend": 10,
+  "max_versuche": 3
+}

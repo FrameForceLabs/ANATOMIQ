@@ -56,3 +56,10 @@ credentials*.json
 graphify-out/*
 !graphify-out/graph.json
 !graphify-out/GRAPH_REPORT.md
+
+# --- Veröffentlichungs-Pipeline: Videos und Laufzeitdaten bleiben lokal ---
+veroeffentlichen/eingang/
+veroeffentlichen/arbeit/
+veroeffentlichen/zustand.json*
+veroeffentlichen/PROBLEME.txt
+veroeffentlichen/lauf.sperre
