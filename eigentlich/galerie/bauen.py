@@ -38,7 +38,9 @@ for n in range(1,201):
         j=subprocess.run(['ffmpeg','-v','error','-ss','2','-i',p,'-frames:v','1','-vf','scale=180:320','-f','mjpeg','-q:v','6','-'],capture_output=True).stdout
         e['bild']='data:image/jpeg;base64,'+base64.b64encode(j).decode()
     out.append(e)
-json.dump(out,open(G+'/videos.json','w'),ensure_ascii=False,indent=0)
+# Seite 1 ist mit 68 Videos voll (1 GB); ab 69 liegt alles auf Seite 2
+json.dump([x for x in out if x['nr']<69],open(G+'/videos.json','w'),ensure_ascii=False,indent=0)
+json.dump([x for x in out if x['nr']>=69],open(G+'/seite2/videos.json','w'),ensure_ascii=False,indent=0)
 print('ohne Text:',[x['nr'] for x in out if not x['text']]);print('Dateien:')
 for n in range(1,201):
     if datei(n) and str(n) not in assets: print(n,datei(n),os.path.getsize(datei(n)))
