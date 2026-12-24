@@ -1,7 +1,7 @@
 # videos.json aus Texten, fertigen Dateien und assets.json (nr -> url) bauen
 import json,re,glob,os,subprocess,base64
 S='/tmp/claude-0/s/915389414794/scratchpad';G=S+'/galerie';R='/home/user/ANATOMIQ'
-texte={};titel={}
+texte={};titel={};teil_nr={}
 caps=open(S+'/caps.txt').read()
 for m in re.finditer(r'\*\*Video (\d+): (.+?)\*\*\n```\n(.*?)\n```',caps,re.S):
     texte[int(m[1])]=m[3].strip();titel[int(m[1])]=m[2]
@@ -18,7 +18,9 @@ teil=open(R+'/IDEEN_GESCHICHTEN_4.md').read().split('## Bildunterschriften',1)[1
 for m in re.finditer(r'### (\d+) ([^\n]+)\n(.*?)(?=\n### |\Z)',teil,re.S): titel[int(m[1])]=m[2].strip();texte[int(m[1])]=m[3].strip()
 for b in re.split(r'\n(?=## \d+ )',open(R+'/IDEEN_GESCHICHTEN_5.md').read()+'\n'+open(R+'/IDEEN_GESCHICHTEN_6.md').read()):
     m=re.match(r'## (\d+) ([^\n]+)',b)
-    if m: titel[int(m[1])]=m[2].strip();texte[int(m[1])]=b.split('Bildunterschrift\n',1)[1].strip()
+    t=re.search(r'^Serie „[^“]+“, Teil (\d+)\.',b,re.M)
+    if t: teil_nr[int(m[1])]=int(t[1])
+    if m: titel[int(m[1])]=(f'Teil {int(t[1]):02d} ' if t else '')+m[2].strip();texte[int(m[1])]=b.split('Bildunterschrift\n',1)[1].strip()
 assets=json.load(open(G+'/assets.json')) if os.path.exists(G+'/assets.json') else {}
 def datei(n):
     if n>=33:
@@ -38,6 +40,7 @@ for n in range(1,201):
         j=subprocess.run(['ffmpeg','-v','error','-ss','2','-i',p,'-frames:v','1','-vf','scale=180:320','-f','mjpeg','-q:v','6','-'],capture_output=True).stdout
         e['bild']='data:image/jpeg;base64,'+base64.b64encode(j).decode()
     out.append(e)
+out.sort(key=lambda x:(120+teil_nr[x['nr']] if x['nr'] in teil_nr else x['nr']))   # Serie in der Reihenfolge der Teile
 # Seite 1 ist mit 68 Videos voll (1 GB); ab 69 liegt alles auf Seite 2
 json.dump([x for x in out if x['nr']<69],open(G+'/videos.json','w'),ensure_ascii=False,indent=0)
 json.dump([x for x in out if x['nr']>=69],open(G+'/seite2/videos.json','w'),ensure_ascii=False,indent=0)
