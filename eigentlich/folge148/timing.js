@@ -1,1 +1,612 @@
-window.TIMING={"total": 55.3000000000001, "segments": [{"id": "h1", "scene": 0, "text": "Alle sagen, sie hat den besten Mann der Welt. Dann gehen die Gäste.", "start": 0.1, "end": 4.654999999999999, "words": [["Alle", 0.1, 0.41], ["sagen,", 0.41, 0.83], ["sie", 0.83, 1.085], ["hat", 1.085, 1.34], ["den", 1.34, 1.595], ["besten", 1.595, 2.015], ["Mann", 2.015, 2.325], ["der", 2.325, 2.58], ["Welt.", 2.58, 2.945], ["Dann", 3.125, 3.435], ["gehen", 3.435, 3.8], ["die", 3.8, 4.055], ["Gäste.", 4.055, 4.475]]}, {"id": "a1", "scene": 1, "text": "Beim Essen küsst er ihre Hand. Er sagt: Ohne sie wäre ich nichts.", "start": 5.475, "end": 9.920000000000002, "words": [["Beim", 5.475, 5.785], ["Essen", 5.785, 6.15], ["küsst", 6.15, 6.515], ["er", 6.515, 6.715], ["ihre", 6.715, 7.025], ["Hand.", 7.025, 7.39], ["Er", 7.57, 7.77], ["sagt:", 7.77, 8.135], ["Ohne", 8.135, 8.445], ["sie", 8.445, 8.7], ["wäre", 8.7, 9.01], ["ich", 9.01, 9.265], ["nichts.", 9.265, 9.74]]}, {"id": "b1", "scene": 2, "text": "Alle seufzen. Ihre Freundin flüstert: Hast du ein Glück.", "start": 10.490000000000002, "end": 14.300000000000002, "words": [["Alle", 10.49, 10.8], ["seufzen.", 10.8, 11.33], ["Ihre", 11.51, 11.82], ["Freundin", 11.82, 12.35], ["flüstert:", 12.35, 12.935], ["Hast", 12.935, 13.245], ["du", 13.245, 13.445], ["ein", 13.445, 13.7], ["Glück.", 13.7, 14.12]]}, {"id": "b2", "scene": 2, "text": "Der letzte Gast geht. Die Tür fällt zu. Sein Lächeln auch.", "start": 15.020000000000003, "end": 19.189999999999998, "words": [["Der", 15.02, 15.275], ["letzte", 15.275, 15.695], ["Gast", 15.695, 16.005], ["geht.", 16.005, 16.37], ["Die", 16.55, 16.805], ["Tür", 16.805, 17.06], ["fällt", 17.06, 17.425], ["zu.", 17.425, 17.68], ["Sein", 17.86, 18.17], ["Lächeln", 18.17, 18.645], ["auch.", 18.645, 19.01]]}, {"id": "b3", "scene": 2, "text": "Er sagt vier Tage kein Wort. Sie hat zu laut gelacht.", "start": 20.209999999999997, "end": 23.92499999999999, "words": [["Er", 20.21, 20.41], ["sagt", 20.41, 20.72], ["vier", 20.72, 21.03], ["Tage", 21.03, 21.34], ["kein", 21.34, 21.65], ["Wort.", 21.65, 22.015], ["Sie", 22.195, 22.45], ["hat", 22.45, 22.705], ["zu", 22.705, 22.905], ["laut", 22.905, 23.215], ["gelacht.", 23.215, 23.745]]}, {"id": "b4", "scene": 2, "text": "Sie erzählt es ihrer Mutter. Die sagt: Der? Das glaube ich nicht.", "start": 24.74499999999999, "end": 29.154999999999987, "words": [["Sie", 24.745, 25.0], ["erzählt", 25.0, 25.475], ["es", 25.475, 25.675], ["ihrer", 25.675, 26.04], ["Mutter.", 26.04, 26.515], ["Die", 26.695, 26.95], ["sagt:", 26.95, 27.315], ["Der?", 27.315, 27.625], ["Das", 27.625, 27.88], ["glaube", 27.88, 28.3], ["ich", 28.3, 28.555], ["nicht.", 28.555, 28.975]]}, {"id": "d1", "scene": 3, "text": "Papa war im Verein der Lustigste. Zu Hause hörte man nur seine Schritte.", "start": 30.07499999999999, "end": 34.905, "words": [["Papa", 30.075, 30.385], ["war", 30.385, 30.64], ["im", 30.64, 30.84], ["Verein", 30.84, 31.26], ["der", 31.26, 31.515], ["Lustigste.", 31.515, 32.155], ["Zu", 32.335, 32.535], ["Hause", 32.535, 32.9], ["hörte", 32.9, 33.265], ["man", 33.265, 33.52], ["nur", 33.52, 33.775], ["seine", 33.775, 34.14], ["Schritte.", 34.14, 34.725]]}, {"id": "d2", "scene": 3, "text": "Die Chefin lacht mit dem Kunden. Dann legt sie auf und schaut dich an.", "start": 35.475, "end": 40.23000000000003, "words": [["Die", 35.475, 35.73], ["Chefin", 35.73, 36.15], ["lacht", 36.15, 36.515], ["mit", 36.515, 36.77], ["dem", 36.77, 37.025], ["Kunden.", 37.025, 37.5], ["Dann", 37.68, 37.99], ["legt", 37.99, 38.3], ["sie", 38.3, 38.555], ["auf", 38.555, 38.81], ["und", 38.81, 39.065], ["schaut", 39.065, 39.485], ["dich", 39.485, 39.795], ["an.", 39.795, 40.05]]}, {"id": "g1", "scene": 4, "text": "Das sind zwei Gesichter. Eins fürs Publikum. Eins für dich.", "start": 40.80000000000003, "end": 44.99000000000005, "words": [["Das", 40.8, 41.055], ["sind", 41.055, 41.365], ["zwei", 41.365, 41.675], ["Gesichter.", 41.675, 42.315], ["Eins", 42.495, 42.805], ["fürs", 42.805, 43.115], ["Publikum.", 43.115, 43.7], ["Eins", 43.88, 44.19], ["für", 44.19, 44.445], ["dich.", 44.445, 44.81]]}, {"id": "e1", "scene": 5, "text": "Eigentlich glauben sie dir nicht, weil er gut spielt. Nicht, weil du lügst.", "start": 45.71000000000005, "end": 50.70500000000008, "words": [["Eigentlich", 45.71, 46.35], ["glauben", 46.35, 46.825], ["sie", 46.825, 47.08], ["dir", 47.08, 47.335], ["nicht,", 47.335, 47.755], ["weil", 47.755, 48.065], ["er", 48.065, 48.265], ["gut", 48.265, 48.52], ["spielt.", 48.52, 48.995], ["Nicht,", 49.175, 49.595], ["weil", 49.595, 49.905], ["du", 49.905, 50.105], ["lügst.", 50.105, 50.525]]}, {"id": "k1", "scene": 6, "text": "Wem würdest du glauben, wenn alle ihn mögen?", "start": 51.52500000000008, "end": 54.28000000000009, "words": [["Wem", 51.525, 51.78], ["würdest", 51.78, 52.255], ["du", 52.255, 52.455], ["glauben,", 52.455, 52.985], ["wenn", 52.985, 53.295], ["alle", 53.295, 53.605], ["ihn", 53.605, 53.86], ["mögen?", 53.86, 54.28]]}]};
+window.TIMING={
+ "total": 40.621,
+ "segments": [
+  {
+   "id": "h0",
+   "scene": 0,
+   "cap": "Das hast du nie gesagt.",
+   "say": "Das hast du nie gesagt.",
+   "score": 1.0,
+   "asr": "Das hast du nie gesagt.",
+   "emph": [],
+   "start": 0.12,
+   "end": 1.646,
+   "words": [
+    [
+     "Das",
+     0.12,
+     0.26
+    ],
+    [
+     "hast",
+     0.35,
+     0.67
+    ],
+    [
+     "du",
+     0.67,
+     0.86
+    ],
+    [
+     "nie",
+     0.91,
+     1.14
+    ],
+    [
+     "gesagt.",
+     1.15,
+     1.646
+    ]
+   ]
+  },
+  {
+   "id": "h1",
+   "scene": 0,
+   "cap": "Alle sagen, sie hat den besten Mann der Welt. Dann gehen die Gäste.",
+   "say": "Alle sagen, sie hat den besten Mann der Welt. Dann gehen die Gäste.",
+   "score": 1.0,
+   "asr": "Alle sagen, sie hat den besten Mann der Welt. Dann gehen die Gäste.",
+   "emph": [],
+   "start": 2.096,
+   "end": 5.731,
+   "words": [
+    [
+     "Alle",
+     2.096,
+     2.316
+    ],
+    [
+     "sagen,",
+     2.326,
+     2.636
+    ],
+    [
+     "sie",
+     2.726,
+     2.956
+    ],
+    [
+     "hat",
+     2.966,
+     3.126
+    ],
+    [
+     "den",
+     3.126,
+     3.286
+    ],
+    [
+     "besten",
+     3.286,
+     3.596
+    ],
+    [
+     "Mann",
+     3.606,
+     3.926
+    ],
+    [
+     "der",
+     3.926,
+     4.006
+    ],
+    [
+     "Welt.",
+     4.006,
+     4.343
+    ],
+    [
+     "Dann",
+     4.486,
+     4.806
+    ],
+    [
+     "gehen",
+     4.806,
+     5.126
+    ],
+    [
+     "die",
+     5.126,
+     5.286
+    ],
+    [
+     "Gäste.",
+     5.286,
+     5.731
+    ]
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "cap": "Beim Essen küsst er ihre Hand. Alle seufzen: Hast du ein Glück!",
+   "say": "Beim Essen küsst er ihre Hand. Alle seufzen: Hast du ein Glück!",
+   "score": 1.0,
+   "asr": "Beim Essen küsst er ihre Hand. Alle seufzen. Hast du ein Glück?",
+   "emph": [],
+   "start": 6.631,
+   "end": 10.598,
+   "words": [
+    [
+     "Beim",
+     6.631,
+     6.771
+    ],
+    [
+     "Essen",
+     6.781,
+     7.224
+    ],
+    [
+     "küsst",
+     7.261,
+     7.691
+    ],
+    [
+     "er",
+     7.741,
+     7.821
+    ],
+    [
+     "ihre",
+     7.821,
+     8.061
+    ],
+    [
+     "Hand.",
+     8.061,
+     8.398
+    ],
+    [
+     "Alle",
+     8.541,
+     8.851
+    ],
+    [
+     "seufzen:",
+     8.861,
+     9.518
+    ],
+    [
+     "Hast",
+     9.661,
+     9.901
+    ],
+    [
+     "du",
+     9.901,
+     10.051
+    ],
+    [
+     "ein",
+     10.061,
+     10.221
+    ],
+    [
+     "Glück!",
+     10.221,
+     10.598
+    ]
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "cap": "Der letzte Gast geht. Die Tür fällt zu. Sein Lächeln auch.",
+   "say": "Der letzte Gast geht. Die Tür fällt zu. Sein Lächeln auch.",
+   "score": 1.0,
+   "asr": "Der letzte Gast geht, die Tür fällt zu, sein Lächeln auch.",
+   "emph": [],
+   "start": 11.248,
+   "end": 14.785,
+   "words": [
+    [
+     "Der",
+     11.248,
+     11.308
+    ],
+    [
+     "letzte",
+     11.318,
+     11.708
+    ],
+    [
+     "Gast",
+     11.718,
+     12.038
+    ],
+    [
+     "geht.",
+     12.038,
+     12.348
+    ],
+    [
+     "Die",
+     12.518,
+     12.678
+    ],
+    [
+     "Tür",
+     12.678,
+     12.908
+    ],
+    [
+     "fällt",
+     12.918,
+     13.318
+    ],
+    [
+     "zu.",
+     13.318,
+     13.468
+    ],
+    [
+     "Sein",
+     13.718,
+     13.958
+    ],
+    [
+     "Lächeln",
+     13.958,
+     14.561
+    ],
+    [
+     "auch.",
+     14.598,
+     14.785
+    ]
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "cap": "Er sagt vier Tage kein Wort. Sie hat zu laut gelacht.",
+   "say": "Er sagt vier Tage kein Wort. Sie hat zu laut gelacht.",
+   "score": 1.0,
+   "asr": "Er sagt vier Tage kein Wort, sie hat zu laut gelacht.",
+   "emph": [],
+   "start": 15.685,
+   "end": 18.979,
+   "words": [
+    [
+     "Er",
+     15.685,
+     15.745
+    ],
+    [
+     "sagt",
+     15.755,
+     16.065
+    ],
+    [
+     "vier",
+     16.155,
+     16.465
+    ],
+    [
+     "Tage",
+     16.475,
+     16.795
+    ],
+    [
+     "kein",
+     16.795,
+     17.035
+    ],
+    [
+     "Wort.",
+     17.035,
+     17.372
+    ],
+    [
+     "Sie",
+     17.595,
+     17.825
+    ],
+    [
+     "hat",
+     17.835,
+     17.995
+    ],
+    [
+     "zu",
+     17.995,
+     18.145
+    ],
+    [
+     "laut",
+     18.155,
+     18.465
+    ],
+    [
+     "gelacht.",
+     18.475,
+     18.979
+    ]
+   ]
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "cap": "Sie erzählt es ihrer Mutter. Die sagt: Der? Das glaube ich nicht.",
+   "say": "Sie erzählt es ihrer Mutter. Die sagt: Der? Das glaube ich nicht.",
+   "score": 0.98,
+   "asr": "Sie erzählt es ihrer Mutter, sie sagt: Der, das glaube ich nicht.",
+   "emph": [],
+   "start": 19.679,
+   "end": 23.518,
+   "words": [
+    [
+     "Sie",
+     19.679,
+     19.739
+    ],
+    [
+     "erzählt",
+     19.749,
+     20.219
+    ],
+    [
+     "es",
+     20.229,
+     20.379
+    ],
+    [
+     "ihrer",
+     20.389,
+     20.629
+    ],
+    [
+     "Mutter.",
+     20.629,
+     20.966
+    ],
+    [
+     "Die",
+     21.162,
+     21.269
+    ],
+    [
+     "sagt:",
+     21.269,
+     21.579
+    ],
+    [
+     "Der?",
+     21.829,
+     22.219
+    ],
+    [
+     "Das",
+     22.469,
+     22.699
+    ],
+    [
+     "glaube",
+     22.709,
+     23.029
+    ],
+    [
+     "ich",
+     23.029,
+     23.259
+    ],
+    [
+     "nicht.",
+     23.269,
+     23.518
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 3,
+   "cap": "Eigentlich glauben sie dir nicht, weil er gut spielt. Nicht, weil du lügst.",
+   "say": "Eigentlich glauben sie dir nicht, weil er gut spielt. Nicht, weil du lügst.",
+   "score": 1.0,
+   "asr": "Eigentlich glauben sie dir nicht, weil er gut spielt, nicht, weil du lügst.",
+   "emph": [],
+   "start": 24.518,
+   "end": 28.714,
+   "words": [
+    [
+     "Eigentlich",
+     24.518,
+     24.908
+    ],
+    [
+     "glauben",
+     24.908,
+     25.388
+    ],
+    [
+     "sie",
+     25.388,
+     25.548
+    ],
+    [
+     "dir",
+     25.548,
+     25.778
+    ],
+    [
+     "nicht,",
+     25.788,
+     26.05
+    ],
+    [
+     "weil",
+     26.108,
+     26.348
+    ],
+    [
+     "er",
+     26.348,
+     26.498
+    ],
+    [
+     "gut",
+     26.508,
+     26.738
+    ],
+    [
+     "spielt.",
+     26.748,
+     27.165
+    ],
+    [
+     "Nicht,",
+     27.468,
+     27.73
+    ],
+    [
+     "weil",
+     27.868,
+     28.028
+    ],
+    [
+     "du",
+     28.028,
+     28.178
+    ],
+    [
+     "lügst.",
+     28.188,
+     28.698
+    ]
+   ]
+  },
+  {
+   "id": "g1",
+   "scene": 4,
+   "cap": "Das sind zwei Gesichter. Eins fürs Publikum. Eins für dich.",
+   "say": "Das sind zwei Gesichter. Eins fürs Publikum. Eins für dich.",
+   "score": 1.0,
+   "asr": "Das sind zwei Gesichter. Eins fürs Publikum, eins für dich.",
+   "emph": [],
+   "start": 29.614,
+   "end": 33.836,
+   "words": [
+    [
+     "Das",
+     29.614,
+     29.807
+    ],
+    [
+     "sind",
+     29.924,
+     30.164
+    ],
+    [
+     "zwei",
+     30.164,
+     30.314
+    ],
+    [
+     "Gesichter.",
+     30.484,
+     31.247
+    ],
+    [
+     "Eins",
+     31.444,
+     31.844
+    ],
+    [
+     "fürs",
+     31.844,
+     32.074
+    ],
+    [
+     "Publikum.",
+     32.164,
+     32.741
+    ],
+    [
+     "Eins",
+     32.964,
+     33.194
+    ],
+    [
+     "für",
+     33.284,
+     33.514
+    ],
+    [
+     "dich.",
+     33.524,
+     33.754
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "scene": 5,
+   "cap": "Würdest du ihr glauben? Oder sagst du auch: Der doch nicht?",
+   "say": "Würdest du ihr glauben? Oder sagst du auch: Der doch nicht?",
+   "score": 1.0,
+   "asr": "Würdest du ihr glauben oder sagst du auch, der doch nicht?",
+   "emph": [],
+   "start": 34.636,
+   "end": 38.021,
+   "words": [
+    [
+     "Würdest",
+     34.636,
+     34.946
+    ],
+    [
+     "du",
+     34.946,
+     35.096
+    ],
+    [
+     "ihr",
+     35.106,
+     35.336
+    ],
+    [
+     "glauben?",
+     35.346,
+     35.816
+    ],
+    [
+     "Oder",
+     35.826,
+     36.136
+    ],
+    [
+     "sagst",
+     36.146,
+     36.466
+    ],
+    [
+     "du",
+     36.466,
+     36.616
+    ],
+    [
+     "auch:",
+     36.626,
+     36.816
+    ],
+    [
+     "Der",
+     37.106,
+     37.336
+    ],
+    [
+     "doch",
+     37.346,
+     37.696
+    ],
+    [
+     "nicht?",
+     37.746,
+     38.021
+    ]
+   ]
+  }
+ ]
+};

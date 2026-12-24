@@ -1,1 +1,602 @@
-window.TIMING={"total": 53.480000000000075, "segments": [{"id": "h1", "scene": 0, "text": "Sie weint. Und fragt ihn, ob sie gerade wirklich traurig ist.", "start": 0.1, "end": 4.255, "words": [["Sie", 0.1, 0.355], ["weint.", 0.355, 0.775], ["Und", 0.955, 1.21], ["fragt", 1.21, 1.575], ["ihn,", 1.575, 1.885], ["ob", 1.885, 2.085], ["sie", 2.085, 2.34], ["gerade", 2.34, 2.76], ["wirklich", 2.76, 3.29], ["traurig", 3.29, 3.765], ["ist.", 3.765, 4.075]]}, {"id": "a1", "scene": 1, "text": "Am Anfang vergisst er ihren Geburtstag. Sie ist verletzt. Er lacht.", "start": 5.075, "end": 9.74, "words": [["Am", 5.075, 5.275], ["Anfang", 5.275, 5.695], ["vergisst", 5.695, 6.225], ["er", 6.225, 6.425], ["ihren", 6.425, 6.79], ["Geburtstag.", 6.79, 7.485], ["Sie", 7.665, 7.92], ["ist", 7.92, 8.175], ["verletzt.", 8.175, 8.76], ["Er", 8.94, 9.14], ["lacht.", 9.14, 9.56]]}, {"id": "b1", "scene": 2, "text": "Dann macht er Witze über ihre Stimme. Vor allen. Sie wird rot.", "start": 10.31, "end": 14.735000000000003, "words": [["Dann", 10.31, 10.62], ["macht", 10.62, 10.985], ["er", 10.985, 11.185], ["Witze", 11.185, 11.55], ["über", 11.55, 11.86], ["ihre", 11.86, 12.17], ["Stimme.", 12.17, 12.645], ["Vor", 12.825, 13.08], ["allen.", 13.08, 13.5], ["Sie", 13.68, 13.935], ["wird", 13.935, 14.245], ["rot.", 14.245, 14.555]]}, {"id": "b2", "scene": 2, "text": "Sie sagt: Du hast mich angeschrien. Er sagt: Hab ich nie.", "start": 15.305000000000003, "end": 19.239999999999995, "words": [["Sie", 15.305, 15.56], ["sagt:", 15.56, 15.925], ["Du", 15.925, 16.125], ["hast", 16.125, 16.435], ["mich", 16.435, 16.745], ["angeschrien.", 16.745, 17.495], ["Er", 17.675, 17.875], ["sagt:", 17.875, 18.24], ["Hab", 18.24, 18.495], ["ich", 18.495, 18.75], ["nie.", 18.75, 19.06]]}, {"id": "b3", "scene": 2, "text": "Sie fängt an, alles aufzuschreiben. Damit sie sich selbst glaubt.", "start": 20.059999999999995, "end": 24.399999999999988, "words": [["Sie", 20.06, 20.315], ["fängt", 20.315, 20.68], ["an,", 20.68, 20.935], ["alles", 20.935, 21.3], ["aufzuschreiben.", 21.3, 22.215], ["Damit", 22.395, 22.76], ["sie", 22.76, 23.015], ["sich", 23.015, 23.325], ["selbst", 23.325, 23.745], ["glaubt.", 23.745, 24.22]]}, {"id": "b4", "scene": 2, "text": "Und eines Abends fragt sie ihn: Ist das jetzt schlimm oder nicht?", "start": 25.219999999999988, "end": 29.269999999999982, "words": [["Und", 25.22, 25.475], ["eines", 25.475, 25.84], ["Abends", 25.84, 26.26], ["fragt", 26.26, 26.625], ["sie", 26.625, 26.88], ["ihn:", 26.88, 27.19], ["Ist", 27.19, 27.445], ["das", 27.445, 27.7], ["jetzt", 27.7, 28.065], ["schlimm", 28.065, 28.54], ["oder", 28.54, 28.85], ["nicht?", 28.85, 29.27]]}, {"id": "d1", "scene": 3, "text": "Das Kind fällt hin. Opa sagt: Das tut doch gar nicht weh.", "start": 30.189999999999984, "end": 34.15999999999999, "words": [["Das", 30.19, 30.445], ["Kind", 30.445, 30.755], ["fällt", 30.755, 31.12], ["hin.", 31.12, 31.43], ["Opa", 31.61, 31.865], ["sagt:", 31.865, 32.23], ["Das", 32.23, 32.485], ["tut", 32.485, 32.74], ["doch", 32.74, 33.05], ["gar", 33.05, 33.305], ["nicht", 33.305, 33.67], ["weh.", 33.67, 33.98]]}, {"id": "d2", "scene": 3, "text": "Und im Büro heißt es: Nimm doch nicht alles so persönlich.", "start": 34.87999999999999, "end": 38.69000000000001, "words": [["Und", 34.88, 35.135], ["im", 35.135, 35.335], ["Büro", 35.335, 35.645], ["heißt", 35.645, 36.01], ["es:", 36.01, 36.265], ["Nimm", 36.265, 36.575], ["doch", 36.575, 36.885], ["nicht", 36.885, 37.25], ["alles", 37.25, 37.615], ["so", 37.615, 37.815], ["persönlich.", 37.815, 38.51]]}, {"id": "g1", "scene": 4, "text": "Das heißt Gaslighting. Er dreht am Licht und sagt: Es ist hell.", "start": 39.26000000000001, "end": 43.56000000000004, "words": [["Das", 39.26, 39.515], ["heißt", 39.515, 39.88], ["Gaslighting.", 39.88, 40.63], ["Er", 40.81, 41.01], ["dreht", 41.01, 41.375], ["am", 41.375, 41.575], ["Licht", 41.575, 41.94], ["und", 41.94, 42.195], ["sagt:", 42.195, 42.56], ["Es", 42.56, 42.76], ["ist", 42.76, 43.015], ["hell.", 43.015, 43.38]]}, {"id": "e1", "scene": 5, "text": "Eigentlich warst du nie zu empfindlich. Du warst nur zu oft überstimmt.", "start": 44.38000000000004, "end": 49.12000000000006, "words": [["Eigentlich", 44.38, 45.02], ["warst", 45.02, 45.385], ["du", 45.385, 45.585], ["nie", 45.585, 45.84], ["zu", 45.84, 46.04], ["empfindlich.", 46.04, 46.79], ["Du", 46.97, 47.17], ["warst", 47.17, 47.535], ["nur", 47.535, 47.79], ["zu", 47.79, 47.99], ["oft", 47.99, 48.245], ["überstimmt.", 48.245, 48.94]]}, {"id": "k1", "scene": 6, "text": "Welches Gefühl hat dir jemand ausgeredet?", "start": 49.94000000000006, "end": 52.46000000000007, "words": [["Welches", 49.94, 50.415], ["Gefühl", 50.415, 50.835], ["hat", 50.835, 51.09], ["dir", 51.09, 51.345], ["jemand", 51.345, 51.765], ["ausgeredet?", 51.765, 52.46]]}]};
+window.TIMING={
+ "total": 40.698,
+ "segments": [
+  {
+   "id": "h0",
+   "scene": 0,
+   "cap": "Das hast du nie gesagt.",
+   "say": "Das hast du nie gesagt.",
+   "score": 1.0,
+   "asr": "Das hast du nie gesagt.",
+   "emph": [],
+   "start": 0.12,
+   "end": 1.646,
+   "words": [
+    [
+     "Das",
+     0.12,
+     0.26
+    ],
+    [
+     "hast",
+     0.35,
+     0.67
+    ],
+    [
+     "du",
+     0.67,
+     0.86
+    ],
+    [
+     "nie",
+     0.91,
+     1.14
+    ],
+    [
+     "gesagt.",
+     1.15,
+     1.646
+    ]
+   ]
+  },
+  {
+   "id": "h1",
+   "scene": 0,
+   "cap": "Sie weint. Und fragt ihn, ob sie gerade wirklich traurig ist.",
+   "say": "Sie weint. Und fragt ihn, ob sie gerade wirklich traurig ist.",
+   "score": 1.0,
+   "asr": "Sie weint und fragt ihn, ob sie gerade wirklich traurig ist.",
+   "emph": [],
+   "start": 2.096,
+   "end": 5.783,
+   "words": [
+    [
+     "Sie",
+     2.096,
+     2.209
+    ],
+    [
+     "weint.",
+     2.246,
+     2.823
+    ],
+    [
+     "Und",
+     2.886,
+     3.046
+    ],
+    [
+     "fragt",
+     3.046,
+     3.396
+    ],
+    [
+     "ihn,",
+     3.446,
+     3.623
+    ],
+    [
+     "ob",
+     3.766,
+     3.956
+    ],
+    [
+     "sie",
+     4.006,
+     4.166
+    ],
+    [
+     "gerade",
+     4.166,
+     4.716
+    ],
+    [
+     "wirklich",
+     4.726,
+     4.966
+    ],
+    [
+     "traurig",
+     4.966,
+     5.436
+    ],
+    [
+     "ist.",
+     5.606,
+     5.783
+    ]
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "cap": "Am Anfang vergisst er ihren Geburtstag. Sie ist verletzt. Er lacht.",
+   "say": "Am Anfang vergisst er ihren Geburtstag. Sie ist verletzt. Er lacht.",
+   "score": 1.0,
+   "asr": "Am Anfang vergisst er ihren Geburtstag. Sie ist verletzt. Er lacht.",
+   "emph": [],
+   "start": 6.683,
+   "end": 10.761,
+   "words": [
+    [
+     "Am",
+     6.683,
+     6.743
+    ],
+    [
+     "Anfang",
+     6.753,
+     7.153
+    ],
+    [
+     "vergisst",
+     7.153,
+     7.633
+    ],
+    [
+     "er",
+     7.633,
+     7.783
+    ],
+    [
+     "ihren",
+     7.793,
+     8.033
+    ],
+    [
+     "Geburtstag.",
+     8.033,
+     8.743
+    ],
+    [
+     "Sie",
+     8.913,
+     9.143
+    ],
+    [
+     "ist",
+     9.153,
+     9.383
+    ],
+    [
+     "verletzt.",
+     9.393,
+     9.863
+    ],
+    [
+     "Er",
+     10.113,
+     10.303
+    ],
+    [
+     "lacht.",
+     10.353,
+     10.76
+    ]
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "cap": "Sie sagt: Du hast mich angeschrien. Er sagt: Hab ich nie.",
+   "say": "Sie sagt: Du hast mich angeschrien. Er sagt: Hab ich nie.",
+   "score": 1.0,
+   "asr": "Sie sagt du hast mich angeschrien, er sagt, hab ich nie.",
+   "emph": [],
+   "start": 11.411,
+   "end": 15.822,
+   "words": [
+    [
+     "Sie",
+     11.411,
+     11.684
+    ],
+    [
+     "sagt:",
+     11.721,
+     12.111
+    ],
+    [
+     "Du",
+     12.281,
+     12.471
+    ],
+    [
+     "hast",
+     12.521,
+     12.761
+    ],
+    [
+     "mich",
+     12.761,
+     13.001
+    ],
+    [
+     "angeschrien.",
+     13.001,
+     13.711
+    ],
+    [
+     "Er",
+     13.961,
+     14.151
+    ],
+    [
+     "sagt:",
+     14.201,
+     14.591
+    ],
+    [
+     "Hab",
+     14.841,
+     15.124
+    ],
+    [
+     "ich",
+     15.161,
+     15.391
+    ],
+    [
+     "nie.",
+     15.401,
+     15.684
+    ]
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "cap": "Sie fängt an, alles aufzuschreiben. Damit sie sich selbst glaubt.",
+   "say": "Sie fängt an, alles aufzuschreiben. Damit sie sich selbst glaubt.",
+   "score": 1.0,
+   "asr": "Sie fängt an, alles aufzuschreiben, damit sie sich selbst glaubt.",
+   "emph": [],
+   "start": 16.522,
+   "end": 20.145,
+   "words": [
+    [
+     "Sie",
+     16.522,
+     16.609
+    ],
+    [
+     "fängt",
+     16.672,
+     17.142
+    ],
+    [
+     "an,",
+     17.152,
+     17.302
+    ],
+    [
+     "alles",
+     17.552,
+     17.792
+    ],
+    [
+     "aufzuschreiben.",
+     17.792,
+     18.609
+    ],
+    [
+     "Damit",
+     18.672,
+     18.982
+    ],
+    [
+     "sie",
+     18.992,
+     19.152
+    ],
+    [
+     "sich",
+     19.152,
+     19.312
+    ],
+    [
+     "selbst",
+     19.312,
+     19.622
+    ],
+    [
+     "glaubt.",
+     19.632,
+     20.102
+    ]
+   ]
+  },
+  {
+   "id": "d1",
+   "scene": 3,
+   "cap": "Das Kind fällt hin. Opa sagt: Das tut doch gar nicht weh.",
+   "say": "Das Kind fällt hin. Opa sagt: Das tut doch gar nicht weh.",
+   "score": 1.0,
+   "asr": "Das Kind fällt hin, Opa sagt, das tut doch gar nicht weh.",
+   "emph": [],
+   "start": 21.045,
+   "end": 24.196,
+   "words": [
+    [
+     "Das",
+     21.045,
+     21.105
+    ],
+    [
+     "Kind",
+     21.085,
+     21.355
+    ],
+    [
+     "fällt",
+     21.355,
+     21.675
+    ],
+    [
+     "hin.",
+     21.675,
+     21.852
+    ],
+    [
+     "Opa",
+     22.075,
+     22.425
+    ],
+    [
+     "sagt:",
+     22.475,
+     22.625
+    ],
+    [
+     "Das",
+     22.875,
+     23.105
+    ],
+    [
+     "tut",
+     23.115,
+     23.345
+    ],
+    [
+     "doch",
+     23.355,
+     23.515
+    ],
+    [
+     "gar",
+     23.515,
+     23.675
+    ],
+    [
+     "nicht",
+     23.675,
+     23.835
+    ],
+    [
+     "weh.",
+     23.835,
+     24.145
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 4,
+   "cap": "Eigentlich warst du nie zu empfindlich. Du warst nur zu oft überstimmt.",
+   "say": "Eigentlich warst du nie zu empfindlich. Du warst nur zu oft überstimmt.",
+   "score": 0.966,
+   "asr": "Eigentlich warst du nie so empfindlich, du warst nur zu oft überstimmt.",
+   "emph": [],
+   "start": 24.996,
+   "end": 28.826,
+   "words": [
+    [
+     "Eigentlich",
+     24.996,
+     25.466
+    ],
+    [
+     "warst",
+     25.466,
+     25.706
+    ],
+    [
+     "du",
+     25.706,
+     25.856
+    ],
+    [
+     "nie",
+     25.866,
+     26.096
+    ],
+    [
+     "zu",
+     26.096,
+     26.266
+    ],
+    [
+     "empfindlich.",
+     26.266,
+     26.936
+    ],
+    [
+     "Du",
+     27.066,
+     27.216
+    ],
+    [
+     "warst",
+     27.226,
+     27.536
+    ],
+    [
+     "nur",
+     27.546,
+     27.706
+    ],
+    [
+     "zu",
+     27.706,
+     27.856
+    ],
+    [
+     "oft",
+     27.866,
+     28.016
+    ],
+    [
+     "überstimmt.",
+     28.186,
+     28.816
+    ]
+   ]
+  },
+  {
+   "id": "g1",
+   "scene": 5,
+   "cap": "Das heißt Gaslighting. Er dreht am Licht und sagt: Es ist hell.",
+   "say": "Das heißt Gaslighting. Er dreht am Licht und sagt: Es ist hell.",
+   "score": 1.0,
+   "asr": "Das heißt Gaslighting. Er dreht am Licht und sagt, es ist hell.",
+   "emph": [],
+   "start": 29.726,
+   "end": 34.144,
+   "words": [
+    [
+     "Das",
+     29.726,
+     29.786
+    ],
+    [
+     "heißt",
+     29.796,
+     30.186
+    ],
+    [
+     "Gaslighting.",
+     30.356,
+     31.173
+    ],
+    [
+     "Er",
+     31.316,
+     31.466
+    ],
+    [
+     "dreht",
+     31.476,
+     31.866
+    ],
+    [
+     "am",
+     31.876,
+     32.026
+    ],
+    [
+     "Licht",
+     32.036,
+     32.356
+    ],
+    [
+     "und",
+     32.356,
+     32.516
+    ],
+    [
+     "sagt:",
+     32.516,
+     32.746
+    ],
+    [
+     "Es",
+     33.156,
+     33.386
+    ],
+    [
+     "ist",
+     33.476,
+     33.706
+    ],
+    [
+     "hell.",
+     33.716,
+     34.145
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "scene": 6,
+   "cap": "Glaubst du dir selbst? Oder fragst du erst, ob es schlimm war?",
+   "say": "Glaubst du dir selbst? Oder fragst du erst, ob es schlimm war?",
+   "score": 1.0,
+   "asr": "Glaubst du dir selbst oder fragst du erst, ob es schlimm war?",
+   "emph": [],
+   "start": 35.044,
+   "end": 38.098,
+   "words": [
+    [
+     "Glaubst",
+     35.044,
+     35.424
+    ],
+    [
+     "du",
+     35.434,
+     35.624
+    ],
+    [
+     "dir",
+     35.674,
+     35.834
+    ],
+    [
+     "selbst?",
+     35.834,
+     36.184
+    ],
+    [
+     "Oder",
+     36.234,
+     36.474
+    ],
+    [
+     "fragst",
+     36.474,
+     36.794
+    ],
+    [
+     "du",
+     36.794,
+     36.944
+    ],
+    [
+     "erst,",
+     36.954,
+     37.144
+    ],
+    [
+     "ob",
+     37.194,
+     37.384
+    ],
+    [
+     "es",
+     37.434,
+     37.584
+    ],
+    [
+     "schlimm",
+     37.594,
+     37.824
+    ],
+    [
+     "war?",
+     37.914,
+     38.098
+    ]
+   ]
+  }
+ ]
+};

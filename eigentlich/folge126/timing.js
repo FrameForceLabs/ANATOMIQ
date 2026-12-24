@@ -1,1 +1,587 @@
-window.TIMING={"total": 53.5800000000001, "segments": [{"id": "h1", "scene": 0, "text": "Dreihundertfünfundsechzigmal sagt sie: Ist okay. Dann bleibt sie im Bett liegen.", "start": 0.1, "end": 5.3, "words": [["Dreihundertfünfundsechzigmal", 0.1, 1.73], ["sagt", 1.73, 2.04], ["sie:", 2.04, 2.35], ["Ist", 2.35, 2.605], ["okay.", 2.605, 2.97], ["Dann", 3.15, 3.46], ["bleibt", 3.46, 3.88], ["sie", 3.88, 4.135], ["im", 4.135, 4.335], ["Bett", 4.335, 4.645], ["liegen.", 4.645, 5.12]]}, {"id": "a1", "scene": 1, "text": "Tag eins. Er vergisst ihren Jahrestag. Sie sagt: Ist okay.", "start": 6.02, "end": 10.155000000000001, "words": [["Tag", 6.02, 6.275], ["eins.", 6.275, 6.64], ["Er", 6.82, 7.02], ["vergisst", 7.02, 7.55], ["ihren", 7.55, 7.915], ["Jahrestag.", 7.915, 8.555], ["Sie", 8.735, 8.99], ["sagt:", 8.99, 9.355], ["Ist", 9.355, 9.61], ["okay.", 9.61, 9.975]]}, {"id": "b1", "scene": 2, "text": "Tag hundert. Ihre Schwester lästert über sie. Alle lachen. Ist okay.", "start": 10.725000000000001, "end": 15.625000000000002, "words": [["Tag", 10.725, 10.98], ["hundert.", 10.98, 11.51], ["Ihre", 11.69, 12.0], ["Schwester", 12.0, 12.585], ["lästert", 12.585, 13.06], ["über", 13.06, 13.37], ["sie.", 13.37, 13.68], ["Alle", 13.86, 14.17], ["lachen.", 14.17, 14.645], ["Ist", 14.825, 15.08], ["okay.", 15.08, 15.445]]}, {"id": "b2", "scene": 2, "text": "Tag zweihundert. Sie knirscht nachts mit den Zähnen.", "start": 16.195, "end": 19.75, "words": [["Tag", 16.195, 16.45], ["zweihundert.", 16.45, 17.2], ["Sie", 17.38, 17.635], ["knirscht", 17.635, 18.165], ["nachts", 18.165, 18.585], ["mit", 18.585, 18.84], ["den", 18.84, 19.095], ["Zähnen.", 19.095, 19.57]]}, {"id": "b3", "scene": 2, "text": "Tag dreihundert. Der Rücken. Der Magen. Der Arzt findet nichts.", "start": 20.32, "end": 24.91, "words": [["Tag", 20.32, 20.575], ["dreihundert.", 20.575, 21.325], ["Der", 21.505, 21.76], ["Rücken.", 21.76, 22.235], ["Der", 22.415, 22.67], ["Magen.", 22.67, 23.09], ["Der", 23.27, 23.525], ["Arzt", 23.525, 23.835], ["findet", 23.835, 24.255], ["nichts.", 24.255, 24.73]]}, {"id": "b4", "scene": 2, "text": "Er fragt: Wer hat Ihnen zuletzt weh getan? Sie sagt: Keiner.", "start": 25.48, "end": 29.4, "words": [["Er", 25.48, 25.68], ["fragt:", 25.68, 26.1], ["Wer", 26.1, 26.355], ["hat", 26.355, 26.61], ["Ihnen", 26.61, 26.975], ["zuletzt", 26.975, 27.45], ["weh", 27.45, 27.705], ["getan?", 27.705, 28.125], ["Sie", 28.125, 28.38], ["sagt:", 28.38, 28.745], ["Keiner.", 28.745, 29.22]]}, {"id": "d1", "scene": 3, "text": "Als Kind hieß es: Stell dich nicht so an. Also stellte sie sich nicht an.", "start": 30.32, "end": 35.27500000000001, "words": [["Als", 30.32, 30.575], ["Kind", 30.575, 30.885], ["hieß", 30.885, 31.195], ["es:", 31.195, 31.45], ["Stell", 31.45, 31.815], ["dich", 31.815, 32.125], ["nicht", 32.125, 32.49], ["so", 32.49, 32.69], ["an.", 32.69, 32.945], ["Also", 33.125, 33.435], ["stellte", 33.435, 33.91], ["sie", 33.91, 34.165], ["sich", 34.165, 34.475], ["nicht", 34.475, 34.84], ["an.", 34.84, 35.095]]}, {"id": "d2", "scene": 3, "text": "Heute tritt ihr jemand auf den Fuß. Und sie sagt Entschuldigung.", "start": 35.84500000000001, "end": 40.165000000000035, "words": [["Heute", 35.845, 36.21], ["tritt", 36.21, 36.575], ["ihr", 36.575, 36.83], ["jemand", 36.83, 37.25], ["auf", 37.25, 37.505], ["den", 37.505, 37.76], ["Fuß.", 37.76, 38.07], ["Und", 38.25, 38.505], ["sie", 38.505, 38.76], ["sagt", 38.76, 39.07], ["Entschuldigung.", 39.07, 39.985]]}, {"id": "g1", "scene": 4, "text": "Das ist Unterdrücken. Weg ist es nicht. Es ist nur leise.", "start": 40.735000000000035, "end": 44.85000000000006, "words": [["Das", 40.735, 40.99], ["ist", 40.99, 41.245], ["Unterdrücken.", 41.245, 42.05], ["Weg", 42.23, 42.485], ["ist", 42.485, 42.74], ["es", 42.74, 42.94], ["nicht.", 42.94, 43.36], ["Es", 43.54, 43.74], ["ist", 43.74, 43.995], ["nur", 43.995, 44.25], ["leise.", 44.25, 44.67]]}, {"id": "e1", "scene": 5, "text": "Eigentlich war gar nichts okay. Du warst nur sehr gut im Sagen.", "start": 45.57000000000006, "end": 49.87000000000008, "words": [["Eigentlich", 45.57, 46.21], ["war", 46.21, 46.465], ["gar", 46.465, 46.72], ["nichts", 46.72, 47.14], ["okay.", 47.14, 47.505], ["Du", 47.685, 47.885], ["warst", 47.885, 48.25], ["nur", 48.25, 48.505], ["sehr", 48.505, 48.815], ["gut", 48.815, 49.07], ["im", 49.07, 49.27], ["Sagen.", 49.27, 49.69]]}, {"id": "k1", "scene": 6, "text": "Was war diese Woche nicht okay?", "start": 50.59000000000008, "end": 52.560000000000095, "words": [["Was", 50.59, 50.845], ["war", 50.845, 51.1], ["diese", 51.1, 51.465], ["Woche", 51.465, 51.83], ["nicht", 51.83, 52.195], ["okay?", 52.195, 52.56]]}]};
+window.TIMING={
+ "total": 43.287,
+ "segments": [
+  {
+   "id": "h0",
+   "scene": 0,
+   "cap": "Das hast du nie gesagt.",
+   "say": "Das hast du nie gesagt.",
+   "score": 1.0,
+   "asr": "Das hast du nie gesagt.",
+   "emph": [],
+   "start": 0.12,
+   "end": 1.646,
+   "words": [
+    [
+     "Das",
+     0.12,
+     0.26
+    ],
+    [
+     "hast",
+     0.35,
+     0.67
+    ],
+    [
+     "du",
+     0.67,
+     0.86
+    ],
+    [
+     "nie",
+     0.91,
+     1.14
+    ],
+    [
+     "gesagt.",
+     1.15,
+     1.646
+    ]
+   ]
+  },
+  {
+   "id": "h1",
+   "scene": 0,
+   "cap": "Dreihundertfünfundsechzigmal sagt sie: Ist okay. Dann bleibt sie im Bett liegen.",
+   "say": "Dreihundertfünfundsechzigmal sagt sie: Ist okay. Dann bleibt sie im Bett liegen.",
+   "score": 1.0,
+   "asr": "365-mal sagt sie, ist okay, dann bleibt sie im Bett liegen.",
+   "emph": [],
+   "start": 2.096,
+   "end": 6.723,
+   "words": [
+    [
+     "Dreihundertfünfundsechzigmal",
+     2.326,
+     3.596
+    ],
+    [
+     "sagt",
+     3.606,
+     3.836
+    ],
+    [
+     "sie:",
+     3.926,
+     4.103
+    ],
+    [
+     "Ist",
+     4.326,
+     4.609
+    ],
+    [
+     "okay.",
+     4.646,
+     5.063
+    ],
+    [
+     "Dann",
+     5.206,
+     5.446
+    ],
+    [
+     "bleibt",
+     5.446,
+     5.846
+    ],
+    [
+     "sie",
+     5.846,
+     6.006
+    ],
+    [
+     "im",
+     6.006,
+     6.156
+    ],
+    [
+     "Bett",
+     6.166,
+     6.476
+    ],
+    [
+     "liegen.",
+     6.486,
+     6.723
+    ]
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "cap": "Tag eins. Er vergisst ihren Jahrestag. Sie sagt: Ist okay.",
+   "say": "Tag eins. Er vergisst ihren Jahrestag. Sie sagt: Ist okay.",
+   "score": 1.0,
+   "asr": "Tag 1. Er vergisst ihren Jahrestag. Sie sagt, ist okay.",
+   "emph": [],
+   "start": 7.523,
+   "end": 11.577,
+   "words": [
+    [
+     "Tag",
+     7.523,
+     7.77
+    ],
+    [
+     "eins.",
+     7.913,
+     8.103
+    ],
+    [
+     "Er",
+     8.233,
+     8.423
+    ],
+    [
+     "vergisst",
+     8.473,
+     8.943
+    ],
+    [
+     "ihren",
+     8.953,
+     9.193
+    ],
+    [
+     "Jahrestag.",
+     9.193,
+     9.903
+    ],
+    [
+     "Sie",
+     10.153,
+     10.313
+    ],
+    [
+     "sagt:",
+     10.313,
+     10.543
+    ],
+    [
+     "Ist",
+     10.873,
+     11.156
+    ],
+    [
+     "okay.",
+     11.193,
+     11.577
+    ]
+   ]
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "cap": "Tag hundert. Ihre Schwester lästert über sie. Alle lachen. Ist okay.",
+   "say": "Tag hundert. Ihre Schwester lästert über sie. Alle lachen. Ist okay.",
+   "score": 1.0,
+   "asr": "Tag hundert Ihre Schwester lästert über sie. Alle lachen. Ist okay.",
+   "emph": [],
+   "start": 12.227,
+   "end": 16.72,
+   "words": [
+    [
+     "Tag",
+     12.227,
+     12.474
+    ],
+    [
+     "hundert.",
+     12.537,
+     13.087
+    ],
+    [
+     "Ihre",
+     13.177,
+     13.447
+    ],
+    [
+     "Schwester",
+     13.497,
+     13.897
+    ],
+    [
+     "lästert",
+     13.897,
+     14.5
+    ],
+    [
+     "über",
+     14.537,
+     14.697
+    ],
+    [
+     "sie.",
+     14.697,
+     14.874
+    ],
+    [
+     "Alle",
+     15.017,
+     15.247
+    ],
+    [
+     "lachen.",
+     15.257,
+     15.747
+    ],
+    [
+     "Ist",
+     15.977,
+     16.287
+    ],
+    [
+     "okay.",
+     16.297,
+     16.687
+    ]
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "cap": "Tag dreihundert. Der Rücken. Der Magen. Der Arzt findet nichts.",
+   "say": "Tag dreihundert. Der Rücken. Der Magen. Der Arzt findet nichts.",
+   "score": 1.0,
+   "asr": "Tag 300. Der Rücken, der Magen, der Arzt findet nichts.",
+   "emph": [],
+   "start": 17.17,
+   "end": 21.766,
+   "words": [
+    [
+     "Tag",
+     17.17,
+     17.497
+    ],
+    [
+     "dreihundert.",
+     17.72,
+     18.11
+    ],
+    [
+     "Der",
+     18.44,
+     18.6
+    ],
+    [
+     "Rücken.",
+     18.6,
+     19.07
+    ],
+    [
+     "Der",
+     19.24,
+     19.47
+    ],
+    [
+     "Magen.",
+     19.48,
+     19.95
+    ],
+    [
+     "Der",
+     20.12,
+     20.28
+    ],
+    [
+     "Arzt",
+     20.28,
+     20.75
+    ],
+    [
+     "findet",
+     20.84,
+     21.27
+    ],
+    [
+     "nichts.",
+     21.32,
+     21.63
+    ]
+   ]
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "cap": "Er fragt: Wer hat Ihnen zuletzt weh getan? Sie sagt: Keiner.",
+   "say": "Er fragt: Wer hat Ihnen zuletzt weh getan? Sie sagt: Keiner.",
+   "score": 1.0,
+   "asr": "Er fragt, wer hat ihnen zuletzt wehgetan? Sie sagt, Keiner.",
+   "emph": [],
+   "start": 22.216,
+   "end": 26.161,
+   "words": [
+    [
+     "Er",
+     22.216,
+     22.276
+    ],
+    [
+     "fragt:",
+     22.286,
+     22.676
+    ],
+    [
+     "Wer",
+     22.926,
+     23.156
+    ],
+    [
+     "hat",
+     23.166,
+     23.326
+    ],
+    [
+     "Ihnen",
+     23.326,
+     23.646
+    ],
+    [
+     "zuletzt",
+     23.646,
+     24.046
+    ],
+    [
+     "weh",
+     24.046,
+     24.276
+    ],
+    [
+     "getan?",
+     24.286,
+     24.596
+    ],
+    [
+     "Sie",
+     24.846,
+     25.006
+    ],
+    [
+     "sagt:",
+     25.006,
+     25.236
+    ],
+    [
+     "Keiner.",
+     25.646,
+     26.056
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 3,
+   "cap": "Eigentlich war gar nichts okay. Du warst nur sehr gut im Sagen.",
+   "say": "Eigentlich war gar nichts okay. Du warst nur sehr gut im Sagen.",
+   "score": 1.0,
+   "asr": "Eigentlich war gar nichts okay, du warst nur sehr gut im Sagen.",
+   "emph": [],
+   "start": 27.161,
+   "end": 30.099,
+   "words": [
+    [
+     "Eigentlich",
+     27.161,
+     27.551
+    ],
+    [
+     "war",
+     27.551,
+     27.711
+    ],
+    [
+     "gar",
+     27.711,
+     27.871
+    ],
+    [
+     "nichts",
+     27.871,
+     28.101
+    ],
+    [
+     "okay.",
+     28.111,
+     28.448
+    ],
+    [
+     "Du",
+     28.511,
+     28.661
+    ],
+    [
+     "warst",
+     28.671,
+     28.911
+    ],
+    [
+     "nur",
+     28.911,
+     29.071
+    ],
+    [
+     "sehr",
+     29.071,
+     29.311
+    ],
+    [
+     "gut",
+     29.311,
+     29.541
+    ],
+    [
+     "im",
+     29.551,
+     29.701
+    ],
+    [
+     "Sagen.",
+     29.711,
+     30.099
+    ]
+   ]
+  },
+  {
+   "id": "g1",
+   "scene": 4,
+   "cap": "Das ist Unterdrücken. Weg ist es nicht. Es ist nur leise.",
+   "say": "Das ist Unterdrücken. Weg ist es nicht. Es ist nur leise.",
+   "score": 1.0,
+   "asr": "Das ist unterdrücken. Weg ist es nicht. Es ist nur leise.",
+   "emph": [],
+   "start": 30.899,
+   "end": 35.469,
+   "words": [
+    [
+     "Das",
+     30.899,
+     31.172
+    ],
+    [
+     "ist",
+     31.209,
+     31.492
+    ],
+    [
+     "Unterdrücken.",
+     31.529,
+     32.439
+    ],
+    [
+     "Weg",
+     32.729,
+     33.159
+    ],
+    [
+     "ist",
+     33.209,
+     33.439
+    ],
+    [
+     "es",
+     33.449,
+     33.639
+    ],
+    [
+     "nicht.",
+     33.689,
+     34.015
+    ],
+    [
+     "Es",
+     34.249,
+     34.439
+    ],
+    [
+     "ist",
+     34.489,
+     34.719
+    ],
+    [
+     "nur",
+     34.729,
+     34.959
+    ],
+    [
+     "leise.",
+     34.969,
+     35.469
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "scene": 5,
+   "cap": "Sagst du noch: Ist okay? Oder sagst du schon: Das tut weh?",
+   "say": "Sagst du noch: Ist okay? Oder sagst du schon: Das tut weh?",
+   "score": 1.0,
+   "asr": "Sagst du noch, ist okay, oder sagst du schon, das tut weh?",
+   "emph": [],
+   "start": 36.269,
+   "end": 40.687,
+   "words": [
+    [
+     "Sagst",
+     36.269,
+     36.729
+    ],
+    [
+     "du",
+     36.739,
+     36.889
+    ],
+    [
+     "noch:",
+     36.899,
+     37.149
+    ],
+    [
+     "Ist",
+     37.459,
+     37.742
+    ],
+    [
+     "okay?",
+     37.779,
+     38.196
+    ],
+    [
+     "Oder",
+     38.339,
+     38.579
+    ],
+    [
+     "sagst",
+     38.579,
+     38.979
+    ],
+    [
+     "du",
+     38.979,
+     39.129
+    ],
+    [
+     "schon:",
+     39.139,
+     39.369
+    ],
+    [
+     "Das",
+     39.699,
+     39.982
+    ],
+    [
+     "tut",
+     40.019,
+     40.302
+    ],
+    [
+     "weh?",
+     40.339,
+     40.569
+    ]
+   ]
+  }
+ ]
+};

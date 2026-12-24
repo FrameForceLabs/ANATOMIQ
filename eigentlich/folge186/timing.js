@@ -1,1 +1,592 @@
-window.TIMING={"total": 53.20500000000009, "segments": [{"id": "h1", "scene": 0, "text": "Wenn sie verletzt ist, stellt sie die Teller ganz leise hin.", "start": 0.1, "end": 4.0200000000000005, "words": [["Wenn", 0.1, 0.41], ["sie", 0.41, 0.665], ["verletzt", 0.665, 1.195], ["ist,", 1.195, 1.505], ["stellt", 1.505, 1.925], ["sie", 1.925, 2.18], ["die", 2.18, 2.435], ["Teller", 2.435, 2.855], ["ganz", 2.855, 3.165], ["leise", 3.165, 3.53], ["hin.", 3.53, 3.84]]}, {"id": "a1", "scene": 1, "text": "Früher hat sie geschrien. Hundert Wörter. Er sagte: Beruhig dich mal.", "start": 4.840000000000001, "end": 9.615000000000002, "words": [["Früher", 4.84, 5.26], ["hat", 5.26, 5.515], ["sie", 5.515, 5.77], ["geschrien.", 5.77, 6.41], ["Hundert", 6.59, 7.065], ["Wörter.", 7.065, 7.54], ["Er", 7.72, 7.92], ["sagte:", 7.92, 8.34], ["Beruhig", 8.34, 8.815], ["dich", 8.815, 9.125], ["mal.", 9.125, 9.435]]}, {"id": "b1", "scene": 2, "text": "Dann hat sie geweint. Er ging in ein anderes Zimmer.", "start": 10.185000000000002, "end": 13.810000000000002, "words": [["Dann", 10.185, 10.495], ["hat", 10.495, 10.75], ["sie", 10.75, 11.005], ["geweint.", 11.005, 11.535], ["Er", 11.715, 11.915], ["ging", 11.915, 12.225], ["in", 12.225, 12.425], ["ein", 12.425, 12.68], ["anderes", 12.68, 13.155], ["Zimmer.", 13.155, 13.63]]}, {"id": "b2", "scene": 2, "text": "Dann hat sie nur noch gefragt: Hörst du mir zu? Er sagte: Mhm.", "start": 14.380000000000003, "end": 18.48, "words": [["Dann", 14.38, 14.69], ["hat", 14.69, 14.945], ["sie", 14.945, 15.2], ["nur", 15.2, 15.455], ["noch", 15.455, 15.765], ["gefragt:", 15.765, 16.295], ["Hörst", 16.295, 16.66], ["du", 16.66, 16.86], ["mir", 16.86, 17.115], ["zu?", 17.115, 17.37], ["Er", 17.37, 17.57], ["sagte:", 17.57, 17.99], ["Mhm.", 17.99, 18.3]]}, {"id": "b3", "scene": 2, "text": "Heute sagt sie: Passt. Und er denkt: Endlich ist sie nicht mehr so schwierig.", "start": 19.05, "end": 24.189999999999994, "words": [["Heute", 19.05, 19.415], ["sagt", 19.415, 19.725], ["sie:", 19.725, 20.035], ["Passt.", 20.035, 20.455], ["Und", 20.635, 20.89], ["er", 20.89, 21.09], ["denkt:", 21.09, 21.51], ["Endlich", 21.51, 21.985], ["ist", 21.985, 22.24], ["sie", 22.24, 22.495], ["nicht", 22.495, 22.86], ["mehr", 22.86, 23.17], ["so", 23.17, 23.37], ["schwierig.", 23.37, 24.01]]}, {"id": "b4", "scene": 2, "text": "Er hört nicht, wie leise sie die Haustür zumacht.", "start": 25.409999999999993, "end": 28.65499999999999, "words": [["Er", 25.41, 25.61], ["hört", 25.61, 25.92], ["nicht,", 25.92, 26.34], ["wie", 26.34, 26.595], ["leise", 26.595, 26.96], ["sie", 26.96, 27.215], ["die", 27.215, 27.47], ["Haustür", 27.47, 27.945], ["zumacht.", 27.945, 28.475]]}, {"id": "d1", "scene": 3, "text": "Du schreibst: Ok. Mit Punkt. Und wartest, ob er es merkt.", "start": 29.87499999999999, "end": 33.99, "words": [["Du", 29.875, 30.075], ["schreibst:", 30.075, 30.715], ["Ok.", 30.715, 30.97], ["Mit", 31.15, 31.405], ["Punkt.", 31.405, 31.825], ["Und", 32.005, 32.26], ["wartest,", 32.26, 32.79], ["ob", 32.79, 32.99], ["er", 32.99, 33.19], ["es", 33.19, 33.39], ["merkt.", 33.39, 33.81]]}, {"id": "d2", "scene": 3, "text": "Als Kind hast du im Schrank geweint. Damit es keinen stört.", "start": 34.56, "end": 38.605000000000025, "words": [["Als", 34.56, 34.815], ["Kind", 34.815, 35.125], ["hast", 35.125, 35.435], ["du", 35.435, 35.635], ["im", 35.635, 35.835], ["Schrank", 35.835, 36.31], ["geweint.", 36.31, 36.84], ["Damit", 37.02, 37.385], ["es", 37.385, 37.585], ["keinen", 37.585, 38.005], ["stört.", 38.005, 38.425]]}, {"id": "g1", "scene": 4, "text": "Das ist Schweigen als Schutz. Laut hat nie jemand zugehört.", "start": 39.425000000000026, "end": 43.435000000000045, "words": [["Das", 39.425, 39.68], ["ist", 39.68, 39.935], ["Schweigen", 39.935, 40.52], ["als", 40.52, 40.775], ["Schutz.", 40.775, 41.25], ["Laut", 41.43, 41.74], ["hat", 41.74, 41.995], ["nie", 41.995, 42.25], ["jemand", 42.25, 42.67], ["zugehört.", 42.67, 43.255]]}, {"id": "e1", "scene": 5, "text": "Eigentlich schweigst du nicht, weil nichts ist. Es ist zu viel.", "start": 44.155000000000044, "end": 48.420000000000066, "words": [["Eigentlich", 44.155, 44.795], ["schweigst", 44.795, 45.38], ["du", 45.38, 45.58], ["nicht,", 45.58, 46.0], ["weil", 46.0, 46.31], ["nichts", 46.31, 46.73], ["ist.", 46.73, 47.04], ["Es", 47.22, 47.42], ["ist", 47.42, 47.675], ["zu", 47.675, 47.875], ["viel.", 47.875, 48.24]]}, {"id": "k1", "scene": 6, "text": "Wer in deinem Leben ist gerade viel zu leise?", "start": 49.34000000000007, "end": 52.18500000000009, "words": [["Wer", 49.34, 49.595], ["in", 49.595, 49.795], ["deinem", 49.795, 50.215], ["Leben", 50.215, 50.58], ["ist", 50.58, 50.835], ["gerade", 50.835, 51.255], ["viel", 51.255, 51.565], ["zu", 51.565, 51.765], ["leise?", 51.765, 52.185]]}]};
+window.TIMING={
+ "total": 41.737,
+ "segments": [
+  {
+   "id": "h0",
+   "scene": 0,
+   "cap": "Das hast du nie gesagt.",
+   "say": "Das hast du nie gesagt.",
+   "score": 1.0,
+   "asr": "Das hast du nie gesagt.",
+   "emph": [],
+   "start": 0.12,
+   "end": 1.646,
+   "words": [
+    [
+     "Das",
+     0.12,
+     0.26
+    ],
+    [
+     "hast",
+     0.35,
+     0.67
+    ],
+    [
+     "du",
+     0.67,
+     0.86
+    ],
+    [
+     "nie",
+     0.91,
+     1.14
+    ],
+    [
+     "gesagt.",
+     1.15,
+     1.646
+    ]
+   ]
+  },
+  {
+   "id": "h1",
+   "scene": 0,
+   "cap": "Wenn sie verletzt ist, stellt sie die Teller ganz leise hin.",
+   "say": "Wenn sie verletzt ist, stellt sie die Teller ganz leise hin.",
+   "score": 1.0,
+   "asr": "Wenn sie verletzt ist, stellt sie die Teller ganz leise hin.",
+   "emph": [],
+   "start": 2.096,
+   "end": 4.836,
+   "words": [
+    [
+     "Wenn",
+     2.096,
+     2.156
+    ],
+    [
+     "sie",
+     2.166,
+     2.326
+    ],
+    [
+     "verletzt",
+     2.326,
+     2.806
+    ],
+    [
+     "ist,",
+     2.806,
+     2.983
+    ],
+    [
+     "stellt",
+     3.046,
+     3.356
+    ],
+    [
+     "sie",
+     3.366,
+     3.446
+    ],
+    [
+     "die",
+     3.446,
+     3.606
+    ],
+    [
+     "Teller",
+     3.606,
+     4.006
+    ],
+    [
+     "ganz",
+     4.006,
+     4.156
+    ],
+    [
+     "leise",
+     4.246,
+     4.646
+    ],
+    [
+     "hin.",
+     4.646,
+     4.836
+    ]
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "cap": "Früher hat sie geschrien. Hundert Wörter. Er sagte: Beruhig dich mal.",
+   "say": "Früher hat sie geschrien. Hundert Wörter. Er sagte: Beruhig dich mal.",
+   "score": 0.973,
+   "asr": "Früher hat sie geschrien, 100 Wörter, er sagte, beruhig dich mal.",
+   "emph": [],
+   "start": 5.736,
+   "end": 9.921,
+   "words": [
+    [
+     "Früher",
+     5.736,
+     6.126
+    ],
+    [
+     "hat",
+     6.126,
+     6.356
+    ],
+    [
+     "sie",
+     6.366,
+     6.526
+    ],
+    [
+     "geschrien.",
+     6.526,
+     6.956
+    ],
+    [
+     "Hundert",
+     7.286,
+     7.476
+    ],
+    [
+     "Wörter.",
+     7.566,
+     7.983
+    ],
+    [
+     "Er",
+     8.126,
+     8.316
+    ],
+    [
+     "sagte:",
+     8.366,
+     8.692
+    ],
+    [
+     "Beruhig",
+     8.926,
+     9.396
+    ],
+    [
+     "dich",
+     9.406,
+     9.646
+    ],
+    [
+     "mal.",
+     9.646,
+     9.921
+    ]
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "cap": "Heute sagt sie: Passt. Und er denkt: Endlich ist sie nicht mehr so schwierig.",
+   "say": "Heute sagt sie: Passt. Und er denkt: Endlich ist sie nicht mehr so schwierig.",
+   "score": 1.0,
+   "asr": "Heute sagt sie, passt, und er denkt, endlich ist sie nicht mehr so schwierig.",
+   "emph": [],
+   "start": 10.571,
+   "end": 15.188,
+   "words": [
+    [
+     "Heute",
+     10.571,
+     10.871
+    ],
+    [
+     "sagt",
+     10.881,
+     11.111
+    ],
+    [
+     "sie:",
+     11.201,
+     11.378
+    ],
+    [
+     "Passt.",
+     11.601,
+     11.991
+    ],
+    [
+     "Und",
+     12.241,
+     12.401
+    ],
+    [
+     "er",
+     12.401,
+     12.551
+    ],
+    [
+     "denkt:",
+     12.561,
+     12.951
+    ],
+    [
+     "Endlich",
+     13.121,
+     13.601
+    ],
+    [
+     "ist",
+     13.601,
+     13.884
+    ],
+    [
+     "sie",
+     13.921,
+     14.081
+    ],
+    [
+     "nicht",
+     14.081,
+     14.321
+    ],
+    [
+     "mehr",
+     14.321,
+     14.481
+    ],
+    [
+     "so",
+     14.481,
+     14.631
+    ],
+    [
+     "schwierig.",
+     14.641,
+     15.151
+    ]
+   ]
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "cap": "Er hört nicht, wie leise sie die Haustür zumacht.",
+   "say": "Er hört nicht, wie leise sie die Haustür zumacht.",
+   "score": 1.0,
+   "asr": "Er hört nicht, wie leise sie die Haustür zumacht.",
+   "emph": [],
+   "start": 16.288,
+   "end": 18.913,
+   "words": [
+    [
+     "Er",
+     16.288,
+     16.348
+    ],
+    [
+     "hört",
+     16.358,
+     16.758
+    ],
+    [
+     "nicht,",
+     16.758,
+     16.956
+    ],
+    [
+     "wie",
+     16.998,
+     17.158
+    ],
+    [
+     "leise",
+     17.158,
+     17.558
+    ],
+    [
+     "sie",
+     17.558,
+     17.718
+    ],
+    [
+     "die",
+     17.718,
+     17.798
+    ],
+    [
+     "Haustür",
+     17.798,
+     18.308
+    ],
+    [
+     "zumacht.",
+     18.358,
+     18.908
+    ]
+   ]
+  },
+  {
+   "id": "d1",
+   "scene": 3,
+   "cap": "Du schreibst: Ok. Mit Punkt. Und wartest, ob er es merkt.",
+   "say": "Du schreibst: Ok. Mit Punkt. Und wartest, ob er es merkt.",
+   "score": 0.977,
+   "asr": "Du schreibst okay, mit Punkt, und wartest, ob er es merkt.",
+   "emph": [],
+   "start": 20.213,
+   "end": 25.048,
+   "words": [
+    [
+     "Du",
+     20.213,
+     20.273
+    ],
+    [
+     "schreibst:",
+     20.363,
+     21.233
+    ],
+    [
+     "Ok.",
+     21.323,
+     21.713
+    ],
+    [
+     "Mit",
+     22.123,
+     22.406
+    ],
+    [
+     "Punkt.",
+     22.443,
+     22.793
+    ],
+    [
+     "Und",
+     23.083,
+     23.313
+    ],
+    [
+     "wartest,",
+     23.323,
+     23.82
+    ],
+    [
+     "ob",
+     23.963,
+     24.153
+    ],
+    [
+     "er",
+     24.203,
+     24.353
+    ],
+    [
+     "es",
+     24.363,
+     24.593
+    ],
+    [
+     "merkt.",
+     24.683,
+     25.033
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 4,
+   "cap": "Eigentlich schweigst du nicht, weil nichts ist. Es ist zu viel.",
+   "say": "Eigentlich schweigst du nicht, weil nichts ist. Es ist zu viel.",
+   "score": 1.0,
+   "asr": "Eigentlich schweigst du nicht, weil nichts ist, es ist zu viel.",
+   "emph": [],
+   "start": 25.698,
+   "end": 29.454,
+   "words": [
+    [
+     "Eigentlich",
+     25.698,
+     26.088
+    ],
+    [
+     "schweigst",
+     26.088,
+     26.648
+    ],
+    [
+     "du",
+     26.648,
+     26.838
+    ],
+    [
+     "nicht,",
+     26.888,
+     27.086
+    ],
+    [
+     "weil",
+     27.128,
+     27.368
+    ],
+    [
+     "nichts",
+     27.368,
+     27.598
+    ],
+    [
+     "ist.",
+     27.688,
+     27.971
+    ],
+    [
+     "Es",
+     28.248,
+     28.478
+    ],
+    [
+     "ist",
+     28.568,
+     28.851
+    ],
+    [
+     "zu",
+     28.888,
+     29.078
+    ],
+    [
+     "viel.",
+     29.128,
+     29.438
+    ]
+   ]
+  },
+  {
+   "id": "g1",
+   "scene": 5,
+   "cap": "Das ist Schweigen als Schutz. Laut hat nie jemand zugehört.",
+   "say": "Das ist Schweigen als Schutz. Laut hat nie jemand zugehört.",
+   "score": 1.0,
+   "asr": "Das ist Schweigen als Schutz, laut hat nie jemand zugehört.",
+   "emph": [],
+   "start": 30.454,
+   "end": 34.336,
+   "words": [
+    [
+     "Das",
+     30.454,
+     30.727
+    ],
+    [
+     "ist",
+     30.764,
+     30.994
+    ],
+    [
+     "Schweigen",
+     31.004,
+     31.644
+    ],
+    [
+     "als",
+     31.644,
+     31.874
+    ],
+    [
+     "Schutz.",
+     31.884,
+     32.194
+    ],
+    [
+     "Laut",
+     32.524,
+     32.914
+    ],
+    [
+     "hat",
+     32.924,
+     33.154
+    ],
+    [
+     "nie",
+     33.164,
+     33.324
+    ],
+    [
+     "jemand",
+     33.324,
+     33.724
+    ],
+    [
+     "zugehört.",
+     33.724,
+     34.336
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "scene": 6,
+   "cap": "Bist du die, die leise wird? Oder der, der denkt: Endlich Ruhe?",
+   "say": "Bist du die, die leise wird? Oder der, der denkt: Endlich Ruhe?",
+   "score": 1.0,
+   "asr": "Bist du die, die leise wird, oder der, der denkt, endlich Ruhe?",
+   "emph": [],
+   "start": 35.136,
+   "end": 39.137,
+   "words": [
+    [
+     "Bist",
+     35.136,
+     35.366
+    ],
+    [
+     "du",
+     35.366,
+     35.516
+    ],
+    [
+     "die,",
+     35.526,
+     35.703
+    ],
+    [
+     "die",
+     35.766,
+     35.926
+    ],
+    [
+     "leise",
+     35.926,
+     36.396
+    ],
+    [
+     "wird?",
+     36.406,
+     36.656
+    ],
+    [
+     "Oder",
+     36.806,
+     37.046
+    ],
+    [
+     "der,",
+     37.046,
+     37.276
+    ],
+    [
+     "der",
+     37.366,
+     37.596
+    ],
+    [
+     "denkt:",
+     37.606,
+     37.916
+    ],
+    [
+     "Endlich",
+     38.166,
+     38.646
+    ],
+    [
+     "Ruhe?",
+     38.646,
+     39.116
+    ]
+   ]
+  }
+ ]
+};

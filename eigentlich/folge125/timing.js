@@ -1,1 +1,602 @@
-window.TIMING={"total": 52.88000000000008, "segments": [{"id": "h1", "scene": 0, "text": "Elf Leute hat er nachts gerettet. Heute ruft er an. Keiner geht ran.", "start": 0.1, "end": 4.890000000000001, "words": [["Elf", 0.1, 0.355], ["Leute", 0.355, 0.72], ["hat", 0.72, 0.975], ["er", 0.975, 1.175], ["nachts", 1.175, 1.595], ["gerettet.", 1.595, 2.18], ["Heute", 2.36, 2.725], ["ruft", 2.725, 3.035], ["er", 3.035, 3.235], ["an.", 3.235, 3.49], ["Keiner", 3.67, 4.09], ["geht", 4.09, 4.4], ["ran.", 4.4, 4.71]]}, {"id": "a1", "scene": 1, "text": "Der Erste rief um zwei Uhr an. Liebeskummer. Ben fuhr sofort los.", "start": 5.61, "end": 10.200000000000001, "words": [["Der", 5.61, 5.865], ["Erste", 5.865, 6.23], ["rief", 6.23, 6.54], ["um", 6.54, 6.74], ["zwei", 6.74, 7.05], ["Uhr", 7.05, 7.305], ["an.", 7.305, 7.56], ["Liebeskummer.", 7.74, 8.545], ["Ben", 8.725, 8.98], ["fuhr", 8.98, 9.29], ["sofort", 9.29, 9.71], ["los.", 9.71, 10.02]]}, {"id": "b1", "scene": 2, "text": "Die Vierte brauchte Geld. Der Siebte brauchte ein Sofa.", "start": 10.770000000000001, "end": 14.525000000000002, "words": [["Die", 10.77, 11.025], ["Vierte", 11.025, 11.445], ["brauchte", 11.445, 11.975], ["Geld.", 11.975, 12.34], ["Der", 12.52, 12.775], ["Siebte", 12.775, 13.195], ["brauchte", 13.195, 13.725], ["ein", 13.725, 13.98], ["Sofa.", 13.98, 14.345]]}, {"id": "b2", "scene": 2, "text": "Alle sagten: Du bist der Einzige, den ich anrufen kann.", "start": 15.095000000000002, "end": 18.705, "words": [["Alle", 15.095, 15.405], ["sagten:", 15.405, 15.88], ["Du", 15.88, 16.08], ["bist", 16.08, 16.39], ["der", 16.39, 16.645], ["Einzige,", 16.645, 17.175], ["den", 17.175, 17.43], ["ich", 17.43, 17.685], ["anrufen", 17.685, 18.16], ["kann.", 18.16, 18.525]]}, {"id": "b3", "scene": 2, "text": "Dann stirbt sein Vater. Er wählt die erste Nummer. Mailbox.", "start": 19.275, "end": 23.464999999999996, "words": [["Dann", 19.275, 19.585], ["stirbt", 19.585, 20.005], ["sein", 20.005, 20.315], ["Vater.", 20.315, 20.735], ["Er", 20.915, 21.115], ["wählt", 21.115, 21.48], ["die", 21.48, 21.735], ["erste", 21.735, 22.1], ["Nummer.", 22.1, 22.575], ["Mailbox.", 22.755, 23.285]]}, {"id": "b4", "scene": 2, "text": "Elf Nummern. Einer schreibt: Oje. Melde mich morgen!", "start": 24.284999999999997, "end": 27.839999999999993, "words": [["Elf", 24.285, 24.54], ["Nummern.", 24.54, 25.07], ["Einer", 25.25, 25.615], ["schreibt:", 25.615, 26.2], ["Oje.", 26.2, 26.51], ["Melde", 26.69, 27.055], ["mich", 27.055, 27.365], ["morgen!", 27.365, 27.84]]}, {"id": "c1", "scene": 3, "text": "Er hat ihnen nie gesagt, dass er auch mal leer ist.", "start": 28.75999999999999, "end": 32.18499999999998, "words": [["Er", 28.76, 28.96], ["hat", 28.96, 29.215], ["ihnen", 29.215, 29.58], ["nie", 29.58, 29.835], ["gesagt,", 29.835, 30.31], ["dass", 30.31, 30.62], ["er", 30.62, 30.82], ["auch", 30.82, 31.13], ["mal", 31.13, 31.385], ["leer", 31.385, 31.695], ["ist.", 31.695, 32.005]]}, {"id": "d1", "scene": 4, "text": "Schon als Kind hat er Mama gefragt, wie ihr Tag war. Nie andersrum.", "start": 32.75499999999998, "end": 37.31000000000001, "words": [["Schon", 32.755, 33.12], ["als", 33.12, 33.375], ["Kind", 33.375, 33.685], ["hat", 33.685, 33.94], ["er", 33.94, 34.14], ["Mama", 34.14, 34.45], ["gefragt,", 34.45, 34.98], ["wie", 34.98, 35.235], ["ihr", 35.235, 35.49], ["Tag", 35.49, 35.745], ["war.", 35.745, 36.055], ["Nie", 36.235, 36.49], ["andersrum.", 36.49, 37.13]]}, {"id": "g1", "scene": 5, "text": "Das ist einseitige Hilfe. Er war kein Freund. Er war eine Tankstelle.", "start": 37.88000000000001, "end": 42.69000000000003, "words": [["Das", 37.88, 38.135], ["ist", 38.135, 38.39], ["einseitige", 38.39, 39.03], ["Hilfe.", 39.03, 39.45], ["Er", 39.63, 39.83], ["war", 39.83, 40.085], ["kein", 40.085, 40.395], ["Freund.", 40.395, 40.87], ["Er", 41.05, 41.25], ["war", 41.25, 41.505], ["eine", 41.505, 41.815], ["Tankstelle.", 41.815, 42.51]]}, {"id": "e1", "scene": 6, "text": "Eigentlich warst du nie allein. Du hast nur nie gesagt, dass du leer bist.", "start": 43.41000000000003, "end": 48.38500000000006, "words": [["Eigentlich", 43.41, 44.05], ["warst", 44.05, 44.415], ["du", 44.415, 44.615], ["nie", 44.615, 44.87], ["allein.", 44.87, 45.345], ["Du", 45.525, 45.725], ["hast", 45.725, 46.035], ["nur", 46.035, 46.29], ["nie", 46.29, 46.545], ["gesagt,", 46.545, 47.02], ["dass", 47.02, 47.33], ["du", 47.33, 47.53], ["leer", 47.53, 47.84], ["bist.", 47.84, 48.205]]}, {"id": "k1", "scene": 7, "text": "Wen könntest du heute Nacht um drei anrufen?", "start": 49.10500000000006, "end": 51.86000000000008, "words": [["Wen", 49.105, 49.36], ["könntest", 49.36, 49.89], ["du", 49.89, 50.09], ["heute", 50.09, 50.455], ["Nacht", 50.455, 50.82], ["um", 50.82, 51.02], ["drei", 51.02, 51.33], ["anrufen?", 51.33, 51.86]]}]};
+window.TIMING={
+ "total": 40.8,
+ "segments": [
+  {
+   "id": "h0",
+   "scene": 0,
+   "cap": "Das hast du nie gesagt.",
+   "say": "Das hast du nie gesagt.",
+   "score": 1.0,
+   "asr": "Das hast du nie gesagt.",
+   "emph": [],
+   "start": 0.12,
+   "end": 1.646,
+   "words": [
+    [
+     "Das",
+     0.12,
+     0.26
+    ],
+    [
+     "hast",
+     0.35,
+     0.67
+    ],
+    [
+     "du",
+     0.67,
+     0.86
+    ],
+    [
+     "nie",
+     0.91,
+     1.14
+    ],
+    [
+     "gesagt.",
+     1.15,
+     1.646
+    ]
+   ]
+  },
+  {
+   "id": "h1",
+   "scene": 0,
+   "cap": "Elf Leute hat er nachts gerettet. Heute ruft er an. Keiner geht ran.",
+   "say": "Elf Leute hat er nachts gerettet. Heute ruft er an. Keiner geht ran.",
+   "score": 1.0,
+   "asr": "Elf Leute hat er nachts gerettet, heute ruft er an, keiner geht ran.",
+   "emph": [],
+   "start": 2.096,
+   "end": 6.373,
+   "words": [
+    [
+     "Elf",
+     2.096,
+     2.316
+    ],
+    [
+     "Leute",
+     2.406,
+     2.726
+    ],
+    [
+     "hat",
+     2.726,
+     2.956
+    ],
+    [
+     "er",
+     2.966,
+     3.116
+    ],
+    [
+     "nachts",
+     3.126,
+     3.356
+    ],
+    [
+     "gerettet.",
+     3.446,
+     3.916
+    ],
+    [
+     "Heute",
+     4.086,
+     4.406
+    ],
+    [
+     "ruft",
+     4.406,
+     4.716
+    ],
+    [
+     "er",
+     4.726,
+     4.876
+    ],
+    [
+     "an.",
+     4.886,
+     5.036
+    ],
+    [
+     "Keiner",
+     5.286,
+     5.686
+    ],
+    [
+     "geht",
+     5.686,
+     6.036
+    ],
+    [
+     "ran.",
+     6.086,
+     6.369
+    ]
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "cap": "Der Erste rief um zwei Uhr an. Liebeskummer. Ben fuhr sofort los.",
+   "say": "Der Erste rief um zwei Uhr an. Liebeskummer. Ben fuhr sofort los.",
+   "score": 1.0,
+   "asr": "Der erste rief um zwei Uhr an, Liebeskummer, Ben fuhr sofort los.",
+   "emph": [],
+   "start": 7.173,
+   "end": 11.909,
+   "words": [
+    [
+     "Der",
+     7.173,
+     7.243
+    ],
+    [
+     "Erste",
+     7.243,
+     7.633
+    ],
+    [
+     "rief",
+     7.643,
+     8.033
+    ],
+    [
+     "um",
+     8.043,
+     8.193
+    ],
+    [
+     "zwei",
+     8.203,
+     8.433
+    ],
+    [
+     "Uhr",
+     8.523,
+     8.833
+    ],
+    [
+     "an.",
+     8.843,
+     8.993
+    ],
+    [
+     "Liebeskummer.",
+     9.163,
+     10.14
+    ],
+    [
+     "Ben",
+     10.363,
+     10.646
+    ],
+    [
+     "fuhr",
+     10.683,
+     10.993
+    ],
+    [
+     "sofort",
+     11.003,
+     11.553
+    ],
+    [
+     "los.",
+     11.563,
+     11.846
+    ]
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "cap": "Alle sagten: Du bist der Einzige, den ich anrufen kann.",
+   "say": "Alle sagten: Du bist der Einzige, den ich anrufen kann.",
+   "score": 1.0,
+   "asr": "Alle sagten, du bist der Einzige, den ich anrufen kann.",
+   "emph": [],
+   "start": 12.559,
+   "end": 15.606,
+   "words": [
+    [
+     "Alle",
+     12.559,
+     12.739
+    ],
+    [
+     "sagten:",
+     12.789,
+     13.259
+    ],
+    [
+     "Du",
+     13.429,
+     13.579
+    ],
+    [
+     "bist",
+     13.589,
+     13.829
+    ],
+    [
+     "der",
+     13.829,
+     13.989
+    ],
+    [
+     "Einzige,",
+     13.989,
+     14.406
+    ],
+    [
+     "den",
+     14.469,
+     14.699
+    ],
+    [
+     "ich",
+     14.709,
+     14.869
+    ],
+    [
+     "anrufen",
+     14.869,
+     15.429
+    ],
+    [
+     "kann.",
+     15.429,
+     15.607
+    ]
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "cap": "Dann stirbt sein Vater. Er wählt die erste Nummer. Mailbox.",
+   "say": "Dann stirbt sein Vater. Er wählt die erste Nummer. Mailbox.",
+   "score": 1.0,
+   "asr": "Dann stirbt sein Vater. Er wählt die erste Nummer, Mailbox.",
+   "emph": [],
+   "start": 16.056,
+   "end": 19.519,
+   "words": [
+    [
+     "Dann",
+     16.056,
+     16.206
+    ],
+    [
+     "stirbt",
+     16.206,
+     16.676
+    ],
+    [
+     "sein",
+     16.686,
+     16.846
+    ],
+    [
+     "Vater.",
+     16.846,
+     17.196
+    ],
+    [
+     "Er",
+     17.326,
+     17.476
+    ],
+    [
+     "wählt",
+     17.486,
+     17.806
+    ],
+    [
+     "die",
+     17.806,
+     17.966
+    ],
+    [
+     "erste",
+     17.966,
+     18.206
+    ],
+    [
+     "Nummer.",
+     18.206,
+     18.543
+    ],
+    [
+     "Mailbox.",
+     18.686,
+     19.396
+    ]
+   ]
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "cap": "Elf Nummern. Einer schreibt: Oje. Melde mich morgen!",
+   "say": "Elf Nummern. Einer schreibt: Oje. Melde mich morgen!",
+   "score": 1.0,
+   "asr": "Elf Nummern. Einer schreibt, oje, melde mich morgen.",
+   "emph": [],
+   "start": 20.219,
+   "end": 23.837,
+   "words": [
+    [
+     "Elf",
+     20.219,
+     20.359
+    ],
+    [
+     "Nummern.",
+     20.529,
+     20.919
+    ],
+    [
+     "Einer",
+     21.089,
+     21.409
+    ],
+    [
+     "schreibt:",
+     21.409,
+     21.826
+    ],
+    [
+     "Oje.",
+     22.049,
+     22.479
+    ],
+    [
+     "Melde",
+     22.769,
+     23.199
+    ],
+    [
+     "mich",
+     23.249,
+     23.409
+    ],
+    [
+     "morgen!",
+     23.409,
+     23.838
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 3,
+   "cap": "Eigentlich warst du nie allein. Du hast nur nie gesagt, dass du leer bist.",
+   "say": "Eigentlich warst du nie allein. Du hast nur nie gesagt, dass du leer bist.",
+   "score": 0.983,
+   "asr": "Eigentlich warst du nie allein. Du hast nun nie gesagt, dass du leer bist.",
+   "emph": [],
+   "start": 24.837,
+   "end": 28.329,
+   "words": [
+    [
+     "Eigentlich",
+     24.837,
+     25.227
+    ],
+    [
+     "warst",
+     25.227,
+     25.457
+    ],
+    [
+     "du",
+     25.467,
+     25.617
+    ],
+    [
+     "nie",
+     25.627,
+     25.787
+    ],
+    [
+     "allein.",
+     25.787,
+     26.177
+    ],
+    [
+     "Du",
+     26.347,
+     26.497
+    ],
+    [
+     "hast",
+     26.507,
+     26.747
+    ],
+    [
+     "nur",
+     26.747,
+     26.897
+    ],
+    [
+     "nie",
+     26.907,
+     27.067
+    ],
+    [
+     "gesagt,",
+     27.067,
+     27.297
+    ],
+    [
+     "dass",
+     27.387,
+     27.547
+    ],
+    [
+     "du",
+     27.547,
+     27.697
+    ],
+    [
+     "leer",
+     27.707,
+     28.017
+    ],
+    [
+     "bist.",
+     28.027,
+     28.329
+    ]
+   ]
+  },
+  {
+   "id": "g1",
+   "scene": 4,
+   "cap": "Das ist einseitige Hilfe. Er war kein Freund. Er war eine Tankstelle.",
+   "say": "Das ist einseitige Hilfe. Er war kein Freund. Er war eine Tankstelle.",
+   "score": 1.0,
+   "asr": "Das ist einseitige Hilfe, er war kein Freund, er war eine Tankstelle.",
+   "emph": [],
+   "start": 29.129,
+   "end": 33.444,
+   "words": [
+    [
+     "Das",
+     29.129,
+     29.322
+    ],
+    [
+     "ist",
+     29.439,
+     29.669
+    ],
+    [
+     "einseitige",
+     29.679,
+     30.479
+    ],
+    [
+     "Hilfe.",
+     30.479,
+     30.789
+    ],
+    [
+     "Er",
+     31.039,
+     31.189
+    ],
+    [
+     "war",
+     31.199,
+     31.359
+    ],
+    [
+     "kein",
+     31.359,
+     31.589
+    ],
+    [
+     "Freund.",
+     31.599,
+     32.016
+    ],
+    [
+     "Er",
+     32.159,
+     32.309
+    ],
+    [
+     "war",
+     32.319,
+     32.479
+    ],
+    [
+     "eine",
+     32.479,
+     32.719
+    ],
+    [
+     "Tankstelle.",
+     32.719,
+     33.444
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "scene": 5,
+   "cap": "Bist du der, der immer losfährt? Oder schreibst du: Melde mich morgen?",
+   "say": "Bist du der, der immer losfährt? Oder schreibst du: Melde mich morgen?",
+   "score": 1.0,
+   "asr": "Bist du der, der immer losfährt, oder schreibst du, melde mich morgen?",
+   "emph": [],
+   "start": 34.244,
+   "end": 38.2,
+   "words": [
+    [
+     "Bist",
+     34.244,
+     34.394
+    ],
+    [
+     "du",
+     34.394,
+     34.544
+    ],
+    [
+     "der,",
+     34.554,
+     34.731
+    ],
+    [
+     "der",
+     34.794,
+     34.954
+    ],
+    [
+     "immer",
+     34.954,
+     35.194
+    ],
+    [
+     "losfährt?",
+     35.194,
+     35.824
+    ],
+    [
+     "Oder",
+     35.914,
+     36.154
+    ],
+    [
+     "schreibst",
+     36.154,
+     36.624
+    ],
+    [
+     "du:",
+     36.634,
+     36.784
+    ],
+    [
+     "Melde",
+     37.034,
+     37.464
+    ],
+    [
+     "mich",
+     37.514,
+     37.754
+    ],
+    [
+     "morgen?",
+     37.754,
+     38.197
+    ]
+   ]
+  }
+ ]
+};

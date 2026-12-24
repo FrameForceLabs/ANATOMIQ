@@ -1,1 +1,610 @@
-window.TIMING={"total": 51.315000000000076, "segments": [{"id": "h1", "scene": 0, "text": "Sechs Geburtstage. Ihr Stück wird jedes Jahr kleiner. Und sie bedankt sich.", "start": 0.1, "end": 5.239999999999999, "words": [["Sechs", 0.1, 0.465], ["Geburtstage.", 0.465, 1.215], ["Ihr", 1.395, 1.65], ["Stück", 1.65, 2.015], ["wird", 2.015, 2.325], ["jedes", 2.325, 2.69], ["Jahr", 2.69, 3.0], ["kleiner.", 3.0, 3.53], ["Und", 3.71, 3.965], ["sie", 3.965, 4.22], ["bedankt", 4.22, 4.695], ["sich.", 4.695, 5.06]]}, {"id": "a1", "scene": 1, "text": "Jahr eins. Ihr Bruder will ein großes Stück. Sie sagt: Nimm meins.", "start": 5.859999999999999, "end": 10.504999999999999, "words": [["Jahr", 5.86, 6.17], ["eins.", 6.17, 6.535], ["Ihr", 6.715, 6.97], ["Bruder", 6.97, 7.39], ["will", 7.39, 7.7], ["ein", 7.7, 7.955], ["großes", 7.955, 8.375], ["Stück.", 8.375, 8.795], ["Sie", 8.975, 9.23], ["sagt:", 9.23, 9.595], ["Nimm", 9.595, 9.905], ["meins.", 9.905, 10.325]]}, {"id": "b1", "scene": 2, "text": "Jahr drei. Sie schneidet. Alle groß, ihres schmal.", "start": 11.075, "end": 14.700000000000001, "words": [["Jahr", 11.075, 11.385], ["drei.", 11.385, 11.75], ["Sie", 11.93, 12.185], ["schneidet.", 12.185, 12.825], ["Alle", 13.005, 13.315], ["groß,", 13.315, 13.68], ["ihres", 13.68, 14.045], ["schmal.", 14.045, 14.52]]}, {"id": "b2", "scene": 2, "text": "Jahr fünf. Für sie bleibt das Stück, das runtergefallen ist.", "start": 15.270000000000001, "end": 19.334999999999997, "words": [["Jahr", 15.27, 15.58], ["fünf.", 15.58, 15.945], ["Für", 16.125, 16.38], ["sie", 16.38, 16.635], ["bleibt", 16.635, 17.055], ["das", 17.055, 17.31], ["Stück,", 17.31, 17.73], ["das", 17.73, 17.985], ["runtergefallen", 17.985, 18.845], ["ist.", 18.845, 19.155]]}, {"id": "b3", "scene": 2, "text": "Jahr sechs. Auf ihrem Teller liegt ein Krümel. Sie strahlt.", "start": 19.904999999999998, "end": 24.094999999999995, "words": [["Jahr", 19.905, 20.215], ["sechs.", 20.215, 20.635], ["Auf", 20.815, 21.07], ["ihrem", 21.07, 21.435], ["Teller", 21.435, 21.855], ["liegt", 21.855, 22.22], ["ein", 22.22, 22.475], ["Krümel.", 22.475, 22.95], ["Sie", 23.13, 23.385], ["strahlt.", 23.385, 23.915]]}, {"id": "b4", "scene": 2, "text": "Unter dem Tisch zittert ihre Hand.", "start": 24.914999999999996, "end": 27.22999999999999, "words": [["Unter", 24.915, 25.28], ["dem", 25.28, 25.535], ["Tisch", 25.535, 25.9], ["zittert", 25.9, 26.375], ["ihre", 26.375, 26.685], ["Hand.", 26.685, 27.05]]}, {"id": "d1", "scene": 3, "text": "Früher war Papa freundlich, solange sie nichts wollte.", "start": 28.14999999999999, "end": 31.634999999999994, "words": [["Früher", 28.15, 28.57], ["war", 28.57, 28.825], ["Papa", 28.825, 29.135], ["freundlich,", 29.135, 29.83], ["solange", 29.83, 30.305], ["sie", 30.305, 30.56], ["nichts", 30.56, 30.98], ["wollte.", 30.98, 31.455]]}, {"id": "d2", "scene": 3, "text": "Im Bett schläft sie an der Kante. Im Büro verschenkt sie ihre Idee.", "start": 32.20499999999999, "end": 36.76000000000002, "words": [["Im", 32.205, 32.405], ["Bett", 32.405, 32.715], ["schläft", 32.715, 33.19], ["sie", 33.19, 33.445], ["an", 33.445, 33.645], ["der", 33.645, 33.9], ["Kante.", 33.9, 34.32], ["Im", 34.5, 34.7], ["Büro", 34.7, 35.01], ["verschenkt", 35.01, 35.65], ["sie", 35.65, 35.905], ["ihre", 35.905, 36.215], ["Idee.", 36.215, 36.58]]}, {"id": "g1", "scene": 4, "text": "Das nennt man Fawn Response. Nett sein, damit nichts passiert.", "start": 37.33000000000002, "end": 41.50500000000004, "words": [["Das", 37.33, 37.585], ["nennt", 37.585, 37.95], ["man", 37.95, 38.205], ["Fawn", 38.205, 38.515], ["Response.", 38.515, 39.1], ["Nett", 39.28, 39.59], ["sein,", 39.59, 39.955], ["damit", 39.955, 40.32], ["nichts", 40.32, 40.74], ["passiert.", 40.74, 41.325]]}, {"id": "e1", "scene": 5, "text": "Eigentlich bist du nicht bescheiden. Du hältst nur alle bei Laune.", "start": 42.22500000000004, "end": 46.65500000000006, "words": [["Eigentlich", 42.225, 42.865], ["bist", 42.865, 43.175], ["du", 43.175, 43.375], ["nicht", 43.375, 43.74], ["bescheiden.", 43.74, 44.435], ["Du", 44.615, 44.815], ["hältst", 44.815, 45.235], ["nur", 45.235, 45.49], ["alle", 45.49, 45.8], ["bei", 45.8, 46.055], ["Laune.", 46.055, 46.475]]}, {"id": "k1", "scene": 6, "text": "Wann hast du zuletzt das größte Stück genommen?", "start": 47.37500000000006, "end": 50.29500000000007, "words": [["Wann", 47.375, 47.685], ["hast", 47.685, 47.995], ["du", 47.995, 48.195], ["zuletzt", 48.195, 48.67], ["das", 48.67, 48.925], ["größte", 48.925, 49.345], ["Stück", 49.345, 49.71], ["genommen?", 49.71, 50.295]]}]};
+window.TIMING={
+ "total": 43.668,
+ "segments": [
+  {
+   "id": "h0",
+   "scene": 0,
+   "cap": "Das hast du nie gesagt.",
+   "say": "Das hast du nie gesagt.",
+   "score": 1.0,
+   "asr": "Das hast du nie gesagt.",
+   "emph": [],
+   "start": 0.12,
+   "end": 1.646,
+   "words": [
+    [
+     "Das",
+     0.12,
+     0.26
+    ],
+    [
+     "hast",
+     0.35,
+     0.67
+    ],
+    [
+     "du",
+     0.67,
+     0.86
+    ],
+    [
+     "nie",
+     0.91,
+     1.14
+    ],
+    [
+     "gesagt.",
+     1.15,
+     1.646
+    ]
+   ]
+  },
+  {
+   "id": "h1",
+   "scene": 0,
+   "cap": "Sechs Geburtstage. Ihr Stück wird jedes Jahr kleiner. Und sie bedankt sich.",
+   "say": "Sechs Geburtstage. Ihr Stück wird jedes Jahr kleiner. Und sie bedankt sich.",
+   "score": 1.0,
+   "asr": "Sechs Geburtstage. Ihr Stück wird jedes Jahr kleiner, und sie bedankt sich.",
+   "emph": [],
+   "start": 2.096,
+   "end": 7.328,
+   "words": [
+    [
+     "Sechs",
+     2.096,
+     2.476
+    ],
+    [
+     "Geburtstage.",
+     2.566,
+     3.476
+    ],
+    [
+     "Ihr",
+     3.766,
+     4.076
+    ],
+    [
+     "Stück",
+     4.086,
+     4.556
+    ],
+    [
+     "wird",
+     4.566,
+     4.806
+    ],
+    [
+     "jedes",
+     4.806,
+     5.126
+    ],
+    [
+     "Jahr",
+     5.126,
+     5.436
+    ],
+    [
+     "kleiner.",
+     5.446,
+     5.936
+    ],
+    [
+     "Und",
+     6.166,
+     6.396
+    ],
+    [
+     "sie",
+     6.406,
+     6.566
+    ],
+    [
+     "bedankt",
+     6.566,
+     7.076
+    ],
+    [
+     "sich.",
+     7.126,
+     7.328
+    ]
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "cap": "Jahr eins. Ihr Bruder will ein großes Stück. Sie sagt: Nimm meins.",
+   "say": "Jahr eins. Ihr Bruder will ein großes Stück. Sie sagt: Nimm meins.",
+   "score": 0.98,
+   "asr": "Ja eins. Ihr Bruder will ein großes Stück. Sie sagt Nimm meins.",
+   "emph": [],
+   "start": 8.028,
+   "end": 12.869,
+   "words": [
+    [
+     "Jahr",
+     8.028,
+     8.288
+    ],
+    [
+     "eins.",
+     8.418,
+     8.648
+    ],
+    [
+     "Ihr",
+     8.978,
+     9.288
+    ],
+    [
+     "Bruder",
+     9.298,
+     9.728
+    ],
+    [
+     "will",
+     9.778,
+     10.018
+    ],
+    [
+     "ein",
+     10.018,
+     10.178
+    ],
+    [
+     "großes",
+     10.178,
+     10.568
+    ],
+    [
+     "Stück.",
+     10.578,
+     10.968
+    ],
+    [
+     "Sie",
+     11.138,
+     11.298
+    ],
+    [
+     "sagt:",
+     11.298,
+     11.608
+    ],
+    [
+     "Nimm",
+     11.858,
+     12.248
+    ],
+    [
+     "meins.",
+     12.338,
+     12.861
+    ]
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "cap": "Jahr fünf. Für sie bleibt das Stück, das runtergefallen ist.",
+   "say": "Jahr fünf. Für sie bleibt das Stück, das runtergefallen ist.",
+   "score": 0.979,
+   "asr": "Ja 5. Für sie bleibt das Stück, das runtergefallen ist.",
+   "emph": [],
+   "start": 13.519,
+   "end": 17.006,
+   "words": [
+    [
+     "Jahr",
+     13.519,
+     13.779
+    ],
+    [
+     "fünf.",
+     14.069,
+     14.319
+    ],
+    [
+     "Für",
+     14.469,
+     14.699
+    ],
+    [
+     "sie",
+     14.709,
+     14.869
+    ],
+    [
+     "bleibt",
+     14.869,
+     15.269
+    ],
+    [
+     "das",
+     15.269,
+     15.429
+    ],
+    [
+     "Stück,",
+     15.429,
+     15.712
+    ],
+    [
+     "das",
+     15.829,
+     15.989
+    ],
+    [
+     "runtergefallen",
+     15.989,
+     16.869
+    ],
+    [
+     "ist.",
+     16.869,
+     17.005
+    ]
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "cap": "Jahr sechs. Auf ihrem Teller liegt ein Krümel. Sie strahlt.",
+   "say": "Jahr sechs. Auf ihrem Teller liegt ein Krümel. Sie strahlt.",
+   "score": 0.978,
+   "asr": "Ja 6. Auf ihrem Teller liegt ein Krümel, sie strahlt.",
+   "emph": [],
+   "start": 17.456,
+   "end": 20.892,
+   "words": [
+    [
+     "Jahr",
+     17.456,
+     17.636
+    ],
+    [
+     "sechs.",
+     17.846,
+     18.108
+    ],
+    [
+     "Auf",
+     18.326,
+     18.476
+    ],
+    [
+     "ihrem",
+     18.486,
+     18.726
+    ],
+    [
+     "Teller",
+     18.726,
+     19.126
+    ],
+    [
+     "liegt",
+     19.126,
+     19.286
+    ],
+    [
+     "ein",
+     19.286,
+     19.446
+    ],
+    [
+     "Krümel.",
+     19.446,
+     19.996
+    ],
+    [
+     "Sie",
+     20.166,
+     20.326
+    ],
+    [
+     "strahlt.",
+     20.326,
+     20.876
+    ]
+   ]
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "cap": "Unter dem Tisch zittert ihre Hand.",
+   "say": "Unter dem Tisch zittert ihre Hand.",
+   "score": 1.0,
+   "asr": "Unter dem Tisch zittert ihre Hand.",
+   "emph": [],
+   "start": 21.592,
+   "end": 23.472,
+   "words": [
+    [
+     "Unter",
+     21.592,
+     21.796
+    ],
+    [
+     "dem",
+     21.822,
+     21.982
+    ],
+    [
+     "Tisch",
+     21.982,
+     22.382
+    ],
+    [
+     "zittert",
+     22.382,
+     22.852
+    ],
+    [
+     "ihre",
+     22.942,
+     23.182
+    ],
+    [
+     "Hand.",
+     23.182,
+     23.472
+    ]
+   ]
+  },
+  {
+   "id": "d1",
+   "scene": 3,
+   "cap": "Früher war Papa freundlich, solange sie nichts wollte.",
+   "say": "Früher war Papa freundlich, solange sie nichts wollte.",
+   "score": 1.0,
+   "asr": "Früher war Papa freundlich, solange sie nichts wollte.",
+   "emph": [],
+   "start": 24.472,
+   "end": 27.663,
+   "words": [
+    [
+     "Früher",
+     24.472,
+     24.862
+    ],
+    [
+     "war",
+     24.862,
+     25.022
+    ],
+    [
+     "Papa",
+     25.022,
+     25.465
+    ],
+    [
+     "freundlich,",
+     25.502,
+     26.092
+    ],
+    [
+     "solange",
+     26.222,
+     26.772
+    ],
+    [
+     "sie",
+     26.782,
+     26.942
+    ],
+    [
+     "nichts",
+     26.942,
+     27.172
+    ],
+    [
+     "wollte.",
+     27.262,
+     27.664
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 4,
+   "cap": "Eigentlich bist du nicht bescheiden. Du hältst nur alle bei Laune.",
+   "say": "Eigentlich bist du nicht bescheiden. Du hältst nur alle bei Laune.",
+   "score": 1.0,
+   "asr": "Eigentlich bist du nicht bescheiden, du hältst nur alle bei Laune.",
+   "emph": [],
+   "start": 28.313,
+   "end": 31.529,
+   "words": [
+    [
+     "Eigentlich",
+     28.313,
+     28.783
+    ],
+    [
+     "bist",
+     28.783,
+     29.023
+    ],
+    [
+     "du",
+     29.023,
+     29.173
+    ],
+    [
+     "nicht",
+     29.183,
+     29.343
+    ],
+    [
+     "bescheiden.",
+     29.343,
+     29.933
+    ],
+    [
+     "Du",
+     30.063,
+     30.143
+    ],
+    [
+     "hältst",
+     30.143,
+     30.543
+    ],
+    [
+     "nur",
+     30.543,
+     30.703
+    ],
+    [
+     "alle",
+     30.703,
+     30.863
+    ],
+    [
+     "bei",
+     30.863,
+     31.093
+    ],
+    [
+     "Laune.",
+     31.103,
+     31.529
+    ]
+   ]
+  },
+  {
+   "id": "g1",
+   "scene": 5,
+   "cap": "Das nennt man Fawn Response. Nett sein, damit nichts passiert.",
+   "say": "Das nennt man Fawn Response. Nett sein, damit nichts passiert.",
+   "score": 1.0,
+   "asr": "Das nennt man Fawn Response. Nett sein, damit nichts passiert.",
+   "emph": [],
+   "start": 32.329,
+   "end": 37.111,
+   "words": [
+    [
+     "Das",
+     32.329,
+     32.469
+    ],
+    [
+     "nennt",
+     32.559,
+     32.869
+    ],
+    [
+     "man",
+     32.959,
+     33.119
+    ],
+    [
+     "Fawn",
+     33.119,
+     33.629
+    ],
+    [
+     "Response.",
+     33.679,
+     34.309
+    ],
+    [
+     "Nett",
+     34.639,
+     35.029
+    ],
+    [
+     "sein,",
+     35.039,
+     35.409
+    ],
+    [
+     "damit",
+     35.679,
+     36.109
+    ],
+    [
+     "nichts",
+     36.159,
+     36.469
+    ],
+    [
+     "passiert.",
+     36.559,
+     37.109
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "scene": 6,
+   "cap": "Nimmst du das kleinste Stück? Oder hast du es nie gemerkt?",
+   "say": "Nimmst du das kleinste Stück? Oder hast du es nie gemerkt?",
+   "score": 1.0,
+   "asr": "Nimmst du das kleinste Stück oder hast du es nie gemerkt?",
+   "emph": [],
+   "start": 37.911,
+   "end": 41.068,
+   "words": [
+    [
+     "Nimmst",
+     37.911,
+     38.221
+    ],
+    [
+     "du",
+     38.221,
+     38.371
+    ],
+    [
+     "das",
+     38.381,
+     38.541
+    ],
+    [
+     "kleinste",
+     38.541,
+     39.181
+    ],
+    [
+     "Stück?",
+     39.181,
+     39.571
+    ],
+    [
+     "Oder",
+     39.581,
+     39.821
+    ],
+    [
+     "hast",
+     39.821,
+     40.061
+    ],
+    [
+     "du",
+     40.061,
+     40.141
+    ],
+    [
+     "es",
+     40.141,
+     40.331
+    ],
+    [
+     "nie",
+     40.381,
+     40.541
+    ],
+    [
+     "gemerkt?",
+     40.541,
+     41.068
+    ]
+   ]
+  }
+ ]
+};
