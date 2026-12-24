@@ -1,1 +1,592 @@
-window.TIMING={"total": 54.855000000000075, "segments": [{"id": "h1", "scene": 0, "text": "Du kannst jederzeit gehen, sagt er. Der Autoschlüssel ist schon wieder weg.", "start": 0.1, "end": 5.0600000000000005, "words": [["Du", 0.1, 0.3], ["kannst", 0.3, 0.72], ["jederzeit", 0.72, 1.305], ["gehen,", 1.305, 1.725], ["sagt", 1.725, 2.035], ["er.", 2.035, 2.29], ["Der", 2.47, 2.725], ["Autoschlüssel", 2.725, 3.53], ["ist", 3.53, 3.785], ["schon", 3.785, 4.15], ["wieder", 4.15, 4.57], ["weg.", 4.57, 4.88]]}, {"id": "a1", "scene": 1, "text": "Das erste Mal will sie zu ihrer Schwester. Der Schlüssel fehlt.", "start": 5.78, "end": 10.045, "words": [["Das", 5.78, 6.035], ["erste", 6.035, 6.4], ["Mal", 6.4, 6.655], ["will", 6.655, 6.965], ["sie", 6.965, 7.22], ["zu", 7.22, 7.42], ["ihrer", 7.42, 7.785], ["Schwester.", 7.785, 8.425], ["Der", 8.605, 8.86], ["Schlüssel", 8.86, 9.445], ["fehlt.", 9.445, 9.865]]}, {"id": "b1", "scene": 2, "text": "Er hilft beim Suchen. Er ist richtig lieb. Sie bleibt zu Hause.", "start": 10.615, "end": 15.094999999999999, "words": [["Er", 10.615, 10.815], ["hilft", 10.815, 11.18], ["beim", 11.18, 11.49], ["Suchen.", 11.49, 11.965], ["Er", 12.145, 12.345], ["ist", 12.345, 12.6], ["richtig", 12.6, 13.075], ["lieb.", 13.075, 13.44], ["Sie", 13.62, 13.875], ["bleibt", 13.875, 14.295], ["zu", 14.295, 14.495], ["Hause.", 14.495, 14.915]]}, {"id": "b2", "scene": 2, "text": "Beim zweiten Mal ist der Schlüssel da. Aber der Tank ist leer.", "start": 15.815, "end": 20.059999999999995, "words": [["Beim", 15.815, 16.125], ["zweiten", 16.125, 16.6], ["Mal", 16.6, 16.855], ["ist", 16.855, 17.11], ["der", 17.11, 17.365], ["Schlüssel", 17.365, 17.95], ["da.", 17.95, 18.205], ["Aber", 18.385, 18.695], ["der", 18.695, 18.95], ["Tank", 18.95, 19.26], ["ist", 19.26, 19.515], ["leer.", 19.515, 19.88]]}, {"id": "b3", "scene": 2, "text": "Beim dritten Mal ist ihre Karte gesperrt. Nur zur Sicherheit, sagt er.", "start": 20.629999999999995, "end": 25.314999999999987, "words": [["Beim", 20.63, 20.94], ["dritten", 20.94, 21.415], ["Mal", 21.415, 21.67], ["ist", 21.67, 21.925], ["ihre", 21.925, 22.235], ["Karte", 22.235, 22.6], ["gesperrt.", 22.6, 23.185], ["Nur", 23.365, 23.62], ["zur", 23.62, 23.875], ["Sicherheit,", 23.875, 24.57], ["sagt", 24.57, 24.88], ["er.", 24.88, 25.135]]}, {"id": "b4", "scene": 2, "text": "Beim vierten Mal zieht sie die Jacke gar nicht mehr an.", "start": 25.884999999999987, "end": 29.529999999999976, "words": [["Beim", 25.885, 26.195], ["vierten", 26.195, 26.67], ["Mal", 26.67, 26.925], ["zieht", 26.925, 27.29], ["sie", 27.29, 27.545], ["die", 27.545, 27.8], ["Jacke", 27.8, 28.165], ["gar", 28.165, 28.42], ["nicht", 28.42, 28.785], ["mehr", 28.785, 29.095], ["an.", 29.095, 29.35]]}, {"id": "d1", "scene": 3, "text": "Ihre Freundinnen? Klar darf sie. Er muss sie nur erst kennenlernen.", "start": 30.449999999999974, "end": 34.93499999999999, "words": [["Ihre", 30.45, 30.76], ["Freundinnen?", 30.76, 31.51], ["Klar", 31.51, 31.82], ["darf", 31.82, 32.13], ["sie.", 32.13, 32.44], ["Er", 32.62, 32.82], ["muss", 32.82, 33.13], ["sie", 33.13, 33.385], ["nur", 33.385, 33.64], ["erst", 33.64, 33.95], ["kennenlernen.", 33.95, 34.755]]}, {"id": "d2", "scene": 3, "text": "Als Kind brauchte sie für jeden Euro einen Beleg. Das kannte sie schon.", "start": 35.50499999999999, "end": 40.280000000000015, "words": [["Als", 35.505, 35.76], ["Kind", 35.76, 36.07], ["brauchte", 36.07, 36.6], ["sie", 36.6, 36.855], ["für", 36.855, 37.11], ["jeden", 37.11, 37.475], ["Euro", 37.475, 37.785], ["einen", 37.785, 38.15], ["Beleg.", 38.15, 38.57], ["Das", 38.75, 39.005], ["kannte", 39.005, 39.425], ["sie", 39.425, 39.68], ["schon.", 39.68, 40.1]]}, {"id": "g1", "scene": 4, "text": "Das ist Kontrolle ohne Schloss. Von außen sieht man nichts.", "start": 41.000000000000014, "end": 45.01000000000003, "words": [["Das", 41.0, 41.255], ["ist", 41.255, 41.51], ["Kontrolle", 41.51, 42.095], ["ohne", 42.095, 42.405], ["Schloss.", 42.405, 42.935], ["Von", 43.115, 43.37], ["außen", 43.37, 43.735], ["sieht", 43.735, 44.1], ["man", 44.1, 44.355], ["nichts.", 44.355, 44.83]]}, {"id": "e1", "scene": 5, "text": "Eigentlich ist die Tür offen. Nur der Weg ist zugestellt.", "start": 45.830000000000034, "end": 49.730000000000054, "words": [["Eigentlich", 45.83, 46.47], ["ist", 46.47, 46.725], ["die", 46.725, 46.98], ["Tür", 46.98, 47.235], ["offen.", 47.235, 47.655], ["Nur", 47.835, 48.09], ["der", 48.09, 48.345], ["Weg", 48.345, 48.6], ["ist", 48.6, 48.855], ["zugestellt.", 48.855, 49.55]]}, {"id": "k1", "scene": 6, "text": "Wem würdest du heute sagen, dass du nicht rauskommst?", "start": 50.550000000000054, "end": 53.83500000000007, "words": [["Wem", 50.55, 50.805], ["würdest", 50.805, 51.28], ["du", 51.28, 51.48], ["heute", 51.48, 51.845], ["sagen,", 51.845, 52.265], ["dass", 52.265, 52.575], ["du", 52.575, 52.775], ["nicht", 52.775, 53.14], ["rauskommst?", 53.14, 53.835]]}]};
+window.TIMING={
+ "total": 38.364,
+ "segments": [
+  {
+   "id": "h0",
+   "scene": 0,
+   "cap": "Das hast du nie gesagt.",
+   "say": "Das hast du nie gesagt.",
+   "score": 1.0,
+   "asr": "Das hast du nie gesagt.",
+   "emph": [],
+   "start": 0.12,
+   "end": 1.646,
+   "words": [
+    [
+     "Das",
+     0.12,
+     0.26
+    ],
+    [
+     "hast",
+     0.35,
+     0.67
+    ],
+    [
+     "du",
+     0.67,
+     0.86
+    ],
+    [
+     "nie",
+     0.91,
+     1.14
+    ],
+    [
+     "gesagt.",
+     1.15,
+     1.646
+    ]
+   ]
+  },
+  {
+   "id": "h1",
+   "scene": 0,
+   "cap": "Du kannst jederzeit gehen, sagt er. Der Autoschlüssel ist schon wieder weg.",
+   "say": "Du kannst jederzeit gehen, sagt er. Der Autoschlüssel ist schon wieder weg.",
+   "score": 1.0,
+   "asr": "Du kannst jederzeit gehen, sagt er, der Autoschlüssel ist schon wieder weg.",
+   "emph": [],
+   "start": 2.096,
+   "end": 6.377,
+   "words": [
+    [
+     "Du",
+     2.096,
+     2.196
+    ],
+    [
+     "kannst",
+     2.246,
+     2.556
+    ],
+    [
+     "jederzeit",
+     2.566,
+     3.196
+    ],
+    [
+     "gehen,",
+     3.206,
+     3.543
+    ],
+    [
+     "sagt",
+     3.686,
+     3.916
+    ],
+    [
+     "er.",
+     4.006,
+     4.156
+    ],
+    [
+     "Der",
+     4.326,
+     4.486
+    ],
+    [
+     "Autoschlüssel",
+     4.486,
+     5.356
+    ],
+    [
+     "ist",
+     5.366,
+     5.526
+    ],
+    [
+     "schon",
+     5.526,
+     5.766
+    ],
+    [
+     "wieder",
+     5.766,
+     6.086
+    ],
+    [
+     "weg.",
+     6.086,
+     6.369
+    ]
+   ]
+  },
+  {
+   "id": "b1",
+   "scene": 1,
+   "cap": "Er hilft beim Suchen. Er ist richtig lieb. Sie bleibt zu Hause.",
+   "say": "Er hilft beim Suchen. Er ist richtig lieb. Sie bleibt zu Hause.",
+   "score": 1.0,
+   "asr": "Er hilft beim Suchen. Er ist richtig lieb. Sie bleibt zu Hause.",
+   "emph": [],
+   "start": 7.177,
+   "end": 11.336,
+   "words": [
+    [
+     "Er",
+     7.177,
+     7.237
+    ],
+    [
+     "hilft",
+     7.247,
+     7.757
+    ],
+    [
+     "beim",
+     7.807,
+     8.037
+    ],
+    [
+     "Suchen.",
+     8.047,
+     8.477
+    ],
+    [
+     "Er",
+     8.607,
+     8.757
+    ],
+    [
+     "ist",
+     8.767,
+     8.997
+    ],
+    [
+     "richtig",
+     9.007,
+     9.477
+    ],
+    [
+     "lieb.",
+     9.487,
+     9.797
+    ],
+    [
+     "Sie",
+     10.127,
+     10.357
+    ],
+    [
+     "bleibt",
+     10.367,
+     10.767
+    ],
+    [
+     "zu",
+     10.767,
+     10.917
+    ],
+    [
+     "Hause.",
+     10.927,
+     11.337
+    ]
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 1,
+   "cap": "Beim zweiten Mal ist der Schlüssel da. Aber der Tank ist leer.",
+   "say": "Beim zweiten Mal ist der Schlüssel da. Aber der Tank ist leer.",
+   "score": 1.0,
+   "asr": "Beim zweiten Mal ist der Schlüssel da, aber der Tank ist leer.",
+   "emph": [],
+   "start": 11.936,
+   "end": 15.446,
+   "words": [
+    [
+     "Beim",
+     11.936,
+     12.156
+    ],
+    [
+     "zweiten",
+     12.166,
+     12.566
+    ],
+    [
+     "Mal",
+     12.566,
+     12.796
+    ],
+    [
+     "ist",
+     12.806,
+     12.886
+    ],
+    [
+     "der",
+     12.886,
+     13.046
+    ],
+    [
+     "Schlüssel",
+     13.046,
+     13.636
+    ],
+    [
+     "da.",
+     13.686,
+     13.836
+    ],
+    [
+     "Aber",
+     14.086,
+     14.246
+    ],
+    [
+     "der",
+     14.246,
+     14.476
+    ],
+    [
+     "Tank",
+     14.486,
+     14.806
+    ],
+    [
+     "ist",
+     14.806,
+     15.089
+    ],
+    [
+     "leer.",
+     15.126,
+     15.446
+    ]
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 1,
+   "cap": "Beim dritten Mal ist ihre Karte gesperrt. Nur zur Sicherheit, sagt er.",
+   "say": "Beim dritten Mal ist ihre Karte gesperrt. Nur zur Sicherheit, sagt er.",
+   "score": 1.0,
+   "asr": "Beim dritten Mal ist Ihre Karte gesperrt. Nur zur Sicherheit, sagt er.",
+   "emph": [],
+   "start": 15.896,
+   "end": 19.802,
+   "words": [
+    [
+     "Beim",
+     15.896,
+     16.116
+    ],
+    [
+     "dritten",
+     16.126,
+     16.526
+    ],
+    [
+     "Mal",
+     16.526,
+     16.756
+    ],
+    [
+     "ist",
+     16.766,
+     16.926
+    ],
+    [
+     "ihre",
+     16.926,
+     17.156
+    ],
+    [
+     "Karte",
+     17.166,
+     17.486
+    ],
+    [
+     "gesperrt.",
+     17.486,
+     18.036
+    ],
+    [
+     "Nur",
+     18.286,
+     18.516
+    ],
+    [
+     "zur",
+     18.526,
+     18.686
+    ],
+    [
+     "Sicherheit,",
+     18.686,
+     19.116
+    ],
+    [
+     "sagt",
+     19.246,
+     19.476
+    ],
+    [
+     "er.",
+     19.646,
+     19.802
+    ]
+   ]
+  },
+  {
+   "id": "b4",
+   "scene": 1,
+   "cap": "Beim vierten Mal zieht sie die Jacke gar nicht mehr an.",
+   "say": "Beim vierten Mal zieht sie die Jacke gar nicht mehr an.",
+   "score": 1.0,
+   "asr": "Beim vierten Mal zieht sie die Jacke gar nicht mehr an.",
+   "emph": [],
+   "start": 20.252,
+   "end": 22.758,
+   "words": [
+    [
+     "Beim",
+     20.252,
+     20.392
+    ],
+    [
+     "vierten",
+     20.402,
+     20.792
+    ],
+    [
+     "Mal",
+     20.802,
+     21.032
+    ],
+    [
+     "zieht",
+     21.042,
+     21.282
+    ],
+    [
+     "sie",
+     21.282,
+     21.442
+    ],
+    [
+     "die",
+     21.442,
+     21.522
+    ],
+    [
+     "Jacke",
+     21.522,
+     21.992
+    ],
+    [
+     "gar",
+     22.002,
+     22.162
+    ],
+    [
+     "nicht",
+     22.162,
+     22.322
+    ],
+    [
+     "mehr",
+     22.322,
+     22.562
+    ],
+    [
+     "an.",
+     22.562,
+     22.752
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 2,
+   "cap": "Eigentlich ist die Tür offen. Nur der Weg ist zugestellt.",
+   "say": "Eigentlich ist die Tür offen. Nur der Weg ist zugestellt.",
+   "score": 1.0,
+   "asr": "Eigentlich ist die Tür offen, nur der Weg ist zugestellt.",
+   "emph": [],
+   "start": 23.758,
+   "end": 27.173,
+   "words": [
+    [
+     "Eigentlich",
+     23.758,
+     24.228
+    ],
+    [
+     "ist",
+     24.228,
+     24.388
+    ],
+    [
+     "die",
+     24.388,
+     24.548
+    ],
+    [
+     "Tür",
+     24.548,
+     24.898
+    ],
+    [
+     "offen.",
+     24.948,
+     25.285
+    ],
+    [
+     "Nur",
+     25.428,
+     25.658
+    ],
+    [
+     "der",
+     25.668,
+     25.898
+    ],
+    [
+     "Weg",
+     25.908,
+     26.218
+    ],
+    [
+     "ist",
+     26.228,
+     26.388
+    ],
+    [
+     "zugestellt.",
+     26.388,
+     27.098
+    ]
+   ]
+  },
+  {
+   "id": "g1",
+   "scene": 3,
+   "cap": "Das ist Kontrolle ohne Schloss. Von außen sieht man nichts.",
+   "say": "Das ist Kontrolle ohne Schloss. Von außen sieht man nichts.",
+   "score": 1.0,
+   "asr": "Das ist Kontrolle ohne Schloss. Von außen sieht man nichts.",
+   "emph": [],
+   "start": 28.073,
+   "end": 31.867,
+   "words": [
+    [
+     "Das",
+     28.073,
+     28.266
+    ],
+    [
+     "ist",
+     28.383,
+     28.666
+    ],
+    [
+     "Kontrolle",
+     28.703,
+     29.333
+    ],
+    [
+     "ohne",
+     29.343,
+     29.653
+    ],
+    [
+     "Schloss.",
+     29.663,
+     30.053
+    ],
+    [
+     "Von",
+     30.383,
+     30.613
+    ],
+    [
+     "außen",
+     30.623,
+     30.943
+    ],
+    [
+     "sieht",
+     30.943,
+     31.253
+    ],
+    [
+     "man",
+     31.263,
+     31.423
+    ],
+    [
+     "nichts.",
+     31.423,
+     31.733
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "scene": 4,
+   "cap": "Würdest du es merken? Oder würdest du beim Suchen helfen?",
+   "say": "Würdest du es merken? Oder würdest du beim Suchen helfen?",
+   "score": 1.0,
+   "asr": "Würdest du es merken oder würdest du beim Suchen helfen?",
+   "emph": [],
+   "start": 32.767,
+   "end": 35.764,
+   "words": [
+    [
+     "Würdest",
+     32.767,
+     33.077
+    ],
+    [
+     "du",
+     33.077,
+     33.267
+    ],
+    [
+     "es",
+     33.317,
+     33.467
+    ],
+    [
+     "merken?",
+     33.477,
+     33.92
+    ],
+    [
+     "Oder",
+     33.957,
+     34.197
+    ],
+    [
+     "würdest",
+     34.197,
+     34.597
+    ],
+    [
+     "du",
+     34.597,
+     34.747
+    ],
+    [
+     "beim",
+     34.757,
+     34.917
+    ],
+    [
+     "Suchen",
+     34.917,
+     35.317
+    ],
+    [
+     "helfen?",
+     35.317,
+     35.764
+    ]
+   ]
+  }
+ ]
+};

@@ -1,1 +1,577 @@
-window.TIMING={"total": 52.74000000000009, "segments": [{"id": "h1", "scene": 0, "text": "Sie tröstet jeden Fremden im Bus. Im Spiegel sagt sie: Du bist erbärmlich.", "start": 0.1, "end": 5.04, "words": [["Sie", 0.1, 0.355], ["tröstet", 0.355, 0.83], ["jeden", 0.83, 1.195], ["Fremden", 1.195, 1.67], ["im", 1.67, 1.87], ["Bus.", 1.87, 2.18], ["Im", 2.36, 2.56], ["Spiegel", 2.56, 3.035], ["sagt", 3.035, 3.345], ["sie:", 3.345, 3.655], ["Du", 3.655, 3.855], ["bist", 3.855, 4.165], ["erbärmlich.", 4.165, 4.86]]}, {"id": "a1", "scene": 1, "text": "Morgens im Bus weint eine Frau. Nina gibt ihr ein Taschentuch.", "start": 5.76, "end": 9.97, "words": [["Morgens", 5.76, 6.235], ["im", 6.235, 6.435], ["Bus", 6.435, 6.69], ["weint", 6.69, 7.055], ["eine", 7.055, 7.365], ["Frau.", 7.365, 7.73], ["Nina", 7.91, 8.22], ["gibt", 8.22, 8.53], ["ihr", 8.53, 8.785], ["ein", 8.785, 9.04], ["Taschentuch.", 9.04, 9.79]]}, {"id": "b1", "scene": 2, "text": "Eine Kollegin verschüttet Kaffee. Nina sagt: Passiert doch jedem!", "start": 10.540000000000001, "end": 14.665000000000001, "words": [["Eine", 10.54, 10.85], ["Kollegin", 10.85, 11.38], ["verschüttet", 11.38, 12.075], ["Kaffee.", 12.075, 12.55], ["Nina", 12.73, 13.04], ["sagt:", 13.04, 13.405], ["Passiert", 13.405, 13.935], ["doch", 13.935, 14.245], ["jedem!", 14.245, 14.665]]}, {"id": "b2", "scene": 2, "text": "Mittags verschüttet sie selbst einen. Sie zischt: Typisch. Du Trampel.", "start": 15.235000000000001, "end": 20.030000000000005, "words": [["Mittags", 15.235, 15.71], ["verschüttet", 15.71, 16.405], ["sie", 16.405, 16.66], ["selbst", 16.66, 17.08], ["einen.", 17.08, 17.5], ["Sie", 17.68, 17.935], ["zischt:", 17.935, 18.41], ["Typisch.", 18.41, 18.94], ["Du", 19.12, 19.32], ["Trampel.", 19.32, 19.85]]}, {"id": "b3", "scene": 2, "text": "Abends im Spiegel findet sie zehn Fehler. In zehn Sekunden.", "start": 20.850000000000005, "end": 24.860000000000007, "words": [["Abends", 20.85, 21.27], ["im", 21.27, 21.47], ["Spiegel", 21.47, 21.945], ["findet", 21.945, 22.365], ["sie", 22.365, 22.62], ["zehn", 22.62, 22.93], ["Fehler.", 22.93, 23.405], ["In", 23.585, 23.785], ["zehn", 23.785, 24.095], ["Sekunden.", 24.095, 24.68]]}, {"id": "b4", "scene": 2, "text": "Hinter ihr steht ihre Tochter. Sie hat alles gehört.", "start": 25.430000000000007, "end": 29.020000000000003, "words": [["Hinter", 25.43, 25.85], ["ihr", 25.85, 26.105], ["steht", 26.105, 26.47], ["ihre", 26.47, 26.78], ["Tochter.", 26.78, 27.31], ["Sie", 27.49, 27.745], ["hat", 27.745, 28.0], ["alles", 28.0, 28.365], ["gehört.", 28.365, 28.84]]}, {"id": "d1", "scene": 3, "text": "So hat Nina es auch gelernt. An der Badezimmertür. Von ihrer Mutter.", "start": 29.940000000000005, "end": 34.69500000000001, "words": [["So", 29.94, 30.14], ["hat", 30.14, 30.395], ["Nina", 30.395, 30.705], ["es", 30.705, 30.905], ["auch", 30.905, 31.215], ["gelernt.", 31.215, 31.745], ["An", 31.925, 32.125], ["der", 32.125, 32.38], ["Badezimmertür.", 32.38, 33.24], ["Von", 33.42, 33.675], ["ihrer", 33.675, 34.04], ["Mutter.", 34.04, 34.515]]}, {"id": "d2", "scene": 3, "text": "Und du? Was hast du heute Morgen zu dir gesagt?", "start": 35.26500000000001, "end": 38.25500000000003, "words": [["Und", 35.265, 35.52], ["du?", 35.52, 35.775], ["Was", 35.775, 36.03], ["hast", 36.03, 36.34], ["du", 36.34, 36.54], ["heute", 36.54, 36.905], ["Morgen", 36.905, 37.325], ["zu", 37.325, 37.525], ["dir", 37.525, 37.78], ["gesagt?", 37.78, 38.255]]}, {"id": "g1", "scene": 4, "text": "Das ist Selbstabwertung. Nett zu allen. Außer zu einer.", "start": 38.97500000000003, "end": 42.910000000000046, "words": [["Das", 38.975, 39.23], ["ist", 39.23, 39.485], ["Selbstabwertung.", 39.485, 40.455], ["Nett", 40.635, 40.945], ["zu", 40.945, 41.145], ["allen.", 41.145, 41.565], ["Außer", 41.745, 42.11], ["zu", 42.11, 42.31], ["einer.", 42.31, 42.73]]}, {"id": "e1", "scene": 5, "text": "Eigentlich hättest du mit so einer Freundin längst Schluss gemacht.", "start": 43.630000000000045, "end": 47.90000000000006, "words": [["Eigentlich", 43.63, 44.27], ["hättest", 44.27, 44.745], ["du", 44.745, 44.945], ["mit", 44.945, 45.2], ["so", 45.2, 45.4], ["einer", 45.4, 45.765], ["Freundin", 45.765, 46.295], ["längst", 46.295, 46.715], ["Schluss", 46.715, 47.19], ["gemacht.", 47.19, 47.72]]}, {"id": "k1", "scene": 6, "text": "Was würdest du ihr sagen, wenn sie nicht du wäre?", "start": 48.62000000000006, "end": 51.720000000000084, "words": [["Was", 48.62, 48.875], ["würdest", 48.875, 49.35], ["du", 49.35, 49.55], ["ihr", 49.55, 49.805], ["sagen,", 49.805, 50.225], ["wenn", 50.225, 50.535], ["sie", 50.535, 50.79], ["nicht", 50.79, 51.155], ["du", 51.155, 51.355], ["wäre?", 51.355, 51.72]]}]};
+window.TIMING={
+ "total": 42.317,
+ "segments": [
+  {
+   "id": "h0",
+   "scene": 0,
+   "cap": "Das hast du nie gesagt.",
+   "say": "Das hast du nie gesagt.",
+   "score": 1.0,
+   "asr": "Das hast du nie gesagt.",
+   "emph": [],
+   "start": 0.12,
+   "end": 1.646,
+   "words": [
+    [
+     "Das",
+     0.12,
+     0.26
+    ],
+    [
+     "hast",
+     0.35,
+     0.67
+    ],
+    [
+     "du",
+     0.67,
+     0.86
+    ],
+    [
+     "nie",
+     0.91,
+     1.14
+    ],
+    [
+     "gesagt.",
+     1.15,
+     1.646
+    ]
+   ]
+  },
+  {
+   "id": "h1",
+   "scene": 0,
+   "cap": "Sie tröstet jeden Fremden im Bus. Im Spiegel sagt sie: Du bist erbärmlich.",
+   "say": "Sie tröstet jeden Fremden im Bus. Im Spiegel sagt sie: Du bist erbärmlich.",
+   "score": 1.0,
+   "asr": "Sie tröstet jeden Fremden im Bus, im Spiegel sagt sie, Du bist erbärmlich!",
+   "emph": [],
+   "start": 2.096,
+   "end": 7.433,
+   "words": [
+    [
+     "Sie",
+     2.096,
+     2.289
+    ],
+    [
+     "tröstet",
+     2.326,
+     2.956
+    ],
+    [
+     "jeden",
+     2.966,
+     3.206
+    ],
+    [
+     "Fremden",
+     3.206,
+     3.836
+    ],
+    [
+     "im",
+     3.846,
+     3.996
+    ],
+    [
+     "Bus.",
+     4.006,
+     4.316
+    ],
+    [
+     "Im",
+     4.566,
+     4.716
+    ],
+    [
+     "Spiegel",
+     4.726,
+     5.276
+    ],
+    [
+     "sagt",
+     5.286,
+     5.436
+    ],
+    [
+     "sie:",
+     5.526,
+     5.703
+    ],
+    [
+     "Du",
+     5.926,
+     6.156
+    ],
+    [
+     "bist",
+     6.246,
+     6.556
+    ],
+    [
+     "erbärmlich.",
+     6.566,
+     7.396
+    ]
+   ]
+  },
+  {
+   "id": "b1",
+   "scene": 1,
+   "cap": "Eine Kollegin verschüttet Kaffee. Nina sagt: Passiert doch jedem!",
+   "say": "Eine Kollegin verschüttet Kaffee. Nina sagt: Passiert doch jedem!",
+   "score": 1.0,
+   "asr": "Eine Kollegin verschüttet Kaffee, Nina sagt. Passiert doch jedem.",
+   "emph": [],
+   "start": 8.233,
+   "end": 12.195,
+   "words": [
+    [
+     "Eine",
+     8.233,
+     8.463
+    ],
+    [
+     "Kollegin",
+     8.463,
+     8.933
+    ],
+    [
+     "verschüttet",
+     8.944,
+     9.573
+    ],
+    [
+     "Kaffee.",
+     9.583,
+     9.893
+    ],
+    [
+     "Nina",
+     10.063,
+     10.534
+    ],
+    [
+     "sagt:",
+     10.543,
+     10.854
+    ],
+    [
+     "Passiert",
+     11.023,
+     11.583
+    ],
+    [
+     "doch",
+     11.583,
+     11.813
+    ],
+    [
+     "jedem!",
+     11.823,
+     12.194
+    ]
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 1,
+   "cap": "Mittags verschüttet sie selbst einen. Sie zischt: Typisch. Du Trampel.",
+   "say": "Mittags verschüttet sie selbst einen. Sie zischt: Typisch. Du Trampel.",
+   "score": 1.0,
+   "asr": "Mittags verschüttet sie selbst einen. Sie zischt, typisch, du Trampel.",
+   "emph": [],
+   "start": 12.645,
+   "end": 17.398,
+   "words": [
+    [
+     "Mittags",
+     12.645,
+     13.105
+    ],
+    [
+     "verschüttet",
+     13.115,
+     13.745
+    ],
+    [
+     "sie",
+     13.755,
+     13.985
+    ],
+    [
+     "selbst",
+     13.995,
+     14.345
+    ],
+    [
+     "einen.",
+     14.395,
+     14.657
+    ],
+    [
+     "Sie",
+     14.795,
+     15.025
+    ],
+    [
+     "zischt:",
+     15.035,
+     15.532
+    ],
+    [
+     "Typisch.",
+     15.675,
+     16.225
+    ],
+    [
+     "Du",
+     16.395,
+     16.625
+    ],
+    [
+     "Trampel.",
+     16.715,
+     17.318
+    ]
+   ]
+  },
+  {
+   "id": "b4",
+   "scene": 1,
+   "cap": "Abends vor dem Spiegel. Hinter ihr steht ihre Tochter. Sie hat alles gehört.",
+   "say": "Abends vor dem Spiegel. Hinter ihr steht ihre Tochter. Sie hat alles gehört.",
+   "score": 1.0,
+   "asr": "Abends vor dem Spiegel, hinter ihr steht ihre Tochter, sie hat alles gehört.",
+   "emph": [],
+   "start": 18.098,
+   "end": 22.306,
+   "words": [
+    [
+     "Abends",
+     18.098,
+     18.478
+    ],
+    [
+     "vor",
+     18.568,
+     18.728
+    ],
+    [
+     "dem",
+     18.728,
+     18.888
+    ],
+    [
+     "Spiegel.",
+     18.888,
+     19.465
+    ],
+    [
+     "Hinter",
+     19.608,
+     20.008
+    ],
+    [
+     "ihr",
+     20.008,
+     20.168
+    ],
+    [
+     "steht",
+     20.168,
+     20.398
+    ],
+    [
+     "ihre",
+     20.408,
+     20.648
+    ],
+    [
+     "Tochter.",
+     20.648,
+     21.086
+    ],
+    [
+     "Sie",
+     21.208,
+     21.368
+    ],
+    [
+     "hat",
+     21.368,
+     21.598
+    ],
+    [
+     "alles",
+     21.608,
+     21.848
+    ],
+    [
+     "gehört.",
+     21.848,
+     22.306
+    ]
+   ]
+  },
+  {
+   "id": "d1",
+   "scene": 2,
+   "cap": "So hat Nina es auch gelernt. An der Badezimmertür. Von ihrer Mutter.",
+   "say": "So hat Nina es auch gelernt. An der Badezimmertür. Von ihrer Mutter.",
+   "score": 1.0,
+   "asr": "So hat Nina es auch gelernt, an der Badezimmertür, von ihrer Mutter.",
+   "emph": [],
+   "start": 23.306,
+   "end": 27.474,
+   "words": [
+    [
+     "So",
+     23.306,
+     23.366
+    ],
+    [
+     "hat",
+     23.376,
+     23.659
+    ],
+    [
+     "Nina",
+     23.696,
+     24.166
+    ],
+    [
+     "es",
+     24.176,
+     24.326
+    ],
+    [
+     "auch",
+     24.336,
+     24.496
+    ],
+    [
+     "gelernt.",
+     24.496,
+     24.886
+    ],
+    [
+     "An",
+     25.056,
+     25.206
+    ],
+    [
+     "der",
+     25.216,
+     25.376
+    ],
+    [
+     "Badezimmertür.",
+     25.376,
+     26.446
+    ],
+    [
+     "Von",
+     26.656,
+     26.816
+    ],
+    [
+     "ihrer",
+     26.816,
+     27.056
+    ],
+    [
+     "Mutter.",
+     27.056,
+     27.473
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 3,
+   "cap": "Eigentlich hättest du mit so einer Freundin längst Schluss gemacht.",
+   "say": "Eigentlich hättest du mit so einer Freundin längst Schluss gemacht.",
+   "score": 1.0,
+   "asr": "Eigentlich hättest du mit so einer Freundin längst Schluss gemacht.",
+   "emph": [],
+   "start": 28.124,
+   "end": 30.736,
+   "words": [
+    [
+     "Eigentlich",
+     28.124,
+     28.354
+    ],
+    [
+     "hättest",
+     28.354,
+     28.754
+    ],
+    [
+     "du",
+     28.754,
+     28.834
+    ],
+    [
+     "mit",
+     28.834,
+     28.994
+    ],
+    [
+     "so",
+     28.994,
+     29.144
+    ],
+    [
+     "einer",
+     29.154,
+     29.314
+    ],
+    [
+     "Freundin",
+     29.314,
+     29.704
+    ],
+    [
+     "längst",
+     29.714,
+     30.034
+    ],
+    [
+     "Schluss",
+     30.034,
+     30.344
+    ],
+    [
+     "gemacht.",
+     30.434,
+     30.737
+    ]
+   ]
+  },
+  {
+   "id": "g1",
+   "scene": 4,
+   "cap": "Das ist Selbstabwertung. Nett zu allen. Außer zu einer.",
+   "say": "Das ist Selbstabwertung. Nett zu allen. Außer zu einer.",
+   "score": 1.0,
+   "asr": "Das ist Selbstabwertung, nett zu allen, außer zu einer.",
+   "emph": [],
+   "start": 31.536,
+   "end": 36.41,
+   "words": [
+    [
+     "Das",
+     31.536,
+     31.809
+    ],
+    [
+     "ist",
+     31.846,
+     32.129
+    ],
+    [
+     "Selbstabwertung.",
+     32.166,
+     33.436
+    ],
+    [
+     "Nett",
+     33.686,
+     34.209
+    ],
+    [
+     "zu",
+     34.246,
+     34.476
+    ],
+    [
+     "allen.",
+     34.566,
+     34.956
+    ],
+    [
+     "Außer",
+     35.206,
+     35.716
+    ],
+    [
+     "zu",
+     35.766,
+     35.996
+    ],
+    [
+     "einer.",
+     36.086,
+     36.41
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "scene": 5,
+   "cap": "Bist du nur zu anderen nett? Oder auch zu dir?",
+   "say": "Bist du nur zu anderen nett? Oder auch zu dir?",
+   "score": 1.0,
+   "asr": "Bist du nur zu anderen nett oder auch zu dir?",
+   "emph": [],
+   "start": 37.21,
+   "end": 39.717,
+   "words": [
+    [
+     "Bist",
+     37.21,
+     37.36
+    ],
+    [
+     "du",
+     37.36,
+     37.51
+    ],
+    [
+     "nur",
+     37.52,
+     37.68
+    ],
+    [
+     "zu",
+     37.68,
+     37.83
+    ],
+    [
+     "anderen",
+     37.84,
+     38.24
+    ],
+    [
+     "nett?",
+     38.24,
+     38.683
+    ],
+    [
+     "Oder",
+     38.72,
+     38.96
+    ],
+    [
+     "auch",
+     38.96,
+     39.2
+    ],
+    [
+     "zu",
+     39.2,
+     39.39
+    ],
+    [
+     "dir?",
+     39.44,
+     39.717
+    ]
+   ]
+  }
+ ]
+};

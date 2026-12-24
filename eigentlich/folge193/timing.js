@@ -1,1 +1,607 @@
-window.TIMING={"total": 59.63500000000011, "segments": [{"id": "h1", "scene": 0, "text": "Vierzig Jahre isst er vom kaputten Teller. Der gute ist für Gäste.", "start": 0.1, "end": 4.565, "words": [["Vierzig", 0.1, 0.575], ["Jahre", 0.575, 0.94], ["isst", 0.94, 1.25], ["er", 1.25, 1.45], ["vom", 1.45, 1.705], ["kaputten", 1.705, 2.235], ["Teller.", 2.235, 2.71], ["Der", 2.89, 3.145], ["gute", 3.145, 3.455], ["ist", 3.455, 3.71], ["für", 3.71, 3.965], ["Gäste.", 3.965, 4.385]]}, {"id": "a1", "scene": 1, "text": "Zur Hochzeit bekommen sie ein Service. Zwölf Teller mit Goldrand.", "start": 5.285, "end": 9.625000000000002, "words": [["Zur", 5.285, 5.54], ["Hochzeit", 5.54, 6.07], ["bekommen", 6.07, 6.6], ["sie", 6.6, 6.855], ["ein", 6.855, 7.11], ["Service.", 7.11, 7.64], ["Zwölf", 7.82, 8.185], ["Teller", 8.185, 8.605], ["mit", 8.605, 8.86], ["Goldrand.", 8.86, 9.445]]}, {"id": "b1", "scene": 2, "text": "Jahr drei. Freunde kommen spontan. Sie sagt: Nein, nicht die guten.", "start": 10.195000000000002, "end": 14.860000000000003, "words": [["Jahr", 10.195, 10.505], ["drei.", 10.505, 10.87], ["Freunde", 11.05, 11.525], ["kommen", 11.525, 11.945], ["spontan.", 11.945, 12.475], ["Sie", 12.655, 12.91], ["sagt:", 12.91, 13.275], ["Nein,", 13.275, 13.64], ["nicht", 13.64, 14.005], ["die", 14.005, 14.26], ["guten.", 14.26, 14.68]]}, {"id": "b2", "scene": 2, "text": "Jahr zwanzig. Geburtstag. Es gibt Kuchen auf Papptellern. Zum Schonen.", "start": 15.430000000000003, "end": 20.405, "words": [["Jahr", 15.43, 15.74], ["zwanzig.", 15.74, 16.27], ["Geburtstag.", 16.45, 17.145], ["Es", 17.325, 17.525], ["gibt", 17.525, 17.835], ["Kuchen", 17.835, 18.255], ["auf", 18.255, 18.51], ["Papptellern.", 18.51, 19.26], ["Zum", 19.44, 19.695], ["Schonen.", 19.695, 20.225]]}, {"id": "b3", "scene": 2, "text": "Jahr neununddreißig. Sie ist nicht mehr da. Er deckt trotzdem für zwei.", "start": 21.125, "end": 26.044999999999987, "words": [["Jahr", 21.125, 21.435], ["neununddreißig.", 21.435, 22.35], ["Sie", 22.53, 22.785], ["ist", 22.785, 23.04], ["nicht", 23.04, 23.405], ["mehr", 23.405, 23.715], ["da.", 23.715, 23.97], ["Er", 24.15, 24.35], ["deckt", 24.35, 24.715], ["trotzdem", 24.715, 25.245], ["für", 25.245, 25.5], ["zwei.", 25.5, 25.865]]}, {"id": "b4", "scene": 2, "text": "Dann kommen Gäste. Mit Kisten. Einer sagt: Fünf Euro für alles.", "start": 27.264999999999986, "end": 31.709999999999983, "words": [["Dann", 27.265, 27.575], ["kommen", 27.575, 27.995], ["Gäste.", 27.995, 28.415], ["Mit", 28.595, 28.85], ["Kisten.", 28.85, 29.325], ["Einer", 29.505, 29.87], ["sagt:", 29.87, 30.235], ["Fünf", 30.235, 30.545], ["Euro", 30.545, 30.855], ["für", 30.855, 31.11], ["alles.", 31.11, 31.53]]}, {"id": "d1", "scene": 3, "text": "Sie hat ihr schönstes Parfum nie benutzt. Für einen besonderen Tag, sagt sie dir.", "start": 32.929999999999986, "end": 38.29000000000001, "words": [["Sie", 32.93, 33.185], ["hat", 33.185, 33.44], ["ihr", 33.44, 33.695], ["schönstes", 33.695, 34.28], ["Parfum", 34.28, 34.7], ["nie", 34.7, 34.955], ["benutzt.", 34.955, 35.485], ["Für", 35.665, 35.92], ["einen", 35.92, 36.285], ["besonderen", 36.285, 36.925], ["Tag,", 36.925, 37.235], ["sagt", 37.235, 37.545], ["sie", 37.545, 37.8], ["dir.", 37.8, 38.11]]}, {"id": "d2", "scene": 3, "text": "Dein Sonntagskleid durftest du nicht dreckig machen. Dann war es zu klein.", "start": 38.860000000000014, "end": 43.765000000000036, "words": [["Dein", 38.86, 39.17], ["Sonntagskleid", 39.17, 39.975], ["durftest", 39.975, 40.505], ["du", 40.505, 40.705], ["nicht", 40.705, 41.07], ["dreckig", 41.07, 41.545], ["machen.", 41.545, 42.02], ["Dann", 42.2, 42.51], ["war", 42.51, 42.765], ["es", 42.765, 42.965], ["zu", 42.965, 43.165], ["klein.", 43.165, 43.585]]}, {"id": "g1", "scene": 4, "text": "Das ist Aufschieben. Man wartet auf einen besonderen Tag und nennt den Rest Alltag.", "start": 44.585000000000036, "end": 50.055000000000064, "words": [["Das", 44.585, 44.84], ["ist", 44.84, 45.095], ["Aufschieben.", 45.095, 45.845], ["Man", 46.025, 46.28], ["wartet", 46.28, 46.7], ["auf", 46.7, 46.955], ["einen", 46.955, 47.32], ["besonderen", 47.32, 47.96], ["Tag", 47.96, 48.215], ["und", 48.215, 48.47], ["nennt", 48.47, 48.835], ["den", 48.835, 49.09], ["Rest", 49.09, 49.4], ["Alltag.", 49.4, 49.875]]}, {"id": "e1", "scene": 5, "text": "Eigentlich bist du selbst der Gast, auf den du wartest.", "start": 50.77500000000006, "end": 54.38500000000008, "words": [["Eigentlich", 50.775, 51.415], ["bist", 51.415, 51.725], ["du", 51.725, 51.925], ["selbst", 51.925, 52.345], ["der", 52.345, 52.6], ["Gast,", 52.6, 52.965], ["auf", 52.965, 53.22], ["den", 53.22, 53.475], ["du", 53.475, 53.675], ["wartest.", 53.675, 54.205]]}, {"id": "k1", "scene": 6, "text": "Was steht bei dir im Schrank und wartet auf Besuch?", "start": 55.405000000000086, "end": 58.61500000000011, "words": [["Was", 55.405, 55.66], ["steht", 55.66, 56.025], ["bei", 56.025, 56.28], ["dir", 56.28, 56.535], ["im", 56.535, 56.735], ["Schrank", 56.735, 57.21], ["und", 57.21, 57.465], ["wartet", 57.465, 57.885], ["auf", 57.885, 58.14], ["Besuch?", 58.14, 58.615]]}]};
+window.TIMING={
+ "total": 43.435,
+ "segments": [
+  {
+   "id": "h0",
+   "scene": 0,
+   "cap": "Das hast du nie gesagt.",
+   "say": "Das hast du nie gesagt.",
+   "score": 1.0,
+   "asr": "Das hast du nie gesagt.",
+   "emph": [],
+   "start": 0.12,
+   "end": 1.646,
+   "words": [
+    [
+     "Das",
+     0.12,
+     0.26
+    ],
+    [
+     "hast",
+     0.35,
+     0.67
+    ],
+    [
+     "du",
+     0.67,
+     0.86
+    ],
+    [
+     "nie",
+     0.91,
+     1.14
+    ],
+    [
+     "gesagt.",
+     1.15,
+     1.646
+    ]
+   ]
+  },
+  {
+   "id": "h1",
+   "scene": 0,
+   "cap": "Vierzig Jahre isst er vom kaputten Teller. Der gute ist für Gäste.",
+   "say": "Vierzig Jahre isst er vom kaputten Teller. Der gute ist für Gäste.",
+   "score": 0.99,
+   "asr": "40 Jahre ist er vom kaputten Teller, der gute ist für Gäste.",
+   "emph": [],
+   "start": 2.096,
+   "end": 5.872,
+   "words": [
+    [
+     "Vierzig",
+     2.166,
+     2.356
+    ],
+    [
+     "Jahre",
+     2.566,
+     2.876
+    ],
+    [
+     "isst",
+     2.886,
+     3.046
+    ],
+    [
+     "er",
+     3.046,
+     3.196
+    ],
+    [
+     "vom",
+     3.206,
+     3.366
+    ],
+    [
+     "kaputten",
+     3.366,
+     4.006
+    ],
+    [
+     "Teller.",
+     4.006,
+     4.364
+    ],
+    [
+     "Der",
+     4.486,
+     4.646
+    ],
+    [
+     "gute",
+     4.646,
+     4.956
+    ],
+    [
+     "ist",
+     4.966,
+     5.196
+    ],
+    [
+     "für",
+     5.206,
+     5.366
+    ],
+    [
+     "Gäste.",
+     5.366,
+     5.871
+    ]
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "cap": "Zur Hochzeit bekommen sie ein Service. Zwölf Teller mit Goldrand.",
+   "say": "Zur Hochzeit bekommen sie ein Service. Zwölf Teller mit Goldrand.",
+   "score": 0.982,
+   "asr": "Zur Hochzeit bekommen Sie einen Service, zwölf Teller mit Goldrand.",
+   "emph": [],
+   "start": 6.672,
+   "end": 10.497,
+   "words": [
+    [
+     "Zur",
+     6.672,
+     6.852
+    ],
+    [
+     "Hochzeit",
+     6.902,
+     7.452
+    ],
+    [
+     "bekommen",
+     7.462,
+     7.782
+    ],
+    [
+     "sie",
+     7.782,
+     7.942
+    ],
+    [
+     "ein",
+     7.942,
+     8.102
+    ],
+    [
+     "Service.",
+     8.102,
+     8.599
+    ],
+    [
+     "Zwölf",
+     8.742,
+     9.052
+    ],
+    [
+     "Teller",
+     9.222,
+     9.622
+    ],
+    [
+     "mit",
+     9.622,
+     9.782
+    ],
+    [
+     "Goldrand.",
+     9.782,
+     10.498
+    ]
+   ]
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "cap": "Jahr drei. Freunde kommen spontan. Sie sagt: Nein, nicht die guten.",
+   "say": "Jahr drei. Freunde kommen spontan. Sie sagt: Nein, nicht die guten.",
+   "score": 0.98,
+   "asr": "Ja 3. Freunde kommen spontan. Sie sagt, nein, nicht die Guten.",
+   "emph": [],
+   "start": 11.147,
+   "end": 16.036,
+   "words": [
+    [
+     "Jahr",
+     11.147,
+     11.407
+    ],
+    [
+     "drei.",
+     11.697,
+     12.007
+    ],
+    [
+     "Freunde",
+     12.257,
+     12.807
+    ],
+    [
+     "kommen",
+     12.817,
+     13.137
+    ],
+    [
+     "spontan.",
+     13.137,
+     13.647
+    ],
+    [
+     "Sie",
+     13.937,
+     14.097
+    ],
+    [
+     "sagt:",
+     14.097,
+     14.407
+    ],
+    [
+     "Nein,",
+     14.657,
+     14.967
+    ],
+    [
+     "nicht",
+     15.217,
+     15.457
+    ],
+    [
+     "die",
+     15.457,
+     15.617
+    ],
+    [
+     "guten.",
+     15.617,
+     16.036
+    ]
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "cap": "Jahr neununddreißig. Sie ist nicht mehr da. Er deckt trotzdem für zwei.",
+   "say": "Jahr neununddreißig. Sie ist nicht mehr da. Er deckt trotzdem für zwei.",
+   "score": 1.0,
+   "asr": "Jahr 39. Sie ist nicht mehr da, er deckt trotzdem für zwei.",
+   "emph": [],
+   "start": 16.486,
+   "end": 20.473,
+   "words": [
+    [
+     "Jahr",
+     16.486,
+     16.826
+    ],
+    [
+     "neununddreißig.",
+     17.516,
+     17.826
+    ],
+    [
+     "Sie",
+     17.996,
+     18.226
+    ],
+    [
+     "ist",
+     18.236,
+     18.396
+    ],
+    [
+     "nicht",
+     18.396,
+     18.556
+    ],
+    [
+     "mehr",
+     18.556,
+     18.716
+    ],
+    [
+     "da.",
+     18.716,
+     18.866
+    ],
+    [
+     "Er",
+     19.036,
+     19.186
+    ],
+    [
+     "deckt",
+     19.196,
+     19.586
+    ],
+    [
+     "trotzdem",
+     19.596,
+     19.916
+    ],
+    [
+     "für",
+     19.916,
+     20.146
+    ],
+    [
+     "zwei.",
+     20.156,
+     20.386
+    ]
+   ]
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "cap": "Dann kommen Gäste. Mit Kisten. Einer sagt: Fünf Euro für alles.",
+   "say": "Dann kommen Gäste. Mit Kisten. Einer sagt: Fünf Euro für alles.",
+   "score": 1.0,
+   "asr": "Dann kommen Gäste mit Kisten, einer sagt, 5 Euro für alles.",
+   "emph": [],
+   "start": 21.573,
+   "end": 26.666,
+   "words": [
+    [
+     "Dann",
+     21.573,
+     21.793
+    ],
+    [
+     "kommen",
+     21.803,
+     22.123
+    ],
+    [
+     "Gäste.",
+     22.123,
+     22.806
+    ],
+    [
+     "Mit",
+     22.843,
+     23.073
+    ],
+    [
+     "Kisten.",
+     23.083,
+     23.649
+    ],
+    [
+     "Einer",
+     23.963,
+     24.353
+    ],
+    [
+     "sagt:",
+     24.363,
+     24.593
+    ],
+    [
+     "Fünf",
+     25.163,
+     25.533
+    ],
+    [
+     "Euro",
+     25.563,
+     25.873
+    ],
+    [
+     "für",
+     25.883,
+     26.166
+    ],
+    [
+     "alles.",
+     26.203,
+     26.529
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 3,
+   "cap": "Eigentlich bist du selbst der Gast, auf den du wartest.",
+   "say": "Eigentlich bist du selbst der Gast, auf den du wartest.",
+   "score": 1.0,
+   "asr": "Eigentlich bist du selbst der Gast, auf den du wartest.",
+   "emph": [],
+   "start": 27.966,
+   "end": 30.794,
+   "words": [
+    [
+     "Eigentlich",
+     27.966,
+     28.356
+    ],
+    [
+     "bist",
+     28.356,
+     28.596
+    ],
+    [
+     "du",
+     28.596,
+     28.746
+    ],
+    [
+     "selbst",
+     28.756,
+     29.146
+    ],
+    [
+     "der",
+     29.156,
+     29.316
+    ],
+    [
+     "Gast,",
+     29.316,
+     29.653
+    ],
+    [
+     "auf",
+     29.716,
+     29.946
+    ],
+    [
+     "den",
+     29.956,
+     30.116
+    ],
+    [
+     "du",
+     30.116,
+     30.266
+    ],
+    [
+     "wartest.",
+     30.276,
+     30.794
+    ]
+   ]
+  },
+  {
+   "id": "g1",
+   "scene": 4,
+   "cap": "Das ist Aufschieben. Man wartet auf einen besonderen Tag und nennt den Rest Alltag.",
+   "say": "Das ist Aufschieben. Man wartet auf einen besonderen Tag und nennt den Rest Alltag.",
+   "score": 1.0,
+   "asr": "Das ist Aufschieben. Man wartet auf einen besonderen Tag und nennt den Restalltag.",
+   "emph": [],
+   "start": 31.894,
+   "end": 36.787,
+   "words": [
+    [
+     "Das",
+     31.894,
+     32.167
+    ],
+    [
+     "ist",
+     32.204,
+     32.487
+    ],
+    [
+     "Aufschieben.",
+     32.524,
+     33.261
+    ],
+    [
+     "Man",
+     33.404,
+     33.564
+    ],
+    [
+     "wartet",
+     33.564,
+     33.954
+    ],
+    [
+     "auf",
+     33.964,
+     34.194
+    ],
+    [
+     "einen",
+     34.204,
+     34.364
+    ],
+    [
+     "besonderen",
+     34.364,
+     34.924
+    ],
+    [
+     "Tag",
+     34.924,
+     35.154
+    ],
+    [
+     "und",
+     35.164,
+     35.324
+    ],
+    [
+     "nennt",
+     35.324,
+     35.634
+    ],
+    [
+     "den",
+     35.724,
+     35.884
+    ],
+    [
+     "Rest",
+     35.884,
+     36.194
+    ],
+    [
+     "Alltag.",
+     36.204,
+     36.788
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "scene": 5,
+   "cap": "Nimmst du heute das gute Geschirr? Oder schonst du es für Fremde?",
+   "say": "Nimmst du heute das gute Geschirr? Oder schonst du es für Fremde?",
+   "score": 1.0,
+   "asr": "Nimmst du heute das gute Geschirr oder schonst du es für Fremde?",
+   "emph": [],
+   "start": 37.587,
+   "end": 40.835,
+   "words": [
+    [
+     "Nimmst",
+     37.587,
+     37.897
+    ],
+    [
+     "du",
+     37.897,
+     38.047
+    ],
+    [
+     "heute",
+     38.057,
+     38.297
+    ],
+    [
+     "das",
+     38.297,
+     38.457
+    ],
+    [
+     "gute",
+     38.457,
+     38.767
+    ],
+    [
+     "Geschirr?",
+     38.777,
+     39.167
+    ],
+    [
+     "Oder",
+     39.337,
+     39.577
+    ],
+    [
+     "schonst",
+     39.577,
+     39.977
+    ],
+    [
+     "du",
+     39.977,
+     40.057
+    ],
+    [
+     "es",
+     40.057,
+     40.207
+    ],
+    [
+     "für",
+     40.217,
+     40.377
+    ],
+    [
+     "Fremde?",
+     40.377,
+     40.807
+    ]
+   ]
+  }
+ ]
+};

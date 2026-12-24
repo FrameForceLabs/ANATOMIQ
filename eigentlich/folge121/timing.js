@@ -1,1 +1,597 @@
-window.TIMING={"total": 52.03500000000007, "segments": [{"id": "h1", "scene": 0, "text": "Neunundneunzigmal sagt er Ja. Einmal sagt er Nein. Jetzt ist er egoistisch.", "start": 0.1, "end": 5.24, "words": [["Neunundneunzigmal", 0.1, 1.125], ["sagt", 1.125, 1.435], ["er", 1.435, 1.635], ["Ja.", 1.635, 1.89], ["Einmal", 2.07, 2.49], ["sagt", 2.49, 2.8], ["er", 2.8, 3.0], ["Nein.", 3.0, 3.365], ["Jetzt", 3.545, 3.91], ["ist", 3.91, 4.165], ["er", 4.165, 4.365], ["egoistisch.", 4.365, 5.06]]}, {"id": "a1", "scene": 1, "text": "Einmal Ja. Er hilft beim Umzug. Dritter Stock, ohne Aufzug.", "start": 5.86, "end": 10.049999999999999, "words": [["Einmal", 5.86, 6.28], ["Ja.", 6.28, 6.535], ["Er", 6.715, 6.915], ["hilft", 6.915, 7.28], ["beim", 7.28, 7.59], ["Umzug.", 7.59, 8.01], ["Dritter", 8.19, 8.665], ["Stock,", 8.665, 9.085], ["ohne", 9.085, 9.395], ["Aufzug.", 9.395, 9.87]]}, {"id": "b1", "scene": 2, "text": "Dreißigmal Ja. Er leiht Geld. Er passt auf den Hund auf.", "start": 10.62, "end": 14.680000000000001, "words": [["Dreißigmal", 10.62, 11.26], ["Ja.", 11.26, 11.515], ["Er", 11.695, 11.895], ["leiht", 11.895, 12.26], ["Geld.", 12.26, 12.625], ["Er", 12.805, 13.005], ["passt", 13.005, 13.37], ["auf", 13.37, 13.625], ["den", 13.625, 13.88], ["Hund", 13.88, 14.19], ["auf.", 14.19, 14.5]]}, {"id": "b2", "scene": 2, "text": "Achtzigmal Ja. Es ist Sonntag. Er hat Fieber. Er fährt trotzdem los.", "start": 15.250000000000002, "end": 20.185, "words": [["Achtzigmal", 15.25, 15.89], ["Ja.", 15.89, 16.145], ["Es", 16.325, 16.525], ["ist", 16.525, 16.78], ["Sonntag.", 16.78, 17.31], ["Er", 17.49, 17.69], ["hat", 17.69, 17.945], ["Fieber.", 17.945, 18.42], ["Er", 18.6, 18.8], ["fährt", 18.8, 19.165], ["trotzdem", 19.165, 19.695], ["los.", 19.695, 20.005]]}, {"id": "b3", "scene": 2, "text": "Dann der Anruf Nummer hundert. Er sagt: Heute kann ich nicht.", "start": 20.755, "end": 24.909999999999993, "words": [["Dann", 20.755, 21.065], ["der", 21.065, 21.32], ["Anruf", 21.32, 21.685], ["Nummer", 21.685, 22.105], ["hundert.", 22.105, 22.635], ["Er", 22.815, 23.015], ["sagt:", 23.015, 23.38], ["Heute", 23.38, 23.745], ["kann", 23.745, 24.055], ["ich", 24.055, 24.31], ["nicht.", 24.31, 24.73]]}, {"id": "b4", "scene": 2, "text": "Stille. Dann kommt: Du hast dich echt verändert.", "start": 25.82999999999999, "end": 29.16499999999999, "words": [["Stille.", 25.83, 26.305], ["Dann", 26.485, 26.795], ["kommt:", 26.795, 27.215], ["Du", 27.215, 27.415], ["hast", 27.415, 27.725], ["dich", 27.725, 28.035], ["echt", 28.035, 28.345], ["verändert.", 28.345, 28.985]]}, {"id": "d1", "scene": 3, "text": "Als Kind hieß es: Du bist so lieb, du hilfst immer.", "start": 29.73499999999999, "end": 33.15999999999998, "words": [["Als", 29.735, 29.99], ["Kind", 29.99, 30.3], ["hieß", 30.3, 30.61], ["es:", 30.61, 30.865], ["Du", 30.865, 31.065], ["bist", 31.065, 31.375], ["so", 31.375, 31.575], ["lieb,", 31.575, 31.94], ["du", 31.94, 32.14], ["hilfst", 32.14, 32.56], ["immer.", 32.56, 32.98]]}, {"id": "d2", "scene": 3, "text": "Und seine Freundin? Sie mag ihn sehr. Besonders beim Tapezieren.", "start": 33.72999999999998, "end": 38.015, "words": [["Und", 33.73, 33.985], ["seine", 33.985, 34.35], ["Freundin?", 34.35, 34.935], ["Sie", 34.935, 35.19], ["mag", 35.19, 35.445], ["ihn", 35.445, 35.7], ["sehr.", 35.7, 36.065], ["Besonders", 36.245, 36.83], ["beim", 36.83, 37.14], ["Tapezieren.", 37.14, 37.835]]}, {"id": "g1", "scene": 4, "text": "Eine Grenze zeigt, wer dich mochte. Und wer nur dein Ja.", "start": 38.585, "end": 42.465000000000025, "words": [["Eine", 38.585, 38.895], ["Grenze", 38.895, 39.315], ["zeigt,", 39.315, 39.735], ["wer", 39.735, 39.99], ["dich", 39.99, 40.3], ["mochte.", 40.3, 40.775], ["Und", 40.955, 41.21], ["wer", 41.21, 41.465], ["nur", 41.465, 41.72], ["dein", 41.72, 42.03], ["Ja.", 42.03, 42.285]]}, {"id": "e1", "scene": 5, "text": "Eigentlich warst du für sie nie der Beste. Du warst nur der Billigste.", "start": 43.185000000000024, "end": 47.90500000000005, "words": [["Eigentlich", 43.185, 43.825], ["warst", 43.825, 44.19], ["du", 44.19, 44.39], ["für", 44.39, 44.645], ["sie", 44.645, 44.9], ["nie", 44.9, 45.155], ["der", 45.155, 45.41], ["Beste.", 45.41, 45.83], ["Du", 46.01, 46.21], ["warst", 46.21, 46.575], ["nur", 46.575, 46.83], ["der", 46.83, 47.085], ["Billigste.", 47.085, 47.725]]}, {"id": "k1", "scene": 6, "text": "Wer bleibt, wenn du morgen Nein sagst?", "start": 48.62500000000005, "end": 51.015000000000065, "words": [["Wer", 48.625, 48.88], ["bleibt,", 48.88, 49.355], ["wenn", 49.355, 49.665], ["du", 49.665, 49.865], ["morgen", 49.865, 50.285], ["Nein", 50.285, 50.595], ["sagst?", 50.595, 51.015]]}]};
+window.TIMING={
+ "total": 42.191,
+ "segments": [
+  {
+   "id": "h0",
+   "scene": 0,
+   "cap": "Das hast du nie gesagt.",
+   "say": "Das hast du nie gesagt.",
+   "score": 1.0,
+   "asr": "Das hast du nie gesagt.",
+   "emph": [],
+   "start": 0.12,
+   "end": 1.646,
+   "words": [
+    [
+     "Das",
+     0.12,
+     0.26
+    ],
+    [
+     "hast",
+     0.35,
+     0.67
+    ],
+    [
+     "du",
+     0.67,
+     0.86
+    ],
+    [
+     "nie",
+     0.91,
+     1.14
+    ],
+    [
+     "gesagt.",
+     1.15,
+     1.646
+    ]
+   ]
+  },
+  {
+   "id": "h1",
+   "scene": 0,
+   "cap": "Neunundneunzigmal sagt er Ja. Einmal sagt er Nein. Jetzt ist er egoistisch.",
+   "say": "Neunundneunzigmal sagt er Ja. Einmal sagt er Nein. Jetzt ist er egoistisch.",
+   "score": 1.0,
+   "asr": "99 Mal sagt er ja, einmal sagt er Nein, jetzt ist er egoistisch.",
+   "emph": [],
+   "start": 2.096,
+   "end": 7.568,
+   "words": [
+    [
+     "Neunundneunzigmal",
+     2.566,
+     3.276
+    ],
+    [
+     "sagt",
+     3.286,
+     3.516
+    ],
+    [
+     "er",
+     3.606,
+     3.796
+    ],
+    [
+     "Ja.",
+     3.846,
+     4.036
+    ],
+    [
+     "Einmal",
+     4.326,
+     4.796
+    ],
+    [
+     "sagt",
+     4.806,
+     5.036
+    ],
+    [
+     "er",
+     5.046,
+     5.276
+    ],
+    [
+     "Nein.",
+     5.366,
+     5.636
+    ],
+    [
+     "Jetzt",
+     6.006,
+     6.246
+    ],
+    [
+     "ist",
+     6.246,
+     6.476
+    ],
+    [
+     "er",
+     6.486,
+     6.636
+    ],
+    [
+     "egoistisch.",
+     6.646,
+     7.568
+    ]
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 1,
+   "cap": "Achtzigmal Ja. Es ist Sonntag. Er hat Fieber. Er fährt trotzdem los.",
+   "say": "Achtzigmal Ja. Es ist Sonntag. Er hat Fieber. Er fährt trotzdem los.",
+   "score": 1.0,
+   "asr": "80 mal, ja, es ist Sonntag. Er hat Fieber. Er fährt trotzdem los.",
+   "emph": [],
+   "start": 8.268,
+   "end": 13.612,
+   "words": [
+    [
+     "Achtzigmal",
+     8.338,
+     8.968
+    ],
+    [
+     "Ja.",
+     9.218,
+     9.408
+    ],
+    [
+     "Es",
+     9.618,
+     9.768
+    ],
+    [
+     "ist",
+     9.778,
+     10.008
+    ],
+    [
+     "Sonntag.",
+     10.018,
+     10.568
+    ],
+    [
+     "Er",
+     10.738,
+     10.888
+    ],
+    [
+     "hat",
+     10.898,
+     11.128
+    ],
+    [
+     "Fieber.",
+     11.138,
+     11.715
+    ],
+    [
+     "Er",
+     11.938,
+     12.088
+    ],
+    [
+     "fährt",
+     12.098,
+     12.488
+    ],
+    [
+     "trotzdem",
+     12.578,
+     13.168
+    ],
+    [
+     "los.",
+     13.218,
+     13.501
+    ]
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 1,
+   "cap": "Dann der Anruf Nummer hundert. Er sagt: Heute kann ich nicht.",
+   "say": "Dann der Anruf Nummer hundert. Er sagt: Heute kann ich nicht.",
+   "score": 0.97,
+   "asr": "Dann der Anruf Nummer 100. Er sagt, heute kann ich nicht.",
+   "emph": [],
+   "start": 14.062,
+   "end": 17.231,
+   "words": [
+    [
+     "Dann",
+     14.062,
+     14.212
+    ],
+    [
+     "der",
+     14.212,
+     14.372
+    ],
+    [
+     "Anruf",
+     14.372,
+     14.682
+    ],
+    [
+     "Nummer",
+     14.772,
+     15.109
+    ],
+    [
+     "hundert.",
+     15.192,
+     15.322
+    ],
+    [
+     "Er",
+     15.572,
+     15.722
+    ],
+    [
+     "sagt:",
+     15.732,
+     15.962
+    ],
+    [
+     "Heute",
+     16.212,
+     16.532
+    ],
+    [
+     "kann",
+     16.532,
+     16.772
+    ],
+    [
+     "ich",
+     16.772,
+     17.002
+    ],
+    [
+     "nicht.",
+     17.012,
+     17.231
+    ]
+   ]
+  },
+  {
+   "id": "b4",
+   "scene": 1,
+   "cap": "Stille. Dann kommt: Du hast dich echt verändert.",
+   "say": "Stille. Dann kommt: Du hast dich echt verändert.",
+   "score": 1.0,
+   "asr": "Stille, dann kommt, du hast dich echt verändert.",
+   "emph": [],
+   "start": 18.031,
+   "end": 21.444,
+   "words": [
+    [
+     "Stille.",
+     18.031,
+     18.511
+    ],
+    [
+     "Dann",
+     18.661,
+     18.901
+    ],
+    [
+     "kommt:",
+     18.901,
+     19.291
+    ],
+    [
+     "Du",
+     19.621,
+     19.811
+    ],
+    [
+     "hast",
+     19.861,
+     20.101
+    ],
+    [
+     "dich",
+     20.101,
+     20.411
+    ],
+    [
+     "echt",
+     20.421,
+     20.731
+    ],
+    [
+     "verändert.",
+     20.741,
+     21.291
+    ]
+   ]
+  },
+  {
+   "id": "d2",
+   "scene": 2,
+   "cap": "Und seine Freundin? Sie mag ihn sehr. Besonders beim Tapezieren.",
+   "say": "Und seine Freundin? Sie mag ihn sehr. Besonders beim Tapezieren.",
+   "score": 1.0,
+   "asr": "Und seine Freundin, sie mag ihn sehr, besonders beim Tapezieren.",
+   "emph": [],
+   "start": 22.094,
+   "end": 26.469,
+   "words": [
+    [
+     "Und",
+     22.094,
+     22.207
+    ],
+    [
+     "seine",
+     22.244,
+     22.634
+    ],
+    [
+     "Freundin?",
+     22.644,
+     23.154
+    ],
+    [
+     "Sie",
+     23.364,
+     23.594
+    ],
+    [
+     "mag",
+     23.604,
+     23.887
+    ],
+    [
+     "ihn",
+     23.924,
+     24.154
+    ],
+    [
+     "sehr.",
+     24.164,
+     24.414
+    ],
+    [
+     "Besonders",
+     24.564,
+     25.124
+    ],
+    [
+     "beim",
+     25.124,
+     25.394
+    ],
+    [
+     "Tapezieren.",
+     25.444,
+     26.469
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 3,
+   "cap": "Eigentlich warst du für sie nie der Beste. Du warst nur der Billigste.",
+   "say": "Eigentlich warst du für sie nie der Beste. Du warst nur der Billigste.",
+   "score": 1.0,
+   "asr": "Eigentlich warst du für sie nie der Beste, du warst nur der Billigste.",
+   "emph": [],
+   "start": 27.119,
+   "end": 30.974,
+   "words": [
+    [
+     "Eigentlich",
+     27.119,
+     27.669
+    ],
+    [
+     "warst",
+     27.669,
+     27.909
+    ],
+    [
+     "du",
+     27.909,
+     28.059
+    ],
+    [
+     "für",
+     28.069,
+     28.299
+    ],
+    [
+     "sie",
+     28.309,
+     28.469
+    ],
+    [
+     "nie",
+     28.469,
+     28.699
+    ],
+    [
+     "der",
+     28.709,
+     28.869
+    ],
+    [
+     "Beste.",
+     28.869,
+     29.279
+    ],
+    [
+     "Du",
+     29.429,
+     29.579
+    ],
+    [
+     "warst",
+     29.589,
+     29.899
+    ],
+    [
+     "nur",
+     29.909,
+     30.069
+    ],
+    [
+     "der",
+     30.069,
+     30.299
+    ],
+    [
+     "Billigste.",
+     30.309,
+     30.974
+    ]
+   ]
+  },
+  {
+   "id": "g1",
+   "scene": 4,
+   "cap": "Eine Grenze zeigt, wer dich mochte. Und wer nur dein Ja.",
+   "say": "Eine Grenze zeigt, wer dich mochte. Und wer nur dein Ja.",
+   "score": 1.0,
+   "asr": "Eine Grenze zeigt, wer dich mochte, und wer nur dein Ja.",
+   "emph": [],
+   "start": 31.774,
+   "end": 35.393,
+   "words": [
+    [
+     "Eine",
+     31.774,
+     31.924
+    ],
+    [
+     "Grenze",
+     31.924,
+     32.394
+    ],
+    [
+     "zeigt,",
+     32.404,
+     32.687
+    ],
+    [
+     "wer",
+     32.724,
+     32.954
+    ],
+    [
+     "dich",
+     32.964,
+     33.194
+    ],
+    [
+     "mochte.",
+     33.204,
+     33.694
+    ],
+    [
+     "Und",
+     33.764,
+     33.994
+    ],
+    [
+     "wer",
+     34.004,
+     34.287
+    ],
+    [
+     "nur",
+     34.324,
+     34.607
+    ],
+    [
+     "dein",
+     34.644,
+     34.994
+    ],
+    [
+     "Ja.",
+     35.044,
+     35.314
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "scene": 5,
+   "cap": "Sagst du immer Ja? Oder rufst du nur an, wenn du etwas brauchst?",
+   "say": "Sagst du immer Ja? Oder rufst du nur an, wenn du etwas brauchst?",
+   "score": 1.0,
+   "asr": "Sagst du immer ja, oder rufst du nur an, wenn du etwas brauchst?",
+   "emph": [],
+   "start": 36.193,
+   "end": 39.591,
+   "words": [
+    [
+     "Sagst",
+     36.193,
+     36.573
+    ],
+    [
+     "du",
+     36.583,
+     36.733
+    ],
+    [
+     "immer",
+     36.743,
+     37.063
+    ],
+    [
+     "Ja?",
+     37.063,
+     37.253
+    ],
+    [
+     "Oder",
+     37.383,
+     37.623
+    ],
+    [
+     "rufst",
+     37.623,
+     38.013
+    ],
+    [
+     "du",
+     38.023,
+     38.103
+    ],
+    [
+     "nur",
+     38.103,
+     38.263
+    ],
+    [
+     "an,",
+     38.263,
+     38.373
+    ],
+    [
+     "wenn",
+     38.423,
+     38.583
+    ],
+    [
+     "du",
+     38.583,
+     38.773
+    ],
+    [
+     "etwas",
+     38.823,
+     39.063
+    ],
+    [
+     "brauchst?",
+     39.063,
+     39.591
+    ]
+   ]
+  }
+ ]
+};

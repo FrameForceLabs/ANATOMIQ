@@ -1,1 +1,592 @@
-window.TIMING={"total": 54.33000000000009, "segments": [{"id": "h1", "scene": 0, "text": "Ihre beste Freundin ist schwanger. Ihr Lächeln kommt eine Sekunde zu spät.", "start": 0.1, "end": 5.005, "words": [["Ihre", 0.1, 0.41], ["beste", 0.41, 0.775], ["Freundin", 0.775, 1.305], ["ist", 1.305, 1.56], ["schwanger.", 1.56, 2.2], ["Ihr", 2.38, 2.635], ["Lächeln", 2.635, 3.11], ["kommt", 3.11, 3.475], ["eine", 3.475, 3.785], ["Sekunde", 3.785, 4.26], ["zu", 4.26, 4.46], ["spät.", 4.46, 4.825]]}, {"id": "a1", "scene": 1, "text": "Mira umarmt sie. Über Leas Schulter schaut sie ins Leere.", "start": 5.725, "end": 9.625, "words": [["Mira", 5.725, 6.035], ["umarmt", 6.035, 6.455], ["sie.", 6.455, 6.765], ["Über", 6.945, 7.255], ["Leas", 7.255, 7.565], ["Schulter", 7.565, 8.095], ["schaut", 8.095, 8.515], ["sie", 8.515, 8.77], ["ins", 8.77, 9.025], ["Leere.", 9.025, 9.445]]}, {"id": "b1", "scene": 2, "text": "Bei der Verlobung waren es zwei Sekunden. Sie hatte etwas im Auge.", "start": 10.195, "end": 14.660000000000004, "words": [["Bei", 10.195, 10.45], ["der", 10.45, 10.705], ["Verlobung", 10.705, 11.29], ["waren", 11.29, 11.655], ["es", 11.655, 11.855], ["zwei", 11.855, 12.165], ["Sekunden.", 12.165, 12.75], ["Sie", 12.93, 13.185], ["hatte", 13.185, 13.55], ["etwas", 13.55, 13.915], ["im", 13.915, 14.115], ["Auge.", 14.115, 14.48]]}, {"id": "b2", "scene": 2, "text": "Beim neuen Haus drei. Sie fragte sofort nach der Miete.", "start": 15.230000000000004, "end": 19.020000000000007, "words": [["Beim", 15.23, 15.54], ["neuen", 15.54, 15.905], ["Haus", 15.905, 16.215], ["drei.", 16.215, 16.58], ["Sie", 16.76, 17.015], ["fragte", 17.015, 17.435], ["sofort", 17.435, 17.855], ["nach", 17.855, 18.165], ["der", 18.165, 18.42], ["Miete.", 18.42, 18.84]]}, {"id": "b3", "scene": 2, "text": "Nachts schreibt sie Lea sieben Herzen. Und legt das Handy weg.", "start": 19.590000000000007, "end": 23.800000000000004, "words": [["Nachts", 19.59, 20.01], ["schreibt", 20.01, 20.54], ["sie", 20.54, 20.795], ["Lea", 20.795, 21.05], ["sieben", 21.05, 21.47], ["Herzen.", 21.47, 21.945], ["Und", 22.125, 22.38], ["legt", 22.38, 22.69], ["das", 22.69, 22.945], ["Handy", 22.945, 23.31], ["weg.", 23.31, 23.62]]}, {"id": "b4", "scene": 2, "text": "Neben ihrem Bett liegt auch ein Test. Der dritte. Negativ.", "start": 24.620000000000005, "end": 28.755, "words": [["Neben", 24.62, 24.985], ["ihrem", 24.985, 25.35], ["Bett", 25.35, 25.66], ["liegt", 25.66, 26.025], ["auch", 26.025, 26.335], ["ein", 26.335, 26.59], ["Test.", 26.59, 26.955], ["Der", 27.135, 27.39], ["dritte.", 27.39, 27.865], ["Negativ.", 28.045, 28.575]]}, {"id": "d1", "scene": 3, "text": "Der Kollege wird befördert. Du klatschst. Du rechnest.", "start": 29.875, "end": 33.72, "words": [["Der", 29.875, 30.13], ["Kollege", 30.13, 30.605], ["wird", 30.605, 30.915], ["befördert.", 30.915, 31.555], ["Du", 31.735, 31.935], ["klatschst.", 31.935, 32.575], ["Du", 32.755, 32.955], ["rechnest.", 32.955, 33.54]]}, {"id": "d2", "scene": 3, "text": "Ihre Schwester hatte die Eins. Papa hat nur ein Blatt aufgehängt.", "start": 34.29, "end": 38.66500000000002, "words": [["Ihre", 34.29, 34.6], ["Schwester", 34.6, 35.185], ["hatte", 35.185, 35.55], ["die", 35.55, 35.805], ["Eins.", 35.805, 36.17], ["Papa", 36.35, 36.66], ["hat", 36.66, 36.915], ["nur", 36.915, 37.17], ["ein", 37.17, 37.425], ["Blatt", 37.425, 37.79], ["aufgehängt.", 37.79, 38.485]]}, {"id": "g1", "scene": 4, "text": "Das ist Neid. Er sagt nicht, dass du schlecht bist. Er sagt, was fehlt.", "start": 39.38500000000002, "end": 44.37500000000005, "words": [["Das", 39.385, 39.64], ["ist", 39.64, 39.895], ["Neid.", 39.895, 40.26], ["Er", 40.44, 40.64], ["sagt", 40.64, 40.95], ["nicht,", 40.95, 41.37], ["dass", 41.37, 41.68], ["du", 41.68, 41.88], ["schlecht", 41.88, 42.41], ["bist.", 42.41, 42.775], ["Er", 42.955, 43.155], ["sagt,", 43.155, 43.52], ["was", 43.52, 43.775], ["fehlt.", 43.775, 44.195]]}, {"id": "e1", "scene": 5, "text": "Eigentlich gönnst du es ihr. Du gönnst es dir nur auch.", "start": 45.19500000000005, "end": 49.020000000000074, "words": [["Eigentlich", 45.195, 45.835], ["gönnst", 45.835, 46.255], ["du", 46.255, 46.455], ["es", 46.455, 46.655], ["ihr.", 46.655, 46.965], ["Du", 47.145, 47.345], ["gönnst", 47.345, 47.765], ["es", 47.765, 47.965], ["dir", 47.965, 48.22], ["nur", 48.22, 48.475], ["auch.", 48.475, 48.84]]}, {"id": "k1", "scene": 6, "text": "Bei welcher guten Nachricht musstest du zuerst schlucken?", "start": 49.840000000000074, "end": 53.31000000000009, "words": [["Bei", 49.84, 50.095], ["welcher", 50.095, 50.57], ["guten", 50.57, 50.935], ["Nachricht", 50.935, 51.52], ["musstest", 51.52, 52.05], ["du", 52.05, 52.25], ["zuerst", 52.25, 52.67], ["schlucken?", 52.67, 53.31]]}]};
+window.TIMING={
+ "total": 41.646,
+ "segments": [
+  {
+   "id": "h0",
+   "scene": 0,
+   "cap": "Das hast du nie gesagt.",
+   "say": "Das hast du nie gesagt.",
+   "score": 1.0,
+   "asr": "Das hast du nie gesagt.",
+   "emph": [],
+   "start": 0.12,
+   "end": 1.646,
+   "words": [
+    [
+     "Das",
+     0.12,
+     0.26
+    ],
+    [
+     "hast",
+     0.35,
+     0.67
+    ],
+    [
+     "du",
+     0.67,
+     0.86
+    ],
+    [
+     "nie",
+     0.91,
+     1.14
+    ],
+    [
+     "gesagt.",
+     1.15,
+     1.646
+    ]
+   ]
+  },
+  {
+   "id": "h1",
+   "scene": 0,
+   "cap": "Ihre beste Freundin ist schwanger. Ihr Lächeln kommt eine Sekunde zu spät.",
+   "say": "Ihre beste Freundin ist schwanger. Ihr Lächeln kommt eine Sekunde zu spät.",
+   "score": 1.0,
+   "asr": "Ihre beste Freundin ist schwanger, ihr Lächeln kommt eine Sekunde zu spät.",
+   "emph": [],
+   "start": 2.096,
+   "end": 6.179,
+   "words": [
+    [
+     "Ihre",
+     2.096,
+     2.316
+    ],
+    [
+     "beste",
+     2.326,
+     2.726
+    ],
+    [
+     "Freundin",
+     2.726,
+     3.116
+    ],
+    [
+     "ist",
+     3.126,
+     3.286
+    ],
+    [
+     "schwanger.",
+     3.286,
+     3.756
+    ],
+    [
+     "Ihr",
+     3.926,
+     4.086
+    ],
+    [
+     "Lächeln",
+     4.086,
+     4.556
+    ],
+    [
+     "kommt",
+     4.566,
+     4.836
+    ],
+    [
+     "eine",
+     4.886,
+     5.046
+    ],
+    [
+     "Sekunde",
+     5.046,
+     5.526
+    ],
+    [
+     "zu",
+     5.526,
+     5.716
+    ],
+    [
+     "spät.",
+     5.766,
+     6.178
+    ]
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "cap": "Mira umarmt sie. Über Leas Schulter schaut sie ins Leere.",
+   "say": "Mira umarmt sie. Über Leas Schulter schaut sie ins Leere.",
+   "score": 0.978,
+   "asr": "Mira umarmt sie. Über Lias Schulter schaut sie ins Leere.",
+   "emph": [],
+   "start": 6.979,
+   "end": 10.55,
+   "words": [
+    [
+     "Mira",
+     6.979,
+     7.412
+    ],
+    [
+     "umarmt",
+     7.449,
+     7.999
+    ],
+    [
+     "sie.",
+     8.009,
+     8.186
+    ],
+    [
+     "Über",
+     8.329,
+     8.569
+    ],
+    [
+     "Leas",
+     8.569,
+     9.159
+    ],
+    [
+     "Schulter",
+     9.209,
+     9.529
+    ],
+    [
+     "schaut",
+     9.529,
+     9.839
+    ],
+    [
+     "sie",
+     9.849,
+     9.929
+    ],
+    [
+     "ins",
+     9.929,
+     10.159
+    ],
+    [
+     "Leere.",
+     10.169,
+     10.506
+    ]
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "cap": "Nachts schreibt sie Lea sieben Herzen. Und legt das Handy weg.",
+   "say": "Nachts schreibt sie Lea sieben Herzen. Und legt das Handy weg.",
+   "score": 1.0,
+   "asr": "Nachts schreibt sie Lea sieben Herzen und legt das Handy weg.",
+   "emph": [],
+   "start": 11.2,
+   "end": 15.13,
+   "words": [
+    [
+     "Nachts",
+     11.2,
+     11.58
+    ],
+    [
+     "schreibt",
+     11.67,
+     12.07
+    ],
+    [
+     "sie",
+     12.07,
+     12.23
+    ],
+    [
+     "Lea",
+     12.23,
+     12.54
+    ],
+    [
+     "sieben",
+     12.79,
+     13.11
+    ],
+    [
+     "Herzen.",
+     13.11,
+     13.633
+    ],
+    [
+     "Und",
+     13.67,
+     13.9
+    ],
+    [
+     "legt",
+     13.91,
+     14.22
+    ],
+    [
+     "das",
+     14.23,
+     14.39
+    ],
+    [
+     "Handy",
+     14.39,
+     14.7
+    ],
+    [
+     "weg.",
+     14.87,
+     15.129
+    ]
+   ]
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "cap": "Neben ihrem Bett liegt auch ein Test. Der dritte. Negativ.",
+   "say": "Neben ihrem Bett liegt auch ein Test. Der dritte. Negativ.",
+   "score": 1.0,
+   "asr": "Neben ihrem Bett liegt auch ein Test, der dritte. Negativ.",
+   "emph": [],
+   "start": 15.83,
+   "end": 20.239,
+   "words": [
+    [
+     "Neben",
+     15.83,
+     16.21
+    ],
+    [
+     "ihrem",
+     16.22,
+     16.54
+    ],
+    [
+     "Bett",
+     16.54,
+     16.93
+    ],
+    [
+     "liegt",
+     16.94,
+     17.21
+    ],
+    [
+     "auch",
+     17.26,
+     17.42
+    ],
+    [
+     "ein",
+     17.42,
+     17.65
+    ],
+    [
+     "Test.",
+     17.66,
+     17.997
+    ],
+    [
+     "Der",
+     18.22,
+     18.38
+    ],
+    [
+     "dritte.",
+     18.38,
+     18.97
+    ],
+    [
+     "Negativ.",
+     19.34,
+     20.23
+    ]
+   ]
+  },
+  {
+   "id": "d2",
+   "scene": 3,
+   "cap": "Ihre Schwester hatte die Eins. Papa hat nur ein Blatt aufgehängt.",
+   "say": "Ihre Schwester hatte die Eins. Papa hat nur ein Blatt aufgehängt.",
+   "score": 1.0,
+   "asr": "Ihre Schwester hatte die Eins, Papa hat nur ein Blatt aufgehängt.",
+   "emph": [],
+   "start": 21.439,
+   "end": 25.299,
+   "words": [
+    [
+     "Ihre",
+     21.439,
+     21.659
+    ],
+    [
+     "Schwester",
+     21.669,
+     22.229
+    ],
+    [
+     "hatte",
+     22.229,
+     22.469
+    ],
+    [
+     "die",
+     22.469,
+     22.629
+    ],
+    [
+     "Eins.",
+     22.629,
+     23.019
+    ],
+    [
+     "Papa",
+     23.189,
+     23.632
+    ],
+    [
+     "hat",
+     23.669,
+     23.829
+    ],
+    [
+     "nur",
+     23.829,
+     24.059
+    ],
+    [
+     "ein",
+     24.069,
+     24.229
+    ],
+    [
+     "Blatt",
+     24.229,
+     24.619
+    ],
+    [
+     "aufgehängt.",
+     24.629,
+     25.298
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 4,
+   "cap": "Eigentlich gönnst du es ihr. Du gönnst es dir nur auch.",
+   "say": "Eigentlich gönnst du es ihr. Du gönnst es dir nur auch.",
+   "score": 1.0,
+   "asr": "Eigentlich gönnst du es ihr, du gönnst es dir nur auch.",
+   "emph": [],
+   "start": 26.099,
+   "end": 29.87,
+   "words": [
+    [
+     "Eigentlich",
+     26.099,
+     26.569
+    ],
+    [
+     "gönnst",
+     26.569,
+     27.049
+    ],
+    [
+     "du",
+     27.049,
+     27.199
+    ],
+    [
+     "es",
+     27.209,
+     27.399
+    ],
+    [
+     "ihr.",
+     27.449,
+     27.732
+    ],
+    [
+     "Du",
+     28.009,
+     28.159
+    ],
+    [
+     "gönnst",
+     28.169,
+     28.719
+    ],
+    [
+     "es",
+     28.729,
+     28.919
+    ],
+    [
+     "dir",
+     28.969,
+     29.252
+    ],
+    [
+     "nur",
+     29.289,
+     29.572
+    ],
+    [
+     "auch.",
+     29.609,
+     29.871
+    ]
+   ]
+  },
+  {
+   "id": "g1",
+   "scene": 5,
+   "cap": "Das ist Neid. Er sagt nicht, dass du schlecht bist. Er sagt, was fehlt.",
+   "say": "Das ist Neid. Er sagt nicht, dass du schlecht bist. Er sagt, was fehlt.",
+   "score": 1.0,
+   "asr": "Das ist Neid. Er sagt nicht, dass du schlecht bist, er sagt, was fehlt.",
+   "emph": [],
+   "start": 30.77,
+   "end": 34.944,
+   "words": [
+    [
+     "Das",
+     30.77,
+     31.043
+    ],
+    [
+     "ist",
+     31.08,
+     31.363
+    ],
+    [
+     "Neid.",
+     31.4,
+     31.83
+    ],
+    [
+     "Er",
+     32.04,
+     32.19
+    ],
+    [
+     "sagt",
+     32.2,
+     32.43
+    ],
+    [
+     "nicht,",
+     32.52,
+     32.654
+    ],
+    [
+     "dass",
+     32.68,
+     32.84
+    ],
+    [
+     "du",
+     32.84,
+     32.99
+    ],
+    [
+     "schlecht",
+     33.0,
+     33.32
+    ],
+    [
+     "bist.",
+     33.32,
+     33.577
+    ],
+    [
+     "Er",
+     33.72,
+     33.87
+    ],
+    [
+     "sagt,",
+     33.88,
+     34.11
+    ],
+    [
+     "was",
+     34.2,
+     34.43
+    ],
+    [
+     "fehlt.",
+     34.44,
+     34.83
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "scene": 6,
+   "cap": "Sagst du es deiner Freundin? Oder schickst du wieder Herzen?",
+   "say": "Sagst du es deiner Freundin? Oder schickst du wieder Herzen?",
+   "score": 1.0,
+   "asr": "Sagst du es deiner Freundin oder schickst du wieder Herzen?",
+   "emph": [],
+   "start": 35.844,
+   "end": 39.046,
+   "words": [
+    [
+     "Sagst",
+     35.844,
+     36.154
+    ],
+    [
+     "du",
+     36.154,
+     36.344
+    ],
+    [
+     "es",
+     36.394,
+     36.544
+    ],
+    [
+     "deiner",
+     36.554,
+     36.874
+    ],
+    [
+     "Freundin?",
+     36.874,
+     37.344
+    ],
+    [
+     "Oder",
+     37.434,
+     37.674
+    ],
+    [
+     "schickst",
+     37.674,
+     38.144
+    ],
+    [
+     "du",
+     38.154,
+     38.304
+    ],
+    [
+     "wieder",
+     38.314,
+     38.554
+    ],
+    [
+     "Herzen?",
+     38.554,
+     39.046
+    ]
+   ]
+  }
+ ]
+};

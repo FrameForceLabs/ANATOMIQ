@@ -1,1 +1,630 @@
-window.TIMING={"total": 56.54000000000009, "segments": [{"id": "h1", "scene": 0, "text": "Er tippt sieben Minuten. Dann löscht er alles und schickt einen Daumen.", "start": 0.1, "end": 4.84, "words": [["Er", 0.1, 0.3], ["tippt", 0.3, 0.665], ["sieben", 0.665, 1.085], ["Minuten.", 1.085, 1.615], ["Dann", 1.795, 2.105], ["löscht", 2.105, 2.525], ["er", 2.525, 2.725], ["alles", 2.725, 3.09], ["und", 3.09, 3.345], ["schickt", 3.345, 3.82], ["einen", 3.82, 4.185], ["Daumen.", 4.185, 4.66]]}, {"id": "a1", "scene": 1, "text": "Seine Freundin hat seinen Geburtstag vergessen. Sie fragt: Alles gut?", "start": 5.46, "end": 9.840000000000002, "words": [["Seine", 5.46, 5.825], ["Freundin", 5.825, 6.355], ["hat", 6.355, 6.61], ["seinen", 6.61, 7.03], ["Geburtstag", 7.03, 7.67], ["vergessen.", 7.67, 8.31], ["Sie", 8.49, 8.745], ["fragt:", 8.745, 9.165], ["Alles", 9.165, 9.53], ["gut?", 9.53, 9.84]]}, {"id": "b1", "scene": 2, "text": "Er schreibt: Es hat weh getan. Ich saß da und habe gewartet.", "start": 10.410000000000002, "end": 14.545000000000003, "words": [["Er", 10.41, 10.61], ["schreibt:", 10.61, 11.195], ["Es", 11.195, 11.395], ["hat", 11.395, 11.65], ["weh", 11.65, 11.905], ["getan.", 11.905, 12.325], ["Ich", 12.505, 12.76], ["saß", 12.76, 13.015], ["da", 13.015, 13.215], ["und", 13.215, 13.47], ["habe", 13.47, 13.78], ["gewartet.", 13.78, 14.365]]}, {"id": "b2", "scene": 2, "text": "Dann wird es länger. Hundert Wörter. Alles steht da.", "start": 15.115000000000004, "end": 18.885, "words": [["Dann", 15.115, 15.425], ["wird", 15.425, 15.735], ["es", 15.735, 15.935], ["länger.", 15.935, 16.41], ["Hundert", 16.59, 17.065], ["Wörter.", 17.065, 17.54], ["Alles", 17.72, 18.085], ["steht", 18.085, 18.45], ["da.", 18.45, 18.705]]}, {"id": "b3", "scene": 2, "text": "Er liest es noch mal. Zu viel. Er löscht. Null Wörter.", "start": 19.605, "end": 23.734999999999992, "words": [["Er", 19.605, 19.805], ["liest", 19.805, 20.17], ["es", 20.17, 20.37], ["noch", 20.37, 20.68], ["mal.", 20.68, 20.99], ["Zu", 21.17, 21.37], ["viel.", 21.37, 21.735], ["Er", 21.915, 22.115], ["löscht.", 22.115, 22.59], ["Null", 22.77, 23.08], ["Wörter.", 23.08, 23.555]]}, {"id": "b4", "scene": 2, "text": "Gesendet: Passt schon. Mit Smiley.", "start": 24.554999999999993, "end": 27.014999999999993, "words": [["Gesendet:", 24.555, 25.14], ["Passt", 25.14, 25.505], ["schon.", 25.505, 25.925], ["Mit", 26.105, 26.36], ["Smiley.", 26.36, 26.835]]}, {"id": "c1", "scene": 3, "text": "Klar glaubt sie es. Er hat ihr ja nichts anderes gegeben.", "start": 27.834999999999994, "end": 31.769999999999992, "words": [["Klar", 27.835, 28.145], ["glaubt", 28.145, 28.565], ["sie", 28.565, 28.82], ["es.", 28.82, 29.075], ["Er", 29.255, 29.455], ["hat", 29.455, 29.71], ["ihr", 29.71, 29.965], ["ja", 29.965, 30.165], ["nichts", 30.165, 30.585], ["anderes", 30.585, 31.06], ["gegeben.", 31.06, 31.59]]}, {"id": "d1", "scene": 4, "text": "In der Schule hat er mal einen Brief geschrieben. Und zerrissen.", "start": 32.33999999999999, "end": 36.66000000000001, "words": [["In", 32.34, 32.54], ["der", 32.54, 32.795], ["Schule", 32.795, 33.215], ["hat", 33.215, 33.47], ["er", 33.47, 33.67], ["mal", 33.67, 33.925], ["einen", 33.925, 34.29], ["Brief", 34.29, 34.655], ["geschrieben.", 34.655, 35.405], ["Und", 35.585, 35.84], ["zerrissen.", 35.84, 36.48]]}, {"id": "d2", "scene": 4, "text": "Zu Mama sagt er am Telefon: Mir geht’s gut. Nach vier Sekunden.", "start": 37.23000000000001, "end": 41.53000000000004, "words": [["Zu", 37.23, 37.43], ["Mama", 37.43, 37.74], ["sagt", 37.74, 38.05], ["er", 38.05, 38.25], ["am", 38.25, 38.45], ["Telefon:", 38.45, 38.98], ["Mir", 38.98, 39.235], ["geht’s", 39.235, 39.655], ["gut.", 39.655, 39.965], ["Nach", 40.145, 40.455], ["vier", 40.455, 40.765], ["Sekunden.", 40.765, 41.35]]}, {"id": "g1", "scene": 5, "text": "Das ist Selbstzensur. Er löscht nicht den Text. Er löscht sich.", "start": 42.10000000000004, "end": 46.54500000000006, "words": [["Das", 42.1, 42.355], ["ist", 42.355, 42.61], ["Selbstzensur.", 42.61, 43.415], ["Er", 43.595, 43.795], ["löscht", 43.795, 44.215], ["nicht", 44.215, 44.58], ["den", 44.58, 44.835], ["Text.", 44.835, 45.2], ["Er", 45.38, 45.58], ["löscht", 45.58, 46.0], ["sich.", 46.0, 46.365]]}, {"id": "e1", "scene": 6, "text": "Eigentlich fühlst du dich unverstanden. Dabei hast du nur nie gesendet.", "start": 47.26500000000006, "end": 51.97000000000008, "words": [["Eigentlich", 47.265, 47.905], ["fühlst", 47.905, 48.325], ["du", 48.325, 48.525], ["dich", 48.525, 48.835], ["unverstanden.", 48.835, 49.64], ["Dabei", 49.82, 50.185], ["hast", 50.185, 50.495], ["du", 50.495, 50.695], ["nur", 50.695, 50.95], ["nie", 50.95, 51.205], ["gesendet.", 51.205, 51.79]]}, {"id": "k1", "scene": 7, "text": "Welche Nachricht liegt noch ungesendet in dir?", "start": 52.690000000000076, "end": 55.52000000000009, "words": [["Welche", 52.69, 53.11], ["Nachricht", 53.11, 53.695], ["liegt", 53.695, 54.06], ["noch", 54.06, 54.37], ["ungesendet", 54.37, 55.01], ["in", 55.01, 55.21], ["dir?", 55.21, 55.52]]}]};
+window.TIMING={
+ "total": 43.242,
+ "segments": [
+  {
+   "id": "h0",
+   "scene": 0,
+   "cap": "Das hast du nie gesagt.",
+   "say": "Das hast du nie gesagt.",
+   "score": 1.0,
+   "asr": "Das hast du nie gesagt.",
+   "emph": [],
+   "start": 0.12,
+   "end": 1.646,
+   "words": [
+    [
+     "Das",
+     0.12,
+     0.26
+    ],
+    [
+     "hast",
+     0.35,
+     0.67
+    ],
+    [
+     "du",
+     0.67,
+     0.86
+    ],
+    [
+     "nie",
+     0.91,
+     1.14
+    ],
+    [
+     "gesagt.",
+     1.15,
+     1.646
+    ]
+   ]
+  },
+  {
+   "id": "h1",
+   "scene": 0,
+   "cap": "Er tippt sieben Minuten. Dann löscht er alles und schickt einen Daumen.",
+   "say": "Er tippt sieben Minuten. Dann löscht er alles und schickt einen Daumen.",
+   "score": 1.0,
+   "asr": "Er tippt sieben Minuten, dann löscht er alles und schickt einen Daumen.",
+   "emph": [],
+   "start": 2.096,
+   "end": 6.032,
+   "words": [
+    [
+     "Er",
+     2.096,
+     2.156
+    ],
+    [
+     "tippt",
+     2.246,
+     2.556
+    ],
+    [
+     "sieben",
+     2.646,
+     2.966
+    ],
+    [
+     "Minuten.",
+     2.966,
+     3.376
+    ],
+    [
+     "Dann",
+     3.526,
+     3.766
+    ],
+    [
+     "löscht",
+     3.766,
+     4.236
+    ],
+    [
+     "er",
+     4.246,
+     4.326
+    ],
+    [
+     "alles",
+     4.326,
+     4.646
+    ],
+    [
+     "und",
+     4.646,
+     4.806
+    ],
+    [
+     "schickt",
+     4.806,
+     5.276
+    ],
+    [
+     "einen",
+     5.286,
+     5.526
+    ],
+    [
+     "Daumen.",
+     5.526,
+     6.032
+    ]
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "cap": "Seine Freundin hat seinen Geburtstag vergessen. Sie fragt: Alles gut?",
+   "say": "Seine Freundin hat seinen Geburtstag vergessen. Sie fragt: Alles gut?",
+   "score": 1.0,
+   "asr": "Seine Freundin hat seinen Geburtstag vergessen, sie fragt, alles gut?",
+   "emph": [],
+   "start": 6.732,
+   "end": 10.566,
+   "words": [
+    [
+     "Seine",
+     6.732,
+     6.962
+    ],
+    [
+     "Freundin",
+     6.962,
+     7.432
+    ],
+    [
+     "hat",
+     7.442,
+     7.602
+    ],
+    [
+     "seinen",
+     7.602,
+     7.842
+    ],
+    [
+     "Geburtstag",
+     7.842,
+     8.552
+    ],
+    [
+     "vergessen.",
+     8.562,
+     8.952
+    ],
+    [
+     "Sie",
+     9.122,
+     9.282
+    ],
+    [
+     "fragt:",
+     9.282,
+     9.592
+    ],
+    [
+     "Alles",
+     9.842,
+     10.162
+    ],
+    [
+     "gut?",
+     10.162,
+     10.392
+    ]
+   ]
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "cap": "Er schreibt: Es hat weh getan. Ich saß da und habe gewartet.",
+   "say": "Er schreibt: Es hat weh getan. Ich saß da und habe gewartet.",
+   "score": 1.0,
+   "asr": "Er schreibt, es hat weh getan. Ich saß da und habe gewartet.",
+   "emph": [],
+   "start": 11.216,
+   "end": 15.395,
+   "words": [
+    [
+     "Er",
+     11.216,
+     11.276
+    ],
+    [
+     "schreibt:",
+     11.286,
+     11.783
+    ],
+    [
+     "Es",
+     12.006,
+     12.156
+    ],
+    [
+     "hat",
+     12.166,
+     12.396
+    ],
+    [
+     "weh",
+     12.406,
+     12.716
+    ],
+    [
+     "getan.",
+     12.806,
+     13.156
+    ],
+    [
+     "Ich",
+     13.366,
+     13.526
+    ],
+    [
+     "saß",
+     13.526,
+     13.836
+    ],
+    [
+     "da",
+     13.926,
+     14.156
+    ],
+    [
+     "und",
+     14.246,
+     14.476
+    ],
+    [
+     "habe",
+     14.486,
+     14.726
+    ],
+    [
+     "gewartet.",
+     14.726,
+     15.395
+    ]
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "cap": "Er liest es noch mal. Zu viel. Er löscht. Null Wörter.",
+   "say": "Er liest es noch mal. Zu viel. Er löscht. Null Wörter.",
+   "score": 1.0,
+   "asr": "Er liest es nochmal. Zu viel. Er löscht. Null Wörter.",
+   "emph": [],
+   "start": 15.845,
+   "end": 19.273,
+   "words": [
+    [
+     "Er",
+     15.845,
+     15.905
+    ],
+    [
+     "liest",
+     15.915,
+     16.305
+    ],
+    [
+     "es",
+     16.315,
+     16.465
+    ],
+    [
+     "noch",
+     16.475,
+     16.635
+    ],
+    [
+     "mal.",
+     16.635,
+     16.812
+    ],
+    [
+     "Zu",
+     16.955,
+     17.105
+    ],
+    [
+     "viel.",
+     17.275,
+     17.465
+    ],
+    [
+     "Er",
+     17.595,
+     17.745
+    ],
+    [
+     "löscht.",
+     17.755,
+     18.252
+    ],
+    [
+     "Null",
+     18.395,
+     18.785
+    ],
+    [
+     "Wörter.",
+     18.795,
+     19.273
+    ]
+   ]
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "cap": "Gesendet: Passt schon. Mit Smiley.",
+   "say": "Gesendet: Passt schon. Mit Smiley.",
+   "score": 1.0,
+   "asr": "Gesendet, passt schon, mit Smiley.",
+   "emph": [],
+   "start": 19.973,
+   "end": 22.307,
+   "words": [
+    [
+     "Gesendet:",
+     19.973,
+     20.593
+    ],
+    [
+     "Passt",
+     20.763,
+     21.153
+    ],
+    [
+     "schon.",
+     21.163,
+     21.393
+    ],
+    [
+     "Mit",
+     21.483,
+     21.713
+    ],
+    [
+     "Smiley.",
+     21.723,
+     22.273
+    ]
+   ]
+  },
+  {
+   "id": "d2",
+   "scene": 3,
+   "cap": "Zu Mama sagt er am Telefon: Mir geht’s gut. Nach vier Sekunden.",
+   "say": "Zu Mama sagt er am Telefon: Mir geht’s gut. Nach vier Sekunden.",
+   "score": 0.979,
+   "asr": "Zur Mama sagte am Telefon, mir geht's gut, nach vier Sekunden.",
+   "emph": [],
+   "start": 23.207,
+   "end": 26.916,
+   "words": [
+    [
+     "Zu",
+     23.207,
+     23.267
+    ],
+    [
+     "Mama",
+     23.277,
+     23.677
+    ],
+    [
+     "sagt",
+     23.677,
+     23.987
+    ],
+    [
+     "er",
+     23.997,
+     24.067
+    ],
+    [
+     "am",
+     24.077,
+     24.227
+    ],
+    [
+     "Telefon:",
+     24.237,
+     24.627
+    ],
+    [
+     "Mir",
+     24.797,
+     25.027
+    ],
+    [
+     "geht’s",
+     25.037,
+     25.357
+    ],
+    [
+     "gut.",
+     25.357,
+     25.587
+    ],
+    [
+     "Nach",
+     25.757,
+     25.997
+    ],
+    [
+     "vier",
+     25.997,
+     26.307
+    ],
+    [
+     "Sekunden.",
+     26.317,
+     26.915
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 4,
+   "cap": "Eigentlich fühlst du dich unverstanden. Dabei hast du nur nie gesendet.",
+   "say": "Eigentlich fühlst du dich unverstanden. Dabei hast du nur nie gesendet.",
+   "score": 1.0,
+   "asr": "Eigentlich fühlst du dich unverstanden. Dabei hast du nur nie gesendet.",
+   "emph": [],
+   "start": 27.566,
+   "end": 32.147,
+   "words": [
+    [
+     "Eigentlich",
+     27.566,
+     28.036
+    ],
+    [
+     "fühlst",
+     28.036,
+     28.506
+    ],
+    [
+     "du",
+     28.516,
+     28.596
+    ],
+    [
+     "dich",
+     28.596,
+     28.826
+    ],
+    [
+     "unverstanden.",
+     28.836,
+     29.738
+    ],
+    [
+     "Dabei",
+     29.956,
+     30.346
+    ],
+    [
+     "hast",
+     30.516,
+     30.836
+    ],
+    [
+     "du",
+     30.836,
+     30.986
+    ],
+    [
+     "nur",
+     30.996,
+     31.226
+    ],
+    [
+     "nie",
+     31.236,
+     31.466
+    ],
+    [
+     "gesendet.",
+     31.476,
+     32.148
+    ]
+   ]
+  },
+  {
+   "id": "g1",
+   "scene": 5,
+   "cap": "Das ist Selbstzensur. Er löscht nicht den Text. Er löscht sich.",
+   "say": "Das ist Selbstzensur. Er löscht nicht den Text. Er löscht sich.",
+   "score": 1.0,
+   "asr": "Das ist Selbstzensur. Er löscht nicht den Text, er löscht sich.",
+   "emph": [],
+   "start": 32.947,
+   "end": 37.287,
+   "words": [
+    [
+     "Das",
+     32.947,
+     33.194
+    ],
+    [
+     "ist",
+     33.337,
+     33.567
+    ],
+    [
+     "Selbstzensur.",
+     33.577,
+     34.567
+    ],
+    [
+     "Er",
+     34.857,
+     35.007
+    ],
+    [
+     "löscht",
+     35.017,
+     35.497
+    ],
+    [
+     "nicht",
+     35.497,
+     35.737
+    ],
+    [
+     "den",
+     35.737,
+     35.897
+    ],
+    [
+     "Text.",
+     35.897,
+     36.207
+    ],
+    [
+     "Er",
+     36.377,
+     36.527
+    ],
+    [
+     "löscht",
+     36.537,
+     37.087
+    ],
+    [
+     "sich.",
+     37.097,
+     37.286
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "scene": 6,
+   "cap": "Schickst du es ab? Oder schickst du wieder den Daumen?",
+   "say": "Schickst du es ab? Oder schickst du wieder den Daumen?",
+   "score": 1.0,
+   "asr": "Schickst du es ab oder schickst du wieder den Daumen?",
+   "emph": [],
+   "start": 38.087,
+   "end": 40.642,
+   "words": [
+    [
+     "Schickst",
+     38.087,
+     38.467
+    ],
+    [
+     "du",
+     38.477,
+     38.557
+    ],
+    [
+     "es",
+     38.557,
+     38.747
+    ],
+    [
+     "ab?",
+     38.797,
+     38.987
+    ],
+    [
+     "Oder",
+     39.037,
+     39.277
+    ],
+    [
+     "schickst",
+     39.277,
+     39.677
+    ],
+    [
+     "du",
+     39.677,
+     39.827
+    ],
+    [
+     "wieder",
+     39.837,
+     39.997
+    ],
+    [
+     "den",
+     39.997,
+     40.157
+    ],
+    [
+     "Daumen?",
+     40.157,
+     40.642
+    ]
+   ]
+  }
+ ]
+};

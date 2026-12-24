@@ -1,1 +1,587 @@
-window.TIMING={"total": 56.670000000000094, "segments": [{"id": "h1", "scene": 0, "text": "Er löscht jedes Feuer in ihrem Haus. Seine Hände riechen nach Benzin.", "start": 0.1, "end": 4.73, "words": [["Er", 0.1, 0.3], ["löscht", 0.3, 0.72], ["jedes", 0.72, 1.085], ["Feuer", 1.085, 1.45], ["in", 1.45, 1.65], ["ihrem", 1.65, 2.015], ["Haus.", 2.015, 2.38], ["Seine", 2.56, 2.925], ["Hände", 2.925, 3.29], ["riechen", 3.29, 3.765], ["nach", 3.765, 4.075], ["Benzin.", 4.075, 4.55]]}, {"id": "a1", "scene": 1, "text": "Der erste Brand. Er steht sofort da. Mit einem Eimer.", "start": 5.45, "end": 9.31, "words": [["Der", 5.45, 5.705], ["erste", 5.705, 6.07], ["Brand.", 6.07, 6.49], ["Er", 6.67, 6.87], ["steht", 6.87, 7.235], ["sofort", 7.235, 7.655], ["da.", 7.655, 7.91], ["Mit", 8.09, 8.345], ["einem", 8.345, 8.71], ["Eimer.", 8.71, 9.13]]}, {"id": "b1", "scene": 2, "text": "Der zweite. Sie weint. Er hält sie und sagt: Ich bin ja da.", "start": 9.88, "end": 14.175000000000004, "words": [["Der", 9.88, 10.135], ["zweite.", 10.135, 10.61], ["Sie", 10.79, 11.045], ["weint.", 11.045, 11.465], ["Er", 11.645, 11.845], ["hält", 11.845, 12.155], ["sie", 12.155, 12.41], ["und", 12.41, 12.665], ["sagt:", 12.665, 13.03], ["Ich", 13.03, 13.285], ["bin", 13.285, 13.54], ["ja", 13.54, 13.74], ["da.", 13.74, 13.995]]}, {"id": "b2", "scene": 2, "text": "Der dritte. Sie zieht zu ihm. Bei ihm brennt es ja nie.", "start": 14.745000000000005, "end": 18.785, "words": [["Der", 14.745, 15.0], ["dritte.", 15.0, 15.475], ["Sie", 15.655, 15.91], ["zieht", 15.91, 16.275], ["zu", 16.275, 16.475], ["ihm.", 16.475, 16.785], ["Bei", 16.965, 17.22], ["ihm", 17.22, 17.475], ["brennt", 17.475, 17.895], ["es", 17.895, 18.095], ["ja", 18.095, 18.295], ["nie.", 18.295, 18.605]]}, {"id": "b3", "scene": 2, "text": "Beim Waschen fällt etwas aus seiner Jacke. Streichhölzer.", "start": 19.605, "end": 23.435, "words": [["Beim", 19.605, 19.915], ["Waschen", 19.915, 20.39], ["fällt", 20.39, 20.755], ["etwas", 20.755, 21.12], ["aus", 21.12, 21.375], ["seiner", 21.375, 21.795], ["Jacke.", 21.795, 22.215], ["Streichhölzer.", 22.395, 23.255]]}, {"id": "d1", "scene": 3, "text": "In echt klingt das so: In dem Kleid schämt man sich ja. Komm her, Schatz.", "start": 24.455, "end": 29.40999999999999, "words": [["In", 24.455, 24.655], ["echt", 24.655, 24.965], ["klingt", 24.965, 25.385], ["das", 25.385, 25.64], ["so:", 25.64, 25.895], ["In", 25.895, 26.095], ["dem", 26.095, 26.35], ["Kleid", 26.35, 26.715], ["schämt", 26.715, 27.135], ["man", 27.135, 27.39], ["sich", 27.39, 27.7], ["ja.", 27.7, 27.955], ["Komm", 28.135, 28.445], ["her,", 28.445, 28.755], ["Schatz.", 28.755, 29.23]]}, {"id": "d2", "scene": 3, "text": "Oder im Büro: Erst drei Nächte Druck. Dann gibt es Pizza. Alle klatschen.", "start": 29.97999999999999, "end": 35.044999999999995, "words": [["Oder", 29.98, 30.29], ["im", 30.29, 30.49], ["Büro:", 30.49, 30.855], ["Erst", 30.855, 31.165], ["drei", 31.165, 31.475], ["Nächte", 31.475, 31.895], ["Druck.", 31.895, 32.315], ["Dann", 32.495, 32.805], ["gibt", 32.805, 33.115], ["es", 33.115, 33.315], ["Pizza.", 33.315, 33.735], ["Alle", 33.915, 34.225], ["klatschen.", 34.225, 34.865]]}, {"id": "d3", "scene": 3, "text": "Als Kind hast du dich oft beim Falschen ausgeweint. Es war sonst keiner da.", "start": 35.614999999999995, "end": 40.645000000000024, "words": [["Als", 35.615, 35.87], ["Kind", 35.87, 36.18], ["hast", 36.18, 36.49], ["du", 36.49, 36.69], ["dich", 36.69, 37.0], ["oft", 37.0, 37.255], ["beim", 37.255, 37.565], ["Falschen", 37.565, 38.095], ["ausgeweint.", 38.095, 38.79], ["Es", 38.97, 39.17], ["war", 39.17, 39.425], ["sonst", 39.425, 39.79], ["keiner", 39.79, 40.21], ["da.", 40.21, 40.465]]}, {"id": "g1", "scene": 4, "text": "Problem und Lösung in einer Person. So fühlt sich Abhängigkeit an wie Liebe.", "start": 41.36500000000002, "end": 46.41500000000005, "words": [["Problem", 41.365, 41.84], ["und", 41.84, 42.095], ["Lösung", 42.095, 42.515], ["in", 42.515, 42.715], ["einer", 42.715, 43.08], ["Person.", 43.08, 43.555], ["So", 43.735, 43.935], ["fühlt", 43.935, 44.3], ["sich", 44.3, 44.61], ["Abhängigkeit", 44.61, 45.36], ["an", 45.36, 45.56], ["wie", 45.56, 45.815], ["Liebe.", 45.815, 46.235]]}, {"id": "e1", "scene": 5, "text": "Eigentlich hat er dich nie gerettet. Er hat nur aufgeräumt.", "start": 47.13500000000005, "end": 51.14500000000007, "words": [["Eigentlich", 47.135, 47.775], ["hat", 47.775, 48.03], ["er", 48.03, 48.23], ["dich", 48.23, 48.54], ["nie", 48.54, 48.795], ["gerettet.", 48.795, 49.38], ["Er", 49.56, 49.76], ["hat", 49.76, 50.015], ["nur", 50.015, 50.27], ["aufgeräumt.", 50.27, 50.965]]}, {"id": "k1", "scene": 6, "text": "Wer tröstet dich gerade für etwas, das er selbst getan hat?", "start": 51.96500000000007, "end": 55.65000000000009, "words": [["Wer", 51.965, 52.22], ["tröstet", 52.22, 52.695], ["dich", 52.695, 53.005], ["gerade", 53.005, 53.425], ["für", 53.425, 53.68], ["etwas,", 53.68, 54.1], ["das", 54.1, 54.355], ["er", 54.355, 54.555], ["selbst", 54.555, 54.975], ["getan", 54.975, 55.34], ["hat?", 55.34, 55.65]]}]};
+window.TIMING={
+ "total": 40.597,
+ "segments": [
+  {
+   "id": "h0",
+   "scene": 0,
+   "cap": "Das hast du nie gesagt.",
+   "say": "Das hast du nie gesagt.",
+   "score": 1.0,
+   "asr": "Das hast du nie gesagt.",
+   "emph": [],
+   "start": 0.12,
+   "end": 1.646,
+   "words": [
+    [
+     "Das",
+     0.12,
+     0.26
+    ],
+    [
+     "hast",
+     0.35,
+     0.67
+    ],
+    [
+     "du",
+     0.67,
+     0.86
+    ],
+    [
+     "nie",
+     0.91,
+     1.14
+    ],
+    [
+     "gesagt.",
+     1.15,
+     1.646
+    ]
+   ]
+  },
+  {
+   "id": "h1",
+   "scene": 0,
+   "cap": "Er löscht jedes Feuer in ihrem Haus. Seine Hände riechen nach Benzin.",
+   "say": "Er löscht jedes Feuer in ihrem Haus. Seine Hände riechen nach Benzin.",
+   "score": 1.0,
+   "asr": "Er löscht jedes Feuer in ihrem Haus, seine Hände riechen nach Benzin.",
+   "emph": [],
+   "start": 2.096,
+   "end": 5.794,
+   "words": [
+    [
+     "Er",
+     2.096,
+     2.156
+    ],
+    [
+     "löscht",
+     2.166,
+     2.636
+    ],
+    [
+     "jedes",
+     2.646,
+     2.886
+    ],
+    [
+     "Feuer",
+     2.886,
+     3.286
+    ],
+    [
+     "in",
+     3.286,
+     3.366
+    ],
+    [
+     "ihrem",
+     3.366,
+     3.686
+    ],
+    [
+     "Haus.",
+     3.686,
+     3.916
+    ],
+    [
+     "Seine",
+     4.086,
+     4.326
+    ],
+    [
+     "Hände",
+     4.326,
+     4.636
+    ],
+    [
+     "riechen",
+     4.646,
+     5.046
+    ],
+    [
+     "nach",
+     5.046,
+     5.206
+    ],
+    [
+     "Benzin.",
+     5.206,
+     5.756
+    ]
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "cap": "Der erste Brand. Er steht sofort da. Mit einem Eimer.",
+   "say": "Der erste Brand. Er steht sofort da. Mit einem Eimer.",
+   "score": 1.0,
+   "asr": "Der erste Brand. Er steht sofort da. Mit einem Eimer.",
+   "emph": [],
+   "start": 6.594,
+   "end": 11.403,
+   "words": [
+    [
+     "Der",
+     6.594,
+     6.734
+    ],
+    [
+     "erste",
+     6.744,
+     7.187
+    ],
+    [
+     "Brand.",
+     7.224,
+     7.774
+    ],
+    [
+     "Er",
+     8.184,
+     8.374
+    ],
+    [
+     "steht",
+     8.424,
+     8.854
+    ],
+    [
+     "sofort",
+     8.904,
+     9.587
+    ],
+    [
+     "da.",
+     9.624,
+     9.854
+    ],
+    [
+     "Mit",
+     10.184,
+     10.467
+    ],
+    [
+     "einem",
+     10.504,
+     10.824
+    ],
+    [
+     "Eimer.",
+     10.824,
+     11.404
+    ]
+   ]
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "cap": "Der zweite. Sie weint. Er hält sie und sagt: Ich bin ja da.",
+   "say": "Der zweite. Sie weint. Er hält sie und sagt: Ich bin ja da.",
+   "score": 1.0,
+   "asr": "Der zweite, sie weint, er hält sie und sagt: Ich bin ja da.",
+   "emph": [],
+   "start": 12.053,
+   "end": 16.33,
+   "words": [
+    [
+     "Der",
+     12.053,
+     12.113
+    ],
+    [
+     "zweite.",
+     12.123,
+     12.646
+    ],
+    [
+     "Sie",
+     12.843,
+     13.073
+    ],
+    [
+     "weint.",
+     13.083,
+     13.5
+    ],
+    [
+     "Er",
+     13.643,
+     13.793
+    ],
+    [
+     "hält",
+     13.803,
+     14.113
+    ],
+    [
+     "sie",
+     14.123,
+     14.283
+    ],
+    [
+     "und",
+     14.283,
+     14.513
+    ],
+    [
+     "sagt:",
+     14.523,
+     14.753
+    ],
+    [
+     "Ich",
+     15.243,
+     15.473
+    ],
+    [
+     "bin",
+     15.483,
+     15.766
+    ],
+    [
+     "ja",
+     15.803,
+     15.993
+    ],
+    [
+     "da.",
+     16.043,
+     16.193
+    ]
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "cap": "Beim Waschen fällt etwas aus seiner Jacke. Streichhölzer.",
+   "say": "Beim Waschen fällt etwas aus seiner Jacke. Streichhölzer.",
+   "score": 1.0,
+   "asr": "Beim Waschen fällt etwas aus seiner Jacke, Streichhölzer.",
+   "emph": [],
+   "start": 16.78,
+   "end": 20.004,
+   "words": [
+    [
+     "Beim",
+     16.78,
+     16.92
+    ],
+    [
+     "Waschen",
+     16.93,
+     17.49
+    ],
+    [
+     "fällt",
+     17.49,
+     17.88
+    ],
+    [
+     "etwas",
+     17.89,
+     18.13
+    ],
+    [
+     "aus",
+     18.13,
+     18.29
+    ],
+    [
+     "seiner",
+     18.29,
+     18.53
+    ],
+    [
+     "Jacke.",
+     18.53,
+     18.92
+    ],
+    [
+     "Streichhölzer.",
+     19.09,
+     19.987
+    ]
+   ]
+  },
+  {
+   "id": "d1",
+   "scene": 3,
+   "cap": "In echt klingt das so: In dem Kleid schämt man sich ja. Komm her, Schatz.",
+   "say": "In echt klingt das so: In dem Kleid schämt man sich ja. Komm her, Schatz.",
+   "score": 1.0,
+   "asr": "In echt klingt das so. In dem Kleid schämt man sich ja. Komm her, Schatz.",
+   "emph": [],
+   "start": 21.104,
+   "end": 25.223,
+   "words": [
+    [
+     "In",
+     21.104,
+     21.244
+    ],
+    [
+     "echt",
+     21.334,
+     21.574
+    ],
+    [
+     "klingt",
+     21.574,
+     21.884
+    ],
+    [
+     "das",
+     21.894,
+     22.054
+    ],
+    [
+     "so:",
+     22.054,
+     22.204
+    ],
+    [
+     "In",
+     22.374,
+     22.524
+    ],
+    [
+     "dem",
+     22.534,
+     22.694
+    ],
+    [
+     "Kleid",
+     22.694,
+     23.084
+    ],
+    [
+     "schämt",
+     23.094,
+     23.484
+    ],
+    [
+     "man",
+     23.494,
+     23.654
+    ],
+    [
+     "sich",
+     23.654,
+     23.814
+    ],
+    [
+     "ja.",
+     23.814,
+     24.004
+    ],
+    [
+     "Komm",
+     24.214,
+     24.364
+    ],
+    [
+     "her,",
+     24.454,
+     24.631
+    ],
+    [
+     "Schatz.",
+     24.694,
+     25.164
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 4,
+   "cap": "Eigentlich hat er dich nie gerettet. Er hat nur aufgeräumt.",
+   "say": "Eigentlich hat er dich nie gerettet. Er hat nur aufgeräumt.",
+   "score": 1.0,
+   "asr": "Eigentlich hat er dich nie gerettet, er hat nur aufgeräumt.",
+   "emph": [],
+   "start": 25.873,
+   "end": 29.129,
+   "words": [
+    [
+     "Eigentlich",
+     25.873,
+     26.343
+    ],
+    [
+     "hat",
+     26.343,
+     26.503
+    ],
+    [
+     "er",
+     26.503,
+     26.653
+    ],
+    [
+     "dich",
+     26.663,
+     26.823
+    ],
+    [
+     "nie",
+     26.823,
+     27.053
+    ],
+    [
+     "gerettet.",
+     27.063,
+     27.613
+    ],
+    [
+     "Er",
+     27.783,
+     27.933
+    ],
+    [
+     "hat",
+     27.943,
+     28.173
+    ],
+    [
+     "nur",
+     28.183,
+     28.343
+    ],
+    [
+     "aufgeräumt.",
+     28.343,
+     29.053
+    ]
+   ]
+  },
+  {
+   "id": "g1",
+   "scene": 5,
+   "cap": "Das ist Trauma Bonding. Wer dich verletzt, tröstet dich danach.",
+   "say": "Das ist Trauma Bonding. Wer dich verletzt, tröstet dich danach.",
+   "score": 1.0,
+   "asr": "Das ist Trauma Bonding. Wer dich verletzt, tröstet dich danach.",
+   "emph": [],
+   "start": 30.029,
+   "end": 34.056,
+   "words": [
+    [
+     "Das",
+     30.029,
+     30.222
+    ],
+    [
+     "ist",
+     30.339,
+     30.569
+    ],
+    [
+     "Trauma",
+     30.579,
+     31.182
+    ],
+    [
+     "Bonding.",
+     31.219,
+     31.716
+    ],
+    [
+     "Wer",
+     31.859,
+     32.089
+    ],
+    [
+     "dich",
+     32.099,
+     32.339
+    ],
+    [
+     "verletzt,",
+     32.339,
+     32.729
+    ],
+    [
+     "tröstet",
+     32.899,
+     33.449
+    ],
+    [
+     "dich",
+     33.459,
+     33.619
+    ],
+    [
+     "danach.",
+     33.619,
+     34.057
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "scene": 6,
+   "cap": "Siehst du die Streichhölzer? Oder siehst du nur den Eimer?",
+   "say": "Siehst du die Streichhölzer? Oder siehst du nur den Eimer?",
+   "score": 1.0,
+   "asr": "Siehst du die Streichhölzer oder siehst du nur den Eimer?",
+   "emph": [],
+   "start": 34.856,
+   "end": 37.997,
+   "words": [
+    [
+     "Siehst",
+     34.856,
+     35.086
+    ],
+    [
+     "du",
+     35.086,
+     35.236
+    ],
+    [
+     "die",
+     35.246,
+     35.326
+    ],
+    [
+     "Streichhölzer?",
+     35.326,
+     36.409
+    ],
+    [
+     "Oder",
+     36.446,
+     36.686
+    ],
+    [
+     "siehst",
+     36.686,
+     37.076
+    ],
+    [
+     "du",
+     37.086,
+     37.166
+    ],
+    [
+     "nur",
+     37.166,
+     37.326
+    ],
+    [
+     "den",
+     37.326,
+     37.556
+    ],
+    [
+     "Eimer?",
+     37.566,
+     37.997
+    ]
+   ]
+  }
+ ]
+};
