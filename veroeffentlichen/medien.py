@@ -17,6 +17,17 @@ def nummer(datei):
     return int(m[1]) if m else None
 
 
+def serienteile():
+    """Teilnummern der Serie „Sätze, die du nie gesagt hast“: {Folgennummer: Teil}."""
+    pfad, teile = PROJEKT / "IDEEN_GESCHICHTEN_6.md", {}
+    if pfad.exists():
+        for block in re.split(r"\n(?=## \d+ )", pfad.read_text(encoding="utf-8")):
+            m, t = re.match(r"## (\d+) ", block), re.search(r"^Serie „[^“]+“, Teil (\d+)\.", block, re.M)
+            if m and t:
+                teile[int(m[1])] = int(t[1])
+    return teile
+
+
 def _geschriebene():
     """Bildunterschriften aus den IDEEN_GESCHICHTEN-Dateien: {Nummer: Text}."""
     texte = {}

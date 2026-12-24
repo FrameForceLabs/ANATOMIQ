@@ -127,6 +127,14 @@ class Ablauf(unittest.TestCase):
         self.assertEqual(code, 0, aus)
         self.assertEqual(len(Falsch.uploads), 0)
 
+    def test_serie_kommt_nach_teilen_zuerst(self):
+        sys.path.insert(0, str(Path(__file__).resolve().parent))
+        import pipeline
+        eingang = Path(tempfile.mkdtemp())
+        for name in ("052-a.mp4", "121-b.mp4", "144-c.mp4", "189-d.mp4"):
+            (eingang / name).touch()
+        self.assertEqual([v.name[:3] for v in pipeline.videos({"eingang": eingang})], ["144", "189", "121", "052"])
+
 
 if __name__ == "__main__":
     if len(sys.argv) > 1 and sys.argv[1].endswith(".mp4"):

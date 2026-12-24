@@ -1,16 +1,14 @@
 {
  "titel": "Der Witz am Grab",
  "zeilen": [
+  {"id":"h0","scene":0,"text":"Das hast du nie gesagt.","hold":0.35},
   {"id":"h1","scene":0,"text":"Auf der Beerdigung seines Vaters bringt er alle zum Lachen. Nur einer weint.","hold":0.6},
   {"id":"a1","scene":1,"text":"Der erste Witz ist über Papas alte Mütze. Alle atmen auf.","hold":0.35},
-  {"id":"b1","scene":2,"text":"Der zweite über den Pfarrer. Eine Tante sagt: Der ist so stark.","hold":0.35},
   {"id":"b2","scene":2,"text":"Der dritte über sich selbst. Seine Hand zittert dabei am Glas.","hold":0.7},
   {"id":"b3","scene":2,"text":"Der vierte bleibt ihm im Hals. Alle warten auf die Pointe.","hold":1.0},
   {"id":"b4","scene":2,"text":"Nur seine kleine Nichte lacht nicht. Sie fragt: Weinst du?","hold":1.0},
-  {"id":"d1","scene":3,"text":"Nach der Trennung postet er: Endlich mehr Platz im Bett. Zweihundert lachen.","hold":0.35},
-  {"id":"d2","scene":3,"text":"In der Schule war er der Clown. Zu Hause war der Kühlschrank leer.","hold":0.5},
+  {"id":"e1","scene":3,"text":"Eigentlich war der Witz eine Tür. Und du hast gehofft, dass jemand klopft.","hold":0.7},
   {"id":"g1","scene":4,"text":"Das ist Humor als Schild. Wer lacht, der fragt nicht.","hold":0.5},
-  {"id":"e1","scene":5,"text":"Eigentlich war der Witz eine Tür. Und du hast gehofft, dass jemand klopft.","hold":0.7},
-  {"id":"k1","scene":6,"text":"Welcher Witz von dir war gar keiner?","hold":0.8}
+  {"id":"k1","scene":5,"text":"Machst du den Witz? Oder bist du die, die nachfragt?","hold":0.8}
  ]
 }

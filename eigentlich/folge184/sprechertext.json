@@ -1,16 +1,14 @@
 {
  "titel": "Alles gut",
  "zeilen": [
+  {"id":"h0","scene":0,"text":"Das hast du nie gesagt.","hold":0.35},
   {"id":"h1","scene":0,"text":"Alles gut, sagt sie. Es hat noch keiner gefragt.","hold":0.6},
-  {"id":"a1","scene":1,"text":"Morgens im Aufzug übt sie ihr Gesicht. Zwölf Stockwerke lang.","hold":0.35},
-  {"id":"b1","scene":2,"text":"Der Kollege sagt: Na? Sie sagt: Alles gut.","hold":0.4},
-  {"id":"b2","scene":2,"text":"An der Kasse. Am Telefon. Bei Mama. Alles gut. Alles gut. Alles gut.","hold":0.35},
-  {"id":"b3","scene":2,"text":"Abends fällt ihr ein Glas runter. Sie weint zwanzig Minuten.","hold":0.8},
-  {"id":"b4","scene":2,"text":"Er kommt rein. Er sagt nur: Hey. Und sie sagt: Alles gut.","hold":1.0},
-  {"id":"d1","scene":3,"text":"Eine Freundin fragt zweimal nach. Du wechselst das Thema.","hold":0.5},
-  {"id":"d2","scene":3,"text":"Als Kind hast du Mama weinen sehen. Da wolltest du nicht auch noch was sein.","hold":0.35},
+  {"id":"b2","scene":1,"text":"An der Kasse. Am Telefon. Bei Mama. Alles gut. Alles gut. Alles gut.","hold":0.35},
+  {"id":"b3","scene":1,"text":"Abends fällt ihr ein Glas runter. Sie weint zwanzig Minuten.","hold":0.8},
+  {"id":"b4","scene":1,"text":"Er kommt rein. Er sagt nur: Hey. Und sie sagt: Alles gut.","hold":1.0},
+  {"id":"d2","scene":2,"text":"Als Kind hast du Mama weinen sehen. Da wolltest du nicht auch noch was sein.","hold":0.35},
+  {"id":"e1","scene":3,"text":"Eigentlich heißt „Alles gut“ bei dir: Bitte frag noch mal.","hold":0.7},
   {"id":"g1","scene":4,"text":"Das ist eine Maske. Sie sitzt schneller als die Träne.","hold":0.5},
-  {"id":"e1","scene":5,"text":"Eigentlich heißt „Alles gut“ bei dir: Bitte frag noch mal.","hold":0.7},
-  {"id":"k1","scene":6,"text":"Wem hast du heute „Alles gut“ gesagt und gelogen?","hold":0.8}
+  {"id":"k1","scene":5,"text":"Fragst du noch mal nach? Oder glaubst du das Alles gut?","hold":0.8}
  ]
 }

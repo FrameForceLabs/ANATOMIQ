@@ -1,4 +1,8 @@
 # 171 | Der Zeitladen | Der Zeitladen | Skins | 6
+T 10
+U Ich will nur dich, Papa.
+O Ich arbeite noch | Ich habe gewartet
+P A oder B? Ist er ein schlechter Vater, oder macht er es genau für sein Kind?
 S Ein Mann verkauft seine Tage und kauft am Wochenende Stunden zurück, die viel teurer sind.
 W Er bekommt gutes Geld und kann sich seine eigene Zeit nicht leisten.
 F Er verdient gut.
@@ -6,7 +10,8 @@ V Er verkauft das Einzige, das man nicht nachkaufen kann.
 A Das Lego, das er dem Sohn schenkt statt mitzubauen. Der Vater, der immer müde war.
 E Geld, das man ausgibt, weil man keine Zeit hat.
 Q erfunden, Gleichnis
-55454 Zahl Er verkauft einen Tag für hundert Euro. Am Sonntag will er ihn zurück.
+Z % Tag~e|VERKAUFT|170
+55554 Kleine Sein Sohn hält ihm fünf Euro hin. Für eine Stunde Papa.
 44444 Kleine Im Schaufenster steht sein Dienstag. Schon verkauft.
 43444 Falsch Er verdient kein Geld. Er verkauft Dienstage.
 44343 Widerspruch Er hat genug Geld für alles. Außer für Sonntag.
@@ -16,28 +21,20 @@ Q erfunden, Gleichnis
 44334 Zahl Elftausend Dienstage. Kein Umtausch.
 43343 Kleine Sein Sohn hält ihm fünf Euro hin. Für eine Stunde.
 33434 Widerspruch Je mehr er verkauft, desto weniger hat er davon.
-Z % Tag~e|VERKAUFT|170
-h1 Er verkauft einen Tag für hundert Euro. Am Sonntag will er ihn zurück. ~.5 >> Geht das?
-= abend | jan 280 ernst reicht haelt=geld; opa 820 um ernst | tisch 560 1560; kalender 560 1080 .9 Di | | z=1 papier@4
-a1 Der Laden heißt Arbeit. Alle verkaufen hier. Jan verkauft auch. >> Was genau?
-= stadt | jan 280 laecheln; ben 460 laecheln s.95 | haus 800 1460 1.1; schild 800 1290 .8 Arbeit | | z=1
-b1 Zuerst die Dienstage. Wer braucht schon einen Dienstag? >> Was war am Dienstag?
+h1 Sein Sohn hält ihm fünf Euro hin. Für eine Stunde Papa. ~.5 >> Geht das?
+= abend | kindben 280 ernst reicht haelt=geld; jan 800 um auf | tuer 1000 1500 1 spalt | 300 Eine_Stunde?@8 | stille@e
+b1 Jan verkauft seine Tage an die Arbeit. Zuerst die Dienstage. >> Was war am Dienstag?
 = blau | jan 280 laecheln reicht haelt=geld | kalender 640 700 1 Di; kalender 860 700 1 Di; kalender 640 960 1 Di; kalender 860 960 1 Di | | z=200 papier@2 papier@4
 b2 Dann die Abende. Sein Sohn hatte einen Auftritt. Es gibt ein Video. ~.6 >> Hat er es angeschaut?
 = nacht | jan 330 muede handy sitzt | handygross 780 1100 .7 Auftritt/▶/0:12 | | z=1500
 b3 Er kauft Zeit zurück. Putzfrau, Lieferdienst, Fastpass. Alles sehr teuer. >> Hat er jetzt Zeit?
 = warm | jan 330 sorge reicht haelt=geld | karton 760 1560 1.2 Pizza; eimer 540 1560 .9 | | z=4000 klirr@4:.4
-b4 Dann steht sein Sohn da. Mit fünf Euro. Für eine Stunde Papa. ~.9 >> Reicht das?
-= abend | kindben 280 ernst reicht haelt=geld; jan 800 um auf | tuer 1000 1500 1 spalt | 300 Eine_Stunde?@6 | z stille@e
 d1 Du kommst spät heim und bringst Blumen mit. Sie wollte nur mit dir essen. >> Was war teurer?
 = abend | sam 280 laecheln reicht haelt=blume; anna 820 um traurig sitzt | tisch 660 1560; teller 640 1226 .9 leer
-d2 Dein Papa war immer müde. Du hast gelernt, leise neben ihm zu spielen. ~.5 >> Wovon war er müde?
-= warm | papa 720 muede zu sitzt; kindlea 300 ernst | ball 440 1600; sofa 760 1590 .8
-g1 Zeit gegen Geld. Ein Tausch, den man nicht rückgängig machen kann. ~.5 >> Wie viele habe ich noch?
-= nacht | jan 420 traurig | wanduhr 780 680 1.4 11 | | begriff=ZEIT_GEGEN_GELD@2 ticken@4
 e1 Eigentlich arbeitest du für ein Leben, das ohne dich stattfindet. ~.6 >> Wer ist dann da?
 = nacht | anna 280 laecheln sitzt; kindben 540 laecheln; jan 860 um geist traurig sitzt | tisch 560 1560
-k1 Welchen Tag würdest du zurückkaufen, egal was er kostet? ~.8 >> Weiß ich sofort, oder?
+g1 Zeit gegen Geld. Ein Tausch, den man nicht rückgängig machen kann. ~.5 >> Wie viele habe ich noch?
+= nacht | jan 420 traurig | wanduhr 780 680 1.4 11 | | begriff=ZEIT_GEGEN_GELD@2 ticken@4
+k1 Bist du der, der noch arbeitet? Oder das Kind, das wartet? ~.8 >> Welche Seite bin ich?
 = warm | jan 330 ernst reicht haelt=geld | kalender 780 700 1.5 ?
-C Er verkauft einen Tag für hundert Euro. Am Sonntag will er ihn zurück.
-C Dann steht sein Sohn da. Mit fünf Euro. Für eine Stunde Papa.\n\nWelchen Tag würdest du zurückkaufen, egal was er kostet?\n\n#eigentlich #psychologie #zeit #arbeit #familie
+C Sein Sohn hält ihm fünf Euro hin. Für eine Stunde Papa.\nEr arbeitet für ein Leben, das ohne ihn stattfindet.\n\nBist du der, der noch arbeitet? Oder das Kind, das wartet?\nSchreib A oder B:\nA: Ich arbeite noch\nB: Ich habe gewartet\n\nSätze, die du nie gesagt hast, Teil 10. Folge für Teil 11.\n\n#eigentlich #psychologie #zeit #arbeit #familie

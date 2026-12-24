@@ -961,23 +961,30 @@ Säule 5. Song: two_faced. Quelle/Art: erfunden
 
 | Satz | Öffnet |
 |---|---|
+| Das hast du nie gesagt. | Welchen Satz? |
 | Neunundneunzigmal sagt er Ja. Einmal sagt er Nein. Jetzt ist er egoistisch. | Wer sagt das? |
-| Einmal Ja. Er hilft beim Umzug. Dritter Stock, ohne Aufzug. | Bekommt er etwas zurück? |
-| Dreißigmal Ja. Er leiht Geld. Er passt auf den Hund auf. | Und wenn er mal müde ist? |
 | Achtzigmal Ja. Es ist Sonntag. Er hat Fieber. Er fährt trotzdem los. | Wann ist Schluss? |
 | Dann der Anruf Nummer hundert. Er sagt: Heute kann ich nicht. | Was passiert jetzt? |
 | Stille. Dann kommt: Du hast dich echt verändert. | Hat er sich verändert? |
-| Als Kind hieß es: Du bist so lieb, du hilfst immer. | Und wenn er nicht half? |
 | Und seine Freundin? Sie mag ihn sehr. Besonders beim Tapezieren. | Merkt er was? |
-| Eine Grenze zeigt, wer dich mochte. Und wer nur dein Ja. | Wer bleibt übrig? |
 | Eigentlich warst du für sie nie der Beste. Du warst nur der Billigste. | Und wer bin ich ohne Ja? |
-| Wer bleibt, wenn du morgen Nein sagst? | Wen verliere ich? |
+| Eine Grenze zeigt, wer dich mochte. Und wer nur dein Ja. | Wer bleibt übrig? |
+| Sagst du immer Ja? Oder rufst du nur an, wenn du etwas brauchst? | Welche Seite bin ich? |
+
+Serie „Sätze, die du nie gesagt hast“, Teil 14. Ungesagter Satz: „Heute brauche ich euch.“. Wahl: Ich sage immer Ja | Ich rufe nur dann an
+
+Kommentar zum Anpinnen: A oder B? Wer ist schuld: der, der immer Ja sagt, oder die, die immer fragen?
 
 ### 121 Bildunterschrift
 Neunundneunzigmal Ja. Einmal Nein. Und plötzlich hast du dich verändert.
 Dein Nein macht dich nicht böse. Es zeigt nur, wer dein Ja wollte.
 
-Wer bleibt, wenn du morgen Nein sagst?
+Sagst du immer Ja? Oder rufst du nur an, wenn du etwas brauchst?
+Schreib A oder B:
+A: Ich sage immer Ja
+B: Ich rufe nur dann an
+
+Sätze, die du nie gesagt hast, Teil 14. Folge für Teil 15.
 
 #eigentlich #psychologie #neinsagen #grenzen #peoplepleaser
 
@@ -1007,23 +1014,30 @@ Säule 5. Song: Skins. Quelle/Art: erfunden, Gleichnis
 
 | Satz | Öffnet |
 |---|---|
+| Das hast du nie gesagt. | Welchen Satz? |
 | Sie nimmt nur kurz seine Tasche. Zehn Kilometer später trägt sie zwölf. | Wie kam es dazu? |
-| Am Start hat jeder seine eigene. Einer sagt: Nur ganz kurz, ja? | Nimmt er sie zurück? |
-| Kilometer zwei. Die Nächste stöhnt. Lea sagt: Gib her. | Warum fragt sie nicht zurück? |
 | Kilometer sechs. Alle lachen und gehen vor. Sie hält sieben Taschen. | Dreht sich jemand um? |
 | Kilometer zehn. Ihre Hände sind rot. Einer ruft: Wo bleibst du denn? | Meint er das ernst? |
 | Und ihre eigene Tasche? Die steht noch am Start. | Was war da drin? |
-| Der Kollege hat um fünf noch eine Kleinigkeit. Und du sagst: Klar. | Und zu Hause? |
 | Deine Schwester bringt dir jede Sorge. Und geht erleichtert heim. | Wer trägt deine? |
-| So sieht Ausnutzen aus. Keiner klaut. Du gibst es ja her. | Und wenn ich etwas abstelle? |
 | Eigentlich trägst du nicht ihre Taschen. Du trägst die Angst, sie zu enttäuschen. | Was wiegt die? |
-| Welche Tasche stellst du morgen ab? | Traue ich mich? |
+| So sieht Ausnutzen aus. Keiner klaut. Du gibst es ja her. | Und wenn ich etwas abstelle? |
+| Trägst du die Taschen? Oder fragst du: Wo bleibst du denn? | Welche Seite bin ich? |
+
+Serie „Sätze, die du nie gesagt hast“, Teil 22. Ungesagter Satz: „Das ist mir zu schwer.“. Wahl: Ich trage alles | Ich frage: Wo bleibst du?
+
+Kommentar zum Anpinnen: A oder B? Nutzen sie sie aus, oder ist sie selbst schuld?
 
 ### 122 Bildunterschrift
 Zwölf Taschen. Keine davon ist ihre.
 Alle gehen leichter, weil du alles trägst.
 
-Welche Tasche stellst du morgen ab?
+Trägst du die Taschen? Oder fragst du: Wo bleibst du denn?
+Schreib A oder B:
+A: Ich trage alles
+B: Ich frage: Wo bleibst du?
+
+Sätze, die du nie gesagt hast, Teil 22. Folge für Teil 23.
 
 #eigentlich #psychologie #grenzensetzen #überlastung #peoplepleaser
 
@@ -1053,24 +1067,31 @@ Säule 2. Song: Memory_Reboot. Quelle/Art: erfunden
 
 | Satz | Öffnet |
 |---|---|
+| Das hast du nie gesagt. | Welchen Satz? |
 | Er tippt sieben Minuten. Dann löscht er alles und schickt einen Daumen. | Was stand da? |
 | Seine Freundin hat seinen Geburtstag vergessen. Sie fragt: Alles gut? | Was schreibt er? |
 | Er schreibt: Es hat weh getan. Ich saß da und habe gewartet. | Schickt er das? |
-| Dann wird es länger. Hundert Wörter. Alles steht da. | Drückt er auf Senden? |
 | Er liest es noch mal. Zu viel. Er löscht. Null Wörter. | Und jetzt? |
 | Gesendet: Passt schon. Mit Smiley. | Glaubt sie das? |
-| Klar glaubt sie es. Er hat ihr ja nichts anderes gegeben. | Seit wann macht er das? |
-| In der Schule hat er mal einen Brief geschrieben. Und zerrissen. | Was stand drin? |
 | Zu Mama sagt er am Telefon: Mir geht’s gut. Nach vier Sekunden. | Hört sie das? |
-| Das ist Selbstzensur. Er löscht nicht den Text. Er löscht sich. | Wovor hat er Angst? |
 | Eigentlich fühlst du dich unverstanden. Dabei hast du nur nie gesendet. | Was wäre passiert? |
-| Welche Nachricht liegt noch ungesendet in dir? | An wen? |
+| Das ist Selbstzensur. Er löscht nicht den Text. Er löscht sich. | Wovor hat er Angst? |
+| Schickst du es ab? Oder schickst du wieder den Daumen? | Welche Seite bin ich? |
+
+Serie „Sätze, die du nie gesagt hast“, Teil 19. Ungesagter Satz: „Du hast mich vergessen.“. Wahl: Ich schicke es ab | Ich schicke den Daumen
+
+Kommentar zum Anpinnen: A oder B? Muss sie es merken, oder muss er es sagen?
 
 ### 123 Bildunterschrift
 Sieben Minuten getippt. Alles gelöscht. Daumen hoch.
 Wer sich immer löscht, den kann niemand kennen.
 
-Welche Nachricht liegt noch ungesendet in dir?
+Schickst du es ab? Oder schickst du wieder den Daumen?
+Schreib A oder B:
+A: Ich schicke es ab
+B: Ich schicke den Daumen
+
+Sätze, die du nie gesagt hast, Teil 19. Folge für Teil 20.
 
 #eigentlich #psychologie #gefühle #kommunikation #beziehung
 
@@ -1100,23 +1121,31 @@ Säule 5. Song: snowfall. Quelle/Art: erfunden; Begriff Fawn Response ist Fachsp
 
 | Satz | Öffnet |
 |---|---|
+| Das hast du nie gesagt. | Welchen Satz? |
 | Sechs Geburtstage. Ihr Stück wird jedes Jahr kleiner. Und sie bedankt sich. | Warum sagt sie nichts? |
 | Jahr eins. Ihr Bruder will ein großes Stück. Sie sagt: Nimm meins. | Aus Liebe? |
-| Jahr drei. Sie schneidet. Alle groß, ihres schmal. | Sieht das jemand? |
 | Jahr fünf. Für sie bleibt das Stück, das runtergefallen ist. | Und was sagt sie? |
 | Jahr sechs. Auf ihrem Teller liegt ein Krümel. Sie strahlt. | Warum strahlt sie? |
 | Unter dem Tisch zittert ihre Hand. | Wovor? |
 | Früher war Papa freundlich, solange sie nichts wollte. | Und heute? |
-| Im Bett schläft sie an der Kante. Im Büro verschenkt sie ihre Idee. | Was ist das? |
-| Das nennt man Fawn Response. Nett sein, damit nichts passiert. | Was soll denn passieren? |
 | Eigentlich bist du nicht bescheiden. Du hältst nur alle bei Laune. | Und meine Laune? |
-| Wann hast du zuletzt das größte Stück genommen? | Darf ich das? |
+| Das nennt man Fawn Response. Nett sein, damit nichts passiert. | Was soll denn passieren? |
+| Nimmst du das kleinste Stück? Oder hast du es nie gemerkt? | Welche Seite bin ich? |
+
+Serie „Sätze, die du nie gesagt hast“, Teil 5. Ungesagter Satz: „Ich will auch ein großes Stück.“. Wahl: Ich nehme das kleinste | Nie gemerkt
+
+Kommentar zum Anpinnen: A oder B? Ist das Bescheidenheit oder Angst? Ich sage: Angst.
 
 ### 124 Bildunterschrift
 Sechs Geburtstage. Jedes Jahr ein kleineres Stück. Und immer ein Danke.
 Du bist nicht bescheiden. Du hältst alle bei Laune.
 
-Wann hast du zuletzt das größte Stück genommen?
+Nimmst du das kleinste Stück? Oder hast du es nie gemerkt?
+Schreib A oder B:
+A: Ich nehme das kleinste
+B: Nie gemerkt
+
+Sätze, die du nie gesagt hast, Teil 5. Folge für Teil 6.
 
 #eigentlich #psychologie #fawnresponse #peoplepleaser #selbstwert
 
@@ -1146,23 +1175,30 @@ Säule 2. Song: Memory_Reboot. Quelle/Art: erfunden
 
 | Satz | Öffnet |
 |---|---|
+| Das hast du nie gesagt. | Welchen Satz? |
 | Elf Leute hat er nachts gerettet. Heute ruft er an. Keiner geht ran. | Warum hilft ihm keiner? |
 | Der Erste rief um zwei Uhr an. Liebeskummer. Ben fuhr sofort los. | Bedankte er sich? |
-| Die Vierte brauchte Geld. Der Siebte brauchte ein Sofa. | Und Ben? |
 | Alle sagten: Du bist der Einzige, den ich anrufen kann. | War das ein Lob? |
 | Dann stirbt sein Vater. Er wählt die erste Nummer. Mailbox. | Und die zweite? |
 | Elf Nummern. Einer schreibt: Oje. Melde mich morgen! | Hat er sich gemeldet? |
-| Er hat ihnen nie gesagt, dass er auch mal leer ist. | Kennst du das? |
-| Schon als Kind hat er Mama gefragt, wie ihr Tag war. Nie andersrum. | Und heute? |
-| Das ist einseitige Hilfe. Er war kein Freund. Er war eine Tankstelle. | Wer tankt ihn auf? |
 | Eigentlich warst du nie allein. Du hast nur nie gesagt, dass du leer bist. | Und wenn ich es sage? |
-| Wen könntest du heute Nacht um drei anrufen? | Fällt mir jemand ein? |
+| Das ist einseitige Hilfe. Er war kein Freund. Er war eine Tankstelle. | Wer tankt ihn auf? |
+| Bist du der, der immer losfährt? Oder schreibst du: Melde mich morgen? | Welche Seite bin ich? |
+
+Serie „Sätze, die du nie gesagt hast“, Teil 7. Ungesagter Satz: „Kannst du bitte kommen?“. Wahl: Ich fahre immer los | Ich melde mich morgen
+
+Kommentar zum Anpinnen: A oder B? Sind die elf schuld oder er, weil er nie etwas gesagt hat?
 
 ### 125 Bildunterschrift
 Elf Leute hat er nachts gerettet. Dann rief er selbst an.
 Du bist kein schlechter Freund, wenn du auch mal leer bist.
 
-Wen könntest du heute Nacht um drei anrufen?
+Bist du der, der immer losfährt? Oder schreibst du: Melde mich morgen?
+Schreib A oder B:
+A: Ich fahre immer los
+B: Ich melde mich morgen
+
+Sätze, die du nie gesagt hast, Teil 7. Folge für Teil 8.
 
 #eigentlich #psychologie #freundschaft #einsamkeit #falschefreunde
 
@@ -1192,23 +1228,30 @@ Säule 5. Song: snowfall. Quelle/Art: erfunden; keine medizinische Aussage, der 
 
 | Satz | Öffnet |
 |---|---|
+| Das hast du nie gesagt. | Welchen Satz? |
 | Dreihundertfünfundsechzigmal sagt sie: Ist okay. Dann bleibt sie im Bett liegen. | Ist sie krank? |
 | Tag eins. Er vergisst ihren Jahrestag. Sie sagt: Ist okay. | War es okay? |
 | Tag hundert. Ihre Schwester lästert über sie. Alle lachen. Ist okay. | Lacht sie mit? |
-| Tag zweihundert. Sie knirscht nachts mit den Zähnen. | Hört sie das? |
 | Tag dreihundert. Der Rücken. Der Magen. Der Arzt findet nichts. | Was hat sie dann? |
 | Er fragt: Wer hat Ihnen zuletzt weh getan? Sie sagt: Keiner. | Stimmt das? |
-| Als Kind hieß es: Stell dich nicht so an. Also stellte sie sich nicht an. | Wohin mit dem Schmerz? |
-| Heute tritt ihr jemand auf den Fuß. Und sie sagt Entschuldigung. | Was macht sie da? |
-| Das ist Unterdrücken. Weg ist es nicht. Es ist nur leise. | Wo ist es jetzt? |
 | Eigentlich war gar nichts okay. Du warst nur sehr gut im Sagen. | Was hätte ich sagen sollen? |
-| Was war diese Woche nicht okay? | Traue ich mich, es zu sagen? |
+| Das ist Unterdrücken. Weg ist es nicht. Es ist nur leise. | Wo ist es jetzt? |
+| Sagst du noch: Ist okay? Oder sagst du schon: Das tut weh? | Welche Seite bin ich? |
+
+Serie „Sätze, die du nie gesagt hast“, Teil 9. Ungesagter Satz: „Das hat mir weh getan.“. Wahl: Ist okay | Das tut weh
+
+Kommentar zum Anpinnen: A oder B? Was war diese Woche nicht okay, und du hast es trotzdem gesagt?
 
 ### 126 Bildunterschrift
 365 Mal „Ist okay“. Und irgendwann bleibt der Körper liegen.
 Weg ist es nicht. Es ist nur leise.
 
-Was war diese Woche nicht okay?
+Sagst du noch: Ist okay? Oder sagst du schon: Das tut weh?
+Schreib A oder B:
+A: Ist okay
+B: Das tut weh
+
+Sätze, die du nie gesagt hast, Teil 9. Folge für Teil 10.
 
 #eigentlich #psychologie #gefühle #erschöpft #grenzen
 
@@ -1238,70 +1281,31 @@ Säule 5. Song: Resonace. Quelle/Art: erfunden
 
 | Satz | Öffnet |
 |---|---|
+| Das hast du nie gesagt. | Welchen Satz? |
 | Er steht im Bus auf, damit sie sitzen kann. Er setzt sich nie wieder. | Wie meinst du das? |
 | Mit acht gibt er dem kleinen Bruder sein Zimmer. Er schläft im Flur. | Fragt er, warum? |
-| Mit zwanzig mag er Lea. Sein Freund mag sie auch. Er sagt: Geh du. | Und Lea? |
-| Mit dreißig wird ein Platz frei. Er schlägt einen anderen vor. | Wollte er ihn nicht? |
 | Auf dem Familienfoto fehlt er. Er hat es gemacht. | Merkt das keiner? |
 | Mit fünfzig sitzen alle am Tisch. Es fehlt ein Stuhl. Er sagt: Ich steh gern. | Glaubt ihm das jemand? |
-| Im Supermarkt lässt du drei Leute vor. Mit zwei Joghurts in der Hand. | Warum bloß? |
-| Das ist Selbstverlust. Er kommt nicht auf einmal. Er kommt in Höflichkeiten. | Wo bin ich geblieben? |
 | Eigentlich stehst du nicht gern. Du hast nur nie gefragt, ob da noch frei ist. | Hätten sie Platz gemacht? |
-| Welchen Platz hättest du gern zurück? | Ist er noch frei? |
+| Das ist Selbstverlust. Er kommt nicht auf einmal. Er kommt in Höflichkeiten. | Wo bin ich geblieben? |
+| Stehst du immer auf? Oder ist dir nie aufgefallen, wer steht? | Welche Seite bin ich? |
+
+Serie „Sätze, die du nie gesagt hast“, Teil 32. Ungesagter Satz: „Ist da noch frei?“. Wahl: Ich stehe immer auf | Nie aufgefallen
+
+Kommentar zum Anpinnen: A oder B? Wer steht bei euch an Weihnachten in der Küche, während alle sitzen?
 
 ### 127 Bildunterschrift
 Erst im Bus. Dann im Job. Dann in der Liebe.
 Man verliert sich nicht auf einmal. Man verliert sich in Höflichkeiten.
 
-Welchen Platz hättest du gern zurück?
+Stehst du immer auf? Oder ist dir nie aufgefallen, wer steht?
+Schreib A oder B:
+A: Ich stehe immer auf
+B: Nie aufgefallen
+
+Sätze, die du nie gesagt hast, Teil 32. Folge für Teil 33.
 
 #eigentlich #psychologie #selbstwert #peoplepleaser #leben
-
-## 128 Zehn Gründe
-
-Säule 3. Song: Skins_2. Quelle/Art: erfunden
-
-- Szene: Eine Frau sagt eine Einladung ab und schickt zehn Gründe hinterher.
-- Widerspruch: Sie hat nichts getan und klingt wie eine Angeklagte.
-- Falsche Erklärung: Sie will höflich sein.
-- Verborgene Wahrheit: Als Kind galt ihr Nein nur mit Beweis.
-- Alltagsspiegel: Die Krankmeldung mit Foto vom Fieberthermometer. Das Nein zum Küsschen für die Tante.
-- Endfrage ruft ab: Ein Mensch, bei dem ein einfaches Nein nie gereicht hat.
-
-**Hooks** (Bild, Widerspruch, Betroffenheit, Warum-Frage, Kürze)
-
-**1. Sie sagt eine Party ab. Mit zehn Gründen und einem Foto vom Fieberthermometer. (Zahl; 5+5+4+5+4=23)**
-2. Sie hustet am Telefon. Obwohl sie gesund ist. (Kleine; 4+4+4+4+4=20)
-3. Sie lügt nicht gern. Sie darf nur nicht Nein sagen. (Falsch; 4+3+4+4+4=19)
-4. Sie hat nichts getan. Sie klingt wie vor Gericht. (Widerspruch; 4+4+3+4+3=18)
-5. Du schreibst Nein. Und danach noch vier Zeilen. (Ertappt; 4+3+4+4+4=19)
-6. Sie hat gar kein Fieber. Sie hat keine Lust. (Heimlich; 3+4+4+3+4=18)
-7. Warum denn nicht? Nur diese Frage. Seit immer. (Fremd; 3+3+4+4+3=17)
-8. Ein Nein. Zehn Gründe. Drei Nächte Schuld. (Zahl; 4+4+3+3+4=18)
-9. Sie postet nichts. Damit keiner merkt, dass sie lebt. (Kleine; 4+3+3+4+3=17)
-10. Sie bleibt zu Hause. Und ruht sich nicht aus. (Widerspruch; 3+3+4+3+4=17)
-
-| Satz | Öffnet |
-|---|---|
-| Sie sagt eine Party ab. Mit zehn Gründen und einem Foto vom Fieberthermometer. | Ist sie krank? |
-| Grund eins: Kopfweh. Dabei hat sie nur keine Lust. | Warum sagt sie das nicht? |
-| Grund vier: der Hund. Sie hat gar keinen Hund. | Fällt das auf? |
-| Grund zehn: das Foto. Vom letzten Winter. | Und die Antwort? |
-| Lea schreibt: Alles klar, gute Besserung! Fertig. | Ist sie jetzt erleichtert? |
-| Nein. Sie liegt auf dem Sofa und fühlt sich wie eine Verbrecherin. | Für welche Tat? |
-| Als Kind wollte sie der Tante kein Küsschen geben. Alle fragten: Warum? | Was antwortet man da? |
-| Heute meldet sie sich krank. Und hustet dabei. Mit gebrochenem Bein. | Was ist das? |
-| Das ist gelernte Schuld. Ihr Nein galt nur mit Beweis. | Und wer ist der Richter? |
-| Eigentlich ist Nein ein ganzer Satz. Er braucht keinen Zeugen. | Halte ich das aus? |
-| Bei wem reicht dein Nein nie? | Wer fragt immer warum? |
-
-### 128 Bildunterschrift
-Eine Absage. Zehn Gründe. Ein Beweisfoto.
-Nein ist ein ganzer Satz.
-
-Bei wem reicht dein Nein nie?
-
-#eigentlich #psychologie #neinsagen #schuldgefühle #grenzen
 
 ## 129 Gekaufte Ruhe
 
@@ -1329,23 +1333,30 @@ Säule 2. Song: two_faced. Quelle/Art: erfunden
 
 | Satz | Öffnet |
 |---|---|
+| Das hast du nie gesagt. | Welchen Satz? |
 | Zwölf Jahre ohne Streit. Weil er zwölf Jahre lang nichts gesagt hat. | Was hat er nicht gesagt? |
 | Der erste Satz war klein. Er mag keinen Fisch. Es gab Fisch. | Hat er es gesagt? |
 | Nach hundert Sätzen ziehen sie in die Stadt. Er wollte aufs Land. | Weiß sie das? |
-| Nach fünfhundert Sätzen heißt das Kind, wie sie es will. | Und was wollte er? |
 | Abends bleibt er noch zehn Minuten im Auto. Vor dem eigenen Haus. | Warum geht er nicht rein? |
-| Nach tausend Sätzen tut ihm der Hals weh. | Passt da noch einer rein? |
-| Als Kind saß er bei Streit unter dem Tisch. Mit den Händen auf den Ohren. | Was hat er sich geschworen? |
-| Heute fragst du: Wo willst du essen? Er sagt: Wie du willst. | Ist das nett? |
-| Das ist Konfliktangst. Frieden, den nur einer bezahlt. | Wie viel kostet das? |
+| Als Kind saß er bei Streit unter dem Tisch. | Was hat er sich geschworen? |
 | Eigentlich ist es bei euch nicht friedlich. Es redet nur noch einer. | Und sie weiß es nicht? |
-| Welcher Satz steckt dir seit Jahren im Hals? | Was, wenn ich ihn sage? |
+| Das ist Konfliktangst. Frieden, den nur einer bezahlt. | Wie viel kostet das? |
+| Schluckst du es runter? Oder merkst du, dass er nichts mehr sagt? | Welche Seite bin ich? |
+
+Serie „Sätze, die du nie gesagt hast“, Teil 29. Ungesagter Satz: „Ich wollte aufs Land.“. Wahl: Ich schlucke es runter | Ich merke es
+
+Kommentar zum Anpinnen: A oder B? Zwölf Jahre kein Streit: gutes Zeichen oder schlechtes?
 
 ### 129 Bildunterschrift
 Zwölf Jahre ohne Streit. Weil einer nie etwas gesagt hat.
 Frieden, den nur einer bezahlt, ist keiner.
 
-Welcher Satz steckt dir seit Jahren im Hals?
+Schluckst du es runter? Oder merkst du, dass er nichts mehr sagt?
+Schreib A oder B:
+A: Ich schlucke es runter
+B: Ich merke es
+
+Sätze, die du nie gesagt hast, Teil 29. Folge für Teil 30.
 
 #eigentlich #psychologie #konflikt #beziehung #kommunikation
 
@@ -1375,23 +1386,30 @@ Säule 3. Song: Resonace. Quelle/Art: erfunden
 
 | Satz | Öffnet |
 |---|---|
+| Das hast du nie gesagt. | Welchen Satz? |
 | Sie tröstet jeden Fremden im Bus. Im Spiegel sagt sie: Du bist erbärmlich. | Zu wem sagt sie das? |
-| Morgens im Bus weint eine Frau. Nina gibt ihr ein Taschentuch. | Warum ist sie so nett? |
 | Eine Kollegin verschüttet Kaffee. Nina sagt: Passiert doch jedem! | Und wenn es ihr passiert? |
 | Mittags verschüttet sie selbst einen. Sie zischt: Typisch. Du Trampel. | Wer redet so? |
-| Abends im Spiegel findet sie zehn Fehler. In zehn Sekunden. | Was sagt sie zu denen? |
-| Hinter ihr steht ihre Tochter. Sie hat alles gehört. | Was lernt sie gerade? |
+| Abends vor dem Spiegel. Hinter ihr steht ihre Tochter. Sie hat alles gehört. | Was lernt sie gerade? |
 | So hat Nina es auch gelernt. An der Badezimmertür. Von ihrer Mutter. | Wer hat damit angefangen? |
-| Und du? Was hast du heute Morgen zu dir gesagt? | War das nett? |
-| Das ist Selbstabwertung. Nett zu allen. Außer zu einer. | Womit hat die das verdient? |
 | Eigentlich hättest du mit so einer Freundin längst Schluss gemacht. | Und mit mir? |
-| Was würdest du ihr sagen, wenn sie nicht du wäre? | Warum sage ich es nicht? |
+| Das ist Selbstabwertung. Nett zu allen. Außer zu einer. | Womit hat die das verdient? |
+| Bist du nur zu anderen nett? Oder auch zu dir? | Welche Seite bin ich? |
+
+Serie „Sätze, die du nie gesagt hast“, Teil 17. Ungesagter Satz: „Ich war heute gut genug.“. Wahl: Nur zu anderen | Auch zu mir
+
+Kommentar zum Anpinnen: A oder B? Welchen Satz über dich hast du von deiner Mutter übernommen?
 
 ### 130 Bildunterschrift
 Zu Fremden so weich. Zu dir selbst so hart.
 Mit so einer Freundin hättest du längst Schluss gemacht.
 
-Was würdest du ihr sagen, wenn sie nicht du wäre?
+Bist du nur zu anderen nett? Oder auch zu dir?
+Schreib A oder B:
+A: Nur zu anderen
+B: Auch zu mir
+
+Sätze, die du nie gesagt hast, Teil 17. Folge für Teil 18.
 
 #eigentlich #psychologie #selbstliebe #selbstzweifel #innerekritikerin
 
@@ -1421,260 +1439,33 @@ Säule 1. Song: Skins_2. Quelle/Art: erfunden; Overthinking ist Umgangssprache
 
 | Satz | Öffnet |
 |---|---|
+| Das hast du nie gesagt. | Welchen Satz? |
 | Gelesen um zwei. Um sieben nach zwei hat sie sich im Kopf getrennt. | Was ist passiert? |
-| Eine Minute. Bestimmt tippt er gerade. | Und wenn nicht? |
 | Drei Minuten. War der Smiley zu viel? | Zu viel wofür? |
 | Fünf Minuten. Er lacht gerade. Mit jemandem. Über sie. | Woher weiß sie das? |
 | Sieben Minuten. Sie wohnt schon allein. Mit zwei Katzen. | Und in echt? |
 | Er schreibt: Sorry, war beim Zahnarzt. Freu mich auch! | Und sie? |
-| Sie ist sofort glücklich. Bis zur nächsten Nachricht. | Warum hört das nie auf? |
-| Der Chef schreibt: Haben Sie kurz Zeit? Und dein Bauch kündigt schon. | Und früher? |
 | Als Kind hast du Mamas Schweigen übersetzt. Das war dein Job. | Und was ist es heute? |
-| Heute heißt es Overthinking. Ein Haken wird zum Urteil. | Wer hat mich verurteilt? |
 | Eigentlich wartest du nicht auf ihn. Du wartest auf die Erlaubnis, dich zu beruhigen. | Wer gibt sie mir? |
-| Wessen Haken entscheiden über deinen Tag? | Darf ich das ändern? |
+| Heute heißt es Overthinking. Ein Haken wird zum Urteil. | Wer hat mich verurteilt? |
+| Bist du die, die wartet? Oder lässt du auf Gelesen? | Welche Seite bin ich? |
+
+Serie „Sätze, die du nie gesagt hast“, Teil 39. Ungesagter Satz: „Magst du mich noch?“. Wahl: Ich warte | Ich lasse auf Gelesen
+
+Kommentar zum Anpinnen: A oder B? Ab wie vielen Stunden ohne Antwort wird es unhöflich?
 
 ### 131 Bildunterschrift
 Gelesen um 14:02. Um 14:07 hat sie sich im Kopf schon getrennt.
 Er war beim Zahnarzt.
 
-Wessen Haken entscheiden über deinen Tag?
+Bist du die, die wartet? Oder lässt du auf Gelesen?
+Schreib A oder B:
+A: Ich warte
+B: Ich lasse auf Gelesen
+
+Sätze, die du nie gesagt hast, Teil 39. Folge für Teil 40.
 
 #eigentlich #psychologie #overthinking #gelesen #beziehung
-
-## 132 Zwanzig Proben
-
-Säule 1. Song: Memory_Reboot. Quelle/Art: erfunden
-
-- Szene: Ein Mann übt ein Gespräch zwanzigmal vor dem Spiegel, das echte dauert zehn Sekunden.
-- Widerspruch: Er verliert den Streit zwanzigmal, bevor er beginnt.
-- Falsche Erklärung: Er bereitet sich gut vor.
-- Verborgene Wahrheit: Er probt nicht das Gespräch, er probt die Katastrophe.
-- Alltagsspiegel: Der Anruf beim Arzt mit Notizzettel. Der Schulweg mit fertigen Antworten für Papa.
-- Endfrage ruft ab: Ein Gespräch, das man seit Wochen im Kopf führt.
-
-**Hooks** (Bild, Widerspruch, Betroffenheit, Warum-Frage, Kürze)
-
-**1. Zwanzigmal hat er den Streit geübt. Der echte dauert zehn Sekunden. (Zahl; 5+5+4+5+4=23)**
-2. Er streitet mit der Dusche. Die Dusche gewinnt. (Kleine; 4+4+4+4+4=20)
-3. Er bereitet sich nicht vor. Er macht sich fertig. (Falsch; 4+3+4+4+4=19)
-4. Er hat zwanzigmal verloren. Gegen niemanden. (Widerspruch; 4+4+3+4+3=18)
-5. Du hast das Gespräch schon geführt. Unter der Dusche. (Ertappt; 4+3+4+4+4=19)
-6. Er spricht beide Rollen. Der Chef ist gemeiner. (Heimlich; 3+4+4+3+4=18)
-7. Ja klar, kein Problem, sagt der Chef. (Fremd; 3+3+4+4+3=17)
-8. Zwei Nächte wach. Für einen Satz. (Zahl; 4+4+3+3+4=18)
-9. Auf seiner Hand steht der erste Satz. Verwischt. (Kleine; 4+3+3+4+3=17)
-10. Je mehr er übt, desto schlimmer wird der Chef. (Widerspruch; 3+3+4+3+4=17)
-
-| Satz | Öffnet |
-|---|---|
-| Zwanzigmal hat er den Streit geübt. Der echte dauert zehn Sekunden. | Wer hat gewonnen? |
-| Er will nur einen Tag frei. Mehr nicht. | Was ist daran schwer? |
-| Probe drei. Unter der Dusche. Der Chef sagt Nein. | Wer hat das gesagt? |
-| Probe neun. Im Auto. Der Chef lacht ihn aus. | Und dann? |
-| Probe fünfzehn. Nachts um drei. Der Chef wirft ihn raus. | Schläft er noch? |
-| Dann steht er wirklich da. Mit nassen Händen. Er sagt den Satz. | Was sagt der Chef? |
-| Der Chef sagt: Ja klar. Schönes Wochenende. | Das war alles? |
-| Beim Arzt anrufen? Er schreibt sich vorher seinen Namen auf. | Warum so viel Angst? |
-| Auf dem Schulweg hat er Antworten geübt. Für Papas Laune. | Was wollte Papa wissen? |
-| Heute heißt das Angst. Sie probt nie den guten Ausgang. | Und wer spielt den Bösen? |
-| Eigentlich hat dich der Chef nie angeschrien. Das warst immer du. | In allen Rollen? |
-| Welches Gespräch verlierst du gerade, bevor es begonnen hat? | Was, wenn es gut geht? |
-
-### 132 Bildunterschrift
-Zwanzigmal geübt. Zwanzigmal verloren. Gegen niemanden.
-Der echte Chef hat Ja gesagt.
-
-Welches Gespräch verlierst du gerade, bevor es begonnen hat?
-
-#eigentlich #psychologie #angst #overthinking #kopfkino
-
-## 133 Der Schatten
-
-Säule 1. Song: Resonace. Quelle/Art: erfunden; Katastrophisieren ist Fachwort
-
-- Szene: Eine Frau hört nachts ein Knacken und hat nach einer Minute ihr ganzes Leben verloren.
-- Widerspruch: Es passiert nichts, und sie erlebt alles.
-- Falsche Erklärung: Sie ist einfach vorsichtig.
-- Verborgene Wahrheit: Das Unglück ist erfunden, der Körper glaubt es trotzdem.
-- Alltagsspiegel: Der ernste Blick des Freundes. Das Kind, das auf die Haustür wartete.
-- Endfrage ruft ab: Eine Katastrophe, die man schon hundertmal gesehen hat und die nie kam.
-
-**Hooks** (Bild, Widerspruch, Betroffenheit, Warum-Frage, Kürze)
-
-**1. Es knackt im Flur. Eine Minute später ist ihr halbes Leben vorbei. (Zahl; 5+5+4+5+4=23)**
-2. Sie hält den Atem an. Der Schatten auch. (Kleine; 4+4+4+4+4=20)
-3. Da ist niemand. Das macht es nicht besser. (Falsch; 4+3+4+4+4=19)
-4. Nichts ist passiert. Sie hat alles gesehen. (Widerspruch; 4+4+3+4+3=18)
-5. Er geht nicht ans Telefon. Du planst schon die Beerdigung. (Ertappt; 4+3+4+4+4=19)
-6. Sie hat dem Schatten schon einen Namen gegeben. (Heimlich; 3+4+4+3+4=18)
-7. Du machst dir immer so viele Gedanken. (Fremd; 3+3+4+4+3=17)
-8. Drei Sekunden Geräusch. Drei Stunden Film. (Zahl; 4+4+3+3+4=18)
-9. Sie greift nach der Lampe. Nicht wegen dem Licht. (Kleine; 4+3+3+4+3=17)
-10. Die Heizung knackt. Sie schreibt ihr Testament. (Widerspruch; 3+3+4+3+4=17)
-
-| Satz | Öffnet |
-|---|---|
-| Es knackt im Flur. Eine Minute später ist ihr halbes Leben vorbei. | Was war im Flur? |
-| Sekunde eins. Da ist ein Schatten an der Wand. | Ist da jemand? |
-| Sekunde zehn. Ein Einbrecher. Bestimmt mit Messer. | Und die Tür? |
-| Sekunde dreißig. Hat sie abgeschlossen? Nein. Alles ihre Schuld. | Und dann? |
-| Sekunde fünfzig. Die Zeitung schreibt über sie. Mit schlechtem Foto. | Wie endet es? |
-| Sekunde sechzig. Sie macht das Licht an. Es war die Jacke. | Die Jacke? |
-| Ihr Freund guckt ernst beim Essen. Sie teilt schon die Möbel auf. | Was hatte er? |
-| Er hatte Zahnweh. Als Kind hat sie genauso auf Papas Auto gewartet. | Kam er immer? |
-| Man nennt es Katastrophisieren. Der Kopf wählt immer das schlimmste Ende. | Warum nie das gute? |
-| Eigentlich ist nichts passiert. Aber dein Herz war jedes Mal dabei. | Wie oft noch? |
-| Welches Unglück hast du heute schon erlebt, das nie kam? | Wie viele waren es? |
-
-### 133 Bildunterschrift
-Es knackt im Flur. Eine Minute später ist im Kopf alles vorbei.
-Es war die Jacke.
-
-Welches Unglück hast du heute schon erlebt, das nie kam?
-
-#eigentlich #psychologie #angst #kopfkino #overthinking
-
-## 134 Drei Uhr nachts
-
-Säule 6. Song: Skins. Quelle/Art: erfunden
-
-- Szene: Ein Mann liegt um drei Uhr wach und löst Probleme, die es noch gar nicht gibt.
-- Widerspruch: Er denkt die ganze Nacht und hat am Morgen keine Lösung.
-- Falsche Erklärung: Er ist verantwortungsvoll.
-- Verborgene Wahrheit: Grübeln fühlt sich an wie Arbeit, bringt aber nichts.
-- Alltagsspiegel: Die Beziehung, die er nachts beendet und morgens küsst. Der Junge, der die Rechnungen der Eltern hörte.
-- Endfrage ruft ab: Die Sorge, die immer nachts kommt.
-
-**Hooks** (Bild, Widerspruch, Betroffenheit, Warum-Frage, Kürze)
-
-**1. Um drei Uhr nachts löst er elf Probleme. Keins davon gibt es. (Zahl; 5+5+4+5+4=23)**
-2. Er dreht das Kissen um. Die Sorgen auch. (Kleine; 4+4+4+4+4=20)
-3. Er denkt nicht nach. Er dreht Kreise. (Falsch; 4+3+4+4+4=19)
-4. Er war die ganze Nacht fleißig. Geschafft hat er nichts. (Widerspruch; 4+4+3+4+3=18)
-5. Du rechnest aus, wie viel Schlaf noch bleibt. Wieder. (Ertappt; 4+3+4+4+4=19)
-6. Er googelt um vier Uhr: Kann man umsonst sterben? (Heimlich; 3+4+4+3+4=18)
-7. Du siehst müde aus. Hast du viel zu tun? (Fremd; 3+3+4+4+3=17)
-8. Noch drei Stunden. Noch zwei. Noch eine. (Zahl; 4+4+3+3+4=18)
-9. Er steht auf und schaut in den Kühlschrank. Da ist auch keine Antwort. (Kleine; 4+3+3+4+3=17)
-10. Am Tag vergisst er alles. Nachts fällt ihm alles ein. (Widerspruch; 3+3+4+3+4=17)
-
-| Satz | Öffnet |
-|---|---|
-| Um drei Uhr nachts löst er elf Probleme. Keins davon gibt es. | Warum tut er das? |
-| Sorge eins: Morgen ist das Gespräch. Was, wenn er stottert? | Und wenn nicht? |
-| Sorge vier: Dann verliert er den Job. Und die Wohnung. | Und dann? |
-| Sorge sieben: Dann verlässt sie ihn. Verständlich. | Schläft sie nicht neben ihm? |
-| Sie schläft neben ihm. Sie lächelt sogar. | Weckt er sie? |
-| Sorge elf: Es ist fünf. Er schläft zu wenig. | Kann man davon schlafen? |
-| Um sechs klingelt der Wecker. Vom Gespräch hat er nichts vorbereitet. | Was hat er die ganze Nacht gemacht? |
-| Als Kind lag er so da und hörte Mama rechnen. | Hat es geholfen? |
-| Tagsüber fällt dir nichts davon ein. Komisch, oder? | Wo sind die Sorgen dann? |
-| Das ist Grübeln. Es fühlt sich an wie Arbeit. Nur ohne Ergebnis. | Und wofür bin ich dann müde? |
-| Eigentlich bist du müde von einem Leben, das nie passiert ist. | Und das echte? |
-| Welche Sorge von gestern Nacht weißt du heute noch? | Fällt mir eine ein? |
-
-### 134 Bildunterschrift
-Um drei Uhr nachts löst er elf Probleme. Keins davon gibt es.
-Grübeln fühlt sich an wie Arbeit. Nur ohne Ergebnis.
-
-Welche Sorge von gestern Nacht weißt du heute noch?
-
-#eigentlich #psychologie #grübeln #schlaflos #overthinking
-
-## 135 Der Fehler
-
-Säule 5. Song: two_faced. Quelle/Art: erfunden; Spotlight Effekt ist ein bekannter Begriff der Psychologie
-
-- Szene: Eine Frau entschuldigt sich vor allen für einen Fehler, den niemand gesehen hat.
-- Widerspruch: Erst durch die Entschuldigung sehen ihn alle.
-- Falsche Erklärung: Alle haben es bemerkt.
-- Verborgene Wahrheit: Die anderen denken gerade an sich selbst.
-- Alltagsspiegel: Der Fleck auf der Bluse. Das eine falsche Wort beim Schulgedicht.
-- Endfrage ruft ab: Ein peinlicher Moment, an den sich nur einer erinnert.
-
-**Hooks** (Bild, Widerspruch, Betroffenheit, Warum-Frage, Kürze)
-
-**1. Keiner hat ihren Fehler bemerkt. Bis sie sich dafür entschuldigt. (Widerspruch; 5+5+4+5+4=23)**
-2. Zwölf Leute im Raum. Einer hat es gemerkt. Sie. (Zahl; 4+4+4+4+4=20)
-3. Sie schauen nicht dich an. Sie schauen auf die Uhr. (Falsch; 4+3+4+4+4=19)
-4. Sie verdeckt den Fleck. Jetzt sieht ihn jeder. (Kleine; 4+4+3+4+3=18)
-5. Du denkst noch an den Satz von 2014. Sonst keiner. (Ertappt; 4+3+4+4+4=19)
-6. Sie ist seit zwei Tagen rot. Innen. (Heimlich; 3+4+4+3+4=18)
-7. Welcher Fehler, fragt der Chef. (Fremd; 3+3+4+4+3=17)
-8. Folie sieben. Ein Komma. Zwei schlaflose Nächte. (Zahl; 4+4+3+3+4=18)
-9. Alle klatschen. Sie hört nur das Komma. (Kleine; 4+3+3+4+3=17)
-10. Sie wollte unsichtbar sein. Und stellte sich ins Licht. (Widerspruch; 3+3+4+3+4=17)
-
-| Satz | Öffnet |
-|---|---|
-| Keiner hat ihren Fehler bemerkt. Bis sie sich dafür entschuldigt. | Welcher Fehler? |
-| Folie eins. Lea stellt ihr Projekt vor. Alles läuft gut. | Und dann? |
-| Folie sieben. Da fehlt ein Komma. Ihr wird heiß. | Hat es jemand gesehen? |
-| Der Chef runzelt die Stirn. Tom flüstert. Es geht um sie. | Woher weiß sie das? |
-| Tom fragt nach dem Mittagessen. Der Chef hat Bauchweh. | Und Lea? |
-| Letzte Folie. Lea sagt: Tut mir leid wegen dem Komma. | Und die anderen? |
-| Zwölf Köpfe drehen sich um. Alle suchen jetzt das Komma. | Wer hat sie verraten? |
-| In der Schule hat sie mal „Mama“ zur Lehrerin gesagt. Sie weiß es noch. | Und die Lehrerin? |
-| Auf dem Date hat sie einen Fleck. Er überlegt, ob er zu viel redet. | Denken alle nur an sich? |
-| Das ist der Spotlight Effekt. Du glaubst, das Licht liegt auf dir. | Und wo liegt es wirklich? |
-| Eigentlich hat dich nicht der Fehler verraten. Das warst du selbst. | Und wenn ich schweige? |
-| Welchen Fehler kennst heute nur noch du? | Darf ich ihn vergessen? |
-
-### 135 Bildunterschrift
-Keiner hat das fehlende Komma gesehen. Bis sie sich entschuldigt hat.
-Die anderen denken gerade an ihr Mittagessen.
-
-Welchen Fehler kennst heute nur noch du?
-
-#eigentlich #psychologie #spotlighteffekt #selbstzweifel #peinlich
-
-## 136 Siebenmal die Tür
-
-Säule 1. Song: Resonace. Quelle/Art: erfunden; keine Diagnose, kein Therapieversprechen
-
-- Szene: Ein Mann prüft siebenmal, ob die Tür zu ist, und fährt trotzdem mit Angst los.
-- Widerspruch: Die Tür ist zu, die Angst bleibt offen.
-- Falsche Erklärung: Er ist gründlich.
-- Verborgene Wahrheit: Kein Schloss kann eine Angst abschließen.
-- Alltagsspiegel: Der Blick ins Handy der Freundin. Der Junge, der nachts den Herd prüfte.
-- Endfrage ruft ab: Etwas, das man immer wieder kontrolliert, obwohl es längst sicher ist.
-
-**Hooks** (Bild, Widerspruch, Betroffenheit, Warum-Frage, Kürze)
-
-**1. Siebenmal prüft er die Tür. Sie ist siebenmal zu. (Zahl; 5+5+4+5+4=23)**
-2. Er sitzt im Auto. Und geht noch mal hoch. (Kleine; 4+4+4+4+4=20)
-3. Er prüft nicht das Schloss. Er prüft sich. (Falsch; 4+3+4+4+4=19)
-4. Je öfter er prüft, desto unsicherer wird er. (Widerspruch; 4+4+3+4+3=18)
-5. Du hast ein Foto vom Herd im Handy. Gib es zu. (Ertappt; 4+3+4+4+4=19)
-6. Er sagt, er hat sein Handy vergessen. Er prüft die Tür. (Heimlich; 3+4+4+3+4=18)
-7. Die ist zu, Schatz. Sie ist zu. (Fremd; 3+3+4+4+3=17)
-8. Dritter Stock. Siebenmal hoch. Kein Sport. (Zahl; 4+4+3+3+4=18)
-9. Er rüttelt. Sie hält. Er rüttelt. (Kleine; 4+3+3+4+3=17)
-10. Er hat die Tür abgeschlossen. Nur nicht im Kopf. (Widerspruch; 3+3+4+3+4=17)
-
-| Satz | Öffnet |
-|---|---|
-| Siebenmal prüft er die Tür. Sie ist siebenmal zu. | Warum reicht einmal nicht? |
-| Einmal. Er schließt ab. Er geht. Auf der Treppe wird ihm heiß. | War sie zu? |
-| Zweimal. Er rüttelt am Griff. Zu. Er geht. | Und diesmal? |
-| Viermal. Er zählt jetzt laut mit. Der Nachbar grüßt. | Was denkt der? |
-| Sechsmal. Er macht ein Foto von der Tür. Als Beweis. | Für wen? |
-| Im Auto schaut er das Foto an. Ist das von heute? | Fährt er los? |
-| Er geht noch mal hoch. Er kommt zu spät. Schon wieder. | Was ist hier wirklich offen? |
-| Bei seiner Freundin prüft er, wann sie online war. Sie war immer ehrlich. | Beruhigt ihn das? |
-| Mit acht hat er nachts den Herd geprüft. Sonst tat es keiner. | Und seitdem? |
-| Das ist Kontrolle. Sie beruhigt. Genau eine Minute lang. | Und danach? |
-| Eigentlich prüfst du nicht die Tür. Du prüfst, ob du sicher bist. | Bin ich das? |
-| Was kontrollierst du, damit du dich nicht fühlen musst? | Was wäre dann? |
-
-### 136 Bildunterschrift
-Siebenmal geprüft. Siebenmal zu. Die Angst blieb offen.
-Kein Schloss kann eine Angst abschließen.
-
-Was kontrollierst du, damit du dich nicht fühlen musst?
-
-#eigentlich #psychologie #kontrolle #angst #sicherheit
 
 ## 137 Das Nein, das nie kam
 
@@ -1702,71 +1493,32 @@ Säule 2. Song: snowfall. Quelle/Art: erfunden
 
 | Satz | Öffnet |
 |---|---|
+| Das hast du nie gesagt. | Welchen Satz? |
 | Er wollte sie gerade fragen. Da hatte sie schon Schluss gemacht. | Was wollte er fragen? |
 | Beim Essen schaut er kurz auf die Uhr. Sie denkt: Er will weg. | Will er das? |
-| Er schreibt später als sonst. Sie denkt: Aha. | Aha was? |
 | Er fragt, ob sie am Freitag kann. Sie sagt: Da hab ich schon was. | Hat sie was? |
 | Sie hat nichts. Sie sitzt am Freitag allein auf dem Sofa. | Warum macht sie das? |
 | Er wundert sich, warum sie so kalt ist. In der Hand zwei Karten. | Für welchen Tag? |
-| Früher stand sie am Rand vom Schulhof. Und sagte: Ich will gar nicht. | Wollte sie? |
-| Ihre Freundin fragt sie gar nicht erst. Die hat bestimmt keine Zeit. | Schon wieder? |
-| Das ist Ablehnungsangst. Lieber selbst gehen, als verlassen werden. | Tut das weniger weh? |
 | Eigentlich hat dich keiner verlassen. Du warst nur schneller. | Wen habe ich verpasst? |
-| Wessen Nein hast du gehört, ohne je zu fragen? | Was hätte er gesagt? |
+| Das ist Ablehnungsangst. Lieber selbst gehen, als verlassen werden. | Tut das weniger weh? |
+| Gehst du immer zuerst? Oder stehst du da mit zwei Karten? | Welche Seite bin ich? |
+
+Serie „Sätze, die du nie gesagt hast“, Teil 34. Ungesagter Satz: „Ich hab Angst, dass du gehst.“. Wahl: Ich gehe zuerst | Ich habe die Karten
+
+Kommentar zum Anpinnen: A oder B? Hätte er sagen müssen, was er vorhat, oder hätte sie fragen müssen?
 
 ### 137 Bildunterschrift
 Er hatte zwei Karten in der Hand. Sie hatte schon Schluss gemacht.
 Lieber selbst gehen, als verlassen werden. Kennst du das?
 
-Wessen Nein hast du gehört, ohne je zu fragen?
+Gehst du immer zuerst? Oder stehst du da mit zwei Karten?
+Schreib A oder B:
+A: Ich gehe zuerst
+B: Ich habe die Karten
+
+Sätze, die du nie gesagt hast, Teil 34. Folge für Teil 35.
 
 #eigentlich #psychologie #verlustangst #bindungsangst #dating
-
-## 138 Sieger im Kopf
-
-Säule 5. Song: Skins. Quelle/Art: erfunden
-
-- Szene: Ein Mann gewinnt im Kopf jeden Streit und sagt im echten Leben nichts.
-- Widerspruch: Er hat immer das letzte Wort, nur hört es keiner.
-- Falsche Erklärung: Er steht über den Dingen.
-- Verborgene Wahrheit: Im Kopf ist es sicher, dort kann ihn keiner treffen.
-- Alltagsspiegel: Der Schwiegervater beim Grillen. Der Junge, der erst im Bett zurückredete.
-- Endfrage ruft ab: Ein Satz, der einem immer erst zu Hause einfällt.
-
-**Hooks** (Bild, Widerspruch, Betroffenheit, Warum-Frage, Kürze)
-
-**1. Unter der Dusche gewinnt er jeden Streit. Im Büro sagt er: Kein Problem. (Widerspruch; 5+5+4+5+4=23)**
-2. Vierzig Siege. Alle im Kopf. (Zahl; 4+4+4+4+4=20)
-3. Er steht nicht drüber. Er liegt darunter. (Falsch; 4+3+4+4+4=19)
-4. Im Aufzug fällt ihm der perfekte Satz ein. Zu spät. (Kleine; 4+4+3+4+3=18)
-5. Der beste Satz kam dir auch erst zu Hause. (Ertappt; 4+3+4+4+4=19)
-6. Er redet mit dem Rückspiegel. Laut. (Heimlich; 3+4+4+3+4=18)
-7. Du bist so ruhig, sagen alle. (Fremd; 3+3+4+4+3=17)
-8. Drei Stunden später weiß er, was er sagen wollte. (Zahl; 4+4+3+3+4=18)
-9. Er lächelt. Sein Kiefer nicht. (Kleine; 4+3+3+4+3=17)
-10. Er hat recht. Und sagt Entschuldigung. (Widerspruch; 3+3+4+3+4=17)
-
-| Satz | Öffnet |
-|---|---|
-| Unter der Dusche gewinnt er jeden Streit. Im Büro sagt er: Kein Problem. | Gegen wen gewinnt er? |
-| Der Kollege klaut seine Idee. Tom lächelt und sagt nichts. | Und dann? |
-| Im Aufzug fällt ihm der perfekte Satz ein. Der Kollege ist weg. | Sagt er ihn morgen? |
-| Im Auto hält er eine Rede. Der Kollege weint. Im Kopf. | Und der Chef? |
-| Nachts applaudiert der ganze Betrieb. Er schläft lächelnd ein. | Und am nächsten Tag? |
-| Der Kollege fragt: Machst du mir die Folien? Tom sagt: Klar. | Wo sind die vierzig Siege? |
-| Beim Grillen sagt der Schwiegervater: Und wann kommt was Richtiges? Tom lacht. | Was dachte er? |
-| Als Kind hat er erst im Bett zurückgeredet. Leise. In die Decke. | Warum so spät? |
-| Man nennt das Fantasiesieg. Mut, den keiner hört. | Was ist er wert? |
-| Eigentlich bist du nicht schlagfertig zu spät. Du bist mutig, wo es sicher ist. | Und wo es zählt? |
-| Welchen Satz müsste er morgen von dir hören? | Wer ist er? |
-
-### 138 Bildunterschrift
-Vierzig Siege. Alle unter der Dusche.
-Der perfekte Satz kommt immer drei Stunden zu spät.
-
-Welchen Satz müsste er morgen von dir hören?
-
-#eigentlich #psychologie #mut #konflikt #kopfkino
 
 ## 139 Der Anruf
 
@@ -1794,71 +1546,32 @@ Säule 6. Song: snowfall. Quelle/Art: erfunden
 
 | Satz | Öffnet |
 |---|---|
+| Das hast du nie gesagt. | Welchen Satz? |
 | Ihr Daumen liegt auf Papas Nummer. Seit elf Monaten drückt sie nicht. | Wovor hat sie Angst? |
 | Monat eins. Ein dummer Streit. Sie denkt: Morgen ruf ich an. | Tut sie es? |
-| Monat drei. Erst muss sie noch schnell die Küche putzen. | Ist sie schmutzig? |
 | Monat sechs. Jetzt ist es peinlich, dass es so lang her ist. | Und bei ihm? |
 | Er sitzt zu Hause. Sein Handy liegt neben ihm. Auf laut. | Warum ruft er nicht an? |
 | Er denkt genau dasselbe wie sie. | Wer fängt an? |
-| Der Brief vom Amt liegt auch noch da. Ungeöffnet. Seit März. | Ist es bei allem so? |
-| In der Schule hat sie eine Fünf unterm Bett versteckt. Für immer. | Ist sie weg? |
-| Das ist Vermeidung. Die Angst geht kurz weg. Und kommt größer wieder. | Wie groß ist sie jetzt? |
 | Eigentlich hast du keine Angst vor dem Anruf. Du hast Angst, dass es zu spät ist. | Ist es das? |
-| Wen rufst du an, wenn dieses Video vorbei ist? | Traue ich mich? |
+| Das ist Vermeidung. Die Angst geht kurz weg. Und kommt größer wieder. | Wie groß ist sie jetzt? |
+| Rufst du zuerst an? Oder wartest du, bis er es tut? | Welche Seite bin ich? |
+
+Serie „Sätze, die du nie gesagt hast“, Teil 12. Ungesagter Satz: „Papa, es tut mir leid.“. Wahl: Ich rufe zuerst an | Ich warte auf ihn
+
+Kommentar zum Anpinnen: A oder B? Wer muss sich zuerst melden: das Kind oder der Vater?
 
 ### 139 Bildunterschrift
 Seit elf Monaten liegt ihr Daumen auf seiner Nummer.
 Er sitzt daneben und denkt dasselbe.
 
-Wen rufst du an, wenn dieses Video vorbei ist?
+Rufst du zuerst an? Oder wartest du, bis er es tut?
+Schreib A oder B:
+A: Ich rufe zuerst an
+B: Ich warte auf ihn
+
+Sätze, die du nie gesagt hast, Teil 12. Folge für Teil 13.
 
 #eigentlich #psychologie #familie #vermeidung #vater
-
-## 140 Der Regenschirm
-
-Säule 3. Song: Resonace. Quelle/Art: erfunden, Gleichnis
-
-- Szene: Ein Mann trägt jeden Tag einen offenen Regenschirm, obwohl seit Jahren die Sonne scheint.
-- Widerspruch: Er ist trocken, aber er sieht die Sonne nie.
-- Falsche Erklärung: Er ist gut vorbereitet.
-- Verborgene Wahrheit: Der Körper glaubt noch an einen Sturm, der längst vorbei ist.
-- Alltagsspiegel: Die liebe Freundin, bei der er auf den Haken wartet. Der Junge, der auf die Schritte im Flur hörte.
-- Endfrage ruft ab: Ein Schutz, den man heute gar nicht mehr braucht.
-
-**Hooks** (Bild, Widerspruch, Betroffenheit, Warum-Frage, Kürze)
-
-**1. Die Sonne scheint seit neun Jahren. Er geht nie ohne Schirm raus. (Widerspruch; 5+5+4+5+4=23)**
-2. Neun Jahre Sonne. Neun Jahre Schirm. (Zahl; 4+4+4+4+4=20)
-3. Er hat keine Angst vor Regen. Er kennt ihn. (Falsch; 4+3+4+4+4=19)
-4. Es ist dreißig Grad. Er hält den Schirm fest. (Kleine; 4+4+3+4+3=18)
-5. Es läuft gut. Und du fragst dich, wann es kippt. (Ertappt; 4+3+4+4+4=19)
-6. Er hat noch einen zweiten Schirm. Im Rucksack. (Heimlich; 3+4+4+3+4=18)
-7. Mach doch mal zu, sagen die Leute. (Fremd; 3+3+4+4+3=17)
-8. Ein Sturm. Seitdem kein Tag ohne Schirm. (Zahl; 4+4+3+3+4=18)
-9. Ein Kind fragt: Warum regnet es nur bei dir? (Kleine; 4+3+3+4+3=17)
-10. Er wird nie nass. Er wird auch nie warm. (Widerspruch; 3+3+4+3+4=17)
-
-| Satz | Öffnet |
-|---|---|
-| Die Sonne scheint seit neun Jahren. Er geht nie ohne Schirm raus. | Warum macht er das? |
-| Früher gab es einen Sturm. Er war klein. Keiner hat ihn reingeholt. | Wie lange stand er da? |
-| Jahr eins ohne Regen. Er denkt: Das ist nur eine Pause. | Und im zweiten? |
-| Jahr vier. Alle liegen im Gras. Er steht unter seinem Schirm. | Will er nicht dazu? |
-| Jahr sieben. Sein Arm tut weh. Er wechselt die Hand. | Warum macht er nicht zu? |
-| Ein Kind fragt: Regnet es nur bei dir? | Was sagt er? |
-| Eine Frau ist lieb zu ihm. Er wartet auf den Haken. | Gibt es einen? |
-| Im Büro läuft alles gut. Er schläft trotzdem schlecht. | Wovor schützt er sich? |
-| Das heißt Daueralarm. Der Sturm ist vorbei. Nur dein Körper steht noch drin. | Wer sagt es ihm? |
-| Eigentlich hat dich der Schirm gerettet. Damals. | Und heute? |
-| Wie fühlt sich Sonne an, wenn du ihn mal zuklappst? | Traue ich mich? |
-
-### 140 Bildunterschrift
-Neun Jahre Sonne. Und er hält immer noch den Schirm.
-Er hat dich gerettet. Damals.
-
-Wie fühlt sich Sonne an, wenn du ihn mal zuklappst?
-
-#eigentlich #psychologie #heilung #nervensystem #vergangenheit
 
 ## 141 Feuer und Wasser
 
@@ -1886,23 +1599,30 @@ Säule 2. Song: two_faced. Quelle/Art: erfunden, Gleichnis
 
 | Satz | Öffnet |
 |---|---|
+| Das hast du nie gesagt. | Welchen Satz? |
 | Er löscht jedes Feuer in ihrem Haus. Seine Hände riechen nach Benzin. | Hat er es gelegt? |
 | Der erste Brand. Er steht sofort da. Mit einem Eimer. | Woher wusste er das? |
 | Der zweite. Sie weint. Er hält sie und sagt: Ich bin ja da. | Warum brennt es schon wieder? |
-| Der dritte. Sie zieht zu ihm. Bei ihm brennt es ja nie. | Warum brennt es bei ihm nie? |
 | Beim Waschen fällt etwas aus seiner Jacke. Streichhölzer. | Was macht sie jetzt? |
 | In echt klingt das so: In dem Kleid schämt man sich ja. Komm her, Schatz. | Merkt man das? |
-| Oder im Büro: Erst drei Nächte Druck. Dann gibt es Pizza. Alle klatschen. | Und zu Hause, früher? |
-| Als Kind hast du dich oft beim Falschen ausgeweint. Es war sonst keiner da. | Wie heißt das? |
-| Problem und Lösung in einer Person. So fühlt sich Abhängigkeit an wie Liebe. | Wie komme ich da raus? |
 | Eigentlich hat er dich nie gerettet. Er hat nur aufgeräumt. | Brennt es ohne ihn? |
-| Wer tröstet dich gerade für etwas, das er selbst getan hat? | Rieche ich das Benzin? |
+| Das ist Trauma Bonding. Wer dich verletzt, tröstet dich danach. | Wie komme ich da raus? |
+| Siehst du die Streichhölzer? Oder siehst du nur den Eimer? | Welche Seite bin ich? |
+
+Serie „Sätze, die du nie gesagt hast“, Teil 15. Ungesagter Satz: „Du hast es angezündet.“. Wahl: Die Streichhölzer | Nur den Eimer
+
+Kommentar zum Anpinnen: A oder B? Wann hast du gemerkt, dass der Trost und der Schmerz vom selben Menschen kommen?
 
 ### 141 Bildunterschrift
 Er löscht jedes Feuer. Seine Hände riechen nach Benzin.
 Problem und Lösung in einer Person. Schau, wer den Eimer schon in der Hand hat.
 
-Wer tröstet dich gerade für etwas, das er selbst getan hat?
+Siehst du die Streichhölzer? Oder siehst du nur den Eimer?
+Schreib A oder B:
+A: Die Streichhölzer
+B: Nur den Eimer
+
+Sätze, die du nie gesagt hast, Teil 15. Folge für Teil 16.
 
 #eigentlich #psychologie #toxischebeziehung #manipulation #redflags
 
@@ -1932,25 +1652,30 @@ Säule 2. Song: Skins. Quelle/Art: erfunden; Kontrolle in Beziehungen, Hilfsnumm
 
 | Satz | Öffnet |
 |---|---|
+| Das hast du nie gesagt. | Welchen Satz? |
 | Du kannst jederzeit gehen, sagt er. Der Autoschlüssel ist schon wieder weg. | Wo ist er? |
-| Das erste Mal will sie zu ihrer Schwester. Der Schlüssel fehlt. | Hat sie ihn verlegt? |
 | Er hilft beim Suchen. Er ist richtig lieb. Sie bleibt zu Hause. | Findet er ihn? |
 | Beim zweiten Mal ist der Schlüssel da. Aber der Tank ist leer. | Wer ist gefahren? |
 | Beim dritten Mal ist ihre Karte gesperrt. Nur zur Sicherheit, sagt er. | Zu wessen Sicherheit? |
 | Beim vierten Mal zieht sie die Jacke gar nicht mehr an. | Will sie nicht mehr? |
-| Ihre Freundinnen? Klar darf sie. Er muss sie nur erst kennenlernen. | Alle? |
-| Als Kind brauchte sie für jeden Euro einen Beleg. Das kannte sie schon. | Ist das normal? |
-| Das ist Kontrolle ohne Schloss. Von außen sieht man nichts. | Wem kann ich das erzählen? |
 | Eigentlich ist die Tür offen. Nur der Weg ist zugestellt. | Wer räumt ihn mit mir frei? |
-| Wem würdest du heute sagen, dass du nicht rauskommst? | Wen rufe ich an? |
+| Das ist Kontrolle ohne Schloss. Von außen sieht man nichts. | Wem kann ich das erzählen? |
+| Würdest du es merken? Oder würdest du beim Suchen helfen? | Welche Seite bin ich? |
+
+Serie „Sätze, die du nie gesagt hast“, Teil 18. Ungesagter Satz: „Ich komme hier nicht raus.“. Wahl: Ich würde es merken | Ich würde suchen helfen
+
+Kommentar zum Anpinnen: A oder B? Ab welchem Mal ist es kein Zufall mehr: zwei, drei oder vier?
 
 ### 142 Bildunterschrift
 „Du kannst jederzeit gehen.“ Nur der Schlüssel ist immer weg.
 Kontrolle braucht kein Schloss.
 
-Wem würdest du es heute sagen?
+Würdest du es merken? Oder würdest du beim Suchen helfen?
+Schreib A oder B:
+A: Ich würde es merken
+B: Ich würde suchen helfen
 
-Wenn du das gerade erlebst: Hilfetelefon Gewalt gegen Frauen, 116 016. Kostenlos, anonym, rund um die Uhr.
+Sätze, die du nie gesagt hast, Teil 18. Folge für Teil 19.
 
 #eigentlich #psychologie #toxischebeziehung #kontrolle #redflags
 
@@ -1980,25 +1705,30 @@ Säule 3. Song: snowfall. Quelle/Art: erfunden; Gaslighting ist ein bekannter Be
 
 | Satz | Öffnet |
 |---|---|
+| Das hast du nie gesagt. | Welchen Satz? |
 | Sie weint. Und fragt ihn, ob sie gerade wirklich traurig ist. | Warum fragt sie ihn das? |
 | Am Anfang vergisst er ihren Geburtstag. Sie ist verletzt. Er lacht. | Was sagt er? |
-| Dann macht er Witze über ihre Stimme. Vor allen. Sie wird rot. | Und die anderen? |
 | Sie sagt: Du hast mich angeschrien. Er sagt: Hab ich nie. | Wer hat recht? |
 | Sie fängt an, alles aufzuschreiben. Damit sie sich selbst glaubt. | Hilft das? |
-| Und eines Abends fragt sie ihn: Ist das jetzt schlimm oder nicht? | Was ist mit ihr passiert? |
 | Das Kind fällt hin. Opa sagt: Das tut doch gar nicht weh. | Wer weiß das besser? |
-| Und im Büro heißt es: Nimm doch nicht alles so persönlich. | War es denn persönlich? |
-| Das heißt Gaslighting. Er dreht am Licht und sagt: Es ist hell. | Woran merke ich das? |
 | Eigentlich warst du nie zu empfindlich. Du warst nur zu oft überstimmt. | Was habe ich gefühlt? |
-| Welches Gefühl hat dir jemand ausgeredet? | Stimmte es? |
+| Das heißt Gaslighting. Er dreht am Licht und sagt: Es ist hell. | Woran merke ich das? |
+| Glaubst du dir selbst? Oder fragst du erst, ob es schlimm war? | Welche Seite bin ich? |
+
+Serie „Sätze, die du nie gesagt hast“, Teil 11. Ungesagter Satz: „Ich weiß, was passiert ist.“. Wahl: Ich glaube mir | Ich frage erst
+
+Kommentar zum Anpinnen: A oder B? Welchen Satz hast du öfter gehört: „Hab ich nie gesagt“ oder „Du übertreibst“?
 
 ### 143 Bildunterschrift
 Sie weint und fragt ihn, ob sie gerade traurig ist.
 Du bist nicht zu empfindlich. Du wurdest zu oft überstimmt.
 
-Welches Gefühl hat dir jemand ausgeredet?
+Glaubst du dir selbst? Oder fragst du erst, ob es schlimm war?
+Schreib A oder B:
+A: Ich glaube mir
+B: Ich frage erst
 
-Wenn du das gerade erlebst: Hilfetelefon Gewalt gegen Frauen, 116 016. Kostenlos, anonym, rund um die Uhr.
+Sätze, die du nie gesagt hast, Teil 11. Folge für Teil 12.
 
 #eigentlich #psychologie #gaslighting #toxischebeziehung #redflags
 
@@ -2028,23 +1758,30 @@ Säule 2. Song: Memory_Reboot. Quelle/Art: erfunden; echte Tränen werden nicht 
 
 | Satz | Öffnet |
 |---|---|
+| Das hast du nie gesagt. | Welchen Satz? |
 | Er hat sie verletzt. Fünf Minuten später tröstet sie ihn. | Wie ist das passiert? |
 | Das erste Gespräch. Sie sagt: Das hat mir weh getan. Er weint. | Wegen ihr? |
 | Er sagt: Ich bin der schlechteste Mensch der Welt. Sie sagt: Nein! | Worum geht es jetzt? |
-| Beim dritten Mal hat sie einen Zettel. Fünf Punkte. Sie schafft einen. | Und dann? |
 | Beim fünften Mal sagt sie: Ist schon gut. Bevor er weint. | Was ist mit ihren Punkten? |
-| Der Zettel liegt noch da. Punkt zwei: Du hörst nie zu. | Hat er ihn gelesen? |
 | Mama hatte immer Kopfweh, wenn du etwas falsch fandest. | Und du warst leise? |
-| Der Kollege macht einen Fehler. Du sagst es ihm. Jetzt ist er beleidigt. | Wer hat jetzt das Problem? |
-| Man nennt es Opferrolle. Wer weint, muss nichts erklären. | Darf ich trotzdem weiterreden? |
 | Eigentlich hast du ihn getröstet. Und keiner hat gefragt, wie es dir geht. | Und wie geht es mir? |
-| Welcher Satz blieb unfertig, weil jemand anders weinte? | Sage ich ihn noch? |
+| Man nennt es Opferrolle. Wer weint, muss nichts erklären. | Darf ich trotzdem weiterreden? |
+| Bist du die, die tröstet? Oder der, der zuerst weint? | Welche Seite bin ich? |
+
+Serie „Sätze, die du nie gesagt hast“, Teil 1. Ungesagter Satz: „Mir tut es auch weh.“. Wahl: Ich tröste immer | Ich weine zuerst
+
+Kommentar zum Anpinnen: A oder B: Wer hat bei euch nach dem letzten Streit wen getröstet?
 
 ### 144 Bildunterschrift
 Er hat sie verletzt. Fünf Minuten später tröstet sie ihn.
 Tränen sind okay. Aber sie dürfen deine nicht löschen.
 
-Welcher Satz blieb unfertig, weil jemand anders weinte?
+Bist du die, die tröstet? Oder der, der zuerst weint?
+Schreib A oder B:
+A: Ich tröste immer
+B: Ich weine zuerst
+
+Sätze, die du nie gesagt hast, Teil 1. Folge für Teil 2.
 
 #eigentlich #psychologie #opferrolle #manipulation #beziehung
 
@@ -2074,25 +1811,31 @@ Säule 2. Song: two_faced. Quelle/Art: erfunden; Hilfsnummer in der Bilduntersch
 
 | Satz | Öffnet |
 |---|---|
+| Das hast du nie gesagt. | Welchen Satz? |
 | Er liest alle ihre Nachrichten. Seine löscht er jeden Abend. | Was steht da drin? |
 | Am Anfang will er nur ihren Standort. Weil er sich Sorgen macht. | Klingt doch süß? |
 | Dann ein Foto aus dem Supermarkt. Mit Uhrzeit. | Wofür die Uhrzeit? |
 | Dann ihr Passwort. Wer nichts zu verbergen hat, sagt er. | Hat sie etwas zu verbergen? |
-| Sie löscht den Chat mit ihrem Cousin. Da war nichts. | Warum löscht sie ihn dann? |
 | Dann vibriert sein Handy. Er dreht es ganz schnell um. | Wer schreibt ihm da? |
 | Ihr Vater hat früher ihre Schultasche durchsucht. Sie hielt das für Liebe. | War es das? |
-| Und der Chef will wissen, warum sie elf Minuten weg war. | Was haben die gemeinsam? |
-| Das ist Doppelmoral. Die Regeln gelten nur für einen. | Und wovor hat er Angst? |
 | Eigentlich misstraut er nicht dir. Er weiß nur, wie leicht es geht. | Woher weiß er das? |
-| Wem beweist du jeden Tag etwas, das er dir nie zeigen würde? | Muss ich das? |
+| Das ist Doppelmoral. Die Regeln gelten nur für einen. | Und wovor hat er Angst? |
+| Gibst du ihm dein Passwort? Oder fragst du nach seinem? | Welche Seite bin ich? |
+
+Serie „Sätze, die du nie gesagt hast“, Teil 31. Ungesagter Satz: „Dann zeig mir deins.“. Wahl: Er kriegt meins | Ich frage nach seinem
+
+Kommentar zum Anpinnen: A oder B? Sollten Paare ihre Passwörter kennen, ja oder nein?
 
 ### 145 Bildunterschrift
 Er liest alle ihre Nachrichten. Seine löscht er jeden Abend.
 Wer ständig Beweise will, kennt vielleicht den Täter.
 
-Wem beweist du jeden Tag etwas?
+Gibst du ihm dein Passwort? Oder fragst du nach seinem?
+Schreib A oder B:
+A: Er kriegt meins
+B: Ich frage nach seinem
 
-Wenn du das gerade erlebst: Hilfetelefon Gewalt gegen Frauen, 116 016. Kostenlos, anonym, rund um die Uhr.
+Sätze, die du nie gesagt hast, Teil 31. Folge für Teil 32.
 
 #eigentlich #psychologie #eifersucht #kontrolle #redflags
 
@@ -2122,25 +1865,31 @@ Säule 2. Song: Skins. Quelle/Art: erfunden; Käfig als Bild; Hilfsnummer in der
 
 | Satz | Öffnet |
 |---|---|
+| Das hast du nie gesagt. | Welchen Satz? |
 | Du darfst alles, sagt er. Dann liest er ihr die Liste vor. | Wie lang ist die Liste? |
 | Regel eins: Das rote Kleid nur zu Hause. Sie lacht noch. | Ist das ein Witz? |
 | Regel vier: Um zehn ist sie da. Sie ist einunddreißig. | Und wenn es später wird? |
 | Regel neun: Mit Mira nur, wenn er dabei ist. | Was hat Mira getan? |
-| Regel vierzehn: Keine schlechte Laune wegen der Regeln. | Und wenn doch? |
 | Und sie sagt: Danke, dass ich heute weg darf. | Wofür bedankt sie sich? |
-| Bei Mama durfte sie alle Freunde einladen. Mama suchte sie aus. | Kannte sie es anders? |
-| Und du? Du fragst: Ist es okay, wenn ich heute Pause mache? | Wen fragst du das? |
-| Das ist falsche Freiheit. Der Käfig hat nur eine schöne Lampe. | Wer hat den Schlüssel? |
+| Bei Mama durfte sie Freunde einladen. Mama suchte sie aus. | Kannte sie es anders? |
 | Eigentlich ist Freiheit nichts, was man bekommt. Man hat sie schon. | Wann habe ich sie abgegeben? |
-| Wofür holst du dir noch eine Erlaubnis, die du nicht brauchst? | Bei wem? |
+| Das ist falsche Freiheit. Der Käfig hat nur eine schöne Lampe. | Wer hat den Schlüssel? |
+| Sagst du: Ich gehe heute weg? Oder fragst du, ob du darfst? | Welche Seite bin ich? |
+
+Serie „Sätze, die du nie gesagt hast“, Teil 25. Ungesagter Satz: „Ich frage nicht mehr.“. Wahl: Ich sage Bescheid | Ich frage um Erlaubnis
+
+Kommentar zum Anpinnen: A oder B? Wo ist für dich die Grenze zwischen Rücksicht und Erlaubnis?
 
 ### 146 Bildunterschrift
 „Du darfst alles.“ Dann kam die Liste.
 Wer Erlaubnis braucht, ist nicht frei.
 
-Wofür holst du dir noch eine Erlaubnis, die du nicht brauchst?
+Sagst du: Ich gehe heute weg? Oder fragst du, ob du darfst?
+Schreib A oder B:
+A: Ich sage Bescheid
+B: Ich frage um Erlaubnis
 
-Wenn du das gerade erlebst: Hilfetelefon Gewalt gegen Frauen, 116 016. Kostenlos, anonym, rund um die Uhr.
+Sätze, die du nie gesagt hast, Teil 25. Folge für Teil 26.
 
 #eigentlich #psychologie #freiheit #kontrolle #redflags
 
@@ -2170,23 +1919,30 @@ Säule 5. Song: Resonace. Quelle/Art: erfunden, Gleichnis
 
 | Satz | Öffnet |
 |---|---|
+| Das hast du nie gesagt. | Welchen Satz? |
 | Sie war eins achtzig. Neben ihm ist sie jedes Jahr ein Stück kleiner. | Wie schrumpft man? |
 | Im ersten Jahr mag er ihre hohen Schuhe nicht. Sie zieht flache an. | Und dann? |
-| Im zweiten Jahr lacht sie zu laut. Er schaut nur. Sie lacht leiser. | Merkt sie es? |
 | Im dritten Jahr verdient sie mehr als er. Sie sagt es ihm nicht. | Warum nicht? |
-| Im fünften Jahr beantwortet er die Fragen, die man ihr stellt. | Hört ihr noch jemand zu? |
 | Und alle sagen: Ihr passt so gut zusammen. | Wer hat sich denn angepasst? |
 | Als Kind hieß es: Lass deinen Bruder auch mal gewinnen. | Hat er es gemerkt? |
-| Im Meeting sagst du: Ist vielleicht eine dumme Idee. War sie nie. | Wer hat dir das beigebracht? |
-| Das ist Entwertung. Er wächst nicht. Du machst nur Platz. | Wie groß war ich mal? |
 | Eigentlich warst du nie zu viel. Er hatte nur zu wenig Platz. | Und wenn ich aufstehe? |
-| In welchem Raum machst du dich noch klein? | Muss das sein? |
+| Das ist Entwertung. Er wächst nicht. Du machst nur Platz. | Wie groß war ich mal? |
+| Machst du dich kleiner? Oder magst du es, wenn sie kleiner ist? | Welche Seite bin ich? |
+
+Serie „Sätze, die du nie gesagt hast“, Teil 27. Ungesagter Satz: „Ich verdiene mehr als du.“. Wahl: Ich mache mich kleiner | Ich mag es so
+
+Kommentar zum Anpinnen: A oder B? Würdest du deinem Partner sagen, dass du mehr verdienst?
 
 ### 147 Bildunterschrift
 Alle sagen: Ihr passt so gut zusammen. Einer hat sich angepasst.
 Du warst nie zu viel.
 
-In welchem Raum machst du dich noch klein?
+Machst du dich kleiner? Oder magst du es, wenn sie kleiner ist?
+Schreib A oder B:
+A: Ich mache mich kleiner
+B: Ich mag es so
+
+Sätze, die du nie gesagt hast, Teil 27. Folge für Teil 28.
 
 #eigentlich #psychologie #selbstwert #entwertung #toxischebeziehung
 
@@ -2216,25 +1972,30 @@ Säule 2. Song: two_faced. Quelle/Art: erfunden; Hilfsnummer in der Bilduntersch
 
 | Satz | Öffnet |
 |---|---|
+| Das hast du nie gesagt. | Welchen Satz? |
 | Alle sagen, sie hat den besten Mann der Welt. Dann gehen die Gäste. | Was passiert dann? |
-| Beim Essen küsst er ihre Hand. Er sagt: Ohne sie wäre ich nichts. | Meint er das? |
-| Alle seufzen. Ihre Freundin flüstert: Hast du ein Glück. | Hat sie das? |
+| Beim Essen küsst er ihre Hand. Alle seufzen: Hast du ein Glück! | Meint er das? |
 | Der letzte Gast geht. Die Tür fällt zu. Sein Lächeln auch. | Wer ist er jetzt? |
 | Er sagt vier Tage kein Wort. Sie hat zu laut gelacht. | Weiß das jemand? |
 | Sie erzählt es ihrer Mutter. Die sagt: Der? Das glaube ich nicht. | Warum nicht? |
-| Papa war im Verein der Lustigste. Zu Hause hörte man nur seine Schritte. | Hast du es erzählt? |
-| Die Chefin lacht mit dem Kunden. Dann legt sie auf und schaut dich an. | Welches Gesicht ist echt? |
-| Das sind zwei Gesichter. Eins fürs Publikum. Eins für dich. | Wer glaubt mir das? |
 | Eigentlich glauben sie dir nicht, weil er gut spielt. Nicht, weil du lügst. | Und wer sieht hinter die Bühne? |
-| Wem würdest du glauben, wenn alle ihn mögen? | Würde ich nachfragen? |
+| Das sind zwei Gesichter. Eins fürs Publikum. Eins für dich. | Wer glaubt mir das? |
+| Würdest du ihr glauben? Oder sagst du auch: Der doch nicht? | Welche Seite bin ich? |
+
+Serie „Sätze, die du nie gesagt hast“, Teil 8. Ungesagter Satz: „Zu Hause ist er anders.“. Wahl: Ich glaube ihr | Der doch nicht
+
+Kommentar zum Anpinnen: A oder B? Was müsste passieren, damit du ihr sofort glaubst?
 
 ### 148 Bildunterschrift
 Alle beneiden sie um ihn. Dann gehen die Gäste.
 Das Publikum bekommt den Mann. Sie bekommt den Rest.
 
-Wem würdest du glauben, wenn alle ihn mögen?
+Würdest du ihr glauben? Oder sagst du auch: Der doch nicht?
+Schreib A oder B:
+A: Ich glaube ihr
+B: Der doch nicht
 
-Wenn du das gerade erlebst: Hilfetelefon Gewalt gegen Frauen, 116 016. Kostenlos, anonym, rund um die Uhr.
+Sätze, die du nie gesagt hast, Teil 8. Folge für Teil 9.
 
 #eigentlich #psychologie #zweigesichter #toxischebeziehung #redflags
 
@@ -2264,25 +2025,30 @@ Säule 2. Song: Skins_2. Quelle/Art: erfunden; Hilfsnummer in der Bildunterschri
 
 | Satz | Öffnet |
 |---|---|
+| Das hast du nie gesagt. | Welchen Satz? |
 | Er verbietet ihr keine einzige Freundin. Am Ende ist trotzdem keine mehr da. | Wie hat er das gemacht? |
 | Fünf sind es am Anfang. Dann sagt er: Lea ist so laut. | Stimmt das? |
-| Vier. Er sagt: Nina redet schlecht über dich. | Hat er das gehört? |
 | Zwei. Vor jedem Treffen gibt es Streit. Also sagt sie ab. | Will er das? |
 | Eine. Mira sagt: Der tut dir nicht gut. | Und dann? |
 | Er sagt: Die ist nur neidisch. Und Anna glaubt ihm. | Wer ist jetzt noch da? |
-| Als Kind hieß es: Was hier passiert, bleibt hier. | Wem durfte man es sagen? |
-| Heute wechselst du das Thema, wenn deine Schwester nach dir fragt. | Was merkt sie? |
-| Das ist Isolation. Er nimmt dir nicht die Freunde. Er nimmt dir die Zeugen. | Wer hat es gesehen? |
 | Eigentlich hatte er keine Angst vor deinen Freundinnen. Nur vor ihren Augen. | Und Mira? |
-| Welche Mira hat dich damals gewarnt? | Schreibe ich ihr? |
+| Das ist Isolation. Er nimmt dir nicht die Freunde. Er nimmt dir die Zeugen. | Wer hat es gesehen? |
+| Bist du die, die geblieben ist? Oder Mira, die gewarnt hat? | Welche Seite bin ich? |
+
+Serie „Sätze, die du nie gesagt hast“, Teil 3. Ungesagter Satz: „Du hattest damals recht.“. Wahl: Ich bin geblieben | Ich habe gewarnt
+
+Kommentar zum Anpinnen: A oder B? Muss eine Freundin etwas sagen, auch wenn sie dich dafür verliert?
 
 ### 149 Bildunterschrift
 Er hat ihr keine Freundin verboten. Am Ende war trotzdem keine mehr da.
 Wer keine Zeugen hat, zweifelt an sich selbst.
 
-Welche Mira hat dich damals gewarnt?
+Bist du die, die geblieben ist? Oder Mira, die gewarnt hat?
+Schreib A oder B:
+A: Ich bin geblieben
+B: Ich habe gewarnt
 
-Wenn du das gerade erlebst: Hilfetelefon Gewalt gegen Frauen, 116 016. Kostenlos, anonym, rund um die Uhr.
+Sätze, die du nie gesagt hast, Teil 3. Folge für Teil 4.
 
 #eigentlich #psychologie #isolation #freundschaft #redflags
 
@@ -2312,165 +2078,33 @@ Säule 3. Song: snowfall. Quelle/Art: erfunden; Hilfsnummer in der Bildunterschr
 
 | Satz | Öffnet |
 |---|---|
+| Das hast du nie gesagt. | Welchen Satz? |
 | Ohne mich bist du nichts. Er sagt es so oft, bis sie nickt. | War sie wirklich nichts? |
 | Vorher hat sie allein in Lissabon gelebt. Zwei Sprachen. Ein roter Koffer. | Was ist passiert? |
 | Zehnmal: Lass mal, ich fahr. Du kannst das nicht so gut. | Fährt sie noch? |
-| Hundertmal: Zeig mal die Rechnung. Du verstehst das eh nicht. | Sie hat ein Diplom. |
 | Dreihundertmal. Jetzt fragt sie ihn, welcher Bus wohin fährt. | Wer ist diese Frau? |
 | Im Keller findet sie einen Koffer. Mit einem Aufkleber: Lisboa. | Wem gehört der? |
-| Der Lehrer sagte mal: Aus dir wird nichts. Du weißt noch, welcher Tag das war. | Hatte er recht? |
 | Und du? Was traust du dich nicht mehr, seit jemand gelacht hat? | Was war das? |
-| Das ist Abhängigkeit. Gebaut aus lauter kleinen Sätzen. | Kann man sie abbauen? |
 | Eigentlich warst du schon jemand, bevor er kam. | Wer war das? |
-| Was konntest du, bevor dir jemand sagte, du kannst es nicht? | Kann ich es noch? |
+| Das ist Abhängigkeit. Gebaut aus lauter kleinen Sätzen. | Kann man sie abbauen? |
+| Glaubst du seinem Satz? Oder holst du den Koffer hoch? | Welche Seite bin ich? |
+
+Serie „Sätze, die du nie gesagt hast“, Teil 21. Ungesagter Satz: „Das konnte ich schon vor dir.“. Wahl: Ich glaube den Satz | Ich hole den Koffer
+
+Kommentar zum Anpinnen: A oder B? Was konntest du, bevor jemand gesagt hat, du kannst es nicht?
 
 ### 150 Bildunterschrift
 Ohne mich bist du nichts. Er sagte es, bis sie nickte.
 Du warst schon jemand, bevor er kam.
 
-Was konntest du, bevor dir jemand sagte, du kannst es nicht?
+Glaubst du seinem Satz? Oder holst du den Koffer hoch?
+Schreib A oder B:
+A: Ich glaube den Satz
+B: Ich hole den Koffer
 
-Wenn du das gerade erlebst: Hilfetelefon Gewalt gegen Frauen, 116 016. Kostenlos, anonym, rund um die Uhr.
+Sätze, die du nie gesagt hast, Teil 21. Folge für Teil 22.
 
 #eigentlich #psychologie #selbstwert #toxischebeziehung #redflags
-
-## 151 Zu klein gescrollt
-
-Säule 5. Song: Skins. Quelle/Art: erfunden
-
-- Szene: Eine Frau ist zufrieden, bis sie zehn Minuten lang fremde Leben anschaut.
-- Widerspruch: An ihrer Wohnung hat sich nichts geändert, und sie passt plötzlich nicht mehr hinein.
-- Falsche Erklärung: Ihr Leben ist zu klein.
-- Verborgene Wahrheit: Nicht ihr Leben schrumpft, nur ihr Maßstab wächst.
-- Alltagsspiegel: Der Freund, der nie Blumen kauft wie der im Video. Das Mädchen mit dem falschen Schulranzen.
-- Endfrage ruft ab: Der Moment nach dem Scrollen, in dem alles schlechter aussieht.
-
-**Hooks** (Bild, Widerspruch, Betroffenheit, Warum-Frage, Kürze)
-
-**1. Um acht mag sie ihre Wohnung. Um zehn nach acht will sie ausziehen. (Zahl; 5+5+4+5+4=23)**
-2. Sie dreht ihre Lieblingstasse um. Damit man die Macke nicht sieht. (Kleine; 4+4+4+4+4=20)
-3. Die Wohnung ist gleich groß. Nur ihr Daumen war unterwegs. (Falsch; 4+3+4+4+4=19)
-4. Sie hat alles. Dann öffnet sie das Handy. (Widerspruch; 4+4+3+4+3=18)
-5. Du warst zufrieden. Vor elf Minuten. (Ertappt; 4+3+4+4+4=19)
-6. Sie folgt einer Frau, die sie nicht mag. Seit vier Jahren. (Heimlich; 3+4+4+3+4=18)
-7. So schön hast du es hier, sagt der Besuch. (Fremd; 3+3+4+4+3=17)
-8. Achtzig Bilder. Danach ist sie zu dick, zu arm und zu spät. (Zahl; 4+4+3+3+4=18)
-9. Ihr Freund bringt ihr Tee. Sie schaut auf seine Socken. (Kleine; 4+3+3+4+3=17)
-10. Nichts ist passiert. Und alles ist schlechter. (Widerspruch; 3+3+4+3+4=17)
-
-| Satz | Öffnet |
-|---|---|
-| Um acht mag sie ihre Wohnung. Um zehn nach acht will sie ausziehen. | Was ist in zehn Minuten passiert? |
-| Acht Uhr. Tee, Decke, Regen am Fenster. Sie ist zufrieden. | Was fehlt ihr denn? |
-| Ein Video. Eine fremde Küche, größer als ihre ganze Wohnung. | Und ihre Küche? |
-| Noch eins. Eine Frau mit flachem Bauch und einem Mann, der backt. | Was backt ihrer? |
-| Noch eins. Ein Strand. Eine Hand. Ein Ring. | Und ihre Hand? |
-| Sie schaut hoch. Die Wände sind viel näher als vorhin. | Sind sie das wirklich? |
-| Ihr Freund bringt ihr Tee. Sie sieht nur, dass es keine Blumen sind. | Merkt er das? |
-| In der zweiten Klasse war ihr Ranzen auch schön. Bis Anna ihren zeigte. | Und dann? |
-| Das ist Vergleich. Die Freude stirbt am fremden Fenster. | Wer wohnt da wirklich? |
-| Eigentlich ist deine Wohnung noch genauso groß wie um acht. | Was ist dann geschrumpft? |
-| Was hast du noch geliebt, bevor du heute gescrollt hast? | Ist es noch da? |
-
-### 151 Bildunterschrift
-Um acht mag sie ihre Wohnung. Um zehn nach acht will sie ausziehen.
-Dazwischen lagen zehn Minuten Handy.
-
-Was hast du noch geliebt, bevor du heute gescrollt hast?
-
-#eigentlich #psychologie #vergleich #socialmedia #zufriedenheit
-
-## 152 Der Klatscher
-
-Säule 5. Song: Resonace. Quelle/Art: erfunden, Gleichnis
-
-- Szene: Ein Mann klatscht bei jedem Rennen und merkt nicht, dass er selbst eine Startnummer trägt.
-- Widerspruch: Alle laufen, und der beste Läufer steht am Rand.
-- Falsche Erklärung: Er gönnt es ihnen.
-- Verborgene Wahrheit: Klatschen ist sicherer als laufen.
-- Alltagsspiegel: Der Freund, der ein Buch schreiben will und nur fremde liest. Der Junge, der den Bruder anfeuerte.
-- Endfrage ruft ab: Etwas, das man anderen zutraut und sich selbst nicht.
-
-**Hooks** (Bild, Widerspruch, Betroffenheit, Warum-Frage, Kürze)
-
-**1. Er klatscht bei jedem Rennen. Auf seinem Rücken klebt eine Startnummer. (Widerspruch; 5+5+4+5+4=23)**
-2. Neun Rennen. Neunmal geklatscht. Nie gestartet. (Zahl; 4+4+4+4+4=20)
-3. Er ist kein Fan. Er ist ein Läufer mit Ausrede. (Falsch; 4+3+4+4+4=19)
-4. Seine Schuhe sind neu. Seit neun Jahren. (Kleine; 4+4+3+4+3=18)
-5. Du sagst: Das könnte ich auch. Und klatschst weiter. (Ertappt; 4+3+4+4+4=19)
-6. Nachts läuft er. Wenn keiner schaut. (Heimlich; 3+4+4+3+4=18)
-7. Du hast doch auch mal trainiert, oder? (Fremd; 3+3+4+4+3=17)
-8. Der Letzte ist seit einer Stunde im Ziel. Er klatscht noch. (Zahl; 4+4+3+3+4=18)
-9. Seine Hände sind rot. Seine Schuhe sauber. (Kleine; 4+3+3+4+3=17)
-10. Er kennt jede Bestzeit. Außer seiner. (Widerspruch; 3+3+4+3+4=17)
-
-| Satz | Öffnet |
-|---|---|
-| Er klatscht bei jedem Rennen. Auf seinem Rücken klebt eine Startnummer. | Warum läuft er nicht? |
-| Beim ersten Rennen sagt er: Ich schau erst mal zu. | Und beim nächsten? |
-| Beim dritten sind die Schuhe neu. Er will sie nicht schmutzig machen. | Wofür hat er sie? |
-| Beim fünften kennt er jede Bestzeit. Nur seine nicht. | Will es keiner wissen? |
-| Beim siebten gewinnt sein kleiner Bruder. Er klatscht am lautesten. | Womit klatscht er? |
-| Beim neunten sind alle im Ziel. Er klatscht noch. Da ist keiner mehr. | Für wen? |
-| Seine Freundin fragt: Was macht dein Buch? Er sagt: Hast du ihres gelesen? | Hat er eins? |
-| Als Kind stand er am Fußballfeld und rief für seinen Bruder. | Und wer rief seinen? |
-| Das ist Neid, der nicht antreibt. Er lähmt. Und er sieht nett aus. | Bin ich neidisch? |
-| Eigentlich klatschst du für etwas, das du selbst so gern hättest. | Und wenn ich losgehe? |
-| Für wen klatschst du, obwohl du selbst laufen willst? | Wo ist meine Nummer? |
-
-### 152 Bildunterschrift
-Er klatscht bei jedem Rennen. Auf seinem Rücken klebt eine Startnummer.
-Klatschen ist sicherer als laufen.
-
-Für wen klatschst du, obwohl du selbst laufen willst?
-
-#eigentlich #psychologie #neid #träume #mut
-
-## 153 Der Lauteste
-
-Säule 5. Song: two_faced. Quelle/Art: erfunden
-
-- Szene: Ein Junge lacht am lautesten, obwohl der Witz über ihn ist.
-- Widerspruch: Er lacht mit, damit keiner merkt, dass er gemeint ist.
-- Falsche Erklärung: Er hat Humor.
-- Verborgene Wahrheit: Wer mitlacht, darf bleiben, aber er bezahlt dafür.
-- Alltagsspiegel: Der Spitzname im Freundeskreis. Die Freundin mit dem Spruch vor den anderen.
-- Endfrage ruft ab: Ein Witz, über den man selbst mitgelacht hat.
-
-**Hooks** (Bild, Widerspruch, Betroffenheit, Warum-Frage, Kürze)
-
-**1. Der Witz geht über ihn. Er lacht am lautesten. (Widerspruch; 5+5+4+5+4=23)**
-2. Zwölf Jahre lachen. Einmal weinen. Im Auto. (Zahl; 4+4+4+4+4=20)
-3. Er hat keinen Humor. Er hat Angst. (Falsch; 4+3+4+4+4=19)
-4. Er lacht. Seine Hand macht unter dem Tisch eine Faust. (Kleine; 4+4+3+4+3=18)
-5. Du hast den Spitznamen nie gemocht. Du hast ihn dir selbst vorgestellt. (Ertappt; 4+3+4+4+4=19)
-6. Auf dem Klo übt er sein Lachen. (Heimlich; 3+4+4+3+4=18)
-7. Der versteht Spaß, sagen sie. (Fremd; 3+3+4+4+3=17)
-8. Fünf lachen. Einer davon nicht. (Zahl; 4+4+3+3+4=18)
-9. Er lacht eine halbe Sekunde zu früh. (Kleine; 4+3+3+4+3=17)
-10. Er macht den Witz selbst. Damit er weniger weh tut. (Widerspruch; 3+3+4+3+4=17)
-
-| Satz | Öffnet |
-|---|---|
-| Der Witz geht über ihn. Er lacht am lautesten. | Warum lacht er? |
-| Der erste Witz ist über seine Ohren. Alle schauen ihn an. Er grinst. | Tut es weh? |
-| Beim zehnten hat er einen Spitznamen. Er stellt sich selbst so vor. | Wie heißt er? |
-| Beim fünfzigsten macht er den Witz selbst. Bevor es ein anderer tut. | Ist das besser? |
-| Auf dem Klo übt er sein Lachen vor dem Spiegel. | Wofür übt man lachen? |
-| Im Auto lacht er noch kurz weiter. Dann nicht mehr. | Hat es jemand gemerkt? |
-| Vor Freunden sagt sie: Mein Freund kann nicht mal kochen. Alle lachen. Er auch. | Und zu Hause? |
-| In der Schule hieß es: Sei froh, dass du dabei sein darfst. | Durfte er das? |
-| Das ist Anpassung. Er bezahlt den Eintritt mit sich selbst. | Wie teuer ist das? |
-| Eigentlich lachst du nicht mit. Du lachst dich weg. | Und wenn ich einfach nicht lache? |
-| Bei welchem Witz hast du aufgehört zu lachen, nur innen? | Weiß der andere das? |
-
-### 153 Bildunterschrift
-Der Witz geht über ihn. Er lacht am lautesten.
-Wer mitlacht, darf bleiben. Aber er bezahlt dafür.
-
-Bei welchem Witz hast du aufgehört zu lachen, nur innen?
-
-#eigentlich #psychologie #mobbing #freundeskreis #anpassung
 
 ## 154 Das späte Lächeln
 
@@ -2498,163 +2132,32 @@ Säule 5. Song: Skins_2. Quelle/Art: erfunden; Krabbenkorb Mentalität ist eine 
 
 | Satz | Öffnet |
 |---|---|
+| Das hast du nie gesagt. | Welchen Satz? |
 | Ihre beste Freundin ist schwanger. Ihr Lächeln kommt eine Sekunde zu spät. | Hat sie es gemerkt? |
 | Mira umarmt sie. Über Leas Schulter schaut sie ins Leere. | Was sieht sie da? |
-| Bei der Verlobung waren es zwei Sekunden. Sie hatte etwas im Auge. | Was hatte sie im Auge? |
-| Beim neuen Haus drei. Sie fragte sofort nach der Miete. | Warum fragt man so was? |
 | Nachts schreibt sie Lea sieben Herzen. Und legt das Handy weg. | Meint sie die Herzen? |
 | Neben ihrem Bett liegt auch ein Test. Der dritte. Negativ. | Weiß Lea davon? |
-| Der Kollege wird befördert. Du klatschst. Du rechnest. | Was rechnest du? |
 | Ihre Schwester hatte die Eins. Papa hat nur ein Blatt aufgehängt. | Und ihres? |
-| Das ist Neid. Er sagt nicht, dass du schlecht bist. Er sagt, was fehlt. | Was fehlt mir? |
 | Eigentlich gönnst du es ihr. Du gönnst es dir nur auch. | Darf ich ihr das sagen? |
-| Bei welcher guten Nachricht musstest du zuerst schlucken? | Was habe ich mir da gewünscht? |
+| Das ist Neid. Er sagt nicht, dass du schlecht bist. Er sagt, was fehlt. | Was fehlt mir? |
+| Sagst du es deiner Freundin? Oder schickst du wieder Herzen? | Welche Seite bin ich? |
+
+Serie „Sätze, die du nie gesagt hast“, Teil 16. Ungesagter Satz: „Ich wünsche mir das auch.“. Wahl: Ich sage es ihr | Ich schicke Herzen
+
+Kommentar zum Anpinnen: A oder B? Würdest du es wissen wollen, wenn du Lea wärst?
 
 ### 154 Bildunterschrift
 Ihre beste Freundin ist schwanger. Ihr Lächeln kommt eine Sekunde zu spät.
 Neid sagt nicht, dass du schlecht bist. Er sagt, was dir fehlt.
 
-Bei welcher guten Nachricht musstest du zuerst schlucken?
+Sagst du es deiner Freundin? Oder schickst du wieder Herzen?
+Schreib A oder B:
+A: Ich sage es ihr
+B: Ich schicke Herzen
+
+Sätze, die du nie gesagt hast, Teil 16. Folge für Teil 17.
 
 #eigentlich #psychologie #neid #freundschaft #kinderwunsch
-
-## 155 An der Ampel
-
-Säule 5. Song: two_faced. Quelle/Art: erfunden
-
-- Szene: Ein Mann kauft ein Auto für die drei Sekunden, in denen Fremde an der Ampel schauen.
-- Widerspruch: Er zahlt sechs Jahre für Blicke, die drei Sekunden dauern.
-- Falsche Erklärung: Er gönnt sich was.
-- Verborgene Wahrheit: Er mietet Anerkennung von Leuten, die er nie wiedersieht.
-- Alltagsspiegel: Die Uhr, die er beim Date zeigt. Der Junge ohne Markenschuhe.
-- Endfrage ruft ab: Etwas, das man für andere gekauft hat.
-
-**Hooks** (Bild, Widerspruch, Betroffenheit, Warum-Frage, Kürze)
-
-**1. Zweiundsiebzig Raten für ein Auto. Für drei Sekunden an der Ampel. (Zahl; 5+5+4+5+4=23)**
-2. Er schaut nicht, ob es grün ist. Er schaut, wer schaut. (Kleine; 4+4+4+4+4=20)
-3. Er hat sich kein Auto gekauft. Er hat Blicke gemietet. (Falsch; 4+3+4+4+4=19)
-4. Im teuren Auto sitzt er. Und isst Toast. (Widerspruch; 4+4+3+4+3=18)
-5. Du hast es nur gekauft, weil sie kommt. (Ertappt; 4+3+4+4+4=19)
-6. Er parkt immer vor dem Café. Nie dahinter. (Heimlich; 3+4+4+3+4=18)
-7. Schönes Auto. Und wie geht’s dir so? (Fremd; 3+3+4+4+3=17)
-8. Drei Leute schauen. Einer davon auf den Hund. (Zahl; 4+4+3+3+4=18)
-9. Er lässt den Motor an. Damit sie sich umdreht. (Kleine; 4+3+3+4+3=17)
-10. Alle sehen sein Auto. Keiner sieht ihn. (Widerspruch; 3+3+4+3+4=17)
-
-| Satz | Öffnet |
-|---|---|
-| Zweiundsiebzig Raten für ein Auto. Für drei Sekunden an der Ampel. | Was passiert da? |
-| Rate eins. Es ist rot. Eine Frau schaut rüber. Er sitzt gerader. | Schaut sie zu ihm? |
-| Sie schaut auf den Hund hinten im Fenster. Es ist nicht mal seiner. | Und dann? |
-| Rate dreißig. Die Uhr kommt dazu. Und Schuhe, in denen er nicht laufen kann. | Für wen läuft er? |
-| Rate fünfzig. Abends isst er Toast. Im Dunkeln. Mit Uhr. | Sieht das jemand? |
-| Rate zweiundsiebzig. Es ist rot. Die Frau schaut auf ihr Handy. | Und jetzt? |
-| Beim Date legt er die Uhr auf den Tisch. Sie fragt, was ihn glücklich macht. | Was sagt er? |
-| In der Schule hatte er die falschen Schuhe. Das hat er nie vergessen. | Wer hat gelacht? |
-| Das ist Status. Du mietest Anerkennung. Der Vertrag läuft nie aus. | Und wem gehört das Auto? |
-| Eigentlich besitzt du das Auto nicht. Die Blicke besitzen dich. | Und wenn keiner schaut? |
-| Was würdest du noch kaufen, wenn es niemand sehen dürfte? | Fällt mir etwas ein? |
-
-### 155 Bildunterschrift
-Zweiundsiebzig Raten. Für drei Sekunden an der Ampel.
-Und die Frau hat auf den Hund geschaut.
-
-Was würdest du noch kaufen, wenn es niemand sehen dürfte?
-
-#eigentlich #psychologie #status #geld #anerkennung
-
-## 156 Drei Räume
-
-Säule 3. Song: Resonace. Quelle/Art: erfunden; Konformität ist ein bekannter Begriff
-
-- Szene: Eine Frau hat in jedem Raum eine andere Meinung und merkt es erst, als alle an einem Tisch sitzen.
-- Widerspruch: Alle geben ihr recht, und sie weiß nicht mehr, womit.
-- Falsche Erklärung: Sie ist tolerant.
-- Verborgene Wahrheit: Sie gibt jedem die Meinung, die er hören will.
-- Alltagsspiegel: Im Büro, bei Mama, beim Freund. Das Kind zwischen zwei streitenden Eltern.
-- Endfrage ruft ab: Ein Ja, das man nicht so gemeint hat.
-
-**Hooks** (Bild, Widerspruch, Betroffenheit, Warum-Frage, Kürze)
-
-**1. In der Küche will sie Kinder. Im Büro nie. Heute sitzen alle zusammen. (Widerspruch; 5+5+4+5+4=23)**
-2. Drei Räume. Drei Meinungen. Eine Frau. (Zahl; 4+4+4+4+4=20)
-3. Sie ist nicht tolerant. Sie ist unsichtbar. (Falsch; 4+3+4+4+4=19)
-4. Sie wartet immer, wer zuerst etwas sagt. (Kleine; 4+4+3+4+3=18)
-5. Du sagst: Ja, voll. Und denkst das Gegenteil. (Ertappt; 4+3+4+4+4=19)
-6. Vor dem Spiegel fragt sie: Und was denkst du? (Heimlich; 3+4+4+3+4=18)
-7. Du bist immer meiner Meinung, das mag ich. (Fremd; 3+3+4+4+3=17)
-8. Achtmal genickt. Einmal davon echt. (Zahl; 4+4+3+3+4=18)
-9. Sie nickt, bevor der Satz zu Ende ist. (Kleine; 4+3+3+4+3=17)
-10. Jeder kennt sie. Jeder eine andere. (Widerspruch; 3+3+4+3+4=17)
-
-| Satz | Öffnet |
-|---|---|
-| In der Küche will sie Kinder. Im Büro nie. Heute sitzen alle zusammen. | Was sagt sie jetzt? |
-| Raum eins. Mama sagt: Kinder sind doch das Schönste. Sie nickt. | Will sie welche? |
-| Raum zwei. Die Chefin sagt: Kinder kosten Karriere. Sie nickt. | Welche stimmt? |
-| Raum drei. Ihr Freund sagt: Irgendwann vielleicht. Sie nickt. | Und was heißt das? |
-| Heute hat sie Geburtstag. Alle drei am selben Tisch. Mama fragt laut. | Was fragt sie? |
-| Alle schauen sie an. Und zum ersten Mal nickt sie nicht. | Weiß sie es denn? |
-| Beim Essen sagt er: Der Film war super, oder? Du fandest ihn furchtbar. | Und was sagst du? |
-| Als Kind gab sie Mama recht. Und Papa. Am selben Abend. | Damit es leise bleibt? |
-| Das ist Konformität. Du passt in jeden Raum. Nur nicht in deinen. | Wo ist meiner? |
-| Eigentlich mögen sie nicht dich. Sie mögen ihr Echo. | Wer mag dann mich? |
-| Wozu hast du heute genickt, obwohl du es anders siehst? | Was hätte ich gesagt? |
-
-### 156 Bildunterschrift
-In der Küche will sie Kinder. Im Büro nie. Dann sitzen alle zusammen.
-Du passt in jeden Raum. Nur nicht in deinen.
-
-Wozu hast du heute genickt, obwohl du es anders siehst?
-
-#eigentlich #psychologie #peoplepleaser #meinung #konformität
-
-## 157 Elf Umzüge
-
-Säule 2. Song: snowfall. Quelle/Art: erfunden
-
-- Szene: Ein Mann hilft allen beim Umzug und trägt seine eigenen Kartons allein.
-- Widerspruch: Er hilft jedem, und ihm hilft keiner.
-- Falsche Erklärung: Alle haben zu tun.
-- Verborgene Wahrheit: Sie mochten nicht ihn, sondern was er tut.
-- Alltagsspiegel: Der Nachbar mit dem Bohrer. Das Kind mit dem neuen Ball.
-- Endfrage ruft ab: Ein Tag, an dem man selbst Hilfe brauchte.
-
-**Hooks** (Bild, Widerspruch, Betroffenheit, Warum-Frage, Kürze)
-
-**1. Elf Umzüge hat er geschleppt. Bei seinem eigenen kommt keiner. (Zahl; 5+5+4+5+4=23)**
-2. Er hat zwölf Pizzen bestellt. Er isst ein Stück. (Kleine; 4+4+4+4+4=20)
-3. Er hat keine Freunde. Er hat Kunden. (Falsch; 4+3+4+4+4=19)
-4. Alle haben seine Nummer. Keiner geht ran. (Widerspruch; 4+4+3+4+3=18)
-5. Du bist beliebt. Solange du Zeit hast. (Ertappt; 4+3+4+4+4=19)
-6. Er stellt zwölf Becher hin. Und räumt elf weg. (Heimlich; 3+4+4+3+4=18)
-7. Auf dich ist immer Verlass, sagen sie. (Fremd; 3+3+4+4+3=17)
-8. Zweihundert Kontakte. Null Hände. (Zahl; 4+4+3+3+4=18)
-9. Er trägt den Schrank allein. Stufe für Stufe. (Kleine; 4+3+3+4+3=17)
-10. Sie sagen: Du bist der Beste. Und kommen nicht. (Widerspruch; 3+3+4+3+4=17)
-
-| Satz | Öffnet |
-|---|---|
-| Elf Umzüge hat er geschleppt. Bei seinem eigenen kommt keiner. | Wo sind alle? |
-| Er schreibt in die Gruppe: Samstag, neun Uhr. Es gibt Pizza. | Wer kommt? |
-| Neun Uhr. Tom hat Rücken. Jan hat vergessen. Ben ist gelesen. | Und die anderen? |
-| Zehn Uhr. Einer schreibt: Sag Bescheid, wenn du fertig bist. Wegen der Pizza. | Kommt noch jemand? |
-| Elf Uhr. Er trägt das Sofa allein. Stufe für Stufe. | Schafft er das? |
-| Dann nimmt jemand das andere Ende. Es ist die alte Nachbarin. | Hat er ihr je geholfen? |
-| Dein Chef sagt: Ohne Sie läuft hier nichts. Bis du krank bist. | Was kommt dann? |
-| Als Kind kamen alle zu dir. Bis der Fußball platt war. | Kamen sie zu dir? |
-| Man nennt das Zweckfreundschaft. Sie brauchen dich. Das ist nicht mögen. | Wie merke ich das früher? |
-| Eigentlich warst du beliebt, solange du nichts gebraucht hast. | Und wer bleibt jetzt? |
-| Wer würde bei dir das andere Ende tragen? | Fällt mir ein Name ein? |
-
-### 157 Bildunterschrift
-Elf Umzüge hat er geschleppt. Bei seinem eigenen kommt keiner.
-Gebraucht werden ist nicht dasselbe wie gemocht werden.
-
-Wer würde bei dir das andere Ende tragen?
-
-#eigentlich #psychologie #freundschaft #falschefreunde #einsamkeit
 
 ## 158 Neunzehn Versuche
 
@@ -2682,71 +2185,32 @@ Säule 5. Song: Skins. Quelle/Art: erfunden
 
 | Satz | Öffnet |
 |---|---|
+| Das hast du nie gesagt. | Welchen Satz? |
 | Neunzehn Versuche für ein glückliches Foto. Danach weint sie im Auto. | Was war los? |
-| Versuch eins. Der Strand ist schön. Sie schaut noch traurig. | Warum traurig? |
 | Versuch acht. Sam soll den Arm um sie legen. Sie reden seit gestern nicht. | Worüber der Streit? |
 | Versuch neunzehn. Beide lächeln. Eine Sekunde lang. | Und danach? |
 | Sie schreibt: Mein Zuhause. Herz. Er steigt schon ins Auto. | Wer sieht das Bild? |
-| Eine Fremde sieht das Bild. Und fragt sich, was mit ihr nicht stimmt. | Was stimmt denn nicht? |
 | Auf dem Familienfoto lachen alle. Papa hatte kurz davor geschrien. | Wer hat das Foto aufgehängt? |
-| Und die Kollegin postet ihren Morgenlauf. Es war ein Gang zum Bäcker. | Weiß das jemand? |
-| Das ist Vergleich im Netz. Alle zeigen die Bühne. Keiner den Keller. | Und was sehe ich? |
 | Eigentlich beneidest du kein Leben. Du beneidest Versuch neunzehn. | Und die achtzehn davor? |
-| Welches Foto von dir hat gelogen? | Wer hat es geglaubt? |
+| Das ist Vergleich im Netz. Alle zeigen die Bühne. Keiner den Keller. | Und was sehe ich? |
+| Postest du das Foto? Oder redet ihr erst miteinander? | Welche Seite bin ich? |
+
+Serie „Sätze, die du nie gesagt hast“, Teil 38. Ungesagter Satz: „Wir reden seit gestern nicht.“. Wahl: Ich poste es | Wir reden erst
+
+Kommentar zum Anpinnen: A oder B? Welches Foto auf deinem Profil hat gelogen?
 
 ### 158 Bildunterschrift
 Neunzehn Versuche für ein glückliches Foto. Danach weint sie im Auto.
 Du beneidest kein Leben. Du beneidest Versuch neunzehn.
 
-Welches Foto von dir hat gelogen?
+Postest du das Foto? Oder redet ihr erst miteinander?
+Schreib A oder B:
+A: Ich poste es
+B: Wir reden erst
+
+Sätze, die du nie gesagt hast, Teil 38. Folge für Teil 39.
 
 #eigentlich #psychologie #socialmedia #vergleich #instagramvsreality
-
-## 159 Rückwärts
-
-Säule 5. Song: Memory_Reboot. Quelle/Art: erfunden, Gleichnis
-
-- Szene: In einer Stadt laufen alle rückwärts, und der Einzige, der nach vorn schaut, wird ausgelacht.
-- Widerspruch: Er sieht als Einziger, wohin es geht, und dreht sich trotzdem um.
-- Falsche Erklärung: Er macht etwas falsch.
-- Verborgene Wahrheit: Die Mehrheit ist kein Beweis.
-- Alltagsspiegel: Die Klassenfahrt mit der Mutprobe. Das Team, das um neun Uhr abends noch sitzt.
-- Endfrage ruft ab: Etwas, das man sich abgewöhnt hat, weil jemand gelacht hat.
-
-**Hooks** (Bild, Widerspruch, Betroffenheit, Warum-Frage, Kürze)
-
-**1. Hier laufen alle rückwärts. Ausgelacht wird der, der nach vorn schaut. (Widerspruch; 5+5+4+5+4=23)**
-2. Tausend laufen rückwärts. Einer sieht den Fluss. (Zahl; 4+4+4+4+4=20)
-3. Er läuft nicht falsch. Er läuft allein. (Falsch; 4+3+4+4+4=19)
-4. Er stößt nie an. Das macht sie wütend. (Kleine; 4+4+3+4+3=18)
-5. Du weißt, dass es Quatsch ist. Und machst mit. (Ertappt; 4+3+4+4+4=19)
-6. Nachts dreht er sich um. Kurz. (Heimlich; 3+4+4+3+4=18)
-7. So macht man das hier eben nicht. (Fremd; 3+3+4+4+3=17)
-8. Zwanzig Schritte vorwärts. Dann lacht einer. (Zahl; 4+4+3+3+4=18)
-9. Eine Beule am Hinterkopf gilt hier als normal. (Kleine; 4+3+3+4+3=17)
-10. Er sah alles. Jetzt sieht er nur noch, wo er war. (Widerspruch; 3+3+4+3+4=17)
-
-| Satz | Öffnet |
-|---|---|
-| Hier laufen alle rückwärts. Ausgelacht wird der, der nach vorn schaut. | Wer hat recht? |
-| Ben läuft einfach los. Nach vorn. Er stößt nie an. | Stört das jemanden? |
-| Der erste lacht. Er hat selbst eine Beule am Hinterkopf. | Woher? |
-| Der zwanzigste sagt: So macht man das hier nicht. | Wer hat das festgelegt? |
-| Beim fünfzigsten dreht Ben sich um. Alle klatschen. | Wohin läuft er jetzt? |
-| Hinter ihm kommt der Fluss. Er hätte ihn gesehen. | Und die anderen? |
-| Im Büro sitzen alle bis neun. Keiner hat etwas zu tun. | Warum geht keiner? |
-| Als Kind hast du getanzt. Bis einer gefragt hat, was das soll. | Tanzt du noch? |
-| Das ist Gruppenzwang. Viele, die sich irren, fühlen sich an wie recht haben. | Woran erkenne ich es? |
-| Eigentlich bist du nie falsch gelaufen. Du warst nur allein. | Ist das dasselbe? |
-| Was hast du dir abgewöhnt, weil einer gelacht hat? | Kann ich es noch? |
-
-### 159 Bildunterschrift
-Hier laufen alle rückwärts. Ausgelacht wird der, der nach vorn schaut.
-Die Mehrheit ist kein Beweis.
-
-Was hast du dir abgewöhnt, weil einer gelacht hat?
-
-#eigentlich #psychologie #gruppenzwang #anderssein #mut
 
 ## 160 Zwei Leitern
 
@@ -2774,71 +2238,32 @@ Säule 5. Song: Skins_2. Quelle/Art: erfunden, Gleichnis
 
 | Satz | Öffnet |
 |---|---|
+| Das hast du nie gesagt. | Welchen Satz? |
 | Ihre Leiter steht leer daneben. Sie hält lieber seine fest. | Hilft sie ihm? |
 | Er will hoch. Eigene Firma. Sie sagt: Ganz schön hoch, oder? | Meint sie die Leiter? |
 | Sie macht einen Witz über seinen Namen auf dem Schild. Er lacht. Stufe vier. | Warum geht er runter? |
 | Sie erzählt von einem Cousin, der pleite ging. Nur so. Stufe zwei. | Gibt es den Cousin? |
 | Er steht wieder unten. Sie umarmt ihn. Sie ist erleichtert. | Worüber? |
-| Nachts stellt sie einen Fuß auf ihre eigene Leiter. Und nimmt ihn weg. | Wovor hat sie Angst? |
-| Du willst Sport machen. Dein bester Freund bestellt dir eine Pizza. Aus Liebe. | War es Liebe? |
-| Mama sagte: In der Stadt sind alle so allein. Du bist geblieben. | Wer wäre allein gewesen? |
-| Das ist Neid als Bremse. Er kommt als Sorge verkleidet. | Wie erkenne ich ihn? |
 | Eigentlich hält sie dich nicht fest. Sie hält sich an dir fest. | Und wenn wir beide steigen? |
-| Wer hat deine Leiter gehalten, damit du nicht weiter hochgehst? | Oder war ich das? |
+| Das ist Neid als Bremse. Er kommt als Sorge verkleidet. | Wie erkenne ich ihn? |
+| Hältst du seine Leiter? Oder ziehst du ihn leise runter? | Welche Seite bin ich? |
+
+Serie „Sätze, die du nie gesagt hast“, Teil 36. Ungesagter Satz: „Freust du dich für mich?“. Wahl: Ich halte die Leiter | Ich ziehe leise
+
+Kommentar zum Anpinnen: A oder B? Meint sie es gut, oder hat sie Angst um sich selbst?
 
 ### 160 Bildunterschrift
 Ihre Leiter steht leer daneben. Sie hält lieber seine fest.
 Neid kommt oft als Sorge verkleidet.
 
-Wer hat deine Leiter gehalten, damit du nicht weiter hochgehst?
+Hältst du seine Leiter? Oder ziehst du ihn leise runter?
+Schreib A oder B:
+A: Ich halte die Leiter
+B: Ich ziehe leise
+
+Sätze, die du nie gesagt hast, Teil 36. Folge für Teil 37.
 
 #eigentlich #psychologie #neid #freundschaft #träume
-
-## 161 Vier Zentimeter
-
-Säule 4. Song: Resonace. Quelle/Art: erfunden, Gleichnis; Shifting Baseline ist ein bekannter Begriff
-
-- Szene: Das Zimmer einer Familie wird jedes Jahr vier Zentimeter kleiner, und keiner sagt etwas.
-- Widerspruch: Alle merken es, und alle sagen: gemütlich.
-- Falsche Erklärung: Sie rücken gern zusammen.
-- Verborgene Wahrheit: Man gewöhnt sich an alles, was langsam genug kommt.
-- Alltagsspiegel: Das Paar, das nur noch über den Müll redet. Das Kind, das nicht mehr singt.
-- Endfrage ruft ab: Etwas, das vor Jahren undenkbar war und heute normal ist.
-
-**Hooks** (Bild, Widerspruch, Betroffenheit, Warum-Frage, Kürze)
-
-**1. Jedes Jahr wird das Zimmer vier Zentimeter kleiner. Sie nennen es gemütlich. (Zahl; 5+5+4+5+4=23)**
-2. Heute stehen die Stühle auf dem Tisch. Alle lächeln. (Kleine; 4+4+4+4+4=20)
-3. Keiner hat die Wand verschoben. Alle haben zugesehen. (Falsch; 4+3+4+4+4=19)
-4. Sie haben nichts verloren. Es ist nur nichts mehr da. (Widerspruch; 4+4+3+4+3=18)
-5. Vor fünf Jahren hättest du das nie mitgemacht. (Ertappt; 4+3+4+4+4=19)
-6. Das Kind misst nachts die Wand. Mit der Hand. (Heimlich; 3+4+4+3+4=18)
-7. Bei euch ist es aber eng, sagt der Besuch. (Fremd; 3+3+4+4+3=17)
-8. Zwanzig Jahre. Achtzig Zentimeter Leben weniger. (Zahl; 4+4+3+3+4=18)
-9. Der Vater zieht den Kopf ein. Schon lange. (Kleine; 4+3+3+4+3=17)
-10. Je enger es wird, desto lauter sagen sie: schön. (Widerspruch; 3+3+4+3+4=17)
-
-| Satz | Öffnet |
-|---|---|
-| Jedes Jahr wird das Zimmer vier Zentimeter kleiner. Sie nennen es gemütlich. | Wer schiebt die Wand? |
-| Jahr eins. Der Schrank geht nicht mehr ganz auf. Papa hebt ihn etwas an. | Und dann? |
-| Jahr fünf. Der große Tisch muss raus. Sie essen jetzt auf dem Sofa. | Vermisst ihn jemand? |
-| Jahr neun. Das Fenster ist halb verdeckt. Man sieht ja noch was. | Was sieht man? |
-| Jahr zwölf. Ein Freund kommt rein und fragt: Wie atmet ihr hier? | Was sagen sie? |
-| Mama lacht: Wieso? Das war doch schon immer so. | Stimmt das? |
-| Früher habt ihr nachts geredet. Heute fragt ihr: Hast du den Müll? | Wann hat das aufgehört? |
-| Und das Mädchen, das immer gesungen hat? Keiner weiß, wann sie leise wurde. | Hat jemand gefragt? |
-| Das heißt Shifting Baseline. Jeder Verlust wird das neue Normal. | Wie viel fehlt schon? |
-| Eigentlich ist es nicht gemütlich. Ihr seid nur klein geworden. | Und wer schiebt zurück? |
-| Was hättest du vor fünf Jahren nie mitgemacht? | Und heute? |
-
-### 161 Bildunterschrift
-Jedes Jahr wird das Zimmer vier Zentimeter kleiner. Sie nennen es gemütlich.
-Man gewöhnt sich an alles, was langsam genug kommt.
-
-Was hättest du vor fünf Jahren nie mitgemacht?
-
-#eigentlich #psychologie #gewohnheit #veränderung #familie
 
 ## 162 Drei ruhige Tage
 
@@ -2866,23 +2291,30 @@ Säule 4. Song: two_faced. Quelle/Art: erfunden
 
 | Satz | Öffnet |
 |---|---|
+| Das hast du nie gesagt. | Welchen Satz? |
 | Sie hat ihn noch nie angeschrien. Nach drei Tagen hält er es nicht aus. | Was hält er nicht aus? |
-| Tag eins. Er verschüttet Kaffee. Sie holt einen Lappen. Mehr nicht. | Kommt noch was? |
-| Tag zwei. Er kommt zu spät. Sie sagt: Schön, dass du da bist. | Was meint sie damit? |
 | Tag drei. Es ist still. Er hört sein eigenes Herz. | Wovor hat er Angst? |
 | Er fragt: Wer war der Typ gestern? Welcher Typ, fragt sie. | Gab es einen Typ? |
 | Endlich streiten sie. Und er atmet zum ersten Mal wieder ruhig. | Warum beruhigt ihn das? |
-| Kennst du Leute, die im Urlaub krank werden? Oder sofort Arbeit suchen? | Was fehlt ihnen? |
 | Als Kind war Stille zu Hause nie Ruhe. Stille hieß: Gleich kracht es. | Und er? |
-| Das ist Gewöhnung. Dein Körper verwechselt bekannt mit sicher. | Wie lernt er um? |
 | Dir fehlt nicht der Streit. Eigentlich fehlt dir nur, was du kennst. | Und wenn ich einen Tag länger bleibe? |
-| Welche Ruhe in deinem Leben hältst du nicht aus? | Was passiert, wenn ich sitzen bleibe? |
+| Das ist Gewöhnung. Dein Körper verwechselt bekannt mit sicher. | Wie lernt er um? |
+| Kannst du Ruhe aushalten? Oder fängst du dann Streit an? | Welche Seite bin ich? |
+
+Serie „Sätze, die du nie gesagt hast“, Teil 23. Ungesagter Satz: „Die Ruhe macht mir Angst.“. Wahl: Ich halte Ruhe aus | Ich fange Streit an
+
+Kommentar zum Anpinnen: A oder B? Langweilig oder sicher: Wie fühlt sich eine ruhige Beziehung für dich an?
 
 ### 162 Bildunterschrift
 Sie hat ihn noch nie angeschrien. Nach drei Tagen hält er es nicht aus.
 Dein Körper verwechselt bekannt mit sicher.
 
-Welche Ruhe in deinem Leben hältst du nicht aus?
+Kannst du Ruhe aushalten? Oder fängst du dann Streit an?
+Schreib A oder B:
+A: Ich halte Ruhe aus
+B: Ich fange Streit an
+
+Sätze, die du nie gesagt hast, Teil 23. Folge für Teil 24.
 
 #eigentlich #psychologie #heilung #beziehung #kindheit
 
@@ -2912,117 +2344,32 @@ Säule 6. Song: snowfall. Quelle/Art: erfunden; Habituation ist ein bekannter Be
 
 | Satz | Öffnet |
 |---|---|
+| Das hast du nie gesagt. | Welchen Satz? |
 | Sie küsst ihn jeden Morgen an der Tür. Heute war er schon weg. | Und wen hat sie geküsst? |
 | Der erste Kuss dauerte so lang, dass sie den Zug verpasst haben. | Und der hundertste? |
-| Der hundertste ist noch richtig. Sie riecht sein Shampoo. | Und der tausendste? |
 | Beim tausendsten sucht sie nebenbei ihre Schlüssel. | Merkt er es? |
 | Er hat sich den Bart abrasiert. Vor drei Wochen. Sie sagt nichts. | Findet sie es hässlich? |
 | Sie hat es nicht gesehen. Er hört auf zu warten und geht früher. | Wie sagt man das? |
-| Dein Lieblingslied. Seit es dein Wecker ist, hasst du es. | Und was noch? |
-| Als Kind war Schnee ein Wunder. Heute kratzt du ihn vom Auto. | Wann war das? |
-| Das nennt man Habituation. Was immer da ist, sieht man nicht mehr. | Wen habe ich lange nicht gesehen? |
 | Eigentlich ist die Liebe nicht weg. Es hat nur keiner mehr hingeschaut. | Kann man wieder hinschauen? |
-| Welche Augenfarbe hat der Mensch, der heute neben dir aufwacht? | Bin ich sicher? |
+| Das nennt man Habituation. Was immer da ist, sieht man nicht mehr. | Wen habe ich lange nicht gesehen? |
+| Würdest du den Bart bemerken? Oder wartest du, dass sie es merkt? | Welche Seite bin ich? |
+
+Serie „Sätze, die du nie gesagt hast“, Teil 35. Ungesagter Satz: „Siehst du mich noch?“. Wahl: Ich merke alles | Ich warte darauf
+
+Kommentar zum Anpinnen: A oder B? Was hat dein Partner zuletzt an dir nicht bemerkt?
 
 ### 163 Bildunterschrift
 Sie küsst ihn jeden Morgen an der Tür. Heute war er schon weg.
 Was immer da ist, sieht man irgendwann nicht mehr.
 
-Welche Augenfarbe hat der Mensch, der heute neben dir aufwacht?
+Würdest du den Bart bemerken? Oder wartest du, dass sie es merkt?
+Schreib A oder B:
+A: Ich merke alles
+B: Ich warte darauf
+
+Sätze, die du nie gesagt hast, Teil 35. Folge für Teil 36.
 
 #eigentlich #psychologie #beziehung #alltag #liebe
-
-## 164 Seitwärts
-
-Säule 4. Song: Skins. Quelle/Art: erfunden, Gleichnis
-
-- Szene: Ein Weg wird jedes Jahr enger, bis alle seitwärts gehen und es normal nennen.
-- Widerspruch: Wer fragt, warum, gilt als schwierig.
-- Falsche Erklärung: Der Weg war schon immer so.
-- Verborgene Wahrheit: Niemand hat ihn eng gemacht, es hat nur nie jemand Stopp gesagt.
-- Alltagsspiegel: Die Freundin, die ihr Handy offen hinlegen muss. Das Kind, das nicht mehr rennen darf.
-- Endfrage ruft ab: Eine Regel, an die man sich gewöhnt hat.
-
-**Hooks** (Bild, Widerspruch, Betroffenheit, Warum-Frage, Kürze)
-
-**1. In diesem Dorf gehen alle seitwärts. Wer fragt, warum, gilt als schwierig. (Widerspruch; 5+5+4+5+4=23)**
-2. Jedes Jahr zwei Steine. Nach zwanzig Jahren passt keiner mehr durch. (Zahl; 4+4+4+4+4=20)
-3. Der Weg ist nicht eng. Er wurde es. (Falsch; 4+3+4+4+4=19)
-4. Oma zieht den Bauch ein. Seit 1990. (Kleine; 4+4+3+4+3=18)
-5. Du hältst schon die Luft an, bevor er reinkommt. (Ertappt; 4+3+4+4+4=19)
-6. Nachts legt jemand noch einen Stein dazu. (Heimlich; 3+4+4+3+4=18)
-7. Stell dich nicht so an, wir passen alle durch. (Fremd; 3+3+4+4+3=17)
-8. Früher zu dritt. Heute nur mit angehaltenem Atem. (Zahl; 4+4+3+3+4=18)
-9. Ein Kind bleibt stecken. Alle schimpfen mit dem Kind. (Kleine; 4+3+3+4+3=17)
-10. Alle sind frei. Solange sie dünn genug sind. (Widerspruch; 3+3+4+3+4=17)
-
-| Satz | Öffnet |
-|---|---|
-| In diesem Dorf gehen alle seitwärts. Wer fragt, warum, gilt als schwierig. | Warum gehen sie so? |
-| Früher war der Weg breit. Man ging zu dritt nebeneinander. | Was ist passiert? |
-| Dann legt einer zwei Steine an den Rand. Nur für den Übergang. | Nur für wie lange? |
-| Jedes Jahr kommen zwei dazu. Jedes Jahr sagt einer: Geht doch noch. | Geht es noch? |
-| Ein Mädchen bleibt stecken. Alle schimpfen mit dem Mädchen. | Und mit der Mauer? |
-| Sie fragt: Wer hat die Steine da hingelegt? | Ja, wer? |
-| Erst wollte er nur wissen, wo du bist. Heute liegt dein Handy immer offen da. | Wann war der Schritt dazwischen? |
-| Nicht rennen. Nicht laut sein. Nicht fragen. So wurdest du ein braves Kind. | Brav für wen? |
-| So stirbt Freiheit. Nicht auf einmal. In kleinen Schritten. | Welcher Schritt war zu viel? |
-| Eigentlich war sie nie schwierig. Sie war die Einzige, die gefragt hat. | Und wenn mehr fragen? |
-| Welchen Stein hast du liegen lassen, weil er so klein war? | Kann ich ihn noch wegräumen? |
-
-### 164 Bildunterschrift
-In diesem Dorf gehen alle seitwärts. Wer fragt, warum, gilt als schwierig.
-Freiheit geht selten auf einmal. Sie geht in kleinen Schritten.
-
-Welchen Stein hast du liegen lassen, weil er so klein war?
-
-#eigentlich #psychologie #freiheit #grenzen #gewohnheit
-
-## 165 Ein Schluck am Tag
-
-Säule 6. Song: snowfall. Quelle/Art: erfunden, Gleichnis
-
-- Szene: Ein Mann verschüttet jeden Tag einen Schluck aus seinem Glas und wundert sich, dass es leer ist.
-- Widerspruch: Es gab keinen schlimmen Tag, und trotzdem ist alles weg.
-- Falsche Erklärung: Er wird eben erwachsen.
-- Verborgene Wahrheit: Man verliert sich nicht auf einmal, sondern in kleinen Absagen.
-- Alltagsspiegel: Der Freund, den man seit März zurückrufen wollte. Der Junge, der jeden Tag gemalt hat.
-- Endfrage ruft ab: Etwas, das man nie beendet hat und trotzdem nicht mehr tut.
-
-**Hooks** (Bild, Widerspruch, Betroffenheit, Warum-Frage, Kürze)
-
-**1. Es gab keinen schlimmen Tag. Trotzdem ist sein Glas leer. (Widerspruch; 5+5+4+5+4=23)**
-2. Jeden Tag ein Schluck. Tausend Tage. Leer. (Zahl; 4+4+4+4+4=20)
-3. Er ist nicht müde. Er ist leer. (Falsch; 4+3+4+4+4=19)
-4. Die Gitarre hat Staub. Er hängt die Jacke dran. (Kleine; 4+4+3+4+3=18)
-5. Wann hast du das letzte Mal gelacht, bis es weh tat? (Ertappt; 4+3+4+4+4=19)
-6. Er stellt das Glas ins Regal. Damit keiner reinschaut. (Heimlich; 3+4+4+3+4=18)
-7. Du bist aber ruhig geworden. (Fremd; 3+3+4+4+3=17)
-8. Ein Hobby. Ein Freund. Ein Lachen. Pro Jahr. (Zahl; 4+4+3+3+4=18)
-9. Er sagt: Nächste Woche. Der andere nickt. (Kleine; 4+3+3+4+3=17)
-10. Er hat nichts verloren. Es ist nur nichts mehr da. (Widerspruch; 3+3+4+3+4=17)
-
-| Satz | Öffnet |
-|---|---|
-| Es gab keinen schlimmen Tag. Trotzdem ist sein Glas leer. | Wo ist alles hin? |
-| Mit zwanzig war es randvoll. Gitarre, vier Freunde, zu wenig Schlaf. | Was fehlt zuerst? |
-| Ein Schluck: Die Gitarre. Nur bis der Umzug vorbei ist. | Und wann holt er sie raus? |
-| Ein Schluck: Ben. Er wollte ihn zurückrufen. Seit März. | Ruft Ben noch an? |
-| Ein Schluck: das Lachen. Im Büro reicht ein Lächeln. | Merkt es jemand? |
-| Jemand fragt, was er am Wochenende gern macht. Er denkt sehr lange nach. | Fällt ihm etwas ein? |
-| Ihr habt euch früher Zettel geschrieben. Es gab keinen letzten Zettel. | Oder doch? |
-| Als Kind hast du jeden Tag gemalt. Und dann gab es einen Tag, da nicht. | Welcher war das? |
-| Man nennt das schleichenden Verlust. Kein Tag ist schuld. Alle zusammen. | Wie viel ist noch drin? |
-| Eigentlich bist du nicht müde. Du bist nur lange nicht nachgefüllt worden. | Wer füllt nach? |
-| Welcher Schluck fehlt dir am meisten? | Kann man ihn zurückholen? |
-
-### 165 Bildunterschrift
-Es gab keinen schlimmen Tag. Trotzdem ist sein Glas leer.
-Kein Tag ist schuld. Alle zusammen.
-
-Welcher Schluck fehlt dir am meisten?
-
-#eigentlich #psychologie #leben #lebensfreude #erwachsenwerden
 
 ## 166 Der Stein im Schuh
 
@@ -3050,117 +2397,32 @@ Säule 3. Song: Skins_2. Quelle/Art: erfunden, Gleichnis; keine Diagnose
 
 | Satz | Öffnet |
 |---|---|
+| Das hast du nie gesagt. | Welchen Satz? |
 | Sie hat einen Stein im Schuh. Seit sechs Jahren kauft sie weichere Socken. | Warum holt sie ihn nicht raus? |
-| Am ersten Tag sagt sie noch: Aua. Was ist das? | Wem sagt sie das? |
 | Er sagt: Da ist nichts. Du hast nur empfindliche Füße. | Hat er reingeschaut? |
-| Also liest sie: Zehn Tipps für empfindliche Füße. Und kauft Socken. | Helfen sie? |
 | Sie humpelt. Alle sagen: Du bist so stark. | Will sie stark sein? |
 | Ein Kind fragt: Warum ziehst du ihn nicht aus? | Ja, warum? |
 | Er hört dir nie zu. Und du hörst einen Podcast über Geduld. | Für wen ist der? |
-| Als Kind hast du gesagt, dass es weh tut. Beim dritten Mal nicht mehr. | Hat es aufgehört? |
-| Das ist Resignation. Du fragst nicht mehr, warum. Nur noch, wie lange. | Wie lange noch? |
 | Eigentlich hast du es nicht akzeptiert. Du hast nur aufgehört zu fragen. | Darf ich wieder anfangen? |
-| Wie heißt der Stein in deinem Schuh? | Kenne ich seinen Namen? |
+| Das ist Resignation. Du fragst nicht mehr, warum. Nur noch, wie lange. | Wie lange noch? |
+| Ziehst du den Schuh aus? Oder kaufst du neue Socken? | Welche Seite bin ich? |
+
+Serie „Sätze, die du nie gesagt hast“, Teil 33. Ungesagter Satz: „Es tut immer noch weh.“. Wahl: Ich ziehe ihn aus | Ich kaufe Socken
+
+Kommentar zum Anpinnen: A oder B? Wie lange hast du gewartet, bis du den Schuh ausgezogen hast?
 
 ### 166 Bildunterschrift
 Sie hat einen Stein im Schuh. Seit sechs Jahren kauft sie weichere Socken.
 Alle sagen: So stark.
 
-Wie heißt der Stein in deinem Schuh?
+Ziehst du den Schuh aus? Oder kaufst du neue Socken?
+Schreib A oder B:
+A: Ich ziehe ihn aus
+B: Ich kaufe Socken
+
+Sätze, die du nie gesagt hast, Teil 33. Folge für Teil 34.
 
 #eigentlich #psychologie #resignation #beziehung #loslassen
-
-## 167 Das Meer im Eimer
-
-Säule 4. Song: Resonace. Quelle/Art: erfunden, Gleichnis
-
-- Szene: Kinder zeigen auf einen Eimer und sagen Meer, weil niemand mehr vom Fluss erzählt.
-- Widerspruch: Der Fluss ist noch da, eine Stunde weiter, aber keiner sucht ihn.
-- Falsche Erklärung: Der Brunnen reicht doch.
-- Verborgene Wahrheit: Was keiner erzählt, das vermisst auch keiner.
-- Alltagsspiegel: Das Paar, das glaubt, Liebe sei Organisieren. Der Vater, der nie umarmt wurde und nie umarmt.
-- Endfrage ruft ab: Etwas, von dem man gar nicht weiß, dass es fehlt.
-
-**Hooks** (Bild, Widerspruch, Betroffenheit, Warum-Frage, Kürze)
-
-**1. Die Kinder zeigen auf einen Eimer. Und sagen: Das ist das Meer. (Widerspruch; 5+5+4+5+4=23)**
-2. Drei Generationen. Dann war der Fluss ein Märchen. (Zahl; 4+4+4+4+4=20)
-3. Sie sind nicht arm. Sie wissen es nur nicht. (Falsch; 4+3+4+4+4=19)
-4. Oma hört nachts Wasser. Keiner glaubt ihr. (Kleine; 4+4+3+4+3=18)
-5. Du denkst, das ist Liebe. Du kennst nur keine andere. (Ertappt; 4+3+4+4+4=19)
-6. Hinter dem Hügel rauscht es. (Heimlich; 3+4+4+3+4=18)
-7. Ach Oma, wieder die alten Geschichten. (Fremd; 3+3+4+4+3=17)
-8. Eine Stunde zu Fuß. Seit sechzig Jahren zu weit. (Zahl; 4+4+3+3+4=18)
-9. Ein Junge steckt den Finger rein. Er sagt: So tief! (Kleine; 4+3+3+4+3=17)
-10. Niemand hat Durst. Und alle haben etwas vergessen. (Widerspruch; 3+3+4+3+4=17)
-
-| Satz | Öffnet |
-|---|---|
-| Die Kinder zeigen auf einen Eimer. Und sagen: Das ist das Meer. | Wer hat ihnen das erzählt? |
-| Ihre Urgroßeltern sind im Fluss geschwommen. Jeden Sommer. | Wo ist der Fluss? |
-| Dann baute einer einen Brunnen. Direkt am Haus. Sehr praktisch. | Und der Fluss? |
-| Ihre Kinder kannten den Fluss nur aus Geschichten. | Und deren Kinder? |
-| Die nächsten lachten. So viel Wasser auf einmal? Ach, Oma. | Lügt Oma? |
-| Der Fluss ist noch da. Eine Stunde zu Fuß. | Warum geht keiner hin? |
-| Deine Eltern haben nie gestritten. Aber auch nie Händchen gehalten. | Dachtest du, das ist normal? |
-| Und er sagt: Ich bin halt nicht so der Umarmer. Ihn hat auch keiner umarmt. | Woher sollte er es wissen? |
-| So wird Verlust vererbt. Was keiner erzählt, vermisst auch keiner. | Was hat mir keiner erzählt? |
-| Eigentlich fehlt dir etwas, das du gar nicht kennst. | Wie sucht man das? |
-| Von welchem Fluss hat dir nie jemand erzählt? | Gehe ich hin? |
-
-### 167 Bildunterschrift
-Die Kinder zeigen auf einen Eimer und sagen: Das ist das Meer.
-Was keiner erzählt, vermisst auch keiner.
-
-Von welchem Fluss hat dir nie jemand erzählt?
-
-#eigentlich #psychologie #familie #generationen #vergessen
-
-## 168 Die offene Tür
-
-Säule 4. Song: Skins. Quelle/Art: erfunden, Gleichnis
-
-- Szene: Ein Mann sitzt in einem Käfig, dessen Tür seit neun Jahren offen steht.
-- Widerspruch: Er hat sogar den Schlüssel, und er bleibt.
-- Falsche Erklärung: Er ist gefangen.
-- Verborgene Wahrheit: Drinnen weiß er, wann es Essen gibt.
-- Alltagsspiegel: Die Stadt, aus der man seit Jahren wegziehen will. Das Kinderzimmer mit fünfunddreißig.
-- Endfrage ruft ab: Ein Ort, den man längst verlassen könnte.
-
-**Hooks** (Bild, Widerspruch, Betroffenheit, Warum-Frage, Kürze)
-
-**1. Die Käfigtür steht seit neun Jahren offen. Er putzt gerade die Stäbe. (Widerspruch; 5+5+4+5+4=23)**
-2. Neun Jahre offen. Null Schritte. (Zahl; 4+4+4+4+4=20)
-3. Er ist nicht gefangen. Er ist gewohnt. (Falsch; 4+3+4+4+4=19)
-4. Er macht die Tür zu. Es zieht. (Kleine; 4+4+3+4+3=18)
-5. Du beschwerst dich über ihn. Und machst das Bett. (Ertappt; 4+3+4+4+4=19)
-6. Der Schlüssel hängt an seinem Hals. (Heimlich; 3+4+4+3+4=18)
-7. Du kannst doch gehen, ruft einer von draußen. (Fremd; 3+3+4+4+3=17)
-8. Drei Meter bis zum Gras. Neun Jahre Anlauf. (Zahl; 4+4+3+3+4=18)
-9. Er hängt ein Bild vom Wald auf. Drinnen. (Kleine; 4+3+3+4+3=17)
-10. Er träumt von draußen. Er hat Vorhänge gekauft. (Widerspruch; 3+3+4+3+4=17)
-
-| Satz | Öffnet |
-|---|---|
-| Die Käfigtür steht seit neun Jahren offen. Er putzt gerade die Stäbe. | Warum geht er nicht? |
-| Früher war sie zu. Da hat er jeden Tag gerüttelt. | Und als sie aufging? |
-| Im ersten Jahr stellt er einen Fuß raus. Es ist kalt. | Zieht er ihn zurück? |
-| Im dritten Jahr hängt er Vorhänge auf. Es soll ja nett sein. | Für wie lange? |
-| Im sechsten macht er die Tür nachts selbst zu. Es zieht. | Wer sperrt ihn da ein? |
-| Ein Vogel setzt sich rein. Schaut sich um. Und fliegt wieder. | Was weiß der Vogel? |
-| Seit fünf Jahren sagst du: Ich trenne mich nach dem Sommer. | Nach welchem? |
-| Die Mutter sagt: Dein Zimmer ist immer frei. Er ist fünfunddreißig und wohnt noch drin. | Will er raus? |
-| Das ist Gewohnheit. Das einzige Schloss, das man selbst poliert. | Wo ist mein Schlüssel? |
-| Eigentlich hält dich nichts. Und genau das macht dir Angst. | Was mache ich da draußen? |
-| Welche Tür steht bei dir schon lange offen? | Wie viele Schritte sind es? |
-
-### 168 Bildunterschrift
-Die Käfigtür steht seit neun Jahren offen. Er putzt gerade die Stäbe.
-Gewohnheit ist das einzige Schloss, das man selbst poliert.
-
-Welche Tür steht bei dir schon lange offen?
-
-#eigentlich #psychologie #gewohnheit #freiheit #loslassen
 
 ## 169 Tausend Tage Frieden
 
@@ -3188,71 +2450,32 @@ Säule 2. Song: two_faced. Quelle/Art: erfunden
 
 | Satz | Öffnet |
 |---|---|
+| Das hast du nie gesagt. | Welchen Satz? |
 | Tausend Tage ohne Streit. Sie weiß nicht mehr, was sie gern isst. | Wie hängt das zusammen? |
 | Am Tag eins streiten sie noch über Pizza. Sie will Pilze. | Wer gewinnt? |
 | Er redet zwei Tage nicht. Also nimmt sie beim nächsten Mal Salami. | Mag sie Salami? |
-| Tag hundert. Sie sagt nur noch: Wie du magst. | Und was mag sie? |
 | Tag fünfhundert. Freunde sagen: Ihr streitet ja nie! | Ist das gut? |
 | Tag tausend. Sie sitzt im Auto. Und isst allein eine Pizza mit Pilzen. | Schmeckt sie noch? |
-| Im Team sind alle dafür. Seit der eine gegangen ist, der dagegen war. | Wer fehlt da? |
-| Bei uns wird nicht gestritten, sagte Papa. Und das war kein Vorschlag. | Was passierte sonst? |
-| Das ist falscher Frieden. Keiner schreit, weil nur noch einer spricht. | Seit wann bin ich leise? |
 | Eigentlich ist es nicht friedlich. Du hast nur aufgehört, da zu sein. | Komme ich zurück? |
-| Was wolltest du sagen, als du zuletzt „Mir egal“ gesagt hast? | War es mir egal? |
+| Das heißt Silent Treatment. Sein Schweigen war die Strafe. | Seit wann bin ich leise? |
+| Schweigst du zur Strafe? Oder schweigst du aus Angst davor? | Welche Seite bin ich? |
+
+Serie „Sätze, die du nie gesagt hast“, Teil 13. Ungesagter Satz: „Ich wollte Pilze.“. Wahl: Ich schweige zur Strafe | Ich schweige aus Angst
+
+Kommentar zum Anpinnen: A oder B? Zwei Tage nicht reden: Ist das eine Pause oder eine Strafe?
 
 ### 169 Bildunterschrift
 Tausend Tage ohne Streit. Sie weiß nicht mehr, was sie gern isst.
 Keiner schreit, weil nur noch einer spricht.
 
-Was wolltest du sagen, als du zuletzt „Mir egal“ gesagt hast?
+Schweigst du zur Strafe? Oder schweigst du aus Angst davor?
+Schreib A oder B:
+A: Ich schweige zur Strafe
+B: Ich schweige aus Angst
+
+Sätze, die du nie gesagt hast, Teil 13. Folge für Teil 14.
 
 #eigentlich #psychologie #beziehung #falscherfrieden #peoplepleaser
-
-## 170 Der letzte Eimer
-
-Säule 4. Song: Resonace. Quelle/Art: erfunden, Gleichnis
-
-- Szene: In jeder Generation nimmt einer nur einen Eimer Wasser aus dem Teich, bis der Fisch auf der Seite liegt.
-- Widerspruch: Jeder hat nur einen Eimer genommen, und jeder ist unschuldig.
-- Falsche Erklärung: Der Teich war schon immer klein.
-- Verborgene Wahrheit: Jede Generation hält den Rest für das Ganze.
-- Alltagsspiegel: Die Pause, die früher eine Stunde war. Der Opa, der noch auf der Straße gespielt hat.
-- Endfrage ruft ab: Etwas, von dem man nur noch den Rest kennt.
-
-**Hooks** (Bild, Widerspruch, Betroffenheit, Warum-Frage, Kürze)
-
-**1. Jeder hat nur einen Eimer genommen. Jetzt liegt der Fisch auf der Seite. (Widerspruch; 5+5+4+5+4=23)**
-2. Fünf Eimer. Fünf Unschuldige. Kein Teich. (Zahl; 4+4+4+4+4=20)
-3. Der Teich ist nicht klein. Er ist übrig. (Falsch; 4+3+4+4+4=19)
-4. Der alte Fisch schwimmt im Kreis. Er kannte mal ein Ufer. (Kleine; 4+4+3+4+3=18)
-5. Du sagst: War doch schon immer so. War es nicht. (Ertappt; 4+3+4+4+4=19)
-6. Der alte Fisch erzählt nachts vom tiefen Wasser. (Heimlich; 3+4+4+3+4=18)
-7. Ach, Opa. So tief war es nie. (Fremd; 3+3+4+4+3=17)
-8. Ein Eimer pro Jahr. Keiner hat gezählt. (Zahl; 4+4+3+3+4=18)
-9. Der Eimer ist klein. Der Teich auch bald. (Kleine; 4+3+3+4+3=17)
-10. Keiner hat den Teich geleert. Er ist leer. (Widerspruch; 3+3+4+3+4=17)
-
-| Satz | Öffnet |
-|---|---|
-| Jeder hat nur einen Eimer genommen. Jetzt liegt der Fisch auf der Seite. | Wer war schuld? |
-| Der Erste nimmt einen Eimer. Der Teich ist riesig. Das merkt keiner. | Und der Zweite? |
-| Der Zweite nimmt auch nur einen. Der Erste durfte ja auch. | Wo ist die Grenze? |
-| Beim dritten fragt der alte Fisch: War das hier nicht mal tiefer? | Hört ihm jemand zu? |
-| Die jungen Fische lachen. Der Teich war doch immer so. | Lügen sie? |
-| Der Letzte schaut in seinen Eimer. Da schwimmt etwas. | Was schwimmt da? |
-| Früher war Mittagspause eine Stunde. Heute isst du vor dem Bildschirm. | Wer hat das beschlossen? |
-| Opa spielte bis abends auf der Straße. Du bis zur Ecke. Dein Kind im Zimmer. | Und dessen Kind? |
-| Das ist der vererbte Rest. Jeder hält ihn für das Ganze. | Wie viel war es mal? |
-| Eigentlich fragst du nie, wie tief es mal war. | Wen könnte ich fragen? |
-| Wovon kennst du nur noch den letzten Eimer? | Und wer hat die anderen? |
-
-### 170 Bildunterschrift
-Jeder hat nur einen Eimer genommen. Jetzt liegt der Fisch auf der Seite.
-Jede Generation hält den Rest für das Ganze.
-
-Wovon kennst du nur noch den letzten Eimer?
-
-#eigentlich #psychologie #generationen #gewohnheit #veränderung
 
 ## 171 Der Zeitladen
 
@@ -3267,7 +2490,7 @@ Säule 6. Song: Skins. Quelle/Art: erfunden, Gleichnis
 
 **Hooks** (Bild, Widerspruch, Betroffenheit, Warum-Frage, Kürze)
 
-**1. Er verkauft einen Tag für hundert Euro. Am Sonntag will er ihn zurück. (Zahl; 5+5+4+5+4=23)**
+**1. Sein Sohn hält ihm fünf Euro hin. Für eine Stunde Papa. (Kleine; 5+5+5+5+4=24)**
 2. Im Schaufenster steht sein Dienstag. Schon verkauft. (Kleine; 4+4+4+4+4=20)
 3. Er verdient kein Geld. Er verkauft Dienstage. (Falsch; 4+3+4+4+4=19)
 4. Er hat genug Geld für alles. Außer für Sonntag. (Widerspruch; 4+4+3+4+3=18)
@@ -3280,209 +2503,32 @@ Säule 6. Song: Skins. Quelle/Art: erfunden, Gleichnis
 
 | Satz | Öffnet |
 |---|---|
-| Er verkauft einen Tag für hundert Euro. Am Sonntag will er ihn zurück. | Geht das? |
-| Der Laden heißt Arbeit. Alle verkaufen hier. Jan verkauft auch. | Was genau? |
-| Zuerst die Dienstage. Wer braucht schon einen Dienstag? | Was war am Dienstag? |
+| Das hast du nie gesagt. | Welchen Satz? |
+| Sein Sohn hält ihm fünf Euro hin. Für eine Stunde Papa. | Geht das? |
+| Jan verkauft seine Tage an die Arbeit. Zuerst die Dienstage. | Was war am Dienstag? |
 | Dann die Abende. Sein Sohn hatte einen Auftritt. Es gibt ein Video. | Hat er es angeschaut? |
 | Er kauft Zeit zurück. Putzfrau, Lieferdienst, Fastpass. Alles sehr teuer. | Hat er jetzt Zeit? |
-| Dann steht sein Sohn da. Mit fünf Euro. Für eine Stunde Papa. | Reicht das? |
 | Du kommst spät heim und bringst Blumen mit. Sie wollte nur mit dir essen. | Was war teurer? |
-| Dein Papa war immer müde. Du hast gelernt, leise neben ihm zu spielen. | Wovon war er müde? |
-| Zeit gegen Geld. Ein Tausch, den man nicht rückgängig machen kann. | Wie viele habe ich noch? |
 | Eigentlich arbeitest du für ein Leben, das ohne dich stattfindet. | Wer ist dann da? |
-| Welchen Tag würdest du zurückkaufen, egal was er kostet? | Weiß ich sofort, oder? |
+| Zeit gegen Geld. Ein Tausch, den man nicht rückgängig machen kann. | Wie viele habe ich noch? |
+| Bist du der, der noch arbeitet? Oder das Kind, das wartet? | Welche Seite bin ich? |
+
+Serie „Sätze, die du nie gesagt hast“, Teil 10. Ungesagter Satz: „Ich will nur dich, Papa.“. Wahl: Ich arbeite noch | Ich habe gewartet
+
+Kommentar zum Anpinnen: A oder B? Ist er ein schlechter Vater, oder macht er es genau für sein Kind?
 
 ### 171 Bildunterschrift
-Er verkauft einen Tag für hundert Euro. Am Sonntag will er ihn zurück.
-Dann steht sein Sohn da. Mit fünf Euro. Für eine Stunde Papa.
+Sein Sohn hält ihm fünf Euro hin. Für eine Stunde Papa.
+Er arbeitet für ein Leben, das ohne ihn stattfindet.
 
-Welchen Tag würdest du zurückkaufen, egal was er kostet?
+Bist du der, der noch arbeitet? Oder das Kind, das wartet?
+Schreib A oder B:
+A: Ich arbeite noch
+B: Ich habe gewartet
+
+Sätze, die du nie gesagt hast, Teil 10. Folge für Teil 11.
 
 #eigentlich #psychologie #zeit #arbeit #familie
-
-## 172 Der Vogel mit dem Ring
-
-Säule 4. Song: two_faced. Quelle/Art: Kormoranfischen mit Halsring ist eine echte, alte Fangmethode (China, Japan); große Fische kann der Vogel nicht schlucken, kleine schon. Ende ist erfunden
-
-- Szene: Ein Kormoran darf fischen, so viel er will, nur schlucken kann er nicht.
-- Widerspruch: Er fängt den ganzen Tag Fische und bleibt hungrig.
-- Falsche Erklärung: Er hat einen sicheren Platz.
-- Verborgene Wahrheit: Der Ring entscheidet, was er behalten darf.
-- Alltagsspiegel: Der Bonus, für den man nie krank sein darf. Das Taschengeld mit Bedingungen.
-- Endfrage ruft ab: Eine Sicherheit, die einem die Luft nimmt.
-
-**Hooks** (Bild, Widerspruch, Betroffenheit, Warum-Frage, Kürze)
-
-**1. Dieser Vogel fängt den ganzen Tag Fische. Und darf keinen großen schlucken. (Widerspruch; 5+5+4+5+4=23)**
-2. Zwanzig Fische. Einer für ihn. Der kleinste. (Zahl; 4+4+4+4+4=20)
-3. Er wird nicht gefüttert. Er füttert. (Falsch; 4+3+4+4+4=19)
-4. Der Ring ist aus Hanf. Er sitzt ganz locker. Fast. (Kleine; 4+4+3+4+3=18)
-5. Du verdienst mehr als früher. Und hast abends keinen Hunger mehr. (Ertappt; 4+3+4+4+4=19)
-6. Nachts übt er schlucken. (Heimlich; 3+4+4+3+4=18)
-7. Der hat es gut, sagen die Möwen. (Fremd; 3+3+4+4+3=17)
-8. Zwanzig Mal getaucht. Einmal satt. (Zahl; 4+4+3+3+4=18)
-9. Der Fischer lobt ihn. Und öffnet seinen Schnabel. (Kleine; 4+3+3+4+3=17)
-10. Er kann fliegen. Er fliegt immer zum Boot zurück. (Widerspruch; 3+3+4+3+4=17)
-
-| Satz | Öffnet |
-|---|---|
-| Dieser Vogel fängt den ganzen Tag Fische. Und darf keinen großen schlucken. | Warum nicht? |
-| Um seinen Hals liegt ein Ring. Kleine Fische gehen durch. Große nicht. | Wer hat ihn umgelegt? |
-| Der Fischer sagt: Bei mir hast du es gut. Du hast jeden Tag Arbeit. | Und jeden Tag Essen? |
-| Fünf Fische. Zehn. Zwanzig. Der Fischer holt sie ihm aus dem Hals. | Was bleibt ihm? |
-| Abends bekommt er einen kleinen. Er ist richtig dankbar. | Dankbar wofür? |
-| Dann vergisst der Fischer den Ring. Der Vogel ist frei. Und bleibt sitzen. | Warum fliegt er nicht? |
-| Der Bonus kommt nur, wenn du nie krank bist. Du gehst mit Fieber hin. | Wer schluckt hier was? |
-| Papa zahlt das Studium. Solange es das ist, was er wollte. | Und was wolltest du? |
-| Das ist eine Illusion von Freiheit. Du darfst überall hin. Mit Ring. | Wo sitzt meiner? |
-| Eigentlich ist das keine Sicherheit. Du schluckst nur, was übrig bleibt. | Und wenn er weg wäre? |
-| Was darfst du fangen, aber nicht behalten? | Meine Zeit? |
-
-### 172 Bildunterschrift
-Dieser Vogel fängt den ganzen Tag Fische. Und darf keinen großen schlucken.
-Kormorane mit Halsring gibt es wirklich. Das Ende ist unsere Geschichte.
-
-Was darfst du fangen, aber nicht behalten?
-
-#eigentlich #psychologie #arbeit #freiheit #sicherheit
-
-## 173 Die Kiste Später
-
-Säule 6. Song: snowfall. Quelle/Art: erfunden
-
-- Szene: Eine Frau legt alles, was schön ist, in eine Kiste mit der Aufschrift Später.
-- Widerspruch: Als später ist, passt nichts mehr.
-- Falsche Erklärung: Sie ist vernünftig.
-- Verborgene Wahrheit: Später ist kein Datum.
-- Alltagsspiegel: Der Tanzkurs mit ihm. Das rote Fahrrad, das nie gekauft wurde.
-- Endfrage ruft ab: Etwas, das man sich für später aufgehoben hat.
-
-**Hooks** (Bild, Widerspruch, Betroffenheit, Warum-Frage, Kürze)
-
-**1. Auf der Kiste steht: Später. Das rote Kleid darin hat noch ein Preisschild. (Kleine; 5+5+4+5+4=23)**
-2. Vierzig Jahre Später. Eine Kiste voll. (Zahl; 4+4+4+4+4=20)
-3. Sie hat nicht gespart. Sie hat verschoben. (Falsch; 4+3+4+4+4=19)
-4. Endlich hat sie Zeit. Jetzt tun die Füße weh. (Widerspruch; 4+4+3+4+3=18)
-5. Du hast etwas Schönes, das du nie benutzt. (Ertappt; 4+3+4+4+4=19)
-6. Sie macht die Kiste nachts auf. Und wieder zu. (Heimlich; 3+4+4+3+4=18)
-7. Gönn dir doch mal was. Ja, später. (Fremd; 3+3+4+4+3=17)
-8. Dreiundzwanzig Prospekte. Kein Stempel im Pass. (Zahl; 4+4+3+3+4=18)
-9. Das Preisschild ist in Mark. (Kleine; 4+3+3+4+3=17)
-10. Sie hat für alles gespart. Außer für jetzt. (Widerspruch; 3+3+4+3+4=17)
-
-| Satz | Öffnet |
-|---|---|
-| Auf der Kiste steht: Später. Das rote Kleid darin hat noch ein Preisschild. | Wie lange liegt es da? |
-| Mit dreißig legt sie das Kleid rein. Für einen besonderen Abend. | Welcher Abend? |
-| Mit vierzig kommt Lissabon dazu. Erst muss das Dach neu. | Wie viel kostet ein Dach? |
-| Mit fünfzig der Tanzkurs. Erst muss Mama gesund werden. | Und Mama? |
-| Mit siebzig hat sie endlich Zeit. Sie macht die Kiste auf. | Passt das Kleid? |
-| Das Kleid ist zu klein. Lissabon ist zu weit. Und er tanzt nicht mehr. | Wo ist er? |
-| Er sagt: Wenn das Projekt fertig ist, fahren wir weg. Es ist das neunte. | Fährt sie noch mit? |
-| Als Kind hast du den Sticker nie aufgeklebt. Er war zu schön. | Wo ist er jetzt? |
-| Aufschieben fühlt sich an wie Planen. Nur ohne Datum. | Wann genau ist später? |
-| Eigentlich hast du kein Leben gespart. Du hast es nur nicht ausgepackt. | Kann ich das noch? |
-| Was liegt in deiner Kiste mit dem Preisschild dran? | Ziehe ich es heute an? |
-
-### 173 Bildunterschrift
-Auf der Kiste steht: Später. Das rote Kleid darin hat noch ein Preisschild.
-Später ist kein Datum.
-
-Was liegt in deiner Kiste mit dem Preisschild dran?
-
-#eigentlich #psychologie #später #reue #lebejetzt
-
-## 174 Die goldenen Stäbe
-
-Säule 5. Song: two_faced. Quelle/Art: erfunden, Gleichnis
-
-- Szene: Ein Mann bekommt jedes Jahr einen größeren Käfig und feiert jedes Mal seinen Aufstieg.
-- Widerspruch: Je größer das Büro, desto seltener kommt er raus.
-- Falsche Erklärung: Er hat es geschafft.
-- Verborgene Wahrheit: Er ist nicht freier, nur teurer eingesperrt.
-- Alltagsspiegel: Das Haus mit Pool, in dem keiner schwimmt. Der Junge mit immer mehr Einsen.
-- Endfrage ruft ab: Ein Aufstieg, nach dem weniger Leben übrig war.
-
-**Hooks** (Bild, Widerspruch, Betroffenheit, Warum-Frage, Kürze)
-
-**1. Er feiert seinen neuen Käfig. Die Stäbe sind diesmal aus Gold. (Widerspruch; 5+5+4+5+4=23)**
-2. Dritter Aufstieg. Dritter Käfig. Bessere Aussicht. (Zahl; 4+4+4+4+4=20)
-3. Er ist nicht aufgestiegen. Er ist umgezogen. (Falsch; 4+3+4+4+4=19)
-4. Auf der Tür steht jetzt sein Name. Innen. (Kleine; 4+4+3+4+3=18)
-5. Mehr Gehalt. Mehr Kosten. Gleich viel Angst. (Ertappt; 4+3+4+4+4=19)
-6. Er vermisst sein altes Fahrrad. (Heimlich; 3+4+4+3+4=18)
-7. Du hast es echt geschafft, sagen alle. (Fremd; 3+3+4+4+3=17)
-8. Neun Zimmer. Er kennt zwei. (Zahl; 4+4+3+3+4=18)
-9. Er poliert die Stäbe. Vor dem Foto. (Kleine; 4+3+3+4+3=17)
-10. Er kann sich alles kaufen. Außer raus. (Widerspruch; 3+3+4+3+4=17)
-
-| Satz | Öffnet |
-|---|---|
-| Er feiert seinen neuen Käfig. Die Stäbe sind diesmal aus Gold. | Diesmal? |
-| Sein erster Käfig ist klein. Ein Tisch, ein Fenster. Um fünf ist Schluss. | Und dann? |
-| Der erste Aufstieg. Mehr Geld. Schluss ist jetzt um sieben. | Was macht er mit dem Geld? |
-| Der zweite. Firmenwagen. Das Handy liegt jetzt auch im Bett. | Wer liegt noch im Bett? |
-| Der dritte. Sein Name steht auf der Tür. Der Griff ist nur außen. | Wer macht ihm auf? |
-| Unten fährt einer auf dem Fahrrad vorbei. Er pfeift. Tom schaut lange hin. | Wen beneidet da wer? |
-| Das neue Haus hat einen Pool. Keiner hat Zeit zu schwimmen. | Für wen ist der Pool? |
-| Du hattest eine Zwei. Papa fragte, was für eine Eins gefehlt hat. | Und bei der Eins? |
-| Das ist die Statusfalle. Jeder Aufstieg macht den Ausgang teurer. | Kann ich mir raus noch leisten? |
-| Eigentlich bist du nicht frei geworden. Nur teurer eingesperrt. | Wer hat den Schlüssel? |
-| Wie viel Leben hat dich dein letzter Aufstieg gekostet? | War es das wert? |
-
-### 174 Bildunterschrift
-Er feiert seinen neuen Käfig. Die Stäbe sind diesmal aus Gold.
-Jeder Aufstieg macht den Ausgang teurer.
-
-Wie viel Leben hat dich dein letzter Aufstieg gekostet?
-
-#eigentlich #psychologie #karriere #status #freiheit
-
-## 175 Das Namensschild
-
-Säule 5. Song: Resonace. Quelle/Art: erfunden
-
-- Szene: Eine Frau war zwanzig Jahre unersetzlich, bis nach vier Tagen ein neues Schild an der Tür hängt.
-- Widerspruch: Sie dachte, ohne sie bricht alles zusammen, und keiner merkt es.
-- Falsche Erklärung: Ohne sie läuft hier nichts.
-- Verborgene Wahrheit: Die Stelle war wichtig, nicht der Mensch darin.
-- Alltagsspiegel: Der Geburtstag des Sohnes. Das Kind, das nur gelobt wurde, wenn es half.
-- Endfrage ruft ab: Ein Ort, an dem man alles gibt und nur eine Nummer ist.
-
-**Hooks** (Bild, Widerspruch, Betroffenheit, Warum-Frage, Kürze)
-
-**1. Zwanzig Jahre war sie unersetzlich. Nach vier Tagen hängt ein neues Schild. (Zahl; 5+5+4+5+4=23)**
-2. Ihre Tasse steht noch in der Küche. Ein anderer trinkt daraus. (Kleine; 4+4+4+4+4=20)
-3. Sie war nicht unersetzlich. Sie war günstig. (Falsch; 4+3+4+4+4=19)
-4. Alle sagten: Ohne dich geht nichts. Es ging. (Widerspruch; 4+4+3+4+3=18)
-5. Du bist krank. Und schreibst noch schnell eine Mail. (Ertappt; 4+3+4+4+4=19)
-6. Sie hat ihren Urlaub nie genommen. Hundertelf Tage. (Heimlich; 3+4+4+3+4=18)
-7. Ach, wie hieß die noch mal? (Fremd; 3+3+4+4+3=17)
-8. Zwanzig Jahre. Vier Schrauben. Ein neues Schild. (Zahl; 4+4+3+3+4=18)
-9. Der Neue fragt, wem die Pflanze gehört. (Kleine; 4+3+3+4+3=17)
-10. Sie kannte jeden Namen. Keiner kennt ihren. (Widerspruch; 3+3+4+3+4=17)
-
-| Satz | Öffnet |
-|---|---|
-| Zwanzig Jahre war sie unersetzlich. Nach vier Tagen hängt ein neues Schild. | Was ist mit ihr? |
-| Alle sagen: Ohne dich läuft hier nichts. Also nimmt sie nie Urlaub. | Wie viele Tage? |
-| Dann liegt sie im Krankenhaus. Am ersten Tag kommen elf Nachrichten. | Fragt einer, wie es ihr geht? |
-| Am zweiten Tag sind es drei. Sie schaut ständig aufs Handy. | Worauf wartet sie? |
-| Am vierten Tag ist es still. Das Handy funktioniert. Sie hat es geprüft. | Und die Firma? |
-| Im Büro fragt der Neue, wem die Pflanze gehört. Keiner weiß es genau. | Zwanzig Jahre? |
-| Sie hat den achten Geburtstag ihres Sohnes verpasst. Wegen der Liste. | Welche Liste war das? |
-| Als Kind hieß es: Du bist so eine große Hilfe. Und wenn du müde warst? | Was hieß es dann? |
-| Du bist ersetzbar. Nur deine Erschöpfung gehört dir allein. | Und wem bin ich nicht ersetzbar? |
-| Eigentlich warst du nie unersetzlich im Büro. Du warst es zu Hause. | Weiß ich das? |
-| Wer würde auch nach vier Jahren noch deinen Namen sagen? | Für wen war ich heute da? |
-
-### 175 Bildunterschrift
-Zwanzig Jahre war sie unersetzlich. Nach vier Tagen hängt ein neues Schild.
-Im Büro bist du ersetzbar. Zu Hause nicht.
-
-Wer würde auch nach vier Jahren noch deinen Namen sagen?
-
-#eigentlich #psychologie #arbeit #erschöpfung #familie
 
 ## 176 Das volle Konto
 
@@ -3510,71 +2556,32 @@ Säule 6. Song: Memory_Reboot. Quelle/Art: erfunden; Verlustaversion ist ein bek
 
 | Satz | Öffnet |
 |---|---|
+| Das hast du nie gesagt. | Welchen Satz? |
 | Sein Konto ist voll. Sein Fotoalbum hat noch die Schutzfolie. | Wofür hat er gespart? |
 | Mit dreißig will er ans Meer. Neunzig Euro. Er sagt: Nächstes Jahr. | Was macht er mit den neunzig? |
 | Mit vierzig fragen die Kinder. Er rechnet kurz. Und zeigt aufs Planschbecken. | Ist das das Meer? |
 | Mit fünfzig sagt sie: Dann fahr ich allein. Er hebt ihr die Quittung auf. | Bringt sie ihm was mit? |
 | Mit siebzig ist das Konto voll. Der Arzt sagt: Fliegen lieber nicht mehr. | Und jetzt? |
-| Er blättert im Album. Seite für Seite. Weiß. | Was hätte da kleben können? |
-| Beim Essen nimmt sie das Zweitbilligste. Sie wollte so gern die Muscheln. | Was kostet Wollen? |
-| Opa hatte Geld unter der Matratze. Und Löcher in den Schuhen. | Hat er davon erzählt? |
-| Verlustaversion heißt das. Verlieren tut mehr weh, als Verpassen auffällt. | Was habe ich verpasst? |
 | Eigentlich hat er nichts verloren. Er hat es nur nie gehabt. | Ist das besser? |
-| Was war dir zu teuer und fehlt dir heute noch? | Wie viel war es wirklich? |
+| Verlustaversion heißt das. Verlieren tut mehr weh, als Verpassen auffällt. | Was habe ich verpasst? |
+| Rechnest du erst nach? Oder fährst du mit ihr ans Meer? | Welche Seite bin ich? |
+
+Serie „Sätze, die du nie gesagt hast“, Teil 40. Ungesagter Satz: „Komm, wir fahren einfach.“. Wahl: Ich rechne erst nach | Ich fahre ans Meer
+
+Kommentar zum Anpinnen: A oder B? Ist er sparsam oder hat er Angst?
 
 ### 176 Bildunterschrift
 Sein Konto ist voll. Sein Fotoalbum hat noch die Schutzfolie.
 Verlieren tut weh. Verpassen merkt man erst später.
 
-Was war dir zu teuer und fehlt dir heute noch?
+Rechnest du erst nach? Oder fährst du mit ihr ans Meer?
+Schreib A oder B:
+A: Ich rechne erst nach
+B: Ich fahre ans Meer
+
+Sätze, die du nie gesagt hast, Teil 40. Folge für Teil 41.
 
 #eigentlich #psychologie #geld #reue #leben
-
-## 177 Neue Schuhe
-
-Säule 1. Song: Skins_2. Quelle/Art: erfunden
-
-- Szene: Eine Frau kauft sich jeden Freitag etwas Schönes, um den Montag auszuhalten.
-- Widerspruch: Sie arbeitet für die Dinge, die sie braucht, um arbeiten zu können.
-- Falsche Erklärung: Sie belohnt sich.
-- Verborgene Wahrheit: Der Einkauf betäubt genau den Job, der ihn bezahlt.
-- Alltagsspiegel: Das Geschenk nach jedem Streit. Das Eis fürs Tapfersein.
-- Endfrage ruft ab: Etwas, das man gekauft hat, weil der Tag schlimm war.
-
-**Hooks** (Bild, Widerspruch, Betroffenheit, Warum-Frage, Kürze)
-
-**1. Sie kauft Schuhe, um ihren Job zu ertragen. Der Job bezahlt die Schuhe. (Widerspruch; 5+5+4+5+4=23)**
-2. Einunddreißig Paar. Ein Chef. (Zahl; 4+4+4+4+4=20)
-3. Sie belohnt sich nicht. Sie verarztet sich. (Falsch; 4+3+4+4+4=19)
-4. Das Paket ist noch zu. Sie bestellt schon das nächste. (Kleine; 4+4+3+4+3=18)
-5. Schlechter Tag. Warenkorb voll. (Ertappt; 4+3+4+4+4=19)
-6. Sie versteckt die Kartons vor ihm. Er versteckt seine. (Heimlich; 3+4+4+3+4=18)
-7. Du hast es dir aber auch verdient! (Fremd; 3+3+4+4+3=17)
-8. Drei Minuten Freude. Vierzig Stunden dafür. (Zahl; 4+4+3+3+4=18)
-9. Die Schuhe drücken. Sie geht damit zur Arbeit. (Kleine; 4+3+3+4+3=17)
-10. Sie hat alles, was sie braucht, um zu bleiben. (Widerspruch; 3+3+4+3+4=17)
-
-| Satz | Öffnet |
-|---|---|
-| Sie kauft Schuhe, um ihren Job zu ertragen. Der Job bezahlt die Schuhe. | Wer dreht da das Rad? |
-| Montag schreit der Chef. Freitag kommt das erste Paar. Sie fühlt sich besser. | Wie lange? |
-| Bis Sonntagabend. Dann kommt wieder dieses Ziehen im Bauch. | Kennst du das? |
-| Beim zehnten Paar braucht sie ein Regal. Fürs Regal eine Überstunde. | Und für die Überstunde? |
-| Beim zwanzigsten bleibt der Karton einfach zu. | Freut sie sich noch? |
-| Sie will kündigen. Und rechnet. Es geht nicht. Wegen der Raten. | Welche Raten? |
-| Er schreit. Am nächsten Tag gibt es Ohrringe. Sie hat schon eine ganze Schublade. | Trägt sie die? |
-| Nach dem Zahnarzt gab es immer ein Eis. Du hast gelernt: Schmerz, dann süß. | Und heute? |
-| Das ist Konsum als Schmerzmittel. Es heilt nichts. Aber man bleibt. | Wo bleibt man? |
-| Eigentlich kaufst du keine Schuhe. Du kaufst dir den nächsten Montag. | Was kostet der? |
-| Welches Paket hat dich zuletzt getröstet, und wovon? | Wovon genau? |
-
-### 177 Bildunterschrift
-Sie kauft Schuhe, um ihren Job zu ertragen. Der Job bezahlt die Schuhe.
-Ein Schmerzmittel heilt nichts. Aber man bleibt.
-
-Welches Paket hat dich zuletzt getröstet, und wovon?
-
-#eigentlich #psychologie #konsum #arbeit #montag
 
 ## 178 Betreff Dringend
 
@@ -3589,7 +2596,7 @@ Säule 1. Song: Memory_Reboot. Quelle/Art: erfunden
 
 **Hooks** (Bild, Widerspruch, Betroffenheit, Warum-Frage, Kürze)
 
-**1. Er liegt am Meer. Sein Kopf sitzt noch in Raum zwölf. (Widerspruch; 5+5+4+5+4=23)**
+**1. Sein Sohn baut ihm eine Burg. Er sagt: Super. Ohne hochzuschauen. (Kleine; 5+5+5+5+4=24)**
 2. Zweitausend Kilometer weg. Drei Sekunden bis zur Mail. (Zahl; 4+4+4+4+4=20)
 3. Er macht keinen Urlaub. Er arbeitet mit Sand. (Falsch; 4+3+4+4+4=19)
 4. Das Handy vibriert im Handtuch. Er hört nur das. (Kleine; 4+4+3+4+3=18)
@@ -3602,211 +2609,33 @@ Säule 1. Song: Memory_Reboot. Quelle/Art: erfunden
 
 | Satz | Öffnet |
 |---|---|
-| Er liegt am Meer. Sein Kopf sitzt noch in Raum zwölf. | Wie kommt er da raus? |
-| Tag eins. Eine Mail. Nur kurz schauen, sagt er. | Wie kurz? |
+| Das hast du nie gesagt. | Welchen Satz? |
+| Sein Sohn baut ihm eine Burg. Er sagt: Super. Ohne hochzuschauen. | Wie kommt er da raus? |
 | Mail vier. Betreff: Dringend. Es geht um die Kaffeemaschine. | Und er? |
-| Mail neun. Sein Sohn hat eine Burg gebaut. Er sagt: Super. Ohne hochzuschauen. | Wie sieht sie aus? |
-| Mail vierzehn. Eine Welle kommt. Die Burg ist weg. | Hat er sie gesehen? |
+| Dann kommt eine Welle. Die Burg ist weg. | Hat er sie gesehen? |
 | Er fragt: Baust du noch eine? Der Junge spielt schon am Handy. | Von wem hat er das? |
 | Sie erzählt von ihrem Tag. Er sagt: Mhm. Seit zwanzig Minuten. | Was hat sie gesagt? |
 | Du bist zum ersten Mal ohne Stützräder gefahren. Papa hat telefoniert. | Hat er es gesehen? |
-| Das ist fehlende Erholung. Der Körper liegt. Der Kopf steht Schlange. | Wie ruft man ihn zurück? |
-| Eigentlich warst du nie weg. Du hast nur den Stuhl gewechselt. | Und wer war am Strand? |
-| Welche Burg hast du verpasst, während du kurz geschaut hast? | Baut noch jemand eine? |
+| Eigentlich wollte er keine Burg. Er wollte, dass du schaust. | Und wer war am Strand? |
+| Das nennt man Phubbing. Das Handy sitzt zwischen euch. | Wie ruft man ihn zurück? |
+| Bist du der am Handy? Oder das Kind mit der Burg? | Welche Seite bin ich? |
+
+Serie „Sätze, die du nie gesagt hast“, Teil 26. Ungesagter Satz: „Papa, leg das Handy weg.“. Wahl: Ich bin am Handy | Ich bin das Kind
+
+Kommentar zum Anpinnen: A oder B? Schau kurz auf deine Bildschirmzeit und schreib sie hier rein.
 
 ### 178 Bildunterschrift
-Er liegt am Meer. Sein Kopf sitzt noch in Raum zwölf.
+Sein Sohn baut ihm eine Burg. Er sagt: Super. Ohne hochzuschauen.
 Nur kurz schauen. Dann war die Burg weg.
 
-Welche Burg hast du verpasst, während du kurz geschaut hast?
+Bist du der am Handy? Oder das Kind mit der Burg?
+Schreib A oder B:
+A: Ich bin am Handy
+B: Ich bin das Kind
+
+Sätze, die du nie gesagt hast, Teil 26. Folge für Teil 27.
 
 #eigentlich #psychologie #urlaub #handy #familie
-
-## 179 Zehn Kündigungen
-
-Säule 4. Song: Skins. Quelle/Art: erfunden; keine Aufforderung zu kündigen
-
-- Szene: Eine Frau schreibt jedes Jahr ihre Kündigung und schickt sie nie ab.
-- Widerspruch: Sie hasst den Job, und sie verteidigt ihn vor allen.
-- Falsche Erklärung: Sie braucht das Geld.
-- Verborgene Wahrheit: Es ist Angst, die jeden Monat überwiesen wird.
-- Alltagsspiegel: Die Beziehung, bei der man auch nur bleibt. Der Vater, der sagte: Sei froh, dass du was hast.
-- Endfrage ruft ab: Etwas, bei dem man bleibt, weil man das andere nicht kennt.
-
-**Hooks** (Bild, Widerspruch, Betroffenheit, Warum-Frage, Kürze)
-
-**1. In ihrer Schublade liegen zehn Kündigungen. Alle von ihr. Keine abgeschickt. (Zahl; 5+5+4+5+4=23)**
-2. Sie unterschreibt. Und legt den Stift wieder weg. (Kleine; 4+4+4+4+4=20)
-3. Sie hat keinen sicheren Job. Sie hat eine sichere Angst. (Falsch; 4+3+4+4+4=19)
-4. Sie hasst den Montag. Und hat Angst, dass er wegfällt. (Widerspruch; 4+4+3+4+3=18)
-5. Du sagst seit Jahren: Nur noch bis Weihnachten. (Ertappt; 4+3+4+4+4=19)
-6. Sie weint in der Tiefgarage. Neben ihrem Parkplatz. (Heimlich; 3+4+4+3+4=18)
-7. Sei doch froh, dass du was Sicheres hast. (Fremd; 3+3+4+4+3=17)
-8. Zehn Jahre. Zehn Briefe. Eine Schublade. (Zahl; 4+4+3+3+4=18)
-9. Das Datum ändert sie jedes Jahr. Den Text nicht. (Kleine; 4+3+3+4+3=17)
-10. Je sicherer der Job, desto kleiner wird sie. (Widerspruch; 3+3+4+3+4=17)
-
-| Satz | Öffnet |
-|---|---|
-| In ihrer Schublade liegen zehn Kündigungen. Alle von ihr. Keine abgeschickt. | Warum schreibt sie sie dann? |
-| Die erste schreibt sie nach drei Monaten. Der Kaffee ist gut. Sie bleibt. | Nur wegen dem Kaffee? |
-| Die dritte nach dem neuen Chef. Dann kommt das Weihnachtsgeld. | Und im Januar? |
-| Die sechste schreibt sie im Auto. In der Tiefgarage. Der Motor ist aus. | Steigt sie aus? |
-| Die zehnte unterschreibt sie. Zum ersten Mal. Sie steht vor der Tür. | Gibt sie sie ab? |
-| Der Chef sagt: Gut, dass Sie da sind. Und sie sagt: Klar. Was gibt’s? | Und der Brief? |
-| Ihr seid seit zwei Jahren kein Paar mehr. Ihr teilt euch nur die Miete. | Wer sagt es zuerst? |
-| Papa sagte immer: Sei froh, dass du was hast. Er war es nie. | Hat er es gewusst? |
-| Sicherheit kann auch eine Ausrede sein. Mit Gehalt. | Wovor schützt sie mich? |
-| Eigentlich bleibst du nicht wegen dem Geld. Du weißt nur nicht, wer du ohne bist. | Wer bin ich? |
-| Welcher Brief liegt bei dir noch in der Schublade? | Darf ich ihn heute mal lesen? |
-
-### 179 Bildunterschrift
-In ihrer Schublade liegen zehn Kündigungen. Alle von ihr. Keine abgeschickt.
-Manchmal ist Sicherheit nur Angst mit Gehalt.
-
-Welcher Brief liegt bei dir noch in der Schublade?
-
-#eigentlich #psychologie #arbeit #angst #kündigung
-
-## 180 Zweiundvierzig Häuser
-
-Säule 2. Song: snowfall. Quelle/Art: erfunden
-
-- Szene: Ein Mann baut zweiundvierzig Häuser und schläft in seinem Auto davor.
-- Widerspruch: Seine Hände machen allen ein Zuhause, nur ihm nicht.
-- Falsche Erklärung: So ist das eben auf dem Bau.
-- Verborgene Wahrheit: Die meisten sehen das Haus, keiner sieht den, der es gebaut hat.
-- Alltagsspiegel: Die Freundin, die alle tröstet. Die Mutter, die im Stehen isst.
-- Endfrage ruft ab: Ein Mensch, der für alle da ist und selbst keinen Platz hat.
-
-**Hooks** (Bild, Widerspruch, Betroffenheit, Warum-Frage, Kürze)
-
-**1. Zweiundvierzig Häuser hat er gebaut. Er schläft im Auto davor. (Zahl; 5+5+4+5+4=23)**
-2. Er hängt die letzte Lampe auf. Und gibt den Schlüssel ab. (Kleine; 4+4+4+4+4=20)
-3. Er hat keinen Job. Er hat alle Häuser außer eins. (Falsch; 4+3+4+4+4=19)
-4. Er kennt jede Wand. Und darf nicht rein. (Widerspruch; 4+4+3+4+3=18)
-5. Du kochst für alle. Und isst im Stehen. (Ertappt; 4+3+4+4+4=19)
-6. Er hat seinen Namen in den Beton geschrieben. Unter dem Parkett. (Heimlich; 3+4+4+3+4=18)
-7. Entschuldigung, hier ist privat. (Fremd; 3+3+4+4+3=17)
-8. Vierhundert Quadratmeter gebaut heute. Drei zum Schlafen. (Zahl; 4+4+3+3+4=18)
-9. Das Licht geht an. Er schaut von außen zu. (Kleine; 4+3+3+4+3=17)
-10. Seine Hände sind rau. Alles, was sie machen, ist glatt. (Widerspruch; 3+3+4+3+4=17)
-
-| Satz | Öffnet |
-|---|---|
-| Zweiundvierzig Häuser hat er gebaut. Er schläft im Auto davor. | Warum davor? |
-| Das erste baut er mit zwanzig. Er denkt: Das nächste ist meins. | Wessen war das nächste? |
-| Beim zehnten streicht er ein Kinderzimmer. Himmelblau. | Wer schläft da? |
-| Beim zwanzigsten fragt die Frau: Wo wohnen Sie denn? Er sagt: In der Nähe. | Wie nah? |
-| Beim letzten bringt er die Lampe an. Dann gibt er den Schlüssel ab. | Und dann? |
-| Abends geht im Haus das Licht an. Er schaut von der Straße zu. | Sieht ihn jemand? |
-| Dann klopft es an der Scheibe. Ein Kind steht da. Mit einem Teller Suppe. | Wer hat das Kind geschickt? |
-| Deine Freundin tröstet alle. Um drei Uhr nachts ruft sie niemanden an. | Weißt du das? |
-| Und Mama hat immer im Stehen gegessen. Es fehlte ein Stuhl, sagte sie. | Fehlte er? |
-| Das ist Ungerechtigkeit, die jeder sieht. Und an der jeder vorbeiläuft. | Ich auch? |
-| Eigentlich steht sein Name in jedem Haus. Nur unter dem Teppich. | Hebt ihn jemand hoch? |
-| Wer hält dein Leben zusammen und hat selbst keinen Stuhl? | Habe ich heute Danke gesagt? |
-
-### 180 Bildunterschrift
-Zweiundvierzig Häuser hat er gebaut. Er schläft im Auto davor.
-Alle sehen das Haus. Keiner sieht den, der es gebaut hat.
-
-Wer hält dein Leben zusammen und hat selbst keinen Stuhl?
-
-#eigentlich #psychologie #gerechtigkeit #dankbarkeit #menschlichkeit
-
-## 181 Die gemalte Narbe
-
-Säule 5. Song: two_faced. Quelle/Art: Lose nach dem bekannten Narben-Experiment von Kleck und Strenta (Dartmouth, 1980); hier als erfundene Geschichte erzählt, kein Forscher und keine Zahl genannt
-
-- Szene: Ein Mann glaubt, alle starren auf seine Narbe, dabei ist sie gar nicht da.
-- Widerspruch: Er sieht Blicke, die es nicht gibt.
-- Falsche Erklärung: Alle sehen seinen Makel.
-- Verborgene Wahrheit: Wer sich gezeichnet fühlt, liest es in jedem Gesicht.
-- Alltagsspiegel: Der Pickel vor dem Date. Der Satz über die Nase in der siebten Klasse.
-- Endfrage ruft ab: Ein Makel, den sonst niemand bemerkt.
-
-**Hooks** (Bild, Widerspruch, Betroffenheit, Warum-Frage, Kürze)
-
-**1. Alle starren auf seine Narbe. Dabei hat er gar keine. (Widerspruch; 5+5+4+5+4=23)**
-2. Neun Blicke hat er gezählt. Keiner davon galt ihm. (Zahl; 4+4+4+4+4=20)
-3. Sie haben nicht ihn angestarrt. Sie haben zurückgeschaut. (Falsch; 4+3+4+4+4=19)
-4. Er dreht den Kopf weg. Immer nach links. (Kleine; 4+4+3+4+3=18)
-5. Du weißt genau, welche Seite von dir du nie zeigst. (Ertappt; 4+3+4+4+4=19)
-6. Die Schminke ist längst weg. Er weiß es nicht. (Heimlich; 3+4+4+3+4=18)
-7. Welche Narbe, fragt sie. (Fremd; 3+3+4+4+3=17)
-8. Ein Strich Farbe. Ein ganzer Tag Scham. (Zahl; 4+4+3+3+4=18)
-9. Er hält die Hand vor die Wange. Beim Bezahlen. (Kleine; 4+3+3+4+3=17)
-10. Er versteckt etwas, das niemand sieht. (Widerspruch; 3+3+4+3+4=17)
-
-| Satz | Öffnet |
-|---|---|
-| Alle starren auf seine Narbe. Dabei hat er gar keine. | Woher kommt sie dann? |
-| Eine Freundin malt sie ihm auf. Für ein Spiel. Ganz echt sieht sie aus. | Welches Spiel? |
-| Er soll damit durch die Stadt laufen. Und zählen, wer starrt. | Starrt jemand? |
-| Vorher wischt sie noch kurz drüber. Er merkt nicht, dass die Narbe weg ist. | Weiß er es? |
-| In der Bahn schauen drei. Beim Bäcker zwei. Eine Frau dreht sich weg. | Wegen der Narbe? |
-| Neun Blicke. Er kommt zurück und sagt: Alle haben mich angestarrt. | Was sagt sie? |
-| Sie gibt ihm einen Spiegel. Da ist nichts. Da war den ganzen Tag nichts. | Was hat er dann gesehen? |
-| Vor dem Date ein Pickel. Du erzählst ihm davon. Er hatte ihn nicht gesehen. | Und jetzt? |
-| In der siebten Klasse hat einer was über deine Nase gesagt. Einmal. | Und seitdem? |
-| Wer sich gezeichnet fühlt, findet überall Blicke. Das ist Scham. | Wer hat mich angemalt? |
-| Eigentlich hat keiner gestarrt. Sie haben nur zurückgeschaut. | Warum habe ich geschaut? |
-| Welche Narbe zeigst du allen, obwohl sie längst weg ist? | Wer hat sie gemalt? |
-
-### 181 Bildunterschrift
-Alle starren auf seine Narbe. Dabei hat er gar keine.
-Wer sich gezeichnet fühlt, findet überall Blicke.
-
-Welche Narbe zeigst du allen, obwohl sie längst weg ist?
-
-#eigentlich #psychologie #scham #selbstbild #selbstwert
-
-## 182 Drei Gründe
-
-Säule 5. Song: Memory_Reboot. Quelle/Art: erfunden
-
-- Szene: Eine Frau sagt eine Einladung ab und braucht dafür eine ganze Seite.
-- Widerspruch: Keiner hat gefragt, und sie verteidigt sich.
-- Falsche Erklärung: Sie ist höflich.
-- Verborgene Wahrheit: Sie hat gelernt, dass ein Nein allein nicht zählt.
-- Alltagsspiegel: Das Nein zum zweiten Date. Das Kind, dem erst mit Beweisen geglaubt wurde.
-- Endfrage ruft ab: Eine Nachricht, die viel zu lang geworden ist.
-
-**Hooks** (Bild, Widerspruch, Betroffenheit, Warum-Frage, Kürze)
-
-**1. Für ein Nein schreibt sie vierzehn Zeilen. Die Antwort ist ein Daumen. (Zahl; 5+5+4+5+4=23)**
-2. Sie löscht den dritten Grund. Und schreibt zwei neue. (Kleine; 4+4+4+4+4=20)
-3. Sie ist nicht unsicher. Sie war oft angeklagt. (Falsch; 4+3+4+4+4=19)
-4. Keiner hat gefragt, warum. Sie antwortet trotzdem. (Widerspruch; 4+4+3+4+3=18)
-5. Du hast Sorry geschrieben. Dreimal. In einer Nachricht. (Ertappt; 4+3+4+4+4=19)
-6. Sie macht ein Foto vom Fieberthermometer. (Heimlich; 3+4+4+3+4=18)
-7. Alles gut, kein Problem! Sie glaubt es nicht. (Fremd; 3+3+4+4+3=17)
-8. Vierzehn Zeilen. Elf Minuten. Ein Nein. (Zahl; 4+4+3+3+4=18)
-9. Sie liest es ihm laut vor. Bevor sie es schickt. (Kleine; 4+3+3+4+3=17)
-10. Je mehr sie erklärt, desto schuldiger klingt sie. (Widerspruch; 3+3+4+3+4=17)
-
-| Satz | Öffnet |
-|---|---|
-| Für ein Nein schreibt sie vierzehn Zeilen. Die Antwort ist ein Daumen. | Was steht in den Zeilen? |
-| Grund eins: Kopfweh. Das stimmt sogar. Reicht das? | Wem soll es reichen? |
-| Grund zwei: der Bus. Falls sie das mit dem Kopf nicht glaubt. | Hat sie schon mal gelogen? |
-| Grund drei: Sie macht ein Foto vom Fieberthermometer. | Für wen ist das Foto? |
-| Sie liest alles noch mal durch. Sie klingt wie vor Gericht. | Wer ist der Richter? |
-| Jule schreibt: Alles gut! Werd gesund. Und Anna schreibt noch einen Grund. | Warum hört sie nicht auf? |
-| Nach dem Date will sie kein zweites. Sie schreibt: Du bist toll, aber. | Was fehlt in dem Satz? |
-| Als Kind galt ihr Nein nicht. Erst mit drei Beweisen durfte sie traurig sein. | Und ohne Beweis? |
-| Das ist Übererklären. Du verteidigst dich, bevor jemand anklagt. | Wer hat angefangen? |
-| Eigentlich ist „Ich kann nicht“ ein ganzer Satz. | Darf ich da aufhören? |
-| Bei wem erklärst du dich, obwohl keiner gefragt hat? | Was passiert, wenn ich es lasse? |
-
-### 182 Bildunterschrift
-Für ein Nein schreibt sie vierzehn Zeilen. Die Antwort ist ein Daumen.
-„Ich kann nicht“ ist ein ganzer Satz.
-
-Bei wem erklärst du dich, obwohl keiner gefragt hat?
-
-#eigentlich #psychologie #grenzen #neinsagen #peoplepleaser
 
 ## 183 Der Witz am Grab
 
@@ -3834,23 +2663,30 @@ Säule 5. Song: Memory_Reboot. Quelle/Art: erfunden
 
 | Satz | Öffnet |
 |---|---|
+| Das hast du nie gesagt. | Welchen Satz? |
 | Auf der Beerdigung seines Vaters bringt er alle zum Lachen. Nur einer weint. | Wer ist der eine? |
 | Der erste Witz ist über Papas alte Mütze. Alle atmen auf. | Er auch? |
-| Der zweite über den Pfarrer. Eine Tante sagt: Der ist so stark. | Ist er das? |
 | Der dritte über sich selbst. Seine Hand zittert dabei am Glas. | Sieht das jemand? |
 | Der vierte bleibt ihm im Hals. Alle warten auf die Pointe. | Kommt sie? |
 | Nur seine kleine Nichte lacht nicht. Sie fragt: Weinst du? | Was sagt er jetzt? |
-| Nach der Trennung postet er: Endlich mehr Platz im Bett. Zweihundert lachen. | Wer ruft an? |
-| In der Schule war er der Clown. Zu Hause war der Kühlschrank leer. | Wusste das jemand? |
-| Das ist Humor als Schild. Wer lacht, der fragt nicht. | Und dahinter? |
 | Eigentlich war der Witz eine Tür. Und du hast gehofft, dass jemand klopft. | Hat jemand geklopft? |
-| Welcher Witz von dir war gar keiner? | Wem erzähle ich das? |
+| Das ist Humor als Schild. Wer lacht, der fragt nicht. | Und dahinter? |
+| Machst du den Witz? Oder bist du die, die nachfragt? | Welche Seite bin ich? |
+
+Serie „Sätze, die du nie gesagt hast“, Teil 24. Ungesagter Satz: „Papa fehlt mir.“. Wahl: Ich mache den Witz | Ich frage nach
+
+Kommentar zum Anpinnen: A oder B? Darf man auf einer Beerdigung lachen?
 
 ### 183 Bildunterschrift
 Auf der Beerdigung seines Vaters bringt er alle zum Lachen. Nur einer weint.
 Wer lacht, wird nicht gefragt.
 
-Welcher Witz von dir war gar keiner?
+Machst du den Witz? Oder bist du die, die nachfragt?
+Schreib A oder B:
+A: Ich mache den Witz
+B: Ich frage nach
+
+Sätze, die du nie gesagt hast, Teil 24. Folge für Teil 25.
 
 #eigentlich #psychologie #trauer #humor #gefühle
 
@@ -3880,71 +2716,32 @@ Säule 2. Song: snowfall. Quelle/Art: erfunden
 
 | Satz | Öffnet |
 |---|---|
+| Das hast du nie gesagt. | Welchen Satz? |
 | Alles gut, sagt sie. Es hat noch keiner gefragt. | Warum sagt sie es dann? |
-| Morgens im Aufzug übt sie ihr Gesicht. Zwölf Stockwerke lang. | Wie sieht es ohne aus? |
-| Der Kollege sagt: Na? Sie sagt: Alles gut. | Hat er überhaupt zugehört? |
 | An der Kasse. Am Telefon. Bei Mama. Alles gut. Alles gut. Alles gut. | Wie oft noch? |
 | Abends fällt ihr ein Glas runter. Sie weint zwanzig Minuten. | Wegen dem Glas? |
 | Er kommt rein. Er sagt nur: Hey. Und sie sagt: Alles gut. | Glaubt er ihr? |
-| Eine Freundin fragt zweimal nach. Du wechselst das Thema. | Wovor hast du Angst? |
 | Als Kind hast du Mama weinen sehen. Da wolltest du nicht auch noch was sein. | Was wolltest du sagen? |
-| Das ist eine Maske. Sie sitzt schneller als die Träne. | Und wer sieht dahinter? |
 | Eigentlich heißt „Alles gut“ bei dir: Bitte frag noch mal. | Hat jemand noch mal gefragt? |
-| Wem hast du heute „Alles gut“ gesagt und gelogen? | Rufe ich zurück? |
+| Das ist eine Maske. Sie sitzt schneller als die Träne. | Und wer sieht dahinter? |
+| Fragst du noch mal nach? Oder glaubst du das Alles gut? | Welche Seite bin ich? |
+
+Serie „Sätze, die du nie gesagt hast“, Teil 37. Ungesagter Satz: „Bitte frag noch mal.“. Wahl: Ich frage nach | Ich glaube es
+
+Kommentar zum Anpinnen: A oder B? Schreib „Alles gut“, wenn heute nicht alles gut ist.
 
 ### 184 Bildunterschrift
 Alles gut, sagt sie. Es hat noch keiner gefragt.
 Manchmal heißt „Alles gut“: Bitte frag noch mal.
 
-Wem hast du es heute gesagt und gelogen?
+Fragst du noch mal nach? Oder glaubst du das Alles gut?
+Schreib A oder B:
+A: Ich frage nach
+B: Ich glaube es
+
+Sätze, die du nie gesagt hast, Teil 37. Folge für Teil 38.
 
 #eigentlich #psychologie #allesgut #maske #gefühle
-
-## 185 Der Satz im Spiegel
-
-Säule 3. Song: Resonace. Quelle/Art: erfunden; keine Diagnose
-
-- Szene: Ein Mann hört jeden Morgen einen Satz, den vor zwanzig Jahren jemand im Bus gesagt hat.
-- Widerspruch: Der es gesagt hat, weiß es nicht mehr.
-- Falsche Erklärung: Er ist hässlich.
-- Verborgene Wahrheit: Ein fremder Satz ist zu seiner eigenen Stimme geworden.
-- Alltagsspiegel: Die Freundin sagt schön, er hört nett gemeint. Das Klassenfoto, auf dem er fehlt.
-- Endfrage ruft ab: Ein Satz von früher, der heute noch spricht.
-
-**Hooks** (Bild, Widerspruch, Betroffenheit, Warum-Frage, Kürze)
-
-**1. Ein Junge im Bus hat es einmal gesagt. Er hört es seit zwanzig Jahren. (Zahl; 5+5+4+5+4=23)**
-2. Er putzt Zähne im Dunkeln. (Kleine; 4+4+4+4+4=20)
-3. Das ist nicht sein Spiegel. Das ist ein Busfenster. (Falsch; 4+3+4+4+4=19)
-4. Sie sagt: Du bist schön. Er sucht den Witz. (Widerspruch; 4+4+3+4+3=18)
-5. Du weißt noch den Satz. Und was du anhattest. (Ertappt; 4+3+4+4+4=19)
-6. Auf jedem Foto steht er hinten. (Heimlich; 3+4+4+3+4=18)
-7. Echt? Das hab ich mal gesagt? (Fremd; 3+3+4+4+3=17)
-8. Drei Wörter. Siebentausend Morgen. (Zahl; 4+4+3+3+4=18)
-9. Er dreht den Spiegel zur Wand. (Kleine; 4+3+3+4+3=17)
-10. Der andere hat es vergessen. Nach einer Haltestelle. (Widerspruch; 3+3+4+3+4=17)
-
-| Satz | Öffnet |
-|---|---|
-| Ein Junge im Bus hat es einmal gesagt. Er hört es seit zwanzig Jahren. | Was hat er gesagt? |
-| Er ist vierzehn. Drei Wörter. Der ganze Bus lacht. Dann steigt der Junge aus. | Und der Satz? |
-| Der Satz fährt weiter mit. Bis nach Hause. Bis vor den Spiegel. | Bleibt er lange? |
-| Mit zwanzig putzt er Zähne im Dunkeln. Das ist einfacher. | Einfacher als was? |
-| Mit dreißig sagt sie: Du bist so schön. Er sucht den Witz. | Gibt es einen? |
-| Mit vierunddreißig trifft er den Jungen. Der sagt: Echt? Das hab ich gesagt? | Er weiß es nicht mal mehr? |
-| Auf Fotos stehst du immer hinten. Wer hat dich da hingestellt? | War ich das? |
-| Mama sagte über sich selbst: Ich seh furchtbar aus. Du standest daneben. | Und was hast du gelernt? |
-| Das ist Scham. Ein fremder Satz zieht ein und zahlt keine Miete. | Wann zieht er aus? |
-| Eigentlich siehst du im Spiegel nicht dich. Du siehst einen Bus von früher. | Und wer steht da wirklich? |
-| Welcher Satz wohnt noch bei dir, obwohl der Mensch längst weg ist? | Kündige ich ihm? |
-
-### 185 Bildunterschrift
-Ein Junge im Bus hat es einmal gesagt. Er hört es seit zwanzig Jahren.
-Der andere hat es nach einer Haltestelle vergessen.
-
-Welcher Satz wohnt noch bei dir?
-
-#eigentlich #psychologie #scham #selbstbild #mobbing
 
 ## 186 Der leise Teller
 
@@ -3972,71 +2769,32 @@ Säule 2. Song: snowfall. Quelle/Art: erfunden
 
 | Satz | Öffnet |
 |---|---|
+| Das hast du nie gesagt. | Welchen Satz? |
 | Wenn sie verletzt ist, stellt sie die Teller ganz leise hin. | Warum leise? |
 | Früher hat sie geschrien. Hundert Wörter. Er sagte: Beruhig dich mal. | Hat sie? |
-| Dann hat sie geweint. Er ging in ein anderes Zimmer. | Und sie? |
-| Dann hat sie nur noch gefragt: Hörst du mir zu? Er sagte: Mhm. | Hat er? |
 | Heute sagt sie: Passt. Und er denkt: Endlich ist sie nicht mehr so schwierig. | Passt es? |
 | Er hört nicht, wie leise sie die Haustür zumacht. | Geht sie? |
 | Du schreibst: Ok. Mit Punkt. Und wartest, ob er es merkt. | Merkt er es? |
-| Als Kind hast du im Schrank geweint. Damit es keinen stört. | Wen hätte es gestört? |
-| Das ist Schweigen als Schutz. Laut hat nie jemand zugehört. | Und leise? |
 | Eigentlich schweigst du nicht, weil nichts ist. Es ist zu viel. | Wo fange ich an? |
-| Wer in deinem Leben ist gerade viel zu leise? | Frage ich nach? |
+| Das ist Schweigen als Schutz. Laut hat nie jemand zugehört. | Und leise? |
+| Bist du die, die leise wird? Oder der, der denkt: Endlich Ruhe? | Welche Seite bin ich? |
+
+Serie „Sätze, die du nie gesagt hast“, Teil 6. Ungesagter Satz: „Ich bin nicht okay.“. Wahl: Ich werde leise | Ich denke: endlich Ruhe
+
+Kommentar zum Anpinnen: A oder B? Muss man merken, wenn jemand leise wird, oder muss sie es sagen?
 
 ### 186 Bildunterschrift
 Wenn sie verletzt ist, stellt sie die Teller ganz leise hin.
 Laut hat nie jemand zugehört.
 
-Wer in deinem Leben ist gerade viel zu leise?
+Bist du die, die leise wird? Oder der, der denkt: Endlich Ruhe?
+Schreib A oder B:
+A: Ich werde leise
+B: Ich denke: endlich Ruhe
+
+Sätze, die du nie gesagt hast, Teil 6. Folge für Teil 7.
 
 #eigentlich #psychologie #schweigen #beziehung #gefühle
-
-## 187 Der offene Hosenstall
-
-Säule 5. Song: Skins. Quelle/Art: erfunden
-
-- Szene: Ein Mann hält eine Rede mit offenem Hosenstall und denkt sechs Jahre lang daran.
-- Widerspruch: Er war der Einzige, der sich daran erinnert.
-- Falsche Erklärung: Alle reden noch darüber.
-- Verborgene Wahrheit: Jeder spielt nur in seinem eigenen Film die Hauptrolle.
-- Alltagsspiegel: Das falsche Wort beim ersten Kuss. Der Stolperer beim Krippenspiel.
-- Endfrage ruft ab: Eine peinliche Erinnerung, die nur einem selbst gehört.
-
-**Hooks** (Bild, Widerspruch, Betroffenheit, Warum-Frage, Kürze)
-
-**1. Sechs Jahre schämt er sich für eine Rede. Keiner weiß mehr davon. (Zahl; 5+5+4+5+4=23)**
-2. Er zieht den Reißverschluss hoch. Sechs Jahre zu spät. (Kleine; 4+4+4+4+4=20)
-3. Er ist nicht das Gespött. Er ist vergessen. (Falsch; 4+3+4+4+4=19)
-4. Hundert Leute waren da. Nur einer erinnert sich. (Widerspruch; 4+4+3+4+3=18)
-5. Es fällt dir unter der Dusche ein. Du machst ein Geräusch. (Ertappt; 4+3+4+4+4=19)
-6. Er meidet seitdem die Straße mit dem Saal. (Heimlich; 3+4+4+3+4=18)
-7. Ach, du hast da auch geredet? (Fremd; 3+3+4+4+3=17)
-8. Zwei Minuten Rede. Sechs Jahre Echo. (Zahl; 4+4+3+3+4=18)
-9. Er prüft den Reißverschluss. Vor jeder Tür. (Kleine; 4+3+3+4+3=17)
-10. Er versteckt sich vor Leuten, die ihn nicht suchen. (Widerspruch; 3+3+4+3+4=17)
-
-| Satz | Öffnet |
-|---|---|
-| Sechs Jahre schämt er sich für eine Rede. Keiner weiß mehr davon. | Was ist passiert? |
-| Hochzeit seiner Schwester. Er redet zwei Minuten. Sein Hosenstall ist offen. | Hat es jemand gesagt? |
-| Jahr eins. Er meidet die Straße mit dem Saal. | Alle Straßen? |
-| Jahr drei. Jemand lacht im Bus. Er weiß sofort, worüber. | Kennt der ihn? |
-| Jahr sechs. Er fragt seine Schwester: Weißt du noch, meine Rede? | Was sagt sie? |
-| Sie überlegt lange. Und sagt: Du hast eine Rede gehalten? | Das war alles? |
-| Beim ersten Kuss hast du „Gleichfalls“ gesagt. Er erinnert sich an deine Augen. | Nur daran? |
-| Und als Hirte bist du gestolpert. Oma hat nur gesehen, dass du Hirte warst. | Und die anderen? |
-| Man ist nur im eigenen Film die Hauptrolle. Das nennt man Egozentrik. | Und in ihrem Film? |
-| Eigentlich bist du nicht das Gespött. Du bist eine Nebenrolle. Zum Glück. | Und das ist gut? |
-| Welche Peinlichkeit gehört nur noch dir allein? | Lasse ich sie gehen? |
-
-### 187 Bildunterschrift
-Sechs Jahre schämt er sich für eine Rede. Keiner weiß mehr davon.
-Du bist nur in deinem Film die Hauptrolle. Zum Glück.
-
-Welche Peinlichkeit gehört nur noch dir allein?
-
-#eigentlich #psychologie #peinlich #scham #selbstbild
 
 ## 188 Sorry fürs Weinen
 
@@ -4064,23 +2822,30 @@ Säule 5. Song: snowfall. Quelle/Art: erfunden
 
 | Satz | Öffnet |
 |---|---|
+| Das hast du nie gesagt. | Welchen Satz? |
 | Sie stößt gegen einen Stuhl. Und entschuldigt sich bei ihm. | Bei einem Stuhl? |
 | Morgens im Bus. Jemand tritt ihr auf den Fuß. Sie sagt Sorry. | Und er? |
-| Im Meeting: Sorry, nur eine kurze Frage. Es war die beste des Tages. | Hat das jemand gesagt? |
-| Beim Lachen hält sie sich den Mund zu. Sorry, das war laut. | Wem war es zu laut? |
-| Dann weint sie vor ihrer Freundin. Und wischt schnell den Tisch trocken. | Was sagt sie? |
+| Dann weint sie vor ihrer Freundin. Und sagt: Sorry fürs Weinen. | Was sagt sie? |
 | Ihre Freundin fragt: Wofür denn? Und Mira weiß es nicht. | Ja, wofür? |
 | Ihr ist kalt. Sie sagt: Sorry, kann ich ein Stück Decke haben? | Wem gehört die Decke? |
-| Als Kind hieß es: Stell dich nicht so an. Also hat sie sich weggestellt. | Wohin? |
-| Das ist gelernter Selbstzweifel. Als wäre Fühlen ein Fehler. | Wer hat das korrigiert? |
 | Eigentlich entschuldigst du dich nicht. Du fragst, ob du da sein darfst. | Darf ich? |
-| Wofür hast du heute Sorry gesagt, obwohl du nur gefühlt hast? | Was sage ich stattdessen? |
+| Das ist gelernter Selbstzweifel. Als wäre Fühlen ein Fehler. | Wer hat das korrigiert? |
+| Sagst du zu oft Sorry? Oder hast du es noch nie gesagt? | Welche Seite bin ich? |
+
+Serie „Sätze, die du nie gesagt hast“, Teil 28. Ungesagter Satz: „Ich darf auch weinen.“. Wahl: Ich sage es zu oft | Ich sage es nie
+
+Kommentar zum Anpinnen: A oder B? Zähl mal mit: Wie oft hast du heute schon Sorry gesagt?
 
 ### 188 Bildunterschrift
 Sie stößt gegen einen Stuhl. Und entschuldigt sich bei ihm.
 Fühlen ist kein Fehler.
 
-Wofür hast du heute Sorry gesagt, obwohl du nur gefühlt hast?
+Sagst du zu oft Sorry? Oder hast du es noch nie gesagt?
+Schreib A oder B:
+A: Ich sage es zu oft
+B: Ich sage es nie
+
+Sätze, die du nie gesagt hast, Teil 28. Folge für Teil 29.
 
 #eigentlich #psychologie #sorry #selbstzweifel #gefühle
 
@@ -4110,117 +2875,32 @@ Säule 2. Song: Memory_Reboot. Quelle/Art: erfunden; keine medizinische Aussage,
 
 | Satz | Öffnet |
 |---|---|
+| Das hast du nie gesagt. | Welchen Satz? |
 | Er hat Klaviere getragen. Er bricht an einer Tüte Milch zusammen. | Wie geht das? |
-| Fünfzig Kilo: Er trägt den Umzug seiner Schwester. Kein Problem, sagt er. | Hat sie gefragt, ob er kann? |
-| Zweihundert: Die Schulden vom Bruder. Den Streit der Eltern. Die Nachtschicht. | Wo legt er das hin? |
-| Dreihundert: Er kann nicht schlafen. Er sagt: Bin nur müde. | Nur? |
-| Vierhundert. Alle sagen: Auf dich kann man sich verlassen. | Und er? Auf wen? |
+| Erst trägt er die Schulden vom Bruder. Dann den Streit der Eltern. | Wo legt er das hin? |
+| Vierhundert Kilo. Alle sagen: Auf dich kann man sich verlassen. | Und er? Auf wen? |
 | Dann reißt die Tüte. Es ist nur Milch. Und er steht nicht mehr auf. | Wer hilft ihm hoch? |
-| Kennst du die, die nie krank ist? Sie wird im Urlaub krank. Immer. | Warum genau dann? |
-| Er war acht. Opa ist gestorben. Man sagte ihm: Jetzt musst du stark sein. | Für wen? |
-| Das ist Unterdrückung. Der Körper redet, wenn der Mund es nicht tut. | Was sagt er? |
+| Mit acht hieß es: Jetzt musst du stark sein. | Für wen? |
 | Eigentlich warst du nie so stark. Du warst nur sehr leise. | Darf ich laut sein? |
-| Wer trägt gerade alles und sagt: Kein Problem? | Bin ich das? |
+| Das ist Unterdrückung. Der Körper redet, wenn der Mund es nicht tut. | Was sagt er? |
+| Bist du der, der alles trägt? Oder der, der nichts merkt? | Welche Seite bin ich? |
+
+Serie „Sätze, die du nie gesagt hast“, Teil 2. Ungesagter Satz: „Ich kann nicht mehr.“. Wahl: Ich trage alles | Ich hab’s nie gemerkt
+
+Kommentar zum Anpinnen: A oder B? Und ganz ehrlich: Wer trägt in deiner Familie am meisten und sagt nichts?
 
 ### 189 Bildunterschrift
 Er hat Klaviere getragen. Er bricht an einer Tüte Milch zusammen.
 Er war nie so stark. Er war nur sehr leise.
 
-Wer trägt gerade alles und sagt: Kein Problem?
+Bist du der, der alles trägt? Oder der, der nichts merkt?
+Schreib A oder B:
+A: Ich trage alles
+B: Ich hab’s nie gemerkt
+
+Sätze, die du nie gesagt hast, Teil 2. Folge für Teil 3.
 
 #eigentlich #psychologie #starksein #überforderung #männer
-
-## 190 Das zweite Leben
-
-Säule 1. Song: Resonace. Quelle/Art: erfunden
-
-- Szene: Eine Frau ist im Kopf berühmt, verliebt und mutig, während ihre Nudeln verkochen.
-- Widerspruch: Im Kopf hat sie alles, was sie draußen nie versucht.
-- Falsche Erklärung: Sie hat viel Fantasie.
-- Verborgene Wahrheit: Der Traum ist schön, weil dort keiner Nein sagt.
-- Alltagsspiegel: Der Mann aus der Bahn, den sie im Kopf geheiratet hat. Das Kind, das aus dem Fenster schaut.
-- Endfrage ruft ab: Ein Leben, das man nur im Kopf lebt.
-
-**Hooks** (Bild, Widerspruch, Betroffenheit, Warum-Frage, Kürze)
-
-**1. Sie hat ihn geheiratet. Zwei Kinder. Er sitzt ihr nur im Bus gegenüber. (Widerspruch; 5+5+4+5+4=23)**
-2. Vier Stationen. Eine Hochzeit, zwei Kinder, ein Haus. (Zahl; 4+4+4+4+4=20)
-3. Sie träumt nicht zu viel. Sie traut sich zu wenig. (Falsch; 4+3+4+4+4=19)
-4. Die Nudeln sind Brei. Sie verbeugt sich gerade. (Kleine; 4+4+3+4+3=18)
-5. Du hast das Interview schon gegeben. Unter der Dusche. (Ertappt; 4+3+4+4+4=19)
-6. Mit Kopfhörern ist sie jemand anders. (Heimlich; 3+4+4+3+4=18)
-7. Wo bist du denn mit deinen Gedanken? (Fremd; 3+3+4+4+3=17)
-8. Drei Stunden am Tag. Tausend Stunden im Jahr. Weg. (Zahl; 4+4+3+3+4=18)
-9. Er steigt aus. Sie winkt nicht mal. (Kleine; 4+3+3+4+3=17)
-10. Im Kopf singt sie vor Tausenden. In echt summt sie. (Widerspruch; 3+3+4+3+4=17)
-
-| Satz | Öffnet |
-|---|---|
-| Sie hat ihn geheiratet. Zwei Kinder. Er sitzt ihr nur im Bus gegenüber. | Weiß er das? |
-| Station eins. Er lächelt kurz. Sie sind jetzt zusammen. | So schnell? |
-| Station zwei. Die Hochzeit am See. Mama weint. | Schön, oder? |
-| Station drei. Das Haus, der Hund, der erste Streit. Er entschuldigt sich zuerst. | Natürlich, oder? |
-| Station vier. Er steigt aus. Sie hat nicht mal Hallo gesagt. | Warum nicht? |
-| Zu Hause kochen die Nudeln über. Sie gibt gerade ein Interview. | Wem? |
-| In deinem Kopf hast du ihm alles gesagt. Er wartet noch auf den ersten Satz. | Wie fängt er an? |
-| In der Schule stand im Zeugnis: Sie träumt. Keiner fragte, wovon. | Oder wovor? |
-| Das ist Flucht in Tagträume. Da sagt nämlich keiner Nein. | Und hier draußen? |
-| Eigentlich fehlt dir kein anderes Leben. Dir fehlt ein Hallo. | Wie schwer kann das sein? |
-| Was machst du im Kopf jeden Tag und draußen nie? | Morgen, Station eins? |
-
-### 190 Bildunterschrift
-Sie hat ihn geheiratet. Zwei Kinder. Er sitzt ihr nur im Bus gegenüber.
-Im Kopf sagt keiner Nein.
-
-Was machst du im Kopf jeden Tag und draußen nie?
-
-#eigentlich #psychologie #tagträume #mut #verliebt
-
-## 191 Ab Montag
-
-Säule 6. Song: Skins. Quelle/Art: erfunden
-
-- Szene: Ein Mann fängt jeden Montag ein neues Leben an, und irgendwann gibt es keinen Montag mehr.
-- Widerspruch: Er hat zweitausend Mal angefangen und nie begonnen.
-- Falsche Erklärung: Er braucht nur den richtigen Moment.
-- Verborgene Wahrheit: Morgen ist ein Ort, an dem man nie ankommt.
-- Alltagsspiegel: Der Anruf beim Bruder. Das Baumhaus, das Papa versprochen hat.
-- Endfrage ruft ab: Etwas, das man am Montag anfangen wollte.
-
-**Hooks** (Bild, Widerspruch, Betroffenheit, Warum-Frage, Kürze)
-
-**1. Zweitausend Mal fing er am Montag ein neues Leben an. Heute ist Sonntag. (Zahl; 5+5+4+5+4=23)**
-2. Die Laufschuhe sind neu. Die Sohlen bröseln. (Kleine; 4+4+4+4+4=20)
-3. Er hat nicht aufgegeben. Er hat nie angefangen. (Falsch; 4+3+4+4+4=19)
-4. Er hat große Pläne für morgen. Morgen auch. (Widerspruch; 4+4+3+4+3=18)
-5. Noch heute. Ab morgen aber wirklich. (Ertappt; 4+3+4+4+4=19)
-6. Er streicht den Montag durch. Und malt einen neuen. (Heimlich; 3+4+4+3+4=18)
-7. Was machst du eigentlich so? Ab Montag viel. (Fremd; 3+3+4+4+3=17)
-8. Achtunddreißig Jahre. Ein Tag fehlt immer. (Zahl; 4+4+3+3+4=18)
-9. Er stellt den Wecker auf sechs. Und wacht mit siebzig auf. (Kleine; 4+3+3+4+3=17)
-10. Montag kommt jede Woche. Er nie. (Widerspruch; 3+3+4+3+4=17)
-
-| Satz | Öffnet |
-|---|---|
-| Zweitausend Mal fing er am Montag ein neues Leben an. Heute ist Sonntag. | Und morgen? |
-| Der erste Montag. Laufschuhe, neuer Kalender, kein Zucker. Er freut sich richtig. | Wie lange? |
-| Am Dienstag regnet es. Er sagt: Dann eben nächsten Montag. | Und der? |
-| Der hundertste. Die Schuhe sind noch neu. Der Kalender ist der dritte. | Was steht drin? |
-| Der tausendste. Sein Bruder fragt nicht mehr. Er weiß die Antwort. | Welche Antwort? |
-| Der zweitausendste. Er zieht die Schuhe an. Die Sohlen bröseln einfach weg. | Wie alt ist er jetzt? |
-| Morgen sag ich ihr, dass ich sie liebe. Sie hat es von einem anderen gehört. | Wann war das? |
-| Papa hat ein Baumhaus versprochen. Nächsten Sommer. Du bist jetzt dreißig. | Steht der Baum noch? |
-| Man nennt es Aufschieben. Morgen ist nur heute, mit Ausrede. | Welche nehme ich? |
-| Eigentlich gibt es gar keinen Montag. Es gibt nur jetzt. | Und wenn ich schlecht anfange? |
-| Was fängst du seit Jahren am Montag an? | Geht auch heute Abend? |
-
-### 191 Bildunterschrift
-Zweitausend Mal fing er am Montag ein neues Leben an. Heute ist Sonntag.
-Morgen ist nur heute, mit Ausrede.
-
-Was fängst du seit Jahren am Montag an?
-
-#eigentlich #psychologie #aufschieben #montag #neuanfang
 
 ## 192 Hundert Entwürfe
 
@@ -4248,23 +2928,30 @@ Säule 6. Song: snowfall. Quelle/Art: erfunden
 
 | Satz | Öffnet |
 |---|---|
+| Das hast du nie gesagt. | Welchen Satz? |
 | Hundertmal hat sie den Satz gelöscht. Heute kommt seine Hochzeitseinladung. | Welchen Satz? |
 | Fünf Wörter: Ich glaube, ich mag dich. Sie tippt. Und löscht. | Warum löscht sie? |
 | Zu direkt, denkt sie. Sie schreibt: Na, alles gut? | Was antwortet er? |
-| Im Sommer tippt sie wieder. Um drei Uhr nachts. Vier Minuten lang. | Und dann? |
 | Auf der anderen Seite schaut er zu. Sie schreibt. Sie schreibt nicht mehr. | Was denkt er? |
 | Er wartet noch ein Jahr. Dann lernt er jemanden kennen. | Hat er es ihr je gesagt? |
-| Du hast dich nie beworben. Den Job macht jetzt einer, der schlechter ist. | Woher weißt du das? |
-| In der fünften Klasse hattest du einen Zettel in der Tasche. Ja, Nein, Vielleicht. | Hast du ihn gegeben? |
-| Das ist eine verpasste Chance. Sie tut anders weh als ein Nein. | Schlimmer? |
 | Eigentlich hast du ihn nicht verloren. Du hast nie gespielt. | Darf ich es jetzt noch sagen? |
-| Welche Nachricht liegt noch in deinen Entwürfen? | Was ist das Schlimmste, das passieren kann? |
+| Das ist eine verpasste Chance. Sie tut anders weh als ein Nein. | Schlimmer? |
+| Schickst du sie heute ab? Oder wartest du auf die Einladung? | Welche Seite bin ich? |
+
+Serie „Sätze, die du nie gesagt hast“, Teil 30. Ungesagter Satz: „Ich mag dich.“. Wahl: Ich schicke sie ab | Ich warte
+
+Kommentar zum Anpinnen: A oder B? Er hat gesehen, dass sie tippt. Hätte er fragen müssen?
 
 ### 192 Bildunterschrift
 Hundertmal hat sie den Satz gelöscht. Heute kommt seine Hochzeitseinladung.
 Er hat immer gesehen, dass sie schreibt.
 
-Welche Nachricht liegt noch in deinen Entwürfen?
+Schickst du sie heute ab? Oder wartest du auf die Einladung?
+Schreib A oder B:
+A: Ich schicke sie ab
+B: Ich warte
+
+Sätze, die du nie gesagt hast, Teil 30. Folge für Teil 31.
 
 #eigentlich #psychologie #liebe #verpasstechance #mut
 
@@ -4294,23 +2981,30 @@ Säule 6. Song: Resonace. Quelle/Art: erfunden
 
 | Satz | Öffnet |
 |---|---|
+| Das hast du nie gesagt. | Welchen Satz? |
 | Vierzig Jahre isst er vom kaputten Teller. Der gute ist für Gäste. | Wann kommen die? |
 | Zur Hochzeit bekommen sie ein Service. Zwölf Teller mit Goldrand. | Wer hat davon gegessen? |
 | Jahr drei. Freunde kommen spontan. Sie sagt: Nein, nicht die guten. | Für wen dann? |
-| Jahr zwanzig. Geburtstag. Es gibt Kuchen auf Papptellern. Zum Schonen. | Was schonen sie? |
 | Jahr neununddreißig. Sie ist nicht mehr da. Er deckt trotzdem für zwei. | Mit welchem Teller? |
 | Dann kommen Gäste. Mit Kisten. Einer sagt: Fünf Euro für alles. | Wo ist er? |
-| Sie hat ihr schönstes Parfum nie benutzt. Für einen besonderen Tag, sagt sie dir. | War heute keiner? |
-| Dein Sonntagskleid durftest du nicht dreckig machen. Dann war es zu klein. | Wie oft hattest du es an? |
-| Das ist Aufschieben. Man wartet auf einen besonderen Tag und nennt den Rest Alltag. | Und was ist heute? |
 | Eigentlich bist du selbst der Gast, auf den du wartest. | Darf ich mich einladen? |
-| Was steht bei dir im Schrank und wartet auf Besuch? | Hole ich es heute raus? |
+| Das ist Aufschieben. Man wartet auf einen besonderen Tag und nennt den Rest Alltag. | Und was ist heute? |
+| Nimmst du heute das gute Geschirr? Oder schonst du es für Fremde? | Welche Seite bin ich? |
+
+Serie „Sätze, die du nie gesagt hast“, Teil 20. Ungesagter Satz: „Heute nehmen wir die guten.“. Wahl: Heute das gute | Nur für Gäste
+
+Kommentar zum Anpinnen: A oder B? Was liegt bei dir zu Hause noch mit Preisschild im Schrank?
 
 ### 193 Bildunterschrift
 Vierzig Jahre isst er vom kaputten Teller. Der gute ist für Gäste.
 Du bist selbst der Gast, auf den du wartest.
 
-Was steht bei dir im Schrank und wartet auf Besuch?
+Nimmst du heute das gute Geschirr? Oder schonst du es für Fremde?
+Schreib A oder B:
+A: Heute das gute
+B: Nur für Gäste
+
+Sätze, die du nie gesagt hast, Teil 20. Folge für Teil 21.
 
 #eigentlich #psychologie #reue #lebejetzt #alltag
 
@@ -4340,299 +3034,29 @@ Säule 6. Song: snowfall. Quelle/Art: erfunden
 
 | Satz | Öffnet |
 |---|---|
+| Das hast du nie gesagt. | Welchen Satz? |
 | Elf verpasste Anrufe von Mama. Der letzte ist drei Jahre alt. | Warum ruft sie nicht mehr an? |
-| Dienstag, kurz nach fünf. Mama ruft an. Anna sitzt im Meeting. | Geht sie ran? |
-| Sie drückt weg und schreibt: Ich ruf dich später an. | Wann ist später? |
+| Mama ruft an. Anna drückt weg: Ich ruf dich später an. | Wann ist später? |
 | Mama hat Marmelade gekocht. Es steht schon ein Glas mit Annas Namen. | Holt sie es ab? |
-| Am Sonntag passt es nicht. Nächste Woche auch nicht. | Und die Woche danach? |
 | Der elfte Anruf dauert zwölf Sekunden. Sie wollte nur kurz ihre Stimme hören. | Hat Anna zurückgerufen? |
-| Er sagt: Mein Papa ist komisch am Telefon. Du sagst: Der wird schon. | Hat er noch mal angerufen? |
 | Früher standst du am Fenster und hast gewartet, dass sie heimkommt. | Wer wartet jetzt? |
-| Das ist Reue. Die einzige Rechnung, die man nicht mehr bezahlen kann. | Bei wem geht es noch? |
 | Eigentlich hattest du Zeit. Du dachtest nur, sie hat auch noch welche. | Und heute? |
-| Wen könntest du heute noch zurückrufen? | Gehe ich ran, wenn es klingelt? |
+| Das ist Reue. Die einzige Rechnung, die man nicht mehr bezahlen kann. | Bei wem geht es noch? |
+| Rufst du heute noch zurück? Oder schreibst du wieder: später? | Welche Seite bin ich? |
+
+Serie „Sätze, die du nie gesagt hast“, Teil 4. Ungesagter Satz: „Ich vermisse dich.“. Wahl: Ich rufe heute an | Ich schreibe: später
+
+Kommentar zum Anpinnen: A oder B? Wer heute noch anruft, schreibt hier: erledigt.
 
 ### 194 Bildunterschrift
 Elf verpasste Anrufe von Mama. Der letzte ist drei Jahre alt.
 Sie wollte nur kurz ihre Stimme hören.
 
-Wen könntest du heute noch zurückrufen?
+Rufst du heute noch zurück? Oder schreibst du wieder: später?
+Schreib A oder B:
+A: Ich rufe heute an
+B: Ich schreibe: später
+
+Sätze, die du nie gesagt hast, Teil 4. Folge für Teil 5.
 
 #eigentlich #psychologie #mama #reue #familie
-
-## 195 Der Stuhl vor der Wand
-
-Säule 1. Song: Skins. Quelle/Art: erfunden
-
-- Szene: Ein Mann hat hundert Pläne an der Wand und einen sehr bequemen Stuhl davor.
-- Widerspruch: Er kennt jeden Schritt und ist keinen gegangen.
-- Falsche Erklärung: Er bereitet sich gründlich vor.
-- Verborgene Wahrheit: Planen fühlt sich an wie Tun, nur ohne Risiko.
-- Alltagsspiegel: Das Paar mit der Hochzeitsmappe. Der Junge mit dem gezeichneten Floß.
-- Endfrage ruft ab: Ein Plan, der schon sehr lange fertig ist.
-
-**Hooks** (Bild, Widerspruch, Betroffenheit, Warum-Frage, Kürze)
-
-**1. Hundert Pläne hängen an seiner Wand. Am meisten benutzt ist der Stuhl. (Zahl; 5+5+4+5+4=23)**
-2. Er spitzt den Bleistift. Zum vierten Mal heute. (Kleine; 4+4+4+4+4=20)
-3. Er ist nicht unfertig. Er hat Angst, fertig zu sein. (Falsch; 4+3+4+4+4=19)
-4. Er weiß genau, wie es geht. Er weiß nur nicht, wie es ist. (Widerspruch; 4+4+3+4+3=18)
-5. Du hast dafür schon eine App runtergeladen. (Ertappt; 4+3+4+4+4=19)
-6. Der Stuhl hat eine Kuhle. Sie passt nur ihm. (Heimlich; 3+4+4+3+4=18)
-7. Wow, du hast ja echt viel vor. (Fremd; 3+3+4+4+3=17)
-8. Hundert Pläne. Null Blasen an den Händen. (Zahl; 4+4+3+3+4=18)
-9. Er kauft Reißzwecken. In drei Farben. (Kleine; 4+3+3+4+3=17)
-10. Der Junge nebenan hat keinen Plan. Und ein Baumhaus. (Widerspruch; 3+3+4+3+4=17)
-
-| Satz | Öffnet |
-|---|---|
-| Hundert Pläne hängen an seiner Wand. Am meisten benutzt ist der Stuhl. | Wann steht er auf? |
-| Plan eins: ein Café. Er malt das Schild. Es ist wunderschön. | Wo steht das Café? |
-| Plan zwanzig: ein Café mit Büchern. Er bestellt Stifte in sechs Farben. | Wozu sechs? |
-| Plan sechzig. Er hat jetzt eine Tabelle für seine Pläne. | Hilft die? |
-| Nebenan baut ein Kind ein Baumhaus. Schief. Ohne Plan. Es hält. | Was macht er? |
-| Er macht ein Foto davon. Und zeichnet einen Plan. | Meint er das ernst? |
-| Sie haben eine Mappe für die Hochzeit. Seit neun Jahren. Kein Datum. | Traut sich wer nicht? |
-| Mit zehn hast du ein Floß gezeichnet. Der Bach war hinter dem Haus. | Und das Floß? |
-| Das ist Vermeidung, die wie Vorbereitung aussieht. | Woran merke ich den Unterschied? |
-| Eigentlich bist du nicht unvorbereitet. Du hast Angst, dass es klein wird. | Und wenn es klein bleibt? |
-| Welcher Plan ist bei dir längst fertig? | Was wäre der hässlichste erste Schritt? |
-
-### 195 Bildunterschrift
-Hundert Pläne hängen an seiner Wand. Am meisten benutzt ist der Stuhl.
-Planen fühlt sich an wie Tun. Nur ohne Risiko.
-
-Welcher Plan ist bei dir längst fertig?
-
-#eigentlich #psychologie #aufschieben #anfangen #träume
-
-## 196 Nur Samstage
-
-Säule 6. Song: Skins_2. Quelle/Art: Rechnung: 52 Wochen mal 5 Werktage sind 260 Tage im Jahr; Geschichte erfunden
-
-- Szene: Eine Frau reißt jeden Montag fünf Tage aus dem Kalender und wirft sie weg.
-- Widerspruch: Sie lebt für das Wochenende und verliert den größten Teil ihres Lebens.
-- Falsche Erklärung: Montag bis Freitag muss man eben durch.
-- Verborgene Wahrheit: Auch ein Dienstag ist ein Tag von deinem Leben.
-- Alltagsspiegel: Das Paar, das nur am Samstag redet. Das Kind, für das jeder Tag Samstag war.
-- Endfrage ruft ab: Ein ganz normaler Tag, der später fehlt.
-
-**Hooks** (Bild, Widerspruch, Betroffenheit, Warum-Frage, Kürze)
-
-**1. Sie zählt nur Samstage. Die anderen Tage wirft sie weg. (Widerspruch; 5+5+4+5+4=23)**
-2. Zweihundertsechzig Tage im Jahr. Im Müll. (Zahl; 4+4+4+4+4=20)
-3. Sie lebt nicht für das Wochenende. Sie wartet. (Falsch; 4+3+4+4+4=19)
-4. Sie reißt den Dienstag ab. Er war noch gar nicht vorbei. (Kleine; 4+4+3+4+3=18)
-5. Bald ist Freitag. Das sagst du seit Montag. (Ertappt; 4+3+4+4+4=19)
-6. Am Sonntag um vier ist sie schon traurig. (Heimlich; 3+4+4+3+4=18)
-7. Nur noch dreimal schlafen! (Fremd; 3+3+4+4+3=17)
-8. Fünf von sieben. Jede Woche. (Zahl; 4+4+3+3+4=18)
-9. Der Dienstag war schön. Sie hat auf die Uhr geschaut. (Kleine; 4+3+3+4+3=17)
-10. Sie wünscht sich mehr Zeit. Und dass die Woche schnell vorbeigeht. (Widerspruch; 3+3+4+3+4=17)
-
-| Satz | Öffnet |
-|---|---|
-| Sie zählt nur Samstage. Die anderen Tage wirft sie weg. | Wie viele sind das? |
-| Montag. Sie sagt: Noch fünfmal schlafen. Und reißt ihn ab. | Was war am Montag? |
-| Dienstag. Jemand bringt ihr einen Kaffee mit. Einfach so. Weg damit. | Wer war das? |
-| Mittwoch. Abends ist der Himmel ganz rosa. Sie schaut auf die Uhr. | Hat sie es gesehen? |
-| Nach einem Jahr sind es zweihundertsechzig. Der Eimer ist voll. | Was liegt da drin? |
-| Und am Samstag? Da schläft sie. Sie ist so müde von der Woche. | Welcher Tag bleibt dann? |
-| Ihr redet am Wochenende, sagt ihr. Es sind achtundvierzig Stunden für alles. | Reicht das? |
-| Als Kind kanntest du die Wochentage nicht. Es war einfach immer heute. | Wann hast du sie gelernt? |
-| Das ist Leben im Wartezimmer. Und keiner ruft dich auf. | Worauf warte ich? |
-| Eigentlich ist der Dienstag genauso lang wie der Samstag. | Und genauso meiner? |
-| Was war heute schön, obwohl kein Samstag ist? | Hebe ich ihn auf? |
-
-### 196 Bildunterschrift
-Sie zählt nur Samstage. Die anderen Tage wirft sie weg.
-Fünf von sieben Tagen. Jede Woche.
-
-Was war heute schön, obwohl kein Samstag ist?
-
-#eigentlich #psychologie #wochenende #zeit #lebejetzt
-
-## 197 Speicher voll
-
-Säule 6. Song: two_faced. Quelle/Art: erfunden
-
-- Szene: Ein Mann hat vierzigtausend Fotos und kann sich an keinen einzigen Tag erinnern.
-- Widerspruch: Er war überall dabei, hinter der Kamera.
-- Falsche Erklärung: Er hält die schönsten Momente fest.
-- Verborgene Wahrheit: Der Beweis ist da, das Erlebnis fehlt.
-- Alltagsspiegel: Das Essen, das kalt wurde. Der erste Schritt der Tochter, durchs Display.
-- Endfrage ruft ab: Ein Moment, den man gefilmt statt gesehen hat.
-
-**Hooks** (Bild, Widerspruch, Betroffenheit, Warum-Frage, Kürze)
-
-**1. Vierzigtausend Fotos hat er gemacht. Er kann dir keinen Tag davon erzählen. (Zahl; 5+5+4+5+4=23)**
-2. Die Sonne geht unter. Er wischt über die Linse. (Kleine; 4+4+4+4+4=20)
-3. Er hält nichts fest. Er lässt es durchlaufen. (Falsch; 4+3+4+4+4=19)
-4. Er war überall. Auf keinem Bild. (Widerspruch; 4+4+3+4+3=18)
-5. Du hast das Konzert gefilmt. Und nie angeschaut. (Ertappt; 4+3+4+4+4=19)
-6. Er löscht Bilder. Um neue Bilder zu machen. (Heimlich; 3+4+4+3+4=18)
-7. Wie war es denn? Warte, ich zeig’s dir. (Fremd; 3+3+4+4+3=17)
-8. Vierzigtausend Bilder. Keins riecht nach Meer. (Zahl; 4+4+3+3+4=18)
-9. Das Essen wird kalt. Von oben sieht es toll aus. (Kleine; 4+3+3+4+3=17)
-10. Je mehr er festhält, desto weniger bleibt. (Widerspruch; 3+3+4+3+4=17)
-
-| Satz | Öffnet |
-|---|---|
-| Vierzigtausend Fotos hat er gemacht. Er kann dir keinen Tag davon erzählen. | Wo war er denn? |
-| Am Strand geht die Sonne unter. Alle schauen. Er sucht den besten Winkel. | Findet er ihn? |
-| Beim Konzert sieht er die Band. Klein. Auf seinem Handy. | Sie steht vor ihm? |
-| Seine Tochter läuft die ersten Schritte. Er filmt. Sie fällt. Er filmt. | Wer fängt sie auf? |
-| Dann steht da: Speicher voll. Er löscht hundert Bilder. Für hundert neue. | Welche hat er gelöscht? |
-| Jemand fragt: Wie roch es da? Er wischt. Und wischt. | Findet er es? |
-| Das Essen ist kalt. Aber von oben sieht es toll aus. Sie wartet mit der Gabel. | Darf sie jetzt? |
-| Oma hat von eurer Reise ein einziges Bild. Sie erzählt drei Stunden davon. | Wie geht das? |
-| Das ist fehlende Präsenz. Du sammelst Beweise statt Erinnerungen. | Beweise für wen? |
-| Eigentlich warst du auf jedem Bild dabei. Nur nicht in dem Moment. | Wo war ich? |
-| Welchen Moment hast du gefilmt, statt ihn zu erleben? | Was mache ich beim nächsten? |
-
-### 197 Bildunterschrift
-Vierzigtausend Fotos hat er gemacht. Er kann dir keinen Tag davon erzählen.
-Beweise sind keine Erinnerungen.
-
-Welchen Moment hast du gefilmt, statt ihn zu erleben?
-
-#eigentlich #psychologie #präsenz #handy #erinnerungen
-
-## 198 Noch nicht bereit
-
-Säule 5. Song: Skins. Quelle/Art: erfunden, Gleichnis
-
-- Szene: Eine Frau steht am Beckenrand und wartet, bis sie bereit ist, vierzig Jahre lang.
-- Widerspruch: Die Kinder springen, sie prüft noch die Temperatur.
-- Falsche Erklärung: Sie muss sich erst vorbereiten.
-- Verborgene Wahrheit: Bereit ist kein Gefühl, das vorher kommt.
-- Alltagsspiegel: Der Antrag, der noch ein Jahr warten soll. Das Mädchen auf dem Dreier.
-- Endfrage ruft ab: Ein Sprung, für den man sich noch nicht bereit fühlt.
-
-**Hooks** (Bild, Widerspruch, Betroffenheit, Warum-Frage, Kürze)
-
-**1. Vierzig Jahre steht sie am Beckenrand. Sie ist noch nicht bereit. (Zahl; 5+5+4+5+4=23)**
-2. Ihr großer Zeh war schon drin. Zweimal. (Kleine; 4+4+4+4+4=20)
-3. Sie bereitet sich nicht vor. Sie hält sich fest. (Falsch; 4+3+4+4+4=19)
-4. Sie hat drei Kurse gemacht. Und ist noch trocken. (Widerspruch; 4+4+3+4+3=18)
-5. Du wartest auf ein Gefühl, das erst danach kommt. (Ertappt; 4+3+4+4+4=19)
-6. Nachts springt sie. Im Traum. (Heimlich; 3+4+4+3+4=18)
-7. Lass dir ruhig Zeit, sagen alle. (Fremd; 3+3+4+4+3=17)
-8. Drei Schwimmkurse. Kein Tropfen. (Zahl; 4+4+3+3+4=18)
-9. Ein Kind springt. Mit Nase zu. (Kleine; 4+3+3+4+3=17)
-10. Alle anderen haben auch Angst. Aber sie sind nass. (Widerspruch; 3+3+4+3+4=17)
-
-| Satz | Öffnet |
-|---|---|
-| Vierzig Jahre steht sie am Beckenrand. Sie ist noch nicht bereit. | Bereit wofür? |
-| Mit zwanzig hält sie einen Zeh rein. Zu kalt. Vielleicht nächstes Jahr. | Ist es dann wärmer? |
-| Sie liest zwei Bücher übers Schwimmen. Und macht einen Trockenkurs. | Ist sie jetzt bereit? |
-| Ein Junge läuft an ihr vorbei. Nase zu. Augen zu. Platsch. | War der bereit? |
-| Ihre Freundin fragt aus dem Wasser: Worauf wartest du? | Ja, worauf? |
-| Mit sechzig sagt der Bademeister: Wir machen heute zu. Für immer. | Und jetzt? |
-| Er wartet mit dem Antrag. Erst mehr Geld. Erst die Wohnung. Erst sie. | Ist sie noch da? |
-| Du standst auf dem Dreier. Hinter dir die Schlange. Und dann die Treppe runter. | Weißt du noch, wie das war? |
-| Das ist Angst, als Vorbereitung verkleidet. | Wie sieht sie ohne aus? |
-| Eigentlich kommt bereit nie vorher. Bereit wird man im Wasser. | Wie kalt ist es wirklich? |
-| Worauf wartest du noch am Rand? | Nase zu? |
-
-### 198 Bildunterschrift
-Vierzig Jahre steht sie am Beckenrand. Sie ist noch nicht bereit.
-Bereit kommt nie vorher. Bereit wird man im Wasser.
-
-Worauf wartest du noch am Rand?
-
-#eigentlich #psychologie #mut #angst #anfangen
-
-## 199 Der leere Dienstag
-
-Säule 6. Song: Resonace. Quelle/Art: erfunden; einfache Alltagsbeobachtung, keine Studie genannt
-
-- Szene: Ein Mann feiert seinen vierzigsten Geburtstag und kann sich an keinen einzigen Dienstag erinnern.
-- Widerspruch: Er kennt jedes Jahr, aber keinen Tag.
-- Falsche Erklärung: Die Zeit rast eben.
-- Verborgene Wahrheit: Tage, die alle gleich sind, speichert der Kopf nicht einzeln.
-- Alltagsspiegel: Der Weg zur Arbeit, von dem man nichts mehr weiß. Der Sommer als Kind, der ewig war.
-- Endfrage ruft ab: Eine Autofahrt, an die man sich nicht erinnert.
-
-**Hooks** (Bild, Widerspruch, Betroffenheit, Warum-Frage, Kürze)
-
-**1. Er wird vierzig. Er sucht einen einzigen Dienstag und findet keinen. (Zahl; 5+5+4+5+4=23)**
-2. Er parkt das Auto. Er weiß nicht mehr, wie er hergefahren ist. (Kleine; 4+4+4+4+4=20)
-3. Die Zeit ist nicht schneller. Sie ist leerer. (Falsch; 4+3+4+4+4=19)
-4. Ein Sommer mit acht: ewig. Zehn Jahre Büro: weg. (Widerspruch; 4+4+3+4+3=18)
-5. Schon wieder Dezember. Das sagst du jedes Jahr. (Ertappt; 4+3+4+4+4=19)
-6. Er blättert im Kalender. Da steht nur: Zahnarzt. (Heimlich; 3+4+4+3+4=18)
-7. Und, was gibt’s Neues? Nichts. (Fremd; 3+3+4+4+3=17)
-8. Zweitausend Dienstage. Einer war schön. (Zahl; 4+4+3+3+4=18)
-9. Er bläst die Kerzen aus. Er zählt nach. (Kleine; 4+3+3+4+3=17)
-10. Er hat vierzig Jahre. Und elf Erinnerungen. (Widerspruch; 3+3+4+3+4=17)
-
-| Satz | Öffnet |
-|---|---|
-| Er wird vierzig. Er sucht einen einzigen Dienstag und findet keinen. | Wo sind die hin? |
-| Mit acht war ein Sommer endlos. Jeder Tag hatte einen Namen. | Welche Namen? |
-| Mit zwanzig ist es noch ein Jahr pro Jahr. Er weiß jede Party. | Und mit dreißig? |
-| Mit dreißig: aufstehen, Arbeit, Nudeln, Handy, Bett. Aufstehen, Arbeit, Nudeln. | Merkt er, dass es sich wiederholt? |
-| Er parkt vor der Firma. Er weiß nicht mehr, wie er hingekommen ist. | Wer ist gefahren? |
-| Dann ist er vierzig. Und die Kerzen sind schon fast unten. | Wie viele Dienstage waren das? |
-| Was habt ihr letzten Dienstag geredet? Du weißt es nicht. Sie schon. | Was hat sie gesagt? |
-| An den Frosch im Eimer erinnerst du dich noch genau. Das war ein Dienstag. | Warum gerade der? |
-| Das ist Zeitblindheit. Was immer gleich ist, hebt der Kopf nicht auf. | Wie mache ich einen Tag, der bleibt? |
-| Eigentlich rennt die Zeit nicht. Sie hat nur nichts zum Anhalten. | Woran könnte sie anhalten? |
-| Woran wirst du dich von heute noch erinnern? | Habe ich noch ein paar Stunden? |
-
-### 199 Bildunterschrift
-Er wird vierzig. Er sucht einen einzigen Dienstag und findet keinen.
-Die Zeit ist nicht schneller. Sie ist nur leerer.
-
-Woran wirst du dich von heute noch erinnern?
-
-#eigentlich #psychologie #zeit #älterwerden #erinnerungen
-
-## 200 Die letzte Frage
-
-Säule 2. Song: snowfall. Quelle/Art: erfunden
-
-- Szene: Eine alte Frau bekommt am Ende ihres Lebens drei Kisten und schaut in zwei davon gar nicht rein.
-- Widerspruch: Alles, wofür sie gearbeitet hat, bleibt zu.
-- Falsche Erklärung: Am Ende zählt, was man geschafft hat.
-- Verborgene Wahrheit: Am Ende fragt sie nur nach Namen.
-- Alltagsspiegel: Der Mann, der lieber recht behielt. Das Kind, das nur wollte, dass jemand guckt.
-- Endfrage ruft ab: Ein Name, der einem als Erstes einfällt.
-
-**Hooks** (Bild, Widerspruch, Betroffenheit, Warum-Frage, Kürze)
-
-**1. Am letzten Tag stellt man ihr drei Kisten hin. Zwei will sie nicht öffnen. (Widerspruch; 5+5+4+5+4=23)**
-2. Drei Kisten. Ein Leben. Eine Frage. (Zahl; 4+4+4+4+4=20)
-3. Sie fragt nicht, was sie geschafft hat. (Falsch; 4+3+4+4+4=19)
-4. Sie schiebt den Pokal weg. Und nimmt die Serviette. (Kleine; 4+4+3+4+3=18)
-5. Du weißt schon, welcher Name dir zuerst einfällt. (Ertappt; 4+3+4+4+4=19)
-6. In der dritten Kiste liegt nur eine Kinokarte. (Heimlich; 3+4+4+3+4=18)
-7. Wollen Sie denn nicht Ihre Urkunden sehen? (Fremd; 3+3+4+4+3=17)
-8. Siebzig Jahre Arbeit. Null Fragen danach. (Zahl; 4+4+3+3+4=18)
-9. Ihre Hand sucht etwas auf der Decke. Eine andere Hand. (Kleine; 4+3+3+4+3=17)
-10. Die schwerste Kiste ist leer. Die leichteste ist voll. (Widerspruch; 3+3+4+3+4=17)
-
-| Satz | Öffnet |
-|---|---|
-| Am letzten Tag stellt man ihr drei Kisten hin. Zwei will sie nicht öffnen. | Was ist da drin? |
-| Kiste eins ist schwer. Pokale, Urkunden, ein Bild mit dem Minister. | Freut sie sich? |
-| Sie sagt: Stell das ruhig weg. Dafür habe ich viele Abende verpasst. | Wessen Abende? |
-| Kiste zwei: das Sparbuch, der Schlüssel vom Haus, die gute Uhr. | Und die? |
-| Sie nickt nur. Die passt auf niemanden auf, wenn ich weg bin. | Was will sie dann? |
-| Kiste drei ist fast leer. Eine Kinokarte. Eine Serviette. Ein Kinderzahn. | Von wem? |
-| Sie nimmt die Karte und fragt: War er da? Hat er noch gelacht? | Wer ist er? |
-| Ihr streitet seit Tagen, wer recht hat. Es ging um den Müll. | Kommt das in eine Kiste? |
-| Und als Kind wolltest du keinen Pokal. Du wolltest nur, dass jemand guckt. | Wer hat geguckt? |
-| Das ist Sinn. Er steht auf keinem Konto. Er sitzt neben dir. | Wer sitzt da gerade? |
-| Eigentlich fragt am Ende keiner, was du geschafft hast. Nur, wer da war. | Bei wem war ich da? |
-| Welcher Name fällt dir jetzt gerade ein? | Weiß die Person das? |
-
-### 200 Bildunterschrift
-Am letzten Tag stellt man ihr drei Kisten hin. Zwei will sie nicht öffnen.
-Am Ende fragt keiner, was du geschafft hast. Nur, wer da war.
-
-Welcher Name fällt dir jetzt gerade ein?
-
-#eigentlich #psychologie #sinn #liebe #familie

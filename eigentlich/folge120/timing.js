@@ -1,1 +1,731 @@
-window.TIMING={"total": 51.29000000000007, "segments": [{"id": "h1", "scene": 0, "text": "Papa hat ihm nichts vererbt. Außer sein Schweigen.", "start": 0.1, "end": 3.545, "words": [["Papa", 0.1, 0.41], ["hat", 0.41, 0.665], ["ihm", 0.665, 0.92], ["nichts", 0.92, 1.34], ["vererbt.", 1.34, 1.87], ["Außer", 2.05, 2.415], ["sein", 2.415, 2.725], ["Schweigen.", 2.725, 3.365]]}, {"id": "a1", "scene": 1, "text": "Früher ging Papa bei Streit aus dem Zimmer. Immer mit der Jacke.", "start": 4.265, "end": 8.62, "words": [["Früher", 4.265, 4.685], ["ging", 4.685, 4.995], ["Papa", 4.995, 5.305], ["bei", 5.305, 5.56], ["Streit", 5.56, 5.98], ["aus", 5.98, 6.235], ["dem", 6.235, 6.49], ["Zimmer.", 6.49, 6.965], ["Immer", 7.145, 7.51], ["mit", 7.51, 7.765], ["der", 7.765, 8.02], ["Jacke.", 8.02, 8.44]]}, {"id": "b1", "scene": 2, "text": "Jan schwor sich damals: So werde ich nie.", "start": 9.19, "end": 11.96, "words": [["Jan", 9.19, 9.445], ["schwor", 9.445, 9.865], ["sich", 9.865, 10.175], ["damals:", 10.175, 10.65], ["So", 10.65, 10.85], ["werde", 10.85, 11.215], ["ich", 11.215, 11.47], ["nie.", 11.47, 11.78]]}, {"id": "b2", "scene": 2, "text": "Mit dreißig streitet er mit Nina. Er sagt kein Wort.", "start": 12.530000000000001, "end": 16.155, "words": [["Mit", 12.53, 12.785], ["dreißig", 12.785, 13.26], ["streitet", 13.26, 13.79], ["er", 13.79, 13.99], ["mit", 13.99, 14.245], ["Nina.", 14.245, 14.61], ["Er", 14.79, 14.99], ["sagt", 14.99, 15.3], ["kein", 15.3, 15.61], ["Wort.", 15.61, 15.975]]}, {"id": "b3", "scene": 2, "text": "Er greift zur Jacke.", "start": 16.875, "end": 18.35, "words": [["Er", 16.875, 17.075], ["greift", 17.075, 17.495], ["zur", 17.495, 17.75], ["Jacke.", 17.75, 18.17]]}, {"id": "b4", "scene": 2, "text": "Im Spiegel im Flur sieht er kurz seinen Vater.", "start": 19.17, "end": 22.25, "words": [["Im", 19.17, 19.37], ["Spiegel", 19.37, 19.845], ["im", 19.845, 20.045], ["Flur", 20.045, 20.355], ["sieht", 20.355, 20.72], ["er", 20.72, 20.92], ["kurz", 20.92, 21.23], ["seinen", 21.23, 21.65], ["Vater.", 21.65, 22.07]]}, {"id": "b5", "scene": 2, "text": "Hinter ihm steht seine Tochter. Sie ist vier. Sie hat ihre Jacke an.", "start": 23.17, "end": 27.95999999999999, "words": [["Hinter", 23.17, 23.59], ["ihm", 23.59, 23.845], ["steht", 23.845, 24.21], ["seine", 24.21, 24.575], ["Tochter.", 24.575, 25.105], ["Sie", 25.285, 25.54], ["ist", 25.54, 25.795], ["vier.", 25.795, 26.16], ["Sie", 26.34, 26.595], ["hat", 26.595, 26.85], ["ihre", 26.85, 27.16], ["Jacke", 27.16, 27.525], ["an.", 27.525, 27.78]]}, {"id": "d1", "scene": 3, "text": "In der Schule sagt sie bei Streit kein Wort. Sie geht einfach.", "start": 28.87999999999999, "end": 33.12499999999999, "words": [["In", 28.88, 29.08], ["der", 29.08, 29.335], ["Schule", 29.335, 29.755], ["sagt", 29.755, 30.065], ["sie", 30.065, 30.32], ["bei", 30.32, 30.575], ["Streit", 30.575, 30.995], ["kein", 30.995, 31.305], ["Wort.", 31.305, 31.67], ["Sie", 31.85, 32.105], ["geht", 32.105, 32.415], ["einfach.", 32.415, 32.945]]}, {"id": "d2", "scene": 3, "text": "Du hörst dich reden. Und auf einmal klingst du wie deine Mutter.", "start": 33.69499999999999, "end": 38.05000000000002, "words": [["Du", 33.695, 33.895], ["hörst", 33.895, 34.26], ["dich", 34.26, 34.57], ["reden.", 34.57, 34.99], ["Und", 35.17, 35.425], ["auf", 35.425, 35.68], ["einmal", 35.68, 36.1], ["klingst", 36.1, 36.575], ["du", 36.575, 36.775], ["wie", 36.775, 37.03], ["deine", 37.03, 37.395], ["Mutter.", 37.395, 37.87]]}, {"id": "g1", "scene": 4, "text": "Das ist Weitergabe. Dieses Erbe braucht kein Testament.", "start": 38.62000000000002, "end": 42.34000000000003, "words": [["Das", 38.62, 38.875], ["ist", 38.875, 39.13], ["Weitergabe.", 39.13, 39.825], ["Dieses", 40.005, 40.425], ["Erbe", 40.425, 40.735], ["braucht", 40.735, 41.21], ["kein", 41.21, 41.52], ["Testament.", 41.52, 42.16]]}, {"id": "e1", "scene": 5, "text": "Eigentlich bist du nicht wie er. Du hast nur nie etwas anderes gesehen.", "start": 43.06000000000003, "end": 47.83500000000006, "words": [["Eigentlich", 43.06, 43.7], ["bist", 43.7, 44.01], ["du", 44.01, 44.21], ["nicht", 44.21, 44.575], ["wie", 44.575, 44.83], ["er.", 44.83, 45.085], ["Du", 45.265, 45.465], ["hast", 45.465, 45.775], ["nur", 45.775, 46.03], ["nie", 46.03, 46.285], ["etwas", 46.285, 46.65], ["anderes", 46.65, 47.125], ["gesehen.", 47.125, 47.655]]}, {"id": "k1", "scene": 6, "text": "Welches Erbe endet bei dir?", "start": 48.55500000000006, "end": 50.27000000000007, "words": [["Welches", 48.555, 49.03], ["Erbe", 49.03, 49.34], ["endet", 49.34, 49.705], ["bei", 49.705, 49.96], ["dir?", 49.96, 50.27]]}]};
+window.TIMING={
+ "total": 47.435,
+ "segments": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "cap": "Papa hat ihm nichts vererbt. Außer sein Schweigen.",
+   "say": "Papa hat ihm nichts vererbt. Außer sein Schweigen.",
+   "score": 1.0,
+   "asr": "Papa hat ihm nichts vererbt, außer sein Schweigen.",
+   "emph": [],
+   "start": 0.12,
+   "end": 3.204,
+   "words": [
+    [
+     "Papa",
+     0.12,
+     0.473
+    ],
+    [
+     "hat",
+     0.51,
+     0.67
+    ],
+    [
+     "ihm",
+     0.67,
+     0.83
+    ],
+    [
+     "nichts",
+     0.83,
+     1.06
+    ],
+    [
+     "vererbt.",
+     1.15,
+     1.7
+    ],
+    [
+     "Außer",
+     1.87,
+     2.3
+    ],
+    [
+     "sein",
+     2.35,
+     2.59
+    ],
+    [
+     "Schweigen.",
+     2.59,
+     3.204
+    ]
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "cap": "Früher ging Papa bei Streit aus dem Zimmer. Immer mit der Jacke.",
+   "say": "Früher ging Papa bei Streit aus dem Zimmer. Immer mit der Jacke.",
+   "score": 1.0,
+   "asr": "Früher ging Papa bei Streit aus dem Zimmer, immer mit der Jacke.",
+   "emph": [],
+   "start": 4.004,
+   "end": 7.667,
+   "words": [
+    [
+     "Früher",
+     4.004,
+     4.314
+    ],
+    [
+     "ging",
+     4.314,
+     4.634
+    ],
+    [
+     "Papa",
+     4.634,
+     5.051
+    ],
+    [
+     "bei",
+     5.114,
+     5.274
+    ],
+    [
+     "Streit",
+     5.274,
+     5.744
+    ],
+    [
+     "aus",
+     5.754,
+     5.914
+    ],
+    [
+     "dem",
+     5.914,
+     6.074
+    ],
+    [
+     "Zimmer.",
+     6.074,
+     6.491
+    ],
+    [
+     "Immer",
+     6.634,
+     6.874
+    ],
+    [
+     "mit",
+     6.874,
+     7.034
+    ],
+    [
+     "der",
+     7.034,
+     7.194
+    ],
+    [
+     "Jacke.",
+     7.194,
+     7.664
+    ]
+   ]
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "cap": "Jan schwor sich damals: So werde ich nie.",
+   "say": "Jan schwor sich damals: So werde ich nie.",
+   "score": 1.0,
+   "asr": "Jan schwor sich damals, so werde ich nie.",
+   "emph": [],
+   "start": 8.317,
+   "end": 11.169,
+   "words": [
+    [
+     "Jan",
+     8.317,
+     8.577
+    ],
+    [
+     "schwor",
+     8.627,
+     9.07
+    ],
+    [
+     "sich",
+     9.107,
+     9.267
+    ],
+    [
+     "damals:",
+     9.267,
+     9.684
+    ],
+    [
+     "So",
+     9.987,
+     10.217
+    ],
+    [
+     "werde",
+     10.307,
+     10.617
+    ],
+    [
+     "ich",
+     10.627,
+     10.857
+    ],
+    [
+     "nie.",
+     10.867,
+     11.15
+    ]
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "cap": "Mit dreißig streitet er mit Nina. Er sagt kein Wort.",
+   "say": "Mit dreißig streitet er mit Nina. Er sagt kein Wort.",
+   "score": 1.0,
+   "asr": "Mit 30 streitet er mit Nina, er sagt kein Wort.",
+   "emph": [],
+   "start": 11.619,
+   "end": 14.832,
+   "words": [
+    [
+     "Mit",
+     11.619,
+     11.679
+    ],
+    [
+     "dreißig",
+     11.849,
+     12.039
+    ],
+    [
+     "streitet",
+     12.329,
+     12.809
+    ],
+    [
+     "er",
+     12.809,
+     12.889
+    ],
+    [
+     "mit",
+     12.889,
+     13.049
+    ],
+    [
+     "Nina.",
+     13.049,
+     13.519
+    ],
+    [
+     "Er",
+     13.689,
+     13.839
+    ],
+    [
+     "sagt",
+     13.849,
+     14.079
+    ],
+    [
+     "kein",
+     14.169,
+     14.399
+    ],
+    [
+     "Wort.",
+     14.409,
+     14.832
+    ]
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "cap": "Er greift zur Jacke.",
+   "say": "Er greift zur Jacke.",
+   "score": 1.0,
+   "asr": "Er greift zur Jacke.",
+   "emph": [],
+   "start": 15.432,
+   "end": 16.632,
+   "words": [
+    [
+     "Er",
+     15.432,
+     15.492
+    ],
+    [
+     "greift",
+     15.502,
+     15.972
+    ],
+    [
+     "zur",
+     15.982,
+     16.212
+    ],
+    [
+     "Jacke.",
+     16.222,
+     16.633
+    ]
+   ]
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "cap": "Im Spiegel im Flur sieht er kurz seinen Vater.",
+   "say": "Im Spiegel im Flur sieht er kurz seinen Vater.",
+   "score": 1.0,
+   "asr": "Im Spiegel im Flur sieht er kurz seinen Vater.",
+   "emph": [],
+   "start": 17.332,
+   "end": 20.12,
+   "words": [
+    [
+     "Im",
+     17.332,
+     17.392
+    ],
+    [
+     "Spiegel",
+     17.482,
+     18.042
+    ],
+    [
+     "im",
+     18.042,
+     18.192
+    ],
+    [
+     "Flur",
+     18.202,
+     18.592
+    ],
+    [
+     "sieht",
+     18.682,
+     18.912
+    ],
+    [
+     "er",
+     18.922,
+     19.072
+    ],
+    [
+     "kurz",
+     19.082,
+     19.312
+    ],
+    [
+     "seinen",
+     19.402,
+     19.722
+    ],
+    [
+     "Vater.",
+     19.722,
+     20.119
+    ]
+   ]
+  },
+  {
+   "id": "b5",
+   "scene": 2,
+   "cap": "Hinter ihm steht seine Tochter. Sie ist vier. Sie hat ihre Jacke an.",
+   "say": "Hinter ihm steht seine Tochter. Sie ist vier. Sie hat ihre Jacke an.",
+   "score": 1.0,
+   "asr": "Hinter ihm steht seine Tochter, sie ist vier, sie hat ihre Jacke an.",
+   "emph": [],
+   "start": 20.92,
+   "end": 24.958,
+   "words": [
+    [
+     "Hinter",
+     20.92,
+     21.31
+    ],
+    [
+     "ihm",
+     21.31,
+     21.54
+    ],
+    [
+     "steht",
+     21.55,
+     21.86
+    ],
+    [
+     "seine",
+     21.87,
+     22.11
+    ],
+    [
+     "Tochter.",
+     22.11,
+     22.548
+    ],
+    [
+     "Sie",
+     22.75,
+     22.91
+    ],
+    [
+     "ist",
+     22.91,
+     23.14
+    ],
+    [
+     "vier.",
+     23.15,
+     23.46
+    ],
+    [
+     "Sie",
+     23.63,
+     23.86
+    ],
+    [
+     "hat",
+     23.87,
+     24.03
+    ],
+    [
+     "ihre",
+     24.03,
+     24.27
+    ],
+    [
+     "Jacke",
+     24.27,
+     24.74
+    ],
+    [
+     "an.",
+     24.75,
+     24.94
+    ]
+   ]
+  },
+  {
+   "id": "d1",
+   "scene": 3,
+   "cap": "In der Schule sagt sie bei Streit kein Wort. Sie geht einfach.",
+   "say": "In der Schule sagt sie bei Streit kein Wort. Sie geht einfach.",
+   "score": 1.0,
+   "asr": "In der Schule sagt sie bei Streit kein Wort, sie geht einfach.",
+   "emph": [],
+   "start": 25.958,
+   "end": 29.135,
+   "words": [
+    [
+     "In",
+     25.958,
+     26.018
+    ],
+    [
+     "der",
+     25.998,
+     26.178
+    ],
+    [
+     "Schule",
+     26.188,
+     26.508
+    ],
+    [
+     "sagt",
+     26.508,
+     26.738
+    ],
+    [
+     "sie",
+     26.828,
+     26.988
+    ],
+    [
+     "bei",
+     26.988,
+     27.148
+    ],
+    [
+     "Streit",
+     27.148,
+     27.538
+    ],
+    [
+     "kein",
+     27.548,
+     27.788
+    ],
+    [
+     "Wort.",
+     27.788,
+     28.125
+    ],
+    [
+     "Sie",
+     28.268,
+     28.428
+    ],
+    [
+     "geht",
+     28.428,
+     28.778
+    ],
+    [
+     "einfach.",
+     28.828,
+     29.135
+    ]
+   ]
+  },
+  {
+   "id": "d2",
+   "scene": 3,
+   "cap": "Du hörst dich reden. Und auf einmal klingst du wie deine Mutter.",
+   "say": "Du hörst dich reden. Und auf einmal klingst du wie deine Mutter.",
+   "score": 1.0,
+   "asr": "Du hörst dich reden und auf einmal klingst du wie deine Mutter.",
+   "emph": [],
+   "start": 29.585,
+   "end": 32.998,
+   "words": [
+    [
+     "Du",
+     29.585,
+     29.645
+    ],
+    [
+     "hörst",
+     29.655,
+     30.135
+    ],
+    [
+     "dich",
+     30.135,
+     30.375
+    ],
+    [
+     "reden.",
+     30.375,
+     30.818
+    ],
+    [
+     "Und",
+     30.855,
+     31.085
+    ],
+    [
+     "auf",
+     31.095,
+     31.255
+    ],
+    [
+     "einmal",
+     31.255,
+     31.575
+    ],
+    [
+     "klingst",
+     31.575,
+     32.055
+    ],
+    [
+     "du",
+     32.055,
+     32.205
+    ],
+    [
+     "wie",
+     32.215,
+     32.375
+    ],
+    [
+     "deine",
+     32.375,
+     32.615
+    ],
+    [
+     "Mutter.",
+     32.615,
+     32.997
+    ]
+   ]
+  },
+  {
+   "id": "g1",
+   "scene": 4,
+   "cap": "Das ist Weitergabe. Dieses Erbe braucht kein Testament.",
+   "say": "Das ist Weitergabe. Dieses Erbe braucht kein Testament.",
+   "score": 1.0,
+   "asr": "Das ist Weitergabe. Dieses Erbe braucht kein Testament.",
+   "emph": [],
+   "start": 33.648,
+   "end": 37.631,
+   "words": [
+    [
+     "Das",
+     33.648,
+     33.841
+    ],
+    [
+     "ist",
+     33.958,
+     34.241
+    ],
+    [
+     "Weitergabe.",
+     34.278,
+     35.095
+    ],
+    [
+     "Dieses",
+     35.318,
+     35.668
+    ],
+    [
+     "Erbe",
+     35.718,
+     36.148
+    ],
+    [
+     "braucht",
+     36.198,
+     36.598
+    ],
+    [
+     "kein",
+     36.598,
+     36.908
+    ],
+    [
+     "Testament.",
+     36.918,
+     37.631
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 5,
+   "cap": "Eigentlich bist du nicht wie er. Du hast nur nie etwas anderes gesehen.",
+   "say": "Eigentlich bist du nicht wie er. Du hast nur nie etwas anderes gesehen.",
+   "score": 1.0,
+   "asr": "Eigentlich bist du nicht wie er, du hast nur nie etwas anderes gesehen.",
+   "emph": [],
+   "start": 38.431,
+   "end": 42.128,
+   "words": [
+    [
+     "Eigentlich",
+     38.431,
+     38.901
+    ],
+    [
+     "bist",
+     38.901,
+     39.221
+    ],
+    [
+     "du",
+     39.221,
+     39.371
+    ],
+    [
+     "nicht",
+     39.381,
+     39.541
+    ],
+    [
+     "wie",
+     39.541,
+     39.771
+    ],
+    [
+     "er.",
+     39.781,
+     39.971
+    ],
+    [
+     "Du",
+     40.181,
+     40.331
+    ],
+    [
+     "hast",
+     40.341,
+     40.581
+    ],
+    [
+     "nur",
+     40.581,
+     40.741
+    ],
+    [
+     "nie",
+     40.741,
+     40.971
+    ],
+    [
+     "etwas",
+     40.981,
+     41.301
+    ],
+    [
+     "anderes",
+     41.301,
+     41.691
+    ],
+    [
+     "gesehen.",
+     41.701,
+     42.128
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "scene": 6,
+   "cap": "Welches Erbe endet bei dir?",
+   "say": "Welches Erbe endet bei dir?",
+   "score": 1.0,
+   "asr": "Welches Erbe endet bei dir?",
+   "emph": [],
+   "start": 42.928,
+   "end": 44.835,
+   "words": [
+    [
+     "Welches",
+     42.928,
+     43.478
+    ],
+    [
+     "Erbe",
+     43.478,
+     43.908
+    ],
+    [
+     "endet",
+     43.958,
+     44.348
+    ],
+    [
+     "bei",
+     44.358,
+     44.588
+    ],
+    [
+     "dir?",
+     44.598,
+     44.836
+    ]
+   ]
+  }
+ ]
+};

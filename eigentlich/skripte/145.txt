@@ -1,4 +1,8 @@
 # 145 | Beweise | Beweise | two_faced | 2
+T 31
+U Dann zeig mir deins.
+O Er kriegt meins | Ich frage nach seinem
+P A oder B? Sollten Paare ihre Passwörter kennen, ja oder nein?
 S Sie muss jeden Tag beweisen, dass sie treu ist, und er löscht seine Chats.
 W Die Ehrliche wird kontrolliert, der Kontrolleur versteckt etwas.
 F Er wurde früher mal betrogen.
@@ -6,6 +10,7 @@ V Er traut ihr genau das zu, was er selbst tut.
 A Das Foto aus dem Supermarkt. Der Vater, der ihre Tasche durchsuchte.
 E Ein Mensch, dem man ständig etwas beweisen muss.
 Q erfunden; Hilfsnummer in der Bildunterschrift
+Z % Beweis~e||160
 55454 Widerspruch Er liest alle ihre Nachrichten. Seine löscht er jeden Abend.
 44444 Zahl Dreißig Beweise von ihr. Null von ihm.
 43444 Falsch Er ist nicht eifersüchtig. Er kennt sich selbst.
@@ -16,7 +21,6 @@ Q erfunden; Hilfsnummer in der Bildunterschrift
 44334 Zahl Standort an. Seiner ist aus.
 43343 Kleine Sein Handy vibriert. Er dreht es um.
 33434 Widerspruch Sie ist treu. Und fühlt sich schuldig.
-Z % Beweis~e||160
 h1 Er liest alle ihre Nachrichten. Seine löscht er jeden Abend. ~.5 >> Was steht da drin?
 = nacht | tom 420 ernst handy | handygross 790 1150 .8 0/Chats @5 | | loeschen@7
 a1 Am Anfang will er nur ihren Standort. Weil er sich Sorgen macht. >> Klingt doch süß?
@@ -25,19 +29,14 @@ b1 Dann ein Foto aus dem Supermarkt. Mit Uhrzeit. >> Wofür die Uhrzeit?
 = blau | lea 330 sorge handy hoch | tasche 700 1560 1; uhr 760 640 .8 17:42 | | z=5 klirr@2
 b2 Dann ihr Passwort. Wer nichts zu verbergen hat, sagt er. >> Hat sie etwas zu verbergen?
 = abend | tom 820 um streng vor; lea 280 traurig handy | | 760 Zeig_her!@7 | z=12
-b3 Sie löscht den Chat mit ihrem Cousin. Da war nichts. ~.6 >> Warum löscht sie ihn dann?
-= nacht | lea 330 sorge handy sitzt | wort 780 760 .5 Chat_gelöscht @2 | | z=30 loeschen@1
 b4 Dann vibriert sein Handy. Er dreht es ganz schnell um. ~.8 >> Wer schreibt ihm da?
 = abend | tom 780 um sorge tief; lea 260 ernst | tisch 560 1560; handygross 480 1210 .12 | | z vibrieren@1 stille@e
 d1 Ihr Vater hat früher ihre Schultasche durchsucht. Sie hielt das für Liebe. >> War es das?
 = warm | papa 700 um streng tief n14; kindlea 260 traurig | tasche 480 1560 1.1
-d2 Und der Chef will wissen, warum sie elf Minuten weg war. >> Was haben die gemeinsam?
-= blau | chef 820 um streng hueft; lea 280 sorge | wanduhr 550 600 .9 11 | 760 Elf_Minuten?@6
-g1 Das ist Doppelmoral. Die Regeln gelten nur für einen. ~.5 >> Und wovor hat er Angst?
-= grau | tom 760 um ernst; lea 300 ernst handy | | | begriff=DOPPELMORAL@2
 e1 Eigentlich misstraut er nicht dir. Er weiß nur, wie leicht es geht. ~.6 >> Woher weiß er das?
 = nacht | tom 330 ernst | spiegel 780 1560 1.1; gesicht 780 1080 1 tom laecheln
-k1 Wem beweist du jeden Tag etwas, das er dir nie zeigen würde? ~.8 >> Muss ich das?
+g1 Das ist Doppelmoral. Die Regeln gelten nur für einen. ~.5 >> Und wovor hat er Angst?
+= grau | tom 760 um ernst; lea 300 ernst handy | | | begriff=DOPPELMORAL@2
+k1 Gibst du ihm dein Passwort? Oder fragst du nach seinem? ~.8 >> Welche Seite bin ich?
 = warm | lea 420 ernst haengt | tischlein 780 1560; handygross 780 1130 .35 aus
-C Er liest alle ihre Nachrichten. Seine löscht er jeden Abend.
-C Wer ständig Beweise will, kennt vielleicht den Täter.\n\nWem beweist du jeden Tag etwas?\n\nWenn du das gerade erlebst: Hilfetelefon Gewalt gegen Frauen, 116 016. Kostenlos, anonym, rund um die Uhr.\n\n#eigentlich #psychologie #eifersucht #kontrolle #redflags
+C Er liest alle ihre Nachrichten. Seine löscht er jeden Abend.\nWer ständig Beweise will, kennt vielleicht den Täter.\n\nGibst du ihm dein Passwort? Oder fragst du nach seinem?\nSchreib A oder B:\nA: Er kriegt meins\nB: Ich frage nach seinem\n\nSätze, die du nie gesagt hast, Teil 31. Folge für Teil 32.\n\n#eigentlich #psychologie #eifersucht #kontrolle #redflags

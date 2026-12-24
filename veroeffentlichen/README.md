@@ -47,8 +47,11 @@ Dateianfang (`IDEEN_GESCHICHTEN_4/5/6.md`), sonst 3. eine einfache Vorlage aus d
 
 **Einstellungen** (`einstellungen.json`), `modus`:
 - `warteschlange`: Buffer postet zu den Zeiten, die du beim Kanal eingestellt hast (empfohlen).
+  Stell dort höchstens drei Zeiten am Tag ein, zum Beispiel 7:30, 12:30 und 19:30.
 - `sofort`: jeder Beitrag geht direkt raus.
-- `abstand`: alle `abstand_minuten` einer.
+- `abstand`: alle `abstand_minuten` einer (480 = drei am Tag).
+
+**Reihenfolge:** zuerst die Serie „Sätze, die du nie gesagt hast“ nach Teilnummer, danach die übrigen Videos nach Nummer.
 
 ## Dauerhaft laufen lassen
 

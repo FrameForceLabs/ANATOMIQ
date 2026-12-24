@@ -1,16 +1,14 @@
 {
  "titel": "Zu empfindlich",
  "zeilen": [
+  {"id":"h0","scene":0,"text":"Das hast du nie gesagt.","hold":0.35},
   {"id":"h1","scene":0,"text":"Sie weint. Und fragt ihn, ob sie gerade wirklich traurig ist.","hold":0.6},
   {"id":"a1","scene":1,"text":"Am Anfang vergisst er ihren Geburtstag. Sie ist verletzt. Er lacht.","hold":0.35},
-  {"id":"b1","scene":2,"text":"Dann macht er Witze über ihre Stimme. Vor allen. Sie wird rot.","hold":0.35},
   {"id":"b2","scene":2,"text":"Sie sagt: Du hast mich angeschrien. Er sagt: Hab ich nie.","hold":0.6},
   {"id":"b3","scene":2,"text":"Sie fängt an, alles aufzuschreiben. Damit sie sich selbst glaubt.","hold":0.6},
-  {"id":"b4","scene":2,"text":"Und eines Abends fragt sie ihn: Ist das jetzt schlimm oder nicht?","hold":0.7},
   {"id":"d1","scene":3,"text":"Das Kind fällt hin. Opa sagt: Das tut doch gar nicht weh.","hold":0.5},
-  {"id":"d2","scene":3,"text":"Und im Büro heißt es: Nimm doch nicht alles so persönlich.","hold":0.35},
-  {"id":"g1","scene":4,"text":"Das heißt Gaslighting. Er dreht am Licht und sagt: Es ist hell.","hold":0.6},
-  {"id":"e1","scene":5,"text":"Eigentlich warst du nie zu empfindlich. Du warst nur zu oft überstimmt.","hold":0.6},
-  {"id":"k1","scene":6,"text":"Welches Gefühl hat dir jemand ausgeredet?","hold":0.8}
+  {"id":"e1","scene":4,"text":"Eigentlich warst du nie zu empfindlich. Du warst nur zu oft überstimmt.","hold":0.6},
+  {"id":"g1","scene":5,"text":"Das heißt Gaslighting. Er dreht am Licht und sagt: Es ist hell.","hold":0.6},
+  {"id":"k1","scene":6,"text":"Glaubst du dir selbst? Oder fragst du erst, ob es schlimm war?","hold":0.8}
  ]
 }

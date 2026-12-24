@@ -4,15 +4,17 @@ import json,re,sys,os,glob
 R=os.path.dirname(os.path.abspath(__file__)); RAUM=dict(warm='wohnzimmer',blau='still',abend='abend',nacht='nacht',gruen='garten',grau='still',rosa='wohnzimmer',tafel='still',park='garten',herbst='garten',winter='wind',see='see',sterne='nacht',strasse='strasse',stadt='nacht')
 KAM=[[[540,960,1],[540,980,1.05]],[[540,1000,1.06],[540,960,1]],[[540,960,1.02],[500,980,1.07]],[[560,980,1.06],[540,960,1.01]]]
 KL=re.compile(r'begriff=.*|z=[\d.]+|'+'|'.join(re.findall(r'([a-z]+)=-?\d',re.search(r'DB = dict\((.*?)\)\n',open(R+'/ton.py').read(),re.S)[1])))
+SERIE='Sätze, die du nie gesagt hast'; EINSTIEG='Das hast du nie gesagt.'   # Serie ab Folge 121 (FORMAT_EIGENTLICH.md, Abschnitt 7)
 js=lambda v: json.dumps(v,ensure_ascii=False)
 def lies(f):
   alle=[]
   for bl in re.split(r'\n(?=# \d+)',open(f).read().strip()):
-    Z=bl.strip().split('\n'); n,titel,name,song,saeule=[x.strip() for x in Z[0][2:].split('|')]; F=dict(n=n,titel=titel,name=name,song=song,saeule=saeule,feld={},hooks=[],zeilen=[],cap=[],zahl=None,schnitt=[],f=os.path.basename(f))
+    Z=bl.strip().split('\n'); n,titel,name,song,saeule=[x.strip() for x in Z[0][2:].split('|')]; EXTRA=dict(T='teil',U='satz',O='wahl',P='kommentar'); F=dict(teil=None,satz='',wahl='',kommentar='',n=n,titel=titel,name=name,song=song,saeule=saeule,feld={},hooks=[],zeilen=[],cap=[],zahl=None,schnitt=[],f=os.path.basename(f))
     for z in Z[1:]:
       if not z.strip(): continue
       k,_,r=z.strip().partition(' ')
       if k in list('SWFVAEQ'): F['feld'][k]=r
+      elif k in EXTRA: F[EXTRA[k]]=r
       elif re.fullmatch(r'\d{5}',k): form,_,h=r.partition(' '); F['hooks'].append((k,form,h))
       elif k=='C': F['cap'].append(r)
       elif k=='Z': F['zahl']=r.split('|')
@@ -21,10 +23,11 @@ def lies(f):
         t,_,o=r.partition(' >> '); hold=.35; m=re.search(r' ~([\d.]+)$',t)
         if m: hold=float(m[1]); t=t[:m.start()]
         F['zeilen'].append((k,t,hold,o))
+    if F['teil']: F['zeilen'].insert(0,('h0',EINSTIEG,.35,'Welchen Satz?'))
     alle.append(F)
   return alle
 def pruefe(F):
-  P=[]; H=F['hooks']; z=F['zeilen']; su=lambda h: sum(map(int,h[0]))
+  P=[]; H=F['hooks']; T=F['teil']; z=F['zeilen'][1:] if T else F['zeilen']; su=lambda h: sum(map(int,h[0]))
   if len(H)!=10: P.append(f'{len(H)} Hooks')
   if len({h[1] for h in H})<4: P.append('unter 4 Formen')
   w=[h for h in H if h[2]==z[0][1]]
@@ -45,7 +48,14 @@ def pruefe(F):
     for i,t,h,o in z:
       if i==b[0][0]: break
       vor+=len(t.split())
-    if vor<.58*len(alles.split()): P.append(f'Begriff schon bei {100*vor//len(alles.split())} %')
+    if vor<(.7 if T else .58)*len(alles.split()): P.append(f'Begriff schon bei {100*vor//len(alles.split())} %')
+  if T:
+    n=len(alles.split())+len(EINSTIEG.split()); w=[x.strip() for x in F['wahl'].split('|')]
+    if not 80<=n<=100: P.append(f'{n} Wörter, erlaubt 80 bis 100')
+    if ' Oder ' not in z[-1][1]: P.append('Endfrage lässt keine Seite wählen')
+    if len(w)!=2 or max(map(len,w))>27: P.append('Wahl A/B fehlt oder zu lang')
+    if not F['satz'] or len(F['satz'])>34: P.append('ungesagter Satz fehlt oder zu lang')
+    if not F['kommentar']: P.append('Kommentar zum Anpinnen fehlt')
   return P,len(alles.split())
 def anker(txt,i,c,W):
   def f(m):
@@ -99,10 +109,12 @@ def baue(F):
   z=F['zahl']; faden=''
   if z:
     v,u,g=(z+['','',''])[:3]; g=g or '170'; faden=f"  faden: {{ stellen: {js(st)}, zeige: v => zaehler9(v, {js(v)}, {js(u)}, {g}, {270 if u else 310}) }},\n"
-  open(D+'/schnitt.js','w').write(kz+"const FOLGE = {\n  anzeige: {}, ende: ['k1', 'ende', 1.6],\n"+faden+"  schnitt: [\n"+''.join('    '+js(d)+',\n' for d in sch)+"  ],\n  klang: [\n"+''.join('    '+js(k)+',\n' for k in kl)+"  ],\n};\n")
+  serie=''
+  if F['teil']: a,b=[x.strip() for x in F['wahl'].split('|')]; serie='  serie: '+js(dict(name=SERIE,teil=int(F['teil']),satz=F['satz'],a=a,b=b))+',\n'
+  open(D+'/schnitt.js','w').write(kz+"const FOLGE = {\n  anzeige: {}, ende: ['k1', 'ende', "+('2.4' if F['teil'] else '1.6')+"],\n"+serie+faden+"  schnitt: [\n"+''.join('    '+js(d)+',\n' for d in sch)+"  ],\n  klang: [\n"+''.join('    '+js(k)+',\n' for k in kl)+"  ],\n};\n")
 def text(F):
-  f=F['feld']; H=F['hooks']; z=F['zeilen']; g=lambda h:h[2]==z[0][1]; c='\n'.join(F['cap']).replace('\\n','\n')
-  return f"## {F['n']} {F['titel']}\n\nSäule {F['saeule']}. Song: {F['song']}. Quelle/Art: {f['Q']}\n\n- Szene: {f['S']}\n- Widerspruch: {f['W']}\n- Falsche Erklärung: {f['F']}\n- Verborgene Wahrheit: {f['V']}\n- Alltagsspiegel: {f['A']}\n- Endfrage ruft ab: {f['E']}\n\n**Hooks** (Bild, Widerspruch, Betroffenheit, Warum-Frage, Kürze)\n\n"+'\n'.join(f"{'**' if g(h) else ''}{j+1}. {h[2]} ({h[1]}; {'+'.join(h[0])}={sum(map(int,h[0]))}){'**' if g(h) else ''}" for j,h in enumerate(H))+"\n\n| Satz | Öffnet |\n|---|---|\n"+'\n'.join(f'| {t} | {o} |' for i,t,h,o in z)+f"\n\n### {F['n']} Bildunterschrift\n{c}\n"
+  f=F['feld']; H=F['hooks']; z=F['zeilen']; T=F['teil']; g=lambda h:h[2]==z[bool(T)][1]; c='\n'.join(F['cap']).replace('\\n','\n')
+  return f"## {F['n']} {F['titel']}\n\nSäule {F['saeule']}. Song: {F['song']}. Quelle/Art: {f['Q']}\n\n- Szene: {f['S']}\n- Widerspruch: {f['W']}\n- Falsche Erklärung: {f['F']}\n- Verborgene Wahrheit: {f['V']}\n- Alltagsspiegel: {f['A']}\n- Endfrage ruft ab: {f['E']}\n\n**Hooks** (Bild, Widerspruch, Betroffenheit, Warum-Frage, Kürze)\n\n"+'\n'.join(f"{'**' if g(h) else ''}{j+1}. {h[2]} ({h[1]}; {'+'.join(h[0])}={sum(map(int,h[0]))}){'**' if g(h) else ''}" for j,h in enumerate(H))+"\n\n| Satz | Öffnet |\n|---|---|\n"+'\n'.join(f'| {t} | {o} |' for i,t,h,o in z)+f""+(f"\n\nSerie „{SERIE}“, Teil {T}. Ungesagter Satz: „{F['satz']}“. Wahl: {F['wahl']}\n\nKommentar zum Anpinnen: {F['kommentar']}" if T else '')+f"\n\n### {F['n']} Bildunterschrift\n{c}\n"
 if __name__=='__main__':
   bad=0
   for f in sys.argv[1:]:

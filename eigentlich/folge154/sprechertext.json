@@ -1,16 +1,14 @@
 {
  "titel": "Das späte Lächeln",
  "zeilen": [
+  {"id":"h0","scene":0,"text":"Das hast du nie gesagt.","hold":0.35},
   {"id":"h1","scene":0,"text":"Ihre beste Freundin ist schwanger. Ihr Lächeln kommt eine Sekunde zu spät.","hold":0.5},
   {"id":"a1","scene":1,"text":"Mira umarmt sie. Über Leas Schulter schaut sie ins Leere.","hold":0.35},
-  {"id":"b1","scene":2,"text":"Bei der Verlobung waren es zwei Sekunden. Sie hatte etwas im Auge.","hold":0.35},
-  {"id":"b2","scene":2,"text":"Beim neuen Haus drei. Sie fragte sofort nach der Miete.","hold":0.35},
   {"id":"b3","scene":2,"text":"Nachts schreibt sie Lea sieben Herzen. Und legt das Handy weg.","hold":0.6},
   {"id":"b4","scene":2,"text":"Neben ihrem Bett liegt auch ein Test. Der dritte. Negativ.","hold":0.9},
-  {"id":"d1","scene":3,"text":"Der Kollege wird befördert. Du klatschst. Du rechnest.","hold":0.35},
   {"id":"d2","scene":3,"text":"Ihre Schwester hatte die Eins. Papa hat nur ein Blatt aufgehängt.","hold":0.5},
-  {"id":"g1","scene":4,"text":"Das ist Neid. Er sagt nicht, dass du schlecht bist. Er sagt, was fehlt.","hold":0.6},
-  {"id":"e1","scene":5,"text":"Eigentlich gönnst du es ihr. Du gönnst es dir nur auch.","hold":0.6},
-  {"id":"k1","scene":6,"text":"Bei welcher guten Nachricht musstest du zuerst schlucken?","hold":0.8}
+  {"id":"e1","scene":4,"text":"Eigentlich gönnst du es ihr. Du gönnst es dir nur auch.","hold":0.6},
+  {"id":"g1","scene":5,"text":"Das ist Neid. Er sagt nicht, dass du schlecht bist. Er sagt, was fehlt.","hold":0.6},
+  {"id":"k1","scene":6,"text":"Sagst du es deiner Freundin? Oder schickst du wieder Herzen?","hold":0.8}
  ]
 }

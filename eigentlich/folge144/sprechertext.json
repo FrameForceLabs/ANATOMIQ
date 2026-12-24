@@ -1,16 +1,14 @@
 {
  "titel": "Er weint zuerst",
  "zeilen": [
+  {"id":"h0","scene":0,"text":"Das hast du nie gesagt.","hold":0.35},
   {"id":"h1","scene":0,"text":"Er hat sie verletzt. Fünf Minuten später tröstet sie ihn.","hold":0.5},
   {"id":"a1","scene":1,"text":"Das erste Gespräch. Sie sagt: Das hat mir weh getan. Er weint.","hold":0.35},
   {"id":"b1","scene":2,"text":"Er sagt: Ich bin der schlechteste Mensch der Welt. Sie sagt: Nein!","hold":0.5},
-  {"id":"b2","scene":2,"text":"Beim dritten Mal hat sie einen Zettel. Fünf Punkte. Sie schafft einen.","hold":0.35},
   {"id":"b3","scene":2,"text":"Beim fünften Mal sagt sie: Ist schon gut. Bevor er weint.","hold":0.7},
-  {"id":"b4","scene":2,"text":"Der Zettel liegt noch da. Punkt zwei: Du hörst nie zu.","hold":0.6},
   {"id":"d1","scene":3,"text":"Mama hatte immer Kopfweh, wenn du etwas falsch fandest.","hold":0.35},
-  {"id":"d2","scene":3,"text":"Der Kollege macht einen Fehler. Du sagst es ihm. Jetzt ist er beleidigt.","hold":0.35},
-  {"id":"g1","scene":4,"text":"Man nennt es Opferrolle. Wer weint, muss nichts erklären.","hold":0.5},
-  {"id":"e1","scene":5,"text":"Eigentlich hast du ihn getröstet. Und keiner hat gefragt, wie es dir geht.","hold":0.6},
-  {"id":"k1","scene":6,"text":"Welcher Satz blieb unfertig, weil jemand anders weinte?","hold":0.8}
+  {"id":"e1","scene":4,"text":"Eigentlich hast du ihn getröstet. Und keiner hat gefragt, wie es dir geht.","hold":0.6},
+  {"id":"g1","scene":5,"text":"Man nennt es Opferrolle. Wer weint, muss nichts erklären.","hold":0.5},
+  {"id":"k1","scene":6,"text":"Bist du die, die tröstet? Oder der, der zuerst weint?","hold":0.8}
  ]
 }

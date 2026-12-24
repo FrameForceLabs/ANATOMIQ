@@ -24,7 +24,7 @@ import medien
 
 HIER = Path(os.environ.get("PIPELINE_ORDNER", Path(__file__).resolve().parent))
 STANDARD = {"eingang": "eingang", "dienste": ["instagram", "tiktok"], "modus": "warteschlange",
-            "abstand_minuten": 30, "max_wartend": 10, "max_versuche": 3}
+            "abstand_minuten": 480, "max_wartend": 10, "max_versuche": 3}
 log = logging.getLogger("pipeline")
 probleme = []
 
@@ -66,8 +66,9 @@ def bescheid():
 def videos(einst):
     ordner = HIER / einst["eingang"]
     ordner.mkdir(exist_ok=True)
+    teile = medien.serienteile()          # zuerst die Serie in der Reihenfolge der Teile, dann der Rest nach Nummer
     return sorted((p for p in ordner.iterdir() if p.suffix.lower() in (".mp4", ".mov")),
-                  key=lambda p: (medien.nummer(p) or 10**9, p.name))
+                  key=lambda p: (teile.get(medien.nummer(p), 10**6), medien.nummer(p) or 10**9, p.name))
 
 
 def kennung(pfad):

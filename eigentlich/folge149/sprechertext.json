@@ -1,16 +1,14 @@
 {
  "titel": "Die Zeuginnen",
  "zeilen": [
+  {"id":"h0","scene":0,"text":"Das hast du nie gesagt.","hold":0.35},
   {"id":"h1","scene":0,"text":"Er verbietet ihr keine einzige Freundin. Am Ende ist trotzdem keine mehr da.","hold":0.5},
   {"id":"a1","scene":1,"text":"Fünf sind es am Anfang. Dann sagt er: Lea ist so laut.","hold":0.35},
-  {"id":"b1","scene":2,"text":"Vier. Er sagt: Nina redet schlecht über dich.","hold":0.5},
   {"id":"b2","scene":2,"text":"Zwei. Vor jedem Treffen gibt es Streit. Also sagt sie ab.","hold":0.35},
   {"id":"b3","scene":2,"text":"Eine. Mira sagt: Der tut dir nicht gut.","hold":0.6},
   {"id":"b4","scene":2,"text":"Er sagt: Die ist nur neidisch. Und Anna glaubt ihm.","hold":0.8},
-  {"id":"d1","scene":3,"text":"Als Kind hieß es: Was hier passiert, bleibt hier.","hold":0.35},
-  {"id":"d2","scene":3,"text":"Heute wechselst du das Thema, wenn deine Schwester nach dir fragt.","hold":0.35},
+  {"id":"e1","scene":3,"text":"Eigentlich hatte er keine Angst vor deinen Freundinnen. Nur vor ihren Augen.","hold":0.6},
   {"id":"g1","scene":4,"text":"Das ist Isolation. Er nimmt dir nicht die Freunde. Er nimmt dir die Zeugen.","hold":0.6},
-  {"id":"e1","scene":5,"text":"Eigentlich hatte er keine Angst vor deinen Freundinnen. Nur vor ihren Augen.","hold":0.6},
-  {"id":"k1","scene":6,"text":"Welche Mira hat dich damals gewarnt?","hold":0.8}
+  {"id":"k1","scene":5,"text":"Bist du die, die geblieben ist? Oder Mira, die gewarnt hat?","hold":0.8}
  ]
 }

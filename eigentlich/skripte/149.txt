@@ -1,4 +1,8 @@
 # 149 | Die Zeuginnen | Die Zeuginnen | Skins_2 | 2
+T 3
+U Du hattest damals recht.
+O Ich bin geblieben | Ich habe gewarnt
+P A oder B? Muss eine Freundin etwas sagen, auch wenn sie dich dafür verliert?
 S Sie darf Freundinnen haben, nur keine, die ihr glauben.
 W Er verbietet nichts, und trotzdem wird es leer um sie.
 F Die Freundinnen sind neidisch.
@@ -6,6 +10,7 @@ V Wer keine Zeugen hat, zweifelt an sich selbst.
 A Die Schwester, die ihm zu laut ist. Das Kind, das nicht erzählen durfte, was zu Hause ist.
 E Eine Freundin, die es zuerst gesehen hat.
 Q erfunden; Hilfsnummer in der Bildunterschrift
+Z % Freundin~nen||130
 55454 Widerspruch Er verbietet ihr keine einzige Freundin. Am Ende ist trotzdem keine mehr da.
 44444 Zahl Fünf Freundinnen. Vier. Drei. Zwei. Keine.
 43444 Falsch Mira ist nicht neidisch. Mira hat es gesehen.
@@ -16,28 +21,20 @@ Q erfunden; Hilfsnummer in der Bildunterschrift
 44334 Zahl Ein Jahr. Fünf Stühle leer.
 43343 Kleine Sie löscht den Chat. Er lächelt.
 33434 Widerspruch Er sagt: Du hast ja mich.
-Z % Freundin~nen||130
 h1 Er verbietet ihr keine einzige Freundin. Am Ende ist trotzdem keine mehr da. ~.5 >> Wie hat er das gemacht?
 = rosa | anna 540 laecheln; lea 150 laecheln s.85 !6; mira 340 laecheln s.85 !8; nina 740 um laecheln s.85 !10; mama 920 um laecheln s.85 !12 | | | stille@e
 a1 Fünf sind es am Anfang. Dann sagt er: Lea ist so laut. >> Stimmt das?
 = abend | tom 820 um ernst; anna 280 laecheln | | 760 Lea_ist/so_laut.@8 | z=5
-b1 Vier. Er sagt: Nina redet schlecht über dich. ~.5 >> Hat er das gehört?
-= blau | tom 760 um ernst vor; anna 280 traurig | | 740 Hat_sie/gesagt.@4 | z=4
 b2 Zwei. Vor jedem Treffen gibt es Streit. Also sagt sie ab. >> Will er das?
 = chat Mädels 💛,3 Mitglieder | Kommst du heute?? @1; >Schaffs leider nicht 😔 @9 | | | z=2
 b3 Eine. Mira sagt: Der tut dir nicht gut. ~.6 >> Und dann?
 = warm | mira 780 um sorge reicht; anna 300 ernst | lampe 550 420 | 740 Der_tut_dir/nicht_gut.@3 | z=1
 b4 Er sagt: Die ist nur neidisch. Und Anna glaubt ihm. ~.8 >> Wer ist jetzt noch da?
 = nacht | tom 780 um laecheln reicht; anna 300 traurig | | 740 Nur_neidisch.@4 | z=0@7 tuerzu@e
-d1 Als Kind hieß es: Was hier passiert, bleibt hier. >> Wem durfte man es sagen?
-= abend | papa 800 um streng hueft; kindanna 300 traurig gesicht | tuer 540 1500 1 zu | 740 Bleibt_hier.@6
-d2 Heute wechselst du das Thema, wenn deine Schwester nach dir fragt. >> Was merkt sie?
-= warm | nina 780 um sorge; mira 300 laecheln | tischlein 550 1560; tasse 550 1226 | 330 Und_bei_dir?@4
-g1 Das ist Isolation. Er nimmt dir nicht die Freunde. Er nimmt dir die Zeugen. ~.6 >> Wer hat es gesehen?
-= grau | anna 540 traurig | stuhl 200 1560 .8; stuhl 860 1560 .8 | | begriff=ISOLATION@2
 e1 Eigentlich hatte er keine Angst vor deinen Freundinnen. Nur vor ihren Augen. ~.6 >> Und Mira?
 = nacht | tom 420 sorge | foto 700 700 .8 mira; foto 900 700 .8 nina; foto 800 960 .8 lea
-k1 Welche Mira hat dich damals gewarnt? ~.8 >> Schreibe ich ihr?
-= stadt | anna 260 laecheln; mira 780 um laecheln reicht haelt=kuchen | tuer 540 1500 1 offen | | piep@e:.4
-C Er hat ihr keine Freundin verboten. Am Ende war trotzdem keine mehr da.
-C Wer keine Zeugen hat, zweifelt an sich selbst.\n\nWelche Mira hat dich damals gewarnt?\n\nWenn du das gerade erlebst: Hilfetelefon Gewalt gegen Frauen, 116 016. Kostenlos, anonym, rund um die Uhr.\n\n#eigentlich #psychologie #isolation #freundschaft #redflags
+g1 Das ist Isolation. Er nimmt dir nicht die Freunde. Er nimmt dir die Zeugen. ~.6 >> Wer hat es gesehen?
+= grau | anna 540 traurig | stuhl 200 1560 .8; stuhl 860 1560 .8 | | begriff=ISOLATION@2
+k1 Bist du die, die geblieben ist? Oder Mira, die gewarnt hat? ~.8 >> Welche Seite bin ich?
+= stadt | anna 260 laecheln; mira 780 um laecheln reicht haelt=kuchen | tuer 540 1500 1 offen |  | piep@e:.4
+C Er hat ihr keine Freundin verboten. Am Ende war trotzdem keine mehr da.\nWer keine Zeugen hat, zweifelt an sich selbst.\n\nBist du die, die geblieben ist? Oder Mira, die gewarnt hat?\nSchreib A oder B:\nA: Ich bin geblieben\nB: Ich habe gewarnt\n\nSätze, die du nie gesagt hast, Teil 3. Folge für Teil 4.\n\n#eigentlich #psychologie #isolation #freundschaft #redflags

@@ -3,4 +3,4 @@
 import json, os, re, sys
 O = os.path.dirname(os.path.abspath(__file__)); d = json.load(open(f'{O}/songs.json')); v = d[sys.argv[1]]
 t = json.loads(re.search(r'window\.TIMING\s*=\s*(\{.*\})', open(f'{O}/folge{sys.argv[1]}/timing.js').read(), re.S).group(1))
-print(v['name'], v['song'], round(max(0, d['einsatz'][v['song']] - t['segments'][1]['start']), 2), sep='|')
+print(v['name'], v['song'], round(max(0, d['einsatz'][v['song']] - t['segments'][2 if t['segments'][0]['id'] == 'h0' else 1]['start']), 2), sep='|')

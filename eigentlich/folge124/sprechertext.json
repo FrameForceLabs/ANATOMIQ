@@ -1,16 +1,15 @@
 {
  "titel": "Das kleinere Stück",
  "zeilen": [
+  {"id":"h0","scene":0,"text":"Das hast du nie gesagt.","hold":0.35},
   {"id":"h1","scene":0,"text":"Sechs Geburtstage. Ihr Stück wird jedes Jahr kleiner. Und sie bedankt sich.","hold":0.4},
   {"id":"a1","scene":1,"text":"Jahr eins. Ihr Bruder will ein großes Stück. Sie sagt: Nimm meins.","hold":0.35},
-  {"id":"b1","scene":2,"text":"Jahr drei. Sie schneidet. Alle groß, ihres schmal.","hold":0.35},
   {"id":"b2","scene":2,"text":"Jahr fünf. Für sie bleibt das Stück, das runtergefallen ist.","hold":0.35},
   {"id":"b3","scene":2,"text":"Jahr sechs. Auf ihrem Teller liegt ein Krümel. Sie strahlt.","hold":0.6},
   {"id":"b4","scene":2,"text":"Unter dem Tisch zittert ihre Hand.","hold":0.7},
   {"id":"d1","scene":3,"text":"Früher war Papa freundlich, solange sie nichts wollte.","hold":0.35},
-  {"id":"d2","scene":3,"text":"Im Bett schläft sie an der Kante. Im Büro verschenkt sie ihre Idee.","hold":0.35},
-  {"id":"g1","scene":4,"text":"Das nennt man Fawn Response. Nett sein, damit nichts passiert.","hold":0.5},
-  {"id":"e1","scene":5,"text":"Eigentlich bist du nicht bescheiden. Du hältst nur alle bei Laune.","hold":0.5},
-  {"id":"k1","scene":6,"text":"Wann hast du zuletzt das größte Stück genommen?","hold":0.8}
+  {"id":"e1","scene":4,"text":"Eigentlich bist du nicht bescheiden. Du hältst nur alle bei Laune.","hold":0.5},
+  {"id":"g1","scene":5,"text":"Das nennt man Fawn Response. Nett sein, damit nichts passiert.","hold":0.5},
+  {"id":"k1","scene":6,"text":"Nimmst du das kleinste Stück? Oder hast du es nie gemerkt?","hold":0.8}
  ]
 }

@@ -8,4 +8,6 @@
 - Zeiten: `@3` ab Wort 3 der Zeile, `!3` bis Wort 3, `@e` am Zeilenende, `@b2.3` in anderer Zeile, `>600@3` geht nach x 600
 - Optionen: `z` Zähler zeigen, `z=50@2` Wert ändern, `begriff=WORT@3`, `nah=x,y,zoom`, `weit=x,y,zoom`, `klang@3:.5`, `raum=…`
 - `chat Name,Unterzeile | >meine Nachricht @2; seine Nachricht @5`, `bett nacht | lea zu`
+- Serie (`FORMAT_EIGENTLICH.md`, Abschnitt 7): `T` Teilnummer, `U` ungesagter Satz auf der Titelkarte, `O` Wahl `A | B`, `P` Kommentar zum Anpinnen. Den Einstiegssatz (`h0`) setzt das Programm selbst.
+- `zurueckgestellt/` = Ideen, die nicht produziert werden; das Programm liest sie nicht
 - `C` = Bildunterschrift mit fünf Hashtags

@@ -1,4 +1,8 @@
 # 158 | Neunzehn Versuche | Neunzehn Versuche | Skins | 5
+T 38
+U Wir reden seit gestern nicht.
+O Ich poste es | Wir reden erst
+P A oder B? Welches Foto auf deinem Profil hat gelogen?
 S Eine Frau macht neunzehn Fotos von ihrem Glück und weint danach im Auto.
 W Das Bild sagt Traumtag, der Tag war furchtbar.
 F Ihr geht es super.
@@ -6,6 +10,7 @@ V Man vergleicht sein ganzes Leben mit einem einzigen Bild.
 A Das Paar, das für das Foto den Streit unterbricht. Das Familienbild über dem Sofa.
 E Ein glückliches Foto von einem traurigen Tag.
 Q erfunden
+Z %. Versuch||160
 55454 Zahl Neunzehn Versuche für ein glückliches Foto. Danach weint sie im Auto.
 44444 Kleine Sie lächelt. Klick. Sie hört auf.
 43444 Falsch Das Lächeln ist echt. Es war nur Versuch neunzehn.
@@ -16,28 +21,20 @@ Q erfunden
 44334 Zahl Eine Sekunde Glück. Drei Stunden Streit.
 43343 Kleine Sie wischt die Träne weg. Und wählt den Filter.
 33434 Widerspruch Alle wollen ihr Leben. Sie auch.
-Z %. Versuch||160
 h1 Neunzehn Versuche für ein glückliches Foto. Danach weint sie im Auto. ~.5 >> Was war los?
 = see | nina 420 laecheln handy hoch !6; | auto 540 1500 1.4 nina @6; sonne 850 480 .9 | | z=19 klirr@2:.5 stille@8
-a1 Versuch eins. Der Strand ist schön. Sie schaut noch traurig. >> Warum traurig?
-= see | nina 330 traurig handy hoch; sam 840 ernst um | sonne 540 480 .8 | | z=1 klirr@5:.4
 b1 Versuch acht. Sam soll den Arm um sie legen. Sie reden seit gestern nicht. >> Worüber der Streit?
 = see | nina 440 ernst handy hoch; sam 640 um ernst reicht | sonne 850 480 .8 | | z=8 klirr@2:.4
 b2 Versuch neunzehn. Beide lächeln. Eine Sekunde lang. ~.6 >> Und danach?
 = see | nina 440 laecheln handy hoch; sam 640 um laecheln reicht | sonne 850 480 .8; herz 540 600 .8 | | z=19 klirr@2:.6
 b3 Sie schreibt: Mein Zuhause. Herz. Er steigt schon ins Auto. ~.5 >> Wer sieht das Bild?
 = chat Nina,Beitrag | >Mein Zuhause ❤️ @2; ❤️ 214 mal gefällt das @5; Ihr seid so süß!! 😍 @7 | | | tippen@1
-b4 Eine Fremde sieht das Bild. Und fragt sich, was mit ihr nicht stimmt. ~.8 >> Was stimmt denn nicht?
-= nacht | mira 330 traurig handy sitzt | mond 850 500 .8 | ~340 Warum_nicht/ich?@7 | stille@e
 d1 Auf dem Familienfoto lachen alle. Papa hatte kurz davor geschrien. >> Wer hat das Foto aufgehängt?
 = warm | kindanna 420 ernst | bild 780 640 1.6; foto 720 640 .6 papa; foto 850 640 .6 mama
-d2 Und die Kollegin postet ihren Morgenlauf. Es war ein Gang zum Bäcker. >> Weiß das jemand?
-= stadt | lea 420 laecheln handy hoch | tasche 700 1560 .8 | 440 #läuft@4
-g1 Das ist Vergleich im Netz. Alle zeigen die Bühne. Keiner den Keller. ~.5 >> Und was sehe ich?
-= nacht | nina 420 laecheln hoch | spot 420 1640 | | begriff=VERGLEICH@2
 e1 Eigentlich beneidest du kein Leben. Du beneidest Versuch neunzehn. ~.6 >> Und die achtzehn davor?
 = grau | mira 330 ernst | foto 640 640 .7 nina; foto 780 640 .7 nina; foto 920 640 .7 nina; foto 640 860 .7 nina; foto 780 860 .7 nina; foto 920 860 .7 nina
-k1 Welches Foto von dir hat gelogen? ~.8 >> Wer hat es geglaubt?
-= abend | nina 420 traurig handy | lampe 750 420 | | klirr@e:.3
-C Neunzehn Versuche für ein glückliches Foto. Danach weint sie im Auto.
-C Du beneidest kein Leben. Du beneidest Versuch neunzehn.\n\nWelches Foto von dir hat gelogen?\n\n#eigentlich #psychologie #socialmedia #vergleich #instagramvsreality
+g1 Das ist Vergleich im Netz. Alle zeigen die Bühne. Keiner den Keller. ~.5 >> Und was sehe ich?
+= nacht | nina 420 laecheln hoch | spot 420 1640 | | begriff=VERGLEICH@2
+k1 Postest du das Foto? Oder redet ihr erst miteinander? ~.8 >> Welche Seite bin ich?
+= abend | nina 420 traurig handy | lampe 750 420 |  | klirr@e:.3
+C Neunzehn Versuche für ein glückliches Foto. Danach weint sie im Auto.\nDu beneidest kein Leben. Du beneidest Versuch neunzehn.\n\nPostest du das Foto? Oder redet ihr erst miteinander?\nSchreib A oder B:\nA: Ich poste es\nB: Wir reden erst\n\nSätze, die du nie gesagt hast, Teil 38. Folge für Teil 39.\n\n#eigentlich #psychologie #socialmedia #vergleich #instagramvsreality

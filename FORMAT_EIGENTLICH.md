@@ -153,3 +153,20 @@ Skripte und Prüfungen stehen in `IDEEN_GESCHICHTEN.md` (Folge 4 bis 8), `IDEEN_
 - **Der Sprung zum Zuschauer:** Im letzten Drittel bekommt der Mensch denselben Wert, dieselbe Sprechblase oder denselben Gegenstand wie das Tier.
 - **Ein stiller Moment** vor der Wende. Danach darf es laut werden.
 - **Ehrlich bleiben:** Frosch, Adler, Python und Schlange sind Fabeln. Im Tierteil steht klein „Eine Fabel, keine Biologie“. Nie als Tatsache oder Studie ausgeben.
+
+## 7. Serie „Sätze, die du nie gesagt hast“ (ab Folge 121)
+
+Auswertung des Nutzers vom 24.12.2026: Geschaut werden im Schnitt 26 bis 30 Sekunden, viele Views bringen kaum Follower, fast keine Kommentare.
+Für neue Videos geht dieser Abschnitt den Abschnitten 1 bis 6 vor, wenn sie sich widersprechen. Stimme, Zeichenstil und Themenfeld bleiben.
+
+- **Thema eng:** nur Beziehung, Familie, unsichtbare Last, Trauma Bonding, Silent Treatment. Immer eine Szene mit Menschen, in der sich beide Seiten wiedererkennen. Keine reinen Tierfabeln, keine abstrakten Konzepte.
+- **Boot-Formel:** sofort erkennbare Szene, ungerechtes Bild, ahnungsloser Satz, Eskalation, konkretes Beispiel aus dem Alltag.
+- **Länge:** 35 bis 45 Sekunden, 80 bis 100 Wörter. Die stärkste Szene liegt in den ersten 10 Sekunden.
+- **Begriff:** erst nach der Erkenntnis, frühestens bei 70 Prozent des Textes.
+- **Serie:** jeder Teil hat eine Nummer, dieselbe Titelkarte (erstes Bild, zugleich Titelbild) mit einem ungesagten Satz und denselben Einstiegssatz „Das hast du nie gesagt.“
+- **Endfrage:** zwei Seiten zur Wahl („Bist du …? Oder …?“), im Bild als A und B. Dazu ein Kommentar zum Anpinnen, der die Debatte startet.
+- **Tempo:** 2 bis 3 Reels am Tag, nicht mehr. Auf jeden Kommentar antworten.
+- **Profil:** die drei stärksten Reels (Boot, Bär, Leopard) oben anpinnen. Das macht der Nutzer in der App.
+
+`eigentlich/bau_folge.py` prüft Länge, Begriff, Wahlfrage, ungesagten Satz und Kommentar.
+Ideen aus 121 bis 200, die nicht in das enge Themenfeld passen oder einem anderen Teil zu ähnlich sind, liegen in `eigentlich/skripte/zurueckgestellt/`.

@@ -1,4 +1,8 @@
 # 130 | Nett zu allen | Nett zu allen | Resonace | 3
+T 17
+U Ich war heute gut genug.
+O Nur zu anderen | Auch zu mir
+P A oder B? Welchen Satz über dich hast du von deiner Mutter übernommen?
 S Eine Frau ist zu jedem freundlich, nur im Spiegel beschimpft sie jemanden.
 W Zu Fremden ist sie weich, zu sich selbst gnadenlos.
 F Sie will sich verbessern.
@@ -6,6 +10,7 @@ V Sie spricht mit sich in einem Ton, den sie von früher kennt.
 A Die Kollegin, die Kaffee verschüttet. Die Tochter, die den Satz hört.
 E Der letzte Satz, den man im Spiegel zu sich gesagt hat.
 Q erfunden
+Z % × nett||160
 55454 Widerspruch Sie tröstet jeden Fremden im Bus. Im Spiegel sagt sie: Du bist erbärmlich.
 44444 Zahl Achtmal nett heute. Einmal gemein. Zu sich.
 43444 Falsch Sie ist nicht ehrlich zu sich. Sie ist grausam.
@@ -16,28 +21,20 @@ Q erfunden
 44334 Zahl Zehn Fehler gefunden. Vor dem Zähneputzen.
 43343 Kleine Sie dreht den Spiegel um. Es hilft nicht.
 33434 Widerspruch Zu allen weich. Zu einer nicht.
-Z % × nett||160
 h1 Sie tröstet jeden Fremden im Bus. Im Spiegel sagt sie: Du bist erbärmlich. ~.5 >> Zu wem sagt sie das?
 = grau | nina 330 streng auf vor | spiegel 780 1560 1.1; gesicht 780 1080 1 nina traurig | 340 Du_bist/erbärmlich.@8 | dunkel@10:.5
-a1 Morgens im Bus weint eine Frau. Nina gibt ihr ein Taschentuch. >> Warum ist sie so nett?
-= blau | nina 280 laecheln reicht; anna 800 um traenen sitzt | fenster 300 600 .8; fenster 780 600 .8 | 320 Das_wird/wieder.@8 | z=1
 b1 Eine Kollegin verschüttet Kaffee. Nina sagt: Passiert doch jedem! >> Und wenn es ihr passiert?
 = blau | nina 280 laecheln; lea 830 um sorge | tasse 560 1590 1.2 | 320 Passiert_doch/jedem!@6 | z=5 klirr@2
 b2 Mittags verschüttet sie selbst einen. Sie zischt: Typisch. Du Trampel. ~.6 >> Wer redet so?
 = grau | nina 420 streng n14 | tasse 700 1600 1.2 | 420 Du_Trampel.@7 | z=8 klirr@1 zisch@5:.4
-b3 Abends im Spiegel findet sie zehn Fehler. In zehn Sekunden. >> Was sagt sie zu denen?
-= nacht | nina 330 ernst gesicht | spiegel 780 1560 1.1; gesicht 780 1080 1 nina; kreuz 700 1080 .4 @5; kreuz 860 1200 .4 @6; kreuz 760 1320 .4 @7 | | z
-b4 Hinter ihr steht ihre Tochter. Sie hat alles gehört. ~.7 >> Was lernt sie gerade?
-= nacht | nina 700 um sorge; kindnina 330 ernst s.58 | tuer 160 1500 1 offen | | stille@e:.7
+b4 Abends vor dem Spiegel. Hinter ihr steht ihre Tochter. Sie hat alles gehört. ~.7 >> Was lernt sie gerade?
+= nacht | nina 700 traurig; kindnina 330 ernst s.58 | tuer 160 1500 1 offen; spiegel 960 1560 .9 | | stille@e:.7
 d1 So hat Nina es auch gelernt. An der Badezimmertür. Von ihrer Mutter. >> Wer hat damit angefangen?
 = warm | mama 700 streng; kindnina 330 ernst s.62 | spiegel 960 1560 .9; tuer 160 1500 1 offen
-d2 Und du? Was hast du heute Morgen zu dir gesagt? ~.5 >> War das nett?
-= blau | lea 330 ernst | spiegel 780 1560 1.1; gesicht 780 1080 1 lea
-g1 Das ist Selbstabwertung. Nett zu allen. Außer zu einer. ~.5 >> Womit hat die das verdient?
-= grau | nina 300 streng vor; nina 800 um traurig | | | begriff=SELBSTABWERTUNG@2
 e1 Eigentlich hättest du mit so einer Freundin längst Schluss gemacht. ~.5 >> Und mit mir?
 = nacht | nina 300 geist streng; nina 760 um traurig | tuer 1000 1500 1 zu
-k1 Was würdest du ihr sagen, wenn sie nicht du wäre? ~.8 >> Warum sage ich es nicht?
+g1 Das ist Selbstabwertung. Nett zu allen. Außer zu einer. ~.5 >> Womit hat die das verdient?
+= grau | nina 300 streng vor; nina 800 um traurig | | | begriff=SELBSTABWERTUNG@2
+k1 Bist du nur zu anderen nett? Oder auch zu dir? ~.8 >> Welche Seite bin ich?
 = warm | nina 330 laecheln reicht | spiegel 780 1560 1.1; gesicht 780 1080 1 nina laecheln; herz 780 760 .6 @8
-C Zu Fremden so weich. Zu dir selbst so hart.
-C Mit so einer Freundin hättest du längst Schluss gemacht.\n\nWas würdest du ihr sagen, wenn sie nicht du wäre?\n\n#eigentlich #psychologie #selbstliebe #selbstzweifel #innerekritikerin
+C Zu Fremden so weich. Zu dir selbst so hart.\nMit so einer Freundin hättest du längst Schluss gemacht.\n\nBist du nur zu anderen nett? Oder auch zu dir?\nSchreib A oder B:\nA: Nur zu anderen\nB: Auch zu mir\n\nSätze, die du nie gesagt hast, Teil 17. Folge für Teil 18.\n\n#eigentlich #psychologie #selbstliebe #selbstzweifel #innerekritikerin

@@ -2,7 +2,7 @@
   "eingang": "eingang",
   "dienste": ["instagram", "tiktok"],
   "modus": "warteschlange",
-  "abstand_minuten": 30,
+  "abstand_minuten": 480,
   "max_wartend": 10,
   "max_versuche": 3
 }

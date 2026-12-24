@@ -38,6 +38,10 @@ Gute Beispiele:
 Die Endfrage jedes Videos ist individuell und persönlich.
 Der Markensatz darf danach nur stehen, wenn er wirklich passt. Nicht in jedem Video erzwingen.
 
+## Tempo
+
+2 bis 3 Reels am Tag (Wunsch des Nutzers vom 24.12.2026), nicht mehrere direkt nacheinander.
+
 ## Stimme
 
 Alle Videos des Accounts sprechen mit der eigenen KI-Stimme des Nutzers: `raas-video/werkstatt/stimme/eigentlich.wav` mit den Einstellungen in `eigentlich.json`.

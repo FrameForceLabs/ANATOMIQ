@@ -1,4 +1,8 @@
 # 131 | Gelesen | Gelesen | Skins_2 | 1
+T 39
+U Magst du mich noch?
+O Ich warte | Ich lasse auf Gelesen
+P A oder B? Ab wie vielen Stunden ohne Antwort wird es unhöflich?
 S Eine Nachricht ist gelesen, und im Kopf entstehen fünfzig Antworten, die nie kommen.
 W Zwei blaue Haken sagen nichts, und sie hört alles.
 F Sie wartet auf seine Antwort.
@@ -6,6 +10,7 @@ V Sie wartet auf die Erlaubnis, sich zu beruhigen.
 A Der Chef schreibt „Wir müssen reden“. Die Mutter, die beim Schweigen nachrechnete.
 E Der Mensch, dessen Antwort über den eigenen Tag entscheidet.
 Q erfunden; Overthinking ist Umgangssprache
+Z %. Minute||140
 55454 Zahl Gelesen um zwei. Um sieben nach zwei hat sie sich im Kopf getrennt.
 44444 Kleine Sie legt das Handy weg. Und dreht es wieder um.
 43444 Falsch Du wartest nicht auf Antwort. Du wartest auf Ruhe.
@@ -16,11 +21,8 @@ Q erfunden; Overthinking ist Umgangssprache
 44334 Zahl Fünfzig Antworten im Kopf. Null im Handy.
 43343 Kleine Sie prüft, ob das WLAN geht. Es geht.
 33434 Widerspruch Er schweigt sieben Minuten. Sie hört ein ganzes Gespräch.
-Z %. Minute||140
 h1 Gelesen um zwei. Um sieben nach zwei hat sie sich im Kopf getrennt. ~.4 >> Was ist passiert?
 = chat Finn ❤️,online | >Freu mich auf heute Abend 🥰 ✓✓ | | | herz@e:.5
-a1 Eine Minute. Bestimmt tippt er gerade. >> Und wenn nicht?
-= warm | anna 330 laecheln handy | fenster 780 620 .9 | ~340 Er_tippt.@3 | z=1
 b1 Drei Minuten. War der Smiley zu viel? >> Zu viel wofür?
 = warm | anna 330 sorge handy | wort 780 720 1.4 🥰 | ~340 Zu_viel?@5 | z=3
 b2 Fünf Minuten. Er lacht gerade. Mit jemandem. Über sie. >> Woher weiß sie das?
@@ -29,17 +31,12 @@ b3 Sieben Minuten. Sie wohnt schon allein. Mit zwei Katzen. ~.5 >> Und in echt?
 = nacht | anna 330 traurig handy sitzt n14 | karton 780 1560 1.1; karton 780 1370 .9 | ~340 Wer_nimmt/die_Couch?@4 | z=7
 b4 Er schreibt: Sorry, war beim Zahnarzt. Freu mich auch! ~.6 >> Und sie?
 = chat Finn ❤️,online | >Freu mich auf heute Abend 🥰; Sorry, war beim Zahnarzt 😬 @2; Freu mich auch! ❤️ @6 | | | z=29
-b5 Sie ist sofort glücklich. Bis zur nächsten Nachricht. >> Warum hört das nie auf?
-= rosa | anna 420 laecheln handy hoch | herz 760 620 1
-d1 Der Chef schreibt: Haben Sie kurz Zeit? Und dein Bauch kündigt schon. >> Und früher?
-= blau | jan 330 sorge handy sitzt | laptop 700 1226 1.2 Kurz/Zeit?; tisch 700 1560 | ~340 Gekündigt!@9
 d2 Als Kind hast du Mamas Schweigen übersetzt. Das war dein Job. >> Und was ist es heute?
 = abend | kindanna 300 sorge ernst; mama 800 ernst | tuer 990 1500 1 offen | ~330 Ist_sie_böse?@4
-g1 Heute heißt es Overthinking. Ein Haken wird zum Urteil. ~.5 >> Wer hat mich verurteilt?
-= nacht | anna 420 sorge ernst | haken 780 700 2 | | begriff=OVERTHINKING@2 stein@5:.4
 e1 Eigentlich wartest du nicht auf ihn. Du wartest auf die Erlaubnis, dich zu beruhigen. ~.5 >> Wer gibt sie mir?
 = nacht | anna 420 muede handy n14 | nachtfenster 780 620
-k1 Wessen Haken entscheiden über deinen Tag? ~.8 >> Darf ich das ändern?
+g1 Heute heißt es Overthinking. Ein Haken wird zum Urteil. ~.5 >> Wer hat mich verurteilt?
+= nacht | anna 420 sorge ernst | haken 780 700 2 | | begriff=OVERTHINKING@2 stein@5:.4
+k1 Bist du die, die wartet? Oder lässt du auf Gelesen? ~.8 >> Welche Seite bin ich?
 = warm | anna 420 laecheln haengt | tischlein 760 1560; handygross 760 1130 .4 ✓✓
-C Gelesen um 14:02. Um 14:07 hat sie sich im Kopf schon getrennt.
-C Er war beim Zahnarzt.\n\nWessen Haken entscheiden über deinen Tag?\n\n#eigentlich #psychologie #overthinking #gelesen #beziehung
+C Gelesen um 14:02. Um 14:07 hat sie sich im Kopf schon getrennt.\nEr war beim Zahnarzt.\n\nBist du die, die wartet? Oder lässt du auf Gelesen?\nSchreib A oder B:\nA: Ich warte\nB: Ich lasse auf Gelesen\n\nSätze, die du nie gesagt hast, Teil 39. Folge für Teil 40.\n\n#eigentlich #psychologie #overthinking #gelesen #beziehung

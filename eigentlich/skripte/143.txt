@@ -1,4 +1,8 @@
 # 143 | Zu empfindlich | Zu empfindlich | snowfall | 3
+T 11
+U Ich weiß, was passiert ist.
+O Ich glaube mir | Ich frage erst
+P A oder B? Welchen Satz hast du öfter gehört: „Hab ich nie gesagt“ oder „Du übertreibst“?
 S Er nennt sie empfindlich, bis sie ihn fragt, was sie gerade fühlt.
 W Sie weint, und er erklärt ihr, dass nichts ist.
 F Sie übertreibt.
@@ -6,6 +10,7 @@ V Wer oft genug hört, dass er falsch fühlt, fragt irgendwann nach.
 A Die Schwiegermutter mit dem Witz. Das Kind, das sich angeblich nicht weh getan hat.
 E Ein Gefühl, das einem jemand ausgeredet hat.
 Q erfunden; Gaslighting ist ein bekannter Begriff; Hilfsnummer in der Bildunterschrift
+Z % × empfindlich||115
 55454 Widerspruch Sie weint. Und fragt ihn, ob sie gerade wirklich traurig ist.
 44444 Zahl Achtzigmal empfindlich. Dann glaubt sie es.
 43444 Falsch Sie ist nicht empfindlich. Sie ist überstimmt.
@@ -16,28 +21,20 @@ Q erfunden; Gaslighting ist ein bekannter Begriff; Hilfsnummer in der Bildunters
 44334 Zahl Zwei Menschen im Raum. Nur einer hat Gefühle, die stimmen.
 43343 Kleine Sie wischt die Träne weg. Und sagt Entschuldigung.
 33434 Widerspruch Sie hat es gehört. Er sagt: Hast du nicht.
-Z % × empfindlich||115
 h1 Sie weint. Und fragt ihn, ob sie gerade wirklich traurig ist. ~.6 >> Warum fragt sie ihn das?
 = nacht | mira 300 traenen; tom 830 um ernst | | 320 Bin_ich_traurig?@4 | stille@e
 a1 Am Anfang vergisst er ihren Geburtstag. Sie ist verletzt. Er lacht. >> Was sagt er?
 = abend | mira 280 traurig; tom 830 um laecheln | tischlein 550 1560; kuchen 550 1226 1 | 760 Bist_du/empfindlich!@9 | z=1
-b1 Dann macht er Witze über ihre Stimme. Vor allen. Sie wird rot. >> Und die anderen?
-= warm | tom 640 um laecheln vor; ben 860 um laecheln; mira 280 traurig | lampe 550 420 | 620 War_ein_Witz!@7 | z=20
 b2 Sie sagt: Du hast mich angeschrien. Er sagt: Hab ich nie. ~.6 >> Wer hat recht?
 = blau | mira 280 ernst; tom 830 um laecheln | | 300 Du_hast/geschrien.@4 !7; 780 Hab_ich_nie.@8 | z=50
 b3 Sie fängt an, alles aufzuschreiben. Damit sie sich selbst glaubt. ~.6 >> Hilft das?
 = nacht | mira 330 sorge sitzt tief | tisch 680 1560; zettel 700 1110 .9 Dienstag:/Er_hat/geschrien. | | z=80 stift@4
-b4 Und eines Abends fragt sie ihn: Ist das jetzt schlimm oder nicht? ~.7 >> Was ist mit ihr passiert?
-= nacht | mira 300 traurig; tom 830 um ernst sitzt | | 320 Ist_das/schlimm?@6 | z=100
 d1 Das Kind fällt hin. Opa sagt: Das tut doch gar nicht weh. ~.5 >> Wer weiß das besser?
 = park | kindnina 330 traenen; opa 820 um ernst | ball 560 1600 | 760 Tut_gar/nicht_weh!@6
-d2 Und im Büro heißt es: Nimm doch nicht alles so persönlich. >> War es denn persönlich?
-= blau | chef 820 um laecheln; anna 280 traurig | laptop 550 1226 1; tischlein 550 1560 | 760 Nicht_so/persönlich!@6
-g1 Das heißt Gaslighting. Er dreht am Licht und sagt: Es ist hell. ~.6 >> Woran merke ich das?
-= nacht | tom 760 um laecheln vor; mira 260 sorge | lampe 520 640 #6A6A7A | | begriff=GASLIGHTING@2 dunkel@6
 e1 Eigentlich warst du nie zu empfindlich. Du warst nur zu oft überstimmt. ~.6 >> Was habe ich gefühlt?
 = grau | mira 420 ernst brust | herz 780 640 1.1
-k1 Welches Gefühl hat dir jemand ausgeredet? ~.8 >> Stimmte es?
-= warm | mira 330 ernst; nina 800 um traurig reicht | lampe 560 420 | 780 Ich_glaub_dir.@5
-C Sie weint und fragt ihn, ob sie gerade traurig ist.
-C Du bist nicht zu empfindlich. Du wurdest zu oft überstimmt.\n\nWelches Gefühl hat dir jemand ausgeredet?\n\nWenn du das gerade erlebst: Hilfetelefon Gewalt gegen Frauen, 116 016. Kostenlos, anonym, rund um die Uhr.\n\n#eigentlich #psychologie #gaslighting #toxischebeziehung #redflags
+g1 Das heißt Gaslighting. Er dreht am Licht und sagt: Es ist hell. ~.6 >> Woran merke ich das?
+= nacht | tom 760 um laecheln vor; mira 260 sorge | lampe 520 640 #6A6A7A | | begriff=GASLIGHTING@2 dunkel@6
+k1 Glaubst du dir selbst? Oder fragst du erst, ob es schlimm war? ~.8 >> Welche Seite bin ich?
+= warm | mira 330 ernst; nina 800 um traurig reicht | lampe 560 420
+C Sie weint und fragt ihn, ob sie gerade traurig ist.\nDu bist nicht zu empfindlich. Du wurdest zu oft überstimmt.\n\nGlaubst du dir selbst? Oder fragst du erst, ob es schlimm war?\nSchreib A oder B:\nA: Ich glaube mir\nB: Ich frage erst\n\nSätze, die du nie gesagt hast, Teil 11. Folge für Teil 12.\n\n#eigentlich #psychologie #gaslighting #toxischebeziehung #redflags

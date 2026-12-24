@@ -1,4 +1,8 @@
 # 189 | Der stärkste Mann | Der stärkste Mann | Memory_Reboot | 2
+T 2
+U Ich kann nicht mehr.
+O Ich trage alles | Ich hab’s nie gemerkt
+P A oder B? Und ganz ehrlich: Wer trägt in deiner Familie am meisten und sagt nichts?
 S Ein Mann trägt für alle die Kisten, bis er an einer Einkaufstüte zusammenbricht.
 W Den Schrank hat er geschafft, die Milch nicht mehr.
 F Er kann alles tragen.
@@ -6,6 +10,7 @@ V Der Körper sagt den Satz, den er nie gesagt hat.
 A Die Frau, die nicht krank sein darf. Der Junge, der nicht weinen sollte.
 E Eine Kleinigkeit, an der alles zusammenbrach.
 Q erfunden; keine medizinische Aussage, bei Beschwerden zum Arzt
+Z % kg|GETRAGEN|170
 55454 Widerspruch Er hat Klaviere getragen. Er bricht an einer Tüte Milch zusammen.
 44444 Zahl Vierhundert Kilo. Und dann ein Liter Milch.
 43444 Falsch Er war nie stark. Er war nur leise.
@@ -16,28 +21,20 @@ Q erfunden; keine medizinische Aussage, bei Beschwerden zum Arzt
 44334 Zahl Zwanzig Jahre Ja. Ein Liter Nein.
 43343 Kleine Er lächelt. Sein Knie zittert.
 33434 Widerspruch Alle lehnen sich an ihn. Er lehnt sich nirgends an.
-Z % kg|GETRAGEN|170
 h1 Er hat Klaviere getragen. Er bricht an einer Tüte Milch zusammen. ~.6 >> Wie geht das?
 = strasse | papa 420 auf tief n16 | milch9 700 1560 1; platsch9 840 1600 1 | | z=1 riss@8 platsch@e stille@e
-a1 Fünfzig Kilo: Er trägt den Umzug seiner Schwester. Kein Problem, sagt er. >> Hat sie gefragt, ob er kann?
-= warm | papa 330 laecheln reicht haelt=karton; lea 840 um laecheln | karton 620 1560 1.1 | 340 Kein_Problem!@9 | z=50
-b1 Zweihundert: Die Schulden vom Bruder. Den Streit der Eltern. Die Nachtschicht. >> Wo legt er das hin?
+b1 Erst trägt er die Schulden vom Bruder. Dann den Streit der Eltern. >> Wo legt er das hin?
 = nacht | papa 420 ernst vor | karton 700 1130 1 Schulden; karton 700 960 .9 Streit; karton 700 810 .8 Nacht | | z=200 stein@3 stein@6 stein@8
-b2 Dreihundert: Er kann nicht schlafen. Er sagt: Bin nur müde. ~.6 >> Nur?
-= bett nacht | papa sorge | uhr 760 620 1 03:40; herz 760 820 .7 | | z=300 herz@4
-b3 Vierhundert. Alle sagen: Auf dich kann man sich verlassen. ~.6 >> Und er? Auf wen?
+b3 Vierhundert Kilo. Alle sagen: Auf dich kann man sich verlassen. ~.6 >> Und er? Auf wen?
 = warm | papa 420 laecheln; oma 640 um laecheln; lea 800 um laecheln; ben 940 um laecheln | | 640 Auf_dich/ist_Verlass!@3 | z=400
 b4 Dann reißt die Tüte. Es ist nur Milch. Und er steht nicht mehr auf. ~1 >> Wer hilft ihm hoch?
 = strasse | papa 420 traenen sitzt n12 | milch9 700 1560 1; platsch9 840 1600 1 | | z=401 riss@3 platsch@6 stille@e
-d1 Kennst du die, die nie krank ist? Sie wird im Urlaub krank. Immer. >> Warum genau dann?
-= see | mama 330 muede sitzt | sonne 840 480 1; tasse 640 1560 1
-d2 Er war acht. Opa ist gestorben. Man sagte ihm: Jetzt musst du stark sein. ~.6 >> Für wen?
+d2 Mit acht hieß es: Jetzt musst du stark sein. ~.6 >> Für wen?
 = herbst | mama 780 um traenen; kindben 300 ernst | | 760 Sei_stark.@8
-g1 Das ist Unterdrückung. Der Körper redet, wenn der Mund es nicht tut. ~.5 >> Was sagt er?
-= grau | papa 420 muede brust | herz 780 680 1.2 | | begriff=UNTERDRÜCKUNG@2 herz@5
 e1 Eigentlich warst du nie so stark. Du warst nur sehr leise. ~.7 >> Darf ich laut sein?
 = nacht | papa 420 traurig haengt | mond 820 520 .9
-k1 Wer trägt gerade alles und sagt: Kein Problem? ~.8 >> Bin ich das?
-= strasse | papa 300 traurig sitzt; kindlea 720 um ernst reicht haelt=milch9 | | 720 Ich_trag_die.@8
-C Er hat Klaviere getragen. Er bricht an einer Tüte Milch zusammen.
-C Er war nie so stark. Er war nur sehr leise.\n\nWer trägt gerade alles und sagt: Kein Problem?\n\n#eigentlich #psychologie #starksein #überforderung #männer
+g1 Das ist Unterdrückung. Der Körper redet, wenn der Mund es nicht tut. ~.5 >> Was sagt er?
+= grau | papa 420 muede brust | herz 780 680 1.2 | | begriff=UNTERDRÜCKUNG@2 herz@5
+k1 Bist du der, der alles trägt? Oder der, der nichts merkt? ~.8 >> Welche Seite bin ich?
+= strasse | papa 300 traurig sitzt; kindlea 720 um ernst reicht haelt=milch9
+C Er hat Klaviere getragen. Er bricht an einer Tüte Milch zusammen.\nEr war nie so stark. Er war nur sehr leise.\n\nBist du der, der alles trägt? Oder der, der nichts merkt?\nSchreib A oder B:\nA: Ich trage alles\nB: Ich hab’s nie gemerkt\n\nSätze, die du nie gesagt hast, Teil 2. Folge für Teil 3.\n\n#eigentlich #psychologie #starksein #überforderung #männer

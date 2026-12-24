@@ -1,16 +1,14 @@
 {
  "titel": "Der Zeitladen",
  "zeilen": [
-  {"id":"h1","scene":0,"text":"Er verkauft einen Tag für hundert Euro. Am Sonntag will er ihn zurück.","hold":0.5},
-  {"id":"a1","scene":1,"text":"Der Laden heißt Arbeit. Alle verkaufen hier. Jan verkauft auch.","hold":0.35},
-  {"id":"b1","scene":2,"text":"Zuerst die Dienstage. Wer braucht schon einen Dienstag?","hold":0.35},
-  {"id":"b2","scene":2,"text":"Dann die Abende. Sein Sohn hatte einen Auftritt. Es gibt ein Video.","hold":0.6},
-  {"id":"b3","scene":2,"text":"Er kauft Zeit zurück. Putzfrau, Lieferdienst, Fastpass. Alles sehr teuer.","hold":0.35},
-  {"id":"b4","scene":2,"text":"Dann steht sein Sohn da. Mit fünf Euro. Für eine Stunde Papa.","hold":0.9},
-  {"id":"d1","scene":3,"text":"Du kommst spät heim und bringst Blumen mit. Sie wollte nur mit dir essen.","hold":0.35},
-  {"id":"d2","scene":3,"text":"Dein Papa war immer müde. Du hast gelernt, leise neben ihm zu spielen.","hold":0.5},
+  {"id":"h0","scene":0,"text":"Das hast du nie gesagt.","hold":0.35},
+  {"id":"h1","scene":0,"text":"Sein Sohn hält ihm fünf Euro hin. Für eine Stunde Papa.","hold":0.5},
+  {"id":"b1","scene":1,"text":"Jan verkauft seine Tage an die Arbeit. Zuerst die Dienstage.","hold":0.35},
+  {"id":"b2","scene":1,"text":"Dann die Abende. Sein Sohn hatte einen Auftritt. Es gibt ein Video.","hold":0.6},
+  {"id":"b3","scene":1,"text":"Er kauft Zeit zurück. Putzfrau, Lieferdienst, Fastpass. Alles sehr teuer.","hold":0.35},
+  {"id":"d1","scene":2,"text":"Du kommst spät heim und bringst Blumen mit. Sie wollte nur mit dir essen.","hold":0.35},
+  {"id":"e1","scene":3,"text":"Eigentlich arbeitest du für ein Leben, das ohne dich stattfindet.","hold":0.6},
   {"id":"g1","scene":4,"text":"Zeit gegen Geld. Ein Tausch, den man nicht rückgängig machen kann.","hold":0.5},
-  {"id":"e1","scene":5,"text":"Eigentlich arbeitest du für ein Leben, das ohne dich stattfindet.","hold":0.6},
-  {"id":"k1","scene":6,"text":"Welchen Tag würdest du zurückkaufen, egal was er kostet?","hold":0.8}
+  {"id":"k1","scene":5,"text":"Bist du der, der noch arbeitet? Oder das Kind, das wartet?","hold":0.8}
  ]
 }
