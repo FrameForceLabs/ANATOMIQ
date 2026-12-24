@@ -1,1 +1,782 @@
-window.TIMING={"total": 55.79000000000009, "segments": [{"id": "h1", "scene": 0, "text": "Zweitausend Jahre lang passiert gar nichts. Dann wird er grün.", "start": 0.1, "end": 4.275, "words": [["Zweitausend", 0.1, 0.795], ["Jahre", 0.795, 1.16], ["lang", 1.16, 1.47], ["passiert", 1.47, 2.0], ["gar", 2.0, 2.255], ["nichts.", 2.255, 2.73], ["Dann", 2.91, 3.22], ["wird", 3.22, 3.53], ["er", 3.53, 3.73], ["grün.", 3.73, 4.095]]}, {"id": "a1", "scene": 1, "text": "Das ist echt. Eine alte Festung in der Wüste.", "start": 4.995, "end": 8.2, "words": [["Das", 4.995, 5.25], ["ist", 5.25, 5.505], ["echt.", 5.505, 5.87], ["Eine", 6.05, 6.36], ["alte", 6.36, 6.67], ["Festung", 6.67, 7.145], ["in", 7.145, 7.345], ["der", 7.345, 7.6], ["Wüste.", 7.6, 8.02]]}, {"id": "a2", "scene": 1, "text": "Jahr eins. Ein Dattelkern fällt in den Staub.", "start": 8.77, "end": 11.940000000000001, "words": [["Jahr", 8.77, 9.08], ["eins.", 9.08, 9.445], ["Ein", 9.625, 9.88], ["Dattelkern", 9.88, 10.52], ["fällt", 10.52, 10.885], ["in", 10.885, 11.085], ["den", 11.085, 11.34], ["Staub.", 11.34, 11.76]]}, {"id": "b1", "scene": 2, "text": "Jahr hundert. Jahr fünfhundert. Er liegt da.", "start": 12.510000000000002, "end": 15.770000000000001, "words": [["Jahr", 12.51, 12.82], ["hundert.", 12.82, 13.35], ["Jahr", 13.53, 13.84], ["fünfhundert.", 13.84, 14.59], ["Er", 14.77, 14.97], ["liegt", 14.97, 15.335], ["da.", 15.335, 15.59]]}, {"id": "b2", "scene": 2, "text": "Jahr tausend. Keiner weiß, dass es ihn gibt.", "start": 16.34, "end": 19.455, "words": [["Jahr", 16.34, 16.65], ["tausend.", 16.65, 17.18], ["Keiner", 17.36, 17.78], ["weiß,", 17.78, 18.145], ["dass", 18.145, 18.455], ["es", 18.455, 18.655], ["ihn", 18.655, 18.91], ["gibt.", 18.91, 19.275]]}, {"id": "b3", "scene": 2, "text": "Dann finden ihn Forscher. Und legen ihn in eine Schublade.", "start": 20.025, "end": 23.979999999999993, "words": [["Dann", 20.025, 20.335], ["finden", 20.335, 20.755], ["ihn", 20.755, 21.01], ["Forscher.", 21.01, 21.595], ["Und", 21.775, 22.03], ["legen", 22.03, 22.395], ["ihn", 22.395, 22.65], ["in", 22.65, 22.85], ["eine", 22.85, 23.16], ["Schublade.", 23.16, 23.8]]}, {"id": "b4", "scene": 2, "text": "Jahrzehnte später steckt eine Frau ihn in die Erde.", "start": 24.699999999999992, "end": 28.054999999999993, "words": [["Jahrzehnte", 24.7, 25.34], ["später", 25.34, 25.76], ["steckt", 25.76, 26.18], ["eine", 26.18, 26.49], ["Frau", 26.49, 26.8], ["ihn", 26.8, 27.055], ["in", 27.055, 27.255], ["die", 27.255, 27.51], ["Erde.", 27.51, 27.875]]}, {"id": "b5", "scene": 2, "text": "Ein paar Wochen lang nichts. Dann kommt ein grünes Blatt.", "start": 28.624999999999993, "end": 32.52499999999999, "words": [["Ein", 28.625, 28.88], ["paar", 28.88, 29.19], ["Wochen", 29.19, 29.61], ["lang", 29.61, 29.92], ["nichts.", 29.92, 30.395], ["Dann", 30.575, 30.885], ["kommt", 30.885, 31.25], ["ein", 31.25, 31.505], ["grünes", 31.505, 31.925], ["Blatt.", 31.925, 32.345]]}, {"id": "c1", "scene": 3, "text": "Heute ist er ein großer Baum.", "start": 33.544999999999995, "end": 35.58500000000001, "words": [["Heute", 33.545, 33.91], ["ist", 33.91, 34.165], ["er", 34.165, 34.365], ["ein", 34.365, 34.62], ["großer", 34.62, 35.04], ["Baum.", 35.04, 35.405]]}, {"id": "d1", "scene": 4, "text": "Du bist fünfundvierzig. Du wolltest immer malen.", "start": 36.30500000000001, "end": 39.60500000000002, "words": [["Du", 36.305, 36.505], ["bist", 36.505, 36.815], ["fünfundvierzig.", 36.815, 37.73], ["Du", 37.91, 38.11], ["wolltest", 38.11, 38.64], ["immer", 38.64, 39.005], ["malen.", 39.005, 39.425]]}, {"id": "d2", "scene": 4, "text": "Der Farbkasten steht seit zwanzig Jahren im Keller.", "start": 40.17500000000002, "end": 43.49500000000003, "words": [["Der", 40.175, 40.43], ["Farbkasten", 40.43, 41.07], ["steht", 41.07, 41.435], ["seit", 41.435, 41.745], ["zwanzig", 41.745, 42.22], ["Jahren", 42.22, 42.64], ["im", 42.64, 42.84], ["Keller.", 42.84, 43.315]]}, {"id": "d3", "scene": 4, "text": "Du sagst: Dafür ist es jetzt zu spät.", "start": 44.06500000000003, "end": 46.61500000000005, "words": [["Du", 44.065, 44.265], ["sagst:", 44.265, 44.685], ["Dafür", 44.685, 45.05], ["ist", 45.05, 45.305], ["es", 45.305, 45.505], ["jetzt", 45.505, 45.87], ["zu", 45.87, 46.07], ["spät.", 46.07, 46.435]]}, {"id": "e1", "scene": 5, "text": "Eigentlich hat dem Kern nie die Zeit gefehlt. Nur die Erde.", "start": 47.43500000000005, "end": 51.480000000000075, "words": [["Eigentlich", 47.435, 48.075], ["hat", 48.075, 48.33], ["dem", 48.33, 48.585], ["Kern", 48.585, 48.895], ["nie", 48.895, 49.15], ["die", 49.15, 49.405], ["Zeit", 49.405, 49.715], ["gefehlt.", 49.715, 50.245], ["Nur", 50.425, 50.68], ["die", 50.68, 50.935], ["Erde.", 50.935, 51.3]]}, {"id": "k1", "scene": 6, "text": "Was legst du diese Woche in die Erde?", "start": 52.300000000000075, "end": 54.670000000000094, "words": [["Was", 52.3, 52.555], ["legst", 52.555, 52.92], ["du", 52.92, 53.12], ["diese", 53.12, 53.485], ["Woche", 53.485, 53.85], ["in", 53.85, 54.05], ["die", 54.05, 54.305], ["Erde?", 54.305, 54.67]]}]};
+window.TIMING={
+ "total": 50.669,
+ "segments": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "cap": "Zweitausend Jahre lang passiert gar nichts. Dann wird er grün.",
+   "say": "Zweitausend Jahre lang passiert gar nichts. Dann wird er grün.",
+   "score": 1.0,
+   "asr": "2000 Jahre lang passiert gar nichts, dann wird er grün.",
+   "emph": [],
+   "start": 0.12,
+   "end": 3.273,
+   "words": [
+    [
+     "Zweitausend",
+     0.12,
+     0.58
+    ],
+    [
+     "Jahre",
+     0.75,
+     0.98
+    ],
+    [
+     "lang",
+     0.99,
+     1.3
+    ],
+    [
+     "passiert",
+     1.31,
+     1.71
+    ],
+    [
+     "gar",
+     1.71,
+     1.87
+    ],
+    [
+     "nichts.",
+     1.87,
+     2.1
+    ],
+    [
+     "Dann",
+     2.35,
+     2.51
+    ],
+    [
+     "wird",
+     2.51,
+     2.75
+    ],
+    [
+     "er",
+     2.75,
+     2.9
+    ],
+    [
+     "grün.",
+     2.91,
+     3.26
+    ]
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "cap": "Das ist echt. Eine alte Festung in der Wüste.",
+   "say": "Das ist echt. Eine alte Festung in der Wüste.",
+   "score": 1.0,
+   "asr": "Das ist echt, eine alte Festung in der Wüste.",
+   "emph": [],
+   "start": 4.073,
+   "end": 7.131,
+   "words": [
+    [
+     "Das",
+     4.073,
+     4.213
+    ],
+    [
+     "ist",
+     4.303,
+     4.586
+    ],
+    [
+     "echt.",
+     4.623,
+     4.933
+    ],
+    [
+     "Eine",
+     5.183,
+     5.423
+    ],
+    [
+     "alte",
+     5.423,
+     5.813
+    ],
+    [
+     "Festung",
+     5.823,
+     6.303
+    ],
+    [
+     "in",
+     6.303,
+     6.383
+    ],
+    [
+     "der",
+     6.383,
+     6.543
+    ],
+    [
+     "Wüste.",
+     6.543,
+     7.131
+    ]
+   ]
+  },
+  {
+   "id": "a2",
+   "scene": 1,
+   "cap": "Jahr eins. Ein Dattelkern fällt in den Staub.",
+   "say": "Jahr eins. Ein Dattelkern fällt in den Staub.",
+   "score": 0.971,
+   "asr": "Ja 1. Ein Dattelkern fällt in den Staub.",
+   "emph": [],
+   "start": 7.581,
+   "end": 10.696,
+   "words": [
+    [
+     "Jahr",
+     7.581,
+     7.761
+    ],
+    [
+     "eins.",
+     8.131,
+     8.381
+    ],
+    [
+     "Ein",
+     8.611,
+     8.841
+    ],
+    [
+     "Dattelkern",
+     8.851,
+     9.651
+    ],
+    [
+     "fällt",
+     9.651,
+     9.971
+    ],
+    [
+     "in",
+     9.971,
+     10.051
+    ],
+    [
+     "den",
+     10.051,
+     10.281
+    ],
+    [
+     "Staub.",
+     10.291,
+     10.696
+    ]
+   ]
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "cap": "Jahr hundert. Jahr fünfhundert. Er liegt da.",
+   "say": "Jahr hundert. Jahr fünfhundert. Er liegt da.",
+   "score": 1.0,
+   "asr": "Jahrhundert, Jahr 500, er liegt da.",
+   "emph": [],
+   "start": 11.346,
+   "end": 14.086,
+   "words": [
+    [
+     "Jahr",
+     11.346,
+     11.576
+    ],
+    [
+     "hundert.",
+     11.576,
+     12.073
+    ],
+    [
+     "Jahr",
+     12.296,
+     12.606
+    ],
+    [
+     "fünfhundert.",
+     12.696,
+     13.086
+    ],
+    [
+     "Er",
+     13.416,
+     13.566
+    ],
+    [
+     "liegt",
+     13.576,
+     13.926
+    ],
+    [
+     "da.",
+     13.976,
+     14.086
+    ]
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "cap": "Jahr tausend. Keiner weiß, dass es ihn gibt.",
+   "say": "Jahr tausend. Keiner weiß, dass es ihn gibt.",
+   "score": 1.0,
+   "asr": "Jahrtausend, keiner weiß, dass es ihn gibt.",
+   "emph": [],
+   "start": 14.536,
+   "end": 17.266,
+   "words": [
+    [
+     "Jahr",
+     14.536,
+     14.916
+    ],
+    [
+     "tausend.",
+     14.926,
+     15.449
+    ],
+    [
+     "Keiner",
+     15.726,
+     16.046
+    ],
+    [
+     "weiß,",
+     16.046,
+     16.296
+    ],
+    [
+     "dass",
+     16.366,
+     16.526
+    ],
+    [
+     "es",
+     16.526,
+     16.716
+    ],
+    [
+     "ihn",
+     16.766,
+     16.926
+    ],
+    [
+     "gibt.",
+     16.926,
+     17.236
+    ]
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "cap": "Dann finden ihn Forscher. Und legen ihn in eine Schublade.",
+   "say": "Dann finden ihn Forscher. Und legen ihn in eine Schublade.",
+   "score": 1.0,
+   "asr": "Dann finden ihn Forscher und legen ihn in eine Schublade.",
+   "emph": [],
+   "start": 17.716,
+   "end": 21.213,
+   "words": [
+    [
+     "Dann",
+     17.716,
+     17.936
+    ],
+    [
+     "finden",
+     17.946,
+     18.426
+    ],
+    [
+     "ihn",
+     18.426,
+     18.586
+    ],
+    [
+     "Forscher.",
+     18.586,
+     19.216
+    ],
+    [
+     "Und",
+     19.226,
+     19.456
+    ],
+    [
+     "legen",
+     19.466,
+     19.856
+    ],
+    [
+     "ihn",
+     19.866,
+     20.026
+    ],
+    [
+     "in",
+     20.026,
+     20.176
+    ],
+    [
+     "eine",
+     20.186,
+     20.346
+    ],
+    [
+     "Schublade.",
+     20.346,
+     21.214
+    ]
+   ]
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "cap": "Jahrzehnte später steckt eine Frau ihn in die Erde.",
+   "say": "Jahrzehnte später steckt eine Frau ihn in die Erde.",
+   "score": 1.0,
+   "asr": "Jahrzehnte später steckt eine Frau ihn in die Erde.",
+   "emph": [],
+   "start": 21.813,
+   "end": 24.755,
+   "words": [
+    [
+     "Jahrzehnte",
+     21.813,
+     22.513
+    ],
+    [
+     "später",
+     22.523,
+     22.993
+    ],
+    [
+     "steckt",
+     23.003,
+     23.403
+    ],
+    [
+     "eine",
+     23.403,
+     23.563
+    ],
+    [
+     "Frau",
+     23.563,
+     23.953
+    ],
+    [
+     "ihn",
+     23.963,
+     24.123
+    ],
+    [
+     "in",
+     24.123,
+     24.273
+    ],
+    [
+     "die",
+     24.283,
+     24.363
+    ],
+    [
+     "Erde.",
+     24.363,
+     24.753
+    ]
+   ]
+  },
+  {
+   "id": "b5",
+   "scene": 2,
+   "cap": "Ein paar Wochen lang nichts. Dann kommt ein grünes Blatt.",
+   "say": "Ein paar Wochen lang nichts. Dann kommt ein grünes Blatt.",
+   "score": 1.0,
+   "asr": "Ein paar Wochen lang nichts, dann kommt ein grünes Blatt.",
+   "emph": [],
+   "start": 25.205,
+   "end": 28.113,
+   "words": [
+    [
+     "Ein",
+     25.205,
+     25.398
+    ],
+    [
+     "paar",
+     25.435,
+     25.595
+    ],
+    [
+     "Wochen",
+     25.595,
+     25.915
+    ],
+    [
+     "lang",
+     25.915,
+     26.155
+    ],
+    [
+     "nichts.",
+     26.155,
+     26.385
+    ],
+    [
+     "Dann",
+     26.635,
+     26.875
+    ],
+    [
+     "kommt",
+     26.875,
+     27.105
+    ],
+    [
+     "ein",
+     27.115,
+     27.275
+    ],
+    [
+     "grünes",
+     27.275,
+     27.745
+    ],
+    [
+     "Blatt.",
+     27.755,
+     28.113
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "scene": 3,
+   "cap": "Heute ist er ein großer Baum.",
+   "say": "Heute ist er ein großer Baum.",
+   "score": 1.0,
+   "asr": "Heute ist er ein großer Baum.",
+   "emph": [],
+   "start": 29.213,
+   "end": 30.874,
+   "words": [
+    [
+     "Heute",
+     29.213,
+     29.443
+    ],
+    [
+     "ist",
+     29.443,
+     29.673
+    ],
+    [
+     "er",
+     29.683,
+     29.873
+    ],
+    [
+     "ein",
+     29.923,
+     30.083
+    ],
+    [
+     "großer",
+     30.083,
+     30.473
+    ],
+    [
+     "Baum.",
+     30.483,
+     30.873
+    ]
+   ]
+  },
+  {
+   "id": "d1",
+   "scene": 4,
+   "cap": "Du bist fünfundvierzig. Du wolltest immer malen.",
+   "say": "Du bist fünfundvierzig. Du wolltest immer malen.",
+   "score": 1.0,
+   "asr": "Du bist 45, du wolltest immer malen.",
+   "emph": [],
+   "start": 31.674,
+   "end": 34.361,
+   "words": [
+    [
+     "Du",
+     31.674,
+     31.734
+    ],
+    [
+     "bist",
+     31.744,
+     32.161
+    ],
+    [
+     "fünfundvierzig.",
+     32.704,
+     32.954
+    ],
+    [
+     "Du",
+     33.104,
+     33.254
+    ],
+    [
+     "wolltest",
+     33.264,
+     33.744
+    ],
+    [
+     "immer",
+     33.744,
+     34.064
+    ],
+    [
+     "malen.",
+     34.064,
+     34.334
+    ]
+   ]
+  },
+  {
+   "id": "d2",
+   "scene": 4,
+   "cap": "Der Farbkasten steht seit zwanzig Jahren im Keller.",
+   "say": "Der Farbkasten steht seit zwanzig Jahren im Keller.",
+   "score": 1.0,
+   "asr": "Der Farbkasten steht seit 20 Jahren im Keller.",
+   "emph": [],
+   "start": 34.811,
+   "end": 37.544,
+   "words": [
+    [
+     "Der",
+     34.811,
+     34.871
+    ],
+    [
+     "Farbkasten",
+     34.881,
+     35.831
+    ],
+    [
+     "steht",
+     35.841,
+     36.071
+    ],
+    [
+     "seit",
+     36.081,
+     36.271
+    ],
+    [
+     "zwanzig",
+     36.321,
+     36.551
+    ],
+    [
+     "Jahren",
+     36.641,
+     36.961
+    ],
+    [
+     "im",
+     36.961,
+     37.111
+    ],
+    [
+     "Keller.",
+     37.121,
+     37.544
+    ]
+   ]
+  },
+  {
+   "id": "d3",
+   "scene": 4,
+   "cap": "Du sagst: Dafür ist es jetzt zu spät.",
+   "say": "Du sagst: Dafür ist es jetzt zu spät.",
+   "score": 1.0,
+   "asr": "Du sagst, dafür ist es jetzt zu spät.",
+   "emph": [],
+   "start": 37.994,
+   "end": 40.801,
+   "words": [
+    [
+     "Du",
+     37.994,
+     38.054
+    ],
+    [
+     "sagst:",
+     38.064,
+     38.574
+    ],
+    [
+     "Dafür",
+     38.784,
+     39.254
+    ],
+    [
+     "ist",
+     39.264,
+     39.494
+    ],
+    [
+     "es",
+     39.504,
+     39.694
+    ],
+    [
+     "jetzt",
+     39.744,
+     40.064
+    ],
+    [
+     "zu",
+     40.064,
+     40.254
+    ],
+    [
+     "spät.",
+     40.304,
+     40.774
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 5,
+   "cap": "Eigentlich hat dem Kern nie die Zeit gefehlt. Nur die Erde.",
+   "say": "Eigentlich hat dem Kern nie die Zeit gefehlt. Nur die Erde.",
+   "score": 1.0,
+   "asr": "Eigentlich hat dem Kern nie die Zeit gefehlt, nur die Erde.",
+   "emph": [],
+   "start": 41.701,
+   "end": 45.389,
+   "words": [
+    [
+     "Eigentlich",
+     41.701,
+     42.171
+    ],
+    [
+     "hat",
+     42.171,
+     42.331
+    ],
+    [
+     "dem",
+     42.331,
+     42.561
+    ],
+    [
+     "Kern",
+     42.571,
+     42.961
+    ],
+    [
+     "nie",
+     42.971,
+     43.201
+    ],
+    [
+     "die",
+     43.211,
+     43.371
+    ],
+    [
+     "Zeit",
+     43.371,
+     43.681
+    ],
+    [
+     "gefehlt.",
+     43.691,
+     44.161
+    ],
+    [
+     "Nur",
+     44.491,
+     44.721
+    ],
+    [
+     "die",
+     44.731,
+     44.961
+    ],
+    [
+     "Erde.",
+     44.971,
+     45.389
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "scene": 6,
+   "cap": "Was legst du diese Woche in die Erde?",
+   "say": "Was legst du diese Woche in die Erde?",
+   "score": 1.0,
+   "asr": "Was legst du diese Woche in die Erde?",
+   "emph": [],
+   "start": 46.289,
+   "end": 48.069,
+   "words": [
+    [
+     "Was",
+     46.289,
+     46.429
+    ],
+    [
+     "legst",
+     46.519,
+     46.839
+    ],
+    [
+     "du",
+     46.839,
+     46.989
+    ],
+    [
+     "diese",
+     46.999,
+     47.239
+    ],
+    [
+     "Woche",
+     47.239,
+     47.479
+    ],
+    [
+     "in",
+     47.479,
+     47.629
+    ],
+    [
+     "die",
+     47.639,
+     47.719
+    ],
+    [
+     "Erde?",
+     47.719,
+     48.069
+    ]
+   ]
+  }
+ ]
+};
