@@ -1,1 +1,779 @@
-window.TIMING={"total": 56.15000000000009, "segments": [{"id": "h1", "scene": 0, "text": "Diese kleine Gans liebt einen Gummistiefel. Sie hält ihn für ihre Mama.", "start": 0.1, "end": 4.84, "words": [["Diese", 0.1, 0.465], ["kleine", 0.465, 0.885], ["Gans", 0.885, 1.195], ["liebt", 1.195, 1.56], ["einen", 1.56, 1.925], ["Gummistiefel.", 1.925, 2.73], ["Sie", 2.91, 3.165], ["hält", 3.165, 3.475], ["ihn", 3.475, 3.73], ["für", 3.73, 3.985], ["ihre", 3.985, 4.295], ["Mama.", 4.295, 4.66]]}, {"id": "a1", "scene": 1, "text": "Das ist echt. Eine Gans schlüpft. Keine Mutter ist da.", "start": 5.46, "end": 9.375, "words": [["Das", 5.46, 5.715], ["ist", 5.715, 5.97], ["echt.", 5.97, 6.335], ["Eine", 6.515, 6.825], ["Gans", 6.825, 7.135], ["schlüpft.", 7.135, 7.72], ["Keine", 7.9, 8.265], ["Mutter", 8.265, 8.685], ["ist", 8.685, 8.94], ["da.", 8.94, 9.195]]}, {"id": "a2", "scene": 1, "text": "Stunde eins. Sie schaut sich um. Was bewegt sich hier?", "start": 9.945, "end": 13.680000000000003, "words": [["Stunde", 9.945, 10.365], ["eins.", 10.365, 10.73], ["Sie", 10.91, 11.165], ["schaut", 11.165, 11.585], ["sich", 11.585, 11.895], ["um.", 11.895, 12.15], ["Was", 12.33, 12.585], ["bewegt", 12.585, 13.005], ["sich", 13.005, 13.315], ["hier?", 13.315, 13.68]]}, {"id": "b1", "scene": 2, "text": "Ein Forscher geht vorbei. In Gummistiefeln.", "start": 14.250000000000004, "end": 17.240000000000002, "words": [["Ein", 14.25, 14.505], ["Forscher", 14.505, 15.035], ["geht", 15.035, 15.345], ["vorbei.", 15.345, 15.82], ["In", 16.0, 16.2], ["Gummistiefeln.", 16.2, 17.06]]}, {"id": "b2", "scene": 2, "text": "Stunde dreizehn. Jetzt steht es fest: Das ist Mama.", "start": 17.810000000000002, "end": 21.345, "words": [["Stunde", 17.81, 18.23], ["dreizehn.", 18.23, 18.815], ["Jetzt", 18.995, 19.36], ["steht", 19.36, 19.725], ["es", 19.725, 19.925], ["fest:", 19.925, 20.29], ["Das", 20.29, 20.545], ["ist", 20.545, 20.8], ["Mama.", 20.8, 21.165]]}, {"id": "b3", "scene": 2, "text": "Sie läuft den Stiefeln hinterher. Durch Regen. Durch Matsch.", "start": 22.064999999999998, "end": 26.274999999999995, "words": [["Sie", 22.065, 22.32], ["läuft", 22.32, 22.685], ["den", 22.685, 22.94], ["Stiefeln", 22.94, 23.47], ["hinterher.", 23.47, 24.11], ["Durch", 24.29, 24.655], ["Regen.", 24.655, 25.075], ["Durch", 25.255, 25.62], ["Matsch.", 25.62, 26.095]]}, {"id": "b4", "scene": 2, "text": "Neben ihr watschelt eine echte Gans. Sie will zu den Stiefeln.", "start": 26.844999999999995, "end": 31.054999999999986, "words": [["Neben", 26.845, 27.21], ["ihr", 27.21, 27.465], ["watschelt", 27.465, 28.05], ["eine", 28.05, 28.36], ["echte", 28.36, 28.725], ["Gans.", 28.725, 29.09], ["Sie", 29.27, 29.525], ["will", 29.525, 29.835], ["zu", 29.835, 30.035], ["den", 30.035, 30.29], ["Stiefeln.", 30.29, 30.875]]}, {"id": "c1", "scene": 3, "text": "Die Stiefel haben sie nie geliebt. Sie waren nur zuerst da.", "start": 31.624999999999986, "end": 35.67, "words": [["Die", 31.625, 31.88], ["Stiefel", 31.88, 32.355], ["haben", 32.355, 32.72], ["sie", 32.72, 32.975], ["nie", 32.975, 33.23], ["geliebt.", 33.23, 33.76], ["Sie", 33.94, 34.195], ["waren", 34.195, 34.56], ["nur", 34.56, 34.815], ["zuerst", 34.815, 35.235], ["da.", 35.235, 35.49]]}, {"id": "d1", "scene": 4, "text": "Dein erster Freund hat sich oft tagelang nicht gemeldet.", "start": 36.49, "end": 40.12000000000002, "words": [["Dein", 36.49, 36.8], ["erster", 36.8, 37.22], ["Freund", 37.22, 37.64], ["hat", 37.64, 37.895], ["sich", 37.895, 38.205], ["oft", 38.205, 38.46], ["tagelang", 38.46, 38.99], ["nicht", 38.99, 39.355], ["gemeldet.", 39.355, 39.94]]}, {"id": "d2", "scene": 4, "text": "Wenn er wiederkam, hat dein Herz geklopft.", "start": 40.69000000000002, "end": 43.48000000000003, "words": [["Wenn", 40.69, 41.0], ["er", 41.0, 41.2], ["wiederkam,", 41.2, 41.84], ["hat", 41.84, 42.095], ["dein", 42.095, 42.405], ["Herz", 42.405, 42.715], ["geklopft.", 42.715, 43.3]]}, {"id": "d3", "scene": 4, "text": "Heute ist einer einfach nett. Und du sagst: Da fehlt was.", "start": 44.05000000000003, "end": 47.985000000000056, "words": [["Heute", 44.05, 44.415], ["ist", 44.415, 44.67], ["einer", 44.67, 45.035], ["einfach", 45.035, 45.51], ["nett.", 45.51, 45.875], ["Und", 46.055, 46.31], ["du", 46.31, 46.51], ["sagst:", 46.51, 46.93], ["Da", 46.93, 47.13], ["fehlt", 47.13, 47.495], ["was.", 47.495, 47.805]]}, {"id": "e1", "scene": 5, "text": "Eigentlich fehlt da nichts. Du bist nur an Stiefel gewöhnt.", "start": 48.705000000000055, "end": 52.715000000000074, "words": [["Eigentlich", 48.705, 49.345], ["fehlt", 49.345, 49.71], ["da", 49.71, 49.91], ["nichts.", 49.91, 50.385], ["Du", 50.565, 50.765], ["bist", 50.765, 51.075], ["nur", 51.075, 51.33], ["an", 51.33, 51.53], ["Stiefel", 51.53, 52.005], ["gewöhnt.", 52.005, 52.535]]}, {"id": "k1", "scene": 6, "text": "Wer war bei dir zuerst da?", "start": 53.535000000000075, "end": 55.23000000000009, "words": [["Wer", 53.535, 53.79], ["war", 53.79, 54.045], ["bei", 54.045, 54.3], ["dir", 54.3, 54.555], ["zuerst", 54.555, 54.975], ["da?", 54.975, 55.23]]}]};
+window.TIMING={
+ "total": 53.288,
+ "segments": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "cap": "Diese kleine Gans liebt einen Gummistiefel. Sie hält ihn für ihre Mama.",
+   "say": "Diese kleine Gans liebt einen Gummistiefel. Sie hält ihn für ihre Mama.",
+   "score": 0.983,
+   "asr": "Diese kleine Ganz liebt einen Gummistiefel, sie hält ihn für ihre Mama.",
+   "emph": [],
+   "start": 0.12,
+   "end": 4.018,
+   "words": [
+    [
+     "Diese",
+     0.12,
+     0.26
+    ],
+    [
+     "kleine",
+     0.35,
+     0.713
+    ],
+    [
+     "Gans",
+     0.75,
+     1.113
+    ],
+    [
+     "liebt",
+     1.15,
+     1.46
+    ],
+    [
+     "einen",
+     1.47,
+     1.63
+    ],
+    [
+     "Gummistiefel.",
+     1.63,
+     2.58
+    ],
+    [
+     "Sie",
+     2.67,
+     2.83
+    ],
+    [
+     "hält",
+     2.83,
+     3.06
+    ],
+    [
+     "ihn",
+     3.07,
+     3.23
+    ],
+    [
+     "für",
+     3.23,
+     3.39
+    ],
+    [
+     "ihre",
+     3.39,
+     3.63
+    ],
+    [
+     "Mama.",
+     3.63,
+     4.018
+    ]
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "cap": "Das ist echt. Eine Gans schlüpft. Keine Mutter ist da.",
+   "say": "Das ist echt. Eine Gans schlüpft. Keine Mutter ist da.",
+   "score": 0.976,
+   "asr": "Das ist echt, eine ganz schlüpft. Keine Mutter ist da.",
+   "emph": [],
+   "start": 4.718,
+   "end": 8.46,
+   "words": [
+    [
+     "Das",
+     4.718,
+     4.858
+    ],
+    [
+     "ist",
+     4.948,
+     5.231
+    ],
+    [
+     "echt.",
+     5.268,
+     5.518
+    ],
+    [
+     "Eine",
+     5.748,
+     6.058
+    ],
+    [
+     "Gans",
+     6.068,
+     6.245
+    ],
+    [
+     "schlüpft.",
+     6.468,
+     7.098
+    ],
+    [
+     "Keine",
+     7.268,
+     7.588
+    ],
+    [
+     "Mutter",
+     7.588,
+     7.988
+    ],
+    [
+     "ist",
+     7.988,
+     8.218
+    ],
+    [
+     "da.",
+     8.228,
+     8.418
+    ]
+   ]
+  },
+  {
+   "id": "a2",
+   "scene": 1,
+   "cap": "Stunde eins. Sie schaut sich um. Was bewegt sich hier?",
+   "say": "Stunde eins. Sie schaut sich um. Was bewegt sich hier?",
+   "score": 1.0,
+   "asr": "Stunde 1. Sie schaut sich um. Was bewegt sich hier?",
+   "emph": [],
+   "start": 8.91,
+   "end": 12.645,
+   "words": [
+    [
+     "Stunde",
+     8.91,
+     9.37
+    ],
+    [
+     "eins.",
+     9.54,
+     9.79
+    ],
+    [
+     "Sie",
+     10.1,
+     10.26
+    ],
+    [
+     "schaut",
+     10.26,
+     10.65
+    ],
+    [
+     "sich",
+     10.66,
+     10.9
+    ],
+    [
+     "um.",
+     10.9,
+     11.09
+    ],
+    [
+     "Was",
+     11.38,
+     11.663
+    ],
+    [
+     "bewegt",
+     11.7,
+     12.17
+    ],
+    [
+     "sich",
+     12.18,
+     12.42
+    ],
+    [
+     "hier?",
+     12.42,
+     12.644
+    ]
+   ]
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "cap": "Ein Forscher geht vorbei. In Gummistiefeln.",
+   "say": "Ein Forscher geht vorbei. In Gummistiefeln.",
+   "score": 1.0,
+   "asr": "Ein Forscher geht vorbei, in Gummistiefeln.",
+   "emph": [],
+   "start": 13.295,
+   "end": 15.963,
+   "words": [
+    [
+     "Ein",
+     13.295,
+     13.382
+    ],
+    [
+     "Forscher",
+     13.445,
+     14.005
+    ],
+    [
+     "geht",
+     14.005,
+     14.235
+    ],
+    [
+     "vorbei.",
+     14.245,
+     14.555
+    ],
+    [
+     "In",
+     14.725,
+     14.875
+    ],
+    [
+     "Gummistiefeln.",
+     14.885,
+     15.915
+    ]
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "cap": "Stunde dreizehn. Jetzt steht es fest: Das ist Mama.",
+   "say": "Stunde dreizehn. Jetzt steht es fest: Das ist Mama.",
+   "score": 1.0,
+   "asr": "Stunde 13. Jetzt steht es fest. Das ist Mama.",
+   "emph": [],
+   "start": 16.413,
+   "end": 19.685,
+   "words": [
+    [
+     "Stunde",
+     16.413,
+     16.893
+    ],
+    [
+     "dreizehn.",
+     17.123,
+     17.373
+    ],
+    [
+     "Jetzt",
+     17.523,
+     17.763
+    ],
+    [
+     "steht",
+     17.763,
+     18.073
+    ],
+    [
+     "es",
+     18.083,
+     18.233
+    ],
+    [
+     "fest:",
+     18.243,
+     18.58
+    ],
+    [
+     "Das",
+     18.803,
+     18.963
+    ],
+    [
+     "ist",
+     18.963,
+     19.246
+    ],
+    [
+     "Mama.",
+     19.283,
+     19.685
+    ]
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "cap": "Sie läuft den Stiefeln hinterher. Durch Regen. Durch Matsch.",
+   "say": "Sie läuft den Stiefeln hinterher. Durch Regen. Durch Matsch.",
+   "score": 0.969,
+   "asr": "Sie läuft in Stiefeln hinterher, durch Regen, durch Matsch.",
+   "emph": [],
+   "start": 20.285,
+   "end": 23.974,
+   "words": [
+    [
+     "Sie",
+     20.285,
+     20.425
+    ],
+    [
+     "läuft",
+     20.435,
+     20.905
+    ],
+    [
+     "den",
+     20.995,
+     21.065
+    ],
+    [
+     "Stiefeln",
+     21.075,
+     21.625
+    ],
+    [
+     "hinterher.",
+     21.635,
+     22.132
+    ],
+    [
+     "Durch",
+     22.355,
+     22.595
+    ],
+    [
+     "Regen.",
+     22.595,
+     23.005
+    ],
+    [
+     "Durch",
+     23.155,
+     23.475
+    ],
+    [
+     "Matsch.",
+     23.475,
+     23.974
+    ]
+   ]
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "cap": "Neben ihr watschelt eine echte Gans. Sie will zu den Stiefeln.",
+   "say": "Neben ihr watschelt eine echte Gans. Sie will zu den Stiefeln.",
+   "score": 0.98,
+   "asr": "Neben ihr watschelt eine echte Ganz, sie will zu den Stiefeln.",
+   "emph": [],
+   "start": 24.424,
+   "end": 28.23,
+   "words": [
+    [
+     "Neben",
+     24.424,
+     24.814
+    ],
+    [
+     "ihr",
+     24.814,
+     24.974
+    ],
+    [
+     "watschelt",
+     24.974,
+     25.614
+    ],
+    [
+     "eine",
+     25.614,
+     25.774
+    ],
+    [
+     "echte",
+     25.774,
+     26.094
+    ],
+    [
+     "Gans.",
+     26.094,
+     26.484
+    ],
+    [
+     "Sie",
+     26.734,
+     26.964
+    ],
+    [
+     "will",
+     26.974,
+     27.284
+    ],
+    [
+     "zu",
+     27.294,
+     27.444
+    ],
+    [
+     "den",
+     27.454,
+     27.684
+    ],
+    [
+     "Stiefeln.",
+     27.694,
+     28.164
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "scene": 3,
+   "cap": "Die Stiefel haben sie nie geliebt. Sie waren nur zuerst da.",
+   "say": "Die Stiefel haben sie nie geliebt. Sie waren nur zuerst da.",
+   "score": 1.0,
+   "asr": "Die Stiefel haben sie nie geliebt, sie waren nur zuerst da.",
+   "emph": [],
+   "start": 28.88,
+   "end": 32.358,
+   "words": [
+    [
+     "Die",
+     28.88,
+     28.94
+    ],
+    [
+     "Stiefel",
+     28.95,
+     29.553
+    ],
+    [
+     "haben",
+     29.59,
+     29.75
+    ],
+    [
+     "sie",
+     29.75,
+     29.91
+    ],
+    [
+     "nie",
+     29.91,
+     30.14
+    ],
+    [
+     "geliebt.",
+     30.15,
+     30.62
+    ],
+    [
+     "Sie",
+     30.87,
+     31.1
+    ],
+    [
+     "waren",
+     31.11,
+     31.35
+    ],
+    [
+     "nur",
+     31.35,
+     31.51
+    ],
+    [
+     "zuerst",
+     31.51,
+     32.12
+    ],
+    [
+     "da.",
+     32.15,
+     32.34
+    ]
+   ]
+  },
+  {
+   "id": "d1",
+   "scene": 4,
+   "cap": "Dein erster Freund hat sich oft tagelang nicht gemeldet.",
+   "say": "Dein erster Freund hat sich oft tagelang nicht gemeldet.",
+   "score": 1.0,
+   "asr": "Dein erster Freund hat sich oft tagelang nicht gemeldet.",
+   "emph": [],
+   "start": 33.258,
+   "end": 36.349,
+   "words": [
+    [
+     "Dein",
+     33.258,
+     33.518
+    ],
+    [
+     "erster",
+     33.568,
+     33.968
+    ],
+    [
+     "Freund",
+     33.968,
+     34.368
+    ],
+    [
+     "hat",
+     34.368,
+     34.598
+    ],
+    [
+     "sich",
+     34.608,
+     34.768
+    ],
+    [
+     "oft",
+     34.768,
+     34.918
+    ],
+    [
+     "tagelang",
+     35.008,
+     35.568
+    ],
+    [
+     "nicht",
+     35.568,
+     35.728
+    ],
+    [
+     "gemeldet.",
+     35.728,
+     36.349
+    ]
+   ]
+  },
+  {
+   "id": "d2",
+   "scene": 4,
+   "cap": "Wenn er wiederkam, hat dein Herz geklopft.",
+   "say": "Wenn er wiederkam, hat dein Herz geklopft.",
+   "score": 1.0,
+   "asr": "Wenn er wiederkam, hat dein Herz geklopft.",
+   "emph": [],
+   "start": 36.799,
+   "end": 39.456,
+   "words": [
+    [
+     "Wenn",
+     36.799,
+     36.859
+    ],
+    [
+     "er",
+     36.869,
+     37.059
+    ],
+    [
+     "wiederkam,",
+     37.109,
+     37.712
+    ],
+    [
+     "hat",
+     37.989,
+     38.272
+    ],
+    [
+     "dein",
+     38.309,
+     38.539
+    ],
+    [
+     "Herz",
+     38.549,
+     38.779
+    ],
+    [
+     "geklopft.",
+     38.869,
+     39.456
+    ]
+   ]
+  },
+  {
+   "id": "d3",
+   "scene": 4,
+   "cap": "Heute ist einer einfach nett. Und du sagst: Da fehlt was.",
+   "say": "Heute ist einer einfach nett. Und du sagst: Da fehlt was.",
+   "score": 1.0,
+   "asr": "Heute ist einer einfach nett und du sagst, da fehlt was.",
+   "emph": [],
+   "start": 39.906,
+   "end": 44.125,
+   "words": [
+    [
+     "Heute",
+     39.906,
+     40.259
+    ],
+    [
+     "ist",
+     40.296,
+     40.579
+    ],
+    [
+     "einer",
+     40.616,
+     40.936
+    ],
+    [
+     "einfach",
+     40.936,
+     41.256
+    ],
+    [
+     "nett.",
+     41.256,
+     41.779
+    ],
+    [
+     "Und",
+     41.816,
+     41.976
+    ],
+    [
+     "du",
+     41.976,
+     42.166
+    ],
+    [
+     "sagst:",
+     42.216,
+     42.726
+    ],
+    [
+     "Da",
+     43.016,
+     43.206
+    ],
+    [
+     "fehlt",
+     43.256,
+     43.646
+    ],
+    [
+     "was.",
+     43.816,
+     44.099
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 5,
+   "cap": "Eigentlich fehlt da nichts. Du bist nur an Stiefel gewöhnt.",
+   "say": "Eigentlich fehlt da nichts. Du bist nur an Stiefel gewöhnt.",
+   "score": 1.0,
+   "asr": "Eigentlich fehlt da nichts, du bist nur an Stiefel gewöhnt.",
+   "emph": [],
+   "start": 44.925,
+   "end": 48.219,
+   "words": [
+    [
+     "Eigentlich",
+     44.925,
+     45.395
+    ],
+    [
+     "fehlt",
+     45.395,
+     45.705
+    ],
+    [
+     "da",
+     45.795,
+     45.945
+    ],
+    [
+     "nichts.",
+     45.955,
+     46.185
+    ],
+    [
+     "Du",
+     46.435,
+     46.585
+    ],
+    [
+     "bist",
+     46.595,
+     46.835
+    ],
+    [
+     "nur",
+     46.835,
+     46.995
+    ],
+    [
+     "an",
+     46.995,
+     47.185
+    ],
+    [
+     "Stiefel",
+     47.235,
+     47.785
+    ],
+    [
+     "gewöhnt.",
+     47.795,
+     48.219
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "scene": 6,
+   "cap": "Wer war bei dir zuerst da?",
+   "say": "Wer war bei dir zuerst da?",
+   "score": 1.0,
+   "asr": "Wer war bei dir zuerst da?",
+   "emph": [],
+   "start": 49.119,
+   "end": 50.688,
+   "words": [
+    [
+     "Wer",
+     49.119,
+     49.299
+    ],
+    [
+     "war",
+     49.349,
+     49.509
+    ],
+    [
+     "bei",
+     49.509,
+     49.669
+    ],
+    [
+     "dir",
+     49.669,
+     49.899
+    ],
+    [
+     "zuerst",
+     49.909,
+     50.439
+    ],
+    [
+     "da?",
+     50.469,
+     50.659
+    ]
+   ]
+  }
+ ]
+};

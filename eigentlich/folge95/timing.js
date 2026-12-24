@@ -1,1 +1,754 @@
-window.TIMING={"total": 52.620000000000054, "segments": [{"id": "h1", "scene": 0, "text": "Kein Strauß steckt den Kopf in den Sand. Er tut etwas Schönes.", "start": 0.1, "end": 4.345, "words": [["Kein", 0.1, 0.41], ["Strauß", 0.41, 0.83], ["steckt", 0.83, 1.25], ["den", 1.25, 1.505], ["Kopf", 1.505, 1.815], ["in", 1.815, 2.015], ["den", 2.015, 2.27], ["Sand.", 2.27, 2.635], ["Er", 2.815, 3.015], ["tut", 3.015, 3.27], ["etwas", 3.27, 3.635], ["Schönes.", 3.635, 4.165]]}, {"id": "a1", "scene": 1, "text": "Das ist echt. Der Strauß gräbt ein flaches Loch.", "start": 4.965, "end": 8.334999999999999, "words": [["Das", 4.965, 5.22], ["ist", 5.22, 5.475], ["echt.", 5.475, 5.84], ["Der", 6.02, 6.275], ["Strauß", 6.275, 6.695], ["gräbt", 6.695, 7.06], ["ein", 7.06, 7.315], ["flaches", 7.315, 7.79], ["Loch.", 7.79, 8.155]]}, {"id": "a2", "scene": 1, "text": "Darin liegen seine Eier. Und die muss er drehen.", "start": 8.905, "end": 12.275, "words": [["Darin", 8.905, 9.27], ["liegen", 9.27, 9.69], ["seine", 9.69, 10.055], ["Eier.", 10.055, 10.42], ["Und", 10.6, 10.855], ["die", 10.855, 11.11], ["muss", 11.11, 11.42], ["er", 11.42, 11.62], ["drehen.", 11.62, 12.095]]}, {"id": "b1", "scene": 2, "text": "Ei eins. Er beugt sich tief hinein. Ei zwei. Ei drei.", "start": 12.845, "end": 16.919999999999995, "words": [["Ei", 12.845, 13.045], ["eins.", 13.045, 13.41], ["Er", 13.59, 13.79], ["beugt", 13.79, 14.155], ["sich", 14.155, 14.465], ["tief", 14.465, 14.775], ["hinein.", 14.775, 15.25], ["Ei", 15.43, 15.63], ["zwei.", 15.63, 15.995], ["Ei", 16.175, 16.375], ["drei.", 16.375, 16.74]]}, {"id": "b2", "scene": 2, "text": "Von weitem sieht man nur: ein Vogel ohne Kopf.", "start": 17.489999999999995, "end": 20.569999999999986, "words": [["Von", 17.49, 17.745], ["weitem", 17.745, 18.165], ["sieht", 18.165, 18.53], ["man", 18.53, 18.785], ["nur:", 18.785, 19.095], ["ein", 19.095, 19.35], ["Vogel", 19.35, 19.715], ["ohne", 19.715, 20.025], ["Kopf.", 20.025, 20.39]]}, {"id": "b3", "scene": 2, "text": "Vor zweitausend Jahren schreibt einer auf: Der ist dumm.", "start": 21.139999999999986, "end": 24.769999999999982, "words": [["Vor", 21.14, 21.395], ["zweitausend", 21.395, 22.09], ["Jahren", 22.09, 22.51], ["schreibt", 22.51, 23.04], ["einer", 23.04, 23.405], ["auf:", 23.405, 23.715], ["Der", 23.715, 23.97], ["ist", 23.97, 24.225], ["dumm.", 24.225, 24.59]]}, {"id": "b4", "scene": 2, "text": "Und alle schreiben es ab. Bis heute.", "start": 25.339999999999982, "end": 27.97999999999998, "words": [["Und", 25.34, 25.595], ["alle", 25.595, 25.905], ["schreiben", 25.905, 26.49], ["es", 26.49, 26.69], ["ab.", 26.69, 26.945], ["Bis", 27.125, 27.38], ["heute.", 27.38, 27.8]]}, {"id": "c1", "scene": 3, "text": "Dabei hat er sich nur um seine Kinder gekümmert.", "start": 28.79999999999998, "end": 31.989999999999974, "words": [["Dabei", 28.8, 29.165], ["hat", 29.165, 29.42], ["er", 29.42, 29.62], ["sich", 29.62, 29.93], ["nur", 29.93, 30.185], ["um", 30.185, 30.385], ["seine", 30.385, 30.75], ["Kinder", 30.75, 31.17], ["gekümmert.", 31.17, 31.81]]}, {"id": "d1", "scene": 4, "text": "Beim Elternabend fehlt eine Mutter. Schon wieder.", "start": 32.70999999999997, "end": 36.06499999999998, "words": [["Beim", 32.71, 33.02], ["Elternabend", 33.02, 33.715], ["fehlt", 33.715, 34.08], ["eine", 34.08, 34.39], ["Mutter.", 34.39, 34.865], ["Schon", 35.045, 35.41], ["wieder.", 35.41, 35.885]]}, {"id": "d2", "scene": 4, "text": "Die anderen flüstern: Der ist das wohl egal.", "start": 36.634999999999984, "end": 39.57, "words": [["Die", 36.635, 36.89], ["anderen", 36.89, 37.365], ["flüstern:", 37.365, 37.95], ["Der", 37.95, 38.205], ["ist", 38.205, 38.46], ["das", 38.46, 38.715], ["wohl", 38.715, 39.025], ["egal.", 39.025, 39.39]]}, {"id": "d3", "scene": 4, "text": "Um diese Zeit putzt sie Büros. Für die Klassenfahrt.", "start": 40.14, "end": 43.73000000000002, "words": [["Um", 40.14, 40.34], ["diese", 40.34, 40.705], ["Zeit", 40.705, 41.015], ["putzt", 41.015, 41.38], ["sie", 41.38, 41.635], ["Büros.", 41.635, 42.055], ["Für", 42.235, 42.49], ["die", 42.49, 42.745], ["Klassenfahrt.", 42.745, 43.55]]}, {"id": "e1", "scene": 5, "text": "Eigentlich hat keiner gefragt, wo sie gerade ist.", "start": 44.65000000000002, "end": 47.860000000000035, "words": [["Eigentlich", 44.65, 45.29], ["hat", 45.29, 45.545], ["keiner", 45.545, 45.965], ["gefragt,", 45.965, 46.495], ["wo", 46.495, 46.695], ["sie", 46.695, 46.95], ["gerade", 46.95, 47.37], ["ist.", 47.37, 47.68]]}, {"id": "k1", "scene": 6, "text": "Über wen hast du zuletzt nur von weitem geurteilt?", "start": 48.580000000000034, "end": 51.70000000000005, "words": [["Über", 48.58, 48.89], ["wen", 48.89, 49.145], ["hast", 49.145, 49.455], ["du", 49.455, 49.655], ["zuletzt", 49.655, 50.13], ["nur", 50.13, 50.385], ["von", 50.385, 50.64], ["weitem", 50.64, 51.06], ["geurteilt?", 51.06, 51.7]]}]};
+window.TIMING={
+ "total": 50.345,
+ "segments": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "cap": "Kein Strauß steckt den Kopf in den Sand. Er tut etwas Schönes.",
+   "say": "Kein Strauß steckt den Kopf in den Sand. Er tut etwas Schönes.",
+   "score": 1.0,
+   "asr": "Kein Strauß steckt den Kopf in den Sand, er tut etwas Schönes.",
+   "emph": [],
+   "start": 0.12,
+   "end": 3.912,
+   "words": [
+    [
+     "Kein",
+     0.12,
+     0.38
+    ],
+    [
+     "Strauß",
+     0.43,
+     0.9
+    ],
+    [
+     "steckt",
+     0.99,
+     1.31
+    ],
+    [
+     "den",
+     1.31,
+     1.47
+    ],
+    [
+     "Kopf",
+     1.47,
+     1.7
+    ],
+    [
+     "in",
+     1.71,
+     1.86
+    ],
+    [
+     "den",
+     1.87,
+     2.03
+    ],
+    [
+     "Sand.",
+     2.03,
+     2.367
+    ],
+    [
+     "Er",
+     2.59,
+     2.78
+    ],
+    [
+     "tut",
+     2.83,
+     3.113
+    ],
+    [
+     "etwas",
+     3.15,
+     3.39
+    ],
+    [
+     "Schönes.",
+     3.39,
+     3.9
+    ]
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "cap": "Das ist echt. Der Strauß gräbt ein flaches Loch.",
+   "say": "Das ist echt. Der Strauß gräbt ein flaches Loch.",
+   "score": 1.0,
+   "asr": "Das ist echt. Der Strauß gräbt ein flaches Loch.",
+   "emph": [],
+   "start": 4.612,
+   "end": 7.904,
+   "words": [
+    [
+     "Das",
+     4.612,
+     4.752
+    ],
+    [
+     "ist",
+     4.842,
+     5.125
+    ],
+    [
+     "echt.",
+     5.162,
+     5.412
+    ],
+    [
+     "Der",
+     5.642,
+     5.802
+    ],
+    [
+     "Strauß",
+     5.802,
+     6.272
+    ],
+    [
+     "gräbt",
+     6.362,
+     6.912
+    ],
+    [
+     "ein",
+     6.922,
+     7.082
+    ],
+    [
+     "flaches",
+     7.082,
+     7.562
+    ],
+    [
+     "Loch.",
+     7.562,
+     7.904
+    ]
+   ]
+  },
+  {
+   "id": "a2",
+   "scene": 1,
+   "cap": "Darin liegen seine Eier. Und die muss er drehen.",
+   "say": "Darin liegen seine Eier. Und die muss er drehen.",
+   "score": 1.0,
+   "asr": "Darin liegen seine Eier, und die muss er drehen.",
+   "emph": [],
+   "start": 8.354,
+   "end": 11.409,
+   "words": [
+    [
+     "Darin",
+     8.354,
+     8.814
+    ],
+    [
+     "liegen",
+     8.904,
+     9.224
+    ],
+    [
+     "seine",
+     9.224,
+     9.464
+    ],
+    [
+     "Eier.",
+     9.464,
+     9.934
+    ],
+    [
+     "Und",
+     10.024,
+     10.254
+    ],
+    [
+     "die",
+     10.264,
+     10.494
+    ],
+    [
+     "muss",
+     10.504,
+     10.654
+    ],
+    [
+     "er",
+     10.744,
+     10.934
+    ],
+    [
+     "drehen.",
+     10.984,
+     11.408
+    ]
+   ]
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "cap": "Ei eins. Er beugt sich tief hinein. Ei zwei. Ei drei.",
+   "say": "Ei eins. Er beugt sich tief hinein. Ei zwei. Ei drei.",
+   "score": 0.987,
+   "asr": "Ei1. Er beugt sich tief hinein. Ei2, i3.",
+   "emph": [],
+   "start": 12.059,
+   "end": 16.545,
+   "words": [
+    [
+     "Ei",
+     12.059,
+     12.279
+    ],
+    [
+     "eins.",
+     12.369,
+     12.739
+    ],
+    [
+     "Er",
+     13.009,
+     13.199
+    ],
+    [
+     "beugt",
+     13.249,
+     13.639
+    ],
+    [
+     "sich",
+     13.729,
+     13.889
+    ],
+    [
+     "tief",
+     13.889,
+     14.119
+    ],
+    [
+     "hinein.",
+     14.209,
+     14.679
+    ],
+    [
+     "Ei",
+     14.929,
+     15.159
+    ],
+    [
+     "zwei.",
+     15.249,
+     15.559
+    ],
+    [
+     "Ei",
+     15.809,
+     15.879
+    ],
+    [
+     "drei.",
+     16.129,
+     16.379
+    ]
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "cap": "Von weitem sieht man nur: ein Vogel ohne Kopf.",
+   "say": "Von weitem sieht man nur: ein Vogel ohne Kopf.",
+   "score": 1.0,
+   "asr": "Von Weitem sieht man nur, ein Vogel ohne Kopf.",
+   "emph": [],
+   "start": 16.995,
+   "end": 20.201,
+   "words": [
+    [
+     "Von",
+     16.995,
+     17.175
+    ],
+    [
+     "weitem",
+     17.225,
+     17.655
+    ],
+    [
+     "sieht",
+     17.705,
+     17.945
+    ],
+    [
+     "man",
+     17.945,
+     18.175
+    ],
+    [
+     "nur:",
+     18.185,
+     18.415
+    ],
+    [
+     "ein",
+     18.665,
+     18.948
+    ],
+    [
+     "Vogel",
+     18.985,
+     19.455
+    ],
+    [
+     "ohne",
+     19.465,
+     19.775
+    ],
+    [
+     "Kopf.",
+     19.785,
+     20.095
+    ]
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "cap": "Vor zweitausend Jahren schreibt einer auf: Der ist dumm.",
+   "say": "Vor zweitausend Jahren schreibt einer auf: Der ist dumm.",
+   "score": 1.0,
+   "asr": "Vor 2000 Jahren schreibt einer auf, der ist dumm.",
+   "emph": [],
+   "start": 20.651,
+   "end": 23.902,
+   "words": [
+    [
+     "Vor",
+     20.651,
+     20.791
+    ],
+    [
+     "zweitausend",
+     20.961,
+     21.351
+    ],
+    [
+     "Jahren",
+     21.521,
+     21.841
+    ],
+    [
+     "schreibt",
+     21.841,
+     22.311
+    ],
+    [
+     "einer",
+     22.321,
+     22.641
+    ],
+    [
+     "auf:",
+     22.641,
+     22.818
+    ],
+    [
+     "Der",
+     23.041,
+     23.271
+    ],
+    [
+     "ist",
+     23.281,
+     23.511
+    ],
+    [
+     "dumm.",
+     23.521,
+     23.831
+    ]
+   ]
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "cap": "Und alle schreiben es ab. Bis heute.",
+   "say": "Und alle schreiben es ab. Bis heute.",
+   "score": 1.0,
+   "asr": "Und alle schreiben es ab. Bis heute.",
+   "emph": [],
+   "start": 24.352,
+   "end": 26.946,
+   "words": [
+    [
+     "Und",
+     24.352,
+     24.492
+    ],
+    [
+     "alle",
+     24.582,
+     24.892
+    ],
+    [
+     "schreiben",
+     24.902,
+     25.452
+    ],
+    [
+     "es",
+     25.462,
+     25.652
+    ],
+    [
+     "ab.",
+     25.702,
+     25.892
+    ],
+    [
+     "Bis",
+     26.182,
+     26.532
+    ],
+    [
+     "heute.",
+     26.582,
+     26.946
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "scene": 3,
+   "cap": "Dabei hat er sich nur um seine Kinder gekümmert.",
+   "say": "Dabei hat er sich nur um seine Kinder gekümmert.",
+   "score": 1.0,
+   "asr": "Dabei hat er sich nur um seine Kinder gekümmert.",
+   "emph": [],
+   "start": 27.846,
+   "end": 30.207,
+   "words": [
+    [
+     "Dabei",
+     27.846,
+     28.066
+    ],
+    [
+     "hat",
+     28.156,
+     28.316
+    ],
+    [
+     "er",
+     28.316,
+     28.466
+    ],
+    [
+     "sich",
+     28.476,
+     28.636
+    ],
+    [
+     "nur",
+     28.636,
+     28.796
+    ],
+    [
+     "um",
+     28.796,
+     28.946
+    ],
+    [
+     "seine",
+     28.956,
+     29.196
+    ],
+    [
+     "Kinder",
+     29.196,
+     29.516
+    ],
+    [
+     "gekümmert.",
+     29.516,
+     30.207
+    ]
+   ]
+  },
+  {
+   "id": "d1",
+   "scene": 4,
+   "cap": "Beim Elternabend fehlt eine Mutter. Schon wieder.",
+   "say": "Beim Elternabend fehlt eine Mutter. Schon wieder.",
+   "score": 1.0,
+   "asr": "Beim Elternabend fehlt eine Mutter, schon wieder.",
+   "emph": [],
+   "start": 31.007,
+   "end": 33.672,
+   "words": [
+    [
+     "Beim",
+     31.007,
+     31.147
+    ],
+    [
+     "Elternabend",
+     31.157,
+     31.957
+    ],
+    [
+     "fehlt",
+     31.957,
+     32.267
+    ],
+    [
+     "eine",
+     32.357,
+     32.517
+    ],
+    [
+     "Mutter.",
+     32.517,
+     32.854
+    ],
+    [
+     "Schon",
+     32.997,
+     33.307
+    ],
+    [
+     "wieder.",
+     33.317,
+     33.671
+    ]
+   ]
+  },
+  {
+   "id": "d2",
+   "scene": 4,
+   "cap": "Die anderen flüstern: Der ist das wohl egal.",
+   "say": "Die anderen flüstern: Der ist das wohl egal.",
+   "score": 1.0,
+   "asr": "Die anderen flüstern, der ist das wohl egal.",
+   "emph": [],
+   "start": 34.122,
+   "end": 36.935,
+   "words": [
+    [
+     "Die",
+     34.122,
+     34.182
+    ],
+    [
+     "anderen",
+     34.192,
+     34.592
+    ],
+    [
+     "flüstern:",
+     34.592,
+     35.249
+    ],
+    [
+     "Der",
+     35.472,
+     35.702
+    ],
+    [
+     "ist",
+     35.712,
+     35.942
+    ],
+    [
+     "das",
+     35.952,
+     36.112
+    ],
+    [
+     "wohl",
+     36.112,
+     36.422
+    ],
+    [
+     "egal.",
+     36.432,
+     36.935
+    ]
+   ]
+  },
+  {
+   "id": "d3",
+   "scene": 4,
+   "cap": "Um diese Zeit putzt sie Büros. Für die Klassenfahrt.",
+   "say": "Um diese Zeit putzt sie Büros. Für die Klassenfahrt.",
+   "score": 1.0,
+   "asr": "Um diese Zeit putzt sie Büros für die Klassenfahrt.",
+   "emph": [],
+   "start": 37.385,
+   "end": 41.047,
+   "words": [
+    [
+     "Um",
+     37.385,
+     37.485
+    ],
+    [
+     "diese",
+     37.695,
+     38.015
+    ],
+    [
+     "Zeit",
+     38.015,
+     38.325
+    ],
+    [
+     "putzt",
+     38.335,
+     38.925
+    ],
+    [
+     "sie",
+     38.975,
+     39.135
+    ],
+    [
+     "Büros.",
+     39.135,
+     39.765
+    ],
+    [
+     "Für",
+     39.855,
+     40.085
+    ],
+    [
+     "die",
+     40.095,
+     40.255
+    ],
+    [
+     "Klassenfahrt.",
+     40.255,
+     41.045
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 5,
+   "cap": "Eigentlich hat keiner gefragt, wo sie gerade ist.",
+   "say": "Eigentlich hat keiner gefragt, wo sie gerade ist.",
+   "score": 1.0,
+   "asr": "Eigentlich hat keiner gefragt, wo sie gerade ist.",
+   "emph": [],
+   "start": 42.047,
+   "end": 44.501,
+   "words": [
+    [
+     "Eigentlich",
+     42.047,
+     42.517
+    ],
+    [
+     "hat",
+     42.517,
+     42.747
+    ],
+    [
+     "keiner",
+     42.757,
+     43.077
+    ],
+    [
+     "gefragt,",
+     43.077,
+     43.427
+    ],
+    [
+     "wo",
+     43.557,
+     43.707
+    ],
+    [
+     "sie",
+     43.717,
+     43.877
+    ],
+    [
+     "gerade",
+     43.877,
+     44.267
+    ],
+    [
+     "ist.",
+     44.277,
+     44.502
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "scene": 6,
+   "cap": "Über wen hast du zuletzt nur von weitem geurteilt?",
+   "say": "Über wen hast du zuletzt nur von weitem geurteilt?",
+   "score": 1.0,
+   "asr": "Über wen hast du zuletzt nur von Weitem geurteilt?",
+   "emph": [],
+   "start": 45.301,
+   "end": 47.745,
+   "words": [
+    [
+     "Über",
+     45.301,
+     45.371
+    ],
+    [
+     "wen",
+     45.371,
+     45.691
+    ],
+    [
+     "hast",
+     45.691,
+     45.851
+    ],
+    [
+     "du",
+     45.851,
+     46.001
+    ],
+    [
+     "zuletzt",
+     46.011,
+     46.411
+    ],
+    [
+     "nur",
+     46.411,
+     46.571
+    ],
+    [
+     "von",
+     46.571,
+     46.731
+    ],
+    [
+     "weitem",
+     46.731,
+     47.131
+    ],
+    [
+     "geurteilt?",
+     47.131,
+     47.744
+    ]
+   ]
+  }
+ ]
+};

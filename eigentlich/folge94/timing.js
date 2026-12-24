@@ -1,1 +1,709 @@
-window.TIMING={"total": 52.53500000000005, "segments": [{"id": "h1", "scene": 0, "text": "Ihre Schere ist riesig. Nur darf niemand merken, wie schwach sie ist.", "start": 0.1, "end": 4.73, "words": [["Ihre", 0.1, 0.41], ["Schere", 0.41, 0.83], ["ist", 0.83, 1.085], ["riesig.", 1.085, 1.56], ["Nur", 1.74, 1.995], ["darf", 1.995, 2.305], ["niemand", 2.305, 2.78], ["merken,", 2.78, 3.255], ["wie", 3.255, 3.51], ["schwach", 3.51, 3.985], ["sie", 3.985, 4.24], ["ist.", 4.24, 4.55]]}, {"id": "a1", "scene": 1, "text": "Das ist echt. Eine Winkerkrabbe verliert im Kampf ihre große Schere.", "start": 5.3500000000000005, "end": 9.89, "words": [["Das", 5.35, 5.605], ["ist", 5.605, 5.86], ["echt.", 5.86, 6.225], ["Eine", 6.405, 6.715], ["Winkerkrabbe", 6.715, 7.465], ["verliert", 7.465, 7.995], ["im", 7.995, 8.195], ["Kampf", 8.195, 8.56], ["ihre", 8.56, 8.87], ["große", 8.87, 9.235], ["Schere.", 9.235, 9.71]]}, {"id": "a2", "scene": 1, "text": "Eine neue wächst nach. Genauso groß. Aber viel schwächer.", "start": 10.46, "end": 14.505000000000003, "words": [["Eine", 10.46, 10.77], ["neue", 10.77, 11.08], ["wächst", 11.08, 11.5], ["nach.", 11.5, 11.865], ["Genauso", 12.045, 12.52], ["groß.", 12.52, 12.885], ["Aber", 13.065, 13.375], ["viel", 13.375, 13.685], ["schwächer.", 13.685, 14.325]]}, {"id": "b1", "scene": 2, "text": "Gegner eins kommt. Sie winkt. Er schaut. Er geht.", "start": 15.075000000000003, "end": 18.860000000000007, "words": [["Gegner", 15.075, 15.495], ["eins", 15.495, 15.805], ["kommt.", 15.805, 16.225], ["Sie", 16.405, 16.66], ["winkt.", 16.66, 17.08], ["Er", 17.26, 17.46], ["schaut.", 17.46, 17.935], ["Er", 18.115, 18.315], ["geht.", 18.315, 18.68]]}, {"id": "b2", "scene": 2, "text": "Gegner zwei. Sie winkt noch höher. Er geht auch.", "start": 19.430000000000007, "end": 22.980000000000004, "words": [["Gegner", 19.43, 19.85], ["zwei.", 19.85, 20.215], ["Sie", 20.395, 20.65], ["winkt", 20.65, 21.015], ["noch", 21.015, 21.325], ["höher.", 21.325, 21.745], ["Er", 21.925, 22.125], ["geht", 22.125, 22.435], ["auch.", 22.435, 22.8]]}, {"id": "b3", "scene": 2, "text": "Von außen sieht es keiner.", "start": 23.550000000000004, "end": 25.39, "words": [["Von", 23.55, 23.805], ["außen", 23.805, 24.17], ["sieht", 24.17, 24.535], ["es", 24.535, 24.735], ["keiner.", 24.735, 25.21]]}, {"id": "b4", "scene": 2, "text": "Also sucht sie sich nur noch schwache Gegner.", "start": 26.11, "end": 29.099999999999994, "words": [["Also", 26.11, 26.42], ["sucht", 26.42, 26.785], ["sie", 26.785, 27.04], ["sich", 27.04, 27.35], ["nur", 27.35, 27.605], ["noch", 27.605, 27.915], ["schwache", 27.915, 28.445], ["Gegner.", 28.445, 28.92]]}, {"id": "d1", "scene": 3, "text": "Du hast den neuen Job bekommen. Alle gratulieren dir.", "start": 29.819999999999993, "end": 33.46499999999999, "words": [["Du", 29.82, 30.02], ["hast", 30.02, 30.33], ["den", 30.33, 30.585], ["neuen", 30.585, 30.95], ["Job", 30.95, 31.205], ["bekommen.", 31.205, 31.79], ["Alle", 31.97, 32.28], ["gratulieren", 32.28, 32.975], ["dir.", 32.975, 33.285]]}, {"id": "d2", "scene": 3, "text": "Du lächelst. Und denkst: Gleich merken sie es.", "start": 34.03499999999999, "end": 37.260000000000005, "words": [["Du", 34.035, 34.235], ["lächelst.", 34.235, 34.82], ["Und", 35.0, 35.255], ["denkst:", 35.255, 35.73], ["Gleich", 35.73, 36.15], ["merken", 36.15, 36.57], ["sie", 36.57, 36.825], ["es.", 36.825, 37.08]]}, {"id": "d3", "scene": 3, "text": "Du arbeitest doppelt. Damit bloß keiner fragt.", "start": 37.830000000000005, "end": 41.02000000000002, "words": [["Du", 37.83, 38.03], ["arbeitest", 38.03, 38.615], ["doppelt.", 38.615, 39.145], ["Damit", 39.325, 39.69], ["bloß", 39.69, 40.0], ["keiner", 40.0, 40.42], ["fragt.", 40.42, 40.84]]}, {"id": "d4", "scene": 3, "text": "Neben dir sitzt deine Kollegin. Sie arbeitet auch doppelt.", "start": 41.740000000000016, "end": 45.66000000000003, "words": [["Neben", 41.74, 42.105], ["dir", 42.105, 42.36], ["sitzt", 42.36, 42.725], ["deine", 42.725, 43.09], ["Kollegin.", 43.09, 43.675], ["Sie", 43.855, 44.11], ["arbeitet", 44.11, 44.64], ["auch", 44.64, 44.95], ["doppelt.", 44.95, 45.48]]}, {"id": "e1", "scene": 4, "text": "Eigentlich winken die anderen genauso.", "start": 46.38000000000003, "end": 48.88000000000004, "words": [["Eigentlich", 46.38, 47.02], ["winken", 47.02, 47.44], ["die", 47.44, 47.695], ["anderen", 47.695, 48.17], ["genauso.", 48.17, 48.7]]}, {"id": "k1", "scene": 5, "text": "Vor wem musst du nicht winken?", "start": 49.70000000000004, "end": 51.61500000000005, "words": [["Vor", 49.7, 49.955], ["wem", 49.955, 50.21], ["musst", 50.21, 50.575], ["du", 50.575, 50.775], ["nicht", 50.775, 51.14], ["winken?", 51.14, 51.615]]}]};
+window.TIMING={
+ "total": 49.531,
+ "segments": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "cap": "Ihre Schere ist riesig. Nur darf niemand merken, wie schwach sie ist.",
+   "say": "Ihre Schere ist riesig. Nur darf niemand merken, wie schwach sie ist.",
+   "score": 1.0,
+   "asr": "Ihre Schere ist riesig, nur darf niemand merken, wie schwach sie ist.",
+   "emph": [],
+   "start": 0.12,
+   "end": 4.204,
+   "words": [
+    [
+     "Ihre",
+     0.12,
+     0.34
+    ],
+    [
+     "Schere",
+     0.35,
+     0.83
+    ],
+    [
+     "ist",
+     0.83,
+     1.06
+    ],
+    [
+     "riesig.",
+     1.07,
+     1.62
+    ],
+    [
+     "Nur",
+     1.87,
+     2.1
+    ],
+    [
+     "darf",
+     2.11,
+     2.34
+    ],
+    [
+     "niemand",
+     2.43,
+     2.75
+    ],
+    [
+     "merken,",
+     2.75,
+     3.033
+    ],
+    [
+     "wie",
+     3.07,
+     3.3
+    ],
+    [
+     "schwach",
+     3.31,
+     3.7
+    ],
+    [
+     "sie",
+     3.71,
+     3.94
+    ],
+    [
+     "ist.",
+     3.95,
+     4.204
+    ]
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "cap": "Das ist echt. Eine Winkerkrabbe verliert im Kampf ihre große Schere.",
+   "say": "Das ist echt. Eine Winkerkrabbe verliert im Kampf ihre große Schere.",
+   "score": 1.0,
+   "asr": "Das ist echt, eine Winkerkrabbe verliert im Kampf ihre große Schere.",
+   "emph": [],
+   "start": 4.904,
+   "end": 9.161,
+   "words": [
+    [
+     "Das",
+     4.904,
+     5.044
+    ],
+    [
+     "ist",
+     5.134,
+     5.364
+    ],
+    [
+     "echt.",
+     5.374,
+     5.684
+    ],
+    [
+     "Eine",
+     5.934,
+     6.174
+    ],
+    [
+     "Winkerkrabbe",
+     6.174,
+     7.134
+    ],
+    [
+     "verliert",
+     7.134,
+     7.534
+    ],
+    [
+     "im",
+     7.534,
+     7.684
+    ],
+    [
+     "Kampf",
+     7.694,
+     8.004
+    ],
+    [
+     "ihre",
+     8.094,
+     8.334
+    ],
+    [
+     "große",
+     8.334,
+     8.564
+    ],
+    [
+     "Schere.",
+     8.654,
+     9.161
+    ]
+   ]
+  },
+  {
+   "id": "a2",
+   "scene": 1,
+   "cap": "Eine neue wächst nach. Genauso groß. Aber viel schwächer.",
+   "say": "Eine neue wächst nach. Genauso groß. Aber viel schwächer.",
+   "score": 1.0,
+   "asr": "Eine neue wächst nach, genauso groß, aber viel schwächer.",
+   "emph": [],
+   "start": 9.611,
+   "end": 13.406,
+   "words": [
+    [
+     "Eine",
+     9.611,
+     9.841
+    ],
+    [
+     "neue",
+     9.841,
+     10.231
+    ],
+    [
+     "wächst",
+     10.241,
+     10.631
+    ],
+    [
+     "nach.",
+     10.641,
+     10.951
+    ],
+    [
+     "Genauso",
+     11.121,
+     11.591
+    ],
+    [
+     "groß.",
+     11.681,
+     11.991
+    ],
+    [
+     "Aber",
+     12.321,
+     12.561
+    ],
+    [
+     "viel",
+     12.561,
+     12.801
+    ],
+    [
+     "schwächer.",
+     12.801,
+     13.406
+    ]
+   ]
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "cap": "Gegner eins kommt. Sie winkt. Er schaut. Er geht.",
+   "say": "Gegner eins kommt. Sie winkt. Er schaut. Er geht.",
+   "score": 1.0,
+   "asr": "Gegner 1 kommt, sie winkt, er schaut, er geht.",
+   "emph": [],
+   "start": 14.056,
+   "end": 17.412,
+   "words": [
+    [
+     "Gegner",
+     14.056,
+     14.463
+    ],
+    [
+     "eins",
+     14.606,
+     14.766
+    ],
+    [
+     "kommt.",
+     14.766,
+     14.996
+    ],
+    [
+     "Sie",
+     15.246,
+     15.406
+    ],
+    [
+     "winkt.",
+     15.406,
+     15.876
+    ],
+    [
+     "Er",
+     16.046,
+     16.196
+    ],
+    [
+     "schaut.",
+     16.206,
+     16.596
+    ],
+    [
+     "Er",
+     16.846,
+     16.996
+    ],
+    [
+     "geht.",
+     17.006,
+     17.412
+    ]
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "cap": "Gegner zwei. Sie winkt noch höher. Er geht auch.",
+   "say": "Gegner zwei. Sie winkt noch höher. Er geht auch.",
+   "score": 1.0,
+   "asr": "Gegner 2. Sie winkt noch höher. Er geht auch.",
+   "emph": [],
+   "start": 17.862,
+   "end": 21.366,
+   "words": [
+    [
+     "Gegner",
+     17.862,
+     18.349
+    ],
+    [
+     "zwei.",
+     18.492,
+     18.682
+    ],
+    [
+     "Sie",
+     18.892,
+     19.052
+    ],
+    [
+     "winkt",
+     19.052,
+     19.602
+    ],
+    [
+     "noch",
+     19.612,
+     19.772
+    ],
+    [
+     "höher.",
+     19.772,
+     20.189
+    ],
+    [
+     "Er",
+     20.412,
+     20.602
+    ],
+    [
+     "geht",
+     20.652,
+     21.002
+    ],
+    [
+     "auch.",
+     21.052,
+     21.362
+    ]
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "cap": "Von außen sieht es keiner.",
+   "say": "Von außen sieht es keiner.",
+   "score": 1.0,
+   "asr": "Von außen sieht es keiner.",
+   "emph": [],
+   "start": 21.816,
+   "end": 23.649,
+   "words": [
+    [
+     "Von",
+     21.816,
+     22.036
+    ],
+    [
+     "außen",
+     22.126,
+     22.623
+    ],
+    [
+     "sieht",
+     22.686,
+     22.996
+    ],
+    [
+     "es",
+     23.006,
+     23.196
+    ],
+    [
+     "keiner.",
+     23.246,
+     23.649
+    ]
+   ]
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "cap": "Also sucht sie sich nur noch schwache Gegner.",
+   "say": "Also sucht sie sich nur noch schwache Gegner.",
+   "score": 1.0,
+   "asr": "Also sucht sie sich nur noch schwache Gegner.",
+   "emph": [],
+   "start": 24.249,
+   "end": 26.969,
+   "words": [
+    [
+     "Also",
+     24.249,
+     24.629
+    ],
+    [
+     "sucht",
+     24.719,
+     25.119
+    ],
+    [
+     "sie",
+     25.119,
+     25.349
+    ],
+    [
+     "sich",
+     25.359,
+     25.519
+    ],
+    [
+     "nur",
+     25.519,
+     25.679
+    ],
+    [
+     "noch",
+     25.679,
+     25.919
+    ],
+    [
+     "schwache",
+     25.919,
+     26.399
+    ],
+    [
+     "Gegner.",
+     26.399,
+     26.969
+    ]
+   ]
+  },
+  {
+   "id": "d1",
+   "scene": 3,
+   "cap": "Du hast den neuen Job bekommen. Alle gratulieren dir.",
+   "say": "Du hast den neuen Job bekommen. Alle gratulieren dir.",
+   "score": 1.0,
+   "asr": "Du hast den neuen Job bekommen. Alle gratulieren dir.",
+   "emph": [],
+   "start": 27.769,
+   "end": 30.728,
+   "words": [
+    [
+     "Du",
+     27.769,
+     27.829
+    ],
+    [
+     "hast",
+     27.839,
+     28.149
+    ],
+    [
+     "den",
+     28.159,
+     28.319
+    ],
+    [
+     "neuen",
+     28.319,
+     28.629
+    ],
+    [
+     "Job",
+     28.639,
+     28.869
+    ],
+    [
+     "bekommen.",
+     28.879,
+     29.296
+    ],
+    [
+     "Alle",
+     29.439,
+     29.749
+    ],
+    [
+     "gratulieren",
+     29.759,
+     30.479
+    ],
+    [
+     "dir.",
+     30.479,
+     30.728
+    ]
+   ]
+  },
+  {
+   "id": "d2",
+   "scene": 3,
+   "cap": "Du lächelst. Und denkst: Gleich merken sie es.",
+   "say": "Du lächelst. Und denkst: Gleich merken sie es.",
+   "score": 1.0,
+   "asr": "Du lächelst und denkst, gleich merken sie es.",
+   "emph": [],
+   "start": 31.178,
+   "end": 34.259,
+   "words": [
+    [
+     "Du",
+     31.178,
+     31.238
+    ],
+    [
+     "lächelst.",
+     31.248,
+     32.078
+    ],
+    [
+     "Und",
+     32.128,
+     32.358
+    ],
+    [
+     "denkst:",
+     32.368,
+     32.811
+    ],
+    [
+     "Gleich",
+     33.008,
+     33.408
+    ],
+    [
+     "merken",
+     33.408,
+     33.808
+    ],
+    [
+     "sie",
+     33.808,
+     34.038
+    ],
+    [
+     "es.",
+     34.048,
+     34.198
+    ]
+   ]
+  },
+  {
+   "id": "d3",
+   "scene": 3,
+   "cap": "Du arbeitest doppelt. Damit bloß keiner fragt.",
+   "say": "Du arbeitest doppelt. Damit bloß keiner fragt.",
+   "score": 1.0,
+   "asr": "Du arbeitest doppelt, damit bloß keiner fragt.",
+   "emph": [],
+   "start": 34.709,
+   "end": 37.632,
+   "words": [
+    [
+     "Du",
+     34.709,
+     34.769
+    ],
+    [
+     "arbeitest",
+     34.779,
+     35.419
+    ],
+    [
+     "doppelt.",
+     35.419,
+     35.862
+    ],
+    [
+     "Damit",
+     35.979,
+     36.369
+    ],
+    [
+     "bloß",
+     36.379,
+     36.609
+    ],
+    [
+     "keiner",
+     36.859,
+     37.179
+    ],
+    [
+     "fragt.",
+     37.179,
+     37.609
+    ]
+   ]
+  },
+  {
+   "id": "d4",
+   "scene": 3,
+   "cap": "Neben dir sitzt deine Kollegin. Sie arbeitet auch doppelt.",
+   "say": "Neben dir sitzt deine Kollegin. Sie arbeitet auch doppelt.",
+   "score": 1.0,
+   "asr": "Neben dir sitzt deine Kollegin. Sie arbeitet auch doppelt.",
+   "emph": [],
+   "start": 38.232,
+   "end": 41.675,
+   "words": [
+    [
+     "Neben",
+     38.232,
+     38.612
+    ],
+    [
+     "dir",
+     38.622,
+     38.782
+    ],
+    [
+     "sitzt",
+     38.782,
+     39.172
+    ],
+    [
+     "deine",
+     39.182,
+     39.422
+    ],
+    [
+     "Kollegin.",
+     39.422,
+     39.932
+    ],
+    [
+     "Sie",
+     40.142,
+     40.302
+    ],
+    [
+     "arbeitet",
+     40.302,
+     40.862
+    ],
+    [
+     "auch",
+     40.862,
+     41.102
+    ],
+    [
+     "doppelt.",
+     41.102,
+     41.675
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 4,
+   "cap": "Eigentlich winken die anderen genauso.",
+   "say": "Eigentlich winken die anderen genauso.",
+   "score": 1.0,
+   "asr": "Eigentlich winken die anderen genauso.",
+   "emph": [],
+   "start": 42.475,
+   "end": 44.528,
+   "words": [
+    [
+     "Eigentlich",
+     42.475,
+     42.945
+    ],
+    [
+     "winken",
+     42.945,
+     43.415
+    ],
+    [
+     "die",
+     43.425,
+     43.505
+    ],
+    [
+     "anderen",
+     43.505,
+     43.905
+    ],
+    [
+     "genauso.",
+     43.905,
+     44.455
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "scene": 5,
+   "cap": "Vor wem musst du nicht winken?",
+   "say": "Vor wem musst du nicht winken?",
+   "score": 1.0,
+   "asr": "Vor wem musst du nicht winken?",
+   "emph": [],
+   "start": 45.428,
+   "end": 46.931,
+   "words": [
+    [
+     "Vor",
+     45.428,
+     45.568
+    ],
+    [
+     "wem",
+     45.658,
+     45.888
+    ],
+    [
+     "musst",
+     45.898,
+     46.208
+    ],
+    [
+     "du",
+     46.218,
+     46.298
+    ],
+    [
+     "nicht",
+     46.298,
+     46.458
+    ],
+    [
+     "winken?",
+     46.458,
+     46.928
+    ]
+   ]
+  }
+ ]
+};
