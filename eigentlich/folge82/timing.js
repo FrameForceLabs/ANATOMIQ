@@ -1,1 +1,759 @@
-window.TIMING={"total": 53.23000000000008, "segments": [{"id": "h1", "scene": 0, "text": "Diese Krähen hassen einen Mann. Viele haben ihn nie getroffen.", "start": 0.1, "end": 4.275, "words": [["Diese", 0.1, 0.465], ["Krähen", 0.465, 0.885], ["hassen", 0.885, 1.305], ["einen", 1.305, 1.67], ["Mann.", 1.67, 2.035], ["Viele", 2.215, 2.58], ["haben", 2.58, 2.945], ["ihn", 2.945, 3.2], ["nie", 3.2, 3.455], ["getroffen.", 3.455, 4.095]]}, {"id": "a1", "scene": 1, "text": "Das ist echt. Ein Forscher fängt sieben Krähen.", "start": 4.8950000000000005, "end": 8.175, "words": [["Das", 4.895, 5.15], ["ist", 5.15, 5.405], ["echt.", 5.405, 5.77], ["Ein", 5.95, 6.205], ["Forscher", 6.205, 6.735], ["fängt", 6.735, 7.1], ["sieben", 7.1, 7.52], ["Krähen.", 7.52, 7.995]]}, {"id": "a2", "scene": 1, "text": "Er trägt dabei eine Maske. Dann lässt er sie frei.", "start": 8.745000000000001, "end": 12.260000000000002, "words": [["Er", 8.745, 8.945], ["trägt", 8.945, 9.31], ["dabei", 9.31, 9.675], ["eine", 9.675, 9.985], ["Maske.", 9.985, 10.405], ["Dann", 10.585, 10.895], ["lässt", 10.895, 11.26], ["er", 11.26, 11.46], ["sie", 11.46, 11.715], ["frei.", 11.715, 12.08]]}, {"id": "b1", "scene": 2, "text": "Jahr eins. Er trägt die Maske wieder. Die Krähen schreien.", "start": 12.830000000000002, "end": 16.965000000000003, "words": [["Jahr", 12.83, 13.14], ["eins.", 13.14, 13.505], ["Er", 13.685, 13.885], ["trägt", 13.885, 14.25], ["die", 14.25, 14.505], ["Maske", 14.505, 14.87], ["wieder.", 14.87, 15.345], ["Die", 15.525, 15.78], ["Krähen", 15.78, 16.2], ["schreien.", 16.2, 16.785]]}, {"id": "b2", "scene": 2, "text": "Jahr sieben. Jetzt schreien mehr als je zuvor.", "start": 17.535000000000004, "end": 20.76, "words": [["Jahr", 17.535, 17.845], ["sieben.", 17.845, 18.32], ["Jetzt", 18.5, 18.865], ["schreien", 18.865, 19.395], ["mehr", 19.395, 19.705], ["als", 19.705, 19.96], ["je", 19.96, 20.16], ["zuvor.", 20.16, 20.58]]}, {"id": "b3", "scene": 2, "text": "Auch die Jungen. Sie waren damals noch gar nicht geboren.", "start": 21.330000000000002, "end": 25.229999999999997, "words": [["Auch", 21.33, 21.64], ["die", 21.64, 21.895], ["Jungen.", 21.895, 22.37], ["Sie", 22.55, 22.805], ["waren", 22.805, 23.17], ["damals", 23.17, 23.59], ["noch", 23.59, 23.9], ["gar", 23.9, 24.155], ["nicht", 24.155, 24.52], ["geboren.", 24.52, 25.05]]}, {"id": "b4", "scene": 2, "text": "Sie haben es von den Alten gelernt.", "start": 25.949999999999996, "end": 28.35499999999999, "words": [["Sie", 25.95, 26.205], ["haben", 26.205, 26.57], ["es", 26.57, 26.77], ["von", 26.77, 27.025], ["den", 27.025, 27.28], ["Alten", 27.28, 27.645], ["gelernt.", 27.645, 28.175]]}, {"id": "c1", "scene": 3, "text": "Erst nach siebzehn Jahren geht er vorbei. Und es bleibt still.", "start": 28.92499999999999, "end": 33.13499999999999, "words": [["Erst", 28.925, 29.235], ["nach", 29.235, 29.545], ["siebzehn", 29.545, 30.075], ["Jahren", 30.075, 30.495], ["geht", 30.495, 30.805], ["er", 30.805, 31.005], ["vorbei.", 31.005, 31.48], ["Und", 31.66, 31.915], ["es", 31.915, 32.115], ["bleibt", 32.115, 32.535], ["still.", 32.535, 32.955]]}, {"id": "d1", "scene": 4, "text": "Auf der Familienfeier sitzt dein Onkel allein am Tisch.", "start": 33.95499999999999, "end": 37.53000000000001, "words": [["Auf", 33.955, 34.21], ["der", 34.21, 34.465], ["Familienfeier", 34.465, 35.27], ["sitzt", 35.27, 35.635], ["dein", 35.635, 35.945], ["Onkel", 35.945, 36.31], ["allein", 36.31, 36.73], ["am", 36.73, 36.93], ["Tisch.", 36.93, 37.35]]}, {"id": "d2", "scene": 4, "text": "Du redest nicht mit ihm. Deine Mutter auch nicht.", "start": 38.10000000000001, "end": 41.52500000000003, "words": [["Du", 38.1, 38.3], ["redest", 38.3, 38.72], ["nicht", 38.72, 39.085], ["mit", 39.085, 39.34], ["ihm.", 39.34, 39.65], ["Deine", 39.83, 40.195], ["Mutter", 40.195, 40.615], ["auch", 40.615, 40.925], ["nicht.", 40.925, 41.345]]}, {"id": "d3", "scene": 4, "text": "Du fragst sie, warum. Sie weiß es nicht mehr.", "start": 42.09500000000003, "end": 45.30000000000005, "words": [["Du", 42.095, 42.295], ["fragst", 42.295, 42.715], ["sie,", 42.715, 43.025], ["warum.", 43.025, 43.445], ["Sie", 43.625, 43.88], ["weiß", 43.88, 44.19], ["es", 44.19, 44.39], ["nicht", 44.39, 44.755], ["mehr.", 44.755, 45.12]]}, {"id": "e1", "scene": 5, "text": "Eigentlich ist das gar nicht dein Streit.", "start": 46.12000000000005, "end": 48.85500000000006, "words": [["Eigentlich", 46.12, 46.76], ["ist", 46.76, 47.015], ["das", 47.015, 47.27], ["gar", 47.27, 47.525], ["nicht", 47.525, 47.89], ["dein", 47.89, 48.2], ["Streit.", 48.2, 48.675]]}, {"id": "k1", "scene": 6, "text": "Wen lehnst du ab, ohne den Grund zu kennen?", "start": 49.57500000000006, "end": 52.31000000000008, "words": [["Wen", 49.575, 49.83], ["lehnst", 49.83, 50.25], ["du", 50.25, 50.45], ["ab,", 50.45, 50.705], ["ohne", 50.705, 51.015], ["den", 51.015, 51.27], ["Grund", 51.27, 51.635], ["zu", 51.635, 51.835], ["kennen?", 51.835, 52.31]]}]};
+window.TIMING={
+ "total": 46.507,
+ "segments": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "cap": "Diese Krähen hassen einen Mann. Viele haben ihn nie getroffen.",
+   "say": "Diese Krähen hassen einen Mann. Viele haben ihn nie getroffen.",
+   "score": 1.0,
+   "asr": "Diese Krähen hassen einen Mann, viele haben ihn nie getroffen.",
+   "emph": [],
+   "start": 0.12,
+   "end": 3.593,
+   "words": [
+    [
+     "Diese",
+     0.12,
+     0.18
+    ],
+    [
+     "Krähen",
+     0.35,
+     0.91
+    ],
+    [
+     "hassen",
+     0.91,
+     1.38
+    ],
+    [
+     "einen",
+     1.39,
+     1.63
+    ],
+    [
+     "Mann.",
+     1.63,
+     1.887
+    ],
+    [
+     "Viele",
+     2.11,
+     2.43
+    ],
+    [
+     "haben",
+     2.43,
+     2.75
+    ],
+    [
+     "ihn",
+     2.75,
+     2.91
+    ],
+    [
+     "nie",
+     2.91,
+     3.07
+    ],
+    [
+     "getroffen.",
+     3.07,
+     3.593
+    ]
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "cap": "Das ist echt. Ein Forscher fängt sieben Krähen.",
+   "say": "Das ist echt. Ein Forscher fängt sieben Krähen.",
+   "score": 1.0,
+   "asr": "Das ist echt. Ein Forscher fängt sieben Krähen.",
+   "emph": [],
+   "start": 4.293,
+   "end": 7.61,
+   "words": [
+    [
+     "Das",
+     4.293,
+     4.433
+    ],
+    [
+     "ist",
+     4.523,
+     4.806
+    ],
+    [
+     "echt.",
+     4.843,
+     5.153
+    ],
+    [
+     "Ein",
+     5.403,
+     5.563
+    ],
+    [
+     "Forscher",
+     5.563,
+     6.193
+    ],
+    [
+     "fängt",
+     6.203,
+     6.673
+    ],
+    [
+     "sieben",
+     6.683,
+     7.083
+    ],
+    [
+     "Krähen.",
+     7.083,
+     7.61
+    ]
+   ]
+  },
+  {
+   "id": "a2",
+   "scene": 1,
+   "cap": "Er trägt dabei eine Maske. Dann lässt er sie frei.",
+   "say": "Er trägt dabei eine Maske. Dann lässt er sie frei.",
+   "score": 1.0,
+   "asr": "Er trägt dabei eine Maske, dann lässt er sie frei.",
+   "emph": [],
+   "start": 8.06,
+   "end": 10.863,
+   "words": [
+    [
+     "Er",
+     8.06,
+     8.12
+    ],
+    [
+     "trägt",
+     8.13,
+     8.6
+    ],
+    [
+     "dabei",
+     8.61,
+     8.84
+    ],
+    [
+     "eine",
+     8.93,
+     9.09
+    ],
+    [
+     "Maske.",
+     9.09,
+     9.48
+    ],
+    [
+     "Dann",
+     9.65,
+     9.89
+    ],
+    [
+     "lässt",
+     9.89,
+     10.21
+    ],
+    [
+     "er",
+     10.21,
+     10.36
+    ],
+    [
+     "sie",
+     10.37,
+     10.53
+    ],
+    [
+     "frei.",
+     10.53,
+     10.863
+    ]
+   ]
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "cap": "Jahr eins. Er trägt die Maske wieder. Die Krähen schreien.",
+   "say": "Jahr eins. Er trägt die Maske wieder. Die Krähen schreien.",
+   "score": 0.978,
+   "asr": "Ja 1. Er trägt die Maske wieder, die Krähen schreien.",
+   "emph": [],
+   "start": 11.513,
+   "end": 14.728,
+   "words": [
+    [
+     "Jahr",
+     11.513,
+     11.653
+    ],
+    [
+     "eins.",
+     11.903,
+     12.093
+    ],
+    [
+     "Er",
+     12.223,
+     12.413
+    ],
+    [
+     "trägt",
+     12.463,
+     12.783
+    ],
+    [
+     "die",
+     12.783,
+     12.943
+    ],
+    [
+     "Maske",
+     12.943,
+     13.253
+    ],
+    [
+     "wieder.",
+     13.263,
+     13.52
+    ],
+    [
+     "Die",
+     13.583,
+     13.743
+    ],
+    [
+     "Krähen",
+     13.743,
+     14.253
+    ],
+    [
+     "schreien.",
+     14.303,
+     14.728
+    ]
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "cap": "Jahr sieben. Jetzt schreien mehr als je zuvor.",
+   "say": "Jahr sieben. Jetzt schreien mehr als je zuvor.",
+   "score": 0.972,
+   "asr": "Ja 7. Jetzt schreien mehr als je zuvor.",
+   "emph": [],
+   "start": 15.178,
+   "end": 17.989,
+   "words": [
+    [
+     "Jahr",
+     15.178,
+     15.438
+    ],
+    [
+     "sieben.",
+     15.728,
+     15.998
+    ],
+    [
+     "Jetzt",
+     16.128,
+     16.448
+    ],
+    [
+     "schreien",
+     16.448,
+     16.928
+    ],
+    [
+     "mehr",
+     16.928,
+     17.088
+    ],
+    [
+     "als",
+     17.088,
+     17.318
+    ],
+    [
+     "je",
+     17.328,
+     17.518
+    ],
+    [
+     "zuvor.",
+     17.568,
+     17.905
+    ]
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "cap": "Auch die Jungen. Sie waren damals noch gar nicht geboren.",
+   "say": "Auch die Jungen. Sie waren damals noch gar nicht geboren.",
+   "score": 1.0,
+   "asr": "Auch die Jungen, sie waren damals noch gar nicht geboren.",
+   "emph": [],
+   "start": 18.439,
+   "end": 21.254,
+   "words": [
+    [
+     "Auch",
+     18.439,
+     18.579
+    ],
+    [
+     "die",
+     18.589,
+     18.749
+    ],
+    [
+     "Jungen.",
+     18.749,
+     19.155
+    ],
+    [
+     "Sie",
+     19.309,
+     19.539
+    ],
+    [
+     "waren",
+     19.549,
+     19.789
+    ],
+    [
+     "damals",
+     19.789,
+     20.189
+    ],
+    [
+     "noch",
+     20.189,
+     20.349
+    ],
+    [
+     "gar",
+     20.349,
+     20.509
+    ],
+    [
+     "nicht",
+     20.509,
+     20.669
+    ],
+    [
+     "geboren.",
+     20.669,
+     21.159
+    ]
+   ]
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "cap": "Sie haben es von den Alten gelernt.",
+   "say": "Sie haben es von den Alten gelernt.",
+   "score": 1.0,
+   "asr": "Sie haben es von den Alten gelernt.",
+   "emph": [],
+   "start": 21.854,
+   "end": 23.735,
+   "words": [
+    [
+     "Sie",
+     21.854,
+     21.994
+    ],
+    [
+     "haben",
+     22.084,
+     22.324
+    ],
+    [
+     "es",
+     22.324,
+     22.474
+    ],
+    [
+     "von",
+     22.484,
+     22.644
+    ],
+    [
+     "den",
+     22.644,
+     22.804
+    ],
+    [
+     "Alten",
+     22.804,
+     23.204
+    ],
+    [
+     "gelernt.",
+     23.204,
+     23.674
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "scene": 3,
+   "cap": "Erst nach siebzehn Jahren geht er vorbei. Und es bleibt still.",
+   "say": "Erst nach siebzehn Jahren geht er vorbei. Und es bleibt still.",
+   "score": 1.0,
+   "asr": "Erst nach 17 Jahren geht er vorbei und es bleibt still.",
+   "emph": [],
+   "start": 24.385,
+   "end": 27.429,
+   "words": [
+    [
+     "Erst",
+     24.385,
+     24.645
+    ],
+    [
+     "nach",
+     24.695,
+     24.885
+    ],
+    [
+     "siebzehn",
+     25.095,
+     25.335
+    ],
+    [
+     "Jahren",
+     25.335,
+     25.575
+    ],
+    [
+     "geht",
+     25.575,
+     25.805
+    ],
+    [
+     "er",
+     25.815,
+     25.965
+    ],
+    [
+     "vorbei.",
+     25.975,
+     26.365
+    ],
+    [
+     "Und",
+     26.455,
+     26.615
+    ],
+    [
+     "es",
+     26.615,
+     26.765
+    ],
+    [
+     "bleibt",
+     26.775,
+     27.095
+    ],
+    [
+     "still.",
+     27.095,
+     27.429
+    ]
+   ]
+  },
+  {
+   "id": "d1",
+   "scene": 4,
+   "cap": "Auf der Familienfeier sitzt dein Onkel allein am Tisch.",
+   "say": "Auf der Familienfeier sitzt dein Onkel allein am Tisch.",
+   "score": 1.0,
+   "asr": "Auf der Familienfeier sitzt dein Onkel allein am Tisch.",
+   "emph": [],
+   "start": 28.329,
+   "end": 31.234,
+   "words": [
+    [
+     "Auf",
+     28.329,
+     28.389
+    ],
+    [
+     "der",
+     28.399,
+     28.559
+    ],
+    [
+     "Familienfeier",
+     28.559,
+     29.509
+    ],
+    [
+     "sitzt",
+     29.519,
+     29.759
+    ],
+    [
+     "dein",
+     29.759,
+     29.989
+    ],
+    [
+     "Onkel",
+     29.999,
+     30.319
+    ],
+    [
+     "allein",
+     30.319,
+     30.709
+    ],
+    [
+     "am",
+     30.719,
+     30.869
+    ],
+    [
+     "Tisch.",
+     30.879,
+     31.234
+    ]
+   ]
+  },
+  {
+   "id": "d2",
+   "scene": 4,
+   "cap": "Du redest nicht mit ihm. Deine Mutter auch nicht.",
+   "say": "Du redest nicht mit ihm. Deine Mutter auch nicht.",
+   "score": 1.0,
+   "asr": "Du redest nicht mit ihm, deine Mutter auch nicht.",
+   "emph": [],
+   "start": 31.684,
+   "end": 34.136,
+   "words": [
+    [
+     "Du",
+     31.684,
+     31.744
+    ],
+    [
+     "redest",
+     31.754,
+     32.304
+    ],
+    [
+     "nicht",
+     32.314,
+     32.474
+    ],
+    [
+     "mit",
+     32.474,
+     32.634
+    ],
+    [
+     "ihm.",
+     32.634,
+     32.811
+    ],
+    [
+     "Deine",
+     32.954,
+     33.274
+    ],
+    [
+     "Mutter",
+     33.274,
+     33.664
+    ],
+    [
+     "auch",
+     33.674,
+     33.914
+    ],
+    [
+     "nicht.",
+     33.914,
+     34.136
+    ]
+   ]
+  },
+  {
+   "id": "d3",
+   "scene": 4,
+   "cap": "Du fragst sie, warum. Sie weiß es nicht mehr.",
+   "say": "Du fragst sie, warum. Sie weiß es nicht mehr.",
+   "score": 1.0,
+   "asr": "Du fragst sie, warum, sie weiß es nicht mehr.",
+   "emph": [],
+   "start": 34.586,
+   "end": 37.61,
+   "words": [
+    [
+     "Du",
+     34.586,
+     34.646
+    ],
+    [
+     "fragst",
+     34.656,
+     35.166
+    ],
+    [
+     "sie,",
+     35.216,
+     35.393
+    ],
+    [
+     "warum.",
+     35.616,
+     36.046
+    ],
+    [
+     "Sie",
+     36.336,
+     36.566
+    ],
+    [
+     "weiß",
+     36.576,
+     36.886
+    ],
+    [
+     "es",
+     36.896,
+     37.086
+    ],
+    [
+     "nicht",
+     37.136,
+     37.376
+    ],
+    [
+     "mehr.",
+     37.376,
+     37.61
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 5,
+   "cap": "Eigentlich ist das gar nicht dein Streit.",
+   "say": "Eigentlich ist das gar nicht dein Streit.",
+   "score": 0.985,
+   "asr": "Eigentlich ist das gar nicht ein Streit.",
+   "emph": [],
+   "start": 38.51,
+   "end": 40.648,
+   "words": [
+    [
+     "Eigentlich",
+     38.51,
+     38.98
+    ],
+    [
+     "ist",
+     38.98,
+     39.21
+    ],
+    [
+     "das",
+     39.22,
+     39.38
+    ],
+    [
+     "gar",
+     39.38,
+     39.61
+    ],
+    [
+     "nicht",
+     39.62,
+     39.78
+    ],
+    [
+     "dein",
+     39.78,
+     40.063
+    ],
+    [
+     "Streit.",
+     40.1,
+     40.649
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "scene": 6,
+   "cap": "Wen lehnst du ab, ohne den Grund zu kennen?",
+   "say": "Wen lehnst du ab, ohne den Grund zu kennen?",
+   "score": 1.0,
+   "asr": "Wen lehnst du ab, ohne den Grund zu kennen?",
+   "emph": [],
+   "start": 41.448,
+   "end": 43.907,
+   "words": [
+    [
+     "Wen",
+     41.448,
+     41.668
+    ],
+    [
+     "lehnst",
+     41.678,
+     42.148
+    ],
+    [
+     "du",
+     42.158,
+     42.238
+    ],
+    [
+     "ab,",
+     42.238,
+     42.428
+    ],
+    [
+     "ohne",
+     42.558,
+     42.868
+    ],
+    [
+     "den",
+     42.878,
+     43.038
+    ],
+    [
+     "Grund",
+     43.038,
+     43.358
+    ],
+    [
+     "zu",
+     43.358,
+     43.508
+    ],
+    [
+     "kennen?",
+     43.518,
+     43.907
+    ]
+   ]
+  }
+ ]
+};
