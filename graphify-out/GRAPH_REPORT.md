@@ -1,17 +1,17 @@
 # Graph Report - ANATOMIQ  (2026-12-24)
 
 ## Corpus Check
-- 878 files · ~882,341 words
+- 878 files · ~882,759 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 4 file(s) not represented in the graph (top: (none) 2, .otf 2)
 
 ## Summary
-- 4257 nodes · 5439 edges · 682 communities (192 shown, 490 thin omitted)
+- 4258 nodes · 5440 edges · 682 communities (191 shown, 491 thin omitted)
 - Extraction: 98% EXTRACTED · 2% INFERRED · 0% AMBIGUOUS · INFERRED: 87 edges (avg confidence: 0.85)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `963a2174`
+- Built from commit: `e1c2c058`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -248,7 +248,7 @@
 - folge33/schnitt.js
 - folge35/szenen.js
 - folge37/szenen.js
-- check_dossiers.py
+- Falsch
 - folge36/szenen.js
 - folge37/schnitt.js
 - folge36/schnitt.js
@@ -707,7 +707,7 @@
 ## Import Cycles
 - None detected.
 
-## Communities (682 total, 490 thin omitted)
+## Communities (682 total, 491 thin omitted)
 
 ### Community 0 - "main.mjs"
 Cohesion: 0.11
@@ -790,8 +790,8 @@ Cohesion: 0.14
 Nodes (25): Anim, Arrow(), arrowHead(), Badge(), Box(), C, Callout(), clamp() (+17 more)
 
 ### Community 20 - "numpy"
-Cohesion: 0.11
-Nodes (23): add(), env_adsr(), heart(), ir(), kick(), mtof(), pad(), piano() (+15 more)
+Cohesion: 0.10
+Nodes (24): add(), env_adsr(), heart(), ir(), kick(), mtof(), pad(), piano() (+16 more)
 
 ### Community 26 - "page.js"
 Cohesion: 0.17
@@ -802,16 +802,16 @@ Cohesion: 0.11
 Nodes (22): author, dependencies, @fontsource/ibm-plex-mono@^5.3.2, @fontsource/ibm-plex-sans-condensed@^5.3.1, @fontsource/ibm-plex-serif@^5.3.1, @ibm/plex-mono@^2.5.0, @ibm/plex-sans-condensed@^3.0.0, @ibm/plex-serif@^2.0.0 (+14 more)
 
 ### Community 28 - "json"
-Cohesion: 0.08
-Nodes (10): ausfuehren(), _get(), modelle(), verfuegbar(), load(), load(), load(), load() (+2 more)
+Cohesion: 0.09
+Nodes (13): ausfuehren(), _get(), modelle(), verfuegbar(), check_dossier(), load(), main(), texts() (+5 more)
 
 ### Community 29 - "stimme.py"
 Cohesion: 0.17
 Nodes (13): asr(), cap_words(), chain(), hint_ok(), line(), norm(), recognizer(), score() (+5 more)
 
 ### Community 30 - "json"
-Cohesion: 0.09
-Nodes (15): anker(), baue(), lies(), pruefe(), datei(), lufs(), run(), run() (+7 more)
+Cohesion: 0.10
+Nodes (14): anker(), baue(), lies(), pruefe(), lufs(), run(), run(), run() (+6 more)
 
 ### Community 31 - "ref_path"
 Cohesion: 0.11
@@ -831,7 +831,7 @@ Nodes (10): agent(), { chromium }, close(), fs, log, open(), serve, src (+2 more
 
 ### Community 35 - "soundfile"
 Cohesion: 0.13
-Nodes (13): f0(), load(), f0(), load(), f0(), load(), f0(), load() (+5 more)
+Nodes (13): datei(), f0(), load(), f0(), load(), f0(), load(), f0() (+5 more)
 
 ### Community 37 - "anabolika/audio/sfx.py"
 Cohesion: 0.29
@@ -1034,8 +1034,8 @@ Cohesion: 0.67
 Nodes (3): build(), Marrow(), ROWS8
 
 ### Community 116 - "pruefen.py"
-Cohesion: 0.24
-Nodes (7): jload(), norm(), probe(), run(), score(), zahl(), zahlen()
+Cohesion: 0.12
+Nodes (8): jload(), norm(), probe(), run(), score(), zahl(), zahlen(), load()
 
 ### Community 118 - "Datenbank"
 Cohesion: 0.07
@@ -1389,10 +1389,6 @@ Nodes (6): DU, FORSCHER, FREUND, KIND, SZENEN, VATER
 Cohesion: 0.20
 Nodes (8): DU, ER, KIND, KOLL, MAMA, PAPA, SIE, SZENEN
 
-### Community 250 - "check_dossiers.py"
-Cohesion: 0.27
-Nodes (4): check_dossier(), load(), main(), texts()
-
 ### Community 251 - "folge36/szenen.js"
 Cohesion: 0.25
 Nodes (5): DU, KIND, LEHR, NEU, SZENEN
@@ -1467,11 +1463,11 @@ Nodes (14): an9(), AUGE9, BASIS, blase9(), chat9(), DING9, ding9(), DRAUSSEN9 (+
 
 ### Community 421 - "pipeline.py"
 Cohesion: 0.13
-Nodes (19): bildunterschrift(), _geschriebene(), nummer(), pruefen(), serienteile(), vorbereiten(), bescheid(), entwurf() (+11 more)
+Nodes (18): bildunterschrift(), _geschriebene(), nummer(), pruefen(), serienteile(), vorbereiten(), bescheid(), entwurf() (+10 more)
 
 ### Community 713 - "buffer_api.py"
-Cohesion: 0.16
-Nodes (12): beitrag(), beitrag_anlegen(), BufferFehler, graphql(), hochladen(), kanaele(), Limit, organisationen() (+4 more)
+Cohesion: 0.15
+Nodes (13): beitrag(), beitrag_anlegen(), BufferFehler, graphql(), hochladen(), kanaele(), Limit, organisationen() (+5 more)
 
 ### Community 715 - "Videos automatisch veröffentlichen (Buffer → Instagram Reels und TikTok)"
 Cohesion: 0.18
@@ -1479,23 +1475,23 @@ Nodes (10): Ablauf, Benutzen, Dauerhaft laufen lassen, Einrichten, Kosten und Gr
 
 ## Knowledge Gaps
 - **9 isolated node(s):** `HF_HOME`, `OMNIVOICE_ANALYTICS_DISABLED`, `OMNIVOICE_DATA_DIR`, `OMNIVOICE_DEVICE`, `OMNIVOICE_DIAGNOSTICS_DISABLED` (+4 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 2722 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **490 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 2723 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **491 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `Geschichten ab 101 (nach den 100 Ideen des Nutzers)` connect `Geschichten ab 101 (nach den 100 Ideen des Nutzers)` to `110 Die Entschuldigung`, `102 Die Lampe`, `103 Die tote Pflanze`, `104 Zwei Teller`, `105 Fast frei`, `106 Sein Name mit Herz`, `107 Die offene Tür`, `108 Zuletzt online`, `109 Der Schlüssel`, `112 Lob nur beim Gewinnen`, `111 Leerer Stuhl`, `114 Papa nickt`, `118 Das stille Haus`, `116 Der Satz am Tisch`, `117 Sorry für die Tränen`, `121 Hundertmal Ja`, `122 Fremde Taschen`, `124 Das kleinere Stück`, `125 Die Tankstelle`, `126 Es ist okay`, `127 Sein Platz`, `119 Das brave Kind`, `129 Gekaufte Ruhe`, `130 Nett zu allen`, `131 Gelesen`, `120 Das Erbe`, `123 Gelöscht`, `137 Das Nein, das nie kam`, `139 Der Anruf`, `141 Feuer und Wasser`, `142 Der Schlüssel fehlt`, `143 Zu empfindlich`, `145 Beweise`, `146 Du darfst alles`, `148 Zwei Gesichter`, `149 Die Zeuginnen`, `150 Ohne mich`, `154 Das späte Lächeln`, `158 Neunzehn Versuche`, `160 Zwei Leitern`, `162 Drei ruhige Tage`, `163 Der Kuss an der Tür`, `166 Der Stein im Schuh`, `169 Tausend Tage Frieden`, `171 Der Zeitladen`, `178 Betreff Dringend`, `183 Der Witz am Grab`, `184 Alles gut`, `186 Der leise Teller`, `188 Sorry fürs Weinen`, `189 Der stärkste Mann`, `192 Hundert Entwürfe`, `194 Mama ruft an`?**
+- **Why does `Geschichten 65 bis 100 (gebaut nach den Zahlen der ersten Videos)` connect `Geschichten 65 bis 100 (gebaut nach den Zahlen der ersten Videos)` to `65 Das gefrorene Herz`, `66 Der Vater im Eis`, `67 Der Sprung, den es nie gab`, `68 Das falsche Licht`, `69 Der Kreis der Ameisen`, `70 Die dritte Nacht`, `71 Was die Eidechse zurücklässt`, `72 Der Vogel und die Wunde`, `73 Der Hund und der Postbote`, `74 Der Baum und der Draht`, `75 Dreizehntausend Kilometer`, `76 Die auf dem Hügel`, `77 Der letzte Halm`, `78 Es stellt sich nicht tot`, `79 Das Licht im Gesicht`, `80 Dreißig Männer an Deck`, `81 Der Baum in der Schale`, `84 Das Chamäleon versteckt sich nicht`, `85 Die vergessene Nuss`, `86 Das Telefon ohne Kabel`, `87 Der Vogel, der schrie`, `88 Der Käfer und die Sterne`, `89 Der Igel, der nur schlief`, `90 Neun Tage im Wasser`, `91 Der Hund ohne Aufgabe`, `92 Zehn Jahre rudern`, `93 Die Gans und der Gummistiefel`, `94 Die große Schere`, `95 Der Kopf im Sand`, `96 Der Biber und das Rauschen`, `97 Alle wussten es`, `98 Das rote Kleid`, `99 Ich halte dich fest`?**
   _High betweenness centrality (0.001) - this node is a cross-community bridge._
 - **What connects `HF_HOME`, `OMNIVOICE_ANALYTICS_DISABLED`, `OMNIVOICE_DATA_DIR` to the rest of the system?**
   _9 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `main.mjs` be split into smaller, more focused modules?**
   _Cohesion score 0.1054421768707483 - nodes in this community are weakly interconnected._
-- **Why does `Weitere Geschichten (ab Folge 16)` connect `Weitere Geschichten (ab Folge 16)` to `Folge 16: Die Stimme am Gleis`, `Folge 18: Die Mutter im Dunkeln`, `Folge 21: Im All`, `Folge 22: Der Kompass`, `Folge 24: Der längste Lauf`, `Folge 25: Der Arzt mit der Schüssel`, `Folge 26: Elf Tage Luft`, `Folge 19: Der Rauchmelder`, `Folge 20: Entschuldigung`, `Folge 23: Der Brief in der Schublade`, `Folge 27: Der Wal, der anders klingt`, `Folge 28: Zwei Teller`, `Folge 32: Der Leopard und der Skorpion`, `Folge 29: Das Krokodil ohne Zähne`, `Folge 30: Die rote Tür`, `Folge 31: Der Bär und das Reh`?**
+- **Why does `183 Der Witz am Grab` connect `183 Der Witz am Grab` to `Geschichten ab 101 (nach den 100 Ideen des Nutzers)`?**
   _High betweenness centrality (0.000) - this node is a cross-community bridge._
 - **Should `main_check.mjs` be split into smaller, more focused modules?**
   _Cohesion score 0.1054421768707483 - nodes in this community are weakly interconnected._
-- **Why does `Geschichten 65 bis 100 (gebaut nach den Zahlen der ersten Videos)` connect `Geschichten 65 bis 100 (gebaut nach den Zahlen der ersten Videos)` to `65 Das gefrorene Herz`, `66 Der Vater im Eis`, `67 Der Sprung, den es nie gab`, `68 Das falsche Licht`, `69 Der Kreis der Ameisen`, `70 Die dritte Nacht`, `71 Was die Eidechse zurücklässt`, `72 Der Vogel und die Wunde`, `73 Der Hund und der Postbote`, `74 Der Baum und der Draht`, `75 Dreizehntausend Kilometer`, `76 Die auf dem Hügel`, `77 Der letzte Halm`, `78 Es stellt sich nicht tot`, `79 Das Licht im Gesicht`, `80 Dreißig Männer an Deck`, `81 Der Baum in der Schale`, `84 Das Chamäleon versteckt sich nicht`, `85 Die vergessene Nuss`, `86 Das Telefon ohne Kabel`, `87 Der Vogel, der schrie`, `88 Der Käfer und die Sterne`, `89 Der Igel, der nur schlief`, `90 Neun Tage im Wasser`, `91 Der Hund ohne Aufgabe`, `92 Zehn Jahre rudern`, `93 Die Gans und der Gummistiefel`, `94 Die große Schere`, `95 Der Kopf im Sand`, `96 Der Biber und das Rauschen`, `97 Alle wussten es`, `98 Das rote Kleid`, `99 Ich halte dich fest`?**
+- **Why does `Geschichten ab 101 (nach den 100 Ideen des Nutzers)` connect `Geschichten ab 101 (nach den 100 Ideen des Nutzers)` to `110 Die Entschuldigung`, `102 Die Lampe`, `103 Die tote Pflanze`, `104 Zwei Teller`, `105 Fast frei`, `106 Sein Name mit Herz`, `107 Die offene Tür`, `108 Zuletzt online`, `109 Der Schlüssel`, `112 Lob nur beim Gewinnen`, `111 Leerer Stuhl`, `114 Papa nickt`, `118 Das stille Haus`, `116 Der Satz am Tisch`, `117 Sorry für die Tränen`, `121 Hundertmal Ja`, `122 Fremde Taschen`, `124 Das kleinere Stück`, `125 Die Tankstelle`, `126 Es ist okay`, `127 Sein Platz`, `119 Das brave Kind`, `129 Gekaufte Ruhe`, `130 Nett zu allen`, `131 Gelesen`, `120 Das Erbe`, `123 Gelöscht`, `137 Das Nein, das nie kam`, `139 Der Anruf`, `141 Feuer und Wasser`, `142 Der Schlüssel fehlt`, `143 Zu empfindlich`, `145 Beweise`, `146 Du darfst alles`, `148 Zwei Gesichter`, `149 Die Zeuginnen`, `150 Ohne mich`, `154 Das späte Lächeln`, `158 Neunzehn Versuche`, `160 Zwei Leitern`, `162 Drei ruhige Tage`, `163 Der Kuss an der Tür`, `166 Der Stein im Schuh`, `169 Tausend Tage Frieden`, `171 Der Zeitladen`, `178 Betreff Dringend`, `183 Der Witz am Grab`, `184 Alles gut`, `186 Der leise Teller`, `188 Sorry fürs Weinen`, `189 Der stärkste Mann`, `192 Hundert Entwürfe`, `194 Mama ruft an`?**
   _High betweenness centrality (0.000) - this node is a cross-community bridge._
 - **Should `anabolika/web/kit.js` be split into smaller, more focused modules?**
   _Cohesion score 0.06747638326585695 - nodes in this community are weakly interconnected._

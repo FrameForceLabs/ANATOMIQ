@@ -135,6 +135,12 @@ class Ablauf(unittest.TestCase):
             (eingang / name).touch()
         self.assertEqual([v.name[:3] for v in pipeline.videos({"eingang": eingang})], ["144", "189", "121", "052"])
 
+    def test_bildunterschriften_ohne_notizen(self):
+        import medien
+        for nr, text in medien._geschriebene().items():
+            self.assertNotIn("- Szene", text, nr)
+            self.assertLessEqual(len(text), 2200, nr)   # Grenze bei Instagram und TikTok
+
 
 if __name__ == "__main__":
     if len(sys.argv) > 1 and sys.argv[1].endswith(".mp4"):

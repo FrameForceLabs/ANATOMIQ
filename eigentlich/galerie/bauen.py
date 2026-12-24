@@ -20,7 +20,7 @@ for b in re.split(r'\n(?=## \d+ )',open(R+'/IDEEN_GESCHICHTEN_5.md').read()+'\n'
     m=re.match(r'## (\d+) ([^\n]+)',b)
     t=re.search(r'^Serie „[^“]+“, Teil (\d+)\.',b,re.M)
     if t: teil_nr[int(m[1])]=int(t[1])
-    if m: titel[int(m[1])]=(f'Teil {int(t[1]):02d} ' if t else '')+m[2].strip();texte[int(m[1])]=b.split('Bildunterschrift\n',1)[1].strip()
+    if m: titel[int(m[1])]=(f'Teil {int(t[1]):02d} ' if t else '')+m[2].strip();texte[int(m[1])]=re.split(r'^### \d+ Bildunterschrift\n',b,maxsplit=1,flags=re.M)[1].strip()
 assets=json.load(open(G+'/assets.json')) if os.path.exists(G+'/assets.json') else {}
 def datei(n):
     if n>=33:

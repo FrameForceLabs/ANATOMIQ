@@ -42,8 +42,10 @@ def _geschriebene():
             continue
         for block in re.split(r"\n(?=## \d+ )", pfad.read_text(encoding="utf-8")):
             m = re.match(r"## (\d+) ", block)
-            if m and "Bildunterschrift\n" in block:
-                texte[int(m[1])] = block.split("Bildunterschrift\n", 1)[1].strip()
+            # nur die Überschrift „### NN Bildunterschrift“, nicht das Wort am Ende einer Notizzeile
+            teile = re.split(r"^### \d+ Bildunterschrift\n", block, maxsplit=1, flags=re.M)
+            if m and len(teile) > 1:
+                texte[int(m[1])] = teile[1].strip()
     return texte
 
 
