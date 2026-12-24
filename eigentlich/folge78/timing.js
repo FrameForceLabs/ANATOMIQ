@@ -1,1 +1,807 @@
-window.TIMING={"total": 56.42500000000008, "segments": [{"id": "h1", "scene": 0, "text": "Es liegt da wie tot. Und kann nichts dagegen tun.", "start": 0.1, "end": 3.5600000000000005, "words": [["Es", 0.1, 0.3], ["liegt", 0.3, 0.665], ["da", 0.665, 0.865], ["wie", 0.865, 1.12], ["tot.", 1.12, 1.43], ["Und", 1.61, 1.865], ["kann", 1.865, 2.175], ["nichts", 2.175, 2.595], ["dagegen", 2.595, 3.07], ["tun.", 3.07, 3.38]]}, {"id": "a1", "scene": 1, "text": "Das ist echt. Ein Fuchs steht vor einem Opossum.", "start": 4.180000000000001, "end": 7.550000000000001, "words": [["Das", 4.18, 4.435], ["ist", 4.435, 4.69], ["echt.", 4.69, 5.055], ["Ein", 5.235, 5.49], ["Fuchs", 5.49, 5.855], ["steht", 5.855, 6.22], ["vor", 6.22, 6.475], ["einem", 6.475, 6.84], ["Opossum.", 6.84, 7.37]]}, {"id": "a2", "scene": 1, "text": "Es will weglaufen. Da kippt es einfach um.", "start": 8.120000000000001, "end": 11.125, "words": [["Es", 8.12, 8.32], ["will", 8.32, 8.63], ["weglaufen.", 8.63, 9.27], ["Da", 9.45, 9.65], ["kippt", 9.65, 10.015], ["es", 10.015, 10.215], ["einfach", 10.215, 10.69], ["um.", 10.69, 10.945]]}, {"id": "b1", "scene": 2, "text": "Minute eins. Die Augen sind offen. Die Zunge hängt heraus.", "start": 11.845, "end": 15.980000000000002, "words": [["Minute", 11.845, 12.265], ["eins.", 12.265, 12.63], ["Die", 12.81, 13.065], ["Augen", 13.065, 13.43], ["sind", 13.43, 13.74], ["offen.", 13.74, 14.16], ["Die", 14.34, 14.595], ["Zunge", 14.595, 14.96], ["hängt", 14.96, 15.325], ["heraus.", 15.325, 15.8]]}, {"id": "b2", "scene": 2, "text": "Sein Herz schlägt fast nur noch halb so schnell.", "start": 16.55, "end": 19.739999999999995, "words": [["Sein", 16.55, 16.86], ["Herz", 16.86, 17.17], ["schlägt", 17.17, 17.645], ["fast", 17.645, 17.955], ["nur", 17.955, 18.21], ["noch", 18.21, 18.52], ["halb", 18.52, 18.83], ["so", 18.83, 19.03], ["schnell.", 19.03, 19.56]]}, {"id": "b3", "scene": 2, "text": "Der Fuchs stupst es an. Es bekommt alles mit.", "start": 20.309999999999995, "end": 23.51499999999999, "words": [["Der", 20.31, 20.565], ["Fuchs", 20.565, 20.93], ["stupst", 20.93, 21.35], ["es", 21.35, 21.55], ["an.", 21.55, 21.805], ["Es", 21.985, 22.185], ["bekommt", 22.185, 22.66], ["alles", 22.66, 23.025], ["mit.", 23.025, 23.335]]}, {"id": "b4", "scene": 2, "text": "Minute zehn. Der Fuchs verliert die Lust und geht.", "start": 24.08499999999999, "end": 27.564999999999984, "words": [["Minute", 24.085, 24.505], ["zehn.", 24.505, 24.87], ["Der", 25.05, 25.305], ["Fuchs", 25.305, 25.67], ["verliert", 25.67, 26.2], ["die", 26.2, 26.455], ["Lust", 26.455, 26.765], ["und", 26.765, 27.02], ["geht.", 27.02, 27.385]]}, {"id": "b5", "scene": 2, "text": "Minute vierzig. Ein Ohr zuckt. Dann steht es auf.", "start": 28.134999999999984, "end": 31.73999999999998, "words": [["Minute", 28.135, 28.555], ["vierzig.", 28.555, 29.085], ["Ein", 29.265, 29.52], ["Ohr", 29.52, 29.775], ["zuckt.", 29.775, 30.195], ["Dann", 30.375, 30.685], ["steht", 30.685, 31.05], ["es", 31.05, 31.25], ["auf.", 31.25, 31.56]]}, {"id": "c1", "scene": 3, "text": "Es hat sich das nicht ausgesucht. Sein Körper hat entschieden.", "start": 32.45999999999998, "end": 36.635, "words": [["Es", 32.46, 32.66], ["hat", 32.66, 32.915], ["sich", 32.915, 33.225], ["das", 33.225, 33.48], ["nicht", 33.48, 33.845], ["ausgesucht.", 33.845, 34.54], ["Sein", 34.72, 35.03], ["Körper", 35.03, 35.45], ["hat", 35.45, 35.705], ["entschieden.", 35.705, 36.455]]}, {"id": "d1", "scene": 4, "text": "Damals ist dir jemand zu nah gekommen.", "start": 37.355, "end": 39.92500000000001, "words": [["Damals", 37.355, 37.775], ["ist", 37.775, 38.03], ["dir", 38.03, 38.285], ["jemand", 38.285, 38.705], ["zu", 38.705, 38.905], ["nah", 38.905, 39.16], ["gekommen.", 39.16, 39.745]]}, {"id": "d2", "scene": 4, "text": "Du wolltest etwas sagen. Es kam kein Wort.", "start": 40.49500000000001, "end": 43.50000000000003, "words": [["Du", 40.495, 40.695], ["wolltest", 40.695, 41.225], ["etwas", 41.225, 41.59], ["sagen.", 41.59, 42.01], ["Es", 42.19, 42.39], ["kam", 42.39, 42.645], ["kein", 42.645, 42.955], ["Wort.", 42.955, 43.32]]}, {"id": "d3", "scene": 4, "text": "Seit Jahren fragst du dich: Warum habe ich nichts getan?", "start": 44.07000000000003, "end": 47.55500000000005, "words": [["Seit", 44.07, 44.38], ["Jahren", 44.38, 44.8], ["fragst", 44.8, 45.22], ["du", 45.22, 45.42], ["dich:", 45.42, 45.785], ["Warum", 45.785, 46.15], ["habe", 46.15, 46.46], ["ich", 46.46, 46.715], ["nichts", 46.715, 47.135], ["getan?", 47.135, 47.555]]}, {"id": "e1", "scene": 5, "text": "Eigentlich hat dein Körper etwas getan. Er hat dich da durchgebracht.", "start": 48.37500000000005, "end": 52.97000000000007, "words": [["Eigentlich", 48.375, 49.015], ["hat", 49.015, 49.27], ["dein", 49.27, 49.58], ["Körper", 49.58, 50.0], ["etwas", 50.0, 50.365], ["getan.", 50.365, 50.785], ["Er", 50.965, 51.165], ["hat", 51.165, 51.42], ["dich", 51.42, 51.73], ["da", 51.73, 51.93], ["durchgebracht.", 51.93, 52.79]]}, {"id": "k1", "scene": 6, "text": "Wer sollte das heute hören?", "start": 53.79000000000007, "end": 55.50500000000008, "words": [["Wer", 53.79, 54.045], ["sollte", 54.045, 54.465], ["das", 54.465, 54.72], ["heute", 54.72, 55.085], ["hören?", 55.085, 55.505]]}]};
+window.TIMING={
+ "total": 55.061,
+ "segments": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "cap": "Es liegt da wie tot. Und kann nichts dagegen tun.",
+   "say": "Es liegt da wie tot. Und kann nichts dagegen tun.",
+   "score": 1.0,
+   "asr": "Es liegt da wie tot und kann nichts dagegen tun.",
+   "emph": [],
+   "start": 0.12,
+   "end": 3.167,
+   "words": [
+    [
+     "Es",
+     0.12,
+     0.18
+    ],
+    [
+     "liegt",
+     0.19,
+     0.5
+    ],
+    [
+     "da",
+     0.51,
+     0.7
+    ],
+    [
+     "wie",
+     0.75,
+     0.98
+    ],
+    [
+     "tot.",
+     0.99,
+     1.38
+    ],
+    [
+     "Und",
+     1.47,
+     1.7
+    ],
+    [
+     "kann",
+     1.71,
+     1.95
+    ],
+    [
+     "nichts",
+     1.95,
+     2.26
+    ],
+    [
+     "dagegen",
+     2.35,
+     2.91
+    ],
+    [
+     "tun.",
+     2.91,
+     3.167
+    ]
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "cap": "Das ist echt. Ein Fuchs steht vor einem Opossum.",
+   "say": "Das ist echt. Ein Fuchs steht vor einem Opossum.",
+   "score": 0.987,
+   "asr": "Das ist echt. Ein Fuch steht vor einem Opossum.",
+   "emph": [],
+   "start": 3.867,
+   "end": 8.299,
+   "words": [
+    [
+     "Das",
+     3.937,
+     4.434
+    ],
+    [
+     "ist",
+     4.577,
+     4.86
+    ],
+    [
+     "echt.",
+     4.897,
+     5.567
+    ],
+    [
+     "Ein",
+     6.017,
+     6.3
+    ],
+    [
+     "Fuchs",
+     6.337,
+     6.887
+    ],
+    [
+     "steht",
+     6.897,
+     7.137
+    ],
+    [
+     "vor",
+     7.137,
+     7.367
+    ],
+    [
+     "einem",
+     7.377,
+     7.617
+    ],
+    [
+     "Opossum.",
+     7.617,
+     8.3
+    ]
+   ]
+  },
+  {
+   "id": "a2",
+   "scene": 1,
+   "cap": "Es will weglaufen. Da kippt es einfach um.",
+   "say": "Es will weglaufen. Da kippt es einfach um.",
+   "score": 1.0,
+   "asr": "Es will weglaufen, da kippt es einfach um.",
+   "emph": [],
+   "start": 8.749,
+   "end": 11.203,
+   "words": [
+    [
+     "Es",
+     8.749,
+     8.809
+    ],
+    [
+     "will",
+     8.819,
+     9.129
+    ],
+    [
+     "weglaufen.",
+     9.139,
+     9.796
+    ],
+    [
+     "Da",
+     9.859,
+     10.049
+    ],
+    [
+     "kippt",
+     10.099,
+     10.489
+    ],
+    [
+     "es",
+     10.499,
+     10.689
+    ],
+    [
+     "einfach",
+     10.739,
+     11.059
+    ],
+    [
+     "um.",
+     11.059,
+     11.203
+    ]
+   ]
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "cap": "Minute eins. Die Augen sind offen. Die Zunge hängt heraus.",
+   "say": "Minute eins. Die Augen sind offen. Die Zunge hängt heraus.",
+   "score": 1.0,
+   "asr": "Minute 1. Die Augen sind offen. Die Zunge hängt heraus.",
+   "emph": [],
+   "start": 12.003,
+   "end": 16.942,
+   "words": [
+    [
+     "Minute",
+     12.003,
+     12.583
+    ],
+    [
+     "eins.",
+     12.873,
+     13.243
+    ],
+    [
+     "Die",
+     13.593,
+     13.876
+    ],
+    [
+     "Augen",
+     13.913,
+     14.383
+    ],
+    [
+     "sind",
+     14.393,
+     14.633
+    ],
+    [
+     "offen.",
+     14.633,
+     15.103
+    ],
+    [
+     "Die",
+     15.353,
+     15.583
+    ],
+    [
+     "Zunge",
+     15.593,
+     16.063
+    ],
+    [
+     "hängt",
+     16.073,
+     16.463
+    ],
+    [
+     "heraus.",
+     16.473,
+     16.942
+    ]
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "cap": "Sein Herz schlägt fast nur noch halb so schnell.",
+   "say": "Sein Herz schlägt fast nur noch halb so schnell.",
+   "score": 1.0,
+   "asr": "Sein Herz schlägt fast nur noch halb so schnell.",
+   "emph": [],
+   "start": 17.392,
+   "end": 20.1,
+   "words": [
+    [
+     "Sein",
+     17.392,
+     17.652
+    ],
+    [
+     "Herz",
+     17.702,
+     18.012
+    ],
+    [
+     "schlägt",
+     18.102,
+     18.572
+    ],
+    [
+     "fast",
+     18.582,
+     18.822
+    ],
+    [
+     "nur",
+     18.822,
+     18.982
+    ],
+    [
+     "noch",
+     18.982,
+     19.222
+    ],
+    [
+     "halb",
+     19.222,
+     19.452
+    ],
+    [
+     "so",
+     19.542,
+     19.692
+    ],
+    [
+     "schnell.",
+     19.702,
+     20.1
+    ]
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "cap": "Der Fuchs stupst es an. Es bekommt alles mit.",
+   "say": "Der Fuchs stupst es an. Es bekommt alles mit.",
+   "score": 0.971,
+   "asr": "Der Fuchs stubst es an, es bekommt alles mit.",
+   "emph": [],
+   "start": 20.55,
+   "end": 23.282,
+   "words": [
+    [
+     "Der",
+     20.55,
+     20.61
+    ],
+    [
+     "Fuchs",
+     20.62,
+     20.93
+    ],
+    [
+     "stupst",
+     21.02,
+     21.58
+    ],
+    [
+     "es",
+     21.58,
+     21.73
+    ],
+    [
+     "an.",
+     21.74,
+     21.89
+    ],
+    [
+     "Es",
+     22.06,
+     22.21
+    ],
+    [
+     "bekommt",
+     22.22,
+     22.73
+    ],
+    [
+     "alles",
+     22.78,
+     23.1
+    ],
+    [
+     "mit.",
+     23.1,
+     23.282
+    ]
+   ]
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "cap": "Minute zehn. Der Fuchs verliert die Lust und geht.",
+   "say": "Minute zehn. Der Fuchs verliert die Lust und geht.",
+   "score": 1.0,
+   "asr": "Minute 10. Der Fuchs verliert die Lust und geht.",
+   "emph": [],
+   "start": 23.732,
+   "end": 27.461,
+   "words": [
+    [
+     "Minute",
+     23.732,
+     24.272
+    ],
+    [
+     "zehn.",
+     24.442,
+     24.512
+    ],
+    [
+     "Der",
+     24.922,
+     25.152
+    ],
+    [
+     "Fuchs",
+     25.162,
+     25.552
+    ],
+    [
+     "verliert",
+     25.562,
+     26.042
+    ],
+    [
+     "die",
+     26.042,
+     26.202
+    ],
+    [
+     "Lust",
+     26.202,
+     26.725
+    ],
+    [
+     "und",
+     26.762,
+     27.045
+    ],
+    [
+     "geht.",
+     27.082,
+     27.461
+    ]
+   ]
+  },
+  {
+   "id": "b5",
+   "scene": 2,
+   "cap": "Minute vierzig. Ein Ohr zuckt. Dann steht es auf.",
+   "say": "Minute vierzig. Ein Ohr zuckt. Dann steht es auf.",
+   "score": 1.0,
+   "asr": "Minute 40. Ein Ohr zuckt. Dann steht es auf.",
+   "emph": [],
+   "start": 27.911,
+   "end": 31.819,
+   "words": [
+    [
+     "Minute",
+     27.911,
+     28.451
+    ],
+    [
+     "vierzig.",
+     28.541,
+     28.731
+    ],
+    [
+     "Ein",
+     29.261,
+     29.491
+    ],
+    [
+     "Ohr",
+     29.501,
+     29.891
+    ],
+    [
+     "zuckt.",
+     29.981,
+     30.451
+    ],
+    [
+     "Dann",
+     30.701,
+     30.941
+    ],
+    [
+     "steht",
+     30.941,
+     31.251
+    ],
+    [
+     "es",
+     31.261,
+     31.451
+    ],
+    [
+     "auf.",
+     31.501,
+     31.784
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "scene": 3,
+   "cap": "Es hat sich das nicht ausgesucht. Sein Körper hat entschieden.",
+   "say": "Es hat sich das nicht ausgesucht. Sein Körper hat entschieden.",
+   "score": 1.0,
+   "asr": "Es hat sich das nicht ausgesucht, sein Körper hat entschieden.",
+   "emph": [],
+   "start": 32.619,
+   "end": 35.709,
+   "words": [
+    [
+     "Es",
+     32.619,
+     32.679
+    ],
+    [
+     "hat",
+     32.689,
+     32.972
+    ],
+    [
+     "sich",
+     33.009,
+     33.169
+    ],
+    [
+     "das",
+     33.169,
+     33.329
+    ],
+    [
+     "nicht",
+     33.329,
+     33.569
+    ],
+    [
+     "ausgesucht.",
+     33.569,
+     34.226
+    ],
+    [
+     "Sein",
+     34.369,
+     34.609
+    ],
+    [
+     "Körper",
+     34.609,
+     35.009
+    ],
+    [
+     "hat",
+     35.009,
+     35.169
+    ],
+    [
+     "entschieden.",
+     35.169,
+     35.709
+    ]
+   ]
+  },
+  {
+   "id": "d1",
+   "scene": 4,
+   "cap": "Damals ist dir jemand zu nah gekommen.",
+   "say": "Damals ist dir jemand zu nah gekommen.",
+   "score": 0.984,
+   "asr": "Damals ist dir jemand zu nahe gekommen.",
+   "emph": [],
+   "start": 36.509,
+   "end": 38.369,
+   "words": [
+    [
+     "Damals",
+     36.509,
+     36.819
+    ],
+    [
+     "ist",
+     36.819,
+     37.049
+    ],
+    [
+     "dir",
+     37.059,
+     37.219
+    ],
+    [
+     "jemand",
+     37.219,
+     37.539
+    ],
+    [
+     "zu",
+     37.539,
+     37.689
+    ],
+    [
+     "nah",
+     37.699,
+     37.929
+    ],
+    [
+     "gekommen.",
+     38.019,
+     38.369
+    ]
+   ]
+  },
+  {
+   "id": "d2",
+   "scene": 4,
+   "cap": "Du wolltest etwas sagen. Es kam kein Wort.",
+   "say": "Du wolltest etwas sagen. Es kam kein Wort.",
+   "score": 1.0,
+   "asr": "Du wolltest etwas sagen, es kam kein Wort.",
+   "emph": [],
+   "start": 38.819,
+   "end": 41.655,
+   "words": [
+    [
+     "Du",
+     38.819,
+     38.879
+    ],
+    [
+     "wolltest",
+     38.969,
+     39.599
+    ],
+    [
+     "etwas",
+     39.609,
+     39.929
+    ],
+    [
+     "sagen.",
+     39.929,
+     40.159
+    ],
+    [
+     "Es",
+     40.409,
+     40.599
+    ],
+    [
+     "kam",
+     40.649,
+     40.879
+    ],
+    [
+     "kein",
+     40.889,
+     41.199
+    ],
+    [
+     "Wort.",
+     41.209,
+     41.655
+    ]
+   ]
+  },
+  {
+   "id": "d3",
+   "scene": 4,
+   "cap": "Seit Jahren fragst du dich: Warum habe ich nichts getan?",
+   "say": "Seit Jahren fragst du dich: Warum habe ich nichts getan?",
+   "score": 1.0,
+   "asr": "Seit Jahren fragst du dich, warum habe ich nichts getan?",
+   "emph": [],
+   "start": 42.105,
+   "end": 45.54,
+   "words": [
+    [
+     "Seit",
+     42.105,
+     42.405
+    ],
+    [
+     "Jahren",
+     42.495,
+     42.895
+    ],
+    [
+     "fragst",
+     42.895,
+     43.295
+    ],
+    [
+     "du",
+     43.295,
+     43.445
+    ],
+    [
+     "dich:",
+     43.455,
+     43.685
+    ],
+    [
+     "Warum",
+     43.935,
+     44.365
+    ],
+    [
+     "habe",
+     44.415,
+     44.575
+    ],
+    [
+     "ich",
+     44.575,
+     44.805
+    ],
+    [
+     "nichts",
+     44.815,
+     45.045
+    ],
+    [
+     "getan?",
+     45.135,
+     45.54
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 5,
+   "cap": "Eigentlich hat dein Körper etwas getan. Er hat dich da durchgebracht.",
+   "say": "Eigentlich hat dein Körper etwas getan. Er hat dich da durchgebracht.",
+   "score": 1.0,
+   "asr": "Eigentlich hat dein Körper etwas getan, er hat dich da durchgebracht.",
+   "emph": [],
+   "start": 46.44,
+   "end": 49.864,
+   "words": [
+    [
+     "Eigentlich",
+     46.44,
+     46.91
+    ],
+    [
+     "hat",
+     46.91,
+     47.07
+    ],
+    [
+     "dein",
+     47.07,
+     47.3
+    ],
+    [
+     "Körper",
+     47.31,
+     47.71
+    ],
+    [
+     "etwas",
+     47.71,
+     47.95
+    ],
+    [
+     "getan.",
+     47.95,
+     48.34
+    ],
+    [
+     "Er",
+     48.51,
+     48.66
+    ],
+    [
+     "hat",
+     48.67,
+     48.83
+    ],
+    [
+     "dich",
+     48.83,
+     48.99
+    ],
+    [
+     "da",
+     48.99,
+     49.14
+    ],
+    [
+     "durchgebracht.",
+     49.15,
+     49.864
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "scene": 6,
+   "cap": "Wer sollte das heute hören?",
+   "say": "Wer sollte das heute hören?",
+   "score": 1.0,
+   "asr": "Wer sollte das heute hören?",
+   "emph": [],
+   "start": 50.764,
+   "end": 52.461,
+   "words": [
+    [
+     "Wer",
+     50.764,
+     51.064
+    ],
+    [
+     "sollte",
+     51.154,
+     51.504
+    ],
+    [
+     "das",
+     51.554,
+     51.714
+    ],
+    [
+     "heute",
+     51.714,
+     52.034
+    ],
+    [
+     "hören?",
+     52.034,
+     52.461
+    ]
+   ]
+  }
+ ]
+};
