@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Eigentlich Videos 2</title>
-<meta name="claude:search" content="Zweite Videogalerie für die Hochformat-Videos von Eigentlich, ab Video 69. Videos der Reihe nach ansehen, vor und zurück blättern, herunterladen und die Bildunterschrift mit Hashtags kopieren. Hochgeladene Videos lassen sich markieren und werden dann grau.">
+<meta name="claude:search" content="Zweite Videogalerie für die Hochformat-Videos von Eigentlich, ab Video 69. Videos der Reihe nach ansehen, vor und zurück blättern, herunterladen und die Bildunterschrift mit Hashtags kopieren. Mehrere oder alle Videos auf einmal herunterladen. Hochgeladene Videos lassen sich markieren und werden dann grau.">
 <style>
 :root{--bg:#14162a;--card:#1f2240;--fg:#f2f0fa;--mut:#a9a6c6;--acc:#ffe27a}
 *{box-sizing:border-box}
@@ -24,6 +24,8 @@ pre{white-space:pre-wrap;background:var(--card);border-radius:10px;padding:12px;
 #liste button.hoch{background-color:#888;background-blend-mode:luminosity}
 #liste button.hoch::after{content:"✓";position:absolute;inset:0;display:grid;place-content:center;background:#14162ab3;color:var(--fg);font-size:34px}
 #liste button.hoch span{z-index:1;color:var(--mut)}
+#liste button.wahl{border-color:var(--acc)}
+#liste button.wahl::before{content:"✔";position:absolute;right:4px;top:4px;z-index:2;width:24px;height:24px;border-radius:50%;background:var(--acc);color:#1b1830;display:grid;place-content:center;font-size:14px}
 #mehr[aria-pressed=true]{background:var(--fg);color:var(--bg)}
 .oben{margin-top:22px}
 button:focus-visible{outline:3px solid var(--fg);outline-offset:2px}
@@ -40,7 +42,14 @@ a{color:var(--acc)}
 <pre id="text"></pre>
 <div class="row"><button id="kopie">Bildunterschrift kopieren</button></div>
 <div class="mut" id="status" role="status"></div>
-<div class="row oben"><button id="mehr" aria-pressed="false" disabled>Mehrere markieren</button></div>
+<div class="row oben"><button id="mehr" aria-pressed="false">Auswählen</button><button id="alle">Alle herunterladen</button></div>
+<div id="auswahl" hidden>
+<div class="row"><button id="wAlle">Alle</button><button id="wOffen">Noch nicht hochgeladen</button><button id="wKeine">Keine</button></div>
+<div class="row"><button class="haupt" id="zip">Als ZIP laden</button><button class="haupt" id="einzeln">Einzeln laden</button></div>
+<div class="row"><button id="an">Als hochgeladen markieren</button><button id="ab">Markierung entfernen</button></div>
+</div>
+<div class="row"><button id="stopp" hidden>Laden abbrechen</button></div>
+<div class="mut" id="ladestand" role="status"></div>
 <div class="mut" id="hilfe" role="status"></div>
 <div id="liste"></div>
 </main><script>
@@ -51,30 +60,75 @@ $('zahl').textContent='Videos ab 69 · '+V.length+' fertig';
 V.forEach((x,i)=>{const b=document.createElement('button');if(x.bild)b.style.backgroundImage='url('+x.bild+')';
  const s=document.createElement('span');s.textContent=x.nr;b.append(s);
  if(!x.url){const t=document.createElement('i');t.textContent='kommt noch';b.append(t)}
- b.setAttribute('aria-label','Video '+x.nr+' '+x.titel);b.onclick=()=>{if(mehrere)return setze(V[i]);zeig(i);scrollTo({top:0,behavior:'smooth'})};$('liste').append(b)});
-// Markierung „hochgeladen“: je Video ein Eintrag online/v<nr> im Speicher der Seite, gilt auf allen Geräten
-const H=new Set(), laeuft=new Set(); let db=null, bereit=false, mehrere=false;
-function male(){V.forEach((x,i)=>{const b=$('liste').children[i],h=H.has(x.nr);b.classList.toggle('hoch',h);
+ b.setAttribute('aria-label','Video '+x.nr+' '+x.titel);b.onclick=()=>{if(wahl){const n=V[i].nr;if(!V[i].url)return;A.has(n)?A.delete(n):A.add(n);return male()}zeig(i);scrollTo({top:0,behavior:'smooth'})};$('liste').append(b)});
+// Markierung „hochgeladen“: je Video ein Eintrag online/v<nr> im Speicher der Seite, gilt auf allen Geräten.
+// Die Auswahl (A) gilt nur, solange die Seite offen ist.
+const H=new Set(), laeuft=new Set(), A=new Set(); let db=null, bereit=false, weg=false, wahl=false, laedt=false, stopp=false;
+const FEHLT='Die Markierungen sind gerade nicht erreichbar. Öffne die Seite auf claude.ai.';
+function male(){V.forEach((x,i)=>{const b=$('liste').children[i],h=H.has(x.nr),g=wahl&&A.has(x.nr);b.classList.toggle('hoch',h);
+  b.classList.toggle('wahl',g);b.classList.toggle('an',!wahl&&i===k);wahl?b.setAttribute('aria-pressed',g):b.removeAttribute('aria-pressed');
   b.setAttribute('aria-label','Video '+x.nr+' '+x.titel+(h?', hochgeladen':''))});
  const h=H.has(V[k].nr);$('hoch').textContent=h?'✓ Hochgeladen (zum Entfernen tippen)':'Als hochgeladen markieren';$('hoch').setAttribute('aria-pressed',h);
- $('hoch').disabled=$('mehr').disabled=!bereit;$('mehr').textContent=mehrere?'Fertig':'Mehrere markieren';$('mehr').setAttribute('aria-pressed',mehrere);
- const n=V.filter(x=>H.has(x.nr)).length;$('hilfe').textContent=(mehrere?'Tippe unten auf die Videos, die schon online sind. ':'')+(bereit?n+' von '+V.length+' hochgeladen':'')}
-async function setze(x){if(!bereit||laeuft.has(x.nr))return;const an=!H.has(x.nr);laeuft.add(x.nr);an?H.add(x.nr):H.delete(x.nr);male();
- try{const d=db.doc('online/v'+x.nr);an?await d.set({nr:x.nr,seit:Date.now()}):await d.delete()}
- catch(e){an?H.delete(x.nr):H.add(x.nr);male();$('hilfe').textContent='Video '+x.nr+' wurde nicht gespeichert. Bitte noch mal versuchen.'}
+ $('hoch').disabled=!bereit;$('mehr').textContent=wahl?'Fertig':'Auswählen';$('mehr').setAttribute('aria-pressed',wahl);$('auswahl').hidden=!wahl;
+ $('zip').textContent='Als ZIP laden ('+A.size+')';$('einzeln').textContent='Einzeln laden ('+A.size+')';
+ $('zip').disabled=$('einzeln').disabled=!A.size||laedt;$('an').disabled=$('ab').disabled=!A.size||!bereit;
+ $('alle').disabled=laedt;$('laden').disabled=!V[k].url||laedt;$('stopp').hidden=!laedt;
+ const n=V.filter(x=>H.has(x.nr)).length;$('hilfe').textContent=(wahl?'Tippe unten auf die Videos. '+A.size+' ausgewählt. ':'')+(bereit?n+' von '+V.length+' hochgeladen':weg?FEHLT:'')}
+async function markiere(x,an){if(!bereit||laeuft.has(x.nr)||H.has(x.nr)===an)return true;laeuft.add(x.nr);an?H.add(x.nr):H.delete(x.nr);male();
+ try{const d=db.doc('online/v'+x.nr);an?await d.set({nr:x.nr,seit:Date.now()}):await d.delete();return true}
+ catch(e){an?H.delete(x.nr):H.add(x.nr);male();$('hilfe').textContent='Video '+x.nr+' wurde nicht gespeichert. Bitte noch mal versuchen.';return false}
  finally{laeuft.delete(x.nr)}}
-async function speicher(){const fehlt=()=>{if(!bereit)$('hilfe').textContent='Die Markierungen sind gerade nicht erreichbar. Öffne die Seite auf claude.ai.'};
+async function alleMarkieren(an){for(const x of V.filter(x=>A.has(x.nr)))if(!await markiere(x,an))return}
+async function speicher(){const fehlt=()=>{if(!bereit){weg=true;male()}};
  const uhr=setTimeout(fehlt,10000);db=window.claude?.use?await window.claude.use('db'):null;if(!db){clearTimeout(uhr);return fehlt()}
  db.collection('online').limit(1000).onSnapshot(s=>{const da=new Set(s.docs.map(d=>d.data()?.nr));
   V.forEach(x=>{if(!laeuft.has(x.nr))da.has(x.nr)?H.add(x.nr):H.delete(x.nr)});
-  if(!s.metadata.fromCache){clearTimeout(uhr);bereit=true}male()},()=>{clearTimeout(uhr);bereit=false;male();fehlt()})}
-$('hoch').onclick=()=>setze(V[k]);$('mehr').onclick=()=>{mehrere=!mehrere;male()};
+  if(!s.metadata.fromCache){clearTimeout(uhr);bereit=true}male()},()=>{clearTimeout(uhr);bereit=false;fehlt()})}
+$('hoch').onclick=()=>markiere(V[k],!H.has(V[k].nr));
+$('mehr').onclick=()=>{wahl=!wahl;if(!wahl)A.clear();if(!laedt)$('ladestand').textContent='';male()};
+const waehle=f=>{A.clear();V.forEach(x=>{if(x.url&&f(x))A.add(x.nr)});male()};
+$('wAlle').onclick=()=>waehle(()=>true);$('wOffen').onclick=()=>waehle(x=>!H.has(x.nr));$('wKeine').onclick=()=>waehle(()=>false);
+$('an').onclick=()=>alleMarkieren(true);$('ab').onclick=()=>alleMarkieren(false);
+// Sammel-Download: ZIP ohne Kompression (MP4 ist schon klein), in Paketen unter 180 MB, damit auch das Handy mitkommt
+const GRENZE=180e6, CRC=Uint32Array.from({length:256},(_,n)=>{for(let i=0;i<8;i++)n=n&1?0xedb88320^(n>>>1):n>>>1;return n});
+function crc(u){let c=-1;for(let i=0;i<u.length;i++)c=CRC[(c^u[i])&255]^(c>>>8);return(c^-1)>>>0}
+function felder(f){const d=new DataView(new ArrayBuffer(f.reduce((s,x)=>s+x[0],0)));let p=0;
+ for(const[l,w]of f){l===2?d.setUint16(p,w,true):d.setUint32(p,w,true);p+=l}return d}
+async function packe(dateien){const teile=[],verz=[];let pos=0,lang=0;const t=new Date(),
+  zeit=(t.getHours()<<11)|(t.getMinutes()<<5),tag=((t.getFullYear()-1980)<<9)|((t.getMonth()+1)<<5)|t.getDate();
+ for(const[name,blob]of dateien){const n=new TextEncoder().encode(name),c=crc(new Uint8Array(await blob.arrayBuffer()));
+  const gleich=[[2,20],[2,0x800],[2,0],[2,zeit],[2,tag],[4,c],[4,blob.size],[4,blob.size],[2,n.length],[2,0]];
+  teile.push(felder([[4,0x04034b50],...gleich]),n,blob);
+  verz.push(felder([[4,0x02014b50],[2,20],...gleich,[2,0],[2,0],[2,0],[4,0],[4,pos]]),n);
+  pos+=30+n.length+blob.size;lang+=46+n.length}
+ return new Blob([...teile,...verz,felder([[4,0x06054b50],[2,0],[2,0],[2,dateien.length],[2,dateien.length],[4,lang],[4,pos],[2,0]])])}
+async function hole(x){const r=await fetch(x.url);if(!r.ok)throw new Error('Video '+x.nr+': Fehler '+r.status);return r.blob()}
+async function sichere(d,filename,data){for(let v=0;;v++){try{return await d.save({filename,data})}
+ catch(e){if(e?.code!=='rate_limited'||v>=5)throw e;await new Promise(f=>setTimeout(f,4000))}}}
+async function sammel(nummern,alsZip){const xs=V.filter(x=>x.url&&nummern.has(x.nr)),s=$('ladestand');if(!xs.length||laedt)return;
+ const d=await dl;if(!d){s.textContent='Herunterladen geht hier nicht. Öffne die Seite auf claude.ai.';return}
+ laedt=true;stopp=false;male();let fertig=0,i=0,paket=[],groesse=0,nr=1;
+ const raus=async()=>{s.textContent='Packe Paket '+nr+' … Bitte das Speichern bestätigen.';
+  const texte=paket.map(p=>p.x.datei+'\n\n'+p.x.text).join('\n\n----------\n\n');
+  await sichere(d,'Eigentlich Paket '+nr+' ('+paket.length+' Videos).zip',await packe([...paket.map(p=>[p.x.datei,p.b]),['Bildunterschriften Paket '+nr+'.txt',new Blob([texte])]]));
+  fertig+=paket.length;paket=[];groesse=0;nr++};
+ try{for(const x of xs){if(stopp)break;s.textContent='Lade Video '+(++i)+' von '+xs.length+(alsZip?' (Paket '+nr+')':'')+' …';
+   const b=await hole(x);if(stopp)break;
+   if(!alsZip){await sichere(d,x.datei,b);fertig++;continue}
+   if(paket.length&&groesse+b.size>GRENZE)await raus();
+   paket.push({x,b});groesse+=b.size}
+  if(paket.length&&!stopp)await raus();
+  s.textContent=(stopp?'Abgebrochen. ':'')+fertig+' von '+xs.length+' Videos gespeichert.'}
+ catch(e){s.textContent=(e?.code==='declined'?'Abgebrochen. ':'Nicht gespeichert: '+(e?.message||e?.code||e)+'. ')+fertig+' von '+xs.length+' gespeichert.'}
+ finally{laedt=false;male()}}
+$('zip').onclick=()=>sammel(new Set(A),true);$('einzeln').onclick=()=>sammel(new Set(A),false);
+$('alle').onclick=()=>sammel(new Set(V.map(x=>x.nr)),true);$('stopp').onclick=()=>{stopp=true;$('ladestand').textContent='Wird abgebrochen …'};
 function zeig(i){k=Math.max(0,Math.min(V.length-1,i));const x=V[k],v=$('v');v.pause();
  v.style.display=x.url?'block':'none';$('leer').style.display=x.url?'none':'grid';
  if(x.url){v.poster=x.bild||'';v.src=x.url}else v.removeAttribute('src');
  $('titel').textContent=x.nr+' · '+x.titel;$('text').textContent=x.text;$('status').textContent='';
- $('laden').disabled=!x.url;$('zur').disabled=k===0;$('vor').disabled=k===V.length-1;
- [...$('liste').children].forEach((b,j)=>b.classList.toggle('an',j===k));male();
+ $('zur').disabled=k===0;$('vor').disabled=k===V.length-1;
+ male();
  try{localStorage.setItem('nr2',x.nr)}catch{}}
 $('zur').onclick=()=>zeig(k-1);$('vor').onclick=()=>zeig(k+1);
 addEventListener('keydown',e=>{if(e.target.tagName==='VIDEO')return;if(e.key==='ArrowLeft')zeig(k-1);if(e.key==='ArrowRight')zeig(k+1)});
