@@ -1,1 +1,832 @@
-window.TIMING={"total": 57.71000000000011, "segments": [{"id": "h1", "scene": 0, "text": "Er pflegt ihre Wunde. Und sorgt dafür, dass sie nie heilt.", "start": 0.1, "end": 4.09, "words": [["Er", 0.1, 0.3], ["pflegt", 0.3, 0.72], ["ihre", 0.72, 1.03], ["Wunde.", 1.03, 1.45], ["Und", 1.63, 1.885], ["sorgt", 1.885, 2.25], ["dafür,", 2.25, 2.67], ["dass", 2.67, 2.98], ["sie", 2.98, 3.235], ["nie", 3.235, 3.49], ["heilt.", 3.49, 3.91]]}, {"id": "a1", "scene": 1, "text": "Das ist echt. Auf der Nashornkuh sitzt ein Vogel. Ein Madenhacker.", "start": 4.71, "end": 9.32, "words": [["Das", 4.71, 4.965], ["ist", 4.965, 5.22], ["echt.", 5.22, 5.585], ["Auf", 5.765, 6.02], ["der", 6.02, 6.275], ["Nashornkuh", 6.275, 6.915], ["sitzt", 6.915, 7.28], ["ein", 7.28, 7.535], ["Vogel.", 7.535, 7.955], ["Ein", 8.135, 8.39], ["Madenhacker.", 8.39, 9.14]]}, {"id": "a2", "scene": 1, "text": "Er frisst ihr die Zecken von der Haut. Kommt ein Mensch, schlägt er Alarm.", "start": 9.89, "end": 14.865000000000002, "words": [["Er", 9.89, 10.09], ["frisst", 10.09, 10.51], ["ihr", 10.51, 10.765], ["die", 10.765, 11.02], ["Zecken", 11.02, 11.44], ["von", 11.44, 11.695], ["der", 11.695, 11.95], ["Haut.", 11.95, 12.315], ["Kommt", 12.495, 12.86], ["ein", 12.86, 13.115], ["Mensch,", 13.115, 13.59], ["schlägt", 13.59, 14.065], ["er", 14.065, 14.265], ["Alarm.", 14.265, 14.685]]}, {"id": "b1", "scene": 2, "text": "Tag eins. Er findet einen kleinen Kratzer.", "start": 15.435000000000002, "end": 18.405000000000005, "words": [["Tag", 15.435, 15.69], ["eins.", 15.69, 16.055], ["Er", 16.235, 16.435], ["findet", 16.435, 16.855], ["einen", 16.855, 17.22], ["kleinen", 17.22, 17.695], ["Kratzer.", 17.695, 18.225]]}, {"id": "b2", "scene": 2, "text": "Er pickt daran. Er trinkt ihr Blut.", "start": 18.975000000000005, "end": 21.560000000000002, "words": [["Er", 18.975, 19.175], ["pickt", 19.175, 19.54], ["daran.", 19.54, 19.96], ["Er", 20.14, 20.34], ["trinkt", 20.34, 20.76], ["ihr", 20.76, 21.015], ["Blut.", 21.015, 21.38]]}, {"id": "b3", "scene": 2, "text": "Tag zwei. Die Wunde will zugehen. Er pickt sie wieder auf.", "start": 22.130000000000003, "end": 26.299999999999994, "words": [["Tag", 22.13, 22.385], ["zwei.", 22.385, 22.75], ["Die", 22.93, 23.185], ["Wunde", 23.185, 23.55], ["will", 23.55, 23.86], ["zugehen.", 23.86, 24.39], ["Er", 24.57, 24.77], ["pickt", 24.77, 25.135], ["sie", 25.135, 25.39], ["wieder", 25.39, 25.81], ["auf.", 25.81, 26.12]]}, {"id": "b4", "scene": 2, "text": "Tag drei. Sie hält still. Er hilft ihr ja.", "start": 26.869999999999994, "end": 30.08999999999999, "words": [["Tag", 26.87, 27.125], ["drei.", 27.125, 27.49], ["Sie", 27.67, 27.925], ["hält", 27.925, 28.235], ["still.", 28.235, 28.655], ["Er", 28.835, 29.035], ["hilft", 29.035, 29.4], ["ihr", 29.4, 29.655], ["ja.", 29.655, 29.91]]}, {"id": "c1", "scene": 3, "text": "Beides ist wahr. Er passt auf sie auf. Und er braucht ihre Wunde.", "start": 31.00999999999999, "end": 35.63500000000001, "words": [["Beides", 31.01, 31.43], ["ist", 31.43, 31.685], ["wahr.", 31.685, 32.05], ["Er", 32.23, 32.43], ["passt", 32.43, 32.795], ["auf", 32.795, 33.05], ["sie", 33.05, 33.305], ["auf.", 33.305, 33.615], ["Und", 33.795, 34.05], ["er", 34.05, 34.25], ["braucht", 34.25, 34.725], ["ihre", 34.725, 35.035], ["Wunde.", 35.035, 35.455]]}, {"id": "d1", "scene": 4, "text": "Deine Freundin ruft an. Wie jeden Abend.", "start": 36.35500000000001, "end": 39.215000000000025, "words": [["Deine", 36.355, 36.72], ["Freundin", 36.72, 37.25], ["ruft", 37.25, 37.56], ["an.", 37.56, 37.815], ["Wie", 37.995, 38.25], ["jeden", 38.25, 38.615], ["Abend.", 38.615, 39.035]]}, {"id": "d2", "scene": 4, "text": "„Und? Hast du heute an ihn gedacht?“", "start": 39.785000000000025, "end": 42.24500000000004, "words": [["„Und?", 39.785, 40.15], ["Hast", 40.15, 40.46], ["du", 40.46, 40.66], ["heute", 40.66, 41.025], ["an", 41.025, 41.225], ["ihn", 41.225, 41.48], ["gedacht?“", 41.48, 42.065]]}, {"id": "d3", "scene": 4, "text": "Hattest du nicht. Den ganzen Tag nicht.", "start": 42.81500000000004, "end": 45.620000000000054, "words": [["Hattest", 42.815, 43.29], ["du", 43.29, 43.49], ["nicht.", 43.49, 43.91], ["Den", 44.09, 44.345], ["ganzen", 44.345, 44.765], ["Tag", 44.765, 45.02], ["nicht.", 45.02, 45.44]]}, {"id": "d4", "scene": 4, "text": "Eine Stunde später weinst du. Sie sagt: Zum Glück hast du mich.", "start": 46.190000000000055, "end": 50.49000000000008, "words": [["Eine", 46.19, 46.5], ["Stunde", 46.5, 46.92], ["später", 46.92, 47.34], ["weinst", 47.34, 47.76], ["du.", 47.76, 48.015], ["Sie", 48.195, 48.45], ["sagt:", 48.45, 48.815], ["Zum", 48.815, 49.07], ["Glück", 49.07, 49.435], ["hast", 49.435, 49.745], ["du", 49.745, 49.945], ["mich.", 49.945, 50.31]]}, {"id": "e1", "scene": 5, "text": "Eigentlich war die Wunde fast zu.", "start": 51.31000000000008, "end": 53.57000000000009, "words": [["Eigentlich", 51.31, 51.95], ["war", 51.95, 52.205], ["die", 52.205, 52.46], ["Wunde", 52.46, 52.825], ["fast", 52.825, 53.135], ["zu.", 53.135, 53.39]]}, {"id": "k1", "scene": 6, "text": "Wer fragt immer nur nach deinem Schmerz?", "start": 54.29000000000009, "end": 56.790000000000106, "words": [["Wer", 54.29, 54.545], ["fragt", 54.545, 54.91], ["immer", 54.91, 55.275], ["nur", 55.275, 55.53], ["nach", 55.53, 55.84], ["deinem", 55.84, 56.26], ["Schmerz?", 56.26, 56.79]]}]};
+window.TIMING={
+ "total": 53.944,
+ "segments": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "cap": "Er pflegt ihre Wunde. Und sorgt dafür, dass sie nie heilt.",
+   "say": "Er pflegt ihre Wunde. Und sorgt dafür, dass sie nie heilt.",
+   "score": 1.0,
+   "asr": "Er pflegt ihre Wunde und sorgt dafür, dass sie nie heilt.",
+   "emph": [],
+   "start": 0.12,
+   "end": 3.67,
+   "words": [
+    [
+     "Er",
+     0.12,
+     0.18
+    ],
+    [
+     "pflegt",
+     0.19,
+     0.7
+    ],
+    [
+     "ihre",
+     0.75,
+     0.99
+    ],
+    [
+     "Wunde.",
+     0.99,
+     1.54
+    ],
+    [
+     "Und",
+     1.55,
+     1.78
+    ],
+    [
+     "sorgt",
+     1.79,
+     2.1
+    ],
+    [
+     "dafür,",
+     2.11,
+     2.46
+    ],
+    [
+     "dass",
+     2.51,
+     2.67
+    ],
+    [
+     "sie",
+     2.67,
+     2.953
+    ],
+    [
+     "nie",
+     2.99,
+     3.22
+    ],
+    [
+     "heilt.",
+     3.23,
+     3.67
+    ]
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "cap": "Das ist echt. Auf der Nashornkuh sitzt ein Vogel. Ein Madenhacker.",
+   "say": "Das ist echt. Auf der Nashornkuh sitzt ein Vogel. Ein Madenhacker.",
+   "score": 1.0,
+   "asr": "Das ist echt. Auf der Nashornkuh sitzt ein Vogel, ein Madenhacker.",
+   "emph": [],
+   "start": 4.37,
+   "end": 8.766,
+   "words": [
+    [
+     "Das",
+     4.37,
+     4.51
+    ],
+    [
+     "ist",
+     4.6,
+     4.83
+    ],
+    [
+     "echt.",
+     4.84,
+     5.15
+    ],
+    [
+     "Auf",
+     5.4,
+     5.55
+    ],
+    [
+     "der",
+     5.56,
+     5.72
+    ],
+    [
+     "Nashornkuh",
+     5.72,
+     6.67
+    ],
+    [
+     "sitzt",
+     6.76,
+     7.0
+    ],
+    [
+     "ein",
+     7.0,
+     7.16
+    ],
+    [
+     "Vogel.",
+     7.16,
+     7.55
+    ],
+    [
+     "Ein",
+     7.72,
+     7.95
+    ],
+    [
+     "Madenhacker.",
+     7.96,
+     8.766
+    ]
+   ]
+  },
+  {
+   "id": "a2",
+   "scene": 1,
+   "cap": "Er frisst ihr die Zecken von der Haut. Kommt ein Mensch, schlägt er Alarm.",
+   "say": "Er frisst ihr die Zecken von der Haut. Kommt ein Mensch, schlägt er Alarm.",
+   "score": 0.991,
+   "asr": "Er frisst ihr die Zecken von der Haut, kommt ein Mensch, schlägt der Alarm.",
+   "emph": [],
+   "start": 9.216,
+   "end": 12.9,
+   "words": [
+    [
+     "Er",
+     9.216,
+     9.276
+    ],
+    [
+     "frisst",
+     9.286,
+     9.756
+    ],
+    [
+     "ihr",
+     9.766,
+     9.926
+    ],
+    [
+     "die",
+     9.926,
+     10.006
+    ],
+    [
+     "Zecken",
+     10.006,
+     10.406
+    ],
+    [
+     "von",
+     10.406,
+     10.566
+    ],
+    [
+     "der",
+     10.566,
+     10.646
+    ],
+    [
+     "Haut.",
+     10.646,
+     10.956
+    ],
+    [
+     "Kommt",
+     11.126,
+     11.356
+    ],
+    [
+     "ein",
+     11.366,
+     11.526
+    ],
+    [
+     "Mensch,",
+     11.526,
+     11.756
+    ],
+    [
+     "schlägt",
+     11.926,
+     12.356
+    ],
+    [
+     "er",
+     12.379,
+     12.486
+    ],
+    [
+     "Alarm.",
+     12.486,
+     12.901
+    ]
+   ]
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "cap": "Tag eins. Er findet einen kleinen Kratzer.",
+   "say": "Tag eins. Er findet einen kleinen Kratzer.",
+   "score": 1.0,
+   "asr": "Tag 1 Er findet einen kleinen Kratzer.",
+   "emph": [],
+   "start": 13.55,
+   "end": 17.436,
+   "words": [
+    [
+     "Tag",
+     13.55,
+     13.903
+    ],
+    [
+     "eins.",
+     14.26,
+     15.17
+    ],
+    [
+     "Er",
+     15.38,
+     15.61
+    ],
+    [
+     "findet",
+     15.7,
+     16.21
+    ],
+    [
+     "einen",
+     16.26,
+     16.42
+    ],
+    [
+     "kleinen",
+     16.42,
+     16.82
+    ],
+    [
+     "Kratzer.",
+     16.82,
+     17.436
+    ]
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "cap": "Er pickt daran. Er trinkt ihr Blut.",
+   "say": "Er pickt daran. Er trinkt ihr Blut.",
+   "score": 1.0,
+   "asr": "Er pickt daran, er trinkt ihr Blut.",
+   "emph": [],
+   "start": 17.886,
+   "end": 20.041,
+   "words": [
+    [
+     "Er",
+     17.886,
+     17.946
+    ],
+    [
+     "pickt",
+     17.956,
+     18.426
+    ],
+    [
+     "daran.",
+     18.436,
+     18.826
+    ],
+    [
+     "Er",
+     18.916,
+     19.066
+    ],
+    [
+     "trinkt",
+     19.076,
+     19.466
+    ],
+    [
+     "ihr",
+     19.476,
+     19.706
+    ],
+    [
+     "Blut.",
+     19.716,
+     20.041
+    ]
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "cap": "Tag zwei. Die Wunde will zugehen. Er pickt sie wieder auf.",
+   "say": "Tag zwei. Die Wunde will zugehen. Er pickt sie wieder auf.",
+   "score": 1.0,
+   "asr": "Tag 2. Die Wunde will zugehen. Er pickt sie wieder auf.",
+   "emph": [],
+   "start": 20.491,
+   "end": 24.104,
+   "words": [
+    [
+     "Tag",
+     20.491,
+     20.738
+    ],
+    [
+     "zwei.",
+     20.961,
+     21.211
+    ],
+    [
+     "Die",
+     21.361,
+     21.521
+    ],
+    [
+     "Wunde",
+     21.521,
+     22.001
+    ],
+    [
+     "will",
+     22.001,
+     22.241
+    ],
+    [
+     "zugehen.",
+     22.241,
+     22.658
+    ],
+    [
+     "Er",
+     22.801,
+     22.951
+    ],
+    [
+     "pickt",
+     22.961,
+     23.361
+    ],
+    [
+     "sie",
+     23.361,
+     23.521
+    ],
+    [
+     "wieder",
+     23.521,
+     23.831
+    ],
+    [
+     "auf.",
+     23.841,
+     24.104
+    ]
+   ]
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "cap": "Tag drei. Sie hält still. Er hilft ihr ja.",
+   "say": "Tag drei. Sie hält still. Er hilft ihr ja.",
+   "score": 0.968,
+   "asr": "Tag 3. Sie hält still, er hilft dir ja.",
+   "emph": [],
+   "start": 24.554,
+   "end": 27.064,
+   "words": [
+    [
+     "Tag",
+     24.554,
+     24.721
+    ],
+    [
+     "drei.",
+     24.944,
+     25.134
+    ],
+    [
+     "Sie",
+     25.264,
+     25.494
+    ],
+    [
+     "hält",
+     25.504,
+     25.734
+    ],
+    [
+     "still.",
+     25.824,
+     26.027
+    ],
+    [
+     "Er",
+     26.144,
+     26.294
+    ],
+    [
+     "hilft",
+     26.304,
+     26.694
+    ],
+    [
+     "ihr",
+     26.757,
+     26.864
+    ],
+    [
+     "ja.",
+     26.864,
+     27.054
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "scene": 3,
+   "cap": "Beides ist wahr. Er passt auf sie auf. Und er braucht ihre Wunde.",
+   "say": "Beides ist wahr. Er passt auf sie auf. Und er braucht ihre Wunde.",
+   "score": 1.0,
+   "asr": "Beides ist wahr, er passt auf sie auf, und er braucht ihre Wunde.",
+   "emph": [],
+   "start": 28.064,
+   "end": 32.281,
+   "words": [
+    [
+     "Beides",
+     28.064,
+     28.444
+    ],
+    [
+     "ist",
+     28.454,
+     28.737
+    ],
+    [
+     "wahr.",
+     28.774,
+     29.004
+    ],
+    [
+     "Er",
+     29.254,
+     29.444
+    ],
+    [
+     "passt",
+     29.494,
+     29.804
+    ],
+    [
+     "auf",
+     29.814,
+     30.044
+    ],
+    [
+     "sie",
+     30.054,
+     30.284
+    ],
+    [
+     "auf.",
+     30.294,
+     30.524
+    ],
+    [
+     "Und",
+     30.694,
+     30.924
+    ],
+    [
+     "er",
+     30.934,
+     31.084
+    ],
+    [
+     "braucht",
+     31.094,
+     31.574
+    ],
+    [
+     "ihre",
+     31.574,
+     31.814
+    ],
+    [
+     "Wunde.",
+     31.814,
+     32.281
+    ]
+   ]
+  },
+  {
+   "id": "d1",
+   "scene": 4,
+   "cap": "Deine Freundin ruft an. Wie jeden Abend.",
+   "say": "Deine Freundin ruft an. Wie jeden Abend.",
+   "score": 1.0,
+   "asr": "Deine Freundin ruft an, wie jeden Abend.",
+   "emph": [],
+   "start": 33.081,
+   "end": 35.627,
+   "words": [
+    [
+     "Deine",
+     33.081,
+     33.311
+    ],
+    [
+     "Freundin",
+     33.311,
+     33.861
+    ],
+    [
+     "ruft",
+     33.871,
+     34.221
+    ],
+    [
+     "an.",
+     34.271,
+     34.421
+    ],
+    [
+     "Wie",
+     34.671,
+     34.901
+    ],
+    [
+     "jeden",
+     34.911,
+     35.151
+    ],
+    [
+     "Abend.",
+     35.151,
+     35.628
+    ]
+   ]
+  },
+  {
+   "id": "d2",
+   "scene": 4,
+   "cap": "„Und? Hast du heute an ihn gedacht?“",
+   "say": "„Und? Hast du heute an ihn gedacht?“",
+   "score": 1.0,
+   "asr": "Und, hast du heute an ihn gedacht?",
+   "emph": [],
+   "start": 36.077,
+   "end": 38.14,
+   "words": [
+    [
+     "„Und?",
+     36.077,
+     36.27
+    ],
+    [
+     "Hast",
+     36.547,
+     36.867
+    ],
+    [
+     "du",
+     36.867,
+     37.017
+    ],
+    [
+     "heute",
+     37.027,
+     37.267
+    ],
+    [
+     "an",
+     37.267,
+     37.417
+    ],
+    [
+     "ihn",
+     37.427,
+     37.657
+    ],
+    [
+     "gedacht?“",
+     37.667,
+     38.084
+    ]
+   ]
+  },
+  {
+   "id": "d3",
+   "scene": 4,
+   "cap": "Hattest du nicht. Den ganzen Tag nicht.",
+   "say": "Hattest du nicht. Den ganzen Tag nicht.",
+   "score": 1.0,
+   "asr": "Hattest du nicht, den ganzen Tag nicht?",
+   "emph": [],
+   "start": 38.54,
+   "end": 41.158,
+   "words": [
+    [
+     "Hattest",
+     38.54,
+     39.08
+    ],
+    [
+     "du",
+     39.09,
+     39.28
+    ],
+    [
+     "nicht.",
+     39.33,
+     39.592
+    ],
+    [
+     "Den",
+     39.81,
+     40.04
+    ],
+    [
+     "ganzen",
+     40.05,
+     40.44
+    ],
+    [
+     "Tag",
+     40.45,
+     40.733
+    ],
+    [
+     "nicht.",
+     40.77,
+     41.096
+    ]
+   ]
+  },
+  {
+   "id": "d4",
+   "scene": 4,
+   "cap": "Eine Stunde später weinst du. Sie sagt: Zum Glück hast du mich.",
+   "say": "Eine Stunde später weinst du. Sie sagt: Zum Glück hast du mich.",
+   "score": 1.0,
+   "asr": "Eine Stunde später weinst du, sie sagt, zum Glück hast du mich.",
+   "emph": [],
+   "start": 41.608,
+   "end": 45.528,
+   "words": [
+    [
+     "Eine",
+     41.608,
+     41.918
+    ],
+    [
+     "Stunde",
+     41.918,
+     42.318
+    ],
+    [
+     "später",
+     42.318,
+     42.708
+    ],
+    [
+     "weinst",
+     42.718,
+     43.118
+    ],
+    [
+     "du.",
+     43.118,
+     43.268
+    ],
+    [
+     "Sie",
+     43.438,
+     43.668
+    ],
+    [
+     "sagt:",
+     43.678,
+     44.068
+    ],
+    [
+     "Zum",
+     44.158,
+     44.388
+    ],
+    [
+     "Glück",
+     44.398,
+     44.798
+    ],
+    [
+     "hast",
+     44.798,
+     45.038
+    ],
+    [
+     "du",
+     45.038,
+     45.228
+    ],
+    [
+     "mich.",
+     45.278,
+     45.528
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 5,
+   "cap": "Eigentlich war die Wunde fast zu.",
+   "say": "Eigentlich war die Wunde fast zu.",
+   "score": 1.0,
+   "asr": "Eigentlich war die Wunde fast zu.",
+   "emph": [],
+   "start": 46.428,
+   "end": 48.378,
+   "words": [
+    [
+     "Eigentlich",
+     46.428,
+     46.898
+    ],
+    [
+     "war",
+     46.898,
+     47.128
+    ],
+    [
+     "die",
+     47.138,
+     47.298
+    ],
+    [
+     "Wunde",
+     47.298,
+     47.778
+    ],
+    [
+     "fast",
+     47.778,
+     48.088
+    ],
+    [
+     "zu.",
+     48.098,
+     48.328
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "scene": 6,
+   "cap": "Wer fragt immer nur nach deinem Schmerz?",
+   "say": "Wer fragt immer nur nach deinem Schmerz?",
+   "score": 1.0,
+   "asr": "Wer fragt immer nur nach deinem Schmerz?",
+   "emph": [],
+   "start": 49.178,
+   "end": 51.344,
+   "words": [
+    [
+     "Wer",
+     49.178,
+     49.398
+    ],
+    [
+     "fragt",
+     49.408,
+     49.798
+    ],
+    [
+     "immer",
+     49.808,
+     50.048
+    ],
+    [
+     "nur",
+     50.048,
+     50.208
+    ],
+    [
+     "nach",
+     50.208,
+     50.368
+    ],
+    [
+     "deinem",
+     50.368,
+     50.758
+    ],
+    [
+     "Schmerz?",
+     50.768,
+     51.238
+    ]
+   ]
+  }
+ ]
+};
