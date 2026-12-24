@@ -1,0 +1,31 @@
+// Folge 117 „Sorry für die Tränen“. Aus skripte/117.txt gebaut (bau_folge.py), dort ändern.
+const FOLGE = {
+  anzeige: {}, ende: ['k1', 'ende', 1.6],
+  faden: { stellen: [[null, 0], [["h1", 9], 1.0, 0.05], [["b1", 0], 40.0, 0.6], [["b2", 0], 300.0, 0.6], [["b3", 0], 2000.0, 0.6]], zeige: v => zaehler9(v, "% × Sorry", "", 160, 310) },
+  schnitt: [
+    {"s": "b", "raum": "garten", "kam": [[540, 960, 1.12], [540, 960, 1]], "c": {"r": "park", "wer": "kindtom 330 traenen n16 tief ;  mama 830 um sorge", "p": "ball 560 1620", "t9": ["h1", 9], "sagt": "340 Entschuldigung. @t9", "zz": 1}},
+    {"s": "b", "ab": ["a1", 0], "raum": "strasse", "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "strasse", "wer": "kindtom 300 traenen ;  opa 820 um ernst hueft", "t7": ["a1", 7], "sagt": "780 Jungs/weinen_nicht. @t7", "zz": 1}},
+    {"s": "b", "ab": ["b1", 0], "raum": "still", "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "blau", "wer": "kindtom 420 traurig n14", "p": "karton 780 1560 1.2 ;  karton 780 1356 1", "t3": ["b1", 3], "sagt": "420 Sorry. @t3", "zz": 1}},
+    {"s": "b", "ab": ["b2", 0], "raum": "abend", "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "abend", "wer": "tom 300 traenen ;  nina 830 um ernst", "t6": ["b2", 6], "sagt": "320 Sorry,_dass/ich_heule. @t6", "zz": 1}},
+    {"s": "b", "ab": ["b3", 0], "raum": "wohnzimmer", "kam": [[540, 960, 1], [540, 980, 1.05]], "c": {"r": "warm", "wer": "tom 330 laecheln traenen reicht ;  jan 840 um traurig", "p": "ball 560 1580", "t7": ["b3", 7], "sagt": "330 Ist_ja_nur/ein_Hund. @t7", "zz": 1}},
+    {"s": "b", "ab": ["d1", 0], "raum": "abend", "ohne": 1, "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "abend", "wer": "tom 290 traurig sitzt ;  nina 830 um sorge reicht", "t5": ["d1", 5], "sagt": "320 Bin_heute/anstrengend. @t5"}},
+    {"s": "b", "ab": ["d2", 0], "raum": "still", "ohne": 1, "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "blau", "wer": "tom 300 sorge gesicht ;  chef 830 um ernst", "t6": ["d2", 6], "sagt": "320 Hust! @t6"}},
+    {"s": "b", "ab": ["g1", 0], "raum": "nacht", "ohne": 1, "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "nacht", "wer": "tom 540 traurig gesicht n18", "begriff": "SCHAM", "tb": ["g1", 2]}},
+    {"s": "b", "ab": ["e1", 0], "raum": "abend", "ohne": 1, "kam": [[540, 960, 1], [540, 980, 1.05]], "c": {"r": "abend", "wer": "tom 420 traurig brust", "p": "herz 760 640 1.2"}},
+    {"s": "b", "ab": ["k1", 0], "raum": "wohnzimmer", "ohne": 1, "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "warm", "wer": "kindtom 420 traenen ;  tom 740 um traurig reicht", "p": "teddy 200 1600 1"}},
+  ],
+  klang: [
+    [["h1", 3], "stein", 0.5],
+    [["h1", 9], "plopp", 0.35],
+    [["a1", 7], "plopp", 0.35],
+    [["b1", 3], "plopp", 0.35],
+    [["b2", 6], "plopp", 0.35],
+    [["b3", 6], "abbruch", 0.3],
+    [["b3", 7], "plopp", 0.35],
+    [["d1", 5], "plopp", 0.35],
+    [["d2", 6], "plopp", 0.35],
+    [["g1", 2], "stempel", 0.45],
+    [["e1", 6], "herz", 0.5],
+    [["k1", "ende", 0.3], "herz", 0.8],
+  ],
+};

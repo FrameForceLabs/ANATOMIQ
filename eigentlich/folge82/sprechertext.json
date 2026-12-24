@@ -1,0 +1,18 @@
+{
+ "titel": "Das Gesicht, das alle hassen",
+ "zeilen": [
+  {"id":"h1","scene":0,"text":"Diese Krähen hassen einen Mann. Viele haben ihn nie getroffen.","hold":0.4},
+  {"id":"a1","scene":1,"text":"Das ist echt. Ein Forscher fängt sieben Krähen.","hold":0.35},
+  {"id":"a2","scene":1,"text":"Er trägt dabei eine Maske. Dann lässt er sie frei.","hold":0.35},
+  {"id":"b1","scene":2,"text":"Jahr eins. Er trägt die Maske wieder. Die Krähen schreien.","hold":0.35},
+  {"id":"b2","scene":2,"text":"Jahr sieben. Jetzt schreien mehr als je zuvor.","hold":0.35},
+  {"id":"b3","scene":2,"text":"Auch die Jungen. Sie waren damals noch gar nicht geboren.","hold":0.5},
+  {"id":"b4","scene":2,"text":"Sie haben es von den Alten gelernt.","hold":0.35},
+  {"id":"c1","scene":3,"text":"Erst nach siebzehn Jahren geht er vorbei. Und es bleibt still.","hold":0.6},
+  {"id":"d1","scene":4,"text":"Auf der Familienfeier sitzt dein Onkel allein am Tisch.","hold":0.35},
+  {"id":"d2","scene":4,"text":"Du redest nicht mit ihm. Deine Mutter auch nicht.","hold":0.35},
+  {"id":"d3","scene":4,"text":"Du fragst sie, warum. Sie weiß es nicht mehr.","hold":0.6},
+  {"id":"e1","scene":5,"text":"Eigentlich ist das gar nicht dein Streit.","hold":0.5},
+  {"id":"k1","scene":6,"text":"Wen lehnst du ab, ohne den Grund zu kennen?","hold":0.7}
+ ]
+}

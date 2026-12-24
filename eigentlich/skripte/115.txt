@@ -1,0 +1,43 @@
+# 115 | Stark mit neun | Stark mit neun | Skins | 2
+S Ein neunjähriges Mädchen tröstet jeden Abend seine Mutter.
+W Das Kind hält die Erwachsene.
+F Sie ist reif für ihr Alter.
+V Sie hat gelernt, dass Hilfe nur in eine Richtung geht.
+A Mit Fieber fährt sie allein zum Arzt. Beim Umzug trägt sie die Waschmaschine lieber selbst.
+E Ein Mensch, bei dem man selbst schwach sein darf.
+Q erfunden; Begriff Parentifizierung ist Fachwort
+55454 Zahl Sie ist neun. Sie deckt ihre Mama zu und macht das Licht aus.
+44444 Kleine Sie kocht Nudeln. Auf einem Hocker, weil sie zu klein ist.
+43444 Falsch Alle sagen, sie ist so reif. Sie ist nur allein.
+44343 Widerspruch Sie tröstet alle. Und weiß nicht, wie man das annimmt.
+43444 Ertappt Du sagst: Geht schon. Während es nicht geht.
+34434 Heimlich Sie unterschreibt ihre Fünf selbst. Mama hat genug.
+33443 Fremd Was täte ich nur ohne dich, sagt Mama.
+44334 Zahl Neun Jahre alt. Und schon der Fels.
+43343 Kleine Sie macht zwei Pausenbrote. Eins für Mama.
+33434 Widerspruch Sie hilft jedem. Bitte sagt sie nie.
+Z mit %||160
+h1 Sie ist neun. Sie deckt ihre Mama zu und macht das Licht aus. ~.5 >> Wer deckt sie zu?
+= bett nacht | mama zu | stehlampe 560 1290 .7 !11; stehlampe 560 1290 .7 aus @11 | | z=9 schalter@12 aermel@4
+a1 Papa ist weg. Mama weint in der Küche. Sie holt ein Taschentuch. >> Was sagt Mama?
+= abend | mama 780 um traenen sitzt; kindmira 330 ernst reicht | lampe 550 420 | 740 Was_täte_ich/ohne_dich?@e | z
+b1 Sie kocht Nudeln. Auf einem Hocker, weil sie zu klein ist. >> Und die Schule?
+= warm | kindmira 330 ernst reicht y1500 | karton 330 1600 1; tisch 720 1560; eimer 600 1226 .9 | | z blubb@2:.4
+b2 Mit elf unterschreibt sie ihre Fünf selbst. Mama hat genug. >> Merkt das keiner?
+= blau | kindmira 300 ernst sitzt tief n12 | tisch 640 1560; zettel 640 1130 .8 5 | | z=11 stift@2
+b3 Alle sagen: So reif für ihr Alter. ~.6 >> Ist das ein Lob?
+= warm | kindmira 300 ernst; oma 640 um laecheln; chef 880 um laecheln | | 720 So_reif!@3 | z
+b4 Mit dreißig hat sie Fieber. Sie fährt allein zum Arzt. >> Warum ruft sie keinen an?
+= strasse | | auto 540 1500 1.4 mira; schild 540 640 .8 39,5_° @3 | | z=30 rollen@6:.4
+d1 Ihr Freund fragt: Soll ich kommen? Sie schreibt: Geht schon. >> Und wenn es nicht geht?
+= chat Jan,online | Soll ich kommen? @3; >Geht schon 😊 @8
+d2 Beim Umzug hilft sie allen. Ihre Kisten trägt sie allein. >> Was hat sie nie gelernt?
+= warm | mira 330 muede geht n14 reicht haelt=karton | karton 800 1560 1.2; karton 800 1356 1; karton 950 1560 .9
+g1 Man nennt es Parentifizierung. Das Kind wird zur Mutter der Mutter. ~.5 >> Und wo bleibt das Kind?
+= abend | kindmira 330 ernst reicht s.95; mama 760 um traurig s.72 | | | begriff=PARENTIFIZIERUNG@3
+e1 Eigentlich warst du nie stark. Es war nur sonst keiner da. ~.5 >> Und heute?
+= nacht | kindmira 540 ernst haengt | mond 820 520 1
+k1 Wer darf dich heute zudecken? ~.8 >> Lasse ich das zu?
+= bett warm | mira laecheln zu | stehlampe 860 1300 .9; tasse 700 1320 .9 #E87A9A
+C Sie war neun und hat ihre Mama zugedeckt.
+C Alle sagten: So reif. Keiner fragte: So allein?\n\nWer darf dich heute zudecken?\n\n#eigentlich #psychologie #parentifizierung #kindheit #starkefrau

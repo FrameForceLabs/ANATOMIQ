@@ -1,0 +1,19 @@
+{
+ "titel": "Der Vogel und die Wunde",
+ "zeilen": [
+  {"id":"h1","scene":0,"text":"Er pflegt ihre Wunde. Und sorgt dafür, dass sie nie heilt.","hold":0.4},
+  {"id":"a1","scene":1,"text":"Das ist echt. Auf der Nashornkuh sitzt ein Vogel. Ein Madenhacker.","hold":0.35},
+  {"id":"a2","scene":1,"text":"Er frisst ihr die Zecken von der Haut. Kommt ein Mensch, schlägt er Alarm.","hold":0.35},
+  {"id":"b1","scene":2,"text":"Tag eins. Er findet einen kleinen Kratzer.","hold":0.35},
+  {"id":"b2","scene":2,"text":"Er pickt daran. Er trinkt ihr Blut.","hold":0.35},
+  {"id":"b3","scene":2,"text":"Tag zwei. Die Wunde will zugehen. Er pickt sie wieder auf.","hold":0.35},
+  {"id":"b4","scene":2,"text":"Tag drei. Sie hält still. Er hilft ihr ja.","hold":0.7},
+  {"id":"c1","scene":3,"text":"Beides ist wahr. Er passt auf sie auf. Und er braucht ihre Wunde.","hold":0.5},
+  {"id":"d1","scene":4,"text":"Deine Freundin ruft an. Wie jeden Abend.","hold":0.35},
+  {"id":"d2","scene":4,"text":"„Und? Hast du heute an ihn gedacht?“","hold":0.35},
+  {"id":"d3","scene":4,"text":"Hattest du nicht. Den ganzen Tag nicht.","hold":0.35},
+  {"id":"d4","scene":4,"text":"Eine Stunde später weinst du. Sie sagt: Zum Glück hast du mich.","hold":0.6},
+  {"id":"e1","scene":5,"text":"Eigentlich war die Wunde fast zu.","hold":0.5},
+  {"id":"k1","scene":6,"text":"Wer fragt immer nur nach deinem Schmerz?","hold":0.7}
+ ]
+}

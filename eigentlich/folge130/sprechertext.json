@@ -1,0 +1,14 @@
+{
+ "titel": "Nett zu allen",
+ "zeilen": [
+  {"id":"h0","scene":0,"text":"Das hast du nie gesagt.","hold":0.35},
+  {"id":"h1","scene":0,"text":"Sie tröstet jeden Fremden im Bus. Im Spiegel sagt sie: Du bist erbärmlich.","hold":0.5},
+  {"id":"b1","scene":1,"text":"Eine Kollegin verschüttet Kaffee. Nina sagt: Passiert doch jedem!","hold":0.35},
+  {"id":"b2","scene":1,"text":"Mittags verschüttet sie selbst einen. Sie zischt: Typisch. Du Trampel.","hold":0.6},
+  {"id":"b4","scene":1,"text":"Abends vor dem Spiegel. Hinter ihr steht ihre Tochter. Sie hat alles gehört.","hold":0.7},
+  {"id":"d1","scene":2,"text":"So hat Nina es auch gelernt. An der Badezimmertür. Von ihrer Mutter.","hold":0.35},
+  {"id":"e1","scene":3,"text":"Eigentlich hättest du mit so einer Freundin längst Schluss gemacht.","hold":0.5},
+  {"id":"g1","scene":4,"text":"Das ist Selbstabwertung. Nett zu allen. Außer zu einer.","hold":0.5},
+  {"id":"k1","scene":5,"text":"Bist du nur zu anderen nett? Oder auch zu dir?","hold":0.8}
+ ]
+}

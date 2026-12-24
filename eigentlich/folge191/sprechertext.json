@@ -1,0 +1,16 @@
+{
+ "titel": "Ab Montag",
+ "zeilen": [
+  {"id":"h1","scene":0,"text":"Zweitausend Mal fing er am Montag ein neues Leben an. Heute ist Sonntag.","hold":0.6},
+  {"id":"a1","scene":1,"text":"Der erste Montag. Laufschuhe, neuer Kalender, kein Zucker. Er freut sich richtig.","hold":0.35},
+  {"id":"b1","scene":2,"text":"Am Dienstag regnet es. Er sagt: Dann eben nächsten Montag.","hold":0.35},
+  {"id":"b2","scene":2,"text":"Der hundertste. Die Schuhe sind noch neu. Der Kalender ist der dritte.","hold":0.5},
+  {"id":"b3","scene":2,"text":"Der tausendste. Sein Bruder fragt nicht mehr. Er weiß die Antwort.","hold":0.7},
+  {"id":"b4","scene":2,"text":"Der zweitausendste. Er zieht die Schuhe an. Die Sohlen bröseln einfach weg.","hold":1.0},
+  {"id":"d1","scene":3,"text":"Morgen sag ich ihr, dass ich sie liebe. Sie hat es von einem anderen gehört.","hold":0.35},
+  {"id":"d2","scene":3,"text":"Papa hat ein Baumhaus versprochen. Nächsten Sommer. Du bist jetzt dreißig.","hold":0.6},
+  {"id":"g1","scene":4,"text":"Man nennt es Aufschieben. Morgen ist nur heute, mit Ausrede.","hold":0.5},
+  {"id":"e1","scene":5,"text":"Eigentlich gibt es gar keinen Montag. Es gibt nur jetzt.","hold":0.7},
+  {"id":"k1","scene":6,"text":"Was fängst du seit Jahren am Montag an?","hold":0.8}
+ ]
+}

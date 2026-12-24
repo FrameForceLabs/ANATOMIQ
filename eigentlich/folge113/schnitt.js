@@ -1,0 +1,30 @@
+// Folge 113 „Leise weinen“. Aus skripte/113.txt gebaut (bau_folge.py), dort ändern.
+const FOLGE = {
+  anzeige: {}, ende: ['k1', 'ende', 1.6],
+  faden: { stellen: [[null, 0], [["a1", 0], 4.0, 0.05], [["b2", 0], 6.0, 0.6], [["b3", 0], 12.0, 0.6], [["b4", 0], 30.0, 0.6]], zeige: v => zaehler9(v, "mit %", "", 160, 310) },
+  schnitt: [
+    {"s": "bett", "raum": "nacht", "ohne": 1, "kam": [[540, 960, 1.12], [540, 960, 1]], "c": {"r": "nacht", "wer": "lea traurig zu", "p": "mond 820 560 .9 ;  teddy 940 1330 .8"}},
+    {"s": "b", "ab": ["a1", 0], "raum": "abend", "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "abend", "wer": "kindlea 300 traenen auf ;  papa 820 um streng auf vor", "p": "tuer 980 1500 1 offen", "zz": 1}},
+    {"s": "b", "ab": ["b1", 0], "raum": "abend", "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "abend", "wer": "kindlea 300 traurig n16 ;  papa 800 um streng hueft", "t2": ["b1", 2], "sagt": "760 Hör_auf/zu_heulen! @t2", "zz": 1}},
+    {"s": "bett", "ab": ["b2", 0], "raum": "nacht", "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "nacht", "wer": "lea traurig", "p": "wort 740 620 .7 …", "zz": 1}},
+    {"s": "b", "ab": ["b3", 0], "raum": "abend", "kam": [[540, 960, 1], [540, 980, 1.05]], "c": {"r": "abend", "wer": "kindlea 250 traenen ;  mama 900 um laecheln", "p": "lampe 560 420 ;  tisch 600 1560", "vorn": "teller 480 1226 .9 voll ;  teller 720 1226 .9 voll", "t6": ["b3", 6], "sagt": "860 Schmeckt’s? @t6", "zz": 1}},
+    {"s": "b", "ab": ["b4", 0], "raum": "wohnzimmer", "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "warm", "wer": "lea 280 laecheln ;  sam 830 um sorge reicht", "t5": ["b4", 5], "t8": ["b4", 8], "sagt": "800 Ist_was? @t5 ;  300 Nein,_nichts. @t8", "zz": 1}},
+    {"s": "b", "ab": ["d1", 0], "raum": "still", "ohne": 1, "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "blau", "wer": "lea 480 traenen zu", "p": "regen ;  wort 780 1180 .7 pschhh"}},
+    {"s": "b", "ab": ["d2", 0], "raum": "still", "ohne": 1, "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "blau", "wer": "lea 280 laecheln ;  chef 830 um ernst", "p": "kalender 560 640 .9 Jan", "t7": ["d2", 7], "sagt": "300 Heuschnupfen! @t7"}},
+    {"s": "b", "ab": ["g1", 0], "raum": "nacht", "ohne": 1, "kam": [[540, 960, 1], [540, 980, 1.05]], "c": {"r": "nacht", "wer": "lea 400 traurig ;  kindlea 720 um geist traurig", "p": "schirm 720 1300 .8", "begriff": "SCHUTZ", "tb": ["g1", 6]}},
+    {"s": "bett", "ab": ["e1", 0], "raum": "nacht", "ohne": 1, "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "nacht", "wer": "lea traurig", "p": "tuer 860 1330 .8 zu"}},
+    {"s": "b", "ab": ["k1", 0], "raum": "wohnzimmer", "ohne": 1, "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "warm", "wer": "lea 380 traenen ;  mira 690 um traurig reicht", "p": "lampe 560 420"}},
+  ],
+  klang: [
+    [["h1", 3], "seufzer", 0.4],
+    [["a1", 7], "dunkel", 0.5],
+    [["b1", 2], "plopp", 0.35],
+    [["b2", 3], "stille", 0.5],
+    [["b3", 6], "plopp", 0.35],
+    [["b4", 5], "plopp", 0.35],
+    [["b4", 8], "plopp", 0.35],
+    [["d2", 7], "plopp", 0.35],
+    [["g1", 6], "stempel", 0.45],
+    [["k1", "ende", 0.3], "herz", 0.8],
+  ],
+};

@@ -1,0 +1,42 @@
+# 145 | Beweise | Beweise | two_faced | 2
+T 31
+U Dann zeig mir deins.
+O Er kriegt meins | Ich frage nach seinem
+P A oder B? Sollten Paare ihre Passwörter kennen, ja oder nein?
+S Sie muss jeden Tag beweisen, dass sie treu ist, und er löscht seine Chats.
+W Die Ehrliche wird kontrolliert, der Kontrolleur versteckt etwas.
+F Er wurde früher mal betrogen.
+V Er traut ihr genau das zu, was er selbst tut.
+A Das Foto aus dem Supermarkt. Der Vater, der ihre Tasche durchsuchte.
+E Ein Mensch, dem man ständig etwas beweisen muss.
+Q erfunden; Hilfsnummer in der Bildunterschrift
+Z % Beweis~e||160
+55454 Widerspruch Er liest alle ihre Nachrichten. Seine löscht er jeden Abend.
+44444 Zahl Dreißig Beweise von ihr. Null von ihm.
+43444 Falsch Er ist nicht eifersüchtig. Er kennt sich selbst.
+44343 Kleine Sie schickt ein Foto aus dem Supermarkt. Als Beweis.
+43444 Ertappt Du hast den Chat gelöscht. Dabei war nichts.
+34434 Heimlich Sein Handy liegt immer mit dem Bildschirm nach unten.
+33443 Fremd Wenn du nichts zu verbergen hast, dann zeig her.
+44334 Zahl Standort an. Seiner ist aus.
+43343 Kleine Sein Handy vibriert. Er dreht es um.
+33434 Widerspruch Sie ist treu. Und fühlt sich schuldig.
+h1 Er liest alle ihre Nachrichten. Seine löscht er jeden Abend. ~.5 >> Was steht da drin?
+= nacht | tom 420 ernst handy | handygross 790 1150 .8 0/Chats @5 | | loeschen@7
+a1 Am Anfang will er nur ihren Standort. Weil er sich Sorgen macht. >> Klingt doch süß?
+= rosa | tom 820 um laecheln reicht; lea 280 laecheln handy | | 760 Aus_Sorge.@8 | z=1
+b1 Dann ein Foto aus dem Supermarkt. Mit Uhrzeit. >> Wofür die Uhrzeit?
+= blau | lea 330 sorge handy hoch | tasche 700 1560 1; uhr 760 640 .8 17:42 | | z=5 klirr@2
+b2 Dann ihr Passwort. Wer nichts zu verbergen hat, sagt er. >> Hat sie etwas zu verbergen?
+= abend | tom 820 um streng vor; lea 280 traurig handy | | 760 Zeig_her!@7 | z=12
+b4 Dann vibriert sein Handy. Er dreht es ganz schnell um. ~.8 >> Wer schreibt ihm da?
+= abend | tom 780 um sorge tief; lea 260 ernst | tisch 560 1560; handygross 480 1210 .12 | | z vibrieren@1 stille@e
+d1 Ihr Vater hat früher ihre Schultasche durchsucht. Sie hielt das für Liebe. >> War es das?
+= warm | papa 700 um streng tief n14; kindlea 260 traurig | tasche 480 1560 1.1
+e1 Eigentlich misstraut er nicht dir. Er weiß nur, wie leicht es geht. ~.6 >> Woher weiß er das?
+= nacht | tom 330 ernst | spiegel 780 1560 1.1; gesicht 780 1080 1 tom laecheln
+g1 Das ist Doppelmoral. Die Regeln gelten nur für einen. ~.5 >> Und wovor hat er Angst?
+= grau | tom 760 um ernst; lea 300 ernst handy | | | begriff=DOPPELMORAL@2
+k1 Gibst du ihm dein Passwort? Oder fragst du nach seinem? ~.8 >> Welche Seite bin ich?
+= warm | lea 420 ernst haengt | tischlein 780 1560; handygross 780 1130 .35 aus
+C Er liest alle ihre Nachrichten. Seine löscht er jeden Abend.\nWer ständig Beweise will, kennt vielleicht den Täter.\n\nGibst du ihm dein Passwort? Oder fragst du nach seinem?\nSchreib A oder B:\nA: Er kriegt meins\nB: Ich frage nach seinem\n\nSätze, die du nie gesagt hast, Teil 31. Folge für Teil 32.\n\n#eigentlich #psychologie #eifersucht #kontrolle #redflags

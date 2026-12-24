@@ -1,0 +1,19 @@
+{
+ "titel": "Das Küken, das allein blieb",
+ "zeilen": [
+  {"id":"h1","scene":0,"text":"Als Küken wurde er gebissen. Jahre später biss er selbst.","hold":0.35},
+  {"id":"a1","scene":1,"text":"Auf den Galápagos-Inseln brüten Nazca-Tölpel. Ein Küken pro Nest.","hold":0.25},
+  {"id":"a2","scene":1,"text":"Die Eltern fliegen zum Fischen. Das Küken bleibt allein.","hold":0.35},
+  {"id":"b1","scene":2,"text":"Da kommt ein fremder Erwachsener. Ohne eigenes Nest.","hold":0.3},
+  {"id":"b2","scene":2,"text":"Er stellt sich daneben. Und hackt auf das Küken ein.","hold":0.35},
+  {"id":"b3","scene":2,"text":"Am nächsten Tag wieder. Und am übernächsten.","hold":0.4},
+  {"id":"b4","scene":2,"text":"Forscher haben die Tiere jahrelang begleitet.","hold":0.3},
+  {"id":"b5","scene":2,"text":"Wer als Küken oft misshandelt wurde, tat es später öfter selbst.","hold":0.7},
+  {"id":"d1","scene":3,"text":"Man nennt es den Kreislauf der Gewalt. Er ist kein Schicksal. Aber er ist ein Sog.","hold":0.4},
+  {"id":"c1","scene":4,"text":"Im Streit hörst du dich plötzlich reden. Es ist der Satz von deinem Vater.","hold":0.3},
+  {"id":"c2","scene":4,"text":"Als Kind hast du geschworen: So werde ich nie.","hold":0.3},
+  {"id":"c3","scene":4,"text":"Heute kippt dein Kind ein Glas um. Und deine Hand zuckt.","hold":0.45},
+  {"id":"e1","scene":5,"text":"Eigentlich wolltest du nie so werden.","hold":0.4},
+  {"id":"k1","scene":6,"text":"Wo endet der Kreislauf bei dir?","hold":0.5}
+ ]
+}

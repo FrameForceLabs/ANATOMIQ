@@ -1,0 +1,40 @@
+# 137 | Das Nein, das nie kam | Das Nein | snowfall | 2
+T 34
+U Ich hab Angst, dass du gehst.
+O Ich gehe zuerst | Ich habe die Karten
+P A oder B? Hätte er sagen müssen, was er vorhat, oder hätte sie fragen müssen?
+S Eine Frau hört ein Nein, das niemand gesagt hat, und zieht sich zurück.
+W Er wollte sie einladen, und sie hat schon Schluss gemacht.
+F Er hat kein Interesse.
+V Sie geht, bevor jemand sie verlassen kann.
+A Die Freundin, die sie nicht fragt, weil sie bestimmt keine Zeit hat. Das Mädchen am Rand des Schulhofs.
+E Ein Mensch, bei dem man selbst zuerst gegangen ist.
+Q erfunden
+Z % × „Nein“||150
+55454 Widerspruch Er wollte sie gerade fragen. Da hatte sie schon Schluss gemacht.
+44444 Kleine Er schaut kurz auf die Uhr. Sie packt innerlich.
+43444 Falsch Er hat nicht Nein gesagt. Sie hat es gehört.
+44343 Zahl Ein Blick auf die Uhr. Drei Monate vorbei.
+43444 Ertappt Du fragst nicht. Du kennst die Antwort ja schon.
+34434 Heimlich Sie löscht seine Nummer. Er kauft gerade Karten.
+33443 Fremd Du bist auf einmal so kalt, sagt er.
+44334 Zahl Null Mal Nein. Tausendmal gehört.
+43343 Kleine Sie sagt: Kein Ding. Ihr Hals wird eng.
+33434 Widerspruch Sie hat Angst, verlassen zu werden. Also geht sie.
+h1 Er wollte sie gerade fragen. Da hatte sie schon Schluss gemacht. ~.5 >> Was wollte er fragen?
+= abend | sam 280 laecheln reicht; nina 760 geht ernst | zettel 480 1100 .6 2_Karten; tuer 960 1500 1 offen | | tuerzu@e
+a1 Beim Essen schaut er kurz auf die Uhr. Sie denkt: Er will weg. >> Will er das?
+= abend | sam 280 ernst sitzt gesicht; nina 830 um sorge sitzt | lampe 550 420; tisch 550 1560 // teller 440 1226 .9 voll; teller 660 1226 .9 voll | ~780 Er_will_weg.@8 | z=1
+b2 Er fragt, ob sie am Freitag kann. Sie sagt: Da hab ich schon was. >> Hat sie was?
+= chat Sam,online | Kannst du am Freitag? 😊 @4; >Da hab ich schon was. @8 | | | z=2
+b3 Sie hat nichts. Sie sitzt am Freitag allein auf dem Sofa. ~.6 >> Warum macht sie das?
+= nacht | nina 540 traurig sitzt | sofa 540 1590 1; stehlampe 950 1560 .9 | | z=3
+b4 Er wundert sich, warum sie so kalt ist. In der Hand zwei Karten. ~.6 >> Für welchen Tag?
+= stadt | sam 420 traurig reicht | zettel 700 1090 .8 Konzert/Freitag; laterne 90 1500 | | z
+e1 Eigentlich hat dich keiner verlassen. Du warst nur schneller. ~.5 >> Wen habe ich verpasst?
+= nacht | nina 420 traurig | tuer 800 1500 1.05 spalt
+g1 Das ist Ablehnungsangst. Lieber selbst gehen, als verlassen werden. ~.5 >> Tut das weniger weh?
+= grau | nina 700 geht traurig; sam 260 ernst geist | koffer 540 1560 .9 | | begriff=ABLEHNUNGSANGST@2
+k1 Gehst du immer zuerst? Oder stehst du da mit zwei Karten? ~.8 >> Welche Seite bin ich?
+= abend | nina 420 ernst ohr | mond 800 540 .9 |  | piep@e
+C Er hatte zwei Karten in der Hand. Sie hatte schon Schluss gemacht.\nLieber selbst gehen, als verlassen werden. Kennst du das?\n\nGehst du immer zuerst? Oder stehst du da mit zwei Karten?\nSchreib A oder B:\nA: Ich gehe zuerst\nB: Ich habe die Karten\n\nSätze, die du nie gesagt hast, Teil 34. Folge für Teil 35.\n\n#eigentlich #psychologie #verlustangst #bindungsangst #dating

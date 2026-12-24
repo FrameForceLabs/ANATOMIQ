@@ -1,0 +1,40 @@
+# 194 | Mama ruft an | Mama ruft an | snowfall | 6
+T 4
+U Ich vermisse dich.
+O Ich rufe heute an | Ich schreibe: später
+P A oder B? Wer heute noch anruft, schreibt hier: erledigt.
+S Eine Frau drückt den Anruf ihrer Mutter weg, bis das Telefon nicht mehr klingelt.
+W Früher war das Klingeln lästig, jetzt würde sie alles dafür geben.
+F Sie hat viel zu tun.
+V Später ist bei Eltern kein Versprechen, sondern ein Risiko.
+A Der Freund mit dem kranken Vater. Das Kind, das an der Tür wartete.
+E Ein Anruf, den man heute noch machen kann.
+Q erfunden
+Z %. Anruf||160
+55454 Zahl Elf verpasste Anrufe von Mama. Der letzte ist drei Jahre alt.
+44444 Kleine Sie drückt den Anruf weg. Und schreibt: Später.
+43444 Falsch Sie hatte keine Zeit. Sie hatte noch genug Zeit.
+44343 Widerspruch Es hat sie immer genervt. Jetzt hört sie es sich an.
+43444 Ertappt Mama ruft an. Du lässt es klingeln.
+34434 Heimlich Sie zahlt die Nummer weiter. Damit die Mailbox bleibt.
+33443 Fremd Ich wollte nur kurz deine Stimme hören.
+44334 Zahl Zwölf Sekunden Mailbox. Dreihundertmal gehört.
+43343 Kleine Auf dem Tisch steht noch ein Glas Marmelade. Für sie.
+33434 Widerspruch Damals zu oft. Heute nie wieder.
+h1 Elf verpasste Anrufe von Mama. Der letzte ist drei Jahre alt. ~.7 >> Warum ruft sie nicht mehr an?
+= nacht | anna 330 traurig handy | handygross 780 1120 .75 Mama/11/verpasst | | z=11 stille@e
+b1 Mama ruft an. Anna drückt weg: Ich ruf dich später an. >> Wann ist später?
+= chat Mama 🌷,online | >Ich ruf dich später an 😘 @4; Ist gut mein Schatz ❤️ @8 | | | z=2 tippen@3 senden@5
+b2 Mama hat Marmelade gekocht. Es steht schon ein Glas mit Annas Namen. ~.5 >> Holt sie es ab?
+= warm | mama 330 alt laecheln | tisch 740 1560; marmelade9 740 1226 1.2 | | z=6
+b4 Der elfte Anruf dauert zwölf Sekunden. Sie wollte nur kurz ihre Stimme hören. ~1.1 >> Hat Anna zurückgerufen?
+= nacht | mama 420 alt laecheln ohr sitzt !8 | stuhl 420 1560 1 @8 | | z=11 stille@e
+d2 Früher standst du am Fenster und hast gewartet, dass sie heimkommt. ~.7 >> Wer wartet jetzt?
+= abend | kindanna 330 ernst | nachtfenster 760 860 1.6
+e1 Eigentlich hattest du Zeit. Du dachtest nur, sie hat auch noch welche. ~.8 >> Und heute?
+= warm | anna 280 traurig sitzt | tisch 700 1560; marmelade9 640 1226 1.1; stuhl 900 1560 1
+g1 Das ist Reue. Die einzige Rechnung, die man nicht mehr bezahlen kann. ~.6 >> Bei wem geht es noch?
+= nacht | anna 420 traenen ohr | marmelade9 780 1120 1.3 | | begriff=REUE@2
+k1 Rufst du heute noch zurück? Oder schreibst du wieder: später? ~1 >> Welche Seite bin ich?
+= abend | lea 420 laecheln ohr | lampe 760 420 |  | vibrieren@0:.5
+C Elf verpasste Anrufe von Mama. Der letzte ist drei Jahre alt.\nSie wollte nur kurz ihre Stimme hören.\n\nRufst du heute noch zurück? Oder schreibst du wieder: später?\nSchreib A oder B:\nA: Ich rufe heute an\nB: Ich schreibe: später\n\nSätze, die du nie gesagt hast, Teil 4. Folge für Teil 5.\n\n#eigentlich #psychologie #mama #reue #familie

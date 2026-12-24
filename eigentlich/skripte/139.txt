@@ -1,0 +1,40 @@
+# 139 | Der Anruf | Der Anruf | snowfall | 6
+T 12
+U Papa, es tut mir leid.
+O Ich rufe zuerst an | Ich warte auf ihn
+P A oder B? Wer muss sich zuerst melden: das Kind oder der Vater?
+S Eine Frau hat Angst vor einem Anruf und noch mehr vor der Stille danach.
+W Sie schiebt den Schmerz auf und bezahlt ihn jeden Tag.
+F Sie hat gerade keine Zeit.
+V Vermeidung nimmt die Angst für heute und gibt sie morgen doppelt zurück.
+A Der Brief vom Amt, der seit Wochen liegt. Die Freundin, mit der man sich zerstritten hat.
+E Die Nummer, die man seit Monaten nicht wählt.
+Q erfunden
+Z Monat %||170
+55454 Kleine Ihr Daumen liegt auf Papas Nummer. Seit elf Monaten drückt sie nicht.
+44444 Zahl Elf Monate Angst. Vor einem Klingeln.
+43444 Falsch Sie hat Zeit. Sie hat keine Antwort für danach.
+44343 Widerspruch Sie will ihn hören. Deshalb ruft sie nicht an.
+43444 Ertappt Du hast die Nummer aufgemacht. Und das Handy hingelegt.
+34434 Heimlich Sie hört seine alte Sprachnachricht. Er sagt nur: Bin da.
+33443 Fremd Melde dich, wenn was ist. Es ist was.
+44334 Zahl Null Anrufe. Dreihundert Mal fast.
+43343 Kleine Sie putzt die Küche. Zum dritten Mal heute.
+33434 Widerspruch Ein Anruf dauert zwei Minuten. Sie wartet elf Monate.
+h1 Ihr Daumen liegt auf Papas Nummer. Seit elf Monaten drückt sie nicht. ~.5 >> Wovor hat sie Angst?
+= nacht | nina 330 sorge handy | handygross 780 1150 .8 Papa/📞 | | z=11 stille@e
+a1 Monat eins. Ein dummer Streit. Sie denkt: Morgen ruf ich an. >> Tut sie es?
+= abend | nina 420 ernst haengt | tischlein 780 1560; handygross 780 1130 .35 Papa | ~420 Morgen.@6 | z=1
+b2 Monat sechs. Jetzt ist es peinlich, dass es so lang her ist. >> Und bei ihm?
+= nacht | nina 330 traurig handy sitzt | nachtfenster 780 620 | ~340 Was_sag/ich_denn?@5 | z=6
+b3 Er sitzt zu Hause. Sein Handy liegt neben ihm. Auf laut. ~.7 >> Warum ruft er nicht an?
+= abend | papa 420 alt ernst sitzt | tischlein 780 1560; handygross 780 1130 .35 laut; lampe 700 420 | | z=9
+b4 Er denkt genau dasselbe wie sie. ~.7 >> Wer fängt an?
+= nacht | papa 260 alt traurig sitzt; nina 830 um traurig sitzt | mond 540 520 1 | ~300 Morgen.@4; ~790 Morgen.@4 | z=11
+e1 Eigentlich hast du keine Angst vor dem Anruf. Du hast Angst, dass es zu spät ist. ~.5 >> Ist es das?
+= nacht | nina 420 traurig handy n14 | wanduhr 780 640 1.3 11 | | ticken@8
+g1 Das ist Vermeidung. Die Angst geht kurz weg. Und kommt größer wieder. ~.5 >> Wie groß ist sie jetzt?
+= nacht | nina 300 sorge ernst; papa 800 um schatten s1.2 | | | begriff=VERMEIDUNG@2
+k1 Rufst du zuerst an? Oder wartest du, bis er es tut? ~.8 >> Welche Seite bin ich?
+= abend | nina 270 ernst ohr; papa 830 um alt laecheln ohr | lampe 550 420 |  | vibrieren@5:.5
+C Seit elf Monaten liegt ihr Daumen auf seiner Nummer.\nEr sitzt daneben und denkt dasselbe.\n\nRufst du zuerst an? Oder wartest du, bis er es tut?\nSchreib A oder B:\nA: Ich rufe zuerst an\nB: Ich warte auf ihn\n\nSätze, die du nie gesagt hast, Teil 12. Folge für Teil 13.\n\n#eigentlich #psychologie #familie #vermeidung #vater

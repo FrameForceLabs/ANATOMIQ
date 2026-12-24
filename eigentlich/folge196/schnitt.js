@@ -1,0 +1,30 @@
+// Folge 196 „Nur Samstage“. Aus skripte/196.txt gebaut (bau_folge.py), dort ändern.
+const FOLGE = {
+  anzeige: {}, ende: ['k1', 'ende', 1.6],
+  faden: { stellen: [[null, 0], [["h1", 0], 5.0, 0.05], [["a1", 0], 1.0, 0.6], [["b1", 0], 2.0, 0.6], [["b2", 0], 3.0, 0.6], [["b3", 0], 260.0, 0.6], [["b4", 8], 261.0, 0.6]], zeige: v => zaehler9(v, "% Tag~e", "WEGGEWORFEN", 170, 270) },
+  schnitt: [
+    {"s": "b", "raum": "wohnzimmer", "kam": [[540, 960, 1.12], [540, 960, 1]], "c": {"r": "warm", "wer": "lea 330 ernst reicht", "p": "kalender 760 700 1.5 Sa ;  eimer 760 1580 1.4 ;  zettel 700 1400 .5 Mo ;  zettel 820 1390 .5 Di", "zz": 1}},
+    {"s": "b", "ab": ["a1", 0], "raum": "still", "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "blau", "wer": "lea 330 muede reicht", "p": "kalender 760 700 1.5 Mo ;  eimer 760 1580 1.2", "t4": ["a1", 4], "sagt": "340 Noch_fünfmal! @t4", "zz": 1}},
+    {"s": "b", "ab": ["b1", 0], "raum": "still", "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "blau", "wer": "sam 860 um laecheln reicht haelt=tasse ;  lea 280 ernst", "p": "kalender 560 680 1.2 Di", "zz": 1}},
+    {"s": "b", "ab": ["b2", 0], "raum": "wohnzimmer", "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "rosa", "wer": "lea 420 ernst handy", "p": "wanduhr 800 640 1 5 ;  sonne 200 700 .7", "zz": 1}},
+    {"s": "b", "ab": ["b3", 0], "raum": "still", "kam": [[540, 960, 1], [540, 980, 1.05]], "c": {"r": "grau", "wer": "lea 330 auf n14", "p": "eimer 740 1580 1.8 ;  zettel 660 1250 .55 Di ;  zettel 800 1240 .55 Mi ;  zettel 730 1170 .55 Mo ;  zettel 860 1180 .5 Do", "zz": 1}},
+    {"s": "bett", "ab": ["b4", 0], "raum": "still", "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "grau", "wer": "lea muede zu", "p": "kalender 780 680 1.3 Sa", "zz": 1}},
+    {"s": "b", "ab": ["d1", 0], "raum": "abend", "ohne": 1, "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "abend", "wer": "anna 280 muede ;  sam 820 um muede", "p": "kalender 550 640 1.1 Sa"}},
+    {"s": "b", "ab": ["d2", 0], "raum": "garten", "ohne": 1, "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "park", "wer": "kindlea 420 laecheln hoch", "p": "sonne 820 480 1 ;  ball 640 1600"}},
+    {"s": "b", "ab": ["g1", 0], "raum": "still", "ohne": 1, "kam": [[540, 960, 1], [540, 980, 1.05]], "c": {"r": "grau", "wer": "lea 540 muede sitzt", "p": "stuhl 240 1560 .9 ;  stuhl 820 1560 .9 ;  wanduhr 800 640 1.1 4", "begriff": "WARTEZIMMER", "tb": ["g1", 4]}},
+    {"s": "b", "ab": ["e1", 0], "raum": "wohnzimmer", "ohne": 1, "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "warm", "wer": "lea 280 ernst haengt", "p": "kalender 640 700 1.2 Di ;  kalender 880 700 1.2 Sa"}},
+    {"s": "b", "ab": ["k1", 0], "raum": "abend", "ohne": 1, "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "abend", "wer": "lea 330 laecheln reicht haelt=tasse ;  sam 820 um laecheln", "p": "lampe 560 420"}},
+  ],
+  klang: [
+    [["h1", 6], "papier", 0.5],
+    [["h1", 8], "papier", 0.5],
+    [["a1", 4], "plopp", 0.35],
+    [["a1", 8], "papier", 0.5],
+    [["b1", "ende", 0], "papier", 0.5],
+    [["b2", 8], "ticken", 0.5],
+    [["b3", "ende", 0], "stille", 0.5],
+    [["g1", 4], "stempel", 0.45],
+    [["g1", 5], "ticken", 0.5],
+    [["k1", "ende", 0.3], "herz", 0.8],
+  ],
+};

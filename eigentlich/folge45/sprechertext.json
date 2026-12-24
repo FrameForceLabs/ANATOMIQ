@@ -1,0 +1,19 @@
+{
+ "titel": "Die Spinne und die Fliege",
+ "zeilen": [
+  {"id":"h1","scene":0,"text":"Sie wusste, dass Spinnen lügen. Sie blieb trotzdem jeden Tag länger.","hold":0.35},
+  {"id":"a1","scene":1,"text":"Eine Spinne ruft: „Was hast du für schöne Flügel!“","hold":0.25},
+  {"id":"a2","scene":1,"text":"Die Fliege lacht. Sie kennt den Trick. Sie fliegt weiter.","hold":0.35},
+  {"id":"b1","scene":2,"text":"Am nächsten Tag sagt die Spinne: „Du bist klüger als alle anderen.“","hold":0.3},
+  {"id":"b2","scene":2,"text":"Die Fliege bleibt eine Minute.","hold":0.3},
+  {"id":"b3","scene":2,"text":"Am dritten Tag sagt sie: „Niemand versteht dich so wie ich.“","hold":0.3},
+  {"id":"b4","scene":2,"text":"Jetzt bleibt sie eine Stunde. Zum Zuhören setzt sie sich hin.","hold":0.4},
+  {"id":"b5","scene":2,"text":"Weich ist es hier. Und klebrig.","hold":0.7},
+  {"id":"d1","scene":3,"text":"Das heißt Love Bombing. So viel Lob, dass du nicht mehr auf den Boden schaust.","hold":0.4},
+  {"id":"c1","scene":4,"text":"Nach zwei Wochen sagt er: Du bist die Liebe meines Lebens.","hold":0.3},
+  {"id":"c2","scene":4,"text":"Als Kind gab es Lob nur, wenn du geglänzt hast.","hold":0.3},
+  {"id":"c3","scene":4,"text":"Die neue Chefin nennt dich Familie. Und dann kommt der Samstag.","hold":0.45},
+  {"id":"e1","scene":5,"text":"Eigentlich warnt dich dein Kopf.","hold":0.4},
+  {"id":"k1","scene":6,"text":"Warum hört dein Herz nur die schönen Sätze?","hold":0.5}
+ ]
+}

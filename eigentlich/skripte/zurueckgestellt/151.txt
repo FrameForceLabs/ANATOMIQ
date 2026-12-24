@@ -1,0 +1,43 @@
+# 151 | Zu klein gescrollt | Zu klein gescrollt | Skins | 5
+S Eine Frau ist zufrieden, bis sie zehn Minuten lang fremde Leben anschaut.
+W An ihrer Wohnung hat sich nichts geändert, und sie passt plötzlich nicht mehr hinein.
+F Ihr Leben ist zu klein.
+V Nicht ihr Leben schrumpft, nur ihr Maßstab wächst.
+A Der Freund, der nie Blumen kauft wie der im Video. Das Mädchen mit dem falschen Schulranzen.
+E Der Moment nach dem Scrollen, in dem alles schlechter aussieht.
+Q erfunden
+55454 Zahl Um acht mag sie ihre Wohnung. Um zehn nach acht will sie ausziehen.
+44444 Kleine Sie dreht ihre Lieblingstasse um. Damit man die Macke nicht sieht.
+43444 Falsch Die Wohnung ist gleich groß. Nur ihr Daumen war unterwegs.
+44343 Widerspruch Sie hat alles. Dann öffnet sie das Handy.
+43444 Ertappt Du warst zufrieden. Vor elf Minuten.
+34434 Heimlich Sie folgt einer Frau, die sie nicht mag. Seit vier Jahren.
+33443 Fremd So schön hast du es hier, sagt der Besuch.
+44334 Zahl Achtzig Bilder. Danach ist sie zu dick, zu arm und zu spät.
+43343 Kleine Ihr Freund bringt ihr Tee. Sie schaut auf seine Socken.
+33434 Widerspruch Nichts ist passiert. Und alles ist schlechter.
+Z % m²|GEFÜHLT|170
+h1 Um acht mag sie ihre Wohnung. Um zehn nach acht will sie ausziehen. ~.4 >> Was ist in zehn Minuten passiert?
+= warm | lea 420 laecheln !6; lea 420 traurig handy @6 | fenster 800 640 1; pflanze 850 1560 .9 0; stehlampe 160 1560 .9 | | z=60 stille@e
+a1 Acht Uhr. Tee, Decke, Regen am Fenster. Sie ist zufrieden. >> Was fehlt ihr denn?
+= warm | lea 540 laecheln sitzt reicht haelt=tasse | sofa 540 1590 1; fenster 820 620 .9 | | z=60
+b1 Ein Video. Eine fremde Küche, größer als ihre ganze Wohnung. >> Und ihre Küche?
+= nacht | lea 330 ernst handy | handygross 780 1150 .8 Meine/Küche/✨ | | z=48 wisch@0
+b2 Noch eins. Eine Frau mit flachem Bauch und einem Mann, der backt. >> Was backt ihrer?
+= nacht | lea 330 sorge handy n8 | handygross 780 1150 .8 Er_backt/für_mich/🥐 | | z=35 wisch@0
+b3 Noch eins. Ein Strand. Eine Hand. Ein Ring. ~.5 >> Und ihre Hand?
+= nacht | lea 330 traurig handy n14 | handygross 780 1150 .8 Ja!/💍 | | z=20 wisch@0 klirr@7:.3
+b4 Sie schaut hoch. Die Wände sind viel näher als vorhin. ~.7 >> Sind sie das wirklich?
+= grau | lea 540 traurig | schrank 200 1560 1; schrank 890 1560 1; fenster 540 640 .6 | | z=12 stein@4
+d1 Ihr Freund bringt ihr Tee. Sie sieht nur, dass es keine Blumen sind. >> Merkt er das?
+= abend | sam 280 laecheln reicht haelt=tasse; lea 830 um ernst sitzt | lampe 550 420 | ~780 Keine_Blumen.@8
+d2 In der zweiten Klasse war ihr Ranzen auch schön. Bis Anna ihren zeigte. >> Und dann?
+= gruen | kindlea 300 traurig; kindanna 780 um laecheln hoch | tasche 460 1560 .6; tasche 930 1560 1.1; stern 930 1230 .6
+g1 Das ist Vergleich. Die Freude stirbt am fremden Fenster. ~.5 >> Wer wohnt da wirklich?
+= nacht | lea 330 traurig | nachtfenster 780 680 1.5; herz 780 690 .6 | | begriff=VERGLEICH@2
+e1 Eigentlich ist deine Wohnung noch genauso groß wie um acht. ~.6 >> Was ist dann geschrumpft?
+= warm | lea 420 ernst | fenster 800 640 1; pflanze 850 1560 .9 0; stehlampe 160 1560 .9 | | z=60@4
+k1 Was hast du noch geliebt, bevor du heute gescrollt hast? ~.8 >> Ist es noch da?
+= warm | lea 540 laecheln sitzt reicht haelt=tasse | sofa 540 1590 1; fenster 820 620 .9; tischlein 160 1560; handygross 160 1130 .3 aus
+C Um acht mag sie ihre Wohnung. Um zehn nach acht will sie ausziehen.
+C Dazwischen lagen zehn Minuten Handy.\n\nWas hast du noch geliebt, bevor du heute gescrollt hast?\n\n#eigentlich #psychologie #vergleich #socialmedia #zufriedenheit

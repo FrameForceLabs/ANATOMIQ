@@ -1,0 +1,16 @@
+{
+ "titel": "Das zweite Leben",
+ "zeilen": [
+  {"id":"h1","scene":0,"text":"Sie hat ihn geheiratet. Zwei Kinder. Er sitzt ihr nur im Bus gegenüber.","hold":0.6},
+  {"id":"a1","scene":1,"text":"Station eins. Er lächelt kurz. Sie sind jetzt zusammen.","hold":0.35},
+  {"id":"b1","scene":2,"text":"Station zwei. Die Hochzeit am See. Mama weint.","hold":0.35},
+  {"id":"b2","scene":2,"text":"Station drei. Das Haus, der Hund, der erste Streit. Er entschuldigt sich zuerst.","hold":0.35},
+  {"id":"b3","scene":2,"text":"Station vier. Er steigt aus. Sie hat nicht mal Hallo gesagt.","hold":1.0},
+  {"id":"b4","scene":2,"text":"Zu Hause kochen die Nudeln über. Sie gibt gerade ein Interview.","hold":0.7},
+  {"id":"d1","scene":3,"text":"In deinem Kopf hast du ihm alles gesagt. Er wartet noch auf den ersten Satz.","hold":0.35},
+  {"id":"d2","scene":3,"text":"In der Schule stand im Zeugnis: Sie träumt. Keiner fragte, wovon.","hold":0.6},
+  {"id":"g1","scene":4,"text":"Das ist Flucht in Tagträume. Da sagt nämlich keiner Nein.","hold":0.5},
+  {"id":"e1","scene":5,"text":"Eigentlich fehlt dir kein anderes Leben. Dir fehlt ein Hallo.","hold":0.7},
+  {"id":"k1","scene":6,"text":"Was machst du im Kopf jeden Tag und draußen nie?","hold":0.8}
+ ]
+}

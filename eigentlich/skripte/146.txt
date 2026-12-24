@@ -1,0 +1,42 @@
+# 146 | Du darfst alles | Du darfst alles | Skins | 2
+T 25
+U Ich frage nicht mehr.
+O Ich sage Bescheid | Ich frage um Erlaubnis
+P A oder B? Wo ist für dich die Grenze zwischen Rücksicht und Erlaubnis?
+S Er gibt ihr alle Freiheit, nur mit ein paar kleinen Regeln.
+W Sie darf alles, solange er es erlaubt.
+F Er ist großzügig.
+V Wer Erlaubnis braucht, ist nicht frei.
+A Das Kleid, das im Schrank bleibt. Die Mutter, die nur bestimmte Freunde gut fand.
+E Etwas, für das man heute noch um Erlaubnis fragt.
+Q erfunden; Käfig als Bild; Hilfsnummer in der Bildunterschrift
+Z % Regel~n||160
+55454 Widerspruch Du darfst alles, sagt er. Dann liest er ihr die Liste vor.
+44444 Zahl Alles erlaubt. Bis auf vierzehn Sachen.
+43444 Falsch Er ist nicht großzügig. Er verteilt nur aus, was ihr gehört.
+44343 Kleine Sie dreht sich vor dem Spiegel. Er schüttelt den Kopf.
+43444 Ertappt Du ziehst es nicht an. Es gibt sonst nur Streit.
+34434 Heimlich Das rote Kleid hängt ganz hinten. Mit Preisschild.
+33443 Fremd Ich will doch nur, dass es dir gut geht.
+44334 Zahl Um zehn zu Hause. Sie ist einunddreißig.
+43343 Kleine Sie bedankt sich, dass sie gehen darf.
+33434 Widerspruch Ein goldener Käfig. Sie hat ihn selbst geputzt.
+h1 Du darfst alles, sagt er. Dann liest er ihr die Liste vor. ~.5 >> Wie lang ist die Liste?
+= abend | jan 800 um laecheln reicht; nina 280 laecheln | zettel 560 1160 1 1._…/2._…/3._… @6 | 740 Du_darfst/alles!@0 | papier@7
+a1 Regel eins: Das rote Kleid nur zu Hause. Sie lacht noch. >> Ist das ein Witz?
+= rosa | nina 330 laecheln; jan 860 um ernst | kleid 580 1000 1 | | z=1
+b1 Regel vier: Um zehn ist sie da. Sie ist einunddreißig. >> Und wenn es später wird?
+= stadt | nina 420 sorge geht | uhr 780 560 21:54; laterne 960 1500 | | z=4 schritt@4 ticken@7
+b2 Regel neun: Mit Mira nur, wenn er dabei ist. >> Was hat Mira getan?
+= warm | mira 260 ernst; jan 540 laecheln; nina 840 um traurig | lampe 700 420 | | z=9
+b4 Und sie sagt: Danke, dass ich heute weg darf. ~.7 >> Wofür bedankt sie sich?
+= abend | nina 300 laecheln; jan 820 um laecheln | tuer 1000 1500 1 offen | 320 Danke!@3 | z stille@e
+d1 Bei Mama durfte sie Freunde einladen. Mama suchte sie aus. >> Kannte sie es anders?
+= warm | mama 780 um ernst hueft; kindnina 280 traurig; kindben 460 ernst | | 740 Der_nicht!@8
+e1 Eigentlich ist Freiheit nichts, was man bekommt. Man hat sie schon. ~.6 >> Wann habe ich sie abgegeben?
+= nacht | nina 420 ernst | kaefig 540 1700 1.3 offen
+g1 Das ist falsche Freiheit. Der Käfig hat nur eine schöne Lampe. ~.5 >> Wer hat den Schlüssel?
+= rosa | nina 540 ernst | kaefig 540 1700 1.3; lampe 540 560 #F2C23A; blume 760 1600 1 | | begriff=FALSCHE_FREIHEIT@2
+k1 Sagst du: Ich gehe heute weg? Oder fragst du, ob du darfst? ~.8 >> Welche Seite bin ich?
+= stadt | nina 540 laecheln geht hoch | laterne 90 1500; mond 850 480 .9
+C „Du darfst alles.“ Dann kam die Liste.\nWer Erlaubnis braucht, ist nicht frei.\n\nSagst du: Ich gehe heute weg? Oder fragst du, ob du darfst?\nSchreib A oder B:\nA: Ich sage Bescheid\nB: Ich frage um Erlaubnis\n\nSätze, die du nie gesagt hast, Teil 25. Folge für Teil 26.\n\n#eigentlich #psychologie #freiheit #kontrolle #redflags

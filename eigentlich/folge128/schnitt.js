@@ -1,0 +1,30 @@
+// Folge 128 „Zehn Gründe“. Aus skripte/128.txt gebaut (bau_folge.py), dort ändern.
+const FOLGE = {
+  anzeige: {}, ende: ['k1', 'ende', 1.6],
+  faden: { stellen: [[null, 0], [["a1", 0], 1.0, 0.05], [["b1", 0], 4.0, 0.6], [["b2", 0], 10.0, 0.6]], zeige: v => zaehler9(v, "Grund %", "", 160, 310) },
+  schnitt: [
+    {"s": "b", "raum": "abend", "ohne": 1, "kam": [[540, 960, 1.12], [540, 960, 1]], "c": {"r": "abend", "wer": "nina 330 sorge handy", "t8": ["h1", 8], "p": "handygross 780 1130 .8 39,2° @t8 ;  stehlampe 90 1560 .8"}},
+    {"s": "chat", "ab": ["a1", 0], "raum": "still", "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"name": "Lea 🎉", "unter": "online", "m0": "Kommst du heute?? 🥳", "t2": ["a1", 2], "m1": ">Ich kann leider nicht, ich hab Kopfweh 😣 @t2", "zz": 1}},
+    {"s": "b", "ab": ["b1", 0], "raum": "abend", "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "abend", "wer": "nina 420 sorge handy", "p": "frage 780 700 1 ;  ball 760 1580 1", "t7": ["b1", 7], "sagt": "~330 Hund?! @t7", "zz": 1}},
+    {"s": "b", "ab": ["b2", 0], "raum": "nacht", "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "nacht", "wer": "nina 330 sorge handy n14", "p": "handygross 780 1130 .8 39,2°", "zz": 1}},
+    {"s": "chat", "ab": ["b3", 0], "raum": "still", "ohne": 1, "kam": [[540, 960, 1], [540, 980, 1.05]], "c": {"name": "Lea 🎉", "unter": "online", "m0": ">Ich kann leider nicht …", "t2": ["b3", 2], "m1": "Alles klar, gute Besserung! 💛 @t2"}},
+    {"s": "b", "ab": ["b4", 0], "raum": "nacht", "ohne": 1, "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "nacht", "wer": "nina 540 traurig sitzt", "t8": ["b4", 8], "p": "sofa 540 1590 1 ;  kaefig 540 1700 1.2 @t8"}},
+    {"s": "b", "ab": ["d1", 0], "raum": "wohnzimmer", "ohne": 1, "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "warm", "wer": "kindnina 260 sorge ernst ;  oma 640 um ernst reicht ;  mama 880 um streng hueft", "t11": ["d1", 11], "sagt": "780 Warum_nicht?! @t11"}},
+    {"s": "b", "ab": ["d2", 0], "raum": "still", "ohne": 1, "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "blau", "wer": "nina 420 sorge ohr sitzt", "t6": ["d2", 6], "sagt": "420 Hust!_Hust! @t6"}},
+    {"s": "b", "ab": ["g1", 0], "raum": "still", "ohne": 1, "kam": [[540, 960, 1], [540, 980, 1.05]], "c": {"r": "grau", "wer": "nina 420 ernst ;  oma 760 geist ;  mama 900 geist", "begriff": "SCHULD", "tb": ["g1", 3]}},
+    {"s": "b", "ab": ["e1", 0], "raum": "abend", "ohne": 1, "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "abend", "wer": "nina 420 ernst haengt", "p": "wort 780 720 1.2 Nein."}},
+    {"s": "b", "ab": ["k1", 0], "raum": "wohnzimmer", "ohne": 1, "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "warm", "wer": "nina 420 laecheln handy", "p": "handygross 800 1130 .75 Heute/nicht._♥"}},
+  ],
+  klang: [
+    [["h1", 11], "senden", 0.5],
+    [["a1", 2], "senden", 0.5],
+    [["b1", 7], "plopp", 0.35],
+    [["b2", 2], "senden", 0.5],
+    [["b3", 2], "nachricht", 0.5],
+    [["b4", 8], "metall", 0.5],
+    [["d1", 11], "plopp", 0.35],
+    [["d2", 6], "plopp", 0.35],
+    [["g1", 3], "stempel", 0.45],
+    [["k1", "ende", 0.3], "herz", 0.8],
+  ],
+};

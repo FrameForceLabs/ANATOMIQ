@@ -1,0 +1,40 @@
+# 166 | Der Stein im Schuh | Der Stein im Schuh | Skins_2 | 3
+T 33
+U Es tut immer noch weh.
+O Ich ziehe ihn aus | Ich kaufe Socken
+P A oder B? Wie lange hast du gewartet, bis du den Schuh ausgezogen hast?
+S Eine Frau hat seit Jahren einen Stein im Schuh und kauft sich weichere Socken.
+W Sie sucht jeden Trick gegen den Schmerz, nur den Stein holt sie nicht raus.
+F Sie hat gelernt, damit zu leben.
+V Sie hat nicht akzeptiert, sie hat aufgehört zu fragen.
+A Der Mann, der nie zuhört, und der Podcast über Geduld. Das Kind, das nicht mehr sagt, dass es weh tut.
+E Ein Schmerz, den man nur noch verwaltet.
+Q erfunden, Gleichnis; keine Diagnose
+Z % Paar Socken||125
+55454 Widerspruch Sie hat einen Stein im Schuh. Seit sechs Jahren kauft sie weichere Socken.
+44444 Zahl Vierzig Paar Socken. Ein Stein.
+43444 Falsch Sie hat keine schwachen Füße. Sie hat einen Stein im Schuh.
+44343 Kleine Sie humpelt. Sie nennt es ihren Gang.
+43444 Ertappt Du googelst, wie man es aushält. Nicht, wie es aufhört.
+34434 Heimlich Nachts zieht sie den Schuh aus. Und schüttelt ihn nicht.
+33443 Fremd Zieh doch mal den Schuh aus, sagt das Kind.
+44334 Zahl Sechs Jahre humpeln. Drei Sekunden schütteln.
+43343 Kleine Sie bedankt sich für die Pflaster.
+33434 Widerspruch Alle bewundern, wie tapfer sie läuft.
+h1 Sie hat einen Stein im Schuh. Seit sechs Jahren kauft sie weichere Socken. ~.5 >> Warum holt sie ihn nicht raus?
+= strasse | mira 330 traurig geht | schuh 780 1500 1.6; stein9 770 1420 .5 | | z=40 stein@5
+b1 Er sagt: Da ist nichts. Du hast nur empfindliche Füße. >> Hat er reingeschaut?
+= park | mira 330 traurig; tom 820 um laecheln hueft | | 760 Da_ist_nichts.@2 | z=1
+b3 Sie humpelt. Alle sagen: Du bist so stark. ~.7 >> Will sie stark sein?
+= stadt | mira 330 laecheln geht n8; nina 720 um laecheln; ben 920 um laecheln | | 740 So_stark!@4 | z=30
+b4 Ein Kind fragt: Warum ziehst du ihn nicht aus? ~.9 >> Ja, warum?
+= warm | mira 700 um auf; kindlea 280 ernst vor | schuh 520 1590 .8 | 300 Zieh_ihn/doch_aus!@4 | z=40 stille@e
+d1 Er hört dir nie zu. Und du hörst einen Podcast über Geduld. >> Für wen ist der?
+= abend | anna 280 traurig ohr; jan 820 um ernst handy | lampe 550 420
+e1 Eigentlich hast du es nicht akzeptiert. Du hast nur aufgehört zu fragen. ~.6 >> Darf ich wieder anfangen?
+= nacht | mira 420 ernst haengt | schuh 780 1560 1.2
+g1 Das ist Resignation. Du fragst nicht mehr, warum. Nur noch, wie lange. ~.5 >> Wie lange noch?
+= grau | mira 420 traurig | wanduhr 780 660 1.3 6 | | begriff=RESIGNATION@2
+k1 Ziehst du den Schuh aus? Oder kaufst du neue Socken? ~.8 >> Welche Seite bin ich?
+= warm | mira 300 ernst reicht | schuh 760 1300 1.4; stein9 760 1560 .9 |  | stein@4
+C Sie hat einen Stein im Schuh. Seit sechs Jahren kauft sie weichere Socken.\nAlle sagen: So stark.\n\nZiehst du den Schuh aus? Oder kaufst du neue Socken?\nSchreib A oder B:\nA: Ich ziehe ihn aus\nB: Ich kaufe Socken\n\nSätze, die du nie gesagt hast, Teil 33. Folge für Teil 34.\n\n#eigentlich #psychologie #resignation #beziehung #loslassen

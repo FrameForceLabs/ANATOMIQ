@@ -1,0 +1,14 @@
+{
+ "titel": "Hundert Entwürfe",
+ "zeilen": [
+  {"id":"h0","scene":0,"text":"Das hast du nie gesagt.","hold":0.35},
+  {"id":"h1","scene":0,"text":"Hundertmal hat sie den Satz gelöscht. Heute kommt seine Hochzeitseinladung.","hold":0.6},
+  {"id":"a1","scene":1,"text":"Fünf Wörter: Ich glaube, ich mag dich. Sie tippt. Und löscht.","hold":0.35},
+  {"id":"b1","scene":2,"text":"Zu direkt, denkt sie. Sie schreibt: Na, alles gut?","hold":0.35},
+  {"id":"b3","scene":2,"text":"Auf der anderen Seite schaut er zu. Sie schreibt. Sie schreibt nicht mehr.","hold":1.0},
+  {"id":"b4","scene":2,"text":"Er wartet noch ein Jahr. Dann lernt er jemanden kennen.","hold":0.8},
+  {"id":"e1","scene":3,"text":"Eigentlich hast du ihn nicht verloren. Du hast nie gespielt.","hold":0.7},
+  {"id":"g1","scene":4,"text":"Das ist eine verpasste Chance. Sie tut anders weh als ein Nein.","hold":0.5},
+  {"id":"k1","scene":5,"text":"Schickst du sie heute ab? Oder wartest du auf die Einladung?","hold":0.8}
+ ]
+}

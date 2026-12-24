@@ -1,0 +1,18 @@
+{
+ "titel": "Der Kopf im Sand",
+ "zeilen": [
+  {"id":"h1","scene":0,"text":"Kein Strauß steckt den Kopf in den Sand. Er tut etwas Schönes.","hold":0.4},
+  {"id":"a1","scene":1,"text":"Das ist echt. Der Strauß gräbt ein flaches Loch.","hold":0.35},
+  {"id":"a2","scene":1,"text":"Darin liegen seine Eier. Und die muss er drehen.","hold":0.35},
+  {"id":"b1","scene":2,"text":"Ei eins. Er beugt sich tief hinein. Ei zwei. Ei drei.","hold":0.35},
+  {"id":"b2","scene":2,"text":"Von weitem sieht man nur: ein Vogel ohne Kopf.","hold":0.35},
+  {"id":"b3","scene":2,"text":"Vor zweitausend Jahren schreibt einer auf: Der ist dumm.","hold":0.35},
+  {"id":"b4","scene":2,"text":"Und alle schreiben es ab. Bis heute.","hold":0.6},
+  {"id":"c1","scene":3,"text":"Dabei hat er sich nur um seine Kinder gekümmert.","hold":0.5},
+  {"id":"d1","scene":4,"text":"Beim Elternabend fehlt eine Mutter. Schon wieder.","hold":0.35},
+  {"id":"d2","scene":4,"text":"Die anderen flüstern: Der ist das wohl egal.","hold":0.35},
+  {"id":"d3","scene":4,"text":"Um diese Zeit putzt sie Büros. Für die Klassenfahrt.","hold":0.7},
+  {"id":"e1","scene":5,"text":"Eigentlich hat keiner gefragt, wo sie gerade ist.","hold":0.5},
+  {"id":"k1","scene":6,"text":"Über wen hast du zuletzt nur von weitem geurteilt?","hold":0.7}
+ ]
+}

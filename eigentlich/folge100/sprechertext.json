@@ -1,0 +1,19 @@
+{
+ "titel": "Der Kern",
+ "zeilen": [
+  {"id":"h1","scene":0,"text":"Zweitausend Jahre lang passiert gar nichts. Dann wird er grün.","hold":0.5},
+  {"id":"a1","scene":1,"text":"Das ist echt. Eine alte Festung in der Wüste.","hold":0.35},
+  {"id":"a2","scene":1,"text":"Jahr eins. Ein Dattelkern fällt in den Staub.","hold":0.35},
+  {"id":"b1","scene":2,"text":"Jahr hundert. Jahr fünfhundert. Er liegt da.","hold":0.35},
+  {"id":"b2","scene":2,"text":"Jahr tausend. Keiner weiß, dass es ihn gibt.","hold":0.35},
+  {"id":"b3","scene":2,"text":"Dann finden ihn Forscher. Und legen ihn in eine Schublade.","hold":0.5},
+  {"id":"b4","scene":2,"text":"Jahrzehnte später steckt eine Frau ihn in die Erde.","hold":0.35},
+  {"id":"b5","scene":2,"text":"Ein paar Wochen lang nichts. Dann kommt ein grünes Blatt.","hold":0.8},
+  {"id":"c1","scene":3,"text":"Heute ist er ein großer Baum.","hold":0.5},
+  {"id":"d1","scene":4,"text":"Du bist fünfundvierzig. Du wolltest immer malen.","hold":0.35},
+  {"id":"d2","scene":4,"text":"Der Farbkasten steht seit zwanzig Jahren im Keller.","hold":0.35},
+  {"id":"d3","scene":4,"text":"Du sagst: Dafür ist es jetzt zu spät.","hold":0.6},
+  {"id":"e1","scene":5,"text":"Eigentlich hat dem Kern nie die Zeit gefehlt. Nur die Erde.","hold":0.6},
+  {"id":"k1","scene":6,"text":"Was legst du diese Woche in die Erde?","hold":0.9}
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "titel": "Die dritte Nacht",
+ "zeilen": [
+  {"id":"h1","scene":0,"text":"Noch eine Nacht ohne Blut. Dann ist sie tot.","hold":0.4},
+  {"id":"a1","scene":1,"text":"Das ist echt. Vampirfledermäuse dürfen kaum eine Nacht hungern.","hold":0.35},
+  {"id":"a2","scene":1,"text":"Nacht eins. Sie findet nichts.","hold":0.35},
+  {"id":"a3","scene":1,"text":"Nacht zwei. Wieder nichts. Sie zittert.","hold":0.35},
+  {"id":"b1","scene":2,"text":"Neben ihr hängt eine andere. Und die ist satt.","hold":0.35},
+  {"id":"b2","scene":2,"text":"Sie würgt ihr eigenes Essen wieder hoch. Und gibt es ihr.","hold":0.35},
+  {"id":"b3","scene":2,"text":"Klingt eklig. Aber es rettet ihr das Leben.","hold":0.5},
+  {"id":"c1","scene":3,"text":"Forscher haben gesehen: Wer früher geteilt hat, bekommt mehr zurück.","hold":0.5},
+  {"id":"d1","scene":4,"text":"Du hast ihr beim Umzug geholfen. Zweimal.","hold":0.35},
+  {"id":"d2","scene":4,"text":"Du warst um drei Uhr nachts am Telefon.","hold":0.35},
+  {"id":"d3","scene":4,"text":"Letzten Monat ging es dir schlecht. Sehr schlecht.","hold":0.35},
+  {"id":"d4","scene":4,"text":"Sie schrieb: Meld dich, wenn was ist.","hold":0.6},
+  {"id":"e1","scene":5,"text":"Eigentlich hattest du dich da schon gemeldet.","hold":0.5},
+  {"id":"k1","scene":6,"text":"Wer teilt mit dir, wenn du leer bist?","hold":0.7}
+ ]
+}

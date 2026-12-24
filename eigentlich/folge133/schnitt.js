@@ -1,0 +1,32 @@
+// Folge 133 „Der Schatten“. Aus skripte/133.txt gebaut (bau_folge.py), dort ändern.
+const FOLGE = {
+  anzeige: {}, ende: ['k1', 'ende', 1.6],
+  faden: { stellen: [[null, 0], [["a1", 0], 1.0, 0.05], [["b1", 0], 10.0, 0.6], [["b2", 0], 30.0, 0.6], [["b3", 0], 50.0, 0.6], [["b4", 0], 60.0, 0.6]], zeige: v => zaehler9(v, "Sekunde %", "", 150, 310) },
+  schnitt: [
+    {"s": "bett", "raum": "nacht", "ohne": 1, "kam": [[540, 960, 1.12], [540, 960, 1]], "c": {"r": "nacht", "wer": "mira sorge", "t1": ["h1", 1], "p": "tuer 880 1330 .9 spalt ;  wort 760 420 .8 knack @t1"}},
+    {"s": "b", "ab": ["a1", 0], "raum": "nacht", "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "nacht", "wer": "jan 800 um schatten s1.15 ;  mira 260 sorge gesicht", "zz": 1}},
+    {"s": "b", "ab": ["b1", 0], "raum": "nacht", "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "nacht", "wer": "mira 260 sorge gesicht ;  jan 800 um schatten s1.15 vor", "p": "tuer 960 1500 1 offen", "t5": ["b1", 5], "sagt": "~300 Ein_Messer! @t5", "zz": 1}},
+    {"s": "b", "ab": ["b2", 0], "raum": "nacht", "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "nacht", "wer": "mira 330 sorge ernst", "p": "schluessel 780 900 1.2 ;  frage 780 1120 .8", "t6": ["b2", 6], "sagt": "~340 Meine_Schuld! @t6", "zz": 1}},
+    {"s": "b", "ab": ["b3", 0], "raum": "still", "kam": [[540, 960, 1], [540, 980, 1.05]], "c": {"r": "grau", "wer": "mira 300 traurig", "p": "zettel 760 760 1.2 FRAU/VERMISST ;  foto 760 1120 1 mira", "zz": 1}},
+    {"s": "b", "ab": ["b4", 0], "raum": "wohnzimmer", "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "warm", "wer": "mira 260 auf reicht", "p": "stehlampe 540 1560 .9 ;  schrank 860 1520 .8 ;  pulli 860 1000 1.2 #2A2438", "zz": 1}},
+    {"s": "b", "ab": ["d1", 0], "raum": "abend", "ohne": 1, "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "abend", "wer": "jan 280 ernst sitzt ;  mira 830 um sorge sitzt", "p": "tisch 550 1560 ;  teller 550 1226 1.1 voll", "t7": ["d1", 7], "sagt": "~760 Wer_kriegt/das_Sofa? @t7"}},
+    {"s": "b", "ab": ["d2", 0], "raum": "nacht", "ohne": 1, "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "nacht", "wer": "kindmira 330 sorge ernst", "p": "nachtfenster 760 860 1.6"}},
+    {"s": "b", "ab": ["g1", 0], "raum": "nacht", "ohne": 1, "kam": [[540, 960, 1], [540, 980, 1.05]], "c": {"r": "nacht", "wer": "mira 420 sorge ernst", "p": "wolke 780 760 1.3", "begriff": "KATASTROPHISIEREN", "tb": ["g1", 3]}},
+    {"s": "bett", "ab": ["e1", 0], "raum": "nacht", "ohne": 1, "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "nacht", "wer": "mira muede", "p": "herz 760 600 1"}},
+    {"s": "b", "ab": ["k1", 0], "raum": "wohnzimmer", "ohne": 1, "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "warm", "wer": "mira 420 laecheln reicht haelt=pulli", "p": "fenster 780 620 .9"}},
+  ],
+  klang: [
+    [["h1", 1], "knarren", 0.9],
+    [["a1", 4], "dunkel", 0.5],
+    [["b1", 5], "plopp", 0.35],
+    [["b2", 4], "metall", 0.5],
+    [["b2", 6], "plopp", 0.35],
+    [["b3", 3], "papier", 0.5],
+    [["b4", 5], "schalter", 0.5],
+    [["d1", 7], "plopp", 0.35],
+    [["d2", 8], "rollen", 0.3],
+    [["g1", 3], "stempel", 0.45],
+    [["e1", 6], "herz", 0.5],
+    [["k1", "ende", 0.3], "herz", 0.8],
+  ],
+};

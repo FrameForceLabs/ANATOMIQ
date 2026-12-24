@@ -1,0 +1,19 @@
+{
+ "titel": "Der König und das Huhn",
+ "zeilen": [
+  {"id":"h1","scene":0,"text":"Er nahm ihm alles. Danach folgte es ihm freiwillig.","hold":0.35},
+  {"id":"a1","scene":1,"text":"Ein König will zeigen, wie man Macht bekommt. Er holt ein Huhn.","hold":0.25},
+  {"id":"a2","scene":1,"text":"Er reißt ihm eine Feder aus. Das Huhn schreit.","hold":0.35},
+  {"id":"b1","scene":2,"text":"Noch eine. Und noch eine. Bis keine mehr da ist.","hold":0.35},
+  {"id":"b2","scene":2,"text":"Nackt steht es auf dem kalten Boden und zittert.","hold":0.4},
+  {"id":"b3","scene":2,"text":"Dann wirft der König ihm drei Körner hin.","hold":0.35},
+  {"id":"b4","scene":2,"text":"Und das Huhn drückt sich an sein Bein.","hold":0.35},
+  {"id":"b5","scene":2,"text":"Er geht durch den ganzen Saal. Es läuft ihm nach.","hold":0.7},
+  {"id":"d1","scene":3,"text":"So entsteht Abhängigkeit. Erst nimmt dir jemand alles. Dann gibt er dir ein bisschen zurück.","hold":0.4},
+  {"id":"c1","scene":4,"text":"Er macht dich tagelang klein. Dann bringt er Blumen mit.","hold":0.3},
+  {"id":"c2","scene":4,"text":"Als Kind wurdest du nur angeschrien. Bis es plötzlich ein Eis gab.","hold":0.3},
+  {"id":"c3","scene":4,"text":"Dein Chef streicht dir den Urlaub. Und du freust dich über ein Danke.","hold":0.45},
+  {"id":"e1","scene":5,"text":"Eigentlich bist du dankbar für Krümel.","hold":0.4},
+  {"id":"k1","scene":6,"text":"Wer hat dir vorher das ganze Brot genommen?","hold":0.5}
+ ]
+}

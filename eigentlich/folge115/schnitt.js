@@ -1,0 +1,30 @@
+// Folge 115 „Stark mit neun“. Aus skripte/115.txt gebaut (bau_folge.py), dort ändern.
+const FOLGE = {
+  anzeige: {}, ende: ['k1', 'ende', 1.6],
+  faden: { stellen: [[null, 0], [["h1", 0], 9.0, 0.05], [["b2", 0], 11.0, 0.6], [["b4", 0], 30.0, 0.6]], zeige: v => zaehler9(v, "mit %", "", 160, 310) },
+  schnitt: [
+    {"s": "bett", "raum": "nacht", "kam": [[540, 960, 1.12], [540, 960, 1]], "c": {"r": "nacht", "wer": "mama zu", "t11": ["h1", 11], "p": "stehlampe 560 1290 .7 !t11 ;  stehlampe 560 1290 .7 aus @t11", "zz": 1}},
+    {"s": "b", "ab": ["a1", 0], "raum": "abend", "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "abend", "wer": "mama 780 um traenen sitzt ;  kindmira 330 ernst reicht", "p": "lampe 550 420", "te": ["a1", "ende", 0], "sagt": "740 Was_täte_ich/ohne_dich? @te", "zz": 1}},
+    {"s": "b", "ab": ["b1", 0], "raum": "wohnzimmer", "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "warm", "wer": "kindmira 330 ernst reicht y1500", "p": "karton 330 1600 1 ;  tisch 720 1560 ;  eimer 600 1226 .9", "zz": 1}},
+    {"s": "b", "ab": ["b2", 0], "raum": "still", "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "blau", "wer": "kindmira 300 ernst sitzt tief n12", "p": "tisch 640 1560 ;  zettel 640 1130 .8 5", "zz": 1}},
+    {"s": "b", "ab": ["b3", 0], "raum": "wohnzimmer", "kam": [[540, 960, 1], [540, 980, 1.05]], "c": {"r": "warm", "wer": "kindmira 300 ernst ;  oma 640 um laecheln ;  chef 880 um laecheln", "t3": ["b3", 3], "sagt": "720 So_reif! @t3", "zz": 1}},
+    {"s": "b", "ab": ["b4", 0], "raum": "strasse", "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "strasse", "t3": ["b4", 3], "p": "auto 540 1500 1.4 mira ;  schild 540 640 .8 39,5_° @t3", "zz": 1}},
+    {"s": "chat", "ab": ["d1", 0], "raum": "still", "ohne": 1, "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"name": "Jan", "unter": "online", "t3": ["d1", 3], "m0": "Soll ich kommen? @t3", "t8": ["d1", 8], "m1": ">Geht schon 😊 @t8"}},
+    {"s": "b", "ab": ["d2", 0], "raum": "wohnzimmer", "ohne": 1, "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "warm", "wer": "mira 330 muede geht n14 reicht haelt=karton", "p": "karton 800 1560 1.2 ;  karton 800 1356 1 ;  karton 950 1560 .9"}},
+    {"s": "b", "ab": ["g1", 0], "raum": "abend", "ohne": 1, "kam": [[540, 960, 1], [540, 980, 1.05]], "c": {"r": "abend", "wer": "kindmira 330 ernst reicht s.95 ;  mama 760 um traurig s.72", "begriff": "PARENTIFIZIERUNG", "tb": ["g1", 3]}},
+    {"s": "b", "ab": ["e1", 0], "raum": "nacht", "ohne": 1, "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "nacht", "wer": "kindmira 540 ernst haengt", "p": "mond 820 520 1"}},
+    {"s": "bett", "ab": ["k1", 0], "raum": "wohnzimmer", "ohne": 1, "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "warm", "wer": "mira laecheln zu", "p": "stehlampe 860 1300 .9 ;  tasse 700 1320 .9 #E87A9A"}},
+  ],
+  klang: [
+    [["h1", 4], "aermel", 0.5],
+    [["h1", 12], "schalter", 0.5],
+    [["b1", 2], "blubb", 0.4],
+    [["b2", 2], "stift", 0.5],
+    [["b3", 3], "plopp", 0.35],
+    [["b4", 6], "rollen", 0.4],
+    [["d1", 3], "nachricht", 0.5],
+    [["d1", 8], "senden", 0.5],
+    [["g1", 3], "stempel", 0.45],
+    [["k1", "ende", 0.3], "herz", 0.8],
+  ],
+};

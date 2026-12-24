@@ -1,0 +1,16 @@
+{
+ "titel": "Der letzte Eimer",
+ "zeilen": [
+  {"id":"h1","scene":0,"text":"Jeder hat nur einen Eimer genommen. Jetzt liegt der Fisch auf der Seite.","hold":0.5},
+  {"id":"a1","scene":1,"text":"Der Erste nimmt einen Eimer. Der Teich ist riesig. Das merkt keiner.","hold":0.35},
+  {"id":"b1","scene":2,"text":"Der Zweite nimmt auch nur einen. Der Erste durfte ja auch.","hold":0.35},
+  {"id":"b2","scene":2,"text":"Beim dritten fragt der alte Fisch: War das hier nicht mal tiefer?","hold":0.5},
+  {"id":"b3","scene":2,"text":"Die jungen Fische lachen. Der Teich war doch immer so.","hold":0.7},
+  {"id":"b4","scene":2,"text":"Der Letzte schaut in seinen Eimer. Da schwimmt etwas.","hold":0.9},
+  {"id":"d1","scene":3,"text":"Früher war Mittagspause eine Stunde. Heute isst du vor dem Bildschirm.","hold":0.35},
+  {"id":"d2","scene":3,"text":"Opa spielte bis abends auf der Straße. Du bis zur Ecke. Dein Kind im Zimmer.","hold":0.5},
+  {"id":"g1","scene":4,"text":"Das ist der vererbte Rest. Jeder hält ihn für das Ganze.","hold":0.5},
+  {"id":"e1","scene":5,"text":"Eigentlich fragst du nie, wie tief es mal war.","hold":0.7},
+  {"id":"k1","scene":6,"text":"Wovon kennst du nur noch den letzten Eimer?","hold":0.8}
+ ]
+}

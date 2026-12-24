@@ -1,0 +1,19 @@
+{
+ "titel": "Das Huhn mit dem roten Punkt",
+ "zeilen": [
+  {"id":"h1","scene":0,"text":"Ein kleiner Punkt reichte. Plötzlich griffen alle an.","hold":0.35},
+  {"id":"a1","scene":1,"text":"Auf einem Hof leben zwanzig Hühner. Alle friedlich.","hold":0.25},
+  {"id":"a2","scene":1,"text":"Dann bekommt eines einen roten Punkt auf den Kopf.","hold":0.35},
+  {"id":"b1","scene":2,"text":"Ein Huhn pickt danach. Nur einmal.","hold":0.3},
+  {"id":"b2","scene":2,"text":"Dann pickt das zweite. Dann das fünfte.","hold":0.3},
+  {"id":"b3","scene":2,"text":"Am Abend hackt der ganze Hof auf sie ein.","hold":0.5},
+  {"id":"b4","scene":2,"text":"Am nächsten Morgen ist ihr Punkt weg. Jetzt trägt ihn eine andere.","hold":0.35},
+  {"id":"b5","scene":2,"text":"Und wer hackt am härtesten mit? Die Erste.","hold":0.7},
+  {"id":"d1","scene":3,"text":"Das heißt Stigma. Ein Etikett genügt. Und alle machen mit.","hold":0.4},
+  {"id":"c1","scene":4,"text":"Eine Freundin sagt: Der ist komisch. Du hast nie mit ihm geredet.","hold":0.3},
+  {"id":"c2","scene":4,"text":"In der Schule saß einer immer allein. Keiner wusste, warum.","hold":0.3},
+  {"id":"c3","scene":4,"text":"Im Büro lachst du mit. Damit du nicht die Nächste bist.","hold":0.45},
+  {"id":"e1","scene":5,"text":"Eigentlich kennst du ihn gar nicht.","hold":0.4},
+  {"id":"k1","scene":6,"text":"Wer hat den Punkt auf ihn gemalt?","hold":0.5}
+ ]
+}

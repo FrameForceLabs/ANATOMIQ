@@ -1,0 +1,16 @@
+{
+ "titel": "Der offene Hosenstall",
+ "zeilen": [
+  {"id":"h1","scene":0,"text":"Sechs Jahre schämt er sich für eine Rede. Keiner weiß mehr davon.","hold":0.5},
+  {"id":"a1","scene":1,"text":"Hochzeit seiner Schwester. Er redet zwei Minuten. Sein Hosenstall ist offen.","hold":0.35},
+  {"id":"b1","scene":2,"text":"Jahr eins. Er meidet die Straße mit dem Saal.","hold":0.35},
+  {"id":"b2","scene":2,"text":"Jahr drei. Jemand lacht im Bus. Er weiß sofort, worüber.","hold":0.6},
+  {"id":"b3","scene":2,"text":"Jahr sechs. Er fragt seine Schwester: Weißt du noch, meine Rede?","hold":0.6},
+  {"id":"b4","scene":2,"text":"Sie überlegt lange. Und sagt: Du hast eine Rede gehalten?","hold":1.0},
+  {"id":"d1","scene":3,"text":"Beim ersten Kuss hast du „Gleichfalls“ gesagt. Er erinnert sich an deine Augen.","hold":0.35},
+  {"id":"d2","scene":3,"text":"Und als Hirte bist du gestolpert. Oma hat nur gesehen, dass du Hirte warst.","hold":0.5},
+  {"id":"g1","scene":4,"text":"Man ist nur im eigenen Film die Hauptrolle. Das nennt man Egozentrik.","hold":0.5},
+  {"id":"e1","scene":5,"text":"Eigentlich bist du nicht das Gespött. Du bist eine Nebenrolle. Zum Glück.","hold":0.6},
+  {"id":"k1","scene":6,"text":"Welche Peinlichkeit gehört nur noch dir allein?","hold":0.8}
+ ]
+}

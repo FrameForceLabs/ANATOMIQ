@@ -1,0 +1,43 @@
+# 179 | Zehn Kündigungen | Zehn Kündigungen | Skins | 4
+S Eine Frau schreibt jedes Jahr ihre Kündigung und schickt sie nie ab.
+W Sie hasst den Job, und sie verteidigt ihn vor allen.
+F Sie braucht das Geld.
+V Es ist Angst, die jeden Monat überwiesen wird.
+A Die Beziehung, bei der man auch nur bleibt. Der Vater, der sagte: Sei froh, dass du was hast.
+E Etwas, bei dem man bleibt, weil man das andere nicht kennt.
+Q erfunden; keine Aufforderung zu kündigen
+55454 Zahl In ihrer Schublade liegen zehn Kündigungen. Alle von ihr. Keine abgeschickt.
+44444 Kleine Sie unterschreibt. Und legt den Stift wieder weg.
+43444 Falsch Sie hat keinen sicheren Job. Sie hat eine sichere Angst.
+44343 Widerspruch Sie hasst den Montag. Und hat Angst, dass er wegfällt.
+43444 Ertappt Du sagst seit Jahren: Nur noch bis Weihnachten.
+34434 Heimlich Sie weint in der Tiefgarage. Neben ihrem Parkplatz.
+33443 Fremd Sei doch froh, dass du was Sicheres hast.
+44334 Zahl Zehn Jahre. Zehn Briefe. Eine Schublade.
+43343 Kleine Das Datum ändert sie jedes Jahr. Den Text nicht.
+33434 Widerspruch Je sicherer der Job, desto kleiner wird sie.
+Z %. Kündigung||125
+h1 In ihrer Schublade liegen zehn Kündigungen. Alle von ihr. Keine abgeschickt. ~.5 >> Warum schreibt sie sie dann?
+= nacht | mira 280 ernst reicht n10 | schublade 740 1560 1.6; brief 640 1000 .8; brief 760 960 .8; brief 880 1000 .8 | | z=10 papier@2
+a1 Die erste schreibt sie nach drei Monaten. Der Kaffee ist gut. Sie bleibt. >> Nur wegen dem Kaffee?
+= blau | mira 330 ernst reicht haelt=tasse | tisch 760 1560; zettel 760 1120 .9 Hiermit/kündige_ich | | z=1 stift@3
+b1 Die dritte nach dem neuen Chef. Dann kommt das Weihnachtsgeld. >> Und im Januar?
+= blau | chef 800 um streng; mira 280 traurig reicht haelt=geld | | | z=3
+b2 Die sechste schreibt sie im Auto. In der Tiefgarage. Der Motor ist aus. ~.6 >> Steigt sie aus?
+= nacht | | auto 540 1500 1.4 mira; schild 540 640 .7 P_−2 | | z=6 stille@e
+b3 Die zehnte unterschreibt sie. Zum ersten Mal. Sie steht vor der Tür. ~.8 >> Gibt sie sie ab?
+= grau | mira 300 sorge reicht haelt=brief | tuer 780 1500 1.1 zu; schild 780 720 .7 Chef | | z=10 herz@6:.8
+b4 Der Chef sagt: Gut, dass Sie da sind. Und sie sagt: Klar. Was gibt’s? ~1 >> Und der Brief?
+= grau | chef 800 um laecheln; mira 280 laecheln n8 | tuer 1000 1500 1 offen; brief 200 1500 .6 | 300 Klar!@9 | z abbruch@9:.5
+d1 Ihr seid seit zwei Jahren kein Paar mehr. Ihr teilt euch nur die Miete. >> Wer sagt es zuerst?
+= abend | lea 280 ernst sitzt; ben 820 um ernst handy sitzt | sofa 540 1590 1.4
+d2 Papa sagte immer: Sei froh, dass du was hast. Er war es nie. ~.5 >> Hat er es gewusst?
+= warm | papa 760 um muede sitzt; kindmira 300 ernst | | 740 Sei_froh.@4
+g1 Sicherheit kann auch eine Ausrede sein. Mit Gehalt. ~.6 >> Wovor schützt sie mich?
+= grau | mira 420 sorge ruht | geld 780 1100 1.5 | | begriff=SICHERHEIT@0 klirr@7:.4
+e1 Eigentlich bleibst du nicht wegen dem Geld. Du weißt nur nicht, wer du ohne bist. ~.6 >> Wer bin ich?
+= nacht | mira 330 traurig | spiegel 780 1560 1.1; frage 780 1100 1.2
+k1 Welcher Brief liegt bei dir noch in der Schublade? ~.8 >> Darf ich ihn heute mal lesen?
+= warm | mira 280 ernst reicht haelt=brief | schublade 740 1560 1.5 | | papier@3
+C In ihrer Schublade liegen zehn Kündigungen. Alle von ihr. Keine abgeschickt.
+C Manchmal ist Sicherheit nur Angst mit Gehalt.\n\nWelcher Brief liegt bei dir noch in der Schublade?\n\n#eigentlich #psychologie #arbeit #angst #kündigung

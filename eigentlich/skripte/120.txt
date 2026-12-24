@@ -1,0 +1,45 @@
+# 120 | Das Erbe | Das Erbe | Memory_Reboot | 3
+S Ein Vater hinterlässt seinem Sohn kein Geld, aber sein Schweigen.
+W Der Sohn wollte nie so werden und macht genau dasselbe.
+F Er braucht bei Streit nur kurz Ruhe.
+V Muster werden vererbt, ohne dass jemand sie aufschreibt.
+A Er geht bei Streit aus dem Zimmer. Seine Tochter geht auch.
+E Etwas, das man von den Eltern übernommen hat, ohne es zu wollen.
+Q erfunden
+55454 Widerspruch Papa hat ihm nichts vererbt. Außer sein Schweigen.
+44444 Kleine Mitten im Streit nimmt er die Jacke. Wie Papa.
+43444 Falsch Er braucht keine Ruhe. Er kann es nicht anders.
+44343 Zahl Drei Männer. Eine Jacke. Kein Wort.
+43444 Ertappt Du wolltest nie so werden. Und hörst dich reden.
+34434 Heimlich Er steht im Flur. Er will zurück. Er geht.
+33443 Fremd Ich muss mal raus. Sagte schon sein Opa.
+44334 Zahl Drei Generationen. Eine zugefallene Tür.
+43343 Kleine Seine Tochter ist vier. Sie zieht die Jacke an.
+33434 Widerspruch Er hat das Haus verkauft. Die Tür nahm er mit.
+Z %. Generation||110
+h1 Papa hat ihm nichts vererbt. Außer sein Schweigen. ~.5 >> Wie vererbt man das?
+= grau | jan 330 ernst | karton 760 1560 1.3 Papa; bild 760 640 1 | | stille@e:.5
+a1 Früher ging Papa bei Streit aus dem Zimmer. Immer mit der Jacke. >> Kam er wieder?
+= abend | papa 760 geht ernst; mama 260 traurig; kindjan 480 traurig | tuer 960 1500 1 offen; pulli 860 1000 .7 #5E5240 | | z=2 tuerzu@e
+b1 Jan schwor sich damals: So werde ich nie. >> Hat er es geschafft?
+= nacht | kindjan 420 ernst hueft | tuer 780 1500 1.05 zu | 420 Ich_nie!@5 | z
+b2 Mit dreißig streitet er mit Nina. Er sagt kein Wort. ~.5 >> Und dann?
+= warm | jan 280 ernst; nina 830 um auf vor | | 780 Sag_doch/was!@5 | z=3
+b3 Er greift zur Jacke. ~.6 >> Merkt er es?
+= warm | jan 420 ernst reicht; nina 160 traurig | tuer 860 1500 1 spalt; pulli 640 1000 .8 #5E5240 | | z aermel@1
+b4 Im Spiegel im Flur sieht er kurz seinen Vater. ~.7 >> Bleibt er stehen?
+= nacht | jan 320 sorge | spiegel 760 1560 1.05; gesicht 760 1080 1 papa | | z dunkel@4:.5
+b5 Hinter ihm steht seine Tochter. Sie ist vier. Sie hat ihre Jacke an. ~.7 >> Wohin will sie?
+= nacht | jan 760 um ernst; kindnina 330 ernst s.55 | | | z=4@8 stille@e
+d1 In der Schule sagt sie bei Streit kein Wort. Sie geht einfach. >> Was hat sie gelernt?
+= park | kindnina 760 geht ernst; kindben 300 ernst | | 300 Warte!@8
+d2 Du hörst dich reden. Und auf einmal klingst du wie deine Mutter. >> Was geht da weiter?
+= warm | lea 330 auf hueft; mama 780 geist hueft | | 380 Nicht_in/diesem_Ton!@3
+g1 Das ist Weitergabe. Dieses Erbe braucht kein Testament. ~.5 >> Kann man es ausschlagen?
+= grau | opa 200 ernst; papa 440 ernst; jan 680 ernst; kindnina 900 ernst | | | begriff=WEITERGABE@2
+e1 Eigentlich bist du nicht wie er. Du hast nur nie etwas anderes gesehen. ~.5 >> Wer zeigt es ihr?
+= abend | jan 560 ernst haengt; kindnina 860 um ernst | pulli 300 1560 1 #5E5240
+k1 Welches Erbe endet bei dir? ~.8 >> Schaffe ich das?
+= warm | jan 640 um laecheln; nina 330 laecheln; kindnina 860 um laecheln hoch | tuer 90 1500 1 zu | 600 Ich_bleibe.@2
+C Er hat kein Geld geerbt. Nur das Schweigen.
+C Und seine Tochter hat schon die Jacke an.\n\nWelches Erbe endet bei dir?\n\n#eigentlich #psychologie #familie #generationen #vater

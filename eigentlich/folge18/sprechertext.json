@@ -1,0 +1,107 @@
+{
+ "titel": "Die Mutter im Dunkeln",
+ "zeilen": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "text": "Sie bewacht ihre Eier vier Jahre lang. Niemand sieht sie fressen.",
+   "hold": 0.35
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "text": "Tausendvierhundert Meter tief. Drei Grad. Kein Licht.",
+   "hold": 0.1
+  },
+  {
+   "id": "a2",
+   "scene": 1,
+   "text": "Eine Krake klebt ihre Eier an einen Felsen.",
+   "hold": 0.1
+  },
+  {
+   "id": "a3",
+   "scene": 1,
+   "text": "Dann legt sie sich darüber. Monat eins.",
+   "hold": 0.25
+  },
+  {
+   "id": "a4",
+   "scene": 1,
+   "text": "Forscher kommen vorbei. Achtzehnmal. Sie sitzt immer noch da.",
+   "hold": 0.2
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "text": "Krabben laufen direkt vor ihr. Sie greift nicht zu.",
+   "hold": 0.15
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "text": "Man hält ihr Futter hin. Sie beachtet es nicht.",
+   "hold": 0.25
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "text": "Monat vierzig. Ihre Haut wird blass. Ihre Augen werden trüb.",
+   "hold": 0.3
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "text": "Monat dreiundfünfzig. Die Eier sind leer. Sie ist weg.",
+   "hold": 0.7
+  },
+  {
+   "id": "b5",
+   "scene": 2,
+   "text": "Kein Junges wird je erfahren, was das gekostet hat.",
+   "hold": 0.4
+  },
+  {
+   "id": "c1",
+   "scene": 3,
+   "text": "Eine kleine Küche. Vier Teller, drei Schnitzel.",
+   "hold": 0.1
+  },
+  {
+   "id": "c2",
+   "scene": 3,
+   "text": "„Ich habe schon gegessen“, sagt sie.",
+   "hold": 0.4
+  },
+  {
+   "id": "c3",
+   "scene": 3,
+   "text": "Du bekommst neue Schuhe. Ihre Sohle ist geklebt.",
+   "hold": 0.15
+  },
+  {
+   "id": "c4",
+   "scene": 3,
+   "text": "„Ich bin gar nicht müde“, sagt sie. Um zwei Uhr nachts.",
+   "hold": 0.35
+  },
+  {
+   "id": "d1",
+   "scene": 4,
+   "text": "Du hast es geglaubt. Du warst sieben.",
+   "hold": 0.5
+  },
+  {
+   "id": "e1",
+   "scene": 5,
+   "text": "Eigentlich hast du es gesehen. Es fehlte immer ein Schnitzel.",
+   "hold": 0.35
+  },
+  {
+   "id": "k1",
+   "scene": 6,
+   "text": "Wer hat für dich verzichtet und nichts gesagt?",
+   "hold": 0.5
+  }
+ ]
+}

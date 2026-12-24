@@ -1,0 +1,19 @@
+{
+ "titel": "Die Raupe und die Wespen",
+ "zeilen": [
+  {"id":"h1","scene":0,"text":"Sie beschützte genau die, die sie von innen auffraßen.","hold":0.35},
+  {"id":"a1","scene":1,"text":"Eine Wespe landet auf einer Raupe. Ein Stich. Dann ist sie weg.","hold":0.3},
+  {"id":"a2","scene":1,"text":"Die Raupe frisst weiter. Sie merkt nicht, was in ihr liegt.","hold":0.35},
+  {"id":"b1","scene":2,"text":"Rund achtzig Eier. Die Larven leben von ihr.","hold":0.35},
+  {"id":"b2","scene":2,"text":"Dann bohren sie sich durch ihre Haut nach draußen.","hold":0.4},
+  {"id":"b3","scene":2,"text":"Die Raupe lebt noch. Jetzt könnte sie gehen.","hold":0.4},
+  {"id":"b4","scene":2,"text":"Aber sie bleibt. Sie beugt sich über die Kokons und schlägt jeden Feind weg.","hold":0.35},
+  {"id":"b5","scene":2,"text":"Sie frisst nichts mehr. Die Wespen schlüpfen. Und sie stirbt.","hold":0.7},
+  {"id":"d1","scene":3,"text":"Bei der Raupe steckt ein Parasit dahinter. Bei uns heißt es Loyalität gegen sich selbst.","hold":0.4},
+  {"id":"c1","scene":4,"text":"Er schreit dich an. Und du erklärst deinen Freunden, er hat gerade Stress.","hold":0.3},
+  {"id":"c2","scene":4,"text":"Als Kind hast du gesagt: Zu Hause ist alles gut.","hold":0.3},
+  {"id":"c3","scene":4,"text":"Deine Firma macht dich krank. Und du verteidigst sie am Telefon.","hold":0.45},
+  {"id":"e1","scene":5,"text":"Eigentlich weißt du, dass es dich kaputt macht.","hold":0.4},
+  {"id":"k1","scene":6,"text":"Wen beschützt du da?","hold":0.5}
+ ]
+}

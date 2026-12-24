@@ -1,0 +1,38 @@
+# 127 | Sein Platz | Sein Platz | Resonace | 5
+T 32
+U Ist da noch frei?
+O Ich stehe immer auf | Nie aufgefallen
+P A oder B? Wer steht bei euch an Weihnachten in der Küche, während alle sitzen?
+S Ein Mann gibt seinen Platz ab, erst im Bus, dann im Leben.
+W Alle sitzen, nur er steht, und er hat alle vorgelassen.
+F Er ist ein Gentleman.
+V Kleine Verzichte werden zu einem Leben ohne eigenen Platz.
+A Die Beförderung, die er dem Freund überlässt. Das Kinderzimmer, das der kleine Bruder bekam.
+E Ein Platz, den man anderen überlassen hat und noch vermisst.
+Q erfunden
+Z % × abgegeben||130
+55454 Kleine Er steht im Bus auf, damit sie sitzen kann. Er setzt sich nie wieder.
+44444 Zahl Fünf Plätze. Er hat alle verschenkt.
+43444 Falsch Er steht nicht gern. Er fragt nur nie.
+44343 Widerspruch Alle sitzen. Er hat sie alle vorgelassen.
+43444 Ertappt Du sagst: Geh du vor. Und kommst zu spät.
+34434 Heimlich Seine Beine tun weh. Er sagt: Passt schon.
+33443 Fremd Du bist so ein Gentleman, sagt sie. Und setzt sich.
+44334 Zahl Ein Bus. Ein Job. Eine Liebe. Alles überlassen.
+43343 Kleine Auf dem Foto fehlt er. Er hat es gemacht.
+33434 Widerspruch Er hat jedem Platz gemacht. Nur sich nicht.
+h1 Er steht im Bus auf, damit sie sitzen kann. Er setzt sich nie wieder. ~.4 >> Wie meinst du das?
+= blau | oma 340 laecheln sitzt; jan 760 um laecheln | fenster 300 600 .9; fenster 800 600 .9 | 380 Danke!@6 | rollen@0:.5
+a1 Mit acht gibt er dem kleinen Bruder sein Zimmer. Er schläft im Flur. >> Fragt er, warum?
+= abend | kindjan 300 traurig; kindsam 820 laecheln | tuer 900 1500 1 offen; teddy 420 1620 .8 | | z=1
+b3 Auf dem Familienfoto fehlt er. Er hat es gemacht. ~.6 >> Merkt das keiner?
+= warm | mama 320 laecheln s.8; papa 520 laecheln s.8; sam 720 um laecheln s.8 | bild 160 600 .8 | | z=4 klirr@6:.3
+b4 Mit fünfzig sitzen alle am Tisch. Es fehlt ein Stuhl. Er sagt: Ich steh gern. ~.6 >> Glaubt ihm das jemand?
+= abend | jan 130 alt laecheln; mira 420 laecheln sitzt; tom 850 um laecheln sitzt | tisch 640 1560; lampe 640 420 // teller 560 1226 .9 voll; teller 730 1226 .9 voll | 200 Ich_steh/gern!@13 | z=5
+e1 Eigentlich stehst du nicht gern. Du hast nur nie gefragt, ob da noch frei ist. ~.5 >> Hätten sie Platz gemacht?
+= nacht | jan 420 alt muede | stuhl 780 1560 1.2
+g1 Das ist Selbstverlust. Er kommt nicht auf einmal. Er kommt in Höflichkeiten. ~.5 >> Wo bin ich geblieben?
+= grau | jan 540 geist alt ernst | stuhl 800 1560 1.1 | | begriff=SELBSTVERLUST@2
+k1 Stehst du immer auf? Oder ist dir nie aufgefallen, wer steht? ~.8 >> Welche Seite bin ich?
+= warm | jan 640 alt laecheln sitzt | fenster 260 620 .9; tischlein 860 1560; tasse 860 1226
+C Erst im Bus. Dann im Job. Dann in der Liebe.\nMan verliert sich nicht auf einmal. Man verliert sich in Höflichkeiten.\n\nStehst du immer auf? Oder ist dir nie aufgefallen, wer steht?\nSchreib A oder B:\nA: Ich stehe immer auf\nB: Nie aufgefallen\n\nSätze, die du nie gesagt hast, Teil 32. Folge für Teil 33.\n\n#eigentlich #psychologie #selbstwert #peoplepleaser #leben

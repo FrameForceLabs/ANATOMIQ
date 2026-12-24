@@ -1,0 +1,19 @@
+{
+ "titel": "Was die Eidechse zurücklässt",
+ "zeilen": [
+  {"id":"h1","scene":0,"text":"Sie reißt sich ein Stück ab. Nur so überlebt sie.","hold":0.4},
+  {"id":"a1","scene":1,"text":"Das ist echt. Eine Katze hält die Eidechse am Schwanz fest.","hold":0.35},
+  {"id":"a2","scene":1,"text":"Sie zieht. Die Katze zieht stärker.","hold":0.35},
+  {"id":"b1","scene":2,"text":"Aber in ihrem Schwanz gibt es Stellen, die brechen dürfen.","hold":0.35},
+  {"id":"b2","scene":2,"text":"Ein Ruck. Er reißt ab.","hold":0.35},
+  {"id":"b3","scene":2,"text":"Die Katze hat den Schwanz. Und die Eidechse ist weg.","hold":0.6},
+  {"id":"b4","scene":2,"text":"Es war teuer. Darin lag ihr Vorrat für schlechte Zeiten.","hold":0.35},
+  {"id":"c1","scene":3,"text":"Woche eins. Sie läuft ganz schief.","hold":0.35},
+  {"id":"c2","scene":3,"text":"Woche acht. Ein neuer Schwanz. Er sieht anders aus. Aber er trägt.","hold":0.5},
+  {"id":"d1","scene":4,"text":"Du bist ausgezogen. Mit zwei Koffern.","hold":0.35},
+  {"id":"d2","scene":4,"text":"Das Sofa, die Fotos, die gemeinsamen Freunde. Alles blieb bei ihm.","hold":0.35},
+  {"id":"d3","scene":4,"text":"Die Leute sagen: Du hast alles verloren.","hold":0.5},
+  {"id":"e1","scene":5,"text":"Eigentlich hatte er nur noch deinen Schwanz in der Hand.","hold":0.5},
+  {"id":"k1","scene":6,"text":"Was hält dich fest, das abreißen darf?","hold":0.7}
+ ]
+}

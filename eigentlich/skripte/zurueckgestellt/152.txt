@@ -1,0 +1,43 @@
+# 152 | Der Klatscher | Der Klatscher | Resonace | 5
+S Ein Mann klatscht bei jedem Rennen und merkt nicht, dass er selbst eine Startnummer trägt.
+W Alle laufen, und der beste Läufer steht am Rand.
+F Er gönnt es ihnen.
+V Klatschen ist sicherer als laufen.
+A Der Freund, der ein Buch schreiben will und nur fremde liest. Der Junge, der den Bruder anfeuerte.
+E Etwas, das man anderen zutraut und sich selbst nicht.
+Q erfunden, Gleichnis
+55454 Widerspruch Er klatscht bei jedem Rennen. Auf seinem Rücken klebt eine Startnummer.
+44444 Zahl Neun Rennen. Neunmal geklatscht. Nie gestartet.
+43444 Falsch Er ist kein Fan. Er ist ein Läufer mit Ausrede.
+44343 Kleine Seine Schuhe sind neu. Seit neun Jahren.
+43444 Ertappt Du sagst: Das könnte ich auch. Und klatschst weiter.
+34434 Heimlich Nachts läuft er. Wenn keiner schaut.
+33443 Fremd Du hast doch auch mal trainiert, oder?
+44334 Zahl Der Letzte ist seit einer Stunde im Ziel. Er klatscht noch.
+43343 Kleine Seine Hände sind rot. Seine Schuhe sauber.
+33434 Widerspruch Er kennt jede Bestzeit. Außer seiner.
+Z %. Rennen||160
+h1 Er klatscht bei jedem Rennen. Auf seinem Rücken klebt eine Startnummer. ~.5 >> Warum läuft er nicht?
+= park | ben 420 laecheln ruht; tom 860 geht s.7 |  // schild 390 1130 .8 27 @4
+a1 Beim ersten Rennen sagt er: Ich schau erst mal zu. >> Und beim nächsten?
+= park | ben 330 laecheln ruht; anna 700 geht laecheln s.75; jan 900 geht s.75 | // schild 300 1130 .75 27 | ~340 Nächstes_Mal.@6 | z=1
+b1 Beim dritten sind die Schuhe neu. Er will sie nicht schmutzig machen. >> Wofür hat er sie?
+= park | ben 420 ernst tief n14 | karton 760 1600 1 Neu; stern 760 1290 .5 | | z=3
+b2 Beim fünften kennt er jede Bestzeit. Nur seine nicht. >> Will es keiner wissen?
+= park | ben 330 ernst reicht haelt=zettel; mira 800 geht laecheln s.75 | wanduhr 800 600 .9 5 | | z=5 ticken@4
+b3 Beim siebten gewinnt sein kleiner Bruder. Er klatscht am lautesten. ~.7 >> Womit klatscht er?
+= park | sam 760 um laecheln hoch s.85; ben 300 traurig ruht | pokal 760 700 .9 | | z=7 zaehlen@6:.4
+b4 Beim neunten sind alle im Ziel. Er klatscht noch. Da ist keiner mehr. ~.8 >> Für wen?
+= abend | ben 540 traurig ruht |  // schild 510 1130 .8 27 | | z=9 stille@e
+d1 Seine Freundin fragt: Was macht dein Buch? Er sagt: Hast du ihres gelesen? >> Hat er eins?
+= warm | nina 800 um laecheln; ben 280 ernst reicht haelt=buch | lampe 550 420; zettel 550 1580 .7 S._1 | 760 Und_deins?@4
+d2 Als Kind stand er am Fußballfeld und rief für seinen Bruder. >> Und wer rief seinen?
+= park | kindben 260 ernst hoch; kindsam 820 laecheln geht | ball 940 1610 | 300 Lauf,_Sam!@7
+g1 Das ist Neid, der nicht antreibt. Er lähmt. Und er sieht nett aus. ~.5 >> Bin ich neidisch?
+= grau | ben 420 traurig ruht | pokal 780 1100 1.4 | | begriff=NEID@2
+e1 Eigentlich klatschst du für etwas, das du selbst so gern hättest. ~.6 >> Und wenn ich losgehe?
+= park | ben 420 ernst | karton 760 1600 1 Neu // schild 390 1130 .8 27
+k1 Für wen klatschst du, obwohl du selbst laufen willst? ~.8 >> Wo ist meine Nummer?
+= park | ben 540 laecheln geht | sonne 860 480 .9 // schild 510 1130 .8 27 | | schritt@7
+C Er klatscht bei jedem Rennen. Auf seinem Rücken klebt eine Startnummer.
+C Klatschen ist sicherer als laufen.\n\nFür wen klatschst du, obwohl du selbst laufen willst?\n\n#eigentlich #psychologie #neid #träume #mut

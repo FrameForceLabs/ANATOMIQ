@@ -1,0 +1,14 @@
+{
+ "titel": "Mama ruft an",
+ "zeilen": [
+  {"id":"h0","scene":0,"text":"Das hast du nie gesagt.","hold":0.35},
+  {"id":"h1","scene":0,"text":"Elf verpasste Anrufe von Mama. Der letzte ist drei Jahre alt.","hold":0.7},
+  {"id":"b1","scene":1,"text":"Mama ruft an. Anna drückt weg: Ich ruf dich später an.","hold":0.35},
+  {"id":"b2","scene":1,"text":"Mama hat Marmelade gekocht. Es steht schon ein Glas mit Annas Namen.","hold":0.5},
+  {"id":"b4","scene":1,"text":"Der elfte Anruf dauert zwölf Sekunden. Sie wollte nur kurz ihre Stimme hören.","hold":1.1},
+  {"id":"d2","scene":2,"text":"Früher standst du am Fenster und hast gewartet, dass sie heimkommt.","hold":0.7},
+  {"id":"e1","scene":3,"text":"Eigentlich hattest du Zeit. Du dachtest nur, sie hat auch noch welche.","hold":0.8},
+  {"id":"g1","scene":4,"text":"Das ist Reue. Die einzige Rechnung, die man nicht mehr bezahlen kann.","hold":0.6},
+  {"id":"k1","scene":5,"text":"Rufst du heute noch zurück? Oder schreibst du wieder: später?","hold":1.0}
+ ]
+}

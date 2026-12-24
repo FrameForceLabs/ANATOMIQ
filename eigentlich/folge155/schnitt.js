@@ -1,0 +1,30 @@
+// Folge 155 „An der Ampel“. Aus skripte/155.txt gebaut (bau_folge.py), dort ändern.
+const FOLGE = {
+  anzeige: {}, ende: ['k1', 'ende', 1.6],
+  faden: { stellen: [[null, 0], [["h1", 0], 72.0, 0.05], [["a1", 0], 1.0, 0.6], [["b2", 0], 30.0, 0.6], [["b3", 0], 50.0, 0.6], [["b4", 0], 72.0, 0.6]], zeige: v => zaehler9(v, "%. Rate", "", 170, 310) },
+  schnitt: [
+    {"s": "b", "raum": "strasse", "kam": [[540, 960, 1.12], [540, 960, 1]], "c": {"r": "strasse", "p": "auto 540 1500 1.4 tom ;  ampel 930 1000 1", "zz": 1}},
+    {"s": "b", "ab": ["a1", 0], "raum": "strasse", "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "strasse", "wer": "nina 860 um laecheln s.85", "p": "auto 330 1500 1.1 tom ;  ampel 600 1000 .8", "zz": 1}},
+    {"s": "b", "ab": ["b1", 0], "raum": "strasse", "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "strasse", "wer": "nina 860 um laecheln s.85", "p": "auto 330 1500 1.1 tom ;  hund9 330 1100 1", "t6": ["b1", 6], "sagt": "800 Oh,_ein_Hund! @t6", "zz": 1}},
+    {"s": "b", "ab": ["b2", 0], "raum": "nacht", "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "stadt", "wer": "tom 420 ernst reicht", "p": "wanduhr 780 640 .9 3 ;  karton 760 1560 1 Schuhe ;  stern 760 1290 .5", "zz": 1}},
+    {"s": "b", "ab": ["b3", 0], "raum": "nacht", "kam": [[540, 960, 1], [540, 980, 1.05]], "c": {"r": "nacht", "wer": "tom 330 traurig sitzt reicht", "p": "tisch 700 1560 ;  teller 640 1226 1 ;  wanduhr 800 640 .8 9", "zz": 1}},
+    {"s": "b", "ab": ["b4", 0], "raum": "strasse", "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "strasse", "wer": "nina 860 um ernst handy s.85", "p": "auto 330 1500 1.1 tom ;  ampel 600 1000 .8", "zz": 1}},
+    {"s": "b", "ab": ["d1", 0], "raum": "abend", "ohne": 1, "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "abend", "wer": "tom 280 sorge sitzt ;  anna 830 um laecheln sitzt", "p": "lampe 550 420 ;  tisch 550 1560 ;  wanduhr 550 1190 .3 7", "t14": ["d1", 14], "sagt": "~320 … @t14"}},
+    {"s": "b", "ab": ["d2", 0], "raum": "garten", "ohne": 1, "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "gruen", "wer": "kindtom 280 traurig n14 ;  kindjan 720 um laecheln vor ;  kindmira 900 um laecheln"}},
+    {"s": "b", "ab": ["g1", 0], "raum": "still", "ohne": 1, "kam": [[540, 960, 1], [540, 980, 1.05]], "c": {"r": "grau", "wer": "tom 330 ernst reicht haelt=geld", "p": "zettel 790 860 1 Miet-/Vertrag", "begriff": "STATUS", "tb": ["g1", 2]}},
+    {"s": "b", "ab": ["e1", 0], "raum": "nacht", "ohne": 1, "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "nacht", "wer": "tom 420 traurig haengt", "p": "schluessel 780 1000 1.4"}},
+    {"s": "b", "ab": ["k1", 0], "raum": "wohnzimmer", "ohne": 1, "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "warm", "wer": "tom 420 laecheln", "p": "karton 780 1560 1.2 ;  frage 780 1120 1"}},
+  ],
+  klang: [
+    [["h1", 5], "rollen", 0.4],
+    [["h1", 9], "bremse", 0.3],
+    [["b1", 6], "plopp", 0.35],
+    [["b2", 3], "ticken", 0.5],
+    [["b3", 5], "dunkel", 0.5],
+    [["b4", "ende", 0], "stille", 0.5],
+    [["d1", 14], "plopp", 0.35],
+    [["g1", 2], "stempel", 0.45],
+    [["g1", 4], "papier", 0.5],
+    [["k1", "ende", 0.3], "herz", 0.8],
+  ],
+};

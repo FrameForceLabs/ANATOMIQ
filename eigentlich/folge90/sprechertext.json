@@ -1,0 +1,19 @@
+{
+ "titel": "Neun Tage im Wasser",
+ "zeilen": [
+  {"id":"h1","scene":0,"text":"Sie schwimmt neun Tage ohne Pause. Weil das Eis weg ist.","hold":0.4},
+  {"id":"a1","scene":1,"text":"Das ist echt. Eine Eisbärin vor Alaska braucht Eis zum Jagen.","hold":0.35},
+  {"id":"a2","scene":1,"text":"Vor ihr ist nur Wasser. Sie schwimmt los.","hold":0.35},
+  {"id":"b1","scene":2,"text":"Hundert Kilometer. Kein Eis. Umdrehen? Sie schwimmt weiter.","hold":0.35},
+  {"id":"b2","scene":2,"text":"Dreihundert Kilometer. Das Wasser ist eiskalt. Kein Platz zum Ausruhen.","hold":0.35},
+  {"id":"b3","scene":2,"text":"Am Anfang war ihr Junges noch bei ihr.","hold":0.7},
+  {"id":"b4","scene":2,"text":"Sechshundertsiebenundachtzig Kilometer. Endlich Eis.","hold":0.35},
+  {"id":"b5","scene":2,"text":"Sie hat ein Fünftel von sich verloren. Und ihr Junges.","hold":0.8},
+  {"id":"c1","scene":3,"text":"In den Büchern steht: Rekord.","hold":0.5},
+  {"id":"d1","scene":4,"text":"Du hast zwei Jobs. Die Miete steigt. Du machst weiter.","hold":0.35},
+  {"id":"d2","scene":4,"text":"Alle sagen: Wahnsinn, wie du das schaffst.","hold":0.35},
+  {"id":"d3","scene":4,"text":"Du kommst heim. Dein Kind schläft schon. Wieder.","hold":0.6},
+  {"id":"e1","scene":5,"text":"Eigentlich müsste mal einer fragen, was dich das kostet.","hold":0.5},
+  {"id":"k1","scene":6,"text":"Zu wem hast du zuletzt gesagt: Du schaffst das schon?","hold":0.7}
+ ]
+}

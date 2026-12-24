@@ -1,0 +1,35 @@
+// Folge 25 „Der Arzt mit der Schüssel“. faden = wie viele von hundert Müttern sterben.
+const von = v => Math.round(v) < 1 ? '' : zahl(Math.round(v), 'VON 100', Math.round(v) <= 3 ? '#8AF0A0' : '#FF9A7A', 180, 290);
+const FOLGE = {
+  anzeige: { 'achtzehnhundertsiebenundvierzig.': '1847.' }, ende: ['k1', 'ende', 1.7],
+  faden: { stellen: [[null, 0], [['a2', 0], 1, .05], [['a2', 3], 18, 1.4], [['b4', 5], 2, 1.2]], zeige: von },
+  beben: [[['b1', 4], 10], [['c2', 2], 18]],
+  schnitt: [
+    { s: 'waschen', raum: 'praxis', ohne: 1, kam: [[540, 960, 1.0], [520, 960, 1.05]], c: { alle: 1 } },
+    { ab: ['h1', 4], s: 'waschen', raum: 'praxis', ohne: 1, kam: [[540, 960, 1.0], [560, 960, 1.05]], c: { lacht: ['h1', 4] } },
+    { ab: ['a1', 0], s: 'wien', raum: 'garten', ohne: 1, kam: [[540, 960, 1.0], [540, 1000, 1.05]] },
+    { ab: ['a2', 0], s: 'hundert', raum: 'still', kam: [[540, 960, 1.0], [540, 960, 1.02]], c: { los: ['a2', 3] } },
+    { ab: ['a3', 0], s: 'tueren', raum: 'still', ohne: 1, kam: [[540, 960, 1.0], [600, 980, 1.05]], c: { los: ['a3', 0] } },
+    { ab: ['b1', 0], s: 'streit', raum: 'still', ohne: 1, kam: [[540, 960, 1.0], [420, 930, 1.14]], c: {} },
+    { ab: ['b1', 4], s: 'keller', raum: 'kopf', ohne: 1, kam: [[540, 960, 1.0], [540, 970, 1.05]], c: { los: ['b1', 4] } },
+    { ab: ['b2', 0], s: 'haende', raum: 'kopf', ohne: 1, kam: [[540, 960, 1.0], [540, 940, 1.1]], c: { klebt: ['b2', 3] } },
+    { ab: ['b3', 0], s: 'waschen', raum: 'praxis', ohne: 1, kam: [[540, 1000, 1.08], [540, 1010, 1.12]], c: {} },
+    { ab: ['b3', 7], s: 'waschen', raum: 'praxis', ohne: 1, kam: [[540, 960, 1.0], [560, 970, 1.05]], c: { alle: 1 } },
+    { ab: ['b4', 0], s: 'hundert', raum: 'still', kam: [[540, 960, 1.0], [540, 960, 1.02]], c: { auf: ['b4', 5] } },
+    { ab: ['b5', 0], s: 'streit', raum: 'still', ohne: 1, kam: [[540, 960, 1.0], [600, 960, 1.06]], c: {} },
+    { ab: ['b6', 0], s: 'streit', raum: 'still', ohne: 1, kam: [[540, 960, 1.0], [470, 940, 1.1]], c: { still: 1 } },
+    { ab: ['b7', 0], s: 'weg', raum: 'wind', ohne: 1, kam: [[540, 960, 1.0], [540, 960, 1.04]], c: { los: ['b7', 0] } },
+    { ab: ['b7', 4], s: 'weg', raum: 'wind', ohne: 1, kam: [[540, 960, 1.0], [580, 960, 1.05]], c: { anstalt: 1 } },
+    { ab: ['c1', 0], s: 'essen', raum: 'wohnzimmer', ohne: 1, kam: [[540, 960, 1.0], [540, 960, 1.04]], c: { sagt: ['c1', 5] } },
+    { ab: ['c2', 0], s: 'essen', raum: 'wohnzimmer', ohne: 1, kam: [[540, 960, 1.0], [520, 960, 1.04]], c: { sagt: 9, laut: ['c2', 0], geht: ['c2', 5] } },
+    { ab: ['c3', 0], s: 'auto', raum: 'kopf', ohne: 1, kam: [[540, 960, 1.0], [560, 920, 1.08]], c: { spiegel: ['c3', 7] } },
+    { ab: ['e1', 0], s: 'essen', raum: 'still', ohne: 1, kam: [[540, 960, 1.0], [600, 950, 1.06]], c: { sagt: ['e1', 0, -3], } },
+    { ab: ['e1', 7], s: 'auto', raum: 'still', ohne: 1, kam: [[540, 920, 1.06], [600, 860, 1.14]], c: { nah: 1 } },
+    { ab: ['k1', 0], s: 'waschen', raum: 'still', ohne: 1, kam: [[540, 950, 1.08], [540, 960, 1.0]], c: { frage: 1 } },
+  ],
+  klang: [
+    [['h1', 0], 'platsch', .5], [['h1', 4], 'plopp', .4], [['a1', 1], 'galopp', .4], [['a2', 3], 'zaehlen', .7], [['a2', 'ende', .1], 'dunkel', .7], [['a3', 0], 'ticken', .4], [['b1', 0], 'seufzer', .4], [['b1', 4], 'tuerauf', .8], [['b1', 7], 'schritt', .7], [['b2', 3], 'dunkel', .7],
+    [['b3', 3], 'metall', .4], [['b3', 5], 'giessen', .7], [['b3', 7], 'platsch', .6], [['b4', 5], 'zaehlen', .7], [['b5', 0], 'papier', .5], [['b5', 4], 'schlag', .5], [['b6', 'ende', .1], 'herz', .8], [['b7', 0], 'tuerzu', .7], [['b7', 2], 'schritt', .6], [['b7', 7], 'metall', .4],
+    [['c1', 0], 'klirr', .5], [['c1', 5], 'plopp', .4], [['c2', 0], 'plopp', .3], [['c2', 2], 'schlag', .9], [['c2', 5], 'schritt', .8], [['c2', 'ende', .05], 'tuerzu', .8], [['c3', 0], 'rollen', .5], [['c3', 7], 'dunkel', .6], [['e1', 'ende', 0], 'herz', .6], [['k1', 'ende', .3], 'tropfen', .6],
+  ],
+};

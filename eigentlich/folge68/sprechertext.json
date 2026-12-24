@@ -1,0 +1,19 @@
+{
+ "titel": "Das falsche Licht",
+ "zeilen": [
+  {"id":"h1","scene":0,"text":"Sie rennt um ihr Leben. In die falsche Richtung.","hold":0.4},
+  {"id":"a1","scene":1,"text":"Das ist echt. Ein Strand in Florida, mitten in der Nacht.","hold":0.35},
+  {"id":"a2","scene":1,"text":"Eine kleine Schildkröte schlüpft. Sie kennt nur eine Regel: Lauf zum Licht.","hold":0.35},
+  {"id":"b1","scene":2,"text":"Früher war das Hellste in der Nacht das Meer.","hold":0.35},
+  {"id":"b2","scene":2,"text":"Heute ist es ein Parkplatz.","hold":0.35},
+  {"id":"b3","scene":2,"text":"Zehn Meter. Sie gibt alles.","hold":0.35},
+  {"id":"b4","scene":2,"text":"Fünfzig Meter. Der Sand hört auf.","hold":0.35},
+  {"id":"b5","scene":2,"text":"Hundert Meter. Hinter ihr rauschen die Wellen. Immer leiser.","hold":0.7},
+  {"id":"c1","scene":3,"text":"Sie hat nichts falsch gemacht. Es hat nur so schön geleuchtet.","hold":0.5},
+  {"id":"d1","scene":4,"text":"Erst wolltest du die Beförderung. Dann das Auto. Dann die größere Wohnung.","hold":0.35},
+  {"id":"d2","scene":4,"text":"Jedes Mal hat es geleuchtet. Jedes Mal warst du kurz froh.","hold":0.35},
+  {"id":"d3","scene":4,"text":"Sonntagabend sitzt du im Auto vor deinem Haus. Und steigst nicht aus.","hold":0.6},
+  {"id":"e1","scene":5,"text":"Eigentlich hörst du das Meer noch.","hold":0.5},
+  {"id":"k1","scene":6,"text":"Wohin wolltest du, bevor es woanders geleuchtet hat?","hold":0.7}
+ ]
+}

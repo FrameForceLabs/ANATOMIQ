@@ -1,0 +1,33 @@
+// Folge 138 „Sieger im Kopf“. Aus skripte/138.txt gebaut (bau_folge.py), dort ändern.
+const FOLGE = {
+  anzeige: {}, ende: ['k1', 'ende', 1.6],
+  faden: { stellen: [[null, 0], [["a1", 0], 0.0, 0.05], [["b1", 6], 1.0, 0.6], [["b2", 0], 5.0, 0.6], [["b3", 0], 40.0, 0.6], [["b4", 9], 0.0, 0.6]], zeige: v => zaehler9(v, "% Sieg~e", "IM KOPF", 150, 270) },
+  schnitt: [
+    {"s": "b", "raum": "still", "ohne": 1, "kam": [[540, 960, 1.12], [540, 960, 1]], "c": {"r": "blau", "wer": "tom 420 auf hoch streng", "p": "regen ;  pokal 780 1100 1.2", "t4": ["h1", 4], "sagt": "440 So_nicht! @t4"}},
+    {"s": "b", "ab": ["a1", 0], "raum": "still", "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "blau", "wer": "jan 800 um laecheln hoch ;  tom 280 laecheln", "p": "schild 560 700 .7 Meine_Idee!", "zz": 1}},
+    {"s": "b", "ab": ["b1", 0], "raum": "still", "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "grau", "wer": "tom 540 auf hueft", "p": "tuer 540 1500 1.3 zu", "t7": ["b1", 7], "sagt": "~560 Das_war_MEINE! @t7", "zz": 1}},
+    {"s": "b", "ab": ["b2", 0], "raum": "strasse", "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "strasse", "p": "auto 540 1500 1.4 tom", "t3": ["b2", 3], "sagt": "480 Und_noch_was! @t3", "zz": 1}},
+    {"s": "bett", "ab": ["b3", 0], "raum": "nacht", "kam": [[540, 960, 1], [540, 980, 1.05]], "c": {"r": "nacht", "wer": "tom laecheln zu", "p": "pokal 660 620 .6 ;  pokal 800 580 .8 ;  pokal 940 620 .6", "zz": 1}},
+    {"s": "b", "ab": ["b4", 0], "raum": "still", "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "blau", "wer": "jan 820 um laecheln reicht haelt=karton ;  tom 280 ernst", "t9": ["b4", 9], "sagt": "320 Klar. @t9", "zz": 1}},
+    {"s": "b", "ab": ["d1", 0], "raum": "garten", "ohne": 1, "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "park", "wer": "opa 820 um laecheln ;  tom 280 laecheln", "p": "kiste 560 1540 .8 Grill", "t5": ["d1", 5], "sagt": "760 Wann_kommt/was_Richtiges? @t5"}},
+    {"s": "bett", "ab": ["d2", 0], "raum": "nacht", "ohne": 1, "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "nacht", "wer": "tom auf streng", "p": "teddy 940 1330 .8", "t6": ["d2", 6], "sagt": "420 Selber_doof! @t6"}},
+    {"s": "b", "ab": ["g1", 0], "raum": "nacht", "ohne": 1, "kam": [[540, 960, 1], [540, 980, 1.05]], "c": {"r": "nacht", "wer": "tom 420 traurig", "p": "pokal 780 1100 1.4", "begriff": "FANTASIESIEG", "tb": ["g1", 3]}},
+    {"s": "b", "ab": ["e1", 0], "raum": "still", "ohne": 1, "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "grau", "wer": "tom 420 ernst gesicht", "p": "spiegel 800 1560 1 ;  gesicht 800 1080 .95 tom laecheln"}},
+    {"s": "b", "ab": ["k1", 0], "raum": "still", "ohne": 1, "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "blau", "wer": "tom 300 ernst vor ;  jan 830 um ernst", "t6": ["k1", 6], "sagt": "330 Das_war/meine_Idee. @t6"}},
+  ],
+  klang: [
+    [["h1", 1], "tropfen", 0.5],
+    [["h1", 4], "plopp", 0.35],
+    [["b1", 7], "plopp", 0.35],
+    [["b2", 0], "rollen", 0.3],
+    [["b2", 3], "plopp", 0.35],
+    [["b3", 2], "zaehlen", 0.4],
+    [["b4", 9], "plopp", 0.35],
+    [["b4", 9], "abbruch", 0.4],
+    [["d1", 5], "plopp", 0.35],
+    [["d2", 6], "plopp", 0.35],
+    [["g1", 3], "stempel", 0.45],
+    [["k1", 6], "plopp", 0.35],
+    [["k1", "ende", 0.3], "herz", 0.8],
+  ],
+};

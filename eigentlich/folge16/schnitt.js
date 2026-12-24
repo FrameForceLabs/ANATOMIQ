@@ -1,0 +1,36 @@
+// Folge 16 „Die Stimme am Gleis“. faden = Jahreszahl; läuft nur, solange die Jahre vergehen.
+const jahr = v => zahl(Math.round(v), '', '#FFE27A', 170, 300);
+const FOLGE = {
+  anzeige: { 'Zweitausendsieben': '2007' }, ende: ['k1', 'ende', 1.7],
+  faden: { stellen: [[null, 2007], [['b3', 0], 2009, 1.6], [['b4', 0], 2012, 1.2], [['b7', 0], 2013, .4]], zeige: jahr },
+  beben: [[['b1', 0], 8], [['b4', 7], 18], [['b5', 5], 22], [['c2', 0], 8], [['c3', 3], 10]],
+  schnitt: [
+    { s: 'gleis', raum: 'kopf', ohne: 1, kam: [[540, 960, 1.0], [480, 940, 1.06]], c: { zug: ['h1', 0, -.9], tuer: ['h1', 4] } },
+    { ab: ['h1', 4], s: 'gleis', raum: 'kopf', ohne: 1, kam: [[380, 900, 1.25], [360, 880, 1.36]], c: { steht: 1, tuer: ['h1', 4] } },
+    { ab: ['a1', 0], s: 'gleis', raum: 'kopf', ohne: 1, kam: [[540, 960, 1.0], [520, 950, 1.04]], c: { steht: 1, tuer: 9, weg: ['a1', 1] } },
+    { ab: ['a2', 0], s: 'gleis', raum: 'kopf', ohne: 1, kam: [[540, 960, 1.0], [480, 930, 1.1]], c: { zug: ['a2', 0, -.3], tuer: ['a2', 3], weg: ['a2', 'ende', .1] } },
+    { ab: ['a3', 0], s: 'gleis', raum: 'still', ohne: 1, kam: [[600, 850, 1.14], [620, 830, 1.22]], c: { sagt: ['a3', 3] } },
+    { ab: ['a4', 0], s: 'gleis', raum: 'still', ohne: 1, kam: [[420, 900, 1.12], [400, 880, 1.2]], c: { sagt: ['a4', 0], er: ['a4', 'ende', -.5], geist: .2 } },
+    { ab: ['b1', 0], s: 'gleis', raum: 'still', ohne: 1, kam: [[540, 930, 1.04], [540, 920, 1.1]], c: { er: ['b1', 0], geist: .85 } },
+    { ab: ['b2', 0], s: 'gleis', raum: 'still', kam: [[540, 960, 1.0], [540, 960, 1.03]], c: { er: 9, erweg: ['b2', 1] } },
+    { ab: ['b3', 0], s: 'grab', raum: 'garten', ohne: 1, kam: [[540, 960, 1.0], [540, 960, 1.05]] },
+    { ab: ['b3', 4], s: 'gleis', raum: 'still', kam: [[540, 960, 1.0], [540, 960, 1.04]], c: { sagt: ['b3', 5], er: ['b3', 5], geist: .6 } },
+    { ab: ['b4', 0], s: 'gleis', raum: 'kopf', kam: [[540, 960, 1.0], [540, 960, 1.04]], c: { kalt: 1, zug: ['b4', 0], fremd: ['b4', 6] } },
+    { ab: ['b5', 0], s: 'gleis', raum: 'still', kam: [[540, 960, 1.0], [540, 960, 1.03]], c: { kalt: 1, fremd: 9, traurig: 1 } },
+    { ab: ['b6', 0], s: 'gleis', raum: 'still', ohne: 1, kam: [[540, 930, 1.05], [440, 900, 1.2]], c: { kalt: 1, traurig: 1, er: 9, geist: .6, erweg: ['b6', 1] } },
+    { ab: ['b7', 0], s: 'brief', raum: 'still', ohne: 1, kam: [[540, 960, 1.0], [560, 960, 1.08]], c: { schreibt: ['b7', 0] } },
+    { ab: ['b7', 4], s: 'archiv', raum: 'kopf', ohne: 1, kam: [[540, 900, 1.05], [580, 760, 1.3]], c: { los: ['b7', 4] } },
+    { ab: ['b8', 0], s: 'gleis', raum: 'kopf', kam: [[540, 960, 1.0], [540, 930, 1.06]], c: { sagt: ['b8', 4], er: ['b8', 4], geist: .85 } },
+    { ab: ['c1', 0], s: 'nachricht', raum: 'still', ohne: 1, kam: [[540, 960, 1.0], [530, 900, 1.1]] },
+    { ab: ['c2', 0], s: 'nachricht', raum: 'still', ohne: 1, kam: [[530, 860, 1.12], [520, 820, 1.2]], c: { spielt: ['c2', 0] } },
+    { ab: ['c3', 0], s: 'nachricht', raum: 'still', ohne: 1, kam: [[540, 940, 1.02], [540, 960, 1.06]], c: { spielt: 9, alt: ['c3', 1] } },
+    { ab: ['e1', 0], s: 'klein', raum: 'abend', ohne: 1, kam: [[540, 960, 1.0], [540, 960, 1.05]], c: { los: ['e1', 0] } },
+    { ab: ['k1', 0], s: 'gleis', raum: 'kopf', ohne: 1, kam: [[500, 930, 1.1], [540, 960, 1.0]], c: { frage: 1 } },
+  ],
+  klang: [
+    [['h1', 0], 'zug', .9], [['h1', 4], 'tuerauf', .6], [['a1', 1], 'zug', .7], [['a2', 0], 'bremse', .7], [['a2', 3], 'tuerauf', .8], [['a2', 'ende', .1], 'zug', .8], [['a3', 3], 'flackern', .6], [['a4', 0], 'nachricht', .4], [['a4', 6], 'plopp', .4],
+    [['b1', 'ende', .1], 'herz', .7], [['b2', 1], 'wisch', .5], [['b3', 1], 'vogel', .6], [['b3', 5], 'nachricht', .4], [['b4', 0], 'zug', .8], [['b4', 6], 'flackern', .9], [['b5', 5], 'schalter', 1], [['b5', 'ende', -.2], 'dunkel', .8], [['b6', 5], 'wisch', .5],
+    [['b7', 0], 'stift', .7], [['b7', 2], 'stift', .7], [['b7', 5], 'umblaettern', .8], [['b7', 'ende', -.2], 'plopp', .7], [['b8', 1], 'bremse', .5], [['b8', 4], 'nachricht', .5], [['b8', 'ende', .1], 'herz', .5],
+    [['c1', 0], 'vibkurz', .8], [['c2', 0], 'tippenkurz', .4], [['c2', 'ende', .1], 'plopp', .5], [['c3', 1], 'dunkel', .6], [['e1', 0], 'plopp', .5], [['e1', 4], 'plopp', .5], [['e1', 8], 'plopp', .5], [['k1', 0], 'zug', .5], [['k1', 'ende', .3], 'herz', .6],
+  ],
+};

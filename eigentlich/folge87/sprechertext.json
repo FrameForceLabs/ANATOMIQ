@@ -1,0 +1,18 @@
+{
+ "titel": "Der Vogel, der schrie",
+ "zeilen": [
+  {"id":"h1","scene":0,"text":"Jahrelang schreit dieser Vogel gegen Autos an. Dann wird es still.","hold":0.4},
+  {"id":"a1","scene":1,"text":"Das ist echt. San Francisco. Ein kleiner Vogel an der Straße.","hold":0.35},
+  {"id":"a2","scene":1,"text":"Autos. Laster. Hupen. Also singt er höher. Und lauter.","hold":0.35},
+  {"id":"b1","scene":2,"text":"Noch mehr Autos. Er singt noch lauter.","hold":0.35},
+  {"id":"b2","scene":2,"text":"Die anderen hören ihn trotzdem kaum.","hold":0.5},
+  {"id":"b3","scene":2,"text":"Dann kommt der Lockdown. Keine Autos. Stille.","hold":0.6},
+  {"id":"b4","scene":2,"text":"Und auf einmal singt der Vogel ganz leise.","hold":0.35},
+  {"id":"c1","scene":3,"text":"Man hört ihn jetzt doppelt so weit.","hold":0.5},
+  {"id":"d1","scene":4,"text":"Bei dir zu Hause wird viel geschrien. Also schreist du auch.","hold":0.35},
+  {"id":"d2","scene":4,"text":"Sonst hört dir ja keiner zu.","hold":0.35},
+  {"id":"d3","scene":4,"text":"Sie sagen: Warum bist du immer so aggressiv?","hold":0.5},
+  {"id":"e1","scene":5,"text":"Eigentlich bist du gar nicht laut. Es ist nur nie still.","hold":0.5},
+  {"id":"k1","scene":6,"text":"Bei wem musst du nicht schreien?","hold":0.7}
+ ]
+}

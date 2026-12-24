@@ -1,0 +1,31 @@
+// Folge 179 „Zehn Kündigungen“. Aus skripte/179.txt gebaut (bau_folge.py), dort ändern.
+const FOLGE = {
+  anzeige: {}, ende: ['k1', 'ende', 1.6],
+  faden: { stellen: [[null, 0], [["h1", 0], 10.0, 0.05], [["a1", 0], 1.0, 0.6], [["b1", 0], 3.0, 0.6], [["b2", 0], 6.0, 0.6], [["b3", 0], 10.0, 0.6]], zeige: v => zaehler9(v, "%. Kündigung", "", 125, 310) },
+  schnitt: [
+    {"s": "b", "raum": "nacht", "kam": [[540, 960, 1.12], [540, 960, 1]], "c": {"r": "nacht", "wer": "mira 280 ernst reicht n10", "p": "schublade 740 1560 1.6 ;  brief 640 1000 .8 ;  brief 760 960 .8 ;  brief 880 1000 .8", "zz": 1}},
+    {"s": "b", "ab": ["a1", 0], "raum": "still", "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "blau", "wer": "mira 330 ernst reicht haelt=tasse", "p": "tisch 760 1560 ;  zettel 760 1120 .9 Hiermit/kündige_ich", "zz": 1}},
+    {"s": "b", "ab": ["b1", 0], "raum": "still", "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "blau", "wer": "chef 800 um streng ;  mira 280 traurig reicht haelt=geld", "zz": 1}},
+    {"s": "b", "ab": ["b2", 0], "raum": "nacht", "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "nacht", "p": "auto 540 1500 1.4 mira ;  schild 540 640 .7 P_−2", "zz": 1}},
+    {"s": "b", "ab": ["b3", 0], "raum": "still", "kam": [[540, 960, 1], [540, 980, 1.05]], "c": {"r": "grau", "wer": "mira 300 sorge reicht haelt=brief", "p": "tuer 780 1500 1.1 zu ;  schild 780 720 .7 Chef", "zz": 1}},
+    {"s": "b", "ab": ["b4", 0], "raum": "still", "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "grau", "wer": "chef 800 um laecheln ;  mira 280 laecheln n8", "p": "tuer 1000 1500 1 offen ;  brief 200 1500 .6", "t9": ["b4", 9], "sagt": "300 Klar! @t9", "zz": 1}},
+    {"s": "b", "ab": ["d1", 0], "raum": "abend", "ohne": 1, "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "abend", "wer": "lea 280 ernst sitzt ;  ben 820 um ernst handy sitzt", "p": "sofa 540 1590 1.4"}},
+    {"s": "b", "ab": ["d2", 0], "raum": "wohnzimmer", "ohne": 1, "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "warm", "wer": "papa 760 um muede sitzt ;  kindmira 300 ernst", "t4": ["d2", 4], "sagt": "740 Sei_froh. @t4"}},
+    {"s": "b", "ab": ["g1", 0], "raum": "still", "ohne": 1, "kam": [[540, 960, 1], [540, 980, 1.05]], "c": {"r": "grau", "wer": "mira 420 sorge ruht", "p": "geld 780 1100 1.5", "begriff": "SICHERHEIT", "tb": ["g1", 0]}},
+    {"s": "b", "ab": ["e1", 0], "raum": "nacht", "ohne": 1, "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "nacht", "wer": "mira 330 traurig", "p": "spiegel 780 1560 1.1 ;  frage 780 1100 1.2"}},
+    {"s": "b", "ab": ["k1", 0], "raum": "wohnzimmer", "ohne": 1, "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "warm", "wer": "mira 280 ernst reicht haelt=brief", "p": "schublade 740 1560 1.5"}},
+  ],
+  klang: [
+    [["h1", 2], "papier", 0.5],
+    [["a1", 3], "stift", 0.5],
+    [["b2", "ende", 0], "stille", 0.5],
+    [["b3", 6], "herz", 0.8],
+    [["b4", 9], "plopp", 0.35],
+    [["b4", 9], "abbruch", 0.5],
+    [["d2", 4], "plopp", 0.35],
+    [["g1", 0], "stempel", 0.45],
+    [["g1", 7], "klirr", 0.4],
+    [["k1", 3], "papier", 0.5],
+    [["k1", "ende", 0.3], "herz", 0.8],
+  ],
+};

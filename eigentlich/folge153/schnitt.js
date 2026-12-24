@@ -1,0 +1,32 @@
+// Folge 153 „Der Lauteste“. Aus skripte/153.txt gebaut (bau_folge.py), dort ändern.
+const FOLGE = {
+  anzeige: {}, ende: ['k1', 'ende', 1.6],
+  faden: { stellen: [[null, 0], [["h1", 0], 0.0, 0.05], [["a1", 0], 1.0, 0.6], [["b1", 0], 10.0, 0.6], [["b2", 0], 50.0, 0.6], [["b4", 0], 100.0, 0.6]], zeige: v => zaehler9(v, "% Witz~e", "", 170, 310) },
+  schnitt: [
+    {"s": "b", "raum": "abend", "kam": [[540, 960, 1.12], [540, 960, 1]], "c": {"r": "abend", "wer": "tom 170 laecheln s.9 ;  jan 340 laecheln s.9 ;  ben 540 laecheln auf s.95 ;  mira 740 um laecheln s.9 ;  nina 920 um laecheln s.9", "t6": ["h1", 6], "sagt": "540 HAHAHA! @t6", "zz": 1}},
+    {"s": "b", "ab": ["a1", 0], "raum": "wohnzimmer", "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "warm", "wer": "ben 420 laecheln ;  tom 700 um laecheln vor ;  jan 880 um laecheln", "t5": ["a1", 5], "sagt": "700 Segelboot! @t5", "zz": 1}},
+    {"s": "b", "ab": ["b1", 0], "raum": "wohnzimmer", "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "warm", "wer": "ben 330 laecheln hoch ;  lea 800 um laecheln", "t10": ["b1", 10], "sagt": "340 Hi,_ich_bin/Segel! @t10", "zz": 1}},
+    {"s": "b", "ab": ["b2", 0], "raum": "abend", "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "abend", "wer": "ben 280 laecheln hueft ;  tom 700 um ernst ;  jan 880 um laecheln", "p": "lampe 540 420", "t6": ["b2", 6], "sagt": "300 Achtung,/Rückenwind! @t6", "zz": 1}},
+    {"s": "b", "ab": ["b3", 0], "raum": "still", "kam": [[540, 960, 1], [540, 980, 1.05]], "c": {"r": "blau", "wer": "ben 330 traurig gesicht", "p": "spiegel 780 1560 1.1 ;  gesicht 780 1080 1 ben laecheln", "zz": 1}},
+    {"s": "b", "ab": ["b4", 0], "raum": "nacht", "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "nacht", "p": "auto 540 1500 1.4 ben ;  regen", "zz": 1}},
+    {"s": "b", "ab": ["d1", 0], "raum": "abend", "ohne": 1, "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "abend", "wer": "anna 480 laecheln ;  sam 280 laecheln ;  nina 760 um laecheln ;  mira 920 um laecheln", "t7": ["d1", 7], "sagt": "500 Nicht_mal/kochen! @t7"}},
+    {"s": "b", "ab": ["d2", 0], "raum": "garten", "ohne": 1, "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "gruen", "wer": "kindtom 640 um laecheln ;  kindjan 820 um laecheln ;  kindben 300 traurig", "p": "ball 460 1600"}},
+    {"s": "b", "ab": ["g1", 0], "raum": "still", "ohne": 1, "kam": [[540, 960, 1], [540, 980, 1.05]], "c": {"r": "grau", "wer": "ben 420 traurig", "p": "muenzen 780 1560 1 6", "begriff": "ANPASSUNG", "tb": ["g1", 2]}},
+    {"s": "b", "ab": ["e1", 0], "raum": "nacht", "ohne": 1, "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "nacht", "wer": "ben 420 ernst ;  tom 780 um laecheln geist ;  nina 920 um laecheln geist"}},
+    {"s": "b", "ab": ["k1", 0], "raum": "abend", "ohne": 1, "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "abend", "t6": ["k1", 6], "wer": "ben 330 ernst ;  tom 760 um laecheln !t6 ;  tom 760 um sorge @t6", "p": "lampe 550 420"}},
+  ],
+  klang: [
+    [["h1", 6], "plopp", 0.35],
+    [["h1", "ende", 0], "stille", 0.5],
+    [["a1", 5], "plopp", 0.35],
+    [["b1", 10], "plopp", 0.35],
+    [["b2", 6], "plopp", 0.35],
+    [["b3", 2], "tropfen", 0.5],
+    [["b4", "ende", 0], "stille", 0.5],
+    [["d1", 7], "plopp", 0.35],
+    [["g1", 2], "stempel", 0.45],
+    [["g1", 4], "klirr", 0.5],
+    [["k1", 6], "stille", 0.5],
+    [["k1", "ende", 0.3], "herz", 0.8],
+  ],
+};

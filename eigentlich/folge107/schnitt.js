@@ -1,0 +1,30 @@
+// Folge 107 „Die offene Tür“. Aus skripte/107.txt gebaut (bau_folge.py), dort ändern.
+const FOLGE = {
+  anzeige: {}, ende: ['k1', 'ende', 1.6],
+  faden: { stellen: [[null, 0], [["h1", 0], 12.0, 0.05], [["a1", 0], 1.0, 0.6], [["b1", 0], 4.0, 0.6], [["b2", 0], 8.0, 0.6], [["b4", 0], 9.0, 0.6], [["b5", 0], 12.0, 0.6]], zeige: v => zaehler9(v, "% ×", "ICH KOMME", 170, 270) },
+  schnitt: [
+    {"s": "b", "raum": "wohnzimmer", "kam": [[540, 960, 1.12], [540, 960, 1]], "c": {"r": "warm", "wer": "lea 300 laecheln reicht", "p": "tuer 780 1500 1.05 offen ;  lampe 420 420", "zz": 1}},
+    {"s": "b", "ab": ["a1", 0], "raum": "wohnzimmer", "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "warm", "wer": "lea 280 ernst handy", "p": "tischlein 780 1560 ;  blume 780 1226 1.2 ;  blume 730 1226 .9", "zz": 1}},
+    {"s": "b", "ab": ["b1", 0], "raum": "abend", "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "abend", "wer": "lea 280 traurig sitzt ruht", "p": "tisch 640 1560 ;  stuhl 960 1560 ;  kuchen 640 1226 1.2 ;  wanduhr 760 600 1 9", "zz": 1}},
+    {"s": "b", "ab": ["b2", 0], "raum": "nacht", "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "nacht", "wer": "lea 270 ernst", "p": "tuer 780 1500 1.05 offen ;  geschenk 540 1560 1", "zz": 1}},
+    {"s": "b", "ab": ["b3", 0], "raum": "nacht", "kam": [[540, 960, 1], [540, 980, 1.05]], "c": {"r": "stadt", "wer": "lea 420 ernst vor", "p": "tuer 800 1500 1.05 zu ;  stern 640 960 .5", "zz": 1}},
+    {"s": "chat", "ab": ["b4", 0], "raum": "still", "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"name": "Paul", "unter": "online", "m0": "#Mitternacht", "t4": ["b4", 4], "m1": "Bald. Versprochen ❤️ @t4", "zz": 1}},
+    {"s": "b", "ab": ["b5", 0], "raum": "wohnzimmer", "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "warm", "wer": "lea 330 ernst reicht n16", "p": "karton 640 1560 ;  tuer 860 1500 1 spalt", "zz": 1}},
+    {"s": "b", "ab": ["d1", 0], "raum": "garten", "ohne": 1, "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "park", "wer": "kindlea 340 ernst ;  papa 820 um handy", "t4": ["d1", 4], "p": "wort 560 560 .7 nächste_Woche @t4 ;  ball 560 1580"}},
+    {"s": "chat", "ab": ["d2", 0], "raum": "still", "ohne": 1, "kam": [[540, 960, 1], [540, 980, 1.05]], "c": {"name": "Nina", "unter": "zuletzt heute", "m0": "#2022", "m1": ">Wir müssen uns mal wieder sehen!", "m2": "#2024", "m3": ">Wir müssen uns mal wieder sehen!", "m4": "#heute", "m5": ">Wir müssen uns mal wieder sehen!"}},
+    {"s": "b", "ab": ["g1", 0], "raum": "still", "ohne": 1, "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "grau", "wer": "tom 820 um laecheln sitzt handy ;  lea 220 traurig", "p": "wort 520 600 .6 bald_…", "begriff": "LEERE WORTE", "tb": ["g1", 0]}},
+    {"s": "b", "ab": ["e1", 0], "raum": "nacht", "ohne": 1, "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "nacht", "wer": "lea 270 traurig", "p": "tuer 780 1500 1.05 offen"}},
+    {"s": "b", "ab": ["k1", 0], "raum": "wohnzimmer", "ohne": 1, "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "warm", "wer": "lea 300 ernst vor", "t7": ["k1", 7], "p": "tuer 780 1500 1.05 spalt !t7 ;  tuer 780 1500 1.05 zu @t7"}},
+  ],
+  klang: [
+    [["a1", 7], "nachricht", 0.5],
+    [["b1", "ende", 0], "ticken", 0.5],
+    [["b2", 6], "boe", 0.5],
+    [["b3", "ende", 0], "klirr", 0.4],
+    [["b4", 4], "nachricht", 0.5],
+    [["b5", 3], "schrubben", 0.5],
+    [["g1", 0], "stempel", 0.45],
+    [["k1", 7], "tuerzu", 0.6],
+    [["k1", "ende", 0.3], "herz", 0.8],
+  ],
+};

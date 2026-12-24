@@ -1,0 +1,19 @@
+{
+ "titel": "Die Taube und der Knopf",
+ "zeilen": [
+  {"id":"h1","scene":0,"text":"Als das Futter immer kam, hörte sie auf. Als es nur manchmal kam, konnte sie nicht mehr aufhören.","hold":0.35},
+  {"id":"a1","scene":1,"text":"Eine Taube lernt: Knopf picken, Korn bekommen.","hold":0.25},
+  {"id":"a2","scene":1,"text":"Es klappt jedes Mal. Bald ist sie satt. Sie geht.","hold":0.35},
+  {"id":"b1","scene":2,"text":"Dann ändert jemand die Regel. Das Korn kommt nur noch zufällig.","hold":0.35},
+  {"id":"b2","scene":2,"text":"Sie pickt. Nichts. Sie pickt. Nichts.","hold":0.3},
+  {"id":"b3","scene":2,"text":"Sie pickt. Korn!","hold":0.35},
+  {"id":"b4","scene":2,"text":"Ab jetzt pickt sie weiter. Auch wenn lange nichts kommt.","hold":0.35},
+  {"id":"b5","scene":2,"text":"Vielleicht beim nächsten Mal. Vielleicht beim nächsten.","hold":0.7},
+  {"id":"d1","scene":3,"text":"Das heißt intermittierende Verstärkung. Nicht das Futter macht süchtig. Sondern das Vielleicht.","hold":0.4},
+  {"id":"c1","scene":4,"text":"Drei Tage ist er kalt. Dann schreibt er: Ich denk an dich.","hold":0.3},
+  {"id":"c2","scene":4,"text":"Als Kind war Papa manchmal lustig. Du wusstest nur nie, wann.","hold":0.3},
+  {"id":"c3","scene":4,"text":"Du ziehst am Handy nach unten. Noch einmal. Und noch einmal.","hold":0.45},
+  {"id":"e1","scene":5,"text":"Eigentlich wartest du gar nicht auf ihn.","hold":0.4},
+  {"id":"k1","scene":6,"text":"Oder nur auf den Moment, in dem er wieder lieb ist?","hold":0.5}
+ ]
+}

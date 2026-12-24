@@ -1,0 +1,45 @@
+# 104 | Zwei Teller | Zwei Teller | Resonace | 4
+S Sie kocht jeden Abend für zwei, obwohl sein Stuhl seit Monaten leer ist.
+W Sie weiß, dass er nicht kommt, und deckt trotzdem für ihn.
+F Sie hofft, dass er zurückkommt.
+V Der Kopf hat losgelassen, die Hände noch nicht.
+A Die Mutter, die für das ausgezogene Kind kocht. Die Nummer, die man noch wählt.
+E Ein Platz im eigenen Leben, der für jemanden freigehalten wird.
+Q erfunden
+55454 Kleine Jeden Abend deckt sie zwei Teller. Er wohnt längst woanders.
+44444 Zahl Zweihundert Abende. Zweihundert Teller, die keiner anrührt.
+43444 Falsch Sie kocht nicht aus Versehen für zwei.
+44343 Widerspruch Sie weiß, er kommt nicht. Sie deckt trotzdem.
+43444 Ertappt Du kaufst noch seinen Käse. Du magst ihn gar nicht.
+34434 Heimlich Sie wirft sein Essen weg, wenn keiner guckt.
+33443 Fremd Bist du drüber weg? Ja klar, sagt sie.
+44334 Zahl Tag zweihundert. Sein Essen ist wieder kalt.
+43343 Kleine Sie wäscht einen Teller, von dem niemand gegessen hat.
+33434 Widerspruch Der Stuhl ist leer. Sie rückt ihn gerade.
+Z Abend %||170
+h1 Jeden Abend deckt sie zwei Teller. Er wohnt längst woanders. ~.4 >> Warum deckt sie für ihn?
+= abend | mira 240 ernst reicht | lampe 600 440; tisch 620 1560; stuhl 960 1560 // teller 480 1226 1 voll; teller 780 1226 1 voll | | klirr@4:.4
+a1 Abend eins. Sie kocht aus Versehen zu viel. >> Nur aus Versehen?
+= warm | mira 240 ernst | lampe 600 440; tisch 620 1560; stuhl 960 1560 // teller 480 1226 1 voll; teller 780 1226 1 voll @4 | 260 Ups._Zu_viel.@6 | z=1
+b1 Abend dreißig. Sie kauft seinen Käse. Sie mag ihn nicht mal. >> Merkt sie es?
+= blau | mira 320 ernst reicht haelt=tasche | schild 760 1080 .8 sein/Käse @4 | ~400 Bäh.@8 | z=30
+b2 Abend hundert. Ihre Freundin fragt: Für wen ist der zweite Teller? >> Was sagt sie?
+= abend | mira 230 ernst; nina 880 um sorge | tisch 560 1560 // teller 430 1226 1 voll; teller 700 1226 1 voll | 800 Für_wen_ist/der_zweite?@4 | z=100
+b3 Sie sagt: Für mittags. Und isst ihn nie. ~.6 >> Warum lügt sie?
+= abend | mira 230 laecheln; nina 880 um sorge | tisch 560 1560 // teller 430 1226 1 voll; teller 700 1226 1 voll | 280 Für_mittags.@2 | z
+b4 Abend zweihundert. Sie rückt seinen Stuhl gerade. Ganz leise. >> Wo sitzt er heute?
+= nacht | mira 700 ernst reicht n14 | tisch 420 1560; stuhl 950 1560 // teller 300 1226 1 voll; teller 540 1226 1 voll | | z=200 knarren@3:.5
+b5 Er isst gerade woanders. Und lacht. ~.7 >> Weiß ihr Kopf das nicht?
+= warm | tom 260 laecheln sitzt reicht; lea 840 um laecheln sitzt reicht | lampe 550 440 #5A8AB8; tisch 550 1560 // teller 440 1226 .9 voll; teller 660 1226 .9 voll | | stille@e:.5
+d1 Mama kocht auch noch für vier. Du bist seit Jahren ausgezogen. >> Wo passiert das noch?
+= warm | mama 240 laecheln reicht | tisch 660 1560; bild 860 620 // teller 470 1226 .8 voll; teller 600 1226 .8 voll @3; teller 730 1226 .8 voll @4; teller 860 1226 .8 voll @5
+d2 Und dein Daumen findet seine Nummer noch im Schlaf. >> Was ist das?
+= bett nacht | mira ernst | handygross 780 600 .5 0171_…
+g1 Der Kopf hat losgelassen. Die Hände noch nicht. ~.5 >> Für wen koche ich dann?
+= abend | mira 240 traurig reicht | tisch 620 1560; stuhl 960 1560 // teller 480 1226 1 voll; teller 780 1226 1 voll | | begriff=LOSLASSEN@3
+e1 Eigentlich kochst du nicht für ihn. Du kochst gegen die Stille. ~.5 >> Und was, wenn ich es lasse?
+= nacht | mira 260 traurig sitzt | tisch 620 1560; stuhl 960 1560 // teller 480 1226 1 voll; teller 780 1226 1 voll
+k1 Wen könntest du auf diesen Stuhl einladen? ~.8 >> Wer würde kommen?
+= warm | mira 240 laecheln; nina 860 um laecheln sitzt >840@4 | lampe 560 440; tisch 550 1560 // teller 440 1226 .9 voll; teller 660 1226 .9 voll
+C Zwei Teller. Eine Person. Zweihundert Abende.
+C Der Kopf weiß es längst. Die Hände brauchen länger.\n\nWen könntest du auf diesen Stuhl einladen?\n\n#eigentlich #psychologie #loslassen #trennung #herzschmerz

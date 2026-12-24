@@ -1,0 +1,43 @@
+# 191 | Ab Montag | Ab Montag | Skins | 6
+S Ein Mann fängt jeden Montag ein neues Leben an, und irgendwann gibt es keinen Montag mehr.
+W Er hat zweitausend Mal angefangen und nie begonnen.
+F Er braucht nur den richtigen Moment.
+V Morgen ist ein Ort, an dem man nie ankommt.
+A Der Anruf beim Bruder. Das Baumhaus, das Papa versprochen hat.
+E Etwas, das man am Montag anfangen wollte.
+Q erfunden
+55454 Zahl Zweitausend Mal fing er am Montag ein neues Leben an. Heute ist Sonntag.
+44444 Kleine Die Laufschuhe sind neu. Die Sohlen bröseln.
+43444 Falsch Er hat nicht aufgegeben. Er hat nie angefangen.
+44343 Widerspruch Er hat große Pläne für morgen. Morgen auch.
+43444 Ertappt Noch heute. Ab morgen aber wirklich.
+34434 Heimlich Er streicht den Montag durch. Und malt einen neuen.
+33443 Fremd Was machst du eigentlich so? Ab Montag viel.
+44334 Zahl Achtunddreißig Jahre. Ein Tag fehlt immer.
+43343 Kleine Er stellt den Wecker auf sechs. Und wacht mit siebzig auf.
+33434 Widerspruch Montag kommt jede Woche. Er nie.
+Z %. Montag||160
+h1 Zweitausend Mal fing er am Montag ein neues Leben an. Heute ist Sonntag. ~.6 >> Und morgen?
+= abend | opa 330 ernst sitzt | kalender 780 700 1.7 So | | z=2000 ticken@9
+a1 Der erste Montag. Laufschuhe, neuer Kalender, kein Zucker. Er freut sich richtig. >> Wie lange?
+= warm | tom 330 laecheln hoch | schuh 780 1560 1.4; kalender 780 700 1.4 Mo; stern 940 1340 .5 | | z=1
+b1 Am Dienstag regnet es. Er sagt: Dann eben nächsten Montag. >> Und der?
+= grau | tom 330 ernst | fenster 780 660 1.2; schuh 780 1560 1.2; regen | ~340 Nächsten/Montag.@7 | z=2
+b2 Der hundertste. Die Schuhe sind noch neu. Der Kalender ist der dritte. ~.5 >> Was steht drin?
+= warm | tom 330 muede | schuh 780 1560 1.2; kalender 620 700 .62 Mo; kalender 780 700 .62 Mo; kalender 940 700 .62 Mo | | z=100
+b3 Der tausendste. Sein Bruder fragt nicht mehr. Er weiß die Antwort. ~.7 >> Welche Antwort?
+= abend | tom 280 laecheln; ben 820 um ernst | lampe 550 420 | 300 Ab_Montag!@2 | z=1000
+b4 Der zweitausendste. Er zieht die Schuhe an. Die Sohlen bröseln einfach weg. ~1 >> Wie alt ist er jetzt?
+= grau | opa 330 traurig tief n16 | schuh 740 1560 1.5; krumen9 760 1600 1 @8 | | z=2000 riss@8:.4 stille@e
+d1 Morgen sag ich ihr, dass ich sie liebe. Sie hat es von einem anderen gehört. >> Wann war das?
+= stadt | sam 280 traurig haelt=blume reicht; anna 700 geht laecheln; jan 880 geht laecheln | mond 840 480 .8
+d2 Papa hat ein Baumhaus versprochen. Nächsten Sommer. Du bist jetzt dreißig. ~.6 >> Steht der Baum noch?
+= herbst | nina 280 ernst | baum 760 1500 1.5; karton 540 1580 .8 Holz
+g1 Man nennt es Aufschieben. Morgen ist nur heute, mit Ausrede. ~.5 >> Welche nehme ich?
+= nacht | tom 420 muede | kalender 780 720 1.6 Mo | | begriff=AUFSCHIEBEN@3
+e1 Eigentlich gibt es gar keinen Montag. Es gibt nur jetzt. ~.7 >> Und wenn ich schlecht anfange?
+= grau | tom 420 ernst haengt | schuh 780 1560 1.3
+k1 Was fängst du seit Jahren am Montag an? ~.8 >> Geht auch heute Abend?
+= stadt | opa 420 laecheln geht | mond 830 480 .9; laterne 960 1500 | | schritt@2 schritt@5
+C Zweitausend Mal fing er am Montag ein neues Leben an. Heute ist Sonntag.
+C Morgen ist nur heute, mit Ausrede.\n\nWas fängst du seit Jahren am Montag an?\n\n#eigentlich #psychologie #aufschieben #montag #neuanfang

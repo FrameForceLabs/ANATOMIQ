@@ -1,0 +1,43 @@
+# 153 | Der Lauteste | Der Lauteste | two_faced | 5
+S Ein Junge lacht am lautesten, obwohl der Witz über ihn ist.
+W Er lacht mit, damit keiner merkt, dass er gemeint ist.
+F Er hat Humor.
+V Wer mitlacht, darf bleiben, aber er bezahlt dafür.
+A Der Spitzname im Freundeskreis. Die Freundin mit dem Spruch vor den anderen.
+E Ein Witz, über den man selbst mitgelacht hat.
+Q erfunden
+55454 Widerspruch Der Witz geht über ihn. Er lacht am lautesten.
+44444 Zahl Zwölf Jahre lachen. Einmal weinen. Im Auto.
+43444 Falsch Er hat keinen Humor. Er hat Angst.
+44343 Kleine Er lacht. Seine Hand macht unter dem Tisch eine Faust.
+43444 Ertappt Du hast den Spitznamen nie gemocht. Du hast ihn dir selbst vorgestellt.
+34434 Heimlich Auf dem Klo übt er sein Lachen.
+33443 Fremd Der versteht Spaß, sagen sie.
+44334 Zahl Fünf lachen. Einer davon nicht.
+43343 Kleine Er lacht eine halbe Sekunde zu früh.
+33434 Widerspruch Er macht den Witz selbst. Damit er weniger weh tut.
+Z % Witz~e||170
+h1 Der Witz geht über ihn. Er lacht am lautesten. ~.5 >> Warum lacht er?
+= abend | tom 170 laecheln s.9; jan 340 laecheln s.9; ben 540 laecheln auf s.95; mira 740 um laecheln s.9; nina 920 um laecheln s.9 | | 540 HAHAHA!@6 | z=0 stille@e
+a1 Der erste Witz ist über seine Ohren. Alle schauen ihn an. Er grinst. >> Tut es weh?
+= warm | ben 420 laecheln; tom 700 um laecheln vor; jan 880 um laecheln | | 700 Segelboot!@5 | z=1
+b1 Beim zehnten hat er einen Spitznamen. Er stellt sich selbst so vor. >> Wie heißt er?
+= warm | ben 330 laecheln hoch; lea 800 um laecheln | | 340 Hi,_ich_bin/Segel!@10 | z=10
+b2 Beim fünfzigsten macht er den Witz selbst. Bevor es ein anderer tut. ~.5 >> Ist das besser?
+= abend | ben 280 laecheln hueft; tom 700 um ernst; jan 880 um laecheln | lampe 540 420 | 300 Achtung,/Rückenwind!@6 | z=50
+b3 Auf dem Klo übt er sein Lachen vor dem Spiegel. ~.7 >> Wofür übt man lachen?
+= blau | ben 330 traurig gesicht | spiegel 780 1560 1.1; gesicht 780 1080 1 ben laecheln | | z tropfen@2
+b4 Im Auto lacht er noch kurz weiter. Dann nicht mehr. ~.8 >> Hat es jemand gemerkt?
+= nacht | | auto 540 1500 1.4 ben; regen | | z=100 stille@e
+d1 Vor Freunden sagt sie: Mein Freund kann nicht mal kochen. Alle lachen. Er auch. >> Und zu Hause?
+= abend | anna 480 laecheln; sam 280 laecheln; nina 760 um laecheln; mira 920 um laecheln | | 500 Nicht_mal/kochen!@7
+d2 In der Schule hieß es: Sei froh, dass du dabei sein darfst. >> Durfte er das?
+= gruen | kindtom 640 um laecheln; kindjan 820 um laecheln; kindben 300 traurig | ball 460 1600
+g1 Das ist Anpassung. Er bezahlt den Eintritt mit sich selbst. ~.5 >> Wie teuer ist das?
+= grau | ben 420 traurig | muenzen 780 1560 1 6 | | begriff=ANPASSUNG@2 klirr@4
+e1 Eigentlich lachst du nicht mit. Du lachst dich weg. ~.6 >> Und wenn ich einfach nicht lache?
+= nacht | ben 420 ernst; tom 780 um laecheln geist; nina 920 um laecheln geist
+k1 Bei welchem Witz hast du aufgehört zu lachen, nur innen? ~.8 >> Weiß der andere das?
+= abend | ben 330 ernst; tom 760 um laecheln !6; tom 760 um sorge @6 | lampe 550 420 | | stille@6
+C Der Witz geht über ihn. Er lacht am lautesten.
+C Wer mitlacht, darf bleiben. Aber er bezahlt dafür.\n\nBei welchem Witz hast du aufgehört zu lachen, nur innen?\n\n#eigentlich #psychologie #mobbing #freundeskreis #anpassung

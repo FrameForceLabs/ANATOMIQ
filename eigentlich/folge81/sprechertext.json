@@ -1,0 +1,18 @@
+{
+ "titel": "Der Baum in der Schale",
+ "zeilen": [
+  {"id":"h1","scene":0,"text":"Er könnte zwanzig Meter hoch werden. Er wird fünfzig Zentimeter.","hold":0.4},
+  {"id":"a1","scene":1,"text":"Das ist echt. Ein Bonsai ist kein kleiner Baum.","hold":0.35},
+  {"id":"a2","scene":1,"text":"Er ist ein ganz normaler Baum. In einer zu kleinen Schale.","hold":0.35},
+  {"id":"b1","scene":2,"text":"Zehn Zentimeter. Er streckt sich. Jemand schneidet ihn ab.","hold":0.35},
+  {"id":"b2","scene":2,"text":"Zwanzig. Er will raus. Jemand kürzt ihm die Wurzeln.","hold":0.35},
+  {"id":"b3","scene":2,"text":"Dreißig. Ein Draht biegt ihn so, wie es gefällt.","hold":0.35},
+  {"id":"b4","scene":2,"text":"Fünfzig. Jetzt bleibt er so. Alle sagen: Wie schön.","hold":0.5},
+  {"id":"c1","scene":3,"text":"Doch pflanzt man ihn in die Erde, wächst er weiter.","hold":0.5},
+  {"id":"d1","scene":4,"text":"Du warst ein lautes Kind. Sei nicht so laut.","hold":0.35},
+  {"id":"d2","scene":4,"text":"Du hast viel gefragt. Frag nicht so viel.","hold":0.35},
+  {"id":"d3","scene":4,"text":"Heute bist du vierzig und sagst: Ich bin halt ruhig.","hold":0.5},
+  {"id":"e1","scene":5,"text":"Eigentlich war nur die Schale zu klein.","hold":0.5},
+  {"id":"k1","scene":6,"text":"Wer hat dir gesagt, wie groß du werden darfst?","hold":0.7}
+ ]
+}

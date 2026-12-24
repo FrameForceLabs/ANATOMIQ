@@ -1,0 +1,14 @@
+{
+ "titel": "Der stärkste Mann",
+ "zeilen": [
+  {"id":"h0","scene":0,"text":"Das hast du nie gesagt.","hold":0.35},
+  {"id":"h1","scene":0,"text":"Er hat Klaviere getragen. Er bricht an einer Tüte Milch zusammen.","hold":0.6},
+  {"id":"b1","scene":1,"text":"Erst trägt er die Schulden vom Bruder. Dann den Streit der Eltern.","hold":0.35},
+  {"id":"b3","scene":1,"text":"Vierhundert Kilo. Alle sagen: Auf dich kann man sich verlassen.","hold":0.6},
+  {"id":"b4","scene":1,"text":"Dann reißt die Tüte. Es ist nur Milch. Und er steht nicht mehr auf.","hold":1.0},
+  {"id":"d2","scene":2,"text":"Mit acht hieß es: Jetzt musst du stark sein.","hold":0.6},
+  {"id":"e1","scene":3,"text":"Eigentlich warst du nie so stark. Du warst nur sehr leise.","hold":0.7},
+  {"id":"g1","scene":4,"text":"Das ist Unterdrückung. Der Körper redet, wenn der Mund es nicht tut.","hold":0.5},
+  {"id":"k1","scene":5,"text":"Bist du der, der alles trägt? Oder der, der nichts merkt?","hold":0.8}
+ ]
+}

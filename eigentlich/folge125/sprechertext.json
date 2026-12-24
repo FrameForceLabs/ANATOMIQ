@@ -1,0 +1,14 @@
+{
+ "titel": "Die Tankstelle",
+ "zeilen": [
+  {"id":"h0","scene":0,"text":"Das hast du nie gesagt.","hold":0.35},
+  {"id":"h1","scene":0,"text":"Elf Leute hat er nachts gerettet. Heute ruft er an. Keiner geht ran.","hold":0.5},
+  {"id":"a1","scene":1,"text":"Der Erste rief um zwei Uhr an. Liebeskummer. Ben fuhr sofort los.","hold":0.35},
+  {"id":"b2","scene":2,"text":"Alle sagten: Du bist der Einzige, den ich anrufen kann.","hold":0.35},
+  {"id":"b3","scene":2,"text":"Dann stirbt sein Vater. Er wählt die erste Nummer. Mailbox.","hold":0.6},
+  {"id":"b4","scene":2,"text":"Elf Nummern. Einer schreibt: Oje. Melde mich morgen!","hold":0.7},
+  {"id":"e1","scene":3,"text":"Eigentlich warst du nie allein. Du hast nur nie gesagt, dass du leer bist.","hold":0.5},
+  {"id":"g1","scene":4,"text":"Das ist einseitige Hilfe. Er war kein Freund. Er war eine Tankstelle.","hold":0.5},
+  {"id":"k1","scene":5,"text":"Bist du der, der immer losfährt? Oder schreibst du: Melde mich morgen?","hold":0.8}
+ ]
+}

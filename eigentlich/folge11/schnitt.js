@@ -1,0 +1,35 @@
+// Folge 11 „Zwei in einem Boot“. faden = Zahl der Eimer; im Alltag zählt er einfach weiter.
+const eimerzahl = (v, t, s) => s.z ? zahl(s.z, '', '#FFE27A', 170, 300) : zahl(Math.round(v).toLocaleString('de-DE'), Math.round(v) === 1 ? 'EIMER' : 'EIMER', '#FFE27A', 180, 300);
+const FOLGE = {
+  anzeige: {}, ende: ['k1', 'ende', 1.7],
+  faden: { stellen: [[null, 0], [['a2', 4], 1, .05], [['a2', 5], 2, .05], [['a2', 6], 3, .05], [['a3', 0], 12, 2], [['b1', 0], 100, .6], [['b2', 0], 260, 2.4], [['b3', 0], 1000, .6], [['b4', 0], 2600, 3], [['b5', 0], 4000, .7], [['d1', 0], 4001, .05], [['d1', 2], 4002, .05], [['d1', 5], 4003, .05], [['d4', 1], 4004, .05]], zeige: eimerzahl },
+  beben: [[['a2', 4], 8], [['a2', 5], 8], [['a2', 6], 8], [['b1', 0], 10], [['b3', 0], 12], [['b5', 5], 22], [['b6', 4], 26], [['b6', 5], 20], [['d1', 0], 12], [['d1', 2], 12], [['d1', 5], 14], [['d2', 'ende', -.4], 12], [['d4', 1], 24], [['e1', 6], 12]],
+  schnitt: [
+    { s: 'boot', raum: 'see', ohne: 1, kam: [[540, 960, 1.0], [540, 1080, 1.12]], c: { schoepft: 1 } },
+    { ab: ['h1', 5], s: 'boot', raum: 'see', ohne: 1, kam: [[380, 1250, 1.45], [360, 1240, 1.6]], c: { schoepft: 1 } },
+    { ab: ['a1', 0], s: 'boot', raum: 'see', ohne: 1, kam: [[300, 1280, 1.5], [260, 1320, 1.9]], c: { blicktLoch: 1, w: .12 } },
+    { ab: ['a2', 0], s: 'boot', raum: 'see', kam: [[420, 1180, 1.25], [400, 1180, 1.35]], c: { schoepft: 1, w: .15, tempo: 1.5 } },
+    { ab: ['a3', 0], s: 'boot', raum: 'see', kam: [[600, 1100, 1.1], [640, 1130, 1.25]], c: { schoepft: 1, w: .2, sagt: ['a3', 4] } },
+    { ab: ['b1', 0], s: 'boot', raum: 'see', kam: [[480, 1080, 1.1], [440, 1120, 1.2]], c: { schoepft: 1, tempo: 1.4 } },
+    { ab: ['b1', 2], s: 'haende', raum: 'still', kam: [[540, 1040, 1.05], [540, 1000, 1.2]] },
+    { ab: ['b2', 0], s: 'boot', raum: 'see', kam: [[560, 1040, 1.05], [520, 1060, 1.12]], c: { ermuedet: 1, zuIhm: 1, w: .4, fragt: ['b2', 0], nichts: ['b2', 4], drehtUm: 1 } },
+    { ab: ['b3', 0], s: 'boot', raum: 'see', kam: [[560, 1060, 1.08], [600, 1080, 1.15]], c: { schoepft: 1, ermuedet: 1, w: .5, tempo: 1.3, stress: ['b3', 1] } },
+    { ab: ['b4', 0], s: 'fuesse', raum: 'still', ohne: 1, kam: [[540, 960, 1.0], [540, 960, 1.04]] },
+    { ab: ['b5', 0], s: 'boot', raum: 'still', kam: [[420, 1200, 1.3], [440, 1220, 1.45]], c: { ermuedet: 1, zuIhm: 1, w: .5, stellt: ['b5', 1], steigt: ['b5', 5] } },
+    { ab: ['b6', 0], s: 'boot', raum: 'sturm', ohne: 1, kam: [[540, 1000, 1.0], [600, 1040, 1.12]], c: { luft: 'grau', ermuedet: 1, zuIhm: 1, w: 1.2, stellt: 9, sinkt: ['b6', 3], ruft: ['b6', 4] } },
+    { ab: ['c1', 0], s: 'boot', raum: 'see', z: 'Tag 1', kam: [[540, 1060, 1.1], [320, 1300, 1.6]], c: { luft: 'frueh', frueh: 1, w: .02, zuIhm: 1, keinEimer: 1, drehtUm: 1 } },
+    { ab: ['d1', 0], s: 'zuhause', raum: 'wohnzimmer', kam: [[540, 960, 1.0], [520, 1000, 1.08]], c: { n1: ['d1', 0], n2: ['d1', 2], n3: ['d1', 5] } },
+    { ab: ['d2', 0], s: 'zuhause', raum: 'wohnzimmer', kam: [[520, 960, 1.02], [460, 1010, 1.14]], c: { n1: 9, n2: 9, n3: 9 } },
+    { ab: ['d2', 4], s: 'rolle', raum: 'still', ohne: 1, kam: [[540, 960, 1.05], [560, 980, 1.25]], c: { fehlt: ['d2', 'ende', -.4] } },
+    { ab: ['d3', 0], s: 'zuhause', raum: 'wohnzimmer', ohne: 1, kam: [[600, 960, 1.0], [640, 950, 1.06]], c: { n1: 9, n2: 9, n3: 9, sagt: ['d3', 0] } },
+    { ab: ['d4', 0], s: 'zuhause', raum: 'still', kam: [[500, 890, 1.05], [460, 885, 1.12]], c: { n1: 9, n2: 9, n3: 9, vier: ['d4', 1] } },
+    { ab: ['e1', 0], s: 'boot', raum: 'see', ohne: 1, kam: [[540, 1080, 1.1], [380, 1230, 1.5]], c: { luft: 'nacht', ermuedet: 1, schoepft: 1, tempo: .6, w: .42, erSchlaeft: 1 } },
+    { ab: ['k1', 0], s: 'boot', raum: 'see', ohne: 1, kam: [[540, 1060, 1.12], [540, 960, 1.0]], c: { luft: 'abend', frage: 1, schoepft: 1, tempo: .8 } },
+  ],
+  klang: [
+    [['h1', 0], 'platsch', .6], [['h1', 5], 'giessen', .8], [['a1', 4], 'plopp', .7], [['a1', 6], 'giessen', .5], [['a2', 4], 'platsch', .8], [['a2', 5], 'platsch', .8], [['a2', 6], 'platsch', .8], [['a3', 1], 'vogel', .6], [['a3', 'ende', .1], 'platsch', .8],
+    [['b1', 0], 'platsch', .7], [['b1', 3], 'knarren', .6], [['b2', 0], 'plopp', .6], [['b2', 4], 'plopp', .5], [['b3', 0], 'platsch', .7], [['b3', 1], 'plopp', .6], [['b3', 'ende', .1], 'platsch', .8], [['b4', 5], 'schritt', .7], [['b4', 'ende', -.2], 'platsch', .7],
+    [['b5', 1], 'dunkel', .5], [['b5', 5], 'schlag', .9], [['b5', 'ende', .15], 'giessen', 1], [['b6', 3], 'boe', .8], [['b6', 4], 'platsch', 1.2], [['b6', 6], 'giessen', .8], [['c1', 0], 'vogel', .7], [['c1', 'ende', .1], 'tropfen', 1],
+    [['d1', 0], 'stempel', .7], [['d1', 2], 'stempel', .7], [['d1', 5], 'stempel', .8], [['d2', 'ende', -.4], 'plopp', .9], [['d3', 0], 'plopp', .6], [['d4', 1], 'sturz', .7], [['e1', 0], 'platsch', .6], [['e1', 5], 'tropfen', .9], [['k1', 0], 'platsch', .6], [['k1', 'ende', .3], 'giessen', .7],
+  ],
+};

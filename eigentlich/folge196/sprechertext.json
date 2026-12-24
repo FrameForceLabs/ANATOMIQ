@@ -1,0 +1,16 @@
+{
+ "titel": "Nur Samstage",
+ "zeilen": [
+  {"id":"h1","scene":0,"text":"Sie zählt nur Samstage. Die anderen Tage wirft sie weg.","hold":0.6},
+  {"id":"a1","scene":1,"text":"Montag. Sie sagt: Noch fünfmal schlafen. Und reißt ihn ab.","hold":0.35},
+  {"id":"b1","scene":2,"text":"Dienstag. Jemand bringt ihr einen Kaffee mit. Einfach so. Weg damit.","hold":0.5},
+  {"id":"b2","scene":2,"text":"Mittwoch. Abends ist der Himmel ganz rosa. Sie schaut auf die Uhr.","hold":0.35},
+  {"id":"b3","scene":2,"text":"Nach einem Jahr sind es zweihundertsechzig. Der Eimer ist voll.","hold":0.9},
+  {"id":"b4","scene":2,"text":"Und am Samstag? Da schläft sie. Sie ist so müde von der Woche.","hold":1.0},
+  {"id":"d1","scene":3,"text":"Ihr redet am Wochenende, sagt ihr. Es sind achtundvierzig Stunden für alles.","hold":0.35},
+  {"id":"d2","scene":3,"text":"Als Kind kanntest du die Wochentage nicht. Es war einfach immer heute.","hold":0.6},
+  {"id":"g1","scene":4,"text":"Das ist Leben im Wartezimmer. Und keiner ruft dich auf.","hold":0.6},
+  {"id":"e1","scene":5,"text":"Eigentlich ist der Dienstag genauso lang wie der Samstag.","hold":0.7},
+  {"id":"k1","scene":6,"text":"Was war heute schön, obwohl kein Samstag ist?","hold":0.8}
+ ]
+}

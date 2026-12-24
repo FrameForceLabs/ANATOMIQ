@@ -1,0 +1,15 @@
+{
+ "titel": "Betreff Dringend",
+ "zeilen": [
+  {"id":"h0","scene":0,"text":"Das hast du nie gesagt.","hold":0.35},
+  {"id":"h1","scene":0,"text":"Sein Sohn baut ihm eine Burg. Er sagt: Super. Ohne hochzuschauen.","hold":0.5},
+  {"id":"b1","scene":1,"text":"Mail vier. Betreff: Dringend. Es geht um die Kaffeemaschine.","hold":0.35},
+  {"id":"b3","scene":1,"text":"Dann kommt eine Welle. Die Burg ist weg.","hold":1.0},
+  {"id":"b4","scene":1,"text":"Er fragt: Baust du noch eine? Der Junge spielt schon am Handy.","hold":1.0},
+  {"id":"d1","scene":2,"text":"Sie erzählt von ihrem Tag. Er sagt: Mhm. Seit zwanzig Minuten.","hold":0.35},
+  {"id":"d2","scene":2,"text":"Du bist zum ersten Mal ohne Stützräder gefahren. Papa hat telefoniert.","hold":0.5},
+  {"id":"e1","scene":3,"text":"Eigentlich wollte er keine Burg. Er wollte, dass du schaust.","hold":0.6},
+  {"id":"g1","scene":4,"text":"Das nennt man Phubbing. Das Handy sitzt zwischen euch.","hold":0.5},
+  {"id":"k1","scene":5,"text":"Bist du der am Handy? Oder das Kind mit der Burg?","hold":0.8}
+ ]
+}

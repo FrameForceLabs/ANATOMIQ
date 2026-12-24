@@ -1,0 +1,40 @@
+# 163 | Der Kuss an der Tür | Der Kuss an der Tür | snowfall | 6
+T 35
+U Siehst du mich noch?
+O Ich merke alles | Ich warte darauf
+P A oder B? Was hat dein Partner zuletzt an dir nicht bemerkt?
+S Ein Paar küsst sich jeden Morgen, und eines Tages küsst sie aus Versehen die Luft.
+W Er war schon weg, und sie hat es nicht gemerkt.
+F Sie haben ein schönes Ritual.
+V Man hört auf zu sehen, was jeden Tag da ist.
+A Das neue Hemd, das keiner bemerkt. Das Kinderlied, das Papa nebenbei summte.
+E Etwas, das man jeden Tag tut und nicht mehr fühlt.
+Q erfunden; Habituation ist ein bekannter Begriff
+Z %. Kuss||170
+55454 Kleine Sie küsst ihn jeden Morgen an der Tür. Heute war er schon weg.
+44444 Zahl Viertausend Küsse. Der letzte ging in die Luft.
+43444 Falsch Sie lieben sich noch. Sie schauen nur nicht mehr hin.
+44343 Widerspruch Sie küssen sich jeden Tag. Und sehen sich nie.
+43444 Ertappt Welche Farbe hatte sein Hemd heute? Eben.
+34434 Heimlich Er hat seit Wochen einen Bart. Sie hat es auf einem Foto gesehen.
+33443 Fremd Ihr seid ja immer noch wie am ersten Tag!
+44334 Zahl Elf Jahre. Ein Kuss dauert jetzt null Sekunden.
+43343 Kleine Sie sagt: Tschüss, Schatz. Zum Garderobenständer.
+33434 Widerspruch Er steht vor ihr. Sie sucht ihre Schlüssel.
+h1 Sie küsst ihn jeden Morgen an der Tür. Heute war er schon weg. ~.6 >> Und wen hat sie geküsst?
+= warm | anna 420 zu reicht laecheln | tuer 800 1500 1.05 offen | | z=4000 stille@e
+a1 Der erste Kuss dauerte so lang, dass sie den Zug verpasst haben. >> Und der hundertste?
+= abend | anna 440 zu laecheln reicht; ben 640 um zu laecheln reicht | herz 540 600 1 | | z=1 herz@2 zug@9:.4
+b2 Beim tausendsten sucht sie nebenbei ihre Schlüssel. >> Merkt er es?
+= warm | anna 400 um ernst tief; ben 660 um laecheln | tuer 960 1500 1 spalt; schluessel 200 1500 .7 | | z=1000 metall@6
+b3 Er hat sich den Bart abrasiert. Vor drei Wochen. Sie sagt nichts. ~.7 >> Findet sie es hässlich?
+= blau | ben 780 um traurig gesicht; anna 280 ernst handy | tischlein 460 1560; tasse 460 1226 | ~760 Sag_was._Bitte.@9 | z=3000
+b4 Sie hat es nicht gesehen. Er hört auf zu warten und geht früher. ~.8 >> Wie sagt man das?
+= grau | ben 700 geht traurig | tuer 960 1500 1.05 offen | | z=3999 schritt@8 tuerzu@e
+e1 Eigentlich ist die Liebe nicht weg. Es hat nur keiner mehr hingeschaut. ~.6 >> Kann man wieder hinschauen?
+= abend | anna 280 auf; ben 800 um traurig | lampe 540 420
+g1 Das nennt man Habituation. Was immer da ist, sieht man nicht mehr. ~.5 >> Wen habe ich lange nicht gesehen?
+= nacht | anna 260 ernst handy; ben 800 um geist traurig | | | begriff=HABITUATION@3
+k1 Würdest du den Bart bemerken? Oder wartest du, dass sie es merkt? ~.8 >> Welche Seite bin ich?
+= warm | anna 360 laecheln; ben 720 um laecheln | fenster 540 620 .8
+C Sie küsst ihn jeden Morgen an der Tür. Heute war er schon weg.\nWas immer da ist, sieht man irgendwann nicht mehr.\n\nWürdest du den Bart bemerken? Oder wartest du, dass sie es merkt?\nSchreib A oder B:\nA: Ich merke alles\nB: Ich warte darauf\n\nSätze, die du nie gesagt hast, Teil 35. Folge für Teil 36.\n\n#eigentlich #psychologie #beziehung #alltag #liebe

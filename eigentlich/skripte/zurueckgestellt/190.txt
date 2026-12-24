@@ -1,0 +1,43 @@
+# 190 | Das zweite Leben | Das zweite Leben | Resonace | 1
+S Eine Frau ist im Kopf berühmt, verliebt und mutig, während ihre Nudeln verkochen.
+W Im Kopf hat sie alles, was sie draußen nie versucht.
+F Sie hat viel Fantasie.
+V Der Traum ist schön, weil dort keiner Nein sagt.
+A Der Mann aus der Bahn, den sie im Kopf geheiratet hat. Das Kind, das aus dem Fenster schaut.
+E Ein Leben, das man nur im Kopf lebt.
+Q erfunden
+55454 Widerspruch Sie hat ihn geheiratet. Zwei Kinder. Er sitzt ihr nur im Bus gegenüber.
+44444 Zahl Vier Stationen. Eine Hochzeit, zwei Kinder, ein Haus.
+43444 Falsch Sie träumt nicht zu viel. Sie traut sich zu wenig.
+44343 Kleine Die Nudeln sind Brei. Sie verbeugt sich gerade.
+43444 Ertappt Du hast das Interview schon gegeben. Unter der Dusche.
+34434 Heimlich Mit Kopfhörern ist sie jemand anders.
+33443 Fremd Wo bist du denn mit deinen Gedanken?
+44334 Zahl Drei Stunden am Tag. Tausend Stunden im Jahr. Weg.
+43343 Kleine Er steigt aus. Sie winkt nicht mal.
+33434 Widerspruch Im Kopf singt sie vor Tausenden. In echt summt sie.
+Z %. Station||170
+h1 Sie hat ihn geheiratet. Zwei Kinder. Er sitzt ihr nur im Bus gegenüber. ~.6 >> Weiß er das?
+= strasse | anna 280 laecheln sitzt; ben 800 um ernst handy sitzt | herz 420 620 .8 | | z=4 stille@e
+a1 Station eins. Er lächelt kurz. Sie sind jetzt zusammen. >> So schnell?
+= rosa | anna 440 laecheln reicht; ben 640 um laecheln reicht | herz 540 600 1 | | z=1 piep@1:.4
+b1 Station zwei. Die Hochzeit am See. Mama weint. >> Schön, oder?
+= see | anna 420 laecheln; ben 620 um laecheln; mama 900 um traenen laecheln | blume 520 1100 .8; sonne 840 480 .9 | | z=2 piep@1:.4
+b2 Station drei. Das Haus, der Hund, der erste Streit. Er entschuldigt sich zuerst. >> Natürlich, oder?
+= park | anna 280 laecheln; ben 480 um laecheln; kindben 640 laecheln | haus 880 1460 .9 | 480 Sorry,_Schatz.@9 | z=3 piep@1:.4
+b3 Station vier. Er steigt aus. Sie hat nicht mal Hallo gesagt. ~1 >> Warum nicht?
+= strasse | anna 280 traurig sitzt; ben 820 geht ernst | | | z=4 tuerzu@5 stille@e
+b4 Zu Hause kochen die Nudeln über. Sie gibt gerade ein Interview. ~.7 >> Wem?
+= warm | anna 330 laecheln hoch zu | tisch 760 1560; topf9 760 1226 1.2 | 340 Ach,_danke!@7 | z zisch@4
+d1 In deinem Kopf hast du ihm alles gesagt. Er wartet noch auf den ersten Satz. >> Wie fängt er an?
+= abend | sam 820 um sorge sitzt; lea 280 ernst sitzt | tisch 550 1560; kerze 550 1226 | ~300 …@7
+d2 In der Schule stand im Zeugnis: Sie träumt. Keiner fragte, wovon. ~.6 >> Oder wovor?
+= gruen | kindanna 420 laecheln | fenster 780 660 1.3; tisch 760 1560
+g1 Das ist Flucht in Tagträume. Da sagt nämlich keiner Nein. ~.5 >> Und hier draußen?
+= sterne | anna 420 laecheln zu | wolke 780 700 1.4; stern 860 560 .6 | | begriff=TAGTRÄUME@4
+e1 Eigentlich fehlt dir kein anderes Leben. Dir fehlt ein Hallo. ~.7 >> Wie schwer kann das sein?
+= strasse | anna 420 ernst haengt | sonne 830 480 .8
+k1 Was machst du im Kopf jeden Tag und draußen nie? ~.8 >> Morgen, Station eins?
+= strasse | anna 280 laecheln; ben 800 um laecheln | | 300 Hallo.@7 | herz@e:.5
+C Sie hat ihn geheiratet. Zwei Kinder. Er sitzt ihr nur im Bus gegenüber.
+C Im Kopf sagt keiner Nein.\n\nWas machst du im Kopf jeden Tag und draußen nie?\n\n#eigentlich #psychologie #tagträume #mut #verliebt

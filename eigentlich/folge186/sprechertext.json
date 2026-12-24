@@ -1,0 +1,14 @@
+{
+ "titel": "Der leise Teller",
+ "zeilen": [
+  {"id":"h0","scene":0,"text":"Das hast du nie gesagt.","hold":0.35},
+  {"id":"h1","scene":0,"text":"Wenn sie verletzt ist, stellt sie die Teller ganz leise hin.","hold":0.6},
+  {"id":"a1","scene":1,"text":"Früher hat sie geschrien. Hundert Wörter. Er sagte: Beruhig dich mal.","hold":0.35},
+  {"id":"b3","scene":2,"text":"Heute sagt sie: Passt. Und er denkt: Endlich ist sie nicht mehr so schwierig.","hold":1.0},
+  {"id":"b4","scene":2,"text":"Er hört nicht, wie leise sie die Haustür zumacht.","hold":1.0},
+  {"id":"d1","scene":3,"text":"Du schreibst: Ok. Mit Punkt. Und wartest, ob er es merkt.","hold":0.35},
+  {"id":"e1","scene":4,"text":"Eigentlich schweigst du nicht, weil nichts ist. Es ist zu viel.","hold":0.7},
+  {"id":"g1","scene":5,"text":"Das ist Schweigen als Schutz. Laut hat nie jemand zugehört.","hold":0.5},
+  {"id":"k1","scene":6,"text":"Bist du die, die leise wird? Oder der, der denkt: Endlich Ruhe?","hold":0.8}
+ ]
+}

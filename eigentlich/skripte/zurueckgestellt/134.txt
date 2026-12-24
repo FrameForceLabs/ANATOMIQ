@@ -1,0 +1,45 @@
+# 134 | Drei Uhr nachts | Drei Uhr nachts | Skins | 6
+S Ein Mann liegt um drei Uhr wach und löst Probleme, die es noch gar nicht gibt.
+W Er denkt die ganze Nacht und hat am Morgen keine Lösung.
+F Er ist verantwortungsvoll.
+V Grübeln fühlt sich an wie Arbeit, bringt aber nichts.
+A Die Beziehung, die er nachts beendet und morgens küsst. Der Junge, der die Rechnungen der Eltern hörte.
+E Die Sorge, die immer nachts kommt.
+Q erfunden
+55454 Zahl Um drei Uhr nachts löst er elf Probleme. Keins davon gibt es.
+44444 Kleine Er dreht das Kissen um. Die Sorgen auch.
+43444 Falsch Er denkt nicht nach. Er dreht Kreise.
+44343 Widerspruch Er war die ganze Nacht fleißig. Geschafft hat er nichts.
+43444 Ertappt Du rechnest aus, wie viel Schlaf noch bleibt. Wieder.
+34434 Heimlich Er googelt um vier Uhr: Kann man umsonst sterben?
+33443 Fremd Du siehst müde aus. Hast du viel zu tun?
+44334 Zahl Noch drei Stunden. Noch zwei. Noch eine.
+43343 Kleine Er steht auf und schaut in den Kühlschrank. Da ist auch keine Antwort.
+33434 Widerspruch Am Tag vergisst er alles. Nachts fällt ihm alles ein.
+Z %. Sorge||160
+h1 Um drei Uhr nachts löst er elf Probleme. Keins davon gibt es. ~.4 >> Warum tut er das?
+= bett nacht | sam ernst | uhr 760 560 03:00 | | ticken@2
+a1 Sorge eins: Morgen ist das Gespräch. Was, wenn er stottert? >> Und wenn nicht?
+= bett nacht | sam sorge | uhr 760 620 .8 03:04 | ~420 W_w_was?@6 | z=1
+b1 Sorge vier: Dann verliert er den Job. Und die Wohnung. >> Und dann?
+= stadt | sam 420 traurig sitzt | karton 720 1560 1.1; karton 720 1370 .9; koffer 900 1560 .8; regen | | z=4
+b2 Sorge sieben: Dann verlässt sie ihn. Verständlich. ~.5 >> Schläft sie nicht neben ihm?
+= nacht | sam 300 traurig; anna 780 geht ernst | koffer 640 1560 .8; tuer 960 1500 1 offen | | z=7 tuerzu@e
+b3 Sie schläft neben ihm. Sie lächelt sogar. ~.6 >> Weckt er sie?
+= bett nacht | anna laecheln zu | mond 800 700 .8 | | z
+b4 Sorge elf: Es ist fünf. Er schläft zu wenig. >> Kann man davon schlafen?
+= bett nacht | sam muede | uhr 760 620 .8 05:00; wort 760 760 .5 noch_1_Std. @6 | | z=11 ticken@3
+b5 Um sechs klingelt der Wecker. Vom Gespräch hat er nichts vorbereitet. ~.6 >> Was hat er die ganze Nacht gemacht?
+= bett grau | sam auf | uhr 760 620 1 06:00 | | z vibrieren@3:.7
+d1 Als Kind lag er so da und hörte Mama rechnen. >> Hat es geholfen?
+= bett nacht | sam ernst | tuer 860 1330 .8 spalt; wort 740 560 .6 …_fehlen/noch_200
+d2 Tagsüber fällt dir nichts davon ein. Komisch, oder? >> Wo sind die Sorgen dann?
+= park | lea 420 laecheln geht | baum 880 1480 1; sonne 800 480 .8
+g1 Das ist Grübeln. Es fühlt sich an wie Arbeit. Nur ohne Ergebnis. ~.5 >> Und wofür bin ich dann müde?
+= nacht | sam 420 muede ruht | wanduhr 780 720 1.5 4 | | begriff=GRÜBELN@2 ticken@4
+e1 Eigentlich bist du müde von einem Leben, das nie passiert ist. ~.5 >> Und das echte?
+= bett nacht | sam muede | mond 800 560 1
+k1 Welche Sorge von gestern Nacht weißt du heute noch? ~.8 >> Fällt mir eine ein?
+= warm | sam 420 laecheln haelt=tasse reicht | fenster 780 620 1 | | vogel@6
+C Um drei Uhr nachts löst er elf Probleme. Keins davon gibt es.
+C Grübeln fühlt sich an wie Arbeit. Nur ohne Ergebnis.\n\nWelche Sorge von gestern Nacht weißt du heute noch?\n\n#eigentlich #psychologie #grübeln #schlaflos #overthinking

@@ -1,0 +1,107 @@
+{
+ "titel": "Zwei in einem Boot",
+ "zeilen": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "text": "Zwei Menschen in einem Boot. Nur einer schöpft.",
+   "hold": 0.35
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "text": "Das Boot hat ein kleines Loch. Sie merkt es zuerst.",
+   "hold": 0.1
+  },
+  {
+   "id": "a2",
+   "scene": 1,
+   "text": "Sie nimmt den Eimer. Eins, zwei, drei.",
+   "hold": 0.1
+  },
+  {
+   "id": "a3",
+   "scene": 1,
+   "text": "Er schaut aufs Meer. „Schön ruhig heute“, sagt er.",
+   "hold": 0.4
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "text": "Hundert Eimer. Ihre Hände werden wund.",
+   "hold": 0.1
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "text": "„Ist etwas?“, fragt er. „Nein, nichts“, sagt sie.",
+   "hold": 0.35
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "text": "Tausend. „Du bist so gestresst“, sagt er. „Genieß doch mal.“",
+   "hold": 0.45
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "text": "Er ist kein schlechter Mensch. Seine Füße sind einfach trocken.",
+   "hold": 0.5
+  },
+  {
+   "id": "b5",
+   "scene": 2,
+   "text": "Viertausend. Sie stellt den Eimer hin.",
+   "hold": 0.8
+  },
+  {
+   "id": "b6",
+   "scene": 2,
+   "text": "Zehn Minuten später ruft er: „Wir sinken! Seit wann?“",
+   "hold": 0.3
+  },
+  {
+   "id": "c1",
+   "scene": 3,
+   "text": "Seit dem ersten Tag.",
+   "hold": 0.8
+  },
+  {
+   "id": "d1",
+   "scene": 4,
+   "text": "Zahnarzt anrufen. Geschenk für seine Mutter. Das Klopapier ist fast leer.",
+   "hold": 0.15
+  },
+  {
+   "id": "d2",
+   "scene": 4,
+   "text": "Diese Eimer sieht niemand. Man sieht nur, wenn einer fehlt.",
+   "hold": 0.35
+  },
+  {
+   "id": "d3",
+   "scene": 4,
+   "text": "„Du hättest doch nur etwas sagen müssen“, sagt er.",
+   "hold": 0.3
+  },
+  {
+   "id": "d4",
+   "scene": 4,
+   "text": "Auch das Sagen ist ein Eimer.",
+   "hold": 0.7
+  },
+  {
+   "id": "e1",
+   "scene": 5,
+   "text": "Eigentlich bist du müde, weil nur du nass wirst.",
+   "hold": 0.45
+  },
+  {
+   "id": "k1",
+   "scene": 7,
+   "text": "Wer schöpft bei euch? Und wer hat trockene Füße?"
+  }
+ ],
+ "aussprache": []
+}

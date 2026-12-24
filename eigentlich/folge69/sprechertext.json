@@ -1,0 +1,19 @@
+{
+ "titel": "Der Kreis der Ameisen",
+ "zeilen": [
+  {"id":"h1","scene":0,"text":"Tausende laufen im Kreis, bis sie tot sind. Keine bleibt stehen.","hold":0.4},
+  {"id":"a1","scene":1,"text":"Das ist echt. Wanderameisen sehen fast nichts.","hold":0.35},
+  {"id":"a2","scene":1,"text":"Jede folgt einfach dem Duft der Ameise vor ihr.","hold":0.35},
+  {"id":"b1","scene":2,"text":"Eine verliert die Spur und läuft einen Bogen.","hold":0.35},
+  {"id":"b2","scene":2,"text":"Zehn laufen hinterher. Dann hundert. Dann tausend.","hold":0.35},
+  {"id":"b3","scene":2,"text":"Runde eins. Die Erste läuft jetzt hinter der Letzten her.","hold":0.35},
+  {"id":"b4","scene":2,"text":"Runde zwei. Der Duft wird stärker. Also muss der Weg stimmen.","hold":0.35},
+  {"id":"b5","scene":2,"text":"Irgendwann zählt keiner mehr. Die Ersten fallen um.","hold":0.7},
+  {"id":"c1","scene":3,"text":"Die anderen laufen weiter. Vorne ist ja jemand.","hold":0.5},
+  {"id":"d1","scene":4,"text":"Um sechs bleiben alle noch im Büro. Also bleibst du auch.","hold":0.35},
+  {"id":"d2","scene":4,"text":"Dein Kollege antwortet um elf Uhr nachts. Also antwortest du auch.","hold":0.35},
+  {"id":"d3","scene":4,"text":"Du fragst ihn, warum. Er sagt: Weil du es machst.","hold":0.6},
+  {"id":"e1","scene":5,"text":"Eigentlich hat das nie jemand entschieden.","hold":0.5},
+  {"id":"k1","scene":6,"text":"Wem läufst du hinterher, der gerade dir hinterherläuft?","hold":0.7}
+ ]
+}

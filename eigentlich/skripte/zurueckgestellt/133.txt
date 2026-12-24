@@ -1,0 +1,43 @@
+# 133 | Der Schatten | Der Schatten | Resonace | 1
+S Eine Frau hört nachts ein Knacken und hat nach einer Minute ihr ganzes Leben verloren.
+W Es passiert nichts, und sie erlebt alles.
+F Sie ist einfach vorsichtig.
+V Das Unglück ist erfunden, der Körper glaubt es trotzdem.
+A Der ernste Blick des Freundes. Das Kind, das auf die Haustür wartete.
+E Eine Katastrophe, die man schon hundertmal gesehen hat und die nie kam.
+Q erfunden; Katastrophisieren ist Fachwort
+55454 Zahl Es knackt im Flur. Eine Minute später ist ihr halbes Leben vorbei.
+44444 Kleine Sie hält den Atem an. Der Schatten auch.
+43444 Falsch Da ist niemand. Das macht es nicht besser.
+44343 Widerspruch Nichts ist passiert. Sie hat alles gesehen.
+43444 Ertappt Er geht nicht ans Telefon. Du planst schon die Beerdigung.
+34434 Heimlich Sie hat dem Schatten schon einen Namen gegeben.
+33443 Fremd Du machst dir immer so viele Gedanken.
+44334 Zahl Drei Sekunden Geräusch. Drei Stunden Film.
+43343 Kleine Sie greift nach der Lampe. Nicht wegen dem Licht.
+33434 Widerspruch Die Heizung knackt. Sie schreibt ihr Testament.
+Z Sekunde %||150
+h1 Es knackt im Flur. Eine Minute später ist ihr halbes Leben vorbei. ~.4 >> Was war im Flur?
+= bett nacht | mira sorge | tuer 880 1330 .9 spalt; wort 760 420 .8 knack @1 | | knarren@1:.9
+a1 Sekunde eins. Da ist ein Schatten an der Wand. >> Ist da jemand?
+= nacht | jan 800 um schatten s1.15; mira 260 sorge gesicht | | | z=1 dunkel@4
+b1 Sekunde zehn. Ein Einbrecher. Bestimmt mit Messer. >> Und die Tür?
+= nacht | mira 260 sorge gesicht; jan 800 um schatten s1.15 vor | tuer 960 1500 1 offen | ~300 Ein_Messer!@5 | z=10
+b2 Sekunde dreißig. Hat sie abgeschlossen? Nein. Alles ihre Schuld. >> Und dann?
+= nacht | mira 330 sorge ernst | schluessel 780 900 1.2; frage 780 1120 .8 | ~340 Meine_Schuld!@6 | z=30 metall@4
+b3 Sekunde fünfzig. Die Zeitung schreibt über sie. Mit schlechtem Foto. ~.5 >> Wie endet es?
+= grau | mira 300 traurig | zettel 760 760 1.2 FRAU/VERMISST; foto 760 1120 1 mira | | z=50 papier@3
+b4 Sekunde sechzig. Sie macht das Licht an. Es war die Jacke. ~.7 >> Die Jacke?
+= warm | mira 260 auf reicht | stehlampe 540 1560 .9; schrank 860 1520 .8; pulli 860 1000 1.2 #2A2438 | | z=60 schalter@5
+d1 Ihr Freund guckt ernst beim Essen. Sie teilt schon die Möbel auf. >> Was hatte er?
+= abend | jan 280 ernst sitzt; mira 830 um sorge sitzt | tisch 550 1560; teller 550 1226 1.1 voll | ~760 Wer_kriegt/das_Sofa?@7
+d2 Er hatte Zahnweh. Als Kind hat sie genauso auf Papas Auto gewartet. >> Kam er immer?
+= nacht | kindmira 330 sorge ernst | nachtfenster 760 860 1.6 | | rollen@8:.3
+g1 Man nennt es Katastrophisieren. Der Kopf wählt immer das schlimmste Ende. ~.5 >> Warum nie das gute?
+= nacht | mira 420 sorge ernst | wolke 780 760 1.3 | | begriff=KATASTROPHISIEREN@3
+e1 Eigentlich ist nichts passiert. Aber dein Herz war jedes Mal dabei. ~.5 >> Wie oft noch?
+= bett nacht | mira muede | herz 760 600 1 | | herz@6
+k1 Welches Unglück hast du heute schon erlebt, das nie kam? ~.8 >> Wie viele waren es?
+= warm | mira 420 laecheln reicht haelt=pulli | fenster 780 620 .9
+C Es knackt im Flur. Eine Minute später ist im Kopf alles vorbei.
+C Es war die Jacke.\n\nWelches Unglück hast du heute schon erlebt, das nie kam?\n\n#eigentlich #psychologie #angst #kopfkino #overthinking

@@ -11,12 +11,14 @@ Inhaltliche Regel: wissenschaftliche Korrektheit vor Optik; erklären statt anle
 | `raas-video/anabolika`, `mitochondrien`, `blutwerte`, `leber`, `niere` | Folgen 2–6: Recherche (`recherche_*.md`), Szenen, Sprechertext, Timing, Übersichtsbilder |
 | `raas-video/kanal` | Kanal-Seite wie ein TikTok-Account (`index.html`, `videos.json`), Titelbilder (`c/`) und die 6 fertigen Videos (`v/*.mp4`, 720p) |
 | `raas-video/redaktion` | Redaktionsseite mit den Agenten (`index.html`) und deren Aufträge: Scout, Fakten, Skript (`*-prompt.md`), Produktion (`produktion-auftrag.md`), Doku `REDAKTION.md` |
-| `raas-video/werkstatt` | Werkzeuge der selbstständigen Kette: `stimme/` (Agent Stimme; `kanalstimme.wav/.json` = freigegebene KI-Stimme des Nutzers, `varianten/` = frühere Stimmen), `animation/` (Gerüst, Stil, Render), `mix/` (Musik, Effekte, Mischung, Größenbegrenzung), `comfy/` (ComfyUI-Anbindung, z. B. ACE-Step-Musik), `pruefer/` (Agent Prüfer: `pruefen.py` misst, `PRUEFER.md` leitet die Sichtprüfung an), `PRODUKTION.md` (Auftrag der Cloud-Produktion), `einrichten.sh` |
+| `raas-video/werkstatt` | Werkzeuge der selbstständigen Kette: `stimme/` (Agent Stimme; `kanalstimme.wav/.json` = freigegebene KI-Stimme des Nutzers für „Datenblatt Körper“, `eigentlich.wav/.json` = seine KI-Stimme für den Account Eigentlich, `varianten/` = frühere Stimmen), `animation/` (Gerüst, Stil, Render), `mix/` (Musik, Effekte, Mischung, Größenbegrenzung), `comfy/` (ComfyUI-Anbindung, z. B. ACE-Step-Musik), `pruefer/` (Agent Prüfer: `pruefen.py` misst, `PRUEFER.md` leitet die Sichtprüfung an), `PRODUKTION.md` (Auftrag der Cloud-Produktion), `einrichten.sh` |
 | `raas-video/produktion/kreatin` | Lokaler Ende-zu-Ende-Test der Kette (Stimme → Gerüst → Render → Mix) |
 | `raas-video/produktion/kreatin_kanalstimme` | Stimmtest der neuen Kanalstimme mit dem ganzen Kreatin-Text: Ergebnis in `STIMMTEST.md`, Zeitplan und Prüfbericht in `tts/` |
 | `raas-video/stimmproben` | Hörproben (MP3): frühere Stimmvarianten und unter `kanalstimme_neu/` die neue Kanalstimme |
 | `.claude/` | Projekt-Einstellungen für Claude Code: Graphify-Skill (`skills/graphify/`), Start-Hook für Cloud-Sitzungen (`hooks/session-start.sh`), `settings.json` |
 | `graphify-out/` | Wissensgraph des Projekts: `graph.json` und `GRAPH_REPORT.md` (siehe unten) |
+| `ACCOUNT.md`, `FORMAT_EIGENTLICH.md`, `IDEEN_START.md`, `IDEEN_GESCHICHTEN*.md` | Zweiter Account „Eigentlich“ (@eigentlich.gedacht): Identität, Regeln für Themen, Hook und Skript, Texte aller Folgen |
+| `eigentlich/` | Eigener Ablauf und Bildstil nur für den Account Eigentlich |
 | `CLAUDE.md` | Kurze Arbeitsanweisung für Claude-Sitzungen (zuerst den Graphen nutzen) |
 | `werkzeuge/` | Hilfsskripte aus der Entwicklung: `auftraege/` (Aufträge der geplanten Aufgaben und ihr Bauskript), `redaktion/` (Tests der Redaktionsseite `shot*.js`, Mocks, Prüf- und Patch-Skripte, frühere Auftragsfassungen), `stimme_klon/` (Stimm-Analyse, Klon-Tests und Mess-Skripte des Stimmtests), `voicestudio/` (VoiceStudio-Testskripte), `werkstatt_seite/` (Builder der Werkstatt-Seite) |
 

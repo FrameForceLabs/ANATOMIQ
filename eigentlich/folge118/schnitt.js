@@ -1,0 +1,32 @@
+// Folge 118 „Das stille Haus“. Aus skripte/118.txt gebaut (bau_folge.py), dort ändern.
+const FOLGE = {
+  anzeige: {}, ende: ['k1', 'ende', 1.6],
+  faden: { stellen: [[null, 0], [["b1", 0], 1.0, 0.05], [["b2", 0], 2.0, 0.6], [["b3", 0], 3.0, 0.6], [["b4", 0], 4.0, 0.6]], zeige: v => zaehler9(v, "Tag %", "OHNE EIN WORT", 160, 270) },
+  schnitt: [
+    {"s": "b", "raum": "abend", "ohne": 1, "kam": [[540, 960, 1.12], [540, 960, 1]], "c": {"r": "abend", "wer": "mama 850 um ernst ;  kindnina 270 ernst ;  kindsam 470 sorge", "p": "lampe 640 420 #7A8AA8 ;  fenster 260 600 .8 #2A3054"}},
+    {"s": "b", "ab": ["a1", 0], "raum": "wohnzimmer", "ohne": 1, "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "warm", "wer": "kindnina 290 sorge ernst ;  mama 830 um ernst", "p": "teller 560 1600 1.2 kaputt", "t5": ["a1", 5], "sagt": "800 Ist_nichts. @t5"}},
+    {"s": "b", "ab": ["b1", 0], "raum": "abend", "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "abend", "wer": "kindnina 260 sorge ernst ;  mama 860 um ernst reicht", "p": "tisch 560 1560", "vorn": "teller 640 1226 1 voll", "zz": 1}},
+    {"s": "b", "ab": ["b2", 0], "raum": "nacht", "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "nacht", "wer": "kindnina 340 traurig n16 tief", "p": "tuer 780 1500 1.05 zu ;  herz 620 1560 .6", "zz": 1}},
+    {"s": "b", "ab": ["b3", 0], "raum": "nacht", "kam": [[540, 960, 1], [540, 980, 1.05]], "c": {"r": "nacht", "p": "tuer 640 1500 1.05 zu ;  herzgrau 480 1560 .8", "zz": 1}},
+    {"s": "b", "ab": ["b4", 0], "raum": "wohnzimmer", "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "warm", "wer": "kindnina 260 laecheln ;  kindsam 440 laecheln ;  mama 880 um ernst", "p": "tisch 640 1560", "vorn": "teller 540 1226 .9 voll ;  teller 740 1226 .9 voll", "t8": ["b4", 8], "sagt": "820 Salz? @t8", "zz": 1}},
+    {"s": "chat", "ab": ["d1", 0], "raum": "still", "ohne": 1, "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"name": "Tim", "unter": "online", "m0": ">Alles gut bei uns?", "t6": ["d1", 6], "m1": "Ja. @t6"}},
+    {"s": "b", "ab": ["d2", 0], "raum": "still", "ohne": 1, "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "blau", "wer": "nina 280 sorge ernst ;  lea 820 geht ernst", "t6": ["d2", 6], "sagt": "~300 Was_hab/ich_gemacht? @t6"}},
+    {"s": "b", "ab": ["g1", 0], "raum": "still", "ohne": 1, "kam": [[540, 960, 1], [540, 980, 1.05]], "c": {"r": "grau", "wer": "nina 330 traurig ;  mama 800 geist", "begriff": "STILLE GEWALT", "tb": ["g1", 2]}},
+    {"s": "b", "ab": ["e1", 0], "raum": "nacht", "ohne": 1, "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "nacht", "wer": "nina 330 ernst", "p": "haus 760 1500 .9"}},
+    {"s": "b", "ab": ["k1", 0], "raum": "abend", "ohne": 1, "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "abend", "wer": "nina 280 ernst sitzt", "p": "stuhl 800 1560 1.1 ;  lampe 540 420"}},
+  ],
+  klang: [
+    [["h1", "ende", 0], "stille", 0.5],
+    [["a1", 1], "klirr", 0.7],
+    [["a1", 5], "plopp", 0.35],
+    [["b1", 9], "stein", 0.5],
+    [["b2", 8], "zettel", 0.5],
+    [["b3", 3], "stille", 0.5],
+    [["b4", 8], "plopp", 0.35],
+    [["b4", 9], "seufzer", 0.5],
+    [["d1", 6], "nachricht", 0.5],
+    [["d2", 6], "plopp", 0.35],
+    [["g1", 2], "stempel", 0.45],
+    [["k1", "ende", 0.3], "herz", 0.8],
+  ],
+};

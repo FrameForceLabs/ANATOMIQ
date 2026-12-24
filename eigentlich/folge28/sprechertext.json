@@ -1,0 +1,107 @@
+{
+ "titel": "Zwei Teller",
+ "zeilen": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "text": "Jeden Abend deckt sie für zwei. Sie lebt allein.",
+   "hold": 0.35
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "text": "Zwei Teller, zwei Gläser. Sein Stuhl bleibt frei.",
+   "hold": 0.2
+  },
+  {
+   "id": "a2",
+   "scene": 1,
+   "text": "Seit drei Jahren ist ihr Mann tot.",
+   "hold": 0.4
+  },
+  {
+   "id": "a3",
+   "scene": 1,
+   "text": "Die Tochter sagt: „Mama, das musst du lassen.“",
+   "hold": 0.25
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "text": "Sie nickt. Und stellt den zweiten Teller weg.",
+   "hold": 0.35
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "text": "Am nächsten Abend isst sie im Stehen.",
+   "hold": 0.25
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "text": "Nach einer Woche kocht sie gar nicht mehr.",
+   "hold": 0.4
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "text": "Die Tochter öffnet den Kühlschrank. Er ist leer.",
+   "hold": 0.5
+  },
+  {
+   "id": "b5",
+   "scene": 2,
+   "text": "Sie sagt nichts. Sie holt den Teller zurück.",
+   "hold": 0.25
+  },
+  {
+   "id": "b6",
+   "scene": 2,
+   "text": "Und dann setzt sie sich selbst davor.",
+   "hold": 0.7
+  },
+  {
+   "id": "b7",
+   "scene": 2,
+   "text": "„Erzähl mir von Papa.“",
+   "hold": 0.5
+  },
+  {
+   "id": "b8",
+   "scene": 2,
+   "text": "Sie reden bis Mitternacht. Der Topf ist leer.",
+   "hold": 0.4
+  },
+  {
+   "id": "c1",
+   "scene": 3,
+   "text": "Auch neben dir vermisst jemand einen Menschen.",
+   "hold": 0.2
+  },
+  {
+   "id": "c2",
+   "scene": 3,
+   "text": "Du sagst nichts. Du willst nicht daran rühren.",
+   "hold": 0.3
+  },
+  {
+   "id": "c3",
+   "scene": 3,
+   "text": "Dabei denkt er sowieso jeden Abend daran.",
+   "hold": 0.4
+  },
+  {
+   "id": "e1",
+   "scene": 4,
+   "text": "Der Teller war nie das Problem. Eigentlich fehlte nur jemand, der fragt.",
+   "hold": 0.35
+  },
+  {
+   "id": "k1",
+   "scene": 5,
+   "text": "Wer deckt bei dir noch für zwei?",
+   "hold": 0.5
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "titel": "Der leere Dienstag",
+ "zeilen": [
+  {"id":"h1","scene":0,"text":"Er wird vierzig. Er sucht einen einzigen Dienstag und findet keinen.","hold":0.6},
+  {"id":"a1","scene":1,"text":"Mit acht war ein Sommer endlos. Jeder Tag hatte einen Namen.","hold":0.35},
+  {"id":"b1","scene":2,"text":"Mit zwanzig ist es noch ein Jahr pro Jahr. Er weiß jede Party.","hold":0.35},
+  {"id":"b2","scene":2,"text":"Mit dreißig: aufstehen, Arbeit, Nudeln, Handy, Bett. Aufstehen, Arbeit, Nudeln.","hold":0.4},
+  {"id":"b3","scene":2,"text":"Er parkt vor der Firma. Er weiß nicht mehr, wie er hingekommen ist.","hold":0.8},
+  {"id":"b4","scene":2,"text":"Dann ist er vierzig. Und die Kerzen sind schon fast unten.","hold":1.0},
+  {"id":"d1","scene":3,"text":"Was habt ihr letzten Dienstag geredet? Du weißt es nicht. Sie schon.","hold":0.35},
+  {"id":"d2","scene":3,"text":"An den Frosch im Eimer erinnerst du dich noch genau. Das war ein Dienstag.","hold":0.6},
+  {"id":"g1","scene":4,"text":"Das ist Zeitblindheit. Was immer gleich ist, hebt der Kopf nicht auf.","hold":0.5},
+  {"id":"e1","scene":5,"text":"Eigentlich rennt die Zeit nicht. Sie hat nur nichts zum Anhalten.","hold":0.7},
+  {"id":"k1","scene":6,"text":"Woran wirst du dich von heute noch erinnern?","hold":0.8}
+ ]
+}

@@ -1,0 +1,40 @@
+# 154 | Das späte Lächeln | Das späte Lächeln | Skins_2 | 5
+T 16
+U Ich wünsche mir das auch.
+O Ich sage es ihr | Ich schicke Herzen
+P A oder B? Würdest du es wissen wollen, wenn du Lea wärst?
+S Eine Frau freut sich für ihre Freundin, aber ihr Lächeln kommt eine Sekunde zu spät.
+W Sie liebt ihre Freundin und kann ihr Glück kaum aushalten.
+F Sie ist eine schlechte Freundin.
+V Der Neid zeigt nur, was sie sich selbst verboten hat.
+A Der Kollege mit der Beförderung. Die Schwester mit der Eins.
+E Eine gute Nachricht von jemandem, bei der man kurz schlucken musste.
+Q erfunden; Krabbenkorb Mentalität ist eine verbreitete Redensart, nicht als Studie dargestellt
+Z % Sekunde~n|ZU SPÄT|140
+55454 Kleine Ihre beste Freundin ist schwanger. Ihr Lächeln kommt eine Sekunde zu spät.
+44444 Zahl Eine Sekunde. Mehr hat es nicht gebraucht.
+43444 Falsch Sie ist keine schlechte Freundin. Sie ist traurig.
+44343 Widerspruch Sie schreibt sieben Herzen. Und weint.
+43444 Ertappt Du hast dich gefreut. Nach dem Schlucken.
+34434 Heimlich Sie schaut sich das Bild noch mal an. Allein.
+33443 Fremd Freust du dich denn gar nicht?
+44334 Zahl Sieben Herzen getippt. Eins gebrochen.
+43343 Kleine Sie umarmt sie. Über ihre Schulter schaut sie ins Leere.
+33434 Widerspruch Je lauter alle jubeln, desto stiller wird sie.
+h1 Ihre beste Freundin ist schwanger. Ihr Lächeln kommt eine Sekunde zu spät. ~.5 >> Hat sie es gemerkt?
+= warm | lea 780 um laecheln brust; mira 300 ernst !9; mira 300 laecheln @9 | lampe 550 420 | 760 Ich_bin/schwanger!@2 | z=1 herz@1:.5 stille@5
+a1 Mira umarmt sie. Über Leas Schulter schaut sie ins Leere. >> Was sieht sie da?
+= abend | mira 440 traurig reicht; lea 620 um laecheln reicht | | | z=1
+b3 Nachts schreibt sie Lea sieben Herzen. Und legt das Handy weg. ~.6 >> Meint sie die Herzen?
+= chat Lea 💛,schwanger 🤰 | Ich bin so glücklich! @0; >❤️❤️❤️❤️❤️❤️❤️ @3 | | | z tippen@2 herz@5
+b4 Neben ihrem Bett liegt auch ein Test. Der dritte. Negativ. ~.9 >> Weiß Lea davon?
+= bett nacht | mira traenen | wort 760 640 .7 negativ @8 | | stille@e
+d2 Ihre Schwester hatte die Eins. Papa hat nur ein Blatt aufgehängt. ~.5 >> Und ihres?
+= warm | kindnina 760 um laecheln; papa 540 laecheln hoch; kindmira 240 traurig reicht haelt=zettel | zettel 700 700 .8 1
+e1 Eigentlich gönnst du es ihr. Du gönnst es dir nur auch. ~.6 >> Darf ich ihr das sagen?
+= warm | mira 420 ernst brust | fenster 800 640 .9
+g1 Das ist Neid. Er sagt nicht, dass du schlecht bist. Er sagt, was fehlt. ~.6 >> Was fehlt mir?
+= nacht | mira 420 traurig ruht | herzgrau 780 680 1.1 | | begriff=NEID@2
+k1 Sagst du es deiner Freundin? Oder schickst du wieder Herzen? ~.8 >> Welche Seite bin ich?
+= warm | mira 300 traenen; lea 780 um traurig reicht | lampe 550 420
+C Ihre beste Freundin ist schwanger. Ihr Lächeln kommt eine Sekunde zu spät.\nNeid sagt nicht, dass du schlecht bist. Er sagt, was dir fehlt.\n\nSagst du es deiner Freundin? Oder schickst du wieder Herzen?\nSchreib A oder B:\nA: Ich sage es ihr\nB: Ich schicke Herzen\n\nSätze, die du nie gesagt hast, Teil 16. Folge für Teil 17.\n\n#eigentlich #psychologie #neid #freundschaft #kinderwunsch

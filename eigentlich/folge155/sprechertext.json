@@ -1,0 +1,16 @@
+{
+ "titel": "An der Ampel",
+ "zeilen": [
+  {"id":"h1","scene":0,"text":"Zweiundsiebzig Raten für ein Auto. Für drei Sekunden an der Ampel.","hold":0.5},
+  {"id":"a1","scene":1,"text":"Rate eins. Es ist rot. Eine Frau schaut rüber. Er sitzt gerader.","hold":0.35},
+  {"id":"b1","scene":2,"text":"Sie schaut auf den Hund hinten im Fenster. Es ist nicht mal seiner.","hold":0.6},
+  {"id":"b2","scene":2,"text":"Rate dreißig. Die Uhr kommt dazu. Und Schuhe, in denen er nicht laufen kann.","hold":0.35},
+  {"id":"b3","scene":2,"text":"Rate fünfzig. Abends isst er Toast. Im Dunkeln. Mit Uhr.","hold":0.7},
+  {"id":"b4","scene":2,"text":"Rate zweiundsiebzig. Es ist rot. Die Frau schaut auf ihr Handy.","hold":0.8},
+  {"id":"d1","scene":3,"text":"Beim Date legt er die Uhr auf den Tisch. Sie fragt, was ihn glücklich macht.","hold":0.35},
+  {"id":"d2","scene":3,"text":"In der Schule hatte er die falschen Schuhe. Das hat er nie vergessen.","hold":0.5},
+  {"id":"g1","scene":4,"text":"Das ist Status. Du mietest Anerkennung. Der Vertrag läuft nie aus.","hold":0.5},
+  {"id":"e1","scene":5,"text":"Eigentlich besitzt du das Auto nicht. Die Blicke besitzen dich.","hold":0.6},
+  {"id":"k1","scene":6,"text":"Was würdest du noch kaufen, wenn es niemand sehen dürfte?","hold":0.8}
+ ]
+}

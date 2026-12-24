@@ -1,0 +1,137 @@
+{
+ "titel": "Die Python misst",
+ "zeilen": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "text": "Jede Nacht legt sich die Schlange neben sie. Kopf an Kopf.",
+   "hold": 0.35
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "text": "Früher passte sie in eine Hand.",
+   "hold": 0.1
+  },
+  {
+   "id": "a2",
+   "scene": 1,
+   "text": "Heute ist sie zwei Meter achtzig lang.",
+   "hold": 0.2
+  },
+  {
+   "id": "a3",
+   "scene": 1,
+   "text": "Seit drei Wochen frisst sie nichts mehr.",
+   "hold": 0.25
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "text": "„Sie ist einsam“, denkt die Frau und holt sie ins Bett.",
+   "hold": 0.15
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "text": "Nachts streckt sich die Schlange ganz gerade aus.",
+   "hold": 0.15
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "text": "Der Kopf an ihrem Kopf, der Schwanz an ihren Füßen.",
+   "hold": 0.25
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "text": "Die Frau lächelt und zieht sie noch näher.",
+   "hold": 0.4
+  },
+  {
+   "id": "c1",
+   "scene": 3,
+   "text": "Am Morgen erzählt sie es dem Tierarzt.",
+   "hold": 0.15
+  },
+  {
+   "id": "c2",
+   "scene": 3,
+   "text": "Er lächelt nicht. „Liegt sie dabei gerade?“, fragt er.",
+   "hold": 0.3
+  },
+  {
+   "id": "c3",
+   "scene": 3,
+   "text": "Sie nickt.",
+   "hold": 0.6
+  },
+  {
+   "id": "c4",
+   "scene": 3,
+   "text": "„Dann kuschelt sie nicht. Sie misst.“",
+   "hold": 0.7
+  },
+  {
+   "id": "c5",
+   "scene": 3,
+   "text": "„Ob Sie hineinpassen.“",
+   "hold": 1.1
+  },
+  {
+   "id": "c6",
+   "scene": 3,
+   "text": "Deshalb frisst sie nichts. Sie macht Platz.",
+   "hold": 0.6
+  },
+  {
+   "id": "d1",
+   "scene": 4,
+   "text": "Auch Menschen messen so.",
+   "hold": 0.2
+  },
+  {
+   "id": "d2",
+   "scene": 4,
+   "text": "Er schreibt dir jeden Abend und merkt sich alles.",
+   "hold": 0.1
+  },
+  {
+   "id": "d3",
+   "scene": 4,
+   "text": "Er fragt, wovor du Angst hast.",
+   "hold": 0.15
+  },
+  {
+   "id": "d4",
+   "scene": 4,
+   "text": "Dann sagt er, deine Freunde tun dir nicht gut.",
+   "hold": 0.25
+  },
+  {
+   "id": "d5",
+   "scene": 4,
+   "text": "Das heißt Grooming. Vertrauen aufbauen, um es auszunutzen.",
+   "hold": 0.3
+  },
+  {
+   "id": "e1",
+   "scene": 5,
+   "text": "Echte Nähe lässt dir Platz zum Bewegen.",
+   "hold": 0.3
+  },
+  {
+   "id": "e2",
+   "scene": 5,
+   "text": "Eigentlich hast du gemerkt, wie es enger wurde.",
+   "hold": 0.4
+  },
+  {
+   "id": "k1",
+   "scene": 7,
+   "text": "Wer kommt dir gerade so nah? Und wofür?"
+  }
+ ],
+ "aussprache": []
+}

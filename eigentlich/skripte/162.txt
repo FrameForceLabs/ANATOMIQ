@@ -1,0 +1,40 @@
+# 162 | Drei ruhige Tage | Drei ruhige Tage | two_faced | 4
+T 23
+U Die Ruhe macht mir Angst.
+O Ich halte Ruhe aus | Ich fange Streit an
+P A oder B? Langweilig oder sicher: Wie fühlt sich eine ruhige Beziehung für dich an?
+S Ein Mann hat endlich eine Frau, die nicht schreit, und nach drei Tagen sucht er Streit.
+W Ruhe macht ihm mehr Angst als Krach.
+F Mit ihr stimmt etwas nicht.
+V Er vermisst nicht den Schmerz, er vermisst das Bekannte.
+A Der Feierabend ohne Notfall. Der Junge, der bei Stille die Schritte zählte.
+E Das komische Gefühl, wenn alles gut ist.
+Q erfunden
+Z Tag %|OHNE STREIT|170
+55454 Widerspruch Sie hat ihn noch nie angeschrien. Nach drei Tagen hält er es nicht aus.
+44444 Zahl Drei Tage Ruhe. Sein Puls ist bei hundert.
+43444 Falsch Sie ist nicht langweilig. Er kennt nur Sturm.
+44343 Kleine Sie macht leise die Tür zu. Er zuckt.
+43444 Ertappt Es ist alles gut. Und genau das macht dich nervös.
+34434 Heimlich Er schaut nach, ob seine Ex online ist.
+33443 Fremd Ist was, fragt sie. Ganz normal.
+44334 Zahl Sechs Jahre Streit. Dann ein ruhiger Dienstag.
+43343 Kleine Sie bringt Suppe. Er sucht den Haken.
+33434 Widerspruch Endlich Frieden. Er sucht den Krieg.
+h1 Sie hat ihn noch nie angeschrien. Nach drei Tagen hält er es nicht aus. ~.5 >> Was hält er nicht aus?
+= abend | nina 280 laecheln sitzt; tom 820 um sorge sitzt gesicht | lampe 550 420; tisch 550 1560; kerze 550 1226 | | z=3 ticken@6
+b2 Tag drei. Es ist still. Er hört sein eigenes Herz. ~.8 >> Wovor hat er Angst?
+= nacht | tom 420 sorge brust sitzt | wanduhr 780 640 1.1 9 | | z=3 stille@4 herz@7:.8
+b3 Er fragt: Wer war der Typ gestern? Welcher Typ, fragt sie. ~.6 >> Gab es einen Typ?
+= nacht | tom 300 streng vor; nina 800 um ernst | | 320 Wer_war/der_Typ?@2 !8; 780 Welcher_Typ?@8 | z
+b4 Endlich streiten sie. Und er atmet zum ersten Mal wieder ruhig. ~.9 >> Warum beruhigt ihn das?
+= nacht | tom 300 muede brust; nina 800 um traurig | blitz 550 640 1 | | z=0@1 donner@2:.5
+d2 Als Kind war Stille zu Hause nie Ruhe. Stille hieß: Gleich kracht es. ~.5 >> Und er?
+= nacht | kindtom 330 sorge ruht; papa 860 um schatten s1.1 | | | krach@e:.7
+e1 Dir fehlt nicht der Streit. Eigentlich fehlt dir nur, was du kennst. ~.6 >> Und wenn ich einen Tag länger bleibe?
+= abend | nina 280 laecheln; tom 820 um ernst | lampe 550 420
+g1 Das ist Gewöhnung. Dein Körper verwechselt bekannt mit sicher. ~.6 >> Wie lernt er um?
+= grau | tom 420 sorge brust | herz 780 680 1.1; frage 780 940 .8 | | begriff=GEWÖHNUNG@2
+k1 Kannst du Ruhe aushalten? Oder fängst du dann Streit an? ~.8 >> Welche Seite bin ich?
+= abend | nina 280 laecheln sitzt; tom 820 um laecheln sitzt | lampe 550 420; tisch 550 1560; kerze 550 1226 |  | z=4@4
+C Sie hat ihn noch nie angeschrien. Nach drei Tagen hält er es nicht aus.\nDein Körper verwechselt bekannt mit sicher.\n\nKannst du Ruhe aushalten? Oder fängst du dann Streit an?\nSchreib A oder B:\nA: Ich halte Ruhe aus\nB: Ich fange Streit an\n\nSätze, die du nie gesagt hast, Teil 23. Folge für Teil 24.\n\n#eigentlich #psychologie #heilung #beziehung #kindheit

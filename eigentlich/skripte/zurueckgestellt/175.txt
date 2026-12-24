@@ -1,0 +1,43 @@
+# 175 | Das Namensschild | Das Namensschild | Resonace | 5
+S Eine Frau war zwanzig Jahre unersetzlich, bis nach vier Tagen ein neues Schild an der Tür hängt.
+W Sie dachte, ohne sie bricht alles zusammen, und keiner merkt es.
+F Ohne sie läuft hier nichts.
+V Die Stelle war wichtig, nicht der Mensch darin.
+A Der Geburtstag des Sohnes. Das Kind, das nur gelobt wurde, wenn es half.
+E Ein Ort, an dem man alles gibt und nur eine Nummer ist.
+Q erfunden
+55454 Zahl Zwanzig Jahre war sie unersetzlich. Nach vier Tagen hängt ein neues Schild.
+44444 Kleine Ihre Tasse steht noch in der Küche. Ein anderer trinkt daraus.
+43444 Falsch Sie war nicht unersetzlich. Sie war günstig.
+44343 Widerspruch Alle sagten: Ohne dich geht nichts. Es ging.
+43444 Ertappt Du bist krank. Und schreibst noch schnell eine Mail.
+34434 Heimlich Sie hat ihren Urlaub nie genommen. Hundertelf Tage.
+33443 Fremd Ach, wie hieß die noch mal?
+44334 Zahl Zwanzig Jahre. Vier Schrauben. Ein neues Schild.
+43343 Kleine Der Neue fragt, wem die Pflanze gehört.
+33434 Widerspruch Sie kannte jeden Namen. Keiner kennt ihren.
+Z Tag %|OHNE SIE|170
+h1 Zwanzig Jahre war sie unersetzlich. Nach vier Tagen hängt ein neues Schild. ~.6 >> Was ist mit ihr?
+= grau | jan 330 ernst vor | tuer 780 1500 1.1 zu; schild 780 780 .8 Neu | | z=4 metall@9
+a1 Alle sagen: Ohne dich läuft hier nichts. Also nimmt sie nie Urlaub. >> Wie viele Tage?
+= blau | chef 800 um laecheln reicht; mama 280 laecheln | laptop 550 1226 1; tischlein 550 1560 | 760 Ohne_dich/läuft_nichts!@2 | 
+b1 Dann liegt sie im Krankenhaus. Am ersten Tag kommen elf Nachrichten. >> Fragt einer, wie es ihr geht?
+= chat Büro,Team | Wo liegt die Liste? @6; Passwort vom Drucker?? @7; Wann bist du zurück? @9 | | | z=1 vibkurz@7 vibkurz@8
+b2 Am zweiten Tag sind es drei. Sie schaut ständig aufs Handy. >> Worauf wartet sie?
+= bett grau | mama ernst | handygross 780 760 .5 3/neu | | z=2
+b3 Am vierten Tag ist es still. Das Handy funktioniert. Sie hat es geprüft. ~.9 >> Und die Firma?
+= bett nacht | mama traurig | handygross 780 760 .5 0/neu | | z=4 stille@e
+b4 Im Büro fragt der Neue, wem die Pflanze gehört. Keiner weiß es genau. ~.8 >> Zwanzig Jahre?
+= blau | jan 280 ernst; chef 820 um ernst | tischlein 550 1560; pflanze 550 1226 .8 .6 | 300 Wem_gehört/die?@6 | z=9
+d1 Sie hat den achten Geburtstag ihres Sohnes verpasst. Wegen der Liste. >> Welche Liste war das?
+= abend | kindben 420 traurig sitzt | tisch 760 1560; kuchen 700 1226 1.2; stuhl 940 1560 .8
+d2 Als Kind hieß es: Du bist so eine große Hilfe. Und wenn du müde warst? >> Was hieß es dann?
+= warm | mama 800 um laecheln; kindnina 300 laecheln reicht haelt=eimer
+g1 Du bist ersetzbar. Nur deine Erschöpfung gehört dir allein. ~.5 >> Und wem bin ich nicht ersetzbar?
+= nacht | mama 420 muede traurig | stuhl 780 1560 1 | | begriff=ERSETZBAR@2
+e1 Eigentlich warst du nie unersetzlich im Büro. Du warst es zu Hause. ~.7 >> Weiß ich das?
+= abend | kindben 300 laecheln reicht; mama 780 um traenen reicht | lampe 550 420
+k1 Wer würde auch nach vier Jahren noch deinen Namen sagen? ~.8 >> Für wen war ich heute da?
+= warm | mama 420 laecheln | bild 780 660 1.6; foto 780 660 .9 ben | | herz@6:.5
+C Zwanzig Jahre war sie unersetzlich. Nach vier Tagen hängt ein neues Schild.
+C Im Büro bist du ersetzbar. Zu Hause nicht.\n\nWer würde auch nach vier Jahren noch deinen Namen sagen?\n\n#eigentlich #psychologie #arbeit #erschöpfung #familie

@@ -1,0 +1,40 @@
+# 186 | Der leise Teller | Der leise Teller | snowfall | 2
+T 6
+U Ich bin nicht okay.
+O Ich werde leise | Ich denke: endlich Ruhe
+P A oder B? Muss man merken, wenn jemand leise wird, oder muss sie es sagen?
+S Je mehr sie verletzt ist, desto leiser räumt sie die Spülmaschine aus.
+W Er denkt, es ist alles in Ordnung, weil es so ruhig ist.
+F Sie ist nicht mehr sauer.
+V Ihre Stille ist der lauteste Satz, den sie hat.
+A Das kurze Ok im Chat. Das Kind, das zum Weinen in den Schrank ging.
+E Ein Schweigen, das keiner als Schmerz erkannt hat.
+Q erfunden
+Z % Wort~e|PRO STREIT|150
+55454 Kleine Wenn sie verletzt ist, stellt sie die Teller ganz leise hin.
+44444 Zahl Früher waren es hundert Wörter. Heute eins: Passt.
+43444 Falsch Sie ist nicht ruhig. Sie ist voll.
+44343 Widerspruch Je mehr es weh tut, desto leiser wird sie.
+43444 Ertappt Du hast Ok geschrieben. Mit Punkt.
+34434 Heimlich Sie lässt den Wasserhahn laufen. Dann weint sie.
+33443 Fremd Schön, dass wir nicht mehr streiten.
+44334 Zahl Ein Teller. Kein Geräusch. Drei Jahre.
+43343 Kleine Sie schließt die Tür so leise, dass er es nicht merkt.
+33434 Widerspruch Er freut sich über die Ruhe. Sie packt.
+h1 Wenn sie verletzt ist, stellt sie die Teller ganz leise hin. ~.6 >> Warum leise?
+= nacht | lea 330 traurig reicht haelt=teller | tisch 760 1560; teller 760 1226 1 | | stille@4
+a1 Früher hat sie geschrien. Hundert Wörter. Er sagte: Beruhig dich mal. >> Hat sie?
+= abend | lea 280 streng auf vor; tom 820 um ernst | blitz 550 620 .9 | 780 Beruhig/dich_mal.@7 | z=100
+b3 Heute sagt sie: Passt. Und er denkt: Endlich ist sie nicht mehr so schwierig. ~1 >> Passt es?
+= abend | lea 280 muede; tom 820 um laecheln sitzt | tisch 550 1560 | 300 Passt.@3; ~780 Endlich.@6 | z=1 stille@e
+b4 Er hört nicht, wie leise sie die Haustür zumacht. ~1 >> Geht sie?
+= nacht | tom 820 um laecheln sitzt; lea 260 um geht traurig s.95 | tuer 90 1500 1 offen; koffer 420 1560 .9 | | z=0@6 tuerzu@e:.15
+d1 Du schreibst: Ok. Mit Punkt. Und wartest, ob er es merkt. >> Merkt er es?
+= chat Ben ❤️,online | Bist du sauer? @0; >Ok. @2; Super, dann bis morgen 😊 @8
+e1 Eigentlich schweigst du nicht, weil nichts ist. Es ist zu viel. ~.7 >> Wo fange ich an?
+= nacht | lea 420 traurig ruht | mond 820 520 .9
+g1 Das ist Schweigen als Schutz. Laut hat nie jemand zugehört. ~.5 >> Und leise?
+= grau | lea 420 traurig gesicht | teller 780 1100 1.3 | | begriff=SCHWEIGEN@2
+k1 Bist du die, die leise wird? Oder der, der denkt: Endlich Ruhe? ~.8 >> Welche Seite bin ich?
+= abend | nina 280 sorge reicht; lea 800 um traurig | lampe 550 420
+C Wenn sie verletzt ist, stellt sie die Teller ganz leise hin.\nLaut hat nie jemand zugehört.\n\nBist du die, die leise wird? Oder der, der denkt: Endlich Ruhe?\nSchreib A oder B:\nA: Ich werde leise\nB: Ich denke: endlich Ruhe\n\nSätze, die du nie gesagt hast, Teil 6. Folge für Teil 7.\n\n#eigentlich #psychologie #schweigen #beziehung #gefühle

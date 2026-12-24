@@ -1,0 +1,18 @@
+{
+ "titel": "Die Gans und der Gummistiefel",
+ "zeilen": [
+  {"id":"h1","scene":0,"text":"Diese kleine Gans liebt einen Gummistiefel. Sie hält ihn für ihre Mama.","hold":0.4},
+  {"id":"a1","scene":1,"text":"Das ist echt. Eine Gans schlüpft. Keine Mutter ist da.","hold":0.35},
+  {"id":"a2","scene":1,"text":"Stunde eins. Sie schaut sich um. Was bewegt sich hier?","hold":0.35},
+  {"id":"b1","scene":2,"text":"Ein Forscher geht vorbei. In Gummistiefeln.","hold":0.35},
+  {"id":"b2","scene":2,"text":"Stunde dreizehn. Jetzt steht es fest: Das ist Mama.","hold":0.5},
+  {"id":"b3","scene":2,"text":"Sie läuft den Stiefeln hinterher. Durch Regen. Durch Matsch.","hold":0.35},
+  {"id":"b4","scene":2,"text":"Neben ihr watschelt eine echte Gans. Sie will zu den Stiefeln.","hold":0.35},
+  {"id":"c1","scene":3,"text":"Die Stiefel haben sie nie geliebt. Sie waren nur zuerst da.","hold":0.6},
+  {"id":"d1","scene":4,"text":"Dein erster Freund hat sich oft tagelang nicht gemeldet.","hold":0.35},
+  {"id":"d2","scene":4,"text":"Wenn er wiederkam, hat dein Herz geklopft.","hold":0.35},
+  {"id":"d3","scene":4,"text":"Heute ist einer einfach nett. Und du sagst: Da fehlt was.","hold":0.5},
+  {"id":"e1","scene":5,"text":"Eigentlich fehlt da nichts. Du bist nur an Stiefel gewöhnt.","hold":0.6},
+  {"id":"k1","scene":6,"text":"Wer war bei dir zuerst da?","hold":0.7}
+ ]
+}

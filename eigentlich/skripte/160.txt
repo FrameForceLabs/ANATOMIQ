@@ -1,0 +1,40 @@
+# 160 | Zwei Leitern | Zwei Leitern | Skins_2 | 5
+T 36
+U Freust du dich für mich?
+O Ich halte die Leiter | Ich ziehe leise
+P A oder B? Meint sie es gut, oder hat sie Angst um sich selbst?
+S Zwei Menschen haben jeder eine Leiter, und eine hält die andere fest, statt selbst zu steigen.
+W Ihre eigene Leiter steht leer daneben.
+F Sie macht sich Sorgen um ihn.
+V Sie zieht ihn nicht runter aus Bosheit, sondern aus Angst, allein unten zu bleiben.
+A Der Freund, der abnehmen will und Kuchen bekommt. Die Mutter, die sagt: Bleib doch hier.
+E Ein Satz, der einen Traum leise gebremst hat.
+Q erfunden, Gleichnis
+Z %. Stufe||170
+55454 Widerspruch Ihre Leiter steht leer daneben. Sie hält lieber seine fest.
+44444 Zahl Zehn Stufen hat er vor. Sieben Sätze braucht sie.
+43444 Falsch Sie hat keine Angst um ihn. Sie hat Angst um sich.
+44343 Kleine Sie sagt es ganz lieb. Er steigt eine Stufe runter.
+43444 Ertappt Du hast gesagt: Überleg es dir gut. Du meintest: Bleib.
+34434 Heimlich Nachts stellt sie einen Fuß auf ihre Leiter. Und nimmt ihn weg.
+33443 Fremd Ich mein’s ja nur gut, sagt sie.
+44334 Zahl Ein Witz. Eine Stufe. Ein Zweifel. Noch eine.
+43343 Kleine Sie hält die Leiter. Er denkt, sie hilft.
+33434 Widerspruch Sie freut sich, dass er wieder unten ist.
+h1 Ihre Leiter steht leer daneben. Sie hält lieber seine fest. ~.5 >> Hilft sie ihm?
+= grau | sam 700 ernst y1250 s.85; lea 420 ernst reicht | leiter 760 1560 1.1; leiter 170 1560 1.1 | | z=5 knarren@e:.4
+a1 Er will hoch. Eigene Firma. Sie sagt: Ganz schön hoch, oder? >> Meint sie die Leiter?
+= grau | sam 700 laecheln y1230 s.85; lea 380 ernst reicht | leiter 760 1560 1.1 | 380 Ganz_schön/hoch,_oder?@7 | z=6
+b1 Sie macht einen Witz über seinen Namen auf dem Schild. Er lacht. Stufe vier. >> Warum geht er runter?
+= grau | sam 700 ernst y1320 s.85; lea 380 laecheln reicht | leiter 760 1560 1.1 | 380 Klingt_wie/ein_Imbiss.@2 | z=4 schritt@12
+b2 Sie erzählt von einem Cousin, der pleite ging. Nur so. Stufe zwei. ~.5 >> Gibt es den Cousin?
+= grau | sam 700 sorge y1430 s.85; lea 380 sorge reicht | leiter 760 1560 1.1 | 380 Nur_so.@8 | z=2 schritt@11
+b3 Er steht wieder unten. Sie umarmt ihn. Sie ist erleichtert. ~.8 >> Worüber?
+= abend | sam 600 um traurig; lea 420 laecheln reicht | leiter 880 1560 1.1 | | z=0@3 schritt@2 stille@e
+e1 Eigentlich hält sie dich nicht fest. Sie hält sich an dir fest. ~.6 >> Und wenn wir beide steigen?
+= grau | lea 400 traurig reicht; sam 560 um traurig | leiter 880 1560 1.1; leiter 150 1560 1.1
+g1 Das ist Neid als Bremse. Er kommt als Sorge verkleidet. ~.5 >> Wie erkenne ich ihn?
+= nacht | lea 420 laecheln reicht; sam 780 um traurig | | | begriff=NEID_ALS_BREMSE@2 bremse@4:.4
+k1 Hältst du seine Leiter? Oder ziehst du ihn leise runter? ~.8 >> Welche Seite bin ich?
+= warm | sam 700 laecheln y1180 s.85; lea 230 laecheln y1330 s.85 | leiter 760 1560 1.1; leiter 290 1560 1.1 |  | schritt@4
+C Ihre Leiter steht leer daneben. Sie hält lieber seine fest.\nNeid kommt oft als Sorge verkleidet.\n\nHältst du seine Leiter? Oder ziehst du ihn leise runter?\nSchreib A oder B:\nA: Ich halte die Leiter\nB: Ich ziehe leise\n\nSätze, die du nie gesagt hast, Teil 36. Folge für Teil 37.\n\n#eigentlich #psychologie #neid #freundschaft #träume

@@ -1,0 +1,31 @@
+// Folge 167 „Das Meer im Eimer“. Aus skripte/167.txt gebaut (bau_folge.py), dort ändern.
+const FOLGE = {
+  anzeige: {}, ende: ['k1', 'ende', 1.6],
+  faden: { stellen: [[null, 0], [["h1", 0], 3.0, 0.05], [["a1", 0], 1.0, 0.6], [["b1", 0], 2.0, 0.6], [["b2", 0], 2.0, 0.6], [["b3", 0], 3.0, 0.6]], zeige: v => zaehler9(v, "%. Generation", "", 130, 310) },
+  schnitt: [
+    {"s": "b", "raum": "garten", "kam": [[540, 960, 1.12], [540, 960, 1]], "c": {"r": "herbst", "wer": "kindnina 300 laecheln vor ;  kindben 820 um laecheln vor", "p": "eimer 560 1590 1.3 voll", "t8": ["h1", 8], "sagt": "320 Das_Meer! @t8", "zz": 1}},
+    {"s": "b", "ab": ["a1", 0], "raum": "see", "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "see", "wer": "opa 330 laecheln hoch ;  oma 740 um laecheln hoch", "p": "sonne 840 480 .9", "zz": 1}},
+    {"s": "b", "ab": ["b1", 0], "raum": "garten", "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "park", "wer": "papa 330 laecheln vor", "p": "brunnen 760 1570 1.1", "zz": 1}},
+    {"s": "b", "ab": ["b2", 0], "raum": "abend", "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "abend", "wer": "oma 280 laecheln sitzt ;  kindnina 760 um ernst", "p": "lampe 540 420", "t5": ["b2", 5], "sagt": "300 Er_war_so/breit_… @t5", "zz": 1}},
+    {"s": "b", "ab": ["b3", 0], "raum": "abend", "kam": [[540, 960, 1], [540, 980, 1.05]], "c": {"r": "abend", "wer": "oma 280 traurig sitzt ;  kindnina 640 um laecheln ;  kindben 860 um laecheln", "p": "lampe 540 420", "t8": ["b3", 8], "sagt": "640 Ach,_Oma! @t8", "zz": 1}},
+    {"s": "b", "ab": ["b4", 0], "raum": "see", "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "see", "p": "mond 800 500 1", "zz": 1}},
+    {"s": "b", "ab": ["d1", 0], "raum": "wohnzimmer", "ohne": 1, "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "warm", "wer": "mama 280 ernst ;  papa 800 ernst ;  kindlea 540 ernst", "p": "fenster 540 620 .8"}},
+    {"s": "b", "ab": ["d2", 0], "raum": "abend", "ohne": 1, "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "abend", "wer": "jan 330 ernst haengt ;  kindben 760 um traurig reicht"}},
+    {"s": "b", "ab": ["g1", 0], "raum": "nacht", "ohne": 1, "kam": [[540, 960, 1], [540, 980, 1.05]], "c": {"r": "nacht", "wer": "kindnina 420 ernst", "p": "eimer 760 1580 1.2 voll ;  mond 820 660 .9", "begriff": "VERERBTER VERLUST", "tb": ["g1", 3]}},
+    {"s": "b", "ab": ["e1", 0], "raum": "garten", "ohne": 1, "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "herbst", "wer": "nina 420 ernst haengt", "p": "eimer 780 1580 1.2 voll"}},
+    {"s": "b", "ab": ["k1", 0], "raum": "see", "ohne": 1, "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "see", "wer": "nina 420 laecheln geht", "p": "sonne 840 480 1"}},
+  ],
+  klang: [
+    [["h1", 8], "plopp", 0.35],
+    [["h1", "ende", 0], "platsch", 0.4],
+    [["a1", 4], "platsch", 0.5],
+    [["b1", 8], "tropfen", 0.5],
+    [["b2", 5], "plopp", 0.35],
+    [["b3", 8], "plopp", 0.35],
+    [["b4", 4], "platsch", 0.4],
+    [["b4", "ende", 0], "stille", 0.5],
+    [["g1", 3], "stempel", 0.45],
+    [["k1", 3], "platsch", 0.4],
+    [["k1", "ende", 0.3], "herz", 0.8],
+  ],
+};

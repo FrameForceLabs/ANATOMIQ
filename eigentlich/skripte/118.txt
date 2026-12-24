@@ -1,0 +1,43 @@
+# 118 | Das stille Haus | Das stille Haus | Resonace | 2
+S In diesem Haus knallt nie eine Tür, aber alle haben Angst vor dem Schweigen.
+W Es ist ruhig, und keiner ist entspannt.
+F Es ist eine friedliche Familie.
+V Schweigen wird als Strafe benutzt.
+A Die Freundin bekommt nur Punkte als Antwort. Die Kollegin grüßt plötzlich nicht mehr.
+E Ein Mensch, dessen Schweigen man heute noch liest.
+Q erfunden
+55454 Widerspruch In diesem Haus hat nie jemand geschrien. Alle hatten trotzdem Angst.
+44444 Zahl Vier Tage ohne ein Wort. Wegen einer Tasse.
+43444 Falsch Es war kein friedliches Haus. Es war ein stilles.
+44343 Kleine Sie stellt den Teller hin. Nur ein bisschen zu fest.
+43444 Ertappt Du fragst: Bist du sauer? Zum vierten Mal heute.
+34434 Heimlich Die Kinder streiten sich. Im Flüsterton.
+33443 Fremd Nein, ist nichts. Dann vier Tage Stille.
+44334 Zahl Tag vier. Sie sagt: Salz. Alle atmen auf.
+43343 Widerspruch Keiner wurde geschlagen. Alle zuckten zusammen.
+33434 Kleine Das Kind malt ein Herz. Und legt es vor die Tür.
+Z Tag %|OHNE EIN WORT|160
+h1 In diesem Haus hat nie jemand geschrien. Alle hatten trotzdem Angst. ~.5 >> Wovor?
+= abend | mama 850 um ernst; kindnina 270 ernst; kindsam 470 sorge | lampe 640 420 #7A8AA8; fenster 260 600 .8 #2A3054 | | stille@e:.5
+a1 Eine Tasse zerbricht. Mama sagt: Ist nichts. Und schweigt. >> Wie lange?
+= warm | kindnina 290 sorge ernst; mama 830 um ernst | teller 560 1600 1.2 kaputt | 800 Ist_nichts.@5 | klirr@1:.7
+b1 Tag eins. Sie stellt den Teller hin. Ein bisschen zu fest. >> Was heißt das?
+= abend | kindnina 260 sorge ernst; mama 860 um ernst reicht | tisch 560 1560 // teller 640 1226 1 voll | | z=1 stein@9:.5
+b2 Tag zwei. Das Kind malt ein Herz und legt es vor ihre Tür. >> Macht sie auf?
+= nacht | kindnina 340 traurig n16 tief | tuer 780 1500 1.05 zu; herz 620 1560 .6 | | z=2 zettel@8
+b3 Tag drei. Das Herz liegt noch da. ~.7 >> Was denkt das Kind jetzt?
+= nacht | | tuer 640 1500 1.05 zu; herzgrau 480 1560 .8 | | z=3 stille@3
+b4 Tag vier. Sie sagt: Gibst du mir das Salz? Alle atmen auf. >> War das eine Entschuldigung?
+= warm | kindnina 260 laecheln; kindsam 440 laecheln; mama 880 um ernst | tisch 640 1560 // teller 540 1226 .9 voll; teller 740 1226 .9 voll | 820 Salz?@8 | z=4 seufzer@9
+d1 Heute schreibt dein Freund nur noch mit Punkt. Und dir wird schlecht. >> Warum so stark?
+= chat Tim,online | >Alles gut bei uns?; Ja. @6
+d2 Eine Kollegin grüßt nicht. Du überlegst den ganzen Tag, was war. >> Woher kommt das?
+= blau | nina 280 sorge ernst; lea 820 geht ernst | | ~300 Was_hab/ich_gemacht?@6
+g1 Das ist stille Gewalt. Strafen, ohne ein Wort zu sagen. ~.5 >> Warum glaubt mir das keiner?
+= grau | nina 330 traurig; mama 800 geist | | | begriff=STILLE_GEWALT@2
+e1 Eigentlich war es bei euch nie friedlich. Es war nur leise. ~.5 >> Und in mir?
+= nacht | nina 330 ernst | haus 760 1500 .9
+k1 Wessen Schweigen kannst du heute noch lesen? ~.8 >> Wer war das?
+= abend | nina 280 ernst sitzt | stuhl 800 1560 1.1; lampe 540 420
+C Niemand hat geschrien. Alle hatten Angst.
+C Vier Tage Stille wegen einer Tasse. Auch das tut weh.\n\nWessen Schweigen kannst du heute noch lesen?\n\n#eigentlich #psychologie #kindheit #schweigen #familie

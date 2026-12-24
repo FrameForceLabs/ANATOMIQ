@@ -1,0 +1,17 @@
+{
+ "titel": "Drei Uhr nachts",
+ "zeilen": [
+  {"id":"h1","scene":0,"text":"Um drei Uhr nachts löst er elf Probleme. Keins davon gibt es.","hold":0.4},
+  {"id":"a1","scene":1,"text":"Sorge eins: Morgen ist das Gespräch. Was, wenn er stottert?","hold":0.35},
+  {"id":"b1","scene":2,"text":"Sorge vier: Dann verliert er den Job. Und die Wohnung.","hold":0.35},
+  {"id":"b2","scene":2,"text":"Sorge sieben: Dann verlässt sie ihn. Verständlich.","hold":0.5},
+  {"id":"b3","scene":2,"text":"Sie schläft neben ihm. Sie lächelt sogar.","hold":0.6},
+  {"id":"b4","scene":2,"text":"Sorge elf: Es ist fünf. Er schläft zu wenig.","hold":0.35},
+  {"id":"b5","scene":2,"text":"Um sechs klingelt der Wecker. Vom Gespräch hat er nichts vorbereitet.","hold":0.6},
+  {"id":"d1","scene":3,"text":"Als Kind lag er so da und hörte Mama rechnen.","hold":0.35},
+  {"id":"d2","scene":3,"text":"Tagsüber fällt dir nichts davon ein. Komisch, oder?","hold":0.35},
+  {"id":"g1","scene":4,"text":"Das ist Grübeln. Es fühlt sich an wie Arbeit. Nur ohne Ergebnis.","hold":0.5},
+  {"id":"e1","scene":5,"text":"Eigentlich bist du müde von einem Leben, das nie passiert ist.","hold":0.5},
+  {"id":"k1","scene":6,"text":"Welche Sorge von gestern Nacht weißt du heute noch?","hold":0.8}
+ ]
+}

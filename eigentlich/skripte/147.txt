@@ -1,0 +1,40 @@
+# 147 | Kleiner für ihn | Kleiner für ihn | Resonace | 5
+T 27
+U Ich verdiene mehr als du.
+O Ich mache mich kleiner | Ich mag es so
+P A oder B? Würdest du deinem Partner sagen, dass du mehr verdienst?
+S Eine Frau wird jedes Jahr ein Stück kleiner, damit er größer wirkt.
+W Sie schrumpft, und alle sagen, wie gut sie zusammenpassen.
+F Sie ist ruhiger geworden.
+V Er wächst nicht, sie macht nur Platz.
+A Die Absätze im Schrank. Das Mädchen, das nicht klüger sein sollte als der Bruder.
+E Ein Raum, in dem man sich kleiner macht.
+Q erfunden, Gleichnis
+Z % cm||170
+55454 Zahl Sie war eins achtzig. Neben ihm ist sie jedes Jahr ein Stück kleiner.
+44444 Kleine Sie lässt die hohen Schuhe im Schrank. Wegen ihm.
+43444 Falsch Er ist nicht gewachsen. Sie ist geschrumpft.
+44343 Widerspruch Alle sagen: Ihr passt so gut zusammen. Sie kniet.
+43444 Ertappt Du kennst die Antwort. Und lässt ihn antworten.
+34434 Heimlich Sie hat mehr verdient. Sie sagt es ihm nicht.
+33443 Fremd Du bist manchmal echt anstrengend, sagt er.
+44334 Zahl Fünf Jahre. Dreißig Zentimeter weniger Lachen.
+43343 Kleine Sie lacht. Er schaut. Sie lacht leiser.
+33434 Widerspruch Je kleiner sie wird, desto weniger braucht er sie.
+h1 Sie war eins achtzig. Neben ihm ist sie jedes Jahr ein Stück kleiner. ~.5 >> Wie schrumpft man?
+= grau | mira 300 ernst s1.02; tom 800 um ernst hueft | lineal 540 1640 1 | | z=180 massband@6
+a1 Im ersten Jahr mag er ihre hohen Schuhe nicht. Sie zieht flache an. >> Und dann?
+= warm | mira 300 laecheln s.95; tom 800 um ernst | karton 560 1560 .9 Schuhe | 760 Muss_das_sein?@5 | z=172
+b2 Im dritten Jahr verdient sie mehr als er. Sie sagt es ihm nicht. ~.5 >> Warum nicht?
+= blau | mira 300 sorge s.74 reicht haelt=geld; tom 800 um laecheln hueft | | ~320 Lieber_nicht.@9 | z=140
+b4 Und alle sagen: Ihr passt so gut zusammen. ~.7 >> Wer hat sich denn angepasst?
+= rosa | mira 300 traurig s.5; tom 560 laecheln hueft; mama 900 um laecheln | herz 440 640 .7 | 860 So_süß!@4 | z=95 stille@e
+d1 Als Kind hieß es: Lass deinen Bruder auch mal gewinnen. >> Hat er es gemerkt?
+= warm | kindben 700 laecheln hoch; kindmira 300 ernst | pokal 500 1560 .9
+e1 Eigentlich warst du nie zu viel. Er hatte nur zu wenig Platz. ~.6 >> Und wenn ich aufstehe?
+= nacht | mira 420 ernst s1.05 haengt | mond 830 540 .9
+g1 Das ist Entwertung. Er wächst nicht. Du machst nur Platz. ~.5 >> Wie groß war ich mal?
+= grau | mira 300 traurig s.5; tom 800 um laecheln hueft | | | begriff=ENTWERTUNG@2
+k1 Machst du dich kleiner? Oder magst du es, wenn sie kleiner ist? ~.8 >> Welche Seite bin ich?
+= warm | mira 420 laecheln hoch s1.1 | fenster 800 640 .9
+C Alle sagen: Ihr passt so gut zusammen. Einer hat sich angepasst.\nDu warst nie zu viel.\n\nMachst du dich kleiner? Oder magst du es, wenn sie kleiner ist?\nSchreib A oder B:\nA: Ich mache mich kleiner\nB: Ich mag es so\n\nSätze, die du nie gesagt hast, Teil 27. Folge für Teil 28.\n\n#eigentlich #psychologie #selbstwert #entwertung #toxischebeziehung

@@ -1,0 +1,17 @@
+{
+ "titel": "Zwei Teller",
+ "zeilen": [
+  {"id":"h1","scene":0,"text":"Jeden Abend deckt sie zwei Teller. Er wohnt längst woanders.","hold":0.4},
+  {"id":"a1","scene":1,"text":"Abend eins. Sie kocht aus Versehen zu viel.","hold":0.35},
+  {"id":"b1","scene":2,"text":"Abend dreißig. Sie kauft seinen Käse. Sie mag ihn nicht mal.","hold":0.35},
+  {"id":"b2","scene":2,"text":"Abend hundert. Ihre Freundin fragt: Für wen ist der zweite Teller?","hold":0.35},
+  {"id":"b3","scene":2,"text":"Sie sagt: Für mittags. Und isst ihn nie.","hold":0.6},
+  {"id":"b4","scene":2,"text":"Abend zweihundert. Sie rückt seinen Stuhl gerade. Ganz leise.","hold":0.35},
+  {"id":"b5","scene":2,"text":"Er isst gerade woanders. Und lacht.","hold":0.7},
+  {"id":"d1","scene":3,"text":"Mama kocht auch noch für vier. Du bist seit Jahren ausgezogen.","hold":0.35},
+  {"id":"d2","scene":3,"text":"Und dein Daumen findet seine Nummer noch im Schlaf.","hold":0.35},
+  {"id":"g1","scene":4,"text":"Der Kopf hat losgelassen. Die Hände noch nicht.","hold":0.5},
+  {"id":"e1","scene":5,"text":"Eigentlich kochst du nicht für ihn. Du kochst gegen die Stille.","hold":0.5},
+  {"id":"k1","scene":6,"text":"Wen könntest du auf diesen Stuhl einladen?","hold":0.8}
+ ]
+}

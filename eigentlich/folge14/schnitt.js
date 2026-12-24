@@ -1,0 +1,36 @@
+// Folge 14 „Der Krebs im engen Haus“. faden = Platz im Haus in Prozent; im Alltag schrumpft er noch einmal.
+const platz = (v, t, s) => { const n = Math.round(v); return zahl(`${n} %`, s.wer || 'PLATZ', n > 50 ? '#8FE3A8' : n > 18 ? '#FFD54A' : '#FF6A55', 190, 300); };
+const FOLGE = {
+  anzeige: {}, ende: ['k1', 'ende', 1.8],
+  faden: { stellen: [[null, 100], [['a3', 1], 45, 1.6], [['a3', 3], 30, .8], [['b1', 0], 20, .6], [['b1', 5], 14, .5], [['b3', 5], 10, .8], [['b6', 0], 5, .8], [['c1', 0], 100, .05], [['c2', 0], 80, 1.5], [['c3', 0], 40, 1.4], [['c4', 0], 22, 1], [['c4', 3], 14, 1], [['c5', 0], 8, 1], [['d1', 0], 5, .8]], zeige: platz },
+  beben: [[['h1', 3], 10], [['a3', 3], 14], [['b1', 1], 12], [['b1', 5], 12], [['b3', 7], 16], [['b5', 3], 10], [['c1', 7], 14], [['c2', 0], 16], [['c4', 3], 12], [['d1', 5], 12], [['e1', 5], 12]],
+  schnitt: [
+    { s: 'strand', raum: 'see', ohne: 1, kam: [[560, 1000, 1.12], [580, 1010, 1.25]], c: { k: 1.12, h: .82, s: 1.4, zieht: ['h1', 3], auge: 'muede' } },
+    { ab: ['h1', 5], s: 'schnitthaus', raum: 'kopf', ohne: 1, kam: [[540, 1060, 1.0], [540, 1080, 1.1]], c: { voll: .96 } },
+    { ab: ['a1', 0], s: 'strand', raum: 'see', ohne: 1, kam: [[540, 1130, 1.05], [540, 1150, 1.1]], c: { nackt: 1, k: .62, s: 1.3, los: ['a1', 0], von: 60, nach: 400, dauer: 2.6, gross: 0, gx: 850, gs: 1.3 } },
+    { ab: ['a1', 5], s: 'strand', raum: 'see', ohne: 1, kam: [[540, 1150, 1.1], [560, 1200, 1.2]], c: { k: .62, h: 1, s: 1.4, los: ['a1', 5], von: 480, nach: 640, dauer: 2.4 } },
+    { ab: ['a2', 0], s: 'schnitthaus', raum: 'still', kam: [[540, 1060, 1.0], [540, 1070, 1.05]], c: { voll: .24, dreht: ['a2', 5] } },
+    { ab: ['a3', 0], s: 'schnitthaus', raum: 'still', kam: [[540, 1060, 1.0], [540, 1080, 1.1]], c: { voll: .24, bis: .9, waechst: ['a3', 1] } },
+    { ab: ['b1', 0], s: 'strand', raum: 'see', kam: [[560, 1000, 1.12], [620, 1010, 1.25]], c: { k: 1.1, h: .8, s: 1.4, zieht: ['b1', 1], auge: 'muede', schere: 2 } },
+    { ab: ['b2', 0], s: 'labor', raum: 'praxis', ohne: 1, kam: [[540, 960, 1.0], [540, 1000, 1.05]], c: { waechst: ['b2', 4] } },
+    { ab: ['b3', 0], s: 'frisst', raum: 'see', kam: [[540, 1060, 1.0], [540, 1060, 1.05]], c: { frisst: ['b3', 0], nichts: ['b3', 4] } },
+    { ab: ['b4', 0], s: 'strand', raum: 'see', ohne: 1, kam: [[480, 1130, 1.05], [600, 1150, 1.12]], c: { x: 280, k: 1.05, h: .8, s: 1.05, gross: ['b4', 3], gx: 930, gs: 1.35 } },
+    { ab: ['b5', 0], s: 'strand', raum: 'wind', ohne: 1, kam: [[540, 1160, 1.1], [540, 1180, 1.2]], c: { nackt: 1, k: 1, s: 1.4, los: ['b5', 0], von: 340, nach: 620, dauer: 3, geht: 1, moewe: ['b5', 2], luft: 'trueb' } },
+    { ab: ['b6', 0], s: 'strand', raum: 'see', kam: [[500, 1150, 1.04], [500, 1160, 1.1]], c: { x: 610, k: 1.12, h: .82, s: 1.25, schild: 1, ein: 1, auge: 'muede', luft: 'abend' } },
+    { ab: ['c1', 0], s: 'party', raum: 'abend', wer: 'FRÜHER', kam: [[540, 960, 1.0], [530, 980, 1.06]], c: { lacht: ['c1', 6] } },
+    { ab: ['c2', 0], s: 'auto', raum: 'strasse', kam: [[540, 980, 1.0], [480, 1000, 1.06]], c: { sagt: ['c2', 0] } },
+    { ab: ['c3', 0], s: 'party', raum: 'abend', kam: [[530, 873, 1.1], [520, 835, 1.16]], c: { leise: 1, lacht: ['c3', 1] } },
+    { ab: ['c4', 0], s: 'haus', raum: 'wohnzimmer', kam: [[540, 850, 1.0], [540, 840, 1.05]], c: { voll: .4, nacht: 1 } },
+    { ab: ['c4', 3], s: 'schrank', raum: 'still', kam: [[540, 980, 1.0], [440, 1000, 1.12]], c: { rot: ['c4', 4] } },
+    { ab: ['c5', 0], s: 'haus', raum: 'wohnzimmer', kam: [[540, 850, 1.0], [540, 850, 1.04]], c: { voll: .85, sagt: ['c5', 0] } },
+    { ab: ['d1', 0], s: 'telefon', raum: 'still', kam: [[540, 960, 1.0], [545, 980, 1.05]], c: { fragt: ['d1', 4] } },
+    { ab: ['e1', 0], s: 'haus', raum: 'still', ohne: 1, kam: [[540, 850, 1.0], [580, 850, 1.12]], c: { voll: 1, arm: 1 } },
+    { ab: ['k1', 0], s: 'haus', raum: 'abend', ohne: 1, kam: [[540, 860, 1.08], [540, 860, 1.0]], c: { voll: .9, x: 370, frage: 1, gross: 1 } },
+  ],
+  klang: [
+    [['h1', 3], 'druck', .9], [['h1', 5], 'knarren', .8], [['a1', 0], 'rollen', .4], [['a1', 5], 'plopp', .7], [['a2', 0], 'stille', .5], [['a2', 5], 'wisch', .8], [['a3', 1], 'seilfall', .6], [['a3', 3], 'druck', 1], [['b1', 1], 'aermel', .8], [['b1', 5], 'schnitt', .6],
+    [['b2', 0], 'zettel', .6], [['b2', 4], 'massband', .9], [['b3', 0], 'knack', .5], [['b3', 2], 'knack', .5], [['b3', 4], 'plopp', .7], [['b4', 3], 'frost', .6], [['b5', 2], 'boe', .8], [['b5', 3], 'herz', .8], [['b6', 0], 'rollen', .4], [['b6', 5], 'stempel', .7],
+    [['c1', 6], 'plopp', .8], [['c1', 6, .15], 'plopp', .8], [['c1', 6, .3], 'plopp', .8], [['c2', 0], 'dunkel', .7], [['c2', 4], 'schalter', .4], [['c3', 1], 'vibkurz', .3], [['c4', 0], 'dunkel', .4], [['c4', 3], 'metall', .5], [['c4', 5], 'aermel', .7], [['c5', 0], 'plopp', .6], [['c5', 'ende', .05], 'knarren', .7],
+    [['d1', 0], 'vibrieren', .5], [['d1', 4], 'plopp', .7], [['e1', 0], 'knarren', .8], [['e1', 5], 'druck', .9], [['k1', 0], 'stille', .7], [['k1', 'ende', .4], 'tuerauf', .7],
+  ],
+};

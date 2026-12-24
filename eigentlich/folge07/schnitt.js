@@ -1,0 +1,41 @@
+// Folge 7 „Die Python misst“. faden = Länge der Schlange in Metern, danach der Platz, der dem Zuschauer bleibt.
+const laenge = (m, t, s) => s.z !== undefined ? (s.z ? zahl(s.z, s.zu || '', '#FFD54A', 170, 300) : '') : zahl(m.toFixed(2).replace('.', ',') + ' m', '', '#FFD54A', 130 + 26 * m, 270);
+const P = { fabel: 1 };
+const FOLGE = {
+  anzeige: {}, ende: ['k1', 'ende', 1.8],
+  faden: { stellen: [[null, 2.8], [['a1', 0], .3, .05], [['a2', 0], 2.8, 1.5]], zeige: laenge },
+  beben: [[['a2', 2], 9], [['c3', 0], 6], [['c4', 4], 20], [['c5', 2], 30], [['d4', 2], 8], [['d5', 2], 18]],
+  schnitt: [
+    { ...P, s: 'bett', raum: 'nacht', z: '', kam: [[600, 940, 1.0], [600, 800, 1.2]], c: {} },
+    { ...P, ab: ['h1', 7], s: 'bett', raum: 'nacht', z: '', kam: [[560, 640, 1.9], [570, 630, 2.1]], c: {} },
+    { ...P, ab: ['a1', 0], s: 'hand', raum: 'still', kam: [[540, 1040, 1.1], [540, 1080, 1.25]] },
+    { ...P, ab: ['a2', 0], s: 'glas', raum: 'still', kam: [[540, 1200, 1.3], [540, 1040, 1.0]], c: { waechst: ['a2', 0] } },
+    { ...P, ab: ['a3', 0], s: 'glas', raum: 'still', z: '', kam: [[540, 1000, 1.0], [460, 1100, 1.2]], c: { maus: ['a3', 1] } },
+    { ...P, ab: ['b1', 0], s: 'bett', raum: 'nacht', z: '', kam: [[540, 960, 1.05], [540, 900, 1.12]], c: { streckt: ['b2', 0, 9], laechelt: 1 } },
+    { ...P, ab: ['b2', 0], s: 'bett', raum: 'nacht', z: '', kam: [[580, 960, 1.05], [600, 960, 1.0]], c: { streckt: ['b2', 2] } },
+    { ...P, ab: ['b3', 0], s: 'bett', raum: 'nacht', z: '', kam: [[560, 660, 1.8], [560, 660, 1.9]], c: {} },
+    { ...P, ab: ['b3', 5], s: 'bett', raum: 'nacht', z: '', kam: [[540, 1400, 1.7], [540, 1420, 1.8]], c: {} },
+    { ...P, ab: ['b4', 0], s: 'bett', raum: 'nacht', z: '', kam: [[540, 860, 1.25], [540, 760, 1.6]], c: { zieht: ['b4', 3], laechelt: 1 } },
+    { ...P, ab: ['c1', 0], s: 'arzt', raum: 'praxis', z: '', kam: [[540, 960, 1.0], [540, 940, 1.06]], c: { erzaehlt: 1 } },
+    { ...P, ab: ['c2', 0], s: 'arzt', raum: 'praxis', z: '', kam: [[760, 900, 1.3], [780, 860, 1.5]], c: { redet: ['c2', 3], dauer: 1.4 } },
+    { ...P, ab: ['c3', 0], s: 'arzt', raum: 'praxis', z: '', kam: [[320, 860, 1.4], [320, 840, 1.5]], c: { nickt: ['c3', 0], frau: 1 } },
+    { ...P, ab: ['c4', 0], s: 'arzt', raum: 'still', z: '', kam: [[540, 1060, 1.0], [560, 1040, 1.12]], c: { nah: 1, redet: ['c4', 0], dauer: 2.4 } },
+    { ...P, ab: ['c5', 0], s: 'bett', raum: 'nacht', z: '', kam: [[560, 960, 1.0], [540, 940, 1.1]], c: { rot: 1, misst: ['c4', 'ende', .3], passt: ['c5', 2], wach: 1, schaut: 1 } },
+    { ...P, ab: ['c6', 0], s: 'bauch', raum: 'still', z: '', kam: [[540, 960, 1.0], [540, 1000, 1.12]], c: { platz: ['c6', 4] } },
+    { ab: ['d1', 0], s: 'er', raum: 'still', z: '', kam: [[600, 960, 1.0], [620, 940, 1.1]], c: { nahe: ['d1', 0, 9], band: ['d1', 2] } },
+    { ab: ['d2', 0], s: 'chat', raum: 'nacht', z: '', kam: [[540, 960, 1.0], [540, 900, 1.08]], c: { an: ['d2', 1] } },
+    { ab: ['d3', 0], s: 'chat', raum: 'nacht', z: '', kam: [[540, 860, 1.15], [540, 800, 1.3]], c: { angst: ['d3', 1] } },
+    { ab: ['d4', 0], s: 'er', raum: 'still', z: '', kam: [[540, 940, 1.02], [520, 900, 1.1]], c: { nahe: ['d4', 0], freunde: ['d4', 3], redet: 1 } },
+    { ab: ['d5', 0], s: 'er', raum: 'still', z: '', kam: [[480, 860, 1.0], [480, 880, 1.05]], c: { nahe: ['d4', 0, -3], band: ['d5', 3], schild: ['d5', 2] } },
+    { ab: ['e1', 0], s: 'bank', raum: 'garten', z: '', kam: [[540, 980, 1.0], [540, 1020, 1.08]] },
+    { ab: ['e2', 0], s: 'eng', raum: 'still', z: '', kam: [[540, 1060, 1.0], [540, 1100, 1.2]], c: { enger: ['e2', 0] } },
+    { ab: ['k1', 0], s: 'bett', raum: 'nacht', z: '', kam: [[560, 900, 1.1], [560, 960, 1.0]], c: { leer: 1, misst: ['k1', 7, -.2] } },
+  ],
+  klang: [
+    [['h1', 1], 'aermel', .8], [['h1', 7], 'dunkel', .7], [['a1', 1], 'plopp', .6], [['a2', 0], 'massband', .8], [['a2', 2], 'treffer', .7], [['a3', 1], 'stift', .7], [['a3', 1, .3], 'stift', .7], [['a3', 1, .6], 'stift', .7],
+    [['b1', 6], 'aermel', .7], [['b2', 2], 'aermel', .9], [['b2', 4], 'massband', .4], [['b3', 0], 'herz', .5], [['b4', 3], 'aermel', .9], [['c1', 0], 'tuerauf', .6], [['c2', 'ende', .02], 'stille', .8], [['c3', 0, .3], 'herz', .9],
+    [['c4', 4], 'schlag', .9], [['c5', 0, -.35], 'massband', 1.2], [['c5', 2], 'schlag', 1.2], [['c5', 'ende', .15], 'herz', 1], [['c6', 4], 'dunkel', .9],
+    [['d1', 2], 'massband', .9], [['d2', 1], 'nachricht', .5], [['d2', 1, .84], 'nachricht', .5], [['d2', 1, 1.26], 'nachricht', .5], [['d3', 1], 'nachricht', .7], [['d4', 3, .2], 'loeschen', .6], [['d4', 5], 'wisch', .8], [['d5', 2], 'stempel', 1], [['d5', 3], 'massband', .7],
+    [['e1', 0], 'vogel', .7], [['e2', 1], 'druck', .9], [['k1', 7, -.2], 'massband', 1.1], [['k1', 'ende', .5], 'herz', .7],
+  ],
+};

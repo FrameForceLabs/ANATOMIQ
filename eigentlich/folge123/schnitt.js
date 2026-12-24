@@ -1,0 +1,32 @@
+// Folge 123 „Gelöscht“. Aus skripte/123.txt gebaut (bau_folge.py), dort ändern.
+const FOLGE = {
+  anzeige: {}, ende: ['k1', 'ende', 2.4],
+  serie: {"name": "Sätze, die du nie gesagt hast", "teil": 19, "satz": "Du hast mich vergessen.", "a": "Ich schicke es ab", "b": "Ich schicke den Daumen"},
+  faden: { stellen: [[null, 0], [["b1", 0], 12.0, 0.05], [["b3", 7], 0.0, 0.6]], zeige: v => zaehler9(v, "% Wörter", "", 160, 310) },
+  schnitt: [
+    {"s": "b", "raum": "nacht", "ohne": 1, "kam": [[540, 960, 1.12], [540, 960, 1]], "c": {"r": "nacht", "wer": "sam 330 sorge handy n14", "t10": ["h1", 10], "p": "handygross 780 1150 .8 👍 @t10 ;  handygross 780 1150 .8 … !t10"}},
+    {"s": "chat", "ab": ["a1", 0], "raum": "still", "ohne": 1, "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"name": "Lina ❤️", "unter": "online", "m0": "#Gestern war sein Geburtstag", "t8": ["a1", 8], "m1": "Alles gut bei dir? @t8"}},
+    {"s": "chat", "ab": ["b1", 0], "raum": "still", "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"name": "Lina ❤️", "unter": "online", "m0": "Alles gut bei dir?", "t2": ["b1", 2], "m1": ">Es hat weh getan. Ich saß da und habe gewartet. @t2", "zz": 1}},
+    {"s": "b", "ab": ["b3", 0], "raum": "nacht", "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "nacht", "wer": "sam 330 traurig handy sitzt n14", "p": "zettel 800 1240 1.1 …", "zz": 1}},
+    {"s": "chat", "ab": ["b4", 0], "raum": "still", "ohne": 1, "kam": [[540, 960, 1], [540, 980, 1.05]], "c": {"name": "Lina ❤️", "unter": "online", "m0": "Alles gut bei dir?", "t1": ["b4", 1], "m1": ">Passt schon 😊 @t1", "t4": ["b4", 4], "m2": "Super! 😘 @t4"}},
+    {"s": "b", "ab": ["d2", 0], "raum": "abend", "ohne": 1, "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "abend", "wer": "sam 420 traurig ohr", "t6": ["d2", 6], "sagt": "420 Mir_geht’s_gut. @t6"}},
+    {"s": "b", "ab": ["e1", 0], "raum": "nacht", "ohne": 1, "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "nacht", "wer": "sam 330 traurig handy", "p": "handygross 780 1150 .8 Entwurf"}},
+    {"s": "b", "ab": ["g1", 0], "raum": "nacht", "ohne": 1, "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "nacht", "wer": "sam 540 geist ernst handy", "begriff": "SELBSTZENSUR", "tb": ["g1", 2]}},
+    {"s": "b", "ab": ["k1", 0], "raum": "abend", "ohne": 1, "kam": [[540, 960, 1], [540, 980, 1.05]], "c": {"r": "abend", "wer": "sam 420 ernst handy", "p": "brief 800 1100 1"}},
+  ],
+  klang: [
+    [["h1", 1], "tippen", 0.5],
+    [["h1", 6], "loeschen", 0.5],
+    [["h1", 11], "senden", 0.5],
+    [["a1", 8], "nachricht", 0.5],
+    [["b1", 1], "tippen", 0.5],
+    [["b1", 2], "senden", 0.5],
+    [["b3", 6], "loeschen", 0.5],
+    [["b4", 1], "senden", 0.5],
+    [["b4", 4], "nachricht", 0.5],
+    [["d2", 6], "plopp", 0.35],
+    [["g1", 2], "stempel", 0.45],
+    [["k1", "ende", 0], "senden", 0.5],
+    [["k1", "ende", 0.3], "herz", 0.8],
+  ],
+};

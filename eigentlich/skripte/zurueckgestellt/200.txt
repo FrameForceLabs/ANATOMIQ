@@ -1,0 +1,45 @@
+# 200 | Die letzte Frage | Die letzte Frage | snowfall | 2
+S Eine alte Frau bekommt am Ende ihres Lebens drei Kisten und schaut in zwei davon gar nicht rein.
+W Alles, wofür sie gearbeitet hat, bleibt zu.
+F Am Ende zählt, was man geschafft hat.
+V Am Ende fragt sie nur nach Namen.
+A Der Mann, der lieber recht behielt. Das Kind, das nur wollte, dass jemand guckt.
+E Ein Name, der einem als Erstes einfällt.
+Q erfunden
+55454 Widerspruch Am letzten Tag stellt man ihr drei Kisten hin. Zwei will sie nicht öffnen.
+44444 Zahl Drei Kisten. Ein Leben. Eine Frage.
+43444 Falsch Sie fragt nicht, was sie geschafft hat.
+44343 Kleine Sie schiebt den Pokal weg. Und nimmt die Serviette.
+43444 Ertappt Du weißt schon, welcher Name dir zuerst einfällt.
+34434 Heimlich In der dritten Kiste liegt nur eine Kinokarte.
+33443 Fremd Wollen Sie denn nicht Ihre Urkunden sehen?
+44334 Zahl Siebzig Jahre Arbeit. Null Fragen danach.
+43343 Kleine Ihre Hand sucht etwas auf der Decke. Eine andere Hand.
+33434 Widerspruch Die schwerste Kiste ist leer. Die leichteste ist voll.
+Z Kiste %||170
+h1 Am letzten Tag stellt man ihr drei Kisten hin. Zwei will sie nicht öffnen. ~.6 >> Was ist da drin?
+= abend | oma 230 ernst sitzt | karton 480 1560 .9 1; karton 700 1560 .9 2; karton 920 1560 .9 3 | | z=3 stein@6 stille@e
+a1 Kiste eins ist schwer. Pokale, Urkunden, ein Bild mit dem Minister. >> Freut sie sich?
+= warm | oma 280 ernst; sam 860 um laecheln reicht haelt=pokal | karton 560 1560 1.3 1; stern 560 1250 .7 | | z=1
+b1 Sie sagt: Stell das ruhig weg. Dafür habe ich viele Abende verpasst. ~.6 >> Wessen Abende?
+= warm | oma 280 traurig hoch; sam 860 um ernst | karton 560 1560 1.3 1 | 300 Stell_das/ruhig_weg.@2 | z=1
+b2 Kiste zwei: das Sparbuch, der Schlüssel vom Haus, die gute Uhr. >> Und die?
+= abend | oma 280 ernst sitzt; sam 860 um laecheln reicht haelt=schluessel | karton 560 1560 1.3 2; wanduhr 560 1180 .7 6 | | z=2 metall@6
+b3 Sie nickt nur. Die passt auf niemanden auf, wenn ich weg bin. ~.7 >> Was will sie dann?
+= abend | oma 330 ernst sitzt n12 | karton 700 1560 1.3 2 | | z=2
+b4 Kiste drei ist fast leer. Eine Kinokarte. Eine Serviette. Ein Kinderzahn. ~1.1 >> Von wem?
+= abend | oma 280 laecheln sitzt tief; sam 860 um auf | karton 560 1560 1.3 3; zettel 520 1240 .5 Kino/Reihe_7; herz 680 1230 .4 | | z=3 papier@5 stille@e
+b5 Sie nimmt die Karte und fragt: War er da? Hat er noch gelacht? ~1.1 >> Wer ist er?
+= nacht | oma 330 traenen laecheln reicht sitzt; opa 800 um geist laecheln | zettel 560 1100 .5 Kino/Reihe_7 | 340 Hat_er/noch_gelacht?@8 | z
+d1 Ihr streitet seit Tagen, wer recht hat. Es ging um den Müll. >> Kommt das in eine Kiste?
+= warm | anna 280 streng; ben 820 um streng | eimer 550 1580 1.1
+d2 Und als Kind wolltest du keinen Pokal. Du wolltest nur, dass jemand guckt. ~.6 >> Wer hat geguckt?
+= park | kindnina 330 laecheln hoch; oma 820 um laecheln hoch | ball 560 1600
+g1 Das ist Sinn. Er steht auf keinem Konto. Er sitzt neben dir. ~.6 >> Wer sitzt da gerade?
+= abend | oma 420 laecheln sitzt; opa 640 um laecheln sitzt | | | begriff=SINN@2
+e1 Eigentlich fragt am Ende keiner, was du geschafft hast. Nur, wer da war. ~.8 >> Bei wem war ich da?
+= nacht | oma 420 ernst haengt | mond 820 520 1
+k1 Welcher Name fällt dir jetzt gerade ein? ~1.2 >> Weiß die Person das?
+= warm | lea 420 laecheln brust | herz 780 660 1.1 | | herz@4
+C Am letzten Tag stellt man ihr drei Kisten hin. Zwei will sie nicht öffnen.
+C Am Ende fragt keiner, was du geschafft hast. Nur, wer da war.\n\nWelcher Name fällt dir jetzt gerade ein?\n\n#eigentlich #psychologie #sinn #liebe #familie

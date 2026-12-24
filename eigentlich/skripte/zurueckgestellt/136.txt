@@ -1,0 +1,45 @@
+# 136 | Siebenmal die Tür | Siebenmal die Tür | Resonace | 1
+S Ein Mann prüft siebenmal, ob die Tür zu ist, und fährt trotzdem mit Angst los.
+W Die Tür ist zu, die Angst bleibt offen.
+F Er ist gründlich.
+V Kein Schloss kann eine Angst abschließen.
+A Der Blick ins Handy der Freundin. Der Junge, der nachts den Herd prüfte.
+E Etwas, das man immer wieder kontrolliert, obwohl es längst sicher ist.
+Q erfunden; keine Diagnose, kein Therapieversprechen
+55454 Zahl Siebenmal prüft er die Tür. Sie ist siebenmal zu.
+44444 Kleine Er sitzt im Auto. Und geht noch mal hoch.
+43444 Falsch Er prüft nicht das Schloss. Er prüft sich.
+44343 Widerspruch Je öfter er prüft, desto unsicherer wird er.
+43444 Ertappt Du hast ein Foto vom Herd im Handy. Gib es zu.
+34434 Heimlich Er sagt, er hat sein Handy vergessen. Er prüft die Tür.
+33443 Fremd Die ist zu, Schatz. Sie ist zu.
+44334 Zahl Dritter Stock. Siebenmal hoch. Kein Sport.
+43343 Kleine Er rüttelt. Sie hält. Er rüttelt.
+33434 Widerspruch Er hat die Tür abgeschlossen. Nur nicht im Kopf.
+Z % × geprüft||150
+h1 Siebenmal prüft er die Tür. Sie ist siebenmal zu. ~.4 >> Warum reicht einmal nicht?
+= grau | jan 330 sorge vor | tuer 780 1500 1.1 zu | | z=7 metall@2 metall@7
+a1 Einmal. Er schließt ab. Er geht. Auf der Treppe wird ihm heiß. >> War sie zu?
+= grau | jan 420 ernst geht | tuer 150 1500 1 zu | ~440 War_sie_zu?@9 | z=1 schritt@4
+b1 Zweimal. Er rüttelt am Griff. Zu. Er geht. >> Und diesmal?
+= grau | jan 330 ernst vor | tuer 780 1500 1.1 zu | 340 Zu.@5 | z=2 knarren@2
+b2 Viermal. Er zählt jetzt laut mit. Der Nachbar grüßt. >> Was denkt der?
+= grau | jan 330 sorge vor; opa 120 laecheln s.8 | tuer 780 1500 1.1 zu | 380 Vier_…@4 | z=4
+b3 Sechsmal. Er macht ein Foto von der Tür. Als Beweis. ~.5 >> Für wen?
+= grau | jan 300 sorge handy | tuer 780 1500 1.1 zu | | z=6 klirr@3:.3
+b4 Im Auto schaut er das Foto an. Ist das von heute? ~.6 >> Fährt er los?
+= strasse | | auto 540 1500 1.4 jan; frage 540 720 1 | | z=6
+b5 Er geht noch mal hoch. Er kommt zu spät. Schon wieder. >> Was ist hier wirklich offen?
+= grau | jan 330 traurig vor n12 | tuer 780 1500 1.1 zu; wanduhr 300 560 .8 9 | | z=7 schritt@2
+d1 Bei seiner Freundin prüft er, wann sie online war. Sie war immer ehrlich. >> Beruhigt ihn das?
+= abend | jan 330 sorge handy sitzt; mira 860 um laecheln | lampe 560 420
+d2 Mit acht hat er nachts den Herd geprüft. Sonst tat es keiner. ~.5 >> Und seitdem?
+= nacht | kindjan 330 sorge ernst vor | kiste 780 1560 1.4 Herd
+g1 Das ist Kontrolle. Sie beruhigt. Genau eine Minute lang. ~.5 >> Und danach?
+= nacht | jan 420 sorge ruht | wanduhr 780 700 1.4 3 | | begriff=KONTROLLE@2 ticken@5
+e1 Eigentlich prüfst du nicht die Tür. Du prüfst, ob du sicher bist. ~.5 >> Bin ich das?
+= nacht | jan 420 ernst brust | tuer 800 1500 1 spalt
+k1 Was kontrollierst du, damit du dich nicht fühlen musst? ~.8 >> Was wäre dann?
+= warm | jan 640 laecheln geht | tuer 240 1500 1.05 zu; sonne 850 480 .7
+C Siebenmal geprüft. Siebenmal zu. Die Angst blieb offen.
+C Kein Schloss kann eine Angst abschließen.\n\nWas kontrollierst du, damit du dich nicht fühlen musst?\n\n#eigentlich #psychologie #kontrolle #angst #sicherheit

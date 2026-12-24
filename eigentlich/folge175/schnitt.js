@@ -1,0 +1,32 @@
+// Folge 175 „Das Namensschild“. Aus skripte/175.txt gebaut (bau_folge.py), dort ändern.
+const FOLGE = {
+  anzeige: {}, ende: ['k1', 'ende', 1.6],
+  faden: { stellen: [[null, 0], [["h1", 0], 4.0, 0.05], [["b1", 0], 1.0, 0.6], [["b2", 0], 2.0, 0.6], [["b3", 0], 4.0, 0.6], [["b4", 0], 9.0, 0.6]], zeige: v => zaehler9(v, "Tag %", "OHNE SIE", 170, 270) },
+  schnitt: [
+    {"s": "b", "raum": "still", "kam": [[540, 960, 1.12], [540, 960, 1]], "c": {"r": "grau", "wer": "jan 330 ernst vor", "p": "tuer 780 1500 1.1 zu ;  schild 780 780 .8 Neu", "zz": 1}},
+    {"s": "b", "ab": ["a1", 0], "raum": "still", "ohne": 1, "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "blau", "wer": "chef 800 um laecheln reicht ;  mama 280 laecheln", "p": "laptop 550 1226 1 ;  tischlein 550 1560", "t2": ["a1", 2], "sagt": "760 Ohne_dich/läuft_nichts! @t2"}},
+    {"s": "chat", "ab": ["b1", 0], "raum": "still", "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"name": "Büro", "unter": "Team", "t6": ["b1", 6], "m0": "Wo liegt die Liste? @t6", "t7": ["b1", 7], "m1": "Passwort vom Drucker?? @t7", "t9": ["b1", 9], "m2": "Wann bist du zurück? @t9", "zz": 1}},
+    {"s": "bett", "ab": ["b2", 0], "raum": "still", "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "grau", "wer": "mama ernst", "p": "handygross 780 760 .5 3/neu", "zz": 1}},
+    {"s": "bett", "ab": ["b3", 0], "raum": "nacht", "kam": [[540, 960, 1], [540, 980, 1.05]], "c": {"r": "nacht", "wer": "mama traurig", "p": "handygross 780 760 .5 0/neu", "zz": 1}},
+    {"s": "b", "ab": ["b4", 0], "raum": "still", "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "blau", "wer": "jan 280 ernst ;  chef 820 um ernst", "p": "tischlein 550 1560 ;  pflanze 550 1226 .8 .6", "t6": ["b4", 6], "sagt": "300 Wem_gehört/die? @t6", "zz": 1}},
+    {"s": "b", "ab": ["d1", 0], "raum": "abend", "ohne": 1, "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "abend", "wer": "kindben 420 traurig sitzt", "p": "tisch 760 1560 ;  kuchen 700 1226 1.2 ;  stuhl 940 1560 .8"}},
+    {"s": "b", "ab": ["d2", 0], "raum": "wohnzimmer", "ohne": 1, "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "warm", "wer": "mama 800 um laecheln ;  kindnina 300 laecheln reicht haelt=eimer"}},
+    {"s": "b", "ab": ["g1", 0], "raum": "nacht", "ohne": 1, "kam": [[540, 960, 1], [540, 980, 1.05]], "c": {"r": "nacht", "wer": "mama 420 muede traurig", "p": "stuhl 780 1560 1", "begriff": "ERSETZBAR", "tb": ["g1", 2]}},
+    {"s": "b", "ab": ["e1", 0], "raum": "abend", "ohne": 1, "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "abend", "wer": "kindben 300 laecheln reicht ;  mama 780 um traenen reicht", "p": "lampe 550 420"}},
+    {"s": "b", "ab": ["k1", 0], "raum": "wohnzimmer", "ohne": 1, "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "warm", "wer": "mama 420 laecheln", "p": "bild 780 660 1.6 ;  foto 780 660 .9 ben"}},
+  ],
+  klang: [
+    [["h1", 9], "metall", 0.5],
+    [["a1", 2], "plopp", 0.35],
+    [["b1", 6], "nachricht", 0.5],
+    [["b1", 7], "nachricht", 0.5],
+    [["b1", 7], "vibkurz", 0.5],
+    [["b1", 8], "vibkurz", 0.5],
+    [["b1", 9], "nachricht", 0.5],
+    [["b3", "ende", 0], "stille", 0.5],
+    [["b4", 6], "plopp", 0.35],
+    [["g1", 2], "stempel", 0.45],
+    [["k1", 6], "herz", 0.5],
+    [["k1", "ende", 0.3], "herz", 0.8],
+  ],
+};

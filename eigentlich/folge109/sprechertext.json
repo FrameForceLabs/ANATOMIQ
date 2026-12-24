@@ -1,0 +1,17 @@
+{
+ "titel": "Der Schlüssel",
+ "zeilen": [
+  {"id":"h1","scene":0,"text":"Er gibt ihr seinen Schlüssel. Ihre Zahnbürste gibt er ihr zurück.","hold":0.4},
+  {"id":"a1","scene":1,"text":"Woche eins. Sie freut sich wie ein Kind.","hold":0.35},
+  {"id":"b1","scene":2,"text":"Woche zehn. Sie lässt ein Buch bei ihm liegen.","hold":0.35},
+  {"id":"b2","scene":2,"text":"Am Montag liegt es in ihrer Tasche. Er sagt nichts dazu.","hold":0.6},
+  {"id":"b3","scene":2,"text":"Woche dreißig. Ihr Foto steht nicht im Regal.","hold":0.35},
+  {"id":"b4","scene":2,"text":"Es liegt in der Schublade. Umgedreht.","hold":0.7},
+  {"id":"b5","scene":2,"text":"Woche fünfzig. Ihre Tasche steht immer noch im Flur.","hold":0.35},
+  {"id":"d1","scene":3,"text":"Wie früher beim neuen Freund von Mama. Du hattest dort ein Gästebett.","hold":0.35},
+  {"id":"d2","scene":3,"text":"Wie im Job. Fünf Jahre da. Kein Name an der Tür.","hold":0.35},
+  {"id":"g1","scene":4,"text":"Das ist falsche Nähe. Du hast Zugang, aber keinen Platz.","hold":0.5},
+  {"id":"e1","scene":5,"text":"Eigentlich hast du einen Schlüssel. Aber kein Zuhause.","hold":0.5},
+  {"id":"k1","scene":6,"text":"Wo stehen deine Schuhe einfach so im Flur?","hold":0.8}
+ ]
+}

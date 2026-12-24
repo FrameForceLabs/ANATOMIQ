@@ -1,0 +1,43 @@
+# 111 | Leerer Stuhl | Leerer Stuhl | snowfall | 3
+S Der Stuhl des Vaters ist seit Jahren leer, aber am Tisch wird immer noch geflüstert.
+W Die Gefahr ist weg, die Vorsicht bleibt.
+F Alle sind einfach ruhige Menschen.
+V Der Körper hat das Lauschen gelernt und nie aufgehört.
+A Der Partner lässt eine Tür fallen. Der Chef legt laut auf.
+E Der Mensch, bei dem man früher leise sein musste.
+Q erfunden
+55454 Widerspruch Sein Stuhl ist seit Jahren leer. Sie flüstern immer noch.
+44444 Zahl Sechs Jahre weg. Noch keiner hat laut gelacht.
+43444 Kleine Ein Löffel fällt. Alle drei halten den Atem an.
+44343 Falsch Sie sind nicht höflich. Sie sind vorsichtig.
+43444 Ertappt Du hörst Schritte. Und legst sofort das Handy weg.
+34434 Heimlich Keiner setzt sich auf den Platz. Keiner sagt warum.
+33443 Fremd Nicht so laut. Der Satz wohnt noch dort.
+44334 Zahl Ein Stuhl. Drei Menschen. Null Geräusche.
+43343 Kleine Er stellt das Glas hin, als wäre es eine Bombe.
+33434 Widerspruch Die Tür ist zu. Alle schauen trotzdem hin.
+Z % Jahr~e||160
+h1 Sein Stuhl ist seit Jahren leer. Sie flüstern immer noch. ~.4 >> Vor wem haben sie Angst?
+= abend | mama 200 ernst; kindben 930 um ernst | lampe 560 420 #8A7AB8; tisch 560 1560; stuhl 560 1300 1.05 // teller 380 1226 .9 voll; teller 760 1226 .9 voll | | stille@4:.4 nah=560,1050,1.15
+a1 Früher kam er um sechs. Dann wurde es still im Haus. >> Was passierte um sechs?
+= abend | papa 820 um streng geht schatten; kindben 290 sorge ernst | tuer 850 1500 1.1 offen; wanduhr 420 600 1 6 | | schritt@3 schritt@5
+b1 Null Jahre. Ben hört am Schlüssel, wie der Abend wird. >> Wie hört man das?
+= nacht | kindben 320 sorge ernst ruht | tuer 790 1500 1.05 zu; schluessel 640 1050 .7 | ~340 schnell_=/schlecht@5 | metall@5
+b2 Zwei Jahre weg. Eine Gabel fällt. Alle halten den Atem an. ~.6 >> Warum noch?
+= abend | mama 200 ernst; kindben 930 um sorge ernst | tisch 560 1560; stuhl 560 1300 1.05 // teller 380 1226 .9 voll; teller 760 1226 .9 voll | | z=2 klirr@4:.8
+b3 Vier Jahre weg. Der Stuhl steht noch da. Keiner setzt sich drauf. >> Wem gehört er?
+= grau | ben 270 ernst | stuhl 760 1560 1.5 | | z=4
+b4 Sechs Jahre weg. Ben ist erwachsen. Er macht Türen ganz leise zu. >> Vor wem versteckt er sich?
+= nacht | ben 330 ernst vor | tuer 780 1500 1.05 zu | 420 Psst@9 | z=6 knarren@8:.3
+d1 Seine Freundin lässt einen Topf fallen. Sein Herz rast. ~.5 >> Nur bei ihm?
+= warm | ben 280 sorge auf brust; lea 830 um ernst | eimer 560 1560 .9; herz 420 640 .7 @7 | 780 Ups!@4 | krach@5 herz@7
+d2 Der Chef ruft: Hast du kurz Zeit? Und du überlegst, was du falsch gemacht hast. >> Was ist das?
+= blau | jan 270 sorge ernst; chef 840 um laecheln | | ~320 Was_hab_ich/gemacht?@9; 800 Hast_du/kurz_Zeit?@2 |
+g1 Das ist alte Angst. Der Kopf weiß Bescheid. Der Körper noch nicht. ~.5 >> Wie lange noch?
+= abend | ben 420 ernst; kindben 760 um geist sorge | | | begriff=ALTE_ANGST@2
+e1 Eigentlich ist er längst weg. Nur dein Körper hat es noch nicht gehört. ~.5 >> Wer sagt es ihm?
+= warm | ben 300 zu ernst brust | stuhl 780 1560 1.3; fenster 760 620 .9
+k1 Wer sagt ihm, dass du heute laut lachen darfst? ~.8 >> Darf ich das?
+= warm | ben 640 laecheln sitzt; mama 220 laecheln | lampe 420 420 | 640 Haha!@8 |
+C Er ist längst weg. Trotzdem flüsterst du noch.
+C Der Kopf weiß Bescheid. Der Körper braucht länger.\n\nBei wem musstest du früher leise sein?\n\n#eigentlich #psychologie #kindheit #familie #heilung

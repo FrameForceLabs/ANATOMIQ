@@ -1,0 +1,35 @@
+// Folge 17 „Der zwölfte Zettel“. faden = Nummer des Zettels in ihrer Hand.
+const nr = v => Math.round(v) < 1 ? '' : zahl(Math.round(v), 'VON 12', Math.round(v) === 12 ? '#FF9A7A' : '#FFE27A', 180, 290);
+const FOLGE = {
+  anzeige: {}, ende: ['k1', 'ende', 1.7],
+  faden: { stellen: [[null, 0], [['a2', 0], 1, .05], [['a3', 0], 4, .3], [['a4', 0], 10, 2.2], [['b1', 0], 11, .1], [['b2', 0], 12, .05]], zeige: nr },
+  beben: [[['b2', 0], 16], [['b3', 0], 10], [['c2', 0], 14], [['d2', 5], 14]],
+  schnitt: [
+    { s: 'raum', raum: 'buero', ohne: 1, kam: [[540, 960, 1.0], [520, 950, 1.06]], c: { froh: 1, klatsch: 1, n: 11 } },
+    { ab: ['h1', 4], s: 'raum', raum: 'still', ohne: 1, kam: [[480, 950, 1.08], [440, 930, 1.18]], c: { liest: 1, dunkel: 1, weint: ['h1', 5], n: 0 } },
+    { ab: ['a1', 0], s: 'raum', raum: 'buero', ohne: 1, kam: [[540, 960, 1.0], [600, 1000, 1.1]], c: { froh: 1, n: 12, fall: ['a1', 5] } },
+    { ab: ['a2', 0], s: 'zettel', raum: 'still', kam: [[540, 960, 1.0], [540, 950, 1.05]], c: { los: ['a2', 0], z: 'Danke, du hast|mir Mut gemacht.', farbe: '#D3EFD0' } },
+    { ab: ['a3', 0], s: 'zettel', raum: 'still', kam: [[540, 960, 1.0], [540, 950, 1.05]], c: { los: ['a3', 0], z: 'Der beste Kurs|seit Jahren.', farbe: '#CFE4FA' } },
+    { ab: ['a4', 0], s: 'raum', raum: 'buero', kam: [[540, 960, 1.0], [500, 950, 1.05]], c: { liest: 1, farbe: '#FFD9C4', n: 6 } },
+    { ab: ['b1', 0], s: 'zettel', raum: 'still', kam: [[540, 960, 1.0], [540, 950, 1.03]], c: { los: ['b1', 0], z: 'Danke!', gr: 120, farbe: '#F1D8F2' } },
+    { ab: ['b1', 3], s: 'raum', raum: 'buero', kam: [[460, 940, 1.08], [440, 930, 1.12]], c: { liest: 1, farbe: '#F1D8F2', n: 1 } },
+    { ab: ['b2', 0], s: 'zettel', raum: 'still', kam: [[540, 960, 1.0], [540, 780, 1.16]], c: { los: ['b2', 0], z: 'Manchmal etwas|langweilig.', dunkel: 1 } },
+    { ab: ['b3', 0], s: 'raum', raum: 'kopf', kam: [[540, 960, 1.0], [430, 930, 1.16]], c: { liest: 1, dunkel: 1, weint: ['b3', 3], n: 0 } },
+    { ab: ['b4', 0], s: 'zettel', raum: 'kopf', ohne: 1, kam: [[540, 880, 1.1], [540, 850, 1.18]], c: { z: 'Manchmal etwas|langweilig.', dunkel: 1, zitter: 1 } },
+    { ab: ['b5', 0], s: 'zettel', raum: 'kopf', ohne: 1, kam: [[540, 880, 1.06], [540, 850, 1.12]], c: { z: 'Manchmal etwas|langweilig.', dunkel: 1, lupe: ['b5', 0] } },
+    { ab: ['b6', 0], s: 'muell', raum: 'still', ohne: 1, kam: [[540, 960, 1.0], [540, 1000, 1.06]], c: { los: ['b6', 0] } },
+    { ab: ['b6', 5], s: 'tasche', raum: 'still', kam: [[540, 960, 1.0], [540, 980, 1.06]], c: { los: ['b6', 7] } },
+    { ab: ['c1', 0], s: 'zuhause', raum: 'kueche', ohne: 1, kam: [[540, 960, 1.0], [540, 960, 1.04]], c: { fragt: ['c1', 5] } },
+    { ab: ['c2', 0], s: 'zuhause', raum: 'kueche', ohne: 1, kam: [[480, 940, 1.06], [420, 930, 1.14]], c: { fragt: 9, sagt: ['c2', 0] } },
+    { ab: ['d1', 0], s: 'damals', raum: 'wohnzimmer', ohne: 1, kam: [[540, 960, 1.0], [500, 990, 1.06]] },
+    { ab: ['d2', 0], s: 'damals', raum: 'wohnzimmer', ohne: 1, kam: [[540, 960, 1.0], [540, 970, 1.04]], c: { fragt: ['d2', 0] } },
+    { ab: ['d3', 0], s: 'haken', raum: 'still', ohne: 1, kam: [[540, 960, 1.0], [560, 930, 1.08]], c: { los: ['d3', 5] } },
+    { ab: ['e1', 0], s: 'gleich', raum: 'still', ohne: 1, kam: [[540, 960, 1.0], [540, 960, 1.05]], c: { los: ['e1', 0], neu: ['e1', 6] } },
+    { ab: ['k1', 0], s: 'haken', raum: 'still', ohne: 1, kam: [[500, 930, 1.1], [540, 960, 1.0]], c: { frage: 1 } },
+  ],
+  klang: [
+    [['h1', 0], 'plopp', .5], [['h1', 2], 'plopp', .4], [['h1', 4], 'dunkel', .7], [['h1', 5], 'seufzer', .5], [['a1', 5], 'papier', .8], [['a1', 8], 'papier', .6], [['a2', 0], 'zettel', .8], [['a2', 2], 'plopp', .4], [['a3', 0], 'zettel', .8], [['a4', 0], 'umblaettern', .8], [['a4', 2], 'umblaettern', .7], [['a4', 5], 'umblaettern', .6],
+    [['b1', 0], 'zettel', .7], [['b2', 0], 'schlag', .9], [['b2', 2], 'zettel', .5], [['b3', 0], 'dunkel', .9], [['b3', 'ende', 0], 'ticken', .4], [['b4', 1], 'papier', .5], [['b4', 'ende', -.3], 'herz', .6], [['b5', 1], 'wisch', .6], [['b5', 6], 'wisch', .5], [['b6', 0], 'papier', .8], [['b6', 2], 'papier', .8], [['b6', 7], 'aermel', .9], [['b6', 'ende', .1], 'zettel', .5],
+    [['c1', 0], 'klirr', .4], [['c1', 5], 'plopp', .4], [['c2', 0], 'seufzer', .6], [['d1', 0], 'tuerzu', .5], [['d1', 5], 'zettel', .6], [['d2', 0], 'treffer', .7], [['d2', 'ende', .1], 'herz', .5], [['d3', 5], 'stift', .7], [['e1', 0], 'zettel', .7], [['e1', 6], 'wisch', .7], [['k1', 'ende', .2], 'aermel', .6],
+  ],
+};

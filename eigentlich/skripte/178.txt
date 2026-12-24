@@ -1,0 +1,42 @@
+# 178 | Betreff Dringend | Betreff: Dringend | Memory_Reboot | 1
+T 26
+U Papa, leg das Handy weg.
+O Ich bin am Handy | Ich bin das Kind
+P A oder B? Schau kurz auf deine Bildschirmzeit und schreib sie hier rein.
+S Ein Mann liegt am Meer, und sein Kopf sitzt noch im Büro.
+W Er ist zweitausend Kilometer weg und trotzdem erreichbar.
+F Er ist im Urlaub.
+V Der Körper fährt weg, der Kopf kommt nicht mit.
+A Die Freundin, die seit einer Stunde etwas erzählt. Der Vater mit Handy am Spielplatz.
+E Ein Moment, in dem man da war und trotzdem nicht dabei.
+Q erfunden
+Z %. Mail||170
+55554 Kleine Sein Sohn baut ihm eine Burg. Er sagt: Super. Ohne hochzuschauen.
+44444 Zahl Zweitausend Kilometer weg. Drei Sekunden bis zur Mail.
+43444 Falsch Er macht keinen Urlaub. Er arbeitet mit Sand.
+44343 Kleine Das Handy vibriert im Handtuch. Er hört nur das.
+43444 Ertappt Nur kurz schauen. Dann war der Strand leer.
+34434 Heimlich Er geht aufs Klo. Mit dem Handy. Dreimal pro Stunde.
+33443 Fremd Papa, schau! Ja, gleich.
+44334 Zahl Vierzehn Tage Sonne. Er weiß noch jede Mail.
+43343 Kleine Eine Welle holt seine Schuhe. Er tippt.
+33434 Widerspruch Alle sind baden. Er antwortet: Bin gerade weg.
+h1 Sein Sohn baut ihm eine Burg. Er sagt: Super. Ohne hochzuschauen. ~.5 >> Wie kommt er da raus?
+= see | jan 300 ernst handy; kindben 860 um traurig | burg9 600 1580 1 | 320 Super.@8 |
+b1 Mail vier. Betreff: Dringend. Es geht um die Kaffeemaschine. >> Und er?
+= chat Chef,Betreff: Dringend | Kaffeemaschine kaputt!!! @4; >Schau ich mir gleich an 👍 @7 | | | z=4 vibrieren@3:.4
+b3 Dann kommt eine Welle. Die Burg ist weg. ~1 >> Hat er sie gesehen?
+= see | jan 300 ernst handy !5; jan 300 auf @5; kindben 860 um traenen | burg9 600 1580 1 @0 !5 | | z=14 platsch@3 stille@e
+b4 Er fragt: Baust du noch eine? Der Junge spielt schon am Handy. ~1 >> Von wem hat er das?
+= abend | jan 280 traurig; kindben 800 um ernst handy sitzt | | 300 Baust_du/noch_eine?@2 | z
+d1 Sie erzählt von ihrem Tag. Er sagt: Mhm. Seit zwanzig Minuten. >> Was hat sie gesagt?
+= abend | anna 280 traurig; sam 820 um ernst handy sitzt | lampe 550 420 | 780 Mhm.@7
+d2 Du bist zum ersten Mal ohne Stützräder gefahren. Papa hat telefoniert. ~.5 >> Hat er es gesehen?
+= park | kindlea 300 laecheln hoch; papa 820 ernst ohr | | 320 Papa,_schau!@6
+e1 Eigentlich wollte er keine Burg. Er wollte, dass du schaust. ~.6 >> Und wer war am Strand?
+= see | kindben 420 traurig | burg9 760 1580 1; sonne 840 480 .9
+g1 Das nennt man Phubbing. Das Handy sitzt zwischen euch. ~.5 >> Wie ruft man ihn zurück?
+= nacht | jan 300 muede handy; kindben 860 um traurig | | | begriff=PHUBBING@3 vibkurz@6
+k1 Bist du der am Handy? Oder das Kind mit der Burg? ~.8 >> Welche Seite bin ich?
+= see | jan 300 laecheln tief n14; kindben 860 um laecheln vor | burg9 600 1580 1; sonne 840 480 .9 |  | vogel@e
+C Sein Sohn baut ihm eine Burg. Er sagt: Super. Ohne hochzuschauen.\nNur kurz schauen. Dann war die Burg weg.\n\nBist du der am Handy? Oder das Kind mit der Burg?\nSchreib A oder B:\nA: Ich bin am Handy\nB: Ich bin das Kind\n\nSätze, die du nie gesagt hast, Teil 26. Folge für Teil 27.\n\n#eigentlich #psychologie #urlaub #handy #familie

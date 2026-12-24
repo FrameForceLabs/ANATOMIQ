@@ -1,0 +1,32 @@
+// Folge 159 „Rückwärts“. Aus skripte/159.txt gebaut (bau_folge.py), dort ändern.
+const FOLGE = {
+  anzeige: {}, ende: ['k1', 'ende', 1.6],
+  faden: { stellen: [[null, 0], [["a1", 0], 0.0, 0.05], [["b1", 0], 1.0, 0.6], [["b2", 0], 20.0, 0.6], [["b3", 0], 50.0, 0.6]], zeige: v => zaehler9(v, "% Lacher", "", 170, 310) },
+  schnitt: [
+    {"s": "b", "raum": "strasse", "ohne": 1, "kam": [[540, 960, 1.12], [540, 960, 1]], "c": {"r": "strasse", "wer": "tom 150 um geht s.85 ;  mira 330 um geht s.85 ;  ben 560 geht laecheln ;  jan 780 um geht s.85 ;  nina 940 um geht s.85", "t6": ["h1", 6], "sagt": "780 Haha! @t6"}},
+    {"s": "b", "ab": ["a1", 0], "raum": "strasse", "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "strasse", "wer": "ben 420 geht laecheln", "p": "laterne 960 1500 ;  sonne 800 480 .8", "zz": 1}},
+    {"s": "b", "ab": ["b1", 0], "raum": "strasse", "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "strasse", "wer": "ben 260 ernst ;  tom 760 um laecheln vor", "p": "laterne 960 1500", "t2": ["b1", 2], "sagt": "740 Wie_läufst/du_denn? @t2", "zz": 1}},
+    {"s": "b", "ab": ["b2", 0], "raum": "strasse", "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "strasse", "wer": "ben 260 sorge ;  opa 640 um streng vor ;  mama 840 um ernst", "t3": ["b2", 3], "sagt": "640 Macht_man/hier_nicht. @t3", "zz": 1}},
+    {"s": "b", "ab": ["b3", 0], "raum": "strasse", "kam": [[540, 960, 1], [540, 980, 1.05]], "c": {"r": "strasse", "t5": ["b3", 5], "wer": "ben 420 um traurig geht !t5 ;  ben 420 um laecheln geht @t5 ;  tom 700 um laecheln ruht s.85 ;  mira 880 um laecheln ruht s.85", "p": "stern 540 600 .5", "zz": 1}},
+    {"s": "b", "ab": ["b4", 0], "raum": "see", "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "see", "wer": "ben 420 um laecheln geht ;  tom 180 um geht laecheln s.85", "zz": 1}},
+    {"s": "b", "ab": ["d1", 0], "raum": "still", "ohne": 1, "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "blau", "wer": "lea 300 muede sitzt ;  jan 820 um muede sitzt", "p": "wanduhr 550 600 1 9 ;  tisch 560 1560 ;  laptop 460 1226 .8 ;  laptop 660 1226 .8"}},
+    {"s": "b", "ab": ["d2", 0], "raum": "garten", "ohne": 1, "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "gruen", "t5": ["d2", 5], "wer": "kindnina 330 laecheln hoch !t5 ;  kindnina 330 traurig @t5 ;  kindjan 780 um ernst", "t8": ["d2", 8], "sagt": "760 Was_soll/das? @t8"}},
+    {"s": "b", "ab": ["g1", 0], "raum": "still", "ohne": 1, "kam": [[540, 960, 1], [540, 980, 1.05]], "c": {"r": "grau", "wer": "tom 180 um ;  mira 360 um ;  ben 560 ;  jan 760 um ;  nina 940 um", "begriff": "GRUPPENZWANG", "tb": ["g1", 2]}},
+    {"s": "b", "ab": ["e1", 0], "raum": "nacht", "ohne": 1, "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "stadt", "wer": "ben 420 ernst haengt", "p": "mond 830 500 .9 ;  laterne 960 1500"}},
+    {"s": "b", "ab": ["k1", 0], "raum": "garten", "ohne": 1, "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "park", "wer": "nina 420 laecheln hoch zu", "p": "sonne 830 480 1", "t3": ["k1", 3], "sagt": "440 ♪_♫ @t3"}},
+  ],
+  klang: [
+    [["h1", 3], "laufen", 0.5],
+    [["h1", 6], "plopp", 0.35],
+    [["h1", "ende", 0], "stille", 0.5],
+    [["b1", 2], "plopp", 0.35],
+    [["b2", 3], "plopp", 0.35],
+    [["b3", 4], "wisch", 0.5],
+    [["b4", 6], "stille", 0.5],
+    [["b4", "ende", 0], "platsch", 0.5],
+    [["d2", 8], "plopp", 0.35],
+    [["g1", 2], "stempel", 0.45],
+    [["k1", 3], "plopp", 0.35],
+    [["k1", "ende", 0.3], "herz", 0.8],
+  ],
+};

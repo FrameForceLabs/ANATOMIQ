@@ -1,0 +1,16 @@
+{
+ "titel": "Das brave Kind",
+ "zeilen": [
+  {"id":"h1","scene":0,"text":"Man merkt sie gar nicht. Das ist das schönste Lob ihrer Kindheit.","hold":0.5},
+  {"id":"a1","scene":1,"text":"Ihr Bruder schreit. Alle rennen. Sie räumt leise auf.","hold":0.35},
+  {"id":"b1","scene":2,"text":"Hundertmal hört sie: Mit dir hat man gar keine Arbeit.","hold":0.35},
+  {"id":"b2","scene":2,"text":"Sie hat Hunger. Sie sagt nichts. Das wäre ja Arbeit.","hold":0.5},
+  {"id":"b3","scene":2,"text":"Sie hat Fieber. Sie legt sich selbst ins Bett.","hold":0.6},
+  {"id":"b4","scene":2,"text":"Mit dreißig fragt der Kellner: Und Sie? Sie schaut zu den anderen.","hold":0.35},
+  {"id":"d1","scene":3,"text":"Ihr Freund fragt, wohin in den Urlaub. Sie sagt: Mir egal.","hold":0.35},
+  {"id":"d2","scene":3,"text":"Zum Geburtstag wünscht sie sich: nichts. Wie jedes Jahr.","hold":0.35},
+  {"id":"g1","scene":4,"text":"So entsteht das brave Kind. Geliebt fürs Verschwinden.","hold":0.5},
+  {"id":"e1","scene":5,"text":"Eigentlich warst du nie einfach. Du hast dich nur leicht gemacht.","hold":0.5},
+  {"id":"k1","scene":6,"text":"Was willst du essen, wenn keiner zuschaut?","hold":0.8}
+ ]
+}

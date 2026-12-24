@@ -1,0 +1,32 @@
+// Folge 172 „Der Vogel mit dem Ring“. Aus skripte/172.txt gebaut (bau_folge.py), dort ändern.
+const FOLGE = {
+  anzeige: {}, ende: ['k1', 'ende', 1.6],
+  faden: { stellen: [[null, 0], [["h1", 0], 20.0, 0.05], [["b1", 0], 0.0, 0.6], [["b2", 4], 20.0, 0.6], [["b3", 0], 1.0, 0.6]], zeige: v => zaehler9(v, "% Fisch~e", "", 170, 310) },
+  schnitt: [
+    {"s": "b", "raum": "see", "kam": [[540, 960, 1.12], [540, 960, 1]], "c": {"r": "see", "p": "boot9 600 1520 1.1 ;  kormoran 540 1330 1.5 fisch", "zz": 1}},
+    {"s": "b", "ab": ["a1", 0], "raum": "see", "ohne": 1, "kam": [[540.0, 1050.0, 1.06], [540.0, 1050.0, 1.05]], "c": {"r": "see", "t4": ["a1", 4], "p": "kormoran 480 1500 3 ;  pfeil 660 1000 1 @t4"}},
+    {"s": "b", "ab": ["b1", 0], "raum": "see", "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "see", "wer": "opa 260 laecheln reicht y1500", "p": "boot9 560 1560 1.4 ;  kormoran 760 1440 1.2", "t4": ["b1", 4], "sagt": "300 Du_hast_es_gut. @t4", "zz": 1}},
+    {"s": "b", "ab": ["b2", 0], "raum": "see", "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "see", "wer": "opa 300 laecheln reicht y1500", "p": "boot9 560 1560 1.4 ;  kormoran 760 1440 1.2 fisch ;  eimer 480 1440 .8 voll", "zz": 1}},
+    {"s": "b", "ab": ["b3", 0], "raum": "abend", "kam": [[540, 960, 1], [540, 980, 1.05]], "c": {"r": "abend", "wer": "opa 280 laecheln vor", "p": "kormoran 720 1560 1.7 ;  fisch 540 1250 .5", "zz": 1}},
+    {"s": "b", "ab": ["b4", 0], "raum": "see", "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "see", "p": "kormoran 540 1500 2 frei ;  sonne 840 480 1", "zz": 1}},
+    {"s": "b", "ab": ["d1", 0], "raum": "still", "ohne": 1, "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "blau", "wer": "lea 330 muede sitzt gesicht", "p": "tisch 700 1560 ;  laptop 700 1226 1.2 ;  schild 780 640 .8 Bonus!"}},
+    {"s": "b", "ab": ["d2", 0], "raum": "abend", "ohne": 1, "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "abend", "wer": "papa 800 um laecheln reicht haelt=geld ;  kindben 300 ernst", "t9": ["d2", 9], "sagt": "760 Jura! @t9"}},
+    {"s": "b", "ab": ["g1", 0], "raum": "nacht", "ohne": 1, "kam": [[540, 960, 1], [540, 980, 1.05]], "c": {"r": "nacht", "p": "kormoran 540 1500 2.2", "begriff": "ILLUSION VON FREIHEIT", "tb": ["g1", 3]}},
+    {"s": "b", "ab": ["e1", 0], "raum": "see", "ohne": 1, "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "see", "wer": "jan 420 ernst gesicht", "p": "kormoran 780 1560 1.6"}},
+    {"s": "b", "ab": ["k1", 0], "raum": "see", "ohne": 1, "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "see", "wer": "jan 420 ernst haengt", "p": "vogel9 800 700 1.6 ;  sonne 850 460 .7"}},
+  ],
+  klang: [
+    [["h1", 3], "platsch", 0.5],
+    [["h1", "ende", 0], "stille", 0.5],
+    [["b1", 4], "plopp", 0.35],
+    [["b2", 0], "platsch", 0.5],
+    [["b2", 2], "platsch", 0.5],
+    [["b2", 3], "platsch", 0.5],
+    [["b4", "ende", 0], "stille", 0.5],
+    [["d2", 9], "plopp", 0.35],
+    [["g1", 3], "stempel", 0.45],
+    [["g1", 8], "metall", 0.5],
+    [["k1", 4], "fluegel", 0.5],
+    [["k1", "ende", 0.3], "herz", 0.8],
+  ],
+};

@@ -1,0 +1,45 @@
+# 108 | Zuletzt online | Zuletzt online | Skins_2 | 1
+S Sie weiß auf die Minute, wann er online war, und er weiß nicht, dass sie weint.
+W Sie kennt seine Zeiten, er kennt sie nicht.
+F Sie ist eifersüchtig.
+V Das Zählen fühlt sich an wie Nähe.
+A Das Kind, das an den Schritten hört, wie Papa gelaunt ist. Der Punkt neben dem Namen des Chefs.
+E Der Mensch, dessen Punkt man beobachtet.
+Q erfunden
+55454 Zahl Er war nachts um zwei online. Sie weiß es. Sie zählt mit.
+44444 Kleine Sie schaut auf einen grünen Punkt. Seit drei Stunden.
+43444 Falsch Du kontrollierst ihn nicht. Du suchst ihn.
+44343 Widerspruch Sie kennt jede seiner Minuten. Er kennt keine Träne.
+43444 Ertappt Du weißt, wann er schläft. Er weiß nicht, dass du wach bist.
+34434 Heimlich Sie hat eine Liste. Keiner weiß davon.
+33443 Fremd Du warst lange wach, sagt sie. Er erschrickt.
+44334 Zahl Einundvierzigmal nachgesehen. Vor dem Frühstück.
+43343 Kleine Der Punkt geht aus. Sie atmet wieder.
+33434 Widerspruch Er ist online. Nur nicht für sie.
+Z % ×|NACHGESEHEN|170
+h1 Er war nachts um zwei online. Sie weiß es. Sie zählt mit. ~.4 >> Warum zählt sie das?
+= bett nacht | nina muede | uhr 760 540 02:14; handygross 880 1300 .42 online | | vibkurz@5
+a1 Fünfmal nachgesehen. Zuletzt online: zweiundzwanzig Uhr acht. >> Mit wem schreibt er?
+= chat Leo,zuletzt online 22:08 | >Schlaf gut ❤️ | | | z=5
+b1 Zwanzigmal. Der Punkt wird grün. Ihr Herz klopft. >> Schreibt er ihr?
+= chat Leo,online | >Schlaf gut ❤️ | | | z=20 herz@e:.8
+b2 Er schreibt nicht. Der Punkt geht wieder aus. ~.6 >> Wem hat er geschrieben?
+= bett nacht | nina traurig | uhr 760 620 .8 02:31 | ~330 Wer_ist_es?@e | z
+b3 Vierzigmal. Vor dem Frühstück. Sie macht sich eine Liste. >> Wozu?
+= warm | nina 280 muede sitzt tief | tisch 660 1560; lampe 660 430; zettel 640 1130 .8 02:14/02:31/06:50 // tasse 860 1226 | | z=40 stift@5
+b4 Sie weiß jetzt genau, wann er wach ist. >> Und was weiß er von ihr?
+= blau | nina 300 ernst reicht | zettel 720 640 1.3 02:14/02:31/06:50 | | z
+b5 Er weiß nicht mal, dass sie geweint hat. ~.7 >> Woher kommt dieses Lauschen?
+= park | ben 760 um laecheln; nina 280 traenen | baum 960 1480 .8 | 740 Na,_alles_gut?@4
+d1 Als Kind hast du an den Schritten gehört, wie Papa gelaunt ist. >> Machst du das noch?
+= nacht | kindnina 300 sorge ernst; papa 850 um geht schatten | tuer 850 1500 1.1 offen | | schritt@6 schritt@8
+d2 Heute reicht ein Punkt vom Chef im Chat. Und dein Bauch zieht. >> Was suche ich da?
+= blau | jan 280 ernst sitzt sorge tief | tisch 640 1560; laptop 640 1226 1.3 Chef_●
+g1 Das ist Obsession. Zählen fühlt sich an wie Nähe. ~.5 >> Aber ist es Nähe?
+= nacht | nina 330 muede handy | nachtfenster 760 640 | | begriff=OBSESSION@2
+e1 Eigentlich kennst du nur seine Zeiten. Und er kennt dich nicht. ~.5 >> Wer sieht denn mich?
+= nacht | nina 300 traurig handy n16; ben 850 um geist ernst
+k1 Wer hat zuletzt gemerkt, dass du nicht schläfst? ~.8 >> War es er?
+= warm | nina 300 ernst; mama 840 um laecheln reicht haelt=tasse | lampe 560 440
+C Du weißt, wann er zuletzt online war. Weiß er, wann du zuletzt geweint hast?
+C Zählen fühlt sich an wie Nähe. Es ist keine.\n\nWer hat zuletzt gemerkt, dass du nicht schläfst?\n\n#eigentlich #psychologie #overthinking #beziehung #zuletztonline

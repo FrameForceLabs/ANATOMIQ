@@ -1,0 +1,33 @@
+// Folge 102 „Die Lampe“. Aus skripte/102.txt gebaut (bau_folge.py), dort ändern.
+const FOLGE = {
+  anzeige: {}, ende: ['k1', 'ende', 1.6],
+  faden: { stellen: [[null, 0], [["a1", 0], 1.0, 0.05], [["b1", 0], 12.0, 0.6], [["b4", 0], 50.0, 0.6], [["b5", 0], 70.0, 0.6], [["e1", 0], 100.0, 0.6]], zeige: v => zaehler9(v, "Nacht %", "", 170, 310) },
+  schnitt: [
+    {"s": "b", "raum": "nacht", "ohne": 1, "kam": [[600.0, 1150.0, 1.06], [600.0, 1150.0, 1.2]], "c": {"r": "stadt", "p": "haus 540 1500 1.3 ;  mond 850 480"}},
+    {"s": "b", "ab": ["a1", 0], "raum": "nacht", "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "nacht", "wer": "lea 330 laecheln vor", "p": "nachtfenster 740 700 1.4 ;  stehlampe 740 1560 1", "zz": 1}},
+    {"s": "b", "ab": ["b1", 0], "raum": "nacht", "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "nacht", "wer": "lea 270 laecheln ;  tom 700 um muede n12", "p": "tuer 850 1500 1 offen ;  stehlampe 90 1560 .8", "zz": 1}},
+    {"s": "bett", "ab": ["b2", 0], "raum": "nacht", "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "nacht", "wer": "tom zu", "p": "stehlampe 940 1300 .8", "zz": 1}},
+    {"s": "bett", "ab": ["b3", 0], "raum": "still", "ohne": 1, "kam": [[540, 960, 1], [540, 980, 1.05]], "c": {"r": "blau", "wer": "lea ernst"}},
+    {"s": "b", "ab": ["b4", 0], "raum": "nacht", "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "nacht", "wer": "lea 330 muede n10", "p": "nachtfenster 740 700 1.4 ;  stehlampe 740 1560 1 ;  regen", "zz": 1}},
+    {"s": "b", "ab": ["b5", 0], "raum": "nacht", "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "stadt", "wer": "tom 300 laecheln hoch ;  ben 560 laecheln ;  nina 840 um laecheln", "t6": ["b5", 6], "p": "wort 540 560 .8 weit_weg @t6", "zz": 1}},
+    {"s": "b", "ab": ["c1", 0], "raum": "nacht", "ohne": 1, "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "stadt", "wer": "tom 330 traurig n16 geht", "p": "haus 830 1460 .7 ;  laterne 90 1500"}},
+    {"s": "bett", "ab": ["d1", 0], "raum": "nacht", "ohne": 1, "kam": [[540, 960, 1], [540, 980, 1.05]], "c": {"r": "nacht", "wer": "lea ernst", "p": "nachtfenster 760 560"}},
+    {"s": "bett", "ab": ["d2", 0], "raum": "nacht", "ohne": 1, "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "nacht", "wer": "lea muede", "p": "uhr 760 540 03:12", "vorn": "handygross 900 1330 .35"}},
+    {"s": "b", "ab": ["g1", 0], "raum": "nacht", "ohne": 1, "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "nacht", "wer": "lea 330 ernst haengt", "p": "nachtfenster 740 700 1.4 ;  stehlampe 740 1560 1", "begriff": "GEWOHNHEIT", "tb": ["g1", 5]}},
+    {"s": "b", "ab": ["e1", 0], "raum": "nacht", "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "nacht", "wer": "lea 330 traurig", "p": "nachtfenster 740 700 1.4 ;  stehlampe 740 1560 1", "zz": 1}},
+    {"s": "b", "ab": ["k1", 0], "raum": "wohnzimmer", "ohne": 1, "kam": [[540, 960, 1], [540, 980, 1.05]], "c": {"r": "warm", "wer": "lea 360 laecheln reicht", "p": "fenster 740 700 1.4 #BFE8F8 ;  stehlampe 740 1560 1 aus"}},
+  ],
+  klang: [
+    [["a1", 5], "schalter", 0.5],
+    [["b1", 3], "tuerauf", 0.5],
+    [["b3", "ende", 0], "tuerzu", 0.4],
+    [["b4", 4], "donner", 0.5],
+    [["b5", 3], "klirr", 0.5],
+    [["c1", 2], "schritt", 0.5],
+    [["d1", 6], "rollen", 0.5],
+    [["d2", 5], "vibkurz", 0.5],
+    [["g1", 5], "stempel", 0.45],
+    [["k1", 0], "schalter", 0.5],
+    [["k1", "ende", 0.3], "herz", 0.8],
+  ],
+};

@@ -1,0 +1,43 @@
+# 185 | Der Satz im Spiegel | Der Satz im Spiegel | Resonace | 3
+S Ein Mann hört jeden Morgen einen Satz, den vor zwanzig Jahren jemand im Bus gesagt hat.
+W Der es gesagt hat, weiß es nicht mehr.
+F Er ist hässlich.
+V Ein fremder Satz ist zu seiner eigenen Stimme geworden.
+A Die Freundin sagt schön, er hört nett gemeint. Das Klassenfoto, auf dem er fehlt.
+E Ein Satz von früher, der heute noch spricht.
+Q erfunden; keine Diagnose
+55454 Zahl Ein Junge im Bus hat es einmal gesagt. Er hört es seit zwanzig Jahren.
+44444 Kleine Er putzt Zähne im Dunkeln.
+43444 Falsch Das ist nicht sein Spiegel. Das ist ein Busfenster.
+44343 Widerspruch Sie sagt: Du bist schön. Er sucht den Witz.
+43444 Ertappt Du weißt noch den Satz. Und was du anhattest.
+34434 Heimlich Auf jedem Foto steht er hinten.
+33443 Fremd Echt? Das hab ich mal gesagt?
+44334 Zahl Drei Wörter. Siebentausend Morgen.
+43343 Kleine Er dreht den Spiegel zur Wand.
+33434 Widerspruch Der andere hat es vergessen. Nach einer Haltestelle.
+Z % ×|GEHÖRT|170
+h1 Ein Junge im Bus hat es einmal gesagt. Er hört es seit zwanzig Jahren. ~.6 >> Was hat er gesagt?
+= grau | ben 330 traurig ernst | spiegel 780 1560 1.1; gesicht 780 1080 1 ben traurig | ~700 Bist_du/hässlich.@8 | z=7000 stille@e
+a1 Er ist vierzehn. Drei Wörter. Der ganze Bus lacht. Dann steigt der Junge aus. >> Und der Satz?
+= strasse | kindben 280 traurig; kindtom 720 um laecheln vor; kindjan 900 um laecheln | | 720 Bist_du/hässlich!@4 | z=1 tuerzu@e
+b1 Der Satz fährt weiter mit. Bis nach Hause. Bis vor den Spiegel. >> Bleibt er lange?
+= abend | kindben 330 traurig | spiegel 780 1560 1.1; gesicht 780 1120 .9 ben traurig | | z=2
+b2 Mit zwanzig putzt er Zähne im Dunkeln. Das ist einfacher. ~.6 >> Einfacher als was?
+= nacht | ben 420 ernst reicht haelt=zahnbuerste | | | z=2000 schrubben@3 schalter@0
+b3 Mit dreißig sagt sie: Du bist so schön. Er sucht den Witz. ~.8 >> Gibt es einen?
+= abend | mira 780 um laecheln reicht; ben 280 sorge | lampe 550 420 | 760 Du_bist/so_schön.@4 | z=5000
+b4 Mit vierunddreißig trifft er den Jungen. Der sagt: Echt? Das hab ich gesagt? ~1 >> Er weiß es nicht mal mehr?
+= stadt | ben 280 ernst; tom 800 um auf | laterne 960 1500 | 780 Echt?@6 | z=7000 stein@7 stille@e
+d1 Auf Fotos stehst du immer hinten. Wer hat dich da hingestellt? >> War ich das?
+= park | anna 420 laecheln; jan 620 um laecheln; lea 800 um laecheln; ben 960 um ernst s.75
+d2 Mama sagte über sich selbst: Ich seh furchtbar aus. Du standest daneben. ~.5 >> Und was hast du gelernt?
+= rosa | mama 330 traurig; kindnina 160 ernst | spiegel 780 1560 1.1; gesicht 780 1080 1 mama traurig
+g1 Das ist Scham. Ein fremder Satz zieht ein und zahlt keine Miete. ~.5 >> Wann zieht er aus?
+= nacht | ben 420 traurig; kindtom 800 um schatten vor | | | begriff=SCHAM@2
+e1 Eigentlich siehst du im Spiegel nicht dich. Du siehst einen Bus von früher. ~.7 >> Und wer steht da wirklich?
+= grau | ben 330 ernst | spiegel 780 1560 1.1; gesicht 780 1080 1 ben ernst
+k1 Welcher Satz wohnt noch bei dir, obwohl der Mensch längst weg ist? ~.8 >> Kündige ich ihm?
+= warm | ben 330 laecheln | spiegel 780 1560 1.1; gesicht 780 1080 1 ben laecheln | | tuerauf@e:.4
+C Ein Junge im Bus hat es einmal gesagt. Er hört es seit zwanzig Jahren.
+C Der andere hat es nach einer Haltestelle vergessen.\n\nWelcher Satz wohnt noch bei dir?\n\n#eigentlich #psychologie #scham #selbstbild #mobbing

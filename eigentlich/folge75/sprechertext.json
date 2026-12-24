@@ -1,0 +1,19 @@
+{
+ "titel": "Dreizehntausend Kilometer",
+ "zeilen": [
+  {"id":"h1","scene":0,"text":"Er fliegt dreizehntausend Kilometer. Zu einer, die nicht fliegen kann.","hold":0.4},
+  {"id":"a1","scene":1,"text":"Das ist echt. Ein Dorf in Kroatien.","hold":0.35},
+  {"id":"a2","scene":1,"text":"Malena wurde angeschossen. Sie wird nie wieder weit fliegen.","hold":0.35},
+  {"id":"a3","scene":1,"text":"Ein Hausmeister pflegt sie. Auf seinem Dach baut er ihr ein Nest.","hold":0.35},
+  {"id":"b1","scene":2,"text":"Eines Tages landet ein Storch neben ihr. Klepetan.","hold":0.35},
+  {"id":"b2","scene":2,"text":"Im Sommer muss er fort, bis nach Südafrika. Sie kann nicht mit.","hold":0.35},
+  {"id":"b3","scene":2,"text":"Im Frühling steht er wieder auf ihrem Dach.","hold":0.35},
+  {"id":"b4","scene":2,"text":"Jahr zwei. Jahr zehn. Jahr neunzehn.","hold":0.35},
+  {"id":"b5","scene":2,"text":"Einmal sagen alle, er ist tot. Dann landet er.","hold":0.7},
+  {"id":"c1","scene":3,"text":"Zwanzig Jahre lang. Bis sie stirbt. Er ist bei ihr.","hold":0.6},
+  {"id":"d1","scene":4,"text":"Er wohnt vierzig Minuten von dir entfernt.","hold":0.35},
+  {"id":"d2","scene":4,"text":"Er schreibt: Diese Woche schaffe ich es leider nicht.","hold":0.6},
+  {"id":"e1","scene":5,"text":"Eigentlich liegt es nie an der Entfernung.","hold":0.5},
+  {"id":"k1","scene":6,"text":"Für wen würdest du losfliegen?","hold":0.7}
+ ]
+}

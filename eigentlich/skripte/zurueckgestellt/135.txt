@@ -1,0 +1,45 @@
+# 135 | Der Fehler | Der Fehler | two_faced | 5
+S Eine Frau entschuldigt sich vor allen für einen Fehler, den niemand gesehen hat.
+W Erst durch die Entschuldigung sehen ihn alle.
+F Alle haben es bemerkt.
+V Die anderen denken gerade an sich selbst.
+A Der Fleck auf der Bluse. Das eine falsche Wort beim Schulgedicht.
+E Ein peinlicher Moment, an den sich nur einer erinnert.
+Q erfunden; Spotlight Effekt ist ein bekannter Begriff der Psychologie
+55454 Widerspruch Keiner hat ihren Fehler bemerkt. Bis sie sich dafür entschuldigt.
+44444 Zahl Zwölf Leute im Raum. Einer hat es gemerkt. Sie.
+43444 Falsch Sie schauen nicht dich an. Sie schauen auf die Uhr.
+44343 Kleine Sie verdeckt den Fleck. Jetzt sieht ihn jeder.
+43444 Ertappt Du denkst noch an den Satz von 2014. Sonst keiner.
+34434 Heimlich Sie ist seit zwei Tagen rot. Innen.
+33443 Fremd Welcher Fehler, fragt der Chef.
+44334 Zahl Folie sieben. Ein Komma. Zwei schlaflose Nächte.
+43343 Kleine Alle klatschen. Sie hört nur das Komma.
+33434 Widerspruch Sie wollte unsichtbar sein. Und stellte sich ins Licht.
+Z Folie %||170
+h1 Keiner hat ihren Fehler bemerkt. Bis sie sich dafür entschuldigt. ~.4 >> Welcher Fehler?
+= blau | lea 260 sorge gesicht; tom 620 um ernst; mira 780 um ernst; chef 940 um ernst | | 330 Sorry!@8 | stille@e:.6
+a1 Folie eins. Lea stellt ihr Projekt vor. Alles läuft gut. >> Und dann?
+= blau | lea 260 laecheln vor | schild 760 700 .9 Umsatz/2026; tisch 760 1560; laptop 760 1226 1 | | z=1
+b1 Folie sieben. Da fehlt ein Komma. Ihr wird heiß. >> Hat es jemand gesehen?
+= blau | lea 260 sorge gesicht n10 | schild 760 700 .9 Danke/liebes_Team; pfeil 700 860 .6 @5 | | z=7 herz@6:.6
+b2 Der Chef runzelt die Stirn. Tom flüstert. Es geht um sie. >> Woher weiß sie das?
+= blau | tom 300 ernst sitzt; chef 760 um streng sitzt | tisch 540 1560 | 340 Pst_…@6 | z
+b3 Tom fragt nach dem Mittagessen. Der Chef hat Bauchweh. ~.6 >> Und Lea?
+= blau | tom 300 laecheln sitzt; chef 760 um sorge sitzt ruht | tisch 540 1560 | 340 Pizza?@4; ~760 Uff.@8 | z
+b4 Letzte Folie. Lea sagt: Tut mir leid wegen dem Komma. ~.6 >> Und die anderen?
+= blau | lea 260 traurig | schild 760 700 .9 Ende | 320 Tut_mir_leid_…@4 | z=12
+b5 Zwölf Köpfe drehen sich um. Alle suchen jetzt das Komma. ~.6 >> Wer hat sie verraten?
+= grau | tom 420 ernst; mira 600 ernst; jan 780 ernst; chef 950 ernst; lea 160 sorge gesicht | | 640 Welches_Komma?@7 | z schritt@2
+d1 In der Schule hat sie mal „Mama“ zur Lehrerin gesagt. Sie weiß es noch. >> Und die Lehrerin?
+= gruen | kindlea 330 sorge gesicht; oma 800 um ernst | | 360 Mama?@6
+d2 Auf dem Date hat sie einen Fleck. Er überlegt, ob er zu viel redet. >> Denken alle nur an sich?
+= abend | lea 280 sorge sitzt brust; ben 830 um sorge sitzt | lampe 550 420; tisch 550 1560; kerze 550 1226 | ~320 Der_Fleck!@6; ~790 Red_ich/zu_viel?@12
+g1 Das ist der Spotlight Effekt. Du glaubst, das Licht liegt auf dir. ~.5 >> Und wo liegt es wirklich?
+= nacht | lea 540 sorge ernst | spot 540 1640 | | begriff=SPOTLIGHT_EFFEKT@3 schalter@5
+e1 Eigentlich hat dich nicht der Fehler verraten. Das warst du selbst. ~.5 >> Und wenn ich schweige?
+= blau | lea 420 ernst haengt | schild 800 1100 .7 ,
+k1 Welchen Fehler kennst heute nur noch du? ~.8 >> Darf ich ihn vergessen?
+= warm | lea 420 laecheln | lampe 700 420; tischlein 760 1560; tasse 760 1226
+C Keiner hat das fehlende Komma gesehen. Bis sie sich entschuldigt hat.
+C Die anderen denken gerade an ihr Mittagessen.\n\nWelchen Fehler kennst heute nur noch du?\n\n#eigentlich #psychologie #spotlighteffekt #selbstzweifel #peinlich

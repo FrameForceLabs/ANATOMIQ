@@ -1,0 +1,31 @@
+// Folge 165 „Ein Schluck am Tag“. Aus skripte/165.txt gebaut (bau_folge.py), dort ändern.
+const FOLGE = {
+  anzeige: {}, ende: ['k1', 'ende', 1.6],
+  faden: { stellen: [[null, 0], [["h1", 0], 0.0, 0.05], [["a1", 0], 100.0, 0.6], [["b1", 0], 75.0, 0.6], [["b2", 0], 50.0, 0.6], [["b3", 0], 25.0, 0.6], [["b4", 0], 3.0, 0.6]], zeige: v => zaehler9(v, "% %", "VOLL", 170, 270) },
+  schnitt: [
+    {"s": "b", "raum": "still", "kam": [[540, 960, 1.12], [540, 960, 1]], "c": {"r": "grau", "wer": "jan 330 muede", "p": "tischlein 780 1560 ;  glas 780 1226 1.6 0", "zz": 1}},
+    {"s": "b", "ab": ["a1", 0], "raum": "abend", "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "abend", "wer": "jan 330 laecheln hoch ;  ben 940 um laecheln s.85", "p": "tischlein 680 1560 ;  glas 680 1226 1.6 1 ;  wort 640 640 1 ♪_♫", "zz": 1}},
+    {"s": "b", "ab": ["b1", 0], "raum": "wohnzimmer", "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "warm", "wer": "jan 330 ernst", "p": "tischlein 780 1560 ;  glas 780 1226 1.6 .75 ;  karton 540 1560 .9 Gitarre", "t6": ["b1", 6], "sagt": "~340 Nur_kurz. @t6", "zz": 1}},
+    {"s": "b", "ab": ["b2", 0], "raum": "nacht", "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "nacht", "wer": "jan 330 ernst handy", "p": "tischlein 780 1560 ;  glas 780 1226 1.6 .5 ;  kalender 780 640 .9 Mär", "zz": 1}},
+    {"s": "b", "ab": ["b3", 0], "raum": "still", "kam": [[540, 960, 1], [540, 980, 1.05]], "c": {"r": "blau", "wer": "jan 330 laecheln", "p": "tischlein 780 1560 ;  glas 780 1226 1.6 .25", "zz": 1}},
+    {"s": "b", "ab": ["b4", 0], "raum": "wohnzimmer", "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "warm", "wer": "nina 820 um laecheln ;  jan 280 traurig", "p": "tischlein 550 1560 ;  glas 550 1226 1.4 .03", "t8": ["b4", 8], "sagt": "~300 … @t8", "zz": 1}},
+    {"s": "b", "ab": ["d1", 0], "raum": "abend", "ohne": 1, "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "abend", "wer": "anna 330 traurig", "p": "zettel 780 900 1 Bin_gleich/da_❤️"}},
+    {"s": "b", "ab": ["d2", 0], "raum": "garten", "ohne": 1, "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "gruen", "wer": "kindben 420 ernst", "p": "bild 780 680 1.4 ;  sonne 780 680 .4"}},
+    {"s": "b", "ab": ["g1", 0], "raum": "nacht", "ohne": 1, "kam": [[540, 960, 1], [540, 980, 1.05]], "c": {"r": "nacht", "wer": "jan 330 traurig", "p": "tischlein 780 1560 ;  glas 780 1226 1.6 .03", "begriff": "VERLUST", "tb": ["g1", 4]}},
+    {"s": "b", "ab": ["e1", 0], "raum": "nacht", "ohne": 1, "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "nacht", "wer": "jan 420 ernst haengt", "p": "mond 830 520 .9"}},
+    {"s": "b", "ab": ["k1", 0], "raum": "wohnzimmer", "ohne": 1, "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "warm", "wer": "jan 330 laecheln vor", "p": "tischlein 780 1560 ;  glas 780 1226 1.6 .3 ;  fenster 780 620 .8"}},
+  ],
+  klang: [
+    [["h1", "ende", 0], "tropfen", 0.5],
+    [["b1", 1], "tropfen", 0.5],
+    [["b1", 6], "plopp", 0.35],
+    [["b2", 1], "tropfen", 0.5],
+    [["b3", 1], "tropfen", 0.5],
+    [["b4", 8], "plopp", 0.35],
+    [["b4", "ende", 0], "stille", 0.5],
+    [["g1", 4], "stempel", 0.45],
+    [["g1", 6], "tropfen", 0.5],
+    [["k1", 2], "giessen", 0.6],
+    [["k1", "ende", 0.3], "herz", 0.8],
+  ],
+};

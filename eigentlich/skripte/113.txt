@@ -1,0 +1,43 @@
+# 113 | Leise weinen | Leise weinen | snowfall | 3
+S Ein Mädchen lernt, so zu weinen, dass niemand es hört.
+W Sie braucht Trost und tut alles, damit keiner kommt.
+F Sie ist tapfer.
+V Sie hat gelernt, dass ihre Tränen andere wütend machen.
+A Die Dusche läuft, damit der Partner nichts hört. Auf der Arbeit ist es Heuschnupfen.
+E Ein Mensch, vor dem man laut weinen dürfte.
+Q erfunden
+55454 Kleine Sie beißt ins Kissen, damit keiner sie weinen hört. Sie ist sechs.
+44444 Zahl Mit sechs weint sie noch eine Minute. Dann lautlos.
+43444 Falsch Sie war kein tapferes Kind. Sie war ein vorsichtiges.
+44343 Widerspruch Sie braucht jemanden. Und macht die Tür zu.
+43444 Ertappt Du drehst die Dusche auf. Damit keiner es hört.
+34434 Heimlich Kaltes Wasser auf die Augen. Dann lächeln.
+33443 Fremd Hör auf zu heulen, sonst gebe ich dir einen Grund.
+44334 Zahl Zwanzig Jahre später sagt sie noch: Es ist nichts.
+43343 Kleine Sie weint nur im Auto. An der roten Ampel.
+33434 Widerspruch Alle sagen, sie weint nie. Sie weint täglich.
+Z mit %||160
+h1 Sie beißt ins Kissen, damit keiner sie weinen hört. Sie ist sechs. ~.5 >> Wer soll es nicht hören?
+= bett nacht | lea traurig zu | mond 820 560 .9; teddy 940 1330 .8 | | seufzer@3:.4
+a1 Mit vier hat sie noch laut geweint. Jemand kam. Aber wütend. ~.6 >> Was hat er gesagt?
+= abend | kindlea 300 traenen auf; papa 820 um streng auf vor | tuer 980 1500 1 offen | | z=4 dunkel@7
+b1 Er sagte: Hör auf zu heulen. Sonst hast du einen Grund. >> Was lernt sie daraus?
+= abend | kindlea 300 traurig n16; papa 800 um streng hueft | | 760 Hör_auf/zu_heulen!@2 | z
+b2 Mit sechs lernt sie es ohne Ton. >> Und mit zwölf?
+= bett nacht | lea traurig | wort 740 620 .7 … | | z=6 stille@3
+b3 Mit zwölf mit offenen Augen. Mitten am Tisch. >> Hat das keiner gesehen?
+= abend | kindlea 250 traenen; mama 900 um laecheln | lampe 560 420; tisch 600 1560 // teller 480 1226 .9 voll; teller 720 1226 .9 voll | 860 Schmeckt’s?@6 | z=12
+b4 Mit dreißig fragt ihr Mann: Ist was? Sie sagt: Nein, nichts. ~.6 >> Glaubt er ihr?
+= warm | lea 280 laecheln; sam 830 um sorge reicht | | 800 Ist_was?@5; 300 Nein,_nichts.@8 | z=30
+d1 Dann lässt sie die Dusche laufen. Damit er nichts hört. >> Kennst du das?
+= blau | lea 480 traenen zu | regen; wort 780 1180 .7 pschhh
+d2 Im Büro sagt sie: Das ist nur der Heuschnupfen. Im Januar. >> Was macht sie da?
+= blau | lea 280 laecheln; chef 830 um ernst | kalender 560 640 .9 Jan | 300 Heuschnupfen!@7
+g1 Sie versteckt ihre Gefühle. Früher war das Schutz. ~.5 >> Vor wem schützt es heute?
+= nacht | lea 400 traurig; kindlea 720 um geist traurig | schirm 720 1300 .8 | | begriff=SCHUTZ@6
+e1 Eigentlich weinst du nicht leise, weil es klein ist. Sondern weil keiner kam. ~.5 >> Wer käme heute?
+= bett nacht | lea traurig | tuer 860 1330 .8 zu
+k1 Vor wem dürftest du heute laut weinen? ~.8 >> Gibt es diesen Menschen?
+= warm | lea 380 traenen; mira 690 um traurig reicht | lampe 560 420
+C Sie war sechs und konnte schon lautlos weinen.
+C Es ist nichts. Der Satz, der meistens lügt.\n\nVor wem dürftest du heute laut weinen?\n\n#eigentlich #psychologie #kindheit #gefühle #innereskind

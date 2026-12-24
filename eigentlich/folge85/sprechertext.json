@@ -1,0 +1,18 @@
+{
+ "titel": "Die vergessene Nuss",
+ "zeilen": [
+  {"id":"h1","scene":0,"text":"Es hat die Nuss einfach vergessen. Darum steht hier ein Baum.","hold":0.4},
+  {"id":"a1","scene":1,"text":"Das ist echt. Im Herbst vergräbt ein Eichhörnchen sehr viele Nüsse.","hold":0.35},
+  {"id":"a2","scene":1,"text":"Eine hier. Eine da. Eine unter dem Zaun.","hold":0.35},
+  {"id":"b1","scene":2,"text":"Im Winter sucht es. Viele findet es. Diese nicht.","hold":0.35},
+  {"id":"b2","scene":2,"text":"Im Frühling platzt sie auf. Ganz leise.","hold":0.35},
+  {"id":"b3","scene":2,"text":"Zehn Jahre später ist sie größer als du.","hold":0.35},
+  {"id":"b4","scene":2,"text":"Fünfzig Jahre später klettern Kinder auf ihr herum.","hold":0.5},
+  {"id":"c1","scene":3,"text":"Das Eichhörnchen hat nie davon erfahren.","hold":0.5},
+  {"id":"d1","scene":4,"text":"In der Schule hast du einmal gesagt: Setz dich zu uns.","hold":0.35},
+  {"id":"d2","scene":4,"text":"Du weißt das gar nicht mehr.","hold":0.35},
+  {"id":"d3","scene":4,"text":"Sie ist heute dreißig. Sie weiß es noch genau.","hold":0.6},
+  {"id":"e1","scene":5,"text":"Eigentlich war das der wichtigste Satz ihres Jahres.","hold":0.5},
+  {"id":"k1","scene":6,"text":"Wer weiß nicht, was er bei dir gepflanzt hat?","hold":0.7}
+ ]
+}

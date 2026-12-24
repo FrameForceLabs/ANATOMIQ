@@ -1,0 +1,40 @@
+# 193 | Das gute Geschirr | Das gute Geschirr | Resonace | 6
+T 20
+U Heute nehmen wir die guten.
+O Heute das gute | Nur für Gäste
+P A oder B? Was liegt bei dir zu Hause noch mit Preisschild im Schrank?
+S Ein Mann isst vierzig Jahre vom kaputten Teller, damit der gute für die Gäste bleibt.
+W Die Gäste kamen erst zur Wohnungsauflösung.
+F Er ist bescheiden.
+V Er hielt sich selbst nie für einen Anlass.
+A Die Kerze, die nie brennen darf. Das Sonntagskleid, das zu klein wurde.
+E Etwas Gutes im Schrank, das man für andere aufhebt.
+Q erfunden
+Z Jahr %||170
+55454 Widerspruch Vierzig Jahre isst er vom kaputten Teller. Der gute ist für Gäste.
+44444 Zahl Zwölf Teller. Vierzig Jahre. Kein Kratzer.
+43444 Falsch Er ist nicht bescheiden. Er hält sich nicht für Besuch.
+44343 Kleine Er staubt die guten Tassen ab. Jeden Samstag.
+43444 Ertappt Du hast eine Kerze, die zu schön zum Anzünden ist.
+34434 Heimlich Einmal hat er daraus getrunken. Und gleich gespült.
+33443 Fremd Oh, das ist ja noch wie neu, sagt der Händler.
+44334 Zahl Fünf Euro für alles, sagt der Händler.
+43343 Kleine Der Teller hat einen Sprung. Er isst drum herum.
+33434 Widerspruch Er hat für alle gedeckt. Außer für sich.
+h1 Vierzig Jahre isst er vom kaputten Teller. Der gute ist für Gäste. ~.5 >> Wann kommen die?
+= abend | opa 330 ernst sitzt | tisch 720 1560; teller 720 1226 1.2 kaputt; lampe 700 420 | | z=40 klirr@5:.4
+a1 Zur Hochzeit bekommen sie ein Service. Zwölf Teller mit Goldrand. >> Wer hat davon gegessen?
+= warm | jan 280 laecheln; anna 480 um laecheln | regal9 800 1560 1 | | z=1
+b1 Jahr drei. Freunde kommen spontan. Sie sagt: Nein, nicht die guten. >> Für wen dann?
+= warm | anna 280 ernst vor; ben 860 um laecheln | regal9 560 1560 .9 | 300 Nicht_die/guten!@7 | z=3
+b3 Jahr neununddreißig. Sie ist nicht mehr da. Er deckt trotzdem für zwei. ~1 >> Mit welchem Teller?
+= nacht | opa 280 traurig sitzt | tisch 580 1560; teller 440 1226 .8 kaputt; teller 720 1226 .8 leer; stuhl 900 1560 .9 | | z=39 stille@e
+b4 Dann kommen Gäste. Mit Kisten. Einer sagt: Fünf Euro für alles. ~1 >> Wo ist er?
+= grau | tom 260 ernst reicht haelt=karton; mira 860 um ernst | regal9 560 1560 .9 | 280 5_Euro.@8 | z=40 papier@5
+e1 Eigentlich bist du selbst der Gast, auf den du wartest. ~.8 >> Darf ich mich einladen?
+= abend | opa 330 auf sitzt | tisch 740 1560; teller 740 1226 1.2 voll; kerze 900 1226 1
+g1 Das ist Aufschieben. Man wartet auf einen besonderen Tag und nennt den Rest Alltag. ~.5 >> Und was ist heute?
+= nacht | opa 420 ernst | teller 780 760 1.6 | | begriff=AUFSCHIEBEN@2
+k1 Nimmst du heute das gute Geschirr? Oder schonst du es für Fremde? ~.8 >> Welche Seite bin ich?
+= warm | nina 280 laecheln reicht | regal9 760 1560 1.1 |  | klirr@4:.4
+C Vierzig Jahre isst er vom kaputten Teller. Der gute ist für Gäste.\nDu bist selbst der Gast, auf den du wartest.\n\nNimmst du heute das gute Geschirr? Oder schonst du es für Fremde?\nSchreib A oder B:\nA: Heute das gute\nB: Nur für Gäste\n\nSätze, die du nie gesagt hast, Teil 20. Folge für Teil 21.\n\n#eigentlich #psychologie #reue #lebejetzt #alltag

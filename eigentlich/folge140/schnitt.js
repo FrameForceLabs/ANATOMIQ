@@ -1,0 +1,32 @@
+// Folge 140 „Der Regenschirm“. Aus skripte/140.txt gebaut (bau_folge.py), dort ändern.
+const FOLGE = {
+  anzeige: {}, ende: ['k1', 'ende', 1.6],
+  faden: { stellen: [[null, 0], [["h1", 0], 9.0, 0.05], [["a1", 0], 0.0, 0.6], [["b1", 0], 1.0, 0.6], [["b2", 0], 4.0, 0.6], [["b3", 0], 7.0, 0.6], [["b4", 0], 9.0, 0.6]], zeige: v => zaehler9(v, "Jahr %", "OHNE REGEN", 170, 270) },
+  schnitt: [
+    {"s": "b", "raum": "garten", "kam": [[540, 960, 1.12], [540, 960, 1]], "c": {"r": "park", "wer": "ben 420 ernst vor geht", "p": "sonne 830 480 .9 ;  schirm 670 960 1.35 ;  baum 960 1480 .8", "zz": 1}},
+    {"s": "b", "ab": ["a1", 0], "raum": "nacht", "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "stadt", "wer": "kindben 480 traenen ruht", "p": "regen ;  tuer 850 1460 .9 zu ;  blitz 300 560 1", "zz": 1}},
+    {"s": "b", "ab": ["b1", 0], "raum": "garten", "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "park", "wer": "ben 420 sorge vor", "p": "schirm 670 960 1.35 ;  sonne 850 480 .7", "t9": ["b1", 9], "sagt": "~400 Nur_Pause. @t9", "zz": 1}},
+    {"s": "b", "ab": ["b2", 0], "raum": "garten", "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "park", "wer": "tom 700 laecheln sitzt s.75 ;  nina 920 um laecheln sitzt s.75 ;  ben 260 ernst vor", "p": "schirm 510 960 1.25 ;  sonne 850 480 .7", "t4": ["b2", 4], "sagt": "720 Komm_her! @t4", "zz": 1}},
+    {"s": "b", "ab": ["b3", 0], "raum": "garten", "kam": [[540, 960, 1], [540, 980, 1.05]], "c": {"r": "park", "wer": "ben 420 muede sorge vor n12", "p": "schirm 670 960 1.35 ;  sonne 850 480 .7", "zz": 1}},
+    {"s": "b", "ab": ["b4", 0], "raum": "garten", "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "park", "wer": "ben 640 um ernst vor ;  kindnina 250 ernst", "p": "schirm 390 960 1.3 ;  sonne 850 480 .7", "t3": ["b4", 3], "sagt": "300 Regnet_es/nur_bei_dir? @t3", "zz": 1}},
+    {"s": "b", "ab": ["d1", 0], "raum": "abend", "ohne": 1, "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "abend", "wer": "ben 280 sorge ernst ;  lea 830 um laecheln reicht haelt=herz", "p": "lampe 550 420", "t8": ["d1", 8], "sagt": "~320 Wo_ist/der_Haken? @t8"}},
+    {"s": "bett", "ab": ["d2", 0], "raum": "nacht", "ohne": 1, "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "nacht", "wer": "ben sorge", "p": "schirm 640 1150 1.3 ;  mond 900 560 .7"}},
+    {"s": "b", "ab": ["g1", 0], "raum": "nacht", "ohne": 1, "kam": [[540, 960, 1], [540, 980, 1.05]], "c": {"r": "stadt", "wer": "ben 420 sorge vor", "p": "regen ;  schirm 670 960 1.35", "begriff": "DAUERALARM", "tb": ["g1", 2]}},
+    {"s": "b", "ab": ["e1", 0], "raum": "garten", "ohne": 1, "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "park", "wer": "kindben 420 ernst vor", "p": "schirm 610 1110 1.05 ;  sonne 850 480 .8"}},
+    {"s": "b", "ab": ["k1", 0], "raum": "garten", "ohne": 1, "kam": [[560.0, 900.0, 1.15], [540, 960, 1]], "c": {"r": "park", "wer": "ben 420 laecheln hoch zu", "p": "sonne 780 480 1.2 ;  baum 960 1480 .8"}},
+  ],
+  klang: [
+    [["h1", 2], "vogel", 0.4],
+    [["a1", 4], "donner", 0.8],
+    [["b1", 9], "plopp", 0.35],
+    [["b2", 4], "plopp", 0.35],
+    [["b3", "ende", 0], "seufzer", 0.5],
+    [["b4", 3], "plopp", 0.35],
+    [["b4", "ende", 0], "stille", 0.5],
+    [["d1", 8], "plopp", 0.35],
+    [["g1", 2], "stempel", 0.45],
+    [["g1", 5], "boe", 0.5],
+    [["k1", 3], "vogel", 0.5],
+    [["k1", "ende", 0.3], "herz", 0.8],
+  ],
+};

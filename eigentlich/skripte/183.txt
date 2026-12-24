@@ -1,0 +1,40 @@
+# 183 | Der Witz am Grab | Der Witz am Grab | Memory_Reboot | 5
+T 24
+U Papa fehlt mir.
+O Ich mache den Witz | Ich frage nach
+P A oder B? Darf man auf einer Beerdigung lachen?
+S Ein Mann macht auf der Beerdigung seines Vaters einen Witz, und alle sind erleichtert.
+W Alle lachen, und keiner fragt, wie es ihm geht.
+F Er kommt gut damit klar.
+V Der Witz ist die Tür, die er vor allen zumacht.
+A Der Spruch nach der Trennung. Der Klassenclown mit dem leeren Kühlschrank.
+E Ein Witz, der eigentlich ein Hilferuf war.
+Q erfunden
+Z %. Witz||170
+55454 Widerspruch Auf der Beerdigung seines Vaters bringt er alle zum Lachen. Nur einer weint.
+44444 Zahl Drei Witze am Grab. Der vierte bleibt ihm im Hals.
+43444 Falsch Er ist nicht lustig. Er ist schneller.
+44343 Kleine Er lacht zuerst. Damit keiner fragt.
+43444 Ertappt Du sagst haha. Und meinst: Bitte frag nochmal.
+34434 Heimlich Zu Hause redet er nicht. Da ist kein Publikum.
+33443 Fremd Der ist so stark, der macht sogar noch Witze.
+44334 Zahl Fünfzig Gäste. Fünfzig Lacher. Eine Umarmung zu wenig.
+43343 Kleine Seine Hand zittert am Glas. Er macht einen Spruch über das Glas.
+33434 Widerspruch Je trauriger er ist, desto lustiger wird er.
+h1 Auf der Beerdigung seines Vaters bringt er alle zum Lachen. Nur einer weint. ~.6 >> Wer ist der eine?
+= herbst | tom 330 laecheln vor; mama 640 um laecheln s.92; jan 800 um laecheln s.92; anna 940 um laecheln s.92 | kreuz9 150 1500 1 | 340 …_und_dann/sagt_er:_Prost!@4 | z=3 stille@e
+a1 Der erste Witz ist über Papas alte Mütze. Alle atmen auf. >> Er auch?
+= herbst | tom 330 laecheln vor; opa 780 um laecheln | muetze9 560 1040 1; kreuz9 1000 1500 .8 | | z=1
+b2 Der dritte über sich selbst. Seine Hand zittert dabei am Glas. ~.7 >> Sieht das jemand?
+= warm | tom 420 laecheln reicht haelt=tasse; ben 860 um laecheln | | | z=3 klirr@6:.4
+b3 Der vierte bleibt ihm im Hals. Alle warten auf die Pointe. ~1 >> Kommt sie?
+= warm | tom 330 auf; mama 700 um laecheln; ben 880 um laecheln | | 340 Und_dann_…@2 | z=4 stille@e
+b4 Nur seine kleine Nichte lacht nicht. Sie fragt: Weinst du? ~1 >> Was sagt er jetzt?
+= warm | kindlea 280 ernst; tom 760 um traenen | | 300 Weinst_du?@7 | z=0@8
+e1 Eigentlich war der Witz eine Tür. Und du hast gehofft, dass jemand klopft. ~.7 >> Hat jemand geklopft?
+= grau | tom 760 um traurig sitzt | tuer 400 1500 1.05 zu | | schlag@9:.3
+g1 Das ist Humor als Schild. Wer lacht, der fragt nicht. ~.5 >> Und dahinter?
+= nacht | tom 420 traurig vor | schild9 640 1120 1.5 | | begriff=HUMOR_ALS_SCHILD@2
+k1 Machst du den Witz? Oder bist du die, die nachfragt? ~.8 >> Welche Seite bin ich?
+= abend | tom 280 traurig; ben 800 um traurig reicht | lampe 550 420
+C Auf der Beerdigung seines Vaters bringt er alle zum Lachen. Nur einer weint.\nWer lacht, wird nicht gefragt.\n\nMachst du den Witz? Oder bist du die, die nachfragt?\nSchreib A oder B:\nA: Ich mache den Witz\nB: Ich frage nach\n\nSätze, die du nie gesagt hast, Teil 24. Folge für Teil 25.\n\n#eigentlich #psychologie #trauer #humor #gefühle

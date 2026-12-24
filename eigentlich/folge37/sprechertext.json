@@ -1,0 +1,20 @@
+{
+ "titel": "Der Rabe, der schwieg",
+ "zeilen": [
+  {"id":"h1","scene":0,"text":"Er hat sie nie angeschrien. Er hat etwas Schlimmeres getan.","hold":0.35},
+  {"id":"a1","scene":1,"text":"Zwei Raben teilen sich ein Nest.","hold":0.2},
+  {"id":"a2","scene":1,"text":"Eines Abends sagt sie: „Das hat mir wehgetan.“","hold":0.3},
+  {"id":"a3","scene":1,"text":"Er sagt nichts. Er dreht sich einfach um.","hold":0.4},
+  {"id":"b1","scene":2,"text":"Tag eins. Sie fragt, was los ist. Keine Antwort.","hold":0.3},
+  {"id":"b2","scene":2,"text":"Tag drei. Sie bringt ihm Futter. Er schaut durch sie hindurch.","hold":0.3},
+  {"id":"b3","scene":2,"text":"Tag sieben. Sie schläft nicht mehr. Sie sucht den Fehler bei sich.","hold":0.35},
+  {"id":"b4","scene":2,"text":"Dann sagt sie: „Es tut mir leid.“ Sie hat gar nichts getan.","hold":0.4},
+  {"id":"b5","scene":2,"text":"Und plötzlich redet er wieder.","hold":0.7},
+  {"id":"d1","scene":3,"text":"Das heißt Silent Treatment. Schweigen als Strafe. Bis du nachgibst.","hold":0.4},
+  {"id":"c1","scene":4,"text":"Er liest deine Nachricht. Und antwortet zwei Tage lang nicht.","hold":0.3},
+  {"id":"c2","scene":4,"text":"Als Kind wurde es am Tisch still, wenn du etwas falsch gemacht hast.","hold":0.3},
+  {"id":"c3","scene":4,"text":"Heute sagst du Entschuldigung, bevor du weißt, wofür.","hold":0.45},
+  {"id":"e1","scene":5,"text":"Eigentlich wolltest du nur Frieden.","hold":0.4},
+  {"id":"k1","scene":6,"text":"Warum entschuldigst du dich für sein Schweigen?","hold":0.5}
+ ]
+}

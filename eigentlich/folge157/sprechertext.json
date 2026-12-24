@@ -1,0 +1,16 @@
+{
+ "titel": "Elf Umzüge",
+ "zeilen": [
+  {"id":"h1","scene":0,"text":"Elf Umzüge hat er geschleppt. Bei seinem eigenen kommt keiner.","hold":0.5},
+  {"id":"a1","scene":1,"text":"Er schreibt in die Gruppe: Samstag, neun Uhr. Es gibt Pizza.","hold":0.35},
+  {"id":"b1","scene":2,"text":"Neun Uhr. Tom hat Rücken. Jan hat vergessen. Ben ist gelesen.","hold":0.35},
+  {"id":"b2","scene":2,"text":"Zehn Uhr. Einer schreibt: Sag Bescheid, wenn du fertig bist. Wegen der Pizza.","hold":0.35},
+  {"id":"b3","scene":2,"text":"Elf Uhr. Er trägt das Sofa allein. Stufe für Stufe.","hold":0.7},
+  {"id":"b4","scene":2,"text":"Dann nimmt jemand das andere Ende. Es ist die alte Nachbarin.","hold":0.8},
+  {"id":"d1","scene":3,"text":"Dein Chef sagt: Ohne Sie läuft hier nichts. Bis du krank bist.","hold":0.35},
+  {"id":"d2","scene":3,"text":"Als Kind kamen alle zu dir. Bis der Fußball platt war.","hold":0.5},
+  {"id":"g1","scene":4,"text":"Man nennt das Zweckfreundschaft. Sie brauchen dich. Das ist nicht mögen.","hold":0.5},
+  {"id":"e1","scene":5,"text":"Eigentlich warst du beliebt, solange du nichts gebraucht hast.","hold":0.6},
+  {"id":"k1","scene":6,"text":"Wer würde bei dir das andere Ende tragen?","hold":0.8}
+ ]
+}

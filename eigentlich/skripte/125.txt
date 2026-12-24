@@ -1,0 +1,40 @@
+# 125 | Die Tankstelle | Die Tankstelle | Memory_Reboot | 2
+T 7
+U Kannst du bitte kommen?
+O Ich fahre immer los | Ich melde mich morgen
+P A oder B? Sind die elf schuld oder er, weil er nie etwas gesagt hat?
+S Ein Mann geht für alle nachts ans Telefon, doch als er selbst anruft, nimmt keiner ab.
+W Alle nennen ihn Freund, aber keiner kennt seine Sorgen.
+F Seine Freunde sind gerade beschäftigt.
+V Er war eine Tankstelle: Man kommt, wenn man leer ist, und fährt wieder.
+A Die Freundin, die nach dem Ausheulen auflegt. Der Bruder, der nur bei Ärger klingelt.
+E Der Mensch, den man selbst nachts anrufen könnte.
+Q erfunden
+Z % gerettet||150
+55454 Zahl Elf Leute hat er nachts gerettet. Heute ruft er an. Keiner geht ran.
+44444 Kleine Er schläft mit Schuhen neben dem Bett. Falls jemand ihn braucht.
+43444 Falsch Sie haben nicht zu tun. Er hat nur nie gefragt.
+44343 Widerspruch Sein Telefon klingelt immer. Nur nie für ihn.
+43444 Ertappt Du kennst alle ihre Sorgen. Sie keine einzige von dir.
+34434 Heimlich Er sagt: Bei mir ist alles gut. Es ist drei Uhr.
+33443 Fremd Du bist der Einzige, den ich anrufen kann.
+44334 Zahl Elf Nummern. Elfmal Mailbox.
+43343 Kleine Er legt auf, bevor jemand fragen könnte.
+33434 Widerspruch Er ist für alle da. Deshalb fragt keiner.
+h1 Elf Leute hat er nachts gerettet. Heute ruft er an. Keiner geht ran. ~.5 >> Warum hilft ihm keiner?
+= nacht | ben 330 traurig ohr sitzt | uhr 760 620 03:07; nachtfenster 760 900 .8 | | z=11 vibrieren@6 stille@e
+a1 Der Erste rief um zwei Uhr an. Liebeskummer. Ben fuhr sofort los. >> Bedankte er sich?
+= stadt | | auto 540 1500 1.4 ben; mond 850 460 .9 | | z=1 rollen@9:.5
+b2 Alle sagten: Du bist der Einzige, den ich anrufen kann. >> War das ein Lob?
+= chat Alle,11 Kontakte | Bist du wach? @1; Kannst du kommen? @5; Du bist der Einzige! ❤️ @8 | | | z=11
+b3 Dann stirbt sein Vater. Er wählt die erste Nummer. Mailbox. ~.6 >> Und die zweite?
+= nacht | ben 420 traenen ohr | handygross 800 1150 .7 Mailbox @8 | | z=11 piep@9
+b4 Elf Nummern. Einer schreibt: Oje. Melde mich morgen! ~.7 >> Hat er sich gemeldet?
+= chat Paul,zuletzt gerade online | >Mein Vater ist gestorben. Hast du kurz Zeit?; Oje. Melde mich morgen! 🙏 @4
+e1 Eigentlich warst du nie allein. Du hast nur nie gesagt, dass du leer bist. ~.5 >> Und wenn ich es sage?
+= nacht | ben 420 traurig handy | balken 760 620 1 Akku/6
+g1 Das ist einseitige Hilfe. Er war kein Freund. Er war eine Tankstelle. ~.5 >> Wer tankt ihn auf?
+= stadt | ben 300 muede reicht; tom 660 geht laecheln; nina 860 geht laecheln | laterne 90 1500 | | begriff=TANKSTELLE@10
+k1 Bist du der, der immer losfährt? Oder schreibst du: Melde mich morgen? ~.8 >> Welche Seite bin ich?
+= nacht | ben 420 ernst ohr | uhr 780 640 03:07 |  | piep@e
+C Elf Leute hat er nachts gerettet. Dann rief er selbst an.\nDu bist kein schlechter Freund, wenn du auch mal leer bist.\n\nBist du der, der immer losfährt? Oder schreibst du: Melde mich morgen?\nSchreib A oder B:\nA: Ich fahre immer los\nB: Ich melde mich morgen\n\nSätze, die du nie gesagt hast, Teil 7. Folge für Teil 8.\n\n#eigentlich #psychologie #freundschaft #einsamkeit #falschefreunde

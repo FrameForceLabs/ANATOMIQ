@@ -1,0 +1,31 @@
+// Folge 184 „Alles gut“. Aus skripte/184.txt gebaut (bau_folge.py), dort ändern.
+const FOLGE = {
+  anzeige: {}, ende: ['k1', 'ende', 2.4],
+  serie: {"name": "Sätze, die du nie gesagt hast", "teil": 37, "satz": "Bitte frag noch mal.", "a": "Ich frage nach", "b": "Ich glaube es"},
+  faden: { stellen: [[null, 0], [["b2", 0], 8.0, 0.05], [["b3", 0], 12.0, 0.6], [["b4", 0], 19.0, 0.6]], zeige: v => zaehler9(v, "% × „Alles gut“", "", 125, 310) },
+  schnitt: [
+    {"s": "b", "raum": "still", "ohne": 1, "kam": [[540, 960, 1.12], [540, 960, 1]], "c": {"r": "blau", "wer": "nina 420 laecheln ;  jan 800 um ernst", "t0": ["h1", 0], "sagt": "440 Alles_gut! @t0"}},
+    {"s": "b", "ab": ["b2", 0], "raum": "wohnzimmer", "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "warm", "wer": "nina 420 laecheln ohr", "p": "lampe 780 420", "t6": ["b2", 6], "sagt": "440 Alles_gut! @t6", "zz": 1}},
+    {"s": "b", "ab": ["b3", 0], "raum": "nacht", "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "nacht", "wer": "nina 420 traenen gesicht n14", "p": "scherben9 760 1590 1", "zz": 1}},
+    {"s": "b", "ab": ["b4", 0], "raum": "nacht", "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "nacht", "wer": "nina 280 traenen ;  sam 800 um sorge", "p": "tuer 1000 1500 1 offen ;  scherben9 540 1590 1", "t6": ["b4", 6], "t9": ["b4", 9], "t10": ["b4", 10], "sagt": "780 Hey. @t6 !t9 ;  300 Alles_gut! @t10", "zz": 1}},
+    {"s": "b", "ab": ["d2", 0], "raum": "abend", "ohne": 1, "kam": [[540, 960, 1], [540, 980, 1.05]], "c": {"r": "abend", "wer": "mama 760 um traenen sitzt ;  kindnina 300 laecheln", "t8": ["d2", 8], "sagt": "300 Alles_gut,/Mama. @t8"}},
+    {"s": "b", "ab": ["e1", 0], "raum": "nacht", "ohne": 1, "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "nacht", "wer": "nina 420 traurig ruht", "p": "tuer 800 1500 1.05 spalt"}},
+    {"s": "b", "ab": ["g1", 0], "raum": "still", "ohne": 1, "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "grau", "wer": "nina 330 traenen reicht", "p": "maske9 640 1000 1.3", "begriff": "MASKE", "tb": ["g1", 3]}},
+    {"s": "b", "ab": ["k1", 0], "raum": "abend", "ohne": 1, "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "abend", "wer": "nina 280 traenen ;  sam 720 um traurig reicht", "p": "lampe 550 420"}},
+  ],
+  klang: [
+    [["h1", 0], "plopp", 0.35],
+    [["h1", "ende", 0], "stille", 0.5],
+    [["b2", 1], "klirr", 0.3],
+    [["b2", 3], "vibkurz", 0.5],
+    [["b2", 5], "zettel", 0.4],
+    [["b2", 6], "plopp", 0.35],
+    [["b3", 4], "klirr", 0.5],
+    [["b4", 6], "plopp", 0.35],
+    [["b4", 10], "plopp", 0.35],
+    [["b4", "ende", 0], "stille", 0.5],
+    [["d2", 8], "plopp", 0.35],
+    [["g1", 3], "stempel", 0.45],
+    [["k1", "ende", 0.3], "herz", 0.8],
+  ],
+};

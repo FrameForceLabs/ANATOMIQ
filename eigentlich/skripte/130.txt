@@ -1,0 +1,40 @@
+# 130 | Nett zu allen | Nett zu allen | Resonace | 3
+T 17
+U Ich war heute gut genug.
+O Nur zu anderen | Auch zu mir
+P A oder B? Welchen Satz über dich hast du von deiner Mutter übernommen?
+S Eine Frau ist zu jedem freundlich, nur im Spiegel beschimpft sie jemanden.
+W Zu Fremden ist sie weich, zu sich selbst gnadenlos.
+F Sie will sich verbessern.
+V Sie spricht mit sich in einem Ton, den sie von früher kennt.
+A Die Kollegin, die Kaffee verschüttet. Die Tochter, die den Satz hört.
+E Der letzte Satz, den man im Spiegel zu sich gesagt hat.
+Q erfunden
+Z % × nett||160
+55454 Widerspruch Sie tröstet jeden Fremden im Bus. Im Spiegel sagt sie: Du bist erbärmlich.
+44444 Zahl Achtmal nett heute. Einmal gemein. Zu sich.
+43444 Falsch Sie ist nicht ehrlich zu sich. Sie ist grausam.
+44343 Kleine Sie lächelt die Kassiererin an. Dann sieht sie ihr Spiegelbild.
+43444 Ertappt Den Satz von heute Morgen würdest du keinem anderen sagen.
+34434 Heimlich Sie sagt es leise. Aber jeden Tag.
+33443 Fremd Du bist so lieb, sagen alle. Sie glaubt es nicht.
+44334 Zahl Zehn Fehler gefunden. Vor dem Zähneputzen.
+43343 Kleine Sie dreht den Spiegel um. Es hilft nicht.
+33434 Widerspruch Zu allen weich. Zu einer nicht.
+h1 Sie tröstet jeden Fremden im Bus. Im Spiegel sagt sie: Du bist erbärmlich. ~.5 >> Zu wem sagt sie das?
+= grau | nina 330 streng auf vor | spiegel 780 1560 1.1; gesicht 780 1080 1 nina traurig | 340 Du_bist/erbärmlich.@8 | dunkel@10:.5
+b1 Eine Kollegin verschüttet Kaffee. Nina sagt: Passiert doch jedem! >> Und wenn es ihr passiert?
+= blau | nina 280 laecheln; lea 830 um sorge | tasse 560 1590 1.2 | 320 Passiert_doch/jedem!@6 | z=5 klirr@2
+b2 Mittags verschüttet sie selbst einen. Sie zischt: Typisch. Du Trampel. ~.6 >> Wer redet so?
+= grau | nina 420 streng n14 | tasse 700 1600 1.2 | 420 Du_Trampel.@7 | z=8 klirr@1 zisch@5:.4
+b4 Abends vor dem Spiegel. Hinter ihr steht ihre Tochter. Sie hat alles gehört. ~.7 >> Was lernt sie gerade?
+= nacht | nina 700 traurig; kindnina 330 ernst s.58 | tuer 160 1500 1 offen; spiegel 960 1560 .9 | | stille@e:.7
+d1 So hat Nina es auch gelernt. An der Badezimmertür. Von ihrer Mutter. >> Wer hat damit angefangen?
+= warm | mama 700 streng; kindnina 330 ernst s.62 | spiegel 960 1560 .9; tuer 160 1500 1 offen
+e1 Eigentlich hättest du mit so einer Freundin längst Schluss gemacht. ~.5 >> Und mit mir?
+= nacht | nina 300 geist streng; nina 760 um traurig | tuer 1000 1500 1 zu
+g1 Das ist Selbstabwertung. Nett zu allen. Außer zu einer. ~.5 >> Womit hat die das verdient?
+= grau | nina 300 streng vor; nina 800 um traurig | | | begriff=SELBSTABWERTUNG@2
+k1 Bist du nur zu anderen nett? Oder auch zu dir? ~.8 >> Welche Seite bin ich?
+= warm | nina 330 laecheln reicht | spiegel 780 1560 1.1; gesicht 780 1080 1 nina laecheln; herz 780 760 .6 @8
+C Zu Fremden so weich. Zu dir selbst so hart.\nMit so einer Freundin hättest du längst Schluss gemacht.\n\nBist du nur zu anderen nett? Oder auch zu dir?\nSchreib A oder B:\nA: Nur zu anderen\nB: Auch zu mir\n\nSätze, die du nie gesagt hast, Teil 17. Folge für Teil 18.\n\n#eigentlich #psychologie #selbstliebe #selbstzweifel #innerekritikerin

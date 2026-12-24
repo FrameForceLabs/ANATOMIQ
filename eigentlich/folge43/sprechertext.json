@@ -1,0 +1,19 @@
+{
+ "titel": "Der Papagei, der verstummte",
+ "zeilen": [
+  {"id":"h1","scene":0,"text":"Er wurde nie geschlagen. Trotzdem hörte er auf zu sprechen.","hold":0.35},
+  {"id":"a1","scene":1,"text":"Ein Papagei liebt Wörter. Er plappert den ganzen Tag.","hold":0.25},
+  {"id":"a2","scene":1,"text":"Er sagt: „Guten Morgen.“ Alle lachen. Es ist Abend.","hold":0.35},
+  {"id":"b1","scene":2,"text":"Sein Besitzer schreit nicht. Er wirft nur ein Tuch über den Käfig. Dunkel.","hold":0.4},
+  {"id":"b2","scene":2,"text":"Am nächsten Tag ein falsches Wort. Wieder das Tuch.","hold":0.35},
+  {"id":"b3","scene":2,"text":"Er spricht leiser. Dann nur noch Sätze, die er sicher kann.","hold":0.35},
+  {"id":"b4","scene":2,"text":"Irgendwann sagt er gar nichts mehr.","hold":0.45},
+  {"id":"b5","scene":2,"text":"Das Tuch liegt längst im Schrank. Er schweigt trotzdem.","hold":0.7},
+  {"id":"d1","scene":3,"text":"Das ist Fehlerangst. Du brauchst keine Strafe mehr. Du bestrafst dich schon vorher.","hold":0.4},
+  {"id":"c1","scene":4,"text":"In der Beziehung sagst du: Passt schon. Es passt nicht.","hold":0.3},
+  {"id":"c2","scene":4,"text":"In der Schule hat die Klasse einmal gelacht. Danach blieb deine Hand unten.","hold":0.3},
+  {"id":"c3","scene":4,"text":"Im Meeting hast du die Idee. Fünf Minuten später sagt sie ein anderer.","hold":0.45},
+  {"id":"e1","scene":5,"text":"Eigentlich hast du etwas zu sagen.","hold":0.4},
+  {"id":"k1","scene":6,"text":"Welches Tuch wartet in deinem Kopf?","hold":0.5}
+ ]
+}

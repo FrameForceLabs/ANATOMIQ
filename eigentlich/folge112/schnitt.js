@@ -1,0 +1,30 @@
+// Folge 112 „Lob nur beim Gewinnen“. Aus skripte/112.txt gebaut (bau_folge.py), dort ändern.
+const FOLGE = {
+  anzeige: {}, ende: ['k1', 'ende', 1.6],
+  faden: { stellen: [[null, 0], [["a1", 0], 1.0, 0.05], [["b2", 0], 9.0, 0.6], [["b4", 0], 20.0, 0.6]], zeige: v => zaehler9(v, "% Pokal~e", "", 150, 310) },
+  schnitt: [
+    {"s": "b", "raum": "garten", "ohne": 1, "kam": [[540, 960, 1.12], [540, 960, 1]], "c": {"r": "park", "wer": "kindjan 330 laecheln hoch ;  papa 800 um laecheln reicht", "p": "pokal 520 1560 .9 ;  sonne 850 470 .7", "t3": ["h1", 3], "sagt": "780 Mein_Junge! @t3"}},
+    {"s": "b", "ab": ["a1", 0], "raum": "garten", "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "park", "wer": "papa 540 laecheln hoch y1660 ;  kindjan 530 laecheln hoch y1160 s.6", "p": "ball 850 1580", "zz": 1}},
+    {"s": "b", "ab": ["b1", 0], "raum": "strasse", "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "strasse", "p": "auto 540 1500 1.5 papa ;  wolke 540 700 1", "zz": 1}},
+    {"s": "bett", "ab": ["b2", 0], "raum": "nacht", "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "nacht", "wer": "jan sorge", "p": "pokal 640 760 .5 ;  pokal 780 760 .5 ;  pokal 920 760 .5 ;  wort 780 560 .5 morgen:_Finale", "zz": 1}},
+    {"s": "b", "ab": ["b3", 0], "raum": "still", "kam": [[540, 960, 1], [540, 980, 1.05]], "c": {"r": "grau", "wer": "kindjan 330 traurig n20 tief", "p": "karton 700 1560 1.2 Schuhe ;  muenzen 700 1390 .8 1", "zz": 1}},
+    {"s": "b", "ab": ["b4", 0], "raum": "still", "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "blau", "wer": "jan 300 laecheln ;  chef 820 um laecheln reicht", "t4": ["b4", 4], "sagt": "780 Glückwunsch! @t4", "zz": 1}},
+    {"s": "b", "ab": ["b5", 0], "raum": "nacht", "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "nacht", "wer": "jan 300 muede", "p": "schrank 780 1520 1 ;  pokal 700 900 .5 ;  pokal 860 900 .5 ;  pokal 700 1160 .5 ;  frage 860 1120 .7", "zz": 1}},
+    {"s": "b", "ab": ["d1", 0], "raum": "wohnzimmer", "ohne": 1, "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "warm", "wer": "jan 270 laecheln ;  nina 830 um laecheln", "p": "tischlein 550 1560 ;  tasse 550 1226", "t6": ["d1", 6], "sagt": "300 Alles_super! @t6"}},
+    {"s": "b", "ab": ["d2", 0], "raum": "wohnzimmer", "ohne": 1, "kam": [[540, 960, 1], [540, 980, 1.05]], "c": {"r": "warm", "wer": "jan 440 sorge sitzt ruht", "p": "fenster 800 620 ;  kalender 260 640 .9 So"}},
+    {"s": "b", "ab": ["g1", 0], "raum": "abend", "ohne": 1, "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "abend", "wer": "kindjan 300 ernst reicht haelt=pokal ;  papa 800 um ernst haengt", "begriff": "BEDINGTE LIEBE", "tb": ["g1", 2]}},
+    {"s": "b", "ab": ["e1", 0], "raum": "strasse", "ohne": 1, "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "strasse", "p": "auto 540 1500 1.5 papa ;  herzgrau 540 700 1"}},
+    {"s": "b", "ab": ["k1", 0], "raum": "abend", "ohne": 1, "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "abend", "wer": "jan 400 traurig ;  nina 690 um laecheln reicht", "p": "karton 900 1560 .8"}},
+  ],
+  klang: [
+    [["h1", 1], "treffer", 0.4],
+    [["h1", 3], "plopp", 0.35],
+    [["b1", 4], "rollen", 0.4],
+    [["b1", "ende", 0], "stille", 0.5],
+    [["b3", 5], "metall", 0.5],
+    [["b4", 4], "plopp", 0.35],
+    [["d1", 6], "plopp", 0.35],
+    [["g1", 2], "stempel", 0.45],
+    [["k1", "ende", 0.3], "herz", 0.8],
+  ],
+};

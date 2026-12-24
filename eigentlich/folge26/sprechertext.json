@@ -1,0 +1,95 @@
+{
+ "titel": "Elf Tage Luft",
+ "zeilen": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "text": "Er schrumpft seinen eigenen Magen. Dann fliegt er elf Tage.",
+   "hold": 0.35
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "text": "Alaska im Herbst. Ein Vogel frisst, bis er kugelrund ist.",
+   "hold": 0.15
+  },
+  {
+   "id": "a2",
+   "scene": 1,
+   "text": "Dann schrumpft sein Magen. Sein Darm. Alles, was schwer ist.",
+   "hold": 0.25
+  },
+  {
+   "id": "a3",
+   "scene": 1,
+   "text": "Vor ihm liegt nur Meer. Und er kann nicht schwimmen.",
+   "hold": 0.3
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "text": "Tag eins. Er schlägt mit den Flügeln. Er hört nicht auf.",
+   "hold": 0.15
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "text": "Tag vier. Kein Baum. Kein Stein. Kein Schluck Wasser.",
+   "hold": 0.2
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "text": "Tag acht. Wer jetzt landet, ertrinkt.",
+   "hold": 0.35
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "text": "Tag elf. Land. Dreizehntausendfünfhundert Kilometer.",
+   "hold": 0.45
+  },
+  {
+   "id": "b5",
+   "scene": 2,
+   "text": "Er hat fast die Hälfte von sich verloren. Und lebt.",
+   "hold": 0.7
+  },
+  {
+   "id": "b6",
+   "scene": 2,
+   "text": "Dann frisst er. Und sein Magen wächst wieder.",
+   "hold": 0.35
+  },
+  {
+   "id": "c1",
+   "scene": 3,
+   "text": "Du willst auch weg. Aus dem Job. Aus der Stadt.",
+   "hold": 0.15
+  },
+  {
+   "id": "c2",
+   "scene": 3,
+   "text": "Du packst. Den Titel. Das Sofa. Was die anderen denken.",
+   "hold": 0.25
+  },
+  {
+   "id": "c3",
+   "scene": 3,
+   "text": "Und stehst seit drei Jahren am selben Strand.",
+   "hold": 0.5
+  },
+  {
+   "id": "e1",
+   "scene": 4,
+   "text": "Eigentlich fehlt dir kein Mut. Du bist nur zu schwer.",
+   "hold": 0.35
+  },
+  {
+   "id": "k1",
+   "scene": 5,
+   "text": "Was lässt du hier, wenn du morgen losfliegst?",
+   "hold": 0.5
+  }
+ ]
+}

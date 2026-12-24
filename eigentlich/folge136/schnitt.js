@@ -1,0 +1,33 @@
+// Folge 136 „Siebenmal die Tür“. Aus skripte/136.txt gebaut (bau_folge.py), dort ändern.
+const FOLGE = {
+  anzeige: {}, ende: ['k1', 'ende', 1.6],
+  faden: { stellen: [[null, 0], [["h1", 0], 7.0, 0.05], [["a1", 0], 1.0, 0.6], [["b1", 0], 2.0, 0.6], [["b2", 0], 4.0, 0.6], [["b3", 0], 6.0, 0.6], [["b4", 0], 6.0, 0.6], [["b5", 0], 7.0, 0.6]], zeige: v => zaehler9(v, "% × geprüft", "", 150, 310) },
+  schnitt: [
+    {"s": "b", "raum": "still", "kam": [[540, 960, 1.12], [540, 960, 1]], "c": {"r": "grau", "wer": "jan 330 sorge vor", "p": "tuer 780 1500 1.1 zu", "zz": 1}},
+    {"s": "b", "ab": ["a1", 0], "raum": "still", "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "grau", "wer": "jan 420 ernst geht", "p": "tuer 150 1500 1 zu", "t9": ["a1", 9], "sagt": "~440 War_sie_zu? @t9", "zz": 1}},
+    {"s": "b", "ab": ["b1", 0], "raum": "still", "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "grau", "wer": "jan 330 ernst vor", "p": "tuer 780 1500 1.1 zu", "t5": ["b1", 5], "sagt": "340 Zu. @t5", "zz": 1}},
+    {"s": "b", "ab": ["b2", 0], "raum": "still", "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "grau", "wer": "jan 330 sorge vor ;  opa 120 laecheln s.8", "p": "tuer 780 1500 1.1 zu", "t4": ["b2", 4], "sagt": "380 Vier_… @t4", "zz": 1}},
+    {"s": "b", "ab": ["b3", 0], "raum": "still", "kam": [[540, 960, 1], [540, 980, 1.05]], "c": {"r": "grau", "wer": "jan 300 sorge handy", "p": "tuer 780 1500 1.1 zu", "zz": 1}},
+    {"s": "b", "ab": ["b4", 0], "raum": "strasse", "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "strasse", "p": "auto 540 1500 1.4 jan ;  frage 540 720 1", "zz": 1}},
+    {"s": "b", "ab": ["b5", 0], "raum": "still", "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "grau", "wer": "jan 330 traurig vor n12", "p": "tuer 780 1500 1.1 zu ;  wanduhr 300 560 .8 9", "zz": 1}},
+    {"s": "b", "ab": ["d1", 0], "raum": "abend", "ohne": 1, "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "abend", "wer": "jan 330 sorge handy sitzt ;  mira 860 um laecheln", "p": "lampe 560 420"}},
+    {"s": "b", "ab": ["d2", 0], "raum": "nacht", "ohne": 1, "kam": [[540, 960, 1], [540, 980, 1.05]], "c": {"r": "nacht", "wer": "kindjan 330 sorge ernst vor", "p": "kiste 780 1560 1.4 Herd"}},
+    {"s": "b", "ab": ["g1", 0], "raum": "nacht", "ohne": 1, "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "nacht", "wer": "jan 420 sorge ruht", "p": "wanduhr 780 700 1.4 3", "begriff": "KONTROLLE", "tb": ["g1", 2]}},
+    {"s": "b", "ab": ["e1", 0], "raum": "nacht", "ohne": 1, "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "nacht", "wer": "jan 420 ernst brust", "p": "tuer 800 1500 1 spalt"}},
+    {"s": "b", "ab": ["k1", 0], "raum": "wohnzimmer", "ohne": 1, "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "warm", "wer": "jan 640 laecheln geht", "p": "tuer 240 1500 1.05 zu ;  sonne 850 480 .7"}},
+  ],
+  klang: [
+    [["h1", 2], "metall", 0.5],
+    [["h1", 7], "metall", 0.5],
+    [["a1", 4], "schritt", 0.5],
+    [["a1", 9], "plopp", 0.35],
+    [["b1", 2], "knarren", 0.5],
+    [["b1", 5], "plopp", 0.35],
+    [["b2", 4], "plopp", 0.35],
+    [["b3", 3], "klirr", 0.3],
+    [["b5", 2], "schritt", 0.5],
+    [["g1", 2], "stempel", 0.45],
+    [["g1", 5], "ticken", 0.5],
+    [["k1", "ende", 0.3], "herz", 0.8],
+  ],
+};

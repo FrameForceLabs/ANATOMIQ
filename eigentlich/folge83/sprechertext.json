@@ -1,0 +1,18 @@
+{
+ "titel": "Die Motte will nicht zum Licht",
+ "zeilen": [
+  {"id":"h1","scene":0,"text":"Die Motte will gar nicht zum Licht. Sie kommt nur nicht weg.","hold":0.4},
+  {"id":"a1","scene":1,"text":"Das ist echt. Sie dreht ihren Rücken immer zum Hellen.","hold":0.35},
+  {"id":"a2","scene":1,"text":"Früher war das der Himmel. So weiß sie, wo oben ist.","hold":0.35},
+  {"id":"b1","scene":2,"text":"Dann hängt da eine Lampe. Sie dreht den Rücken zur Lampe.","hold":0.35},
+  {"id":"b2","scene":2,"text":"Runde eins. Sie will vorbei. Ihr Rücken dreht sie zurück.","hold":0.35},
+  {"id":"b3","scene":2,"text":"Runde zehn. Sie wird müde.","hold":0.35},
+  {"id":"b4","scene":2,"text":"Runde hundert. Alle sagen: Sie liebt das Licht.","hold":0.5},
+  {"id":"c1","scene":3,"text":"Dann macht jemand die Lampe aus. Und sie fliegt davon.","hold":0.5},
+  {"id":"d1","scene":4,"text":"Elf Uhr abends. Du willst nur kurz aufs Handy schauen.","hold":0.35},
+  {"id":"d2","scene":4,"text":"Zwölf Uhr. Noch ein Video. Ein Uhr. Noch eins.","hold":0.35},
+  {"id":"d3","scene":4,"text":"Morgens sagst du: Ich bin einfach zu schwach.","hold":0.5},
+  {"id":"e1","scene":5,"text":"Eigentlich hängt die Lampe nur an der falschen Stelle.","hold":0.5},
+  {"id":"k1","scene":6,"text":"Wo liegt dein Handy heute Nacht?","hold":0.7}
+ ]
+}

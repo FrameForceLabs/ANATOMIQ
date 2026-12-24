@@ -1,0 +1,16 @@
+{
+ "titel": "Sein Name mit Herz",
+ "zeilen": [
+  {"id":"h1","scene":0,"text":"In ihrem Handy hat er ein Herz. In seinem steht: Anna Fitness.","hold":0.4},
+  {"id":"a1","scene":1,"text":"Tag eins. Sie merkt sich, wie er Kaffee trinkt.","hold":0.35},
+  {"id":"b1","scene":2,"text":"Tag hundert. Sein Geburtstag. Sie backt die ganze Nacht.","hold":0.35},
+  {"id":"b2","scene":2,"text":"Tag zweihundert. Ihr Geburtstag. Er schreibt: Wann war der noch mal?","hold":0.35},
+  {"id":"b3","scene":2,"text":"Tag dreihundert. Er muss ein Paket für sie ausfüllen.","hold":0.35},
+  {"id":"b4","scene":2,"text":"Er fragt: Wie heißt du noch mal weiter?","hold":0.7},
+  {"id":"d1","scene":3,"text":"Als Kind hattest du ein Bild vom großen Bruder am Bett. Er keins von dir.","hold":0.35},
+  {"id":"d2","scene":3,"text":"Im Büro kennst du alle Geburtstage. Deinen kennt keiner.","hold":0.35},
+  {"id":"g1","scene":4,"text":"Das nennt man Einseitigkeit. Einer liebt. Der andere lässt sich lieben.","hold":0.5},
+  {"id":"e1","scene":5,"text":"Eigentlich hast du ihn gespeichert. Er hat dich nur abgelegt.","hold":0.5},
+  {"id":"k1","scene":6,"text":"Wer kennt deinen Nachnamen, dein Lieblingsessen und deine Angst?","hold":0.8}
+ ]
+}

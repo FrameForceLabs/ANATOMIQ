@@ -1,0 +1,43 @@
+# 114 | Papa nickt | Papa nickt | Resonace | 5
+S Der Vater sitzt jeden Abend am Tisch und schaut nur ins Handy, während der Sohn erzählt.
+W Er ist jeden Tag da und trotzdem nie da.
+F Er hatte einen harten Tag.
+V Der Sohn hört auf zu erzählen und denkt, er sei langweilig.
+A Das Date, bei dem man sich kurz fasst. Der eigene Sohn, der am Ärmel zieht.
+E Der Moment, in dem jemand nicht aufgeschaut hat.
+Q erfunden
+55454 Kleine Er erzählt vom besten Tag seines Lebens. Papa nickt. Zum Handy.
+44444 Zahl Dreitausend Abende am selben Tisch. Kein einziges Gespräch.
+43444 Falsch Papa war immer da. Das ist ja das Schlimme.
+44343 Widerspruch Er saß jeden Abend neben ihm. Und fehlte ihm.
+43444 Ertappt Du sagst: Ist nicht so wichtig. Es war wichtig.
+34434 Heimlich Er zählt, wie oft Papa aufschaut. Null.
+33443 Fremd Mhm. Das längste Gespräch der Woche.
+44334 Zahl Neun Sätze vom Sohn. Ein Mhm vom Vater.
+43343 Kleine Er wedelt mit der Eins. Papa wischt weiter.
+33434 Widerspruch Alle sagen: Dein Papa war doch immer da.
+Z % × Mhm||160
+h1 Er erzählt vom besten Tag seines Lebens. Papa nickt. Zum Handy. ~.5 >> Hat er zugehört?
+= abend | kindsam 280 laecheln hoch; papa 840 um ernst handy sitzt n14 | lampe 540 420; tisch 560 1560 // teller 480 1226 .9 voll; teller 680 1226 .9 voll | 300 Papa,_rate_mal!@0 | vibkurz@8
+a1 Er hat ein Tor geschossen. Sein erstes. Papa sagt: Mhm. >> Was macht der Junge jetzt?
+= abend | kindsam 280 laecheln; papa 840 um ernst handy sitzt n14 | tisch 560 1560; ball 420 1640 1 | 800 Mhm.@8 | z=1@8
+b1 Er malt ihm ein Bild. Mhm. ~.5 >> Und dann?
+= warm | kindsam 280 laecheln reicht; papa 840 um ernst handy sitzt n14 | zettel 540 1180 .7 Papa_&/ich | 800 Mhm.@5 | z=100@5
+b2 Er bringt eine Eins nach Hause. Mhm. ~.5 >> Versucht er es weiter?
+= blau | kindsam 280 ernst reicht; papa 840 um ernst handy sitzt n14 | zettel 540 1180 .7 1 | 800 Mhm.@6 | z=900@6
+b3 Mit elf sagt er nur noch: War okay. ~.6 >> Merkt Papa den Unterschied?
+= grau | kindsam 280 ernst; papa 840 um ernst handy sitzt n14 | tisch 560 1560 // teller 480 1226 .9 voll | 300 War_okay.@6 | z
+b4 Papa schaut auf. Zum ersten Mal. Und sagt: Gut. ~.7 >> Was ist gut daran?
+= grau | kindsam 280 traurig; papa 840 um laecheln sitzt handy | tisch 560 1560 // teller 480 1226 .9 voll | 800 Gut.@9 | z=3000 stille@e:.5
+d1 Heute beim Date erzählt er drei Sätze. Dann sagt er: Egal. >> Warum bricht er ab?
+= abend | sam 270 ernst sitzt; nina 830 um laecheln sitzt | lampe 550 420; tisch 550 1560 // tasse 420 1226; tasse 680 1226 1 #F28A5A | 300 Egal.@9
+d2 Und sein Sohn zieht an seinem Ärmel. Er schaut aufs Handy. ~.7 >> Was passiert hier?
+= warm | kindben 300 laecheln reicht; sam 720 um ernst handy n14 | | 300 Papa?@4 | aermel@3
+g1 Das heißt emotional abwesend. Da sein und trotzdem fehlen. ~.5 >> Wie holt man das zurück?
+= nacht | sam 600 ernst handy; kindben 250 traurig | | | begriff=ABWESEND@3
+e1 Eigentlich hattest du einen Vater. Dir fehlte nur sein Blick. ~.5 >> Und wem fehlt deiner?
+= abend | kindsam 300 traurig; papa 820 um schatten sitzt | tisch 560 1560
+k1 Wer erzählt dir gerade etwas, während du das hier schaust? ~.8 >> Sitzt da jemand?
+= warm | sam 720 um laecheln tief; kindben 330 laecheln hoch | ball 540 1600 1 | | herz@0:.6
+C Papa war jeden Abend da. Er hat nur nie aufgeschaut.
+C Da sein ist nicht dasselbe wie da sein.\n\nWer erzählt dir gerade etwas, während du das hier schaust?\n\n#eigentlich #psychologie #vater #kindheit #handy

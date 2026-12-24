@@ -1,0 +1,14 @@
+{
+ "name": "Eigentlich · KI-Stimme des Nutzers",
+ "account": "@eigentlich.gedacht",
+ "engine": "voxcpm2",
+ "herkunft": "Vom Nutzer mit KI erstellte Stimme aus einem eigenen Testvideo. Bestätigt durch den Nutzer am 22.12.2026. Musik und Geräusche mit Demucs (Modell htdemucs_ft) entfernt; Ausschnitt 0,12–10,70 s, Klang unverändert, nur −2 dB Pegel.",
+ "sprache_vorlage": "Deutsch",
+ "text": "Eine Schlange kriecht über eine Säge und schneidet sich. Nur ein winziger Schnitt. Doch die Schlange denkt, sie wird angegriffen. Also beißt sie in die Säge und schneidet sich das Maul auf.",
+ "guidance": 2.5,
+ "ziel_wpm": 150,
+ "klangkette": "neutral",
+ "z_als_ts": false,
+ "modus": "Mit Text der Vorlage (Fortsetzungs-Klon). Der Text dient nur dem Klonen und kommt in keinem Video vor.",
+ "gewaehlt": "2026-12-22: Sprecher-Ähnlichkeit zur Vorlage (WeSpeaker) 0,84 mit Text, 0,75 ohne Text, 0,82 mit längerer Vorlage. Zum Vergleich: zwei Ausschnitte der Originalaufnahme untereinander 0,91."
+}

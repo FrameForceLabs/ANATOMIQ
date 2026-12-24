@@ -1,0 +1,19 @@
+{
+ "titel": "Die auf dem Hügel",
+ "zeilen": [
+  {"id":"h1","scene":0,"text":"Alle fressen. Nur sie steht seit Stunden Wache. Keiner löst sie ab.","hold":0.4},
+  {"id":"a1","scene":1,"text":"Bei Erdmännchen passt immer eine auf. Dann wechseln sie sich ab.","hold":0.35},
+  {"id":"a2","scene":1,"text":"In dieser Geschichte kommt keiner zum Wechseln.","hold":0.35},
+  {"id":"b1","scene":2,"text":"Stunde eins. Sie ist stolz. Alle sind sicher.","hold":0.35},
+  {"id":"b2","scene":2,"text":"Stunde drei. Sie hat Hunger. Sie sagt: Geht schon.","hold":0.35},
+  {"id":"b3","scene":2,"text":"Stunde fünf. Alle sagen: Sie macht das so toll.","hold":0.35},
+  {"id":"b4","scene":2,"text":"Stunde acht. Ihre Beine zittern.","hold":0.35},
+  {"id":"b5","scene":2,"text":"Ein Schatten. Sie schreit. Alle rennen ins Loch.","hold":0.35},
+  {"id":"c1","scene":3,"text":"Keiner schaut, ob sie auch da ist.","hold":0.8},
+  {"id":"d1","scene":4,"text":"Du warst zehn. Du hast am Schritt gehört, wie Papa drauf ist.","hold":0.35},
+  {"id":"d2","scene":4,"text":"Du hast die Kleinen ins Zimmer geholt. Ganz leise.","hold":0.35},
+  {"id":"d3","scene":4,"text":"Alle sagten: Du bist so vernünftig.","hold":0.5},
+  {"id":"e1","scene":5,"text":"Eigentlich warst du auch nur ein Kind.","hold":0.6},
+  {"id":"k1","scene":6,"text":"Wer hat dich damals abgelöst?","hold":0.8}
+ ]
+}

@@ -1,0 +1,40 @@
+# 188 | Sorry fürs Weinen | Sorry fürs Weinen | snowfall | 5
+T 28
+U Ich darf auch weinen.
+O Ich sage es zu oft | Ich sage es nie
+P A oder B? Zähl mal mit: Wie oft hast du heute schon Sorry gesagt?
+S Eine Frau entschuldigt sich beim Weinen, beim Lachen und am Ende sogar beim Stuhl.
+W Sie hat nichts getan, und sie bittet um Verzeihung.
+F Sie ist gut erzogen.
+V Sie hat gelernt, dass ihre Gefühle anderen im Weg stehen.
+A Sorry im Bett, weil ihr kalt ist. Das Mädchen, das zu laut lachte.
+E Ein Sorry, das gar nicht nötig war.
+Q erfunden
+Z % × Sorry||170
+55454 Widerspruch Sie stößt gegen einen Stuhl. Und entschuldigt sich bei ihm.
+44444 Zahl Dreiundzwanzigmal Sorry. Vor dem Mittagessen.
+43444 Falsch Sie ist nicht höflich. Sie bittet um Platz.
+44343 Kleine Sie weint. Und putzt den Tisch trocken.
+43444 Ertappt Sorry, dass ich störe. Du störst nicht.
+34434 Heimlich Sie zählt mit. Heute waren es dreiundzwanzig.
+33443 Fremd Wofür denn Sorry?
+44334 Zahl Ein Leben. Tausend Sorry. Kein Fehler.
+43343 Kleine Sie lacht laut. Und hält sich den Mund zu.
+33434 Widerspruch Ihr tut es weh. Und ihr tut es leid.
+h1 Sie stößt gegen einen Stuhl. Und entschuldigt sich bei ihm. ~.6 >> Bei einem Stuhl?
+= warm | mira 420 sorge n12 | stuhl 760 1560 1.1 | 440 Sorry!@6 | z=23 schlag@1:.4
+a1 Morgens im Bus. Jemand tritt ihr auf den Fuß. Sie sagt Sorry. >> Und er?
+= strasse | mira 330 sorge; tom 720 ernst | | 340 Sorry!@11 | z=1
+b3 Dann weint sie vor ihrer Freundin. Und sagt: Sorry fürs Weinen. ~.8 >> Was sagt sie?
+= abend | mira 280 traenen reicht sitzt; nina 830 um traurig sitzt | tisch 550 1560; tasse 640 1226 | 300 Sorry_…@8 | z=22
+b4 Ihre Freundin fragt: Wofür denn? Und Mira weiß es nicht. ~1 >> Ja, wofür?
+= abend | mira 280 traenen auf sitzt; nina 830 um traurig reicht sitzt | tisch 550 1560; tasse 640 1226 | 780 Wofür_denn?@3 | z=23 stille@e
+d1 Ihr ist kalt. Sie sagt: Sorry, kann ich ein Stück Decke haben? >> Wem gehört die Decke?
+= bett nacht | mira sorge | mond 800 560 1 | 440 Sorry_…@4
+e1 Eigentlich entschuldigst du dich nicht. Du fragst, ob du da sein darfst. ~.7 >> Darf ich?
+= grau | mira 420 traurig s.8 haengt | tuer 800 1500 1.05 spalt
+g1 Das ist gelernter Selbstzweifel. Als wäre Fühlen ein Fehler. ~.5 >> Wer hat das korrigiert?
+= nacht | mira 420 traurig ruht | herz 780 660 1.1; wort 780 840 .6 Sorry | | begriff=SELBSTZWEIFEL@3
+k1 Sagst du zu oft Sorry? Oder hast du es noch nie gesagt? ~.8 >> Welche Seite bin ich?
+= warm | mira 420 laecheln auf | fenster 780 620 .9
+C Sie stößt gegen einen Stuhl. Und entschuldigt sich bei ihm.\nFühlen ist kein Fehler.\n\nSagst du zu oft Sorry? Oder hast du es noch nie gesagt?\nSchreib A oder B:\nA: Ich sage es zu oft\nB: Ich sage es nie\n\nSätze, die du nie gesagt hast, Teil 28. Folge für Teil 29.\n\n#eigentlich #psychologie #sorry #selbstzweifel #gefühle

@@ -1,0 +1,13 @@
+{
+ "titel": "Sein Platz",
+ "zeilen": [
+  {"id":"h0","scene":0,"text":"Das hast du nie gesagt.","hold":0.35},
+  {"id":"h1","scene":0,"text":"Er steht im Bus auf, damit sie sitzen kann. Er setzt sich nie wieder.","hold":0.4},
+  {"id":"a1","scene":1,"text":"Mit acht gibt er dem kleinen Bruder sein Zimmer. Er schläft im Flur.","hold":0.35},
+  {"id":"b3","scene":2,"text":"Auf dem Familienfoto fehlt er. Er hat es gemacht.","hold":0.6},
+  {"id":"b4","scene":2,"text":"Mit fünfzig sitzen alle am Tisch. Es fehlt ein Stuhl. Er sagt: Ich steh gern.","hold":0.6},
+  {"id":"e1","scene":3,"text":"Eigentlich stehst du nicht gern. Du hast nur nie gefragt, ob da noch frei ist.","hold":0.5},
+  {"id":"g1","scene":4,"text":"Das ist Selbstverlust. Er kommt nicht auf einmal. Er kommt in Höflichkeiten.","hold":0.5},
+  {"id":"k1","scene":5,"text":"Stehst du immer auf? Oder ist dir nie aufgefallen, wer steht?","hold":0.8}
+ ]
+}

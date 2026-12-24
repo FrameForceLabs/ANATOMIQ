@@ -1,0 +1,19 @@
+{
+ "titel": "Der Hecht und die Glaswand",
+ "zeilen": [
+  {"id":"h1","scene":0,"text":"Die Wand war weg. Trotzdem schwamm er nie wieder los.","hold":0.35},
+  {"id":"a1","scene":1,"text":"Ein Hecht sieht kleine Fische. Er schießt los.","hold":0.2},
+  {"id":"a2","scene":1,"text":"Und knallt gegen eine Scheibe aus Glas.","hold":0.5},
+  {"id":"b1","scene":2,"text":"Er nimmt Anlauf. Wieder das Glas. Seine Schnauze tut weh.","hold":0.25},
+  {"id":"b2","scene":2,"text":"Er schwimmt noch schneller. Diesmal blutet er.","hold":0.35},
+  {"id":"b3","scene":2,"text":"Beim nächsten Fisch zuckt er nur noch. Dann bleibt er stehen.","hold":0.45},
+  {"id":"b4","scene":2,"text":"In der Nacht zieht jemand das Glas heraus.","hold":0.4},
+  {"id":"b5","scene":2,"text":"Am Morgen schwimmen sie direkt an seinem Maul vorbei. Er rührt sich nicht.","hold":0.7},
+  {"id":"d1","scene":3,"text":"Das heißt erlernte Hilflosigkeit. Die Wand ist weg. Nur nicht in deinem Kopf.","hold":0.4},
+  {"id":"c1","scene":4,"text":"Dein Ex hat dich nie ausreden lassen. Beim Neuen fängst du gar nicht erst an.","hold":0.3},
+  {"id":"c2","scene":4,"text":"In der Schule haben alle gelacht. Seitdem meldest du dich nicht mehr.","hold":0.3},
+  {"id":"c3","scene":4,"text":"Zwei Absagen. Die dritte Bewerbung schickst du nie ab.","hold":0.45},
+  {"id":"e1","scene":5,"text":"Eigentlich steht da nichts mehr.","hold":0.4},
+  {"id":"k1","scene":6,"text":"Vor welcher Wand wartest du noch?","hold":0.5}
+ ]
+}

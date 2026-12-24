@@ -40,6 +40,7 @@ _gross.mp4
 # --- Audio-Zwischendateien; erlaubt sind nur Kanalstimme und Stimmvarianten ---
 *.wav
 !raas-video/werkstatt/stimme/kanalstimme.wav
+!raas-video/werkstatt/stimme/eigentlich.wav
 !raas-video/werkstatt/stimme/varianten/
 !raas-video/werkstatt/stimme/varianten/*.wav
 
@@ -55,3 +56,10 @@ credentials*.json
 graphify-out/*
 !graphify-out/graph.json
 !graphify-out/GRAPH_REPORT.md
+
+# --- Veröffentlichungs-Pipeline: Videos und Laufzeitdaten bleiben lokal ---
+veroeffentlichen/eingang/
+veroeffentlichen/arbeit/
+veroeffentlichen/zustand.json*
+veroeffentlichen/PROBLEME.txt
+veroeffentlichen/lauf.sperre

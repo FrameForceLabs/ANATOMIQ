@@ -1,0 +1,43 @@
+// Folge 5 „Der Adler mit vierzig“. faden = Tag der Erneuerung; erscheint mit dem Ausweg und kehrt beim Zuschauer als „Tag 1“ wieder.
+const tag = (n, t, s) => s.z ? zahl(s.z, '', '#FFE27A', 190) : n < .5 ? '' : zahl('Tag ' + Math.round(n), '', n > 149 ? '#FFC94A' : '#fff', 170 + n * .3) + kasten(190, 400, 700, 26, 13, '#120E14AA', 0) + kasten(194, 404, Math.max(18, 692 * n / 150), 18, 9, '#FFC94A', 0);
+const A = { fabel: 1 };
+const FOLGE = {
+  anzeige: {}, ende: ['k1', 'ende', 1.6],
+  faden: { stellen: [[null, 0], [['b2', 0], 1, .1], [['c1', 0], 40, 1.1], [['c3', 0], 90, 1.1], [['d1', 0], 150, 1.0], [['e1', 0], 0, .05]], zeige: tag },
+  beben: [[['h1', 7], 16], [['a1', 4], 12], [['b2', 3], 14], [['b3', 0, .1], 16], [['b3', 0, .72], 18], [['b3', 4, .05], 34], [['c2', 5, .1], 22], [['c3', 6], 14], [['d1', 0], 10], [['d2', 2], 12], [['d2', 5], 8], [['e5', 6], 16]],
+  schnitt: [
+    { ...A, s: 'portrait', raum: 'wind', z: '40', kam: [[640, 900, 1.12], [600, 900, 1.02]] },
+    { ...A, ab: ['h1', 4], s: 'fels', raum: 'wind', z: '40', kam: [[480, 1010, 1.25], [480, 1020, 1.4]], c: { luft: 'abend', wand: 1, muede: 1 } },
+    { ...A, ab: ['a1', 0], s: 'portrait', raum: 'wind', kam: [[660, 820, 1.35], [640, 860, 1.12]], c: { kralle: ['a1', 4] } },
+    { ...A, ab: ['a2', 0], s: 'flug', raum: 'wind', kam: [[540, 900, 1.1], [560, 960, 1.0]], c: { rutscht: ['a2', 2] } },
+    { ...A, ab: ['a3', 0], s: 'flug', raum: 'wind', kam: [[540, 1000, 1.1], [540, 1080, 1.2]], c: { schwer: 1, sinkt: ['a3', 4] } },
+    { ...A, ab: ['b1', 0], s: 'fels', raum: 'wind', kam: [[540, 960, 1.0], [540, 940, 1.1]], c: { luft: 'gold', wand: 1, muede: 1, x: 360 } },
+    { ...A, ab: ['b1', 6], s: 'zaehler', raum: 'still', c: { titel: 'Der Ausweg', bleiben: ['b1', 0, 99] }, kam: [[540, 900, 1.08], [540, 900, 1.14]] },
+    { ...A, ab: ['b2', 0], s: 'fels', raum: 'wind', kam: [[540, 1000, 1.12], [560, 980, 1.25]], c: { wand: 1, pickt: ['b2', 3, -.3], x: 530 } },
+    { ...A, ab: ['b3', 0], s: 'fels', raum: 'wind', kam: [[600, 960, 1.35], [620, 960, 1.55]], c: { wand: 1, luft: 'abend', pickt: ['b3', 0, -.2], bricht: ['b3', 4], x: 530 } },
+    { ...A, ab: ['b4', 0], s: 'fels', raum: 'wind', kam: [[520, 1080, 1.25], [520, 1060, 1.1]], c: { luft: 'nacht', schnabel: 0, fisch: 1, senkt: 1, muede: 1 } },
+    { ...A, ab: ['c1', 0], s: 'fels', raum: 'wind', kam: [[500, 960, 1.15], [540, 920, 1.4]], c: { luft: 'tag', schnabel: .15, neu: 1, waechst: ['c1', 3], x: 440 } },
+    { ...A, ab: ['c2', 0], s: 'fels', raum: 'wind', kam: [[500, 1080, 1.2], [520, 1140, 1.4]], c: { luft: 'abend', neu: 1, kratzt: ['c2', 1] } },
+    { ...A, ab: ['c3', 0], s: 'fels', raum: 'wind', kam: [[460, 1060, 1.15], [440, 1040, 1.3]], c: { luft: 'nacht', neu: 1, rupft: ['c3', 3] } },
+    { ...A, ab: ['c4', 0], s: 'fels', raum: 'sturm', kam: [[480, 1040, 1.35], [480, 1000, 1.08]], c: { luft: 'sturm', neu: 1, federn: 0, zittert: 1, senkt: 1 } },
+    { ...A, ab: ['c5', 0], s: 'fels', raum: 'sturm', kam: [[540, 960, 1.0], [540, 940, 1.06]], c: { luft: 'sturm', neu: 1, federn: 0, zittert: 1, senkt: 1, voegel: ['c5', 0] } },
+    { ...A, ab: ['d1', 0], s: 'fels', raum: 'wind', kam: [[520, 1020, 1.1], [540, 1000, 1.2]], c: { luft: 'gold', alt: 0, x: 600 } },
+    { ...A, ab: ['d1', 4], s: 'fall', raum: 'sturm', c: { faellt: ['d1', 4] } },
+    { ...A, ab: ['d2', 2], s: 'flug', raum: 'wind', kam: [[540, 800, 1.2], [540, 900, 1.0]], c: { hoch: 1 } },
+    { ...A, ab: ['d2', 5], s: 'flug', raum: 'wind', z: '+ 30 Jahre', kam: [[540, 860, 1.16], [540, 840, 1.3]], c: { hoch: 1 } },
+    { ab: ['e1', 0], s: 'buero', raum: 'wind', kam: [[540, 960, 1.0], [520, 1080, 1.2]] },
+    { ab: ['e2', 0], s: 'sonntag', raum: 'uhr', kam: [[540, 960, 1.0], [500, 1040, 1.12]] },
+    { ab: ['e3', 0], s: 'schublade', raum: 'buero', kam: [[540, 1100, 1.05], [540, 1180, 1.2]], c: { auf: ['e3', 2, -.3] } },
+    { ab: ['e4', 0], s: 'warten', raum: 'uhr', kam: [[540, 960, 1.0], [540, 1000, 1.08]] },
+    { ab: ['e5', 0], s: 'warten', raum: 'still', kam: [[540, 1000, 1.05], [540, 1080, 1.22]], c: { eins: ['e5', 5] } },
+    { ab: ['f1', 0], s: 'zaehler', raum: 'still', kam: [[540, 960, 1.0], [540, 1080, 1.15]], c: { bleiben: ['f1', 2], keiner: ['f1', 9] } },
+    { ab: ['k1', 0], s: 'buero', raum: 'wind', kam: [[560, 960, 1.0], [600, 980, 1.2]], c: { steht: 1, luft: 'gold', adler: ['k1', 0] } },
+  ],
+  klang: [
+    [['h1', 3, -.1], 'boe', .8], [['h1', 7], 'schlag', .9], [['a1', 4], 'schlag', .7], [['a2', 0], 'fluegel', 1], [['a2', 2], 'wisch', .7], [['a2', 2, .62], 'platsch', 1.2], [['a3', 1], 'fluegel', 1], [['b1', 1], 'boe', .8], [['b1', 6], 'stempel', .9],
+    [['b2', 3], 'stein', 1], [['b2', 3, .62], 'stein', 1], [['b2', 3, 1.24], 'stein', 1], [['b3', 0, .1], 'stein', 1.1], [['b3', 0, .72], 'stein', 1.2], [['b3', 4], 'abbruch', 1.2], [['b4', 6], 'dunkel', .7],
+    [['c1', 0], 'ticken', .9], [['c1', 3], 'frost', .8], [['c2', 1], 'druck', .8], [['c2', 5, .05], 'abbruch', .9], [['c3', 0], 'ticken', .9], [['c3', 3], 'riss', 1], [['c3', 5], 'riss', 1], [['c3', 6], 'riss', 1.1], [['c3', 7], 'riss', 1], [['c4', 0], 'donner', .8], [['c5', 1], 'fluegel', .7],
+    [['d1', 0], 'ticken', 1], [['d1', 4], 'zug', 1.2], [['d1', 'ende', .2], 'herz', .8], [['d2', 2], 'fluegel', 1.3], [['d2', 2, .1], 'boe', 1.2], [['d2', 5], 'frost', .8], [['e1', 3], 'treffer', .7], [['e2', 6], 'ticken', .5], [['e3', 2, -.2], 'rollen', .6], [['e3', 4], 'zettel', .8],
+    [['e4', 0], 'umblaettern', .8], [['e4', 2], 'umblaettern', .8], [['e4', 4], 'umblaettern', .8], [['e4', 6], 'umblaettern', .8], [['e5', 5], 'schlag', .9], [['f1', 2], 'stempel', .8], [['f1', 9], 'dunkel', .8], [['k1', 0], 'fluegel', .7], [['k1', 'ende', .1], 'boe', .9],
+  ],
+};

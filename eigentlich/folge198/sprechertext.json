@@ -1,0 +1,16 @@
+{
+ "titel": "Noch nicht bereit",
+ "zeilen": [
+  {"id":"h1","scene":0,"text":"Vierzig Jahre steht sie am Beckenrand. Sie ist noch nicht bereit.","hold":0.6},
+  {"id":"a1","scene":1,"text":"Mit zwanzig hält sie einen Zeh rein. Zu kalt. Vielleicht nächstes Jahr.","hold":0.35},
+  {"id":"b1","scene":2,"text":"Sie liest zwei Bücher übers Schwimmen. Und macht einen Trockenkurs.","hold":0.35},
+  {"id":"b2","scene":2,"text":"Ein Junge läuft an ihr vorbei. Nase zu. Augen zu. Platsch.","hold":0.7},
+  {"id":"b3","scene":2,"text":"Ihre Freundin fragt aus dem Wasser: Worauf wartest du?","hold":0.7},
+  {"id":"b4","scene":2,"text":"Mit sechzig sagt der Bademeister: Wir machen heute zu. Für immer.","hold":1.1},
+  {"id":"d1","scene":3,"text":"Er wartet mit dem Antrag. Erst mehr Geld. Erst die Wohnung. Erst sie.","hold":0.5},
+  {"id":"d2","scene":3,"text":"Du standst auf dem Dreier. Hinter dir die Schlange. Und dann die Treppe runter.","hold":0.6},
+  {"id":"g1","scene":4,"text":"Das ist Angst, als Vorbereitung verkleidet.","hold":0.6},
+  {"id":"e1","scene":5,"text":"Eigentlich kommt bereit nie vorher. Bereit wird man im Wasser.","hold":0.7},
+  {"id":"k1","scene":6,"text":"Worauf wartest du noch am Rand?","hold":0.8}
+ ]
+}

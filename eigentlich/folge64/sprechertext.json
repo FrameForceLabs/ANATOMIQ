@@ -1,0 +1,19 @@
+{
+ "titel": "Der Seeteufel",
+ "zeilen": [
+  {"id":"h1","scene":0,"text":"Er biss sich an ihr fest. Und löste sich langsam auf.","hold":0.4},
+  {"id":"a1","scene":1,"text":"Das ist echt. In der Tiefsee sucht ein winziges Männchen ein Weibchen. Es ist ein Seeteufel.","hold":0.3},
+  {"id":"a2","scene":1,"text":"Es ist stockdunkel. Er findet sie. Er beißt zu. Und lässt nie wieder los.","hold":0.35},
+  {"id":"b1","scene":2,"text":"Erst verwächst seine Haut mit ihrer.","hold":0.35},
+  {"id":"b2","scene":2,"text":"Dann fließt ihr Blut auch durch ihn.","hold":0.35},
+  {"id":"b3","scene":2,"text":"Er braucht keine Augen mehr. Sie verkümmern.","hold":0.35},
+  {"id":"b4","scene":2,"text":"Er braucht keine Flossen mehr. Sie verkümmern.","hold":0.35},
+  {"id":"b5","scene":2,"text":"Am Ende ist er nur noch ein Knubbel an ihrem Bauch.","hold":0.7},
+  {"id":"d1","scene":3,"text":"Bei uns heißt das: sich selbst verlieren. Erst die Hobbys. Dann die Freunde. Dann die eigene Meinung.","hold":0.4},
+  {"id":"c1","scene":4,"text":"Was willst du essen? Du sagst: Egal. Was du willst.","hold":0.3},
+  {"id":"c2","scene":4,"text":"Als Kind warst du ganz leise, wenn Mama traurig war. Damit es ihr gut geht.","hold":0.3},
+  {"id":"c3","scene":4,"text":"Jemand fragt nach deinem Hobby. Dir fällt nur seins ein.","hold":0.45},
+  {"id":"e1","scene":5,"text":"Eigentlich nennst du es Liebe.","hold":0.45},
+  {"id":"k1","scene":6,"text":"Aber wo bist du darin geblieben?","hold":0.7}
+ ]
+}

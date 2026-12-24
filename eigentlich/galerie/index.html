@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Eigentlich Videos</title>
+<meta name="claude:search" content="Videogalerie für die Hochformat-Videos von Eigentlich. Videos der Reihe nach ansehen, vor und zurück blättern, herunterladen und die Bildunterschrift mit Hashtags kopieren.">
+<style>
+:root{--bg:#14162a;--card:#1f2240;--fg:#f2f0fa;--mut:#a9a6c6;--acc:#ffe27a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.45 system-ui,sans-serif}
+main{max-width:460px;margin:0 auto;padding:14px}
+h1{font-size:18px;margin:4px 0 2px;letter-spacing:.14em;text-transform:uppercase}
+.mut{color:var(--mut);font-size:14px}
+video,.leer{display:block;width:100%;max-height:68vh;aspect-ratio:9/16;background:#000;border-radius:14px;object-fit:contain}
+.leer{display:none;place-content:center;text-align:center;padding:20px;color:var(--mut)}
+h2{font-size:19px;margin:12px 0 8px}
+.row{display:flex;gap:8px;margin:8px 0}
+button{flex:1;font:inherit;font-weight:600;padding:12px;border:0;border-radius:10px;background:var(--card);color:var(--fg);cursor:pointer}
+button.haupt{background:var(--acc);color:#1b1830}
+button:disabled{opacity:.4;cursor:default}
+pre{white-space:pre-wrap;background:var(--card);border-radius:10px;padding:12px;font:15px/1.5 system-ui,sans-serif;margin:8px 0;user-select:all}
+#liste{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:18px}
+#liste button{padding:0;overflow:hidden;position:relative;aspect-ratio:9/16;border:2px solid transparent;background:var(--card) center/cover}
+#liste button.an{border-color:var(--acc)}
+#liste span{position:absolute;left:4px;top:4px;background:#000b;border-radius:6px;padding:1px 7px;font-size:13px}
+#liste i{display:block;color:var(--mut);font-style:normal;font-size:12px}
+#status{min-height:1.4em}
+</style></head><body><main>
+<h1>Eigentlich</h1><div class="mut" id="zahl"></div><div class="mut"><a style="color:var(--acc)" href="https://claude.ai/artifact/MGG8GfQ9Sa43bhHMjFPbmk">Weiter mit den Videos ab 69</a></div>
+<video id="v" controls playsinline preload="metadata"></video><div class="leer" id="leer">Dieses Video wird noch gemacht.</div>
+<h2 id="titel"></h2>
+<div class="row"><button id="zur">◀ Zurück</button><button id="vor">Weiter ▶</button></div>
+<div class="row"><button class="haupt" id="laden">Video herunterladen</button></div>
+<pre id="text"></pre>
+<div class="row"><button id="kopie">Bildunterschrift kopieren</button></div>
+<div class="mut" id="status" role="status"></div>
+<div id="liste"></div>
+</main><script>
+(async()=>{
+const $=i=>document.getElementById(i), V=await (await fetch('videos.json')).json();
+let k=0; const dl=window.claude?.use?window.claude.use('downloads'):Promise.resolve(null);
+$('zahl').textContent=V.filter(x=>x.url).length+' von '+V.length+' Videos fertig';
+V.forEach((x,i)=>{const b=document.createElement('button');if(x.bild)b.style.backgroundImage='url('+x.bild+')';
+ const s=document.createElement('span');s.textContent=x.nr;b.append(s);
+ if(!x.url){const t=document.createElement('i');t.textContent='kommt noch';b.append(t)}
+ b.setAttribute('aria-label','Video '+x.nr+' '+x.titel);b.onclick=()=>{zeig(i);scrollTo({top:0,behavior:'smooth'})};$('liste').append(b)});
+function zeig(i){k=Math.max(0,Math.min(V.length-1,i));const x=V[k],v=$('v');v.pause();
+ v.style.display=x.url?'block':'none';$('leer').style.display=x.url?'none':'grid';
+ if(x.url){v.poster=x.bild||'';v.src=x.url}else v.removeAttribute('src');
+ $('titel').textContent=x.nr+' · '+x.titel;$('text').textContent=x.text;$('status').textContent='';
+ $('laden').disabled=!x.url;$('zur').disabled=k===0;$('vor').disabled=k===V.length-1;
+ [...$('liste').children].forEach((b,j)=>b.classList.toggle('an',j===k));
+ try{localStorage.setItem('nr',x.nr)}catch{}}
+$('zur').onclick=()=>zeig(k-1);$('vor').onclick=()=>zeig(k+1);
+addEventListener('keydown',e=>{if(e.target.tagName==='VIDEO')return;if(e.key==='ArrowLeft')zeig(k-1);if(e.key==='ArrowRight')zeig(k+1)});
+$('kopie').onclick=async()=>{try{await navigator.clipboard.writeText(V[k].text);$('status').textContent='Kopiert.'}
+ catch{getSelection().selectAllChildren($('text'));$('status').textContent='Bitte den markierten Text von Hand kopieren.'}};
+$('laden').onclick=async()=>{const x=V[k],s=$('status');s.textContent='Wird geladen …';
+ try{const d=await dl;if(!d){s.textContent='Herunterladen geht hier nicht. Öffne die Seite auf claude.ai.';return}
+  const r=await fetch(x.url);if(!r.ok)throw new Error('Fehler '+r.status);
+  await d.save({filename:x.datei,data:await r.blob()});s.textContent='Gespeichert.'}
+ catch(e){s.textContent='Nicht gespeichert: '+(e?.message||e?.code||e)}};
+let start=0;try{const n=+localStorage.getItem('nr');const i=V.findIndex(x=>x.nr===n);if(i>0)start=i}catch{}
+zeig(start);
+})();
+</script></body></html>

@@ -1,0 +1,30 @@
+// Folge 160 „Zwei Leitern“. Aus skripte/160.txt gebaut (bau_folge.py), dort ändern.
+const FOLGE = {
+  anzeige: {}, ende: ['k1', 'ende', 2.4],
+  serie: {"name": "Sätze, die du nie gesagt hast", "teil": 36, "satz": "Freust du dich für mich?", "a": "Ich halte die Leiter", "b": "Ich ziehe leise"},
+  faden: { stellen: [[null, 0], [["h1", 0], 5.0, 0.05], [["a1", 0], 6.0, 0.6], [["b1", 0], 4.0, 0.6], [["b2", 0], 2.0, 0.6], [["b3", 3], 0.0, 0.6]], zeige: v => zaehler9(v, "%. Stufe", "", 170, 310) },
+  schnitt: [
+    {"s": "b", "raum": "still", "kam": [[540, 960, 1.12], [540, 960, 1]], "c": {"r": "grau", "wer": "sam 700 ernst y1250 s.85 ;  lea 420 ernst reicht", "p": "leiter 760 1560 1.1 ;  leiter 170 1560 1.1", "zz": 1}},
+    {"s": "b", "ab": ["a1", 0], "raum": "still", "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "grau", "wer": "sam 700 laecheln y1230 s.85 ;  lea 380 ernst reicht", "p": "leiter 760 1560 1.1", "t7": ["a1", 7], "sagt": "380 Ganz_schön/hoch,_oder? @t7", "zz": 1}},
+    {"s": "b", "ab": ["b1", 0], "raum": "still", "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "grau", "wer": "sam 700 ernst y1320 s.85 ;  lea 380 laecheln reicht", "p": "leiter 760 1560 1.1", "t2": ["b1", 2], "sagt": "380 Klingt_wie/ein_Imbiss. @t2", "zz": 1}},
+    {"s": "b", "ab": ["b2", 0], "raum": "still", "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "grau", "wer": "sam 700 sorge y1430 s.85 ;  lea 380 sorge reicht", "p": "leiter 760 1560 1.1", "t8": ["b2", 8], "sagt": "380 Nur_so. @t8", "zz": 1}},
+    {"s": "b", "ab": ["b3", 0], "raum": "abend", "kam": [[540, 960, 1], [540, 980, 1.05]], "c": {"r": "abend", "wer": "sam 600 um traurig ;  lea 420 laecheln reicht", "p": "leiter 880 1560 1.1", "zz": 1}},
+    {"s": "b", "ab": ["e1", 0], "raum": "still", "ohne": 1, "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "grau", "wer": "lea 400 traurig reicht ;  sam 560 um traurig", "p": "leiter 880 1560 1.1 ;  leiter 150 1560 1.1"}},
+    {"s": "b", "ab": ["g1", 0], "raum": "nacht", "ohne": 1, "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "nacht", "wer": "lea 420 laecheln reicht ;  sam 780 um traurig", "begriff": "NEID ALS BREMSE", "tb": ["g1", 2]}},
+    {"s": "b", "ab": ["k1", 0], "raum": "wohnzimmer", "ohne": 1, "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "warm", "wer": "sam 700 laecheln y1180 s.85 ;  lea 230 laecheln y1330 s.85", "p": "leiter 760 1560 1.1 ;  leiter 290 1560 1.1"}},
+  ],
+  klang: [
+    [["h1", "ende", 0], "knarren", 0.4],
+    [["a1", 7], "plopp", 0.35],
+    [["b1", 2], "plopp", 0.35],
+    [["b1", 12], "schritt", 0.5],
+    [["b2", 8], "plopp", 0.35],
+    [["b2", 11], "schritt", 0.5],
+    [["b3", 2], "schritt", 0.5],
+    [["b3", "ende", 0], "stille", 0.5],
+    [["g1", 2], "stempel", 0.45],
+    [["g1", 4], "bremse", 0.4],
+    [["k1", 4], "schritt", 0.5],
+    [["k1", "ende", 0.3], "herz", 0.8],
+  ],
+};

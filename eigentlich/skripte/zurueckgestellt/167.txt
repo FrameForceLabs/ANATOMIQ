@@ -1,0 +1,43 @@
+# 167 | Das Meer im Eimer | Das Meer im Eimer | Resonace | 4
+S Kinder zeigen auf einen Eimer und sagen Meer, weil niemand mehr vom Fluss erzählt.
+W Der Fluss ist noch da, eine Stunde weiter, aber keiner sucht ihn.
+F Der Brunnen reicht doch.
+V Was keiner erzählt, das vermisst auch keiner.
+A Das Paar, das glaubt, Liebe sei Organisieren. Der Vater, der nie umarmt wurde und nie umarmt.
+E Etwas, von dem man gar nicht weiß, dass es fehlt.
+Q erfunden, Gleichnis
+55454 Widerspruch Die Kinder zeigen auf einen Eimer. Und sagen: Das ist das Meer.
+44444 Zahl Drei Generationen. Dann war der Fluss ein Märchen.
+43444 Falsch Sie sind nicht arm. Sie wissen es nur nicht.
+44343 Kleine Oma hört nachts Wasser. Keiner glaubt ihr.
+43444 Ertappt Du denkst, das ist Liebe. Du kennst nur keine andere.
+34434 Heimlich Hinter dem Hügel rauscht es.
+33443 Fremd Ach Oma, wieder die alten Geschichten.
+44334 Zahl Eine Stunde zu Fuß. Seit sechzig Jahren zu weit.
+43343 Kleine Ein Junge steckt den Finger rein. Er sagt: So tief!
+33434 Widerspruch Niemand hat Durst. Und alle haben etwas vergessen.
+Z %. Generation||130
+h1 Die Kinder zeigen auf einen Eimer. Und sagen: Das ist das Meer. ~.6 >> Wer hat ihnen das erzählt?
+= herbst | kindnina 300 laecheln vor; kindben 820 um laecheln vor | eimer 560 1590 1.3 voll | 320 Das_Meer!@8 | z=3 platsch@e:.4
+a1 Ihre Urgroßeltern sind im Fluss geschwommen. Jeden Sommer. >> Wo ist der Fluss?
+= see | opa 330 laecheln hoch; oma 740 um laecheln hoch | sonne 840 480 .9 | | z=1 platsch@4
+b1 Dann baute einer einen Brunnen. Direkt am Haus. Sehr praktisch. >> Und der Fluss?
+= park | papa 330 laecheln vor | brunnen 760 1570 1.1 | | z=2 tropfen@8
+b2 Ihre Kinder kannten den Fluss nur aus Geschichten. >> Und deren Kinder?
+= abend | oma 280 laecheln sitzt; kindnina 760 um ernst | lampe 540 420 | 300 Er_war_so/breit_…@5 | z=2
+b3 Die nächsten lachten. So viel Wasser auf einmal? Ach, Oma. ~.7 >> Lügt Oma?
+= abend | oma 280 traurig sitzt; kindnina 640 um laecheln; kindben 860 um laecheln | lampe 540 420 | 640 Ach,_Oma!@8 | z=3
+b4 Der Fluss ist noch da. Eine Stunde zu Fuß. ~.9 >> Warum geht keiner hin?
+= see | | mond 800 500 1 | | z platsch@4:.4 stille@e
+d1 Deine Eltern haben nie gestritten. Aber auch nie Händchen gehalten. >> Dachtest du, das ist normal?
+= warm | mama 280 ernst; papa 800 ernst; kindlea 540 ernst | fenster 540 620 .8
+d2 Und er sagt: Ich bin halt nicht so der Umarmer. Ihn hat auch keiner umarmt. ~.5 >> Woher sollte er es wissen?
+= abend | jan 330 ernst haengt; kindben 760 um traurig reicht
+g1 So wird Verlust vererbt. Was keiner erzählt, vermisst auch keiner. ~.5 >> Was hat mir keiner erzählt?
+= nacht | kindnina 420 ernst | eimer 760 1580 1.2 voll; mond 820 660 .9 | | begriff=VERERBTER_VERLUST@3
+e1 Eigentlich fehlt dir etwas, das du gar nicht kennst. ~.7 >> Wie sucht man das?
+= herbst | nina 420 ernst haengt | eimer 780 1580 1.2 voll
+k1 Von welchem Fluss hat dir nie jemand erzählt? ~.8 >> Gehe ich hin?
+= see | nina 420 laecheln geht | sonne 840 480 1 | | platsch@3:.4
+C Die Kinder zeigen auf einen Eimer und sagen: Das ist das Meer.
+C Was keiner erzählt, vermisst auch keiner.\n\nVon welchem Fluss hat dir nie jemand erzählt?\n\n#eigentlich #psychologie #familie #generationen #vergessen

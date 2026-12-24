@@ -1,0 +1,30 @@
+// Folge 134 „Drei Uhr nachts“. Aus skripte/134.txt gebaut (bau_folge.py), dort ändern.
+const FOLGE = {
+  anzeige: {}, ende: ['k1', 'ende', 1.6],
+  faden: { stellen: [[null, 0], [["a1", 0], 1.0, 0.05], [["b1", 0], 4.0, 0.6], [["b2", 0], 7.0, 0.6], [["b4", 0], 11.0, 0.6]], zeige: v => zaehler9(v, "%. Sorge", "", 160, 310) },
+  schnitt: [
+    {"s": "bett", "raum": "nacht", "ohne": 1, "kam": [[540, 960, 1.12], [540, 960, 1]], "c": {"r": "nacht", "wer": "sam ernst", "p": "uhr 760 560 03:00"}},
+    {"s": "bett", "ab": ["a1", 0], "raum": "nacht", "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "nacht", "wer": "sam sorge", "p": "uhr 760 620 .8 03:04", "t6": ["a1", 6], "sagt": "~420 W_w_was? @t6", "zz": 1}},
+    {"s": "b", "ab": ["b1", 0], "raum": "nacht", "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "stadt", "wer": "sam 420 traurig sitzt", "p": "karton 720 1560 1.1 ;  karton 720 1370 .9 ;  koffer 900 1560 .8 ;  regen", "zz": 1}},
+    {"s": "b", "ab": ["b2", 0], "raum": "nacht", "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "nacht", "wer": "sam 300 traurig ;  anna 780 geht ernst", "p": "koffer 640 1560 .8 ;  tuer 960 1500 1 offen", "zz": 1}},
+    {"s": "bett", "ab": ["b3", 0], "raum": "nacht", "kam": [[540, 960, 1], [540, 980, 1.05]], "c": {"r": "nacht", "wer": "anna laecheln zu", "p": "mond 800 700 .8", "zz": 1}},
+    {"s": "bett", "ab": ["b4", 0], "raum": "nacht", "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "nacht", "wer": "sam muede", "t6": ["b4", 6], "p": "uhr 760 620 .8 05:00 ;  wort 760 760 .5 noch_1_Std. @t6", "zz": 1}},
+    {"s": "bett", "ab": ["b5", 0], "raum": "still", "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "grau", "wer": "sam auf", "p": "uhr 760 620 1 06:00", "zz": 1}},
+    {"s": "bett", "ab": ["d1", 0], "raum": "nacht", "ohne": 1, "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "nacht", "wer": "sam ernst", "p": "tuer 860 1330 .8 spalt ;  wort 740 560 .6 …_fehlen/noch_200"}},
+    {"s": "b", "ab": ["d2", 0], "raum": "garten", "ohne": 1, "kam": [[540, 960, 1], [540, 980, 1.05]], "c": {"r": "park", "wer": "lea 420 laecheln geht", "p": "baum 880 1480 1 ;  sonne 800 480 .8"}},
+    {"s": "b", "ab": ["g1", 0], "raum": "nacht", "ohne": 1, "kam": [[540, 1000, 1.06], [540, 960, 1]], "c": {"r": "nacht", "wer": "sam 420 muede ruht", "p": "wanduhr 780 720 1.5 4", "begriff": "GRÜBELN", "tb": ["g1", 2]}},
+    {"s": "bett", "ab": ["e1", 0], "raum": "nacht", "ohne": 1, "kam": [[540, 960, 1.02], [500, 980, 1.07]], "c": {"r": "nacht", "wer": "sam muede", "p": "mond 800 560 1"}},
+    {"s": "b", "ab": ["k1", 0], "raum": "wohnzimmer", "ohne": 1, "kam": [[560, 980, 1.06], [540, 960, 1.01]], "c": {"r": "warm", "wer": "sam 420 laecheln haelt=tasse reicht", "p": "fenster 780 620 1"}},
+  ],
+  klang: [
+    [["h1", 2], "ticken", 0.5],
+    [["a1", 6], "plopp", 0.35],
+    [["b2", "ende", 0], "tuerzu", 0.5],
+    [["b4", 3], "ticken", 0.5],
+    [["b5", 3], "vibrieren", 0.7],
+    [["g1", 2], "stempel", 0.45],
+    [["g1", 4], "ticken", 0.5],
+    [["k1", 6], "vogel", 0.5],
+    [["k1", "ende", 0.3], "herz", 0.8],
+  ],
+};
