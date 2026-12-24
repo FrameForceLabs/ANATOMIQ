@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Eigentlich Videos 2</title>
-<meta name="claude:search" content="Zweite Videogalerie für die Hochformat-Videos von Eigentlich, ab Video 69. Videos der Reihe nach ansehen, vor und zurück blättern, herunterladen und die Bildunterschrift mit Hashtags kopieren.">
+<meta name="claude:search" content="Zweite Videogalerie für die Hochformat-Videos von Eigentlich, ab Video 69. Videos der Reihe nach ansehen, vor und zurück blättern, herunterladen und die Bildunterschrift mit Hashtags kopieren. Hochgeladene Videos lassen sich markieren und werden dann grau.">
 <style>
 :root{--bg:#14162a;--card:#1f2240;--fg:#f2f0fa;--mut:#a9a6c6;--acc:#ffe27a}
 *{box-sizing:border-box}
@@ -21,6 +21,12 @@ pre{white-space:pre-wrap;background:var(--card);border-radius:10px;padding:12px;
 #liste button{padding:0;overflow:hidden;position:relative;aspect-ratio:9/16;border:2px solid transparent;background:var(--card) center/cover}
 #liste button.an{border-color:var(--acc)}
 #liste span{position:absolute;left:4px;top:4px;background:#000b;border-radius:6px;padding:1px 7px;font-size:13px}
+#liste button.hoch{background-color:#888;background-blend-mode:luminosity}
+#liste button.hoch::after{content:"✓";position:absolute;inset:0;display:grid;place-content:center;background:#14162ab3;color:var(--fg);font-size:34px}
+#liste button.hoch span{z-index:1;color:var(--mut)}
+#mehr[aria-pressed=true]{background:var(--fg);color:var(--bg)}
+.oben{margin-top:22px}
+button:focus-visible{outline:3px solid var(--fg);outline-offset:2px}
 #liste i{display:block;color:var(--mut);font-style:normal;font-size:12px}
 a{color:var(--acc)}
 #status{min-height:1.4em}
@@ -30,9 +36,12 @@ a{color:var(--acc)}
 <h2 id="titel"></h2>
 <div class="row"><button id="zur">◀ Zurück</button><button id="vor">Weiter ▶</button></div>
 <div class="row"><button class="haupt" id="laden">Video herunterladen</button></div>
+<div class="row"><button id="hoch" aria-pressed="false" disabled>Als hochgeladen markieren</button></div>
 <pre id="text"></pre>
 <div class="row"><button id="kopie">Bildunterschrift kopieren</button></div>
 <div class="mut" id="status" role="status"></div>
+<div class="row oben"><button id="mehr" aria-pressed="false" disabled>Mehrere markieren</button></div>
+<div class="mut" id="hilfe" role="status"></div>
 <div id="liste"></div>
 </main><script>
 (async()=>{
@@ -42,13 +51,30 @@ $('zahl').textContent='Videos ab 69 · '+V.length+' fertig';
 V.forEach((x,i)=>{const b=document.createElement('button');if(x.bild)b.style.backgroundImage='url('+x.bild+')';
  const s=document.createElement('span');s.textContent=x.nr;b.append(s);
  if(!x.url){const t=document.createElement('i');t.textContent='kommt noch';b.append(t)}
- b.setAttribute('aria-label','Video '+x.nr+' '+x.titel);b.onclick=()=>{zeig(i);scrollTo({top:0,behavior:'smooth'})};$('liste').append(b)});
+ b.setAttribute('aria-label','Video '+x.nr+' '+x.titel);b.onclick=()=>{if(mehrere)return setze(V[i]);zeig(i);scrollTo({top:0,behavior:'smooth'})};$('liste').append(b)});
+// Markierung „hochgeladen“: je Video ein Eintrag online/v<nr> im Speicher der Seite, gilt auf allen Geräten
+const H=new Set(), laeuft=new Set(); let db=null, bereit=false, mehrere=false;
+function male(){V.forEach((x,i)=>{const b=$('liste').children[i],h=H.has(x.nr);b.classList.toggle('hoch',h);
+  b.setAttribute('aria-label','Video '+x.nr+' '+x.titel+(h?', hochgeladen':''))});
+ const h=H.has(V[k].nr);$('hoch').textContent=h?'✓ Hochgeladen (zum Entfernen tippen)':'Als hochgeladen markieren';$('hoch').setAttribute('aria-pressed',h);
+ $('hoch').disabled=$('mehr').disabled=!bereit;$('mehr').textContent=mehrere?'Fertig':'Mehrere markieren';$('mehr').setAttribute('aria-pressed',mehrere);
+ const n=V.filter(x=>H.has(x.nr)).length;$('hilfe').textContent=(mehrere?'Tippe unten auf die Videos, die schon online sind. ':'')+(bereit?n+' von '+V.length+' hochgeladen':'')}
+async function setze(x){if(!bereit||laeuft.has(x.nr))return;const an=!H.has(x.nr);laeuft.add(x.nr);an?H.add(x.nr):H.delete(x.nr);male();
+ try{const d=db.doc('online/v'+x.nr);an?await d.set({nr:x.nr,seit:Date.now()}):await d.delete()}
+ catch(e){an?H.delete(x.nr):H.add(x.nr);male();$('hilfe').textContent='Video '+x.nr+' wurde nicht gespeichert. Bitte noch mal versuchen.'}
+ finally{laeuft.delete(x.nr)}}
+async function speicher(){const fehlt=()=>{if(!bereit)$('hilfe').textContent='Die Markierungen sind gerade nicht erreichbar. Öffne die Seite auf claude.ai.'};
+ const uhr=setTimeout(fehlt,10000);db=window.claude?.use?await window.claude.use('db'):null;if(!db){clearTimeout(uhr);return fehlt()}
+ db.collection('online').limit(1000).onSnapshot(s=>{const da=new Set(s.docs.map(d=>d.data()?.nr));
+  V.forEach(x=>{if(!laeuft.has(x.nr))da.has(x.nr)?H.add(x.nr):H.delete(x.nr)});
+  if(!s.metadata.fromCache){clearTimeout(uhr);bereit=true}male()},()=>{clearTimeout(uhr);bereit=false;male();fehlt()})}
+$('hoch').onclick=()=>setze(V[k]);$('mehr').onclick=()=>{mehrere=!mehrere;male()};
 function zeig(i){k=Math.max(0,Math.min(V.length-1,i));const x=V[k],v=$('v');v.pause();
  v.style.display=x.url?'block':'none';$('leer').style.display=x.url?'none':'grid';
  if(x.url){v.poster=x.bild||'';v.src=x.url}else v.removeAttribute('src');
  $('titel').textContent=x.nr+' · '+x.titel;$('text').textContent=x.text;$('status').textContent='';
  $('laden').disabled=!x.url;$('zur').disabled=k===0;$('vor').disabled=k===V.length-1;
- [...$('liste').children].forEach((b,j)=>b.classList.toggle('an',j===k));
+ [...$('liste').children].forEach((b,j)=>b.classList.toggle('an',j===k));male();
  try{localStorage.setItem('nr2',x.nr)}catch{}}
 $('zur').onclick=()=>zeig(k-1);$('vor').onclick=()=>zeig(k+1);
 addEventListener('keydown',e=>{if(e.target.tagName==='VIDEO')return;if(e.key==='ArrowLeft')zeig(k-1);if(e.key==='ArrowRight')zeig(k+1)});
@@ -60,6 +86,6 @@ $('laden').onclick=async()=>{const x=V[k],s=$('status');s.textContent='Wird gela
   await d.save({filename:x.datei,data:await r.blob()});s.textContent='Gespeichert.'}
  catch(e){s.textContent='Nicht gespeichert: '+(e?.message||e?.code||e)}};
 let start=0;try{const n=+localStorage.getItem('nr2');const i=V.findIndex(x=>x.nr===n);if(i>0)start=i}catch{}
-zeig(start);
+zeig(start);speicher();
 })();
 </script></body></html>
