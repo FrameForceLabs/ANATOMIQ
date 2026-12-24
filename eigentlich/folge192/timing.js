@@ -1,1 +1,577 @@
-window.TIMING={"total": 56.755000000000095, "segments": [{"id": "h1", "scene": 0, "text": "Hundertmal hat sie den Satz gelöscht. Heute kommt seine Hochzeitseinladung.", "start": 0.1, "end": 4.99, "words": [["Hundertmal", 0.1, 0.74], ["hat", 0.74, 0.995], ["sie", 0.995, 1.25], ["den", 1.25, 1.505], ["Satz", 1.505, 1.815], ["gelöscht.", 1.815, 2.4], ["Heute", 2.58, 2.945], ["kommt", 2.945, 3.31], ["seine", 3.31, 3.675], ["Hochzeitseinladung.", 3.675, 4.81]]}, {"id": "a1", "scene": 1, "text": "Fünf Wörter: Ich glaube, ich mag dich. Sie tippt. Und löscht.", "start": 5.8100000000000005, "end": 10.145, "words": [["Fünf", 5.81, 6.12], ["Wörter:", 6.12, 6.595], ["Ich", 6.595, 6.85], ["glaube,", 6.85, 7.325], ["ich", 7.325, 7.58], ["mag", 7.58, 7.835], ["dich.", 7.835, 8.2], ["Sie", 8.38, 8.635], ["tippt.", 8.635, 9.055], ["Und", 9.235, 9.49], ["löscht.", 9.49, 9.965]]}, {"id": "b1", "scene": 2, "text": "Zu direkt, denkt sie. Sie schreibt: Na, alles gut?", "start": 10.715, "end": 14.015000000000002, "words": [["Zu", 10.715, 10.915], ["direkt,", 10.915, 11.39], ["denkt", 11.39, 11.755], ["sie.", 11.755, 12.065], ["Sie", 12.245, 12.5], ["schreibt:", 12.5, 13.085], ["Na,", 13.085, 13.34], ["alles", 13.34, 13.705], ["gut?", 13.705, 14.015]]}, {"id": "b2", "scene": 2, "text": "Im Sommer tippt sie wieder. Um drei Uhr nachts. Vier Minuten lang.", "start": 14.585000000000003, "end": 19.230000000000004, "words": [["Im", 14.585, 14.785], ["Sommer", 14.785, 15.205], ["tippt", 15.205, 15.57], ["sie", 15.57, 15.825], ["wieder.", 15.825, 16.3], ["Um", 16.48, 16.68], ["drei", 16.68, 16.99], ["Uhr", 16.99, 17.245], ["nachts.", 17.245, 17.72], ["Vier", 17.9, 18.21], ["Minuten", 18.21, 18.685], ["lang.", 18.685, 19.05]]}, {"id": "b3", "scene": 2, "text": "Auf der anderen Seite schaut er zu. Sie schreibt. Sie schreibt nicht mehr.", "start": 19.950000000000003, "end": 25.07, "words": [["Auf", 19.95, 20.205], ["der", 20.205, 20.46], ["anderen", 20.46, 20.935], ["Seite", 20.935, 21.3], ["schaut", 21.3, 21.72], ["er", 21.72, 21.92], ["zu.", 21.92, 22.175], ["Sie", 22.355, 22.61], ["schreibt.", 22.61, 23.195], ["Sie", 23.375, 23.63], ["schreibt", 23.63, 24.16], ["nicht", 24.16, 24.525], ["mehr.", 24.525, 24.89]]}, {"id": "b4", "scene": 2, "text": "Er wartet noch ein Jahr. Dann lernt er jemanden kennen.", "start": 26.29, "end": 30.079999999999995, "words": [["Er", 26.29, 26.49], ["wartet", 26.49, 26.91], ["noch", 26.91, 27.22], ["ein", 27.22, 27.475], ["Jahr.", 27.475, 27.84], ["Dann", 28.02, 28.33], ["lernt", 28.33, 28.695], ["er", 28.695, 28.895], ["jemanden", 28.895, 29.425], ["kennen.", 29.425, 29.9]]}, {"id": "d1", "scene": 3, "text": "Du hast dich nie beworben. Den Job macht jetzt einer, der schlechter ist.", "start": 31.099999999999994, "end": 35.98500000000001, "words": [["Du", 31.1, 31.3], ["hast", 31.3, 31.61], ["dich", 31.61, 31.92], ["nie", 31.92, 32.175], ["beworben.", 32.175, 32.76], ["Den", 32.94, 33.195], ["Job", 33.195, 33.45], ["macht", 33.45, 33.815], ["jetzt", 33.815, 34.18], ["einer,", 34.18, 34.6], ["der", 34.6, 34.855], ["schlechter", 34.855, 35.495], ["ist.", 35.495, 35.805]]}, {"id": "d2", "scene": 3, "text": "In der fünften Klasse hattest du einen Zettel in der Tasche. Ja, Nein, Vielleicht.", "start": 36.55500000000001, "end": 41.970000000000034, "words": [["In", 36.555, 36.755], ["der", 36.755, 37.01], ["fünften", 37.01, 37.485], ["Klasse", 37.485, 37.905], ["hattest", 37.905, 38.38], ["du", 38.38, 38.58], ["einen", 38.58, 38.945], ["Zettel", 38.945, 39.365], ["in", 39.365, 39.565], ["der", 39.565, 39.82], ["Tasche.", 39.82, 40.295], ["Ja,", 40.475, 40.73], ["Nein,", 40.73, 41.095], ["Vielleicht.", 41.095, 41.79]]}, {"id": "g1", "scene": 4, "text": "Das ist eine verpasste Chance. Sie tut anders weh als ein Nein.", "start": 42.790000000000035, "end": 47.09000000000006, "words": [["Das", 42.79, 43.045], ["ist", 43.045, 43.3], ["eine", 43.3, 43.61], ["verpasste", 43.61, 44.195], ["Chance.", 44.195, 44.67], ["Sie", 44.85, 45.105], ["tut", 45.105, 45.36], ["anders", 45.36, 45.78], ["weh", 45.78, 46.035], ["als", 46.035, 46.29], ["ein", 46.29, 46.545], ["Nein.", 46.545, 46.91]]}, {"id": "e1", "scene": 5, "text": "Eigentlich hast du ihn nicht verloren. Du hast nie gespielt.", "start": 47.81000000000006, "end": 51.87500000000008, "words": [["Eigentlich", 47.81, 48.45], ["hast", 48.45, 48.76], ["du", 48.76, 48.96], ["ihn", 48.96, 49.215], ["nicht", 49.215, 49.58], ["verloren.", 49.58, 50.165], ["Du", 50.345, 50.545], ["hast", 50.545, 50.855], ["nie", 50.855, 51.11], ["gespielt.", 51.11, 51.695]]}, {"id": "k1", "scene": 6, "text": "Welche Nachricht liegt noch in deinen Entwürfen?", "start": 52.79500000000008, "end": 55.73500000000009, "words": [["Welche", 52.795, 53.215], ["Nachricht", 53.215, 53.8], ["liegt", 53.8, 54.165], ["noch", 54.165, 54.475], ["in", 54.475, 54.675], ["deinen", 54.675, 55.095], ["Entwürfen?", 55.095, 55.735]]}]};
+window.TIMING={
+ "total": 41.185,
+ "segments": [
+  {
+   "id": "h0",
+   "scene": 0,
+   "cap": "Das hast du nie gesagt.",
+   "say": "Das hast du nie gesagt.",
+   "score": 1.0,
+   "asr": "Das hast du nie gesagt.",
+   "emph": [],
+   "start": 0.12,
+   "end": 1.646,
+   "words": [
+    [
+     "Das",
+     0.12,
+     0.26
+    ],
+    [
+     "hast",
+     0.35,
+     0.67
+    ],
+    [
+     "du",
+     0.67,
+     0.86
+    ],
+    [
+     "nie",
+     0.91,
+     1.14
+    ],
+    [
+     "gesagt.",
+     1.15,
+     1.646
+    ]
+   ]
+  },
+  {
+   "id": "h1",
+   "scene": 0,
+   "cap": "Hundertmal hat sie den Satz gelöscht. Heute kommt seine Hochzeitseinladung.",
+   "say": "Hundertmal hat sie den Satz gelöscht. Heute kommt seine Hochzeitseinladung.",
+   "score": 1.0,
+   "asr": "Hundertmal hat sie den Satz gelöscht. Heute kommt seine Hochzeitseinladung.",
+   "emph": [],
+   "start": 2.096,
+   "end": 6.169,
+   "words": [
+    [
+     "Hundertmal",
+     2.096,
+     2.716
+    ],
+    [
+     "hat",
+     2.726,
+     2.886
+    ],
+    [
+     "sie",
+     2.886,
+     3.046
+    ],
+    [
+     "den",
+     3.046,
+     3.206
+    ],
+    [
+     "Satz",
+     3.206,
+     3.436
+    ],
+    [
+     "gelöscht.",
+     3.526,
+     4.023
+    ],
+    [
+     "Heute",
+     4.166,
+     4.486
+    ],
+    [
+     "kommt",
+     4.486,
+     4.756
+    ],
+    [
+     "seine",
+     4.806,
+     5.046
+    ],
+    [
+     "Hochzeitseinladung.",
+     5.046,
+     6.169
+    ]
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "cap": "Fünf Wörter: Ich glaube, ich mag dich. Sie tippt. Und löscht.",
+   "say": "Fünf Wörter: Ich glaube, ich mag dich. Sie tippt. Und löscht.",
+   "score": 1.0,
+   "asr": "5 Wörter. Ich glaube, ich mag dich. Sie tippt und löscht.",
+   "emph": [],
+   "start": 7.069,
+   "end": 12.816,
+   "words": [
+    [
+     "Fünf",
+     7.139,
+     7.449
+    ],
+    [
+     "Wörter:",
+     7.459,
+     8.089
+    ],
+    [
+     "Ich",
+     8.419,
+     8.649
+    ],
+    [
+     "glaube,",
+     8.659,
+     9.076
+    ],
+    [
+     "ich",
+     9.139,
+     9.369
+    ],
+    [
+     "mag",
+     9.379,
+     9.662
+    ],
+    [
+     "dich.",
+     9.699,
+     10.089
+    ],
+    [
+     "Sie",
+     10.499,
+     10.782
+    ],
+    [
+     "tippt.",
+     10.819,
+     11.369
+    ],
+    [
+     "Und",
+     11.779,
+     12.062
+    ],
+    [
+     "löscht.",
+     12.099,
+     12.782
+    ]
+   ]
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "cap": "Zu direkt, denkt sie. Sie schreibt: Na, alles gut?",
+   "say": "Zu direkt, denkt sie. Sie schreibt: Na, alles gut?",
+   "score": 1.0,
+   "asr": "Zu direkt, denkt sie. Sie schreibt, na, alles gut.",
+   "emph": [],
+   "start": 13.466,
+   "end": 16.779,
+   "words": [
+    [
+     "Zu",
+     13.466,
+     13.606
+    ],
+    [
+     "direkt,",
+     13.696,
+     14.086
+    ],
+    [
+     "denkt",
+     14.256,
+     14.566
+    ],
+    [
+     "sie.",
+     14.576,
+     14.753
+    ],
+    [
+     "Sie",
+     14.896,
+     15.056
+    ],
+    [
+     "schreibt:",
+     15.056,
+     15.473
+    ],
+    [
+     "Na,",
+     15.696,
+     15.926
+    ],
+    [
+     "alles",
+     16.176,
+     16.496
+    ],
+    [
+     "gut?",
+     16.496,
+     16.779
+    ]
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "cap": "Auf der anderen Seite schaut er zu. Sie schreibt. Sie schreibt nicht mehr.",
+   "say": "Auf der anderen Seite schaut er zu. Sie schreibt. Sie schreibt nicht mehr.",
+   "score": 1.0,
+   "asr": "Auf der anderen Seite schaut er zu, sie schreibt, sie schreibt nicht mehr.",
+   "emph": [],
+   "start": 17.229,
+   "end": 21.441,
+   "words": [
+    [
+     "Auf",
+     17.229,
+     17.289
+    ],
+    [
+     "der",
+     17.299,
+     17.459
+    ],
+    [
+     "anderen",
+     17.459,
+     17.779
+    ],
+    [
+     "Seite",
+     17.779,
+     18.169
+    ],
+    [
+     "schaut",
+     18.179,
+     18.569
+    ],
+    [
+     "er",
+     18.579,
+     18.769
+    ],
+    [
+     "zu.",
+     18.819,
+     19.009
+    ],
+    [
+     "Sie",
+     19.299,
+     19.459
+    ],
+    [
+     "schreibt.",
+     19.459,
+     19.956
+    ],
+    [
+     "Sie",
+     20.179,
+     20.409
+    ],
+    [
+     "schreibt",
+     20.419,
+     20.969
+    ],
+    [
+     "nicht",
+     20.979,
+     21.219
+    ],
+    [
+     "mehr.",
+     21.219,
+     21.441
+    ]
+   ]
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "cap": "Er wartet noch ein Jahr. Dann lernt er jemanden kennen.",
+   "say": "Er wartet noch ein Jahr. Dann lernt er jemanden kennen.",
+   "score": 1.0,
+   "asr": "Er wartet noch ein Jahr, dann lernt er jemanden kennen.",
+   "emph": [],
+   "start": 22.541,
+   "end": 25.671,
+   "words": [
+    [
+     "Er",
+     22.541,
+     22.601
+    ],
+    [
+     "wartet",
+     22.611,
+     23.121
+    ],
+    [
+     "noch",
+     23.171,
+     23.331
+    ],
+    [
+     "ein",
+     23.331,
+     23.561
+    ],
+    [
+     "Jahr.",
+     23.571,
+     23.801
+    ],
+    [
+     "Dann",
+     24.051,
+     24.291
+    ],
+    [
+     "lernt",
+     24.291,
+     24.601
+    ],
+    [
+     "er",
+     24.691,
+     24.771
+    ],
+    [
+     "jemanden",
+     24.771,
+     25.331
+    ],
+    [
+     "kennen.",
+     25.331,
+     25.671
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 3,
+   "cap": "Eigentlich hast du ihn nicht verloren. Du hast nie gespielt.",
+   "say": "Eigentlich hast du ihn nicht verloren. Du hast nie gespielt.",
+   "score": 1.0,
+   "asr": "Eigentlich hast du ihn nicht verloren, du hast nie gespielt.",
+   "emph": [],
+   "start": 26.771,
+   "end": 29.787,
+   "words": [
+    [
+     "Eigentlich",
+     26.771,
+     27.161
+    ],
+    [
+     "hast",
+     27.161,
+     27.401
+    ],
+    [
+     "du",
+     27.401,
+     27.551
+    ],
+    [
+     "ihn",
+     27.561,
+     27.721
+    ],
+    [
+     "nicht",
+     27.721,
+     27.961
+    ],
+    [
+     "verloren.",
+     27.961,
+     28.391
+    ],
+    [
+     "Du",
+     28.521,
+     28.671
+    ],
+    [
+     "hast",
+     28.681,
+     28.921
+    ],
+    [
+     "nie",
+     28.921,
+     29.151
+    ],
+    [
+     "gespielt.",
+     29.161,
+     29.786
+    ]
+   ]
+  },
+  {
+   "id": "g1",
+   "scene": 4,
+   "cap": "Das ist eine verpasste Chance. Sie tut anders weh als ein Nein.",
+   "say": "Das ist eine verpasste Chance. Sie tut anders weh als ein Nein.",
+   "score": 1.0,
+   "asr": "Das ist eine verpasste Chance. Sie tut anders weh als ein Nein.",
+   "emph": [],
+   "start": 30.787,
+   "end": 34.851,
+   "words": [
+    [
+     "Das",
+     30.787,
+     31.06
+    ],
+    [
+     "ist",
+     31.097,
+     31.38
+    ],
+    [
+     "eine",
+     31.417,
+     31.657
+    ],
+    [
+     "verpasste",
+     31.657,
+     32.34
+    ],
+    [
+     "Chance.",
+     32.377,
+     32.867
+    ],
+    [
+     "Sie",
+     33.097,
+     33.257
+    ],
+    [
+     "tut",
+     33.257,
+     33.487
+    ],
+    [
+     "anders",
+     33.497,
+     33.817
+    ],
+    [
+     "weh",
+     33.817,
+     34.047
+    ],
+    [
+     "als",
+     34.137,
+     34.297
+    ],
+    [
+     "ein",
+     34.297,
+     34.457
+    ],
+    [
+     "Nein.",
+     34.457,
+     34.847
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "scene": 5,
+   "cap": "Schickst du sie heute ab? Oder wartest du auf die Einladung?",
+   "say": "Schickst du sie heute ab? Oder wartest du auf die Einladung?",
+   "score": 1.0,
+   "asr": "Schickst du sie heute ab oder wartest du auf die Einladung?",
+   "emph": [],
+   "start": 35.651,
+   "end": 38.585,
+   "words": [
+    [
+     "Schickst",
+     35.651,
+     36.031
+    ],
+    [
+     "du",
+     36.041,
+     36.121
+    ],
+    [
+     "sie",
+     36.121,
+     36.281
+    ],
+    [
+     "heute",
+     36.281,
+     36.671
+    ],
+    [
+     "ab?",
+     36.681,
+     36.871
+    ],
+    [
+     "Oder",
+     36.921,
+     37.161
+    ],
+    [
+     "wartest",
+     37.161,
+     37.561
+    ],
+    [
+     "du",
+     37.561,
+     37.711
+    ],
+    [
+     "auf",
+     37.721,
+     37.881
+    ],
+    [
+     "die",
+     37.881,
+     37.961
+    ],
+    [
+     "Einladung?",
+     37.961,
+     38.585
+    ]
+   ]
+  }
+ ]
+};

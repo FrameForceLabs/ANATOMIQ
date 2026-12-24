@@ -1,1 +1,577 @@
-window.TIMING={"total": 51.22500000000008, "segments": [{"id": "h1", "scene": 0, "text": "Sie hat einen Stein im Schuh. Seit sechs Jahren kauft sie weichere Socken.", "start": 0.1, "end": 5.04, "words": [["Sie", 0.1, 0.355], ["hat", 0.355, 0.61], ["einen", 0.61, 0.975], ["Stein", 0.975, 1.34], ["im", 1.34, 1.54], ["Schuh.", 1.54, 1.96], ["Seit", 2.14, 2.45], ["sechs", 2.45, 2.815], ["Jahren", 2.815, 3.235], ["kauft", 3.235, 3.6], ["sie", 3.6, 3.855], ["weichere", 3.855, 4.385], ["Socken.", 4.385, 4.86]]}, {"id": "a1", "scene": 1, "text": "Am ersten Tag sagt sie noch: Aua. Was ist das?", "start": 5.76, "end": 8.875000000000002, "words": [["Am", 5.76, 5.96], ["ersten", 5.96, 6.38], ["Tag", 6.38, 6.635], ["sagt", 6.635, 6.945], ["sie", 6.945, 7.2], ["noch:", 7.2, 7.565], ["Aua.", 7.565, 7.875], ["Was", 8.055, 8.31], ["ist", 8.31, 8.565], ["das?", 8.565, 8.875]]}, {"id": "b1", "scene": 2, "text": "Er sagt: Da ist nichts. Du hast nur empfindliche Füße.", "start": 9.445000000000002, "end": 13.180000000000001, "words": [["Er", 9.445, 9.645], ["sagt:", 9.645, 10.01], ["Da", 10.01, 10.21], ["ist", 10.21, 10.465], ["nichts.", 10.465, 10.94], ["Du", 11.12, 11.32], ["hast", 11.32, 11.63], ["nur", 11.63, 11.885], ["empfindliche", 11.885, 12.635], ["Füße.", 12.635, 13.0]]}, {"id": "b2", "scene": 2, "text": "Also liest sie: Zehn Tipps für empfindliche Füße. Und kauft Socken.", "start": 13.750000000000002, "end": 18.235000000000007, "words": [["Also", 13.75, 14.06], ["liest", 14.06, 14.425], ["sie:", 14.425, 14.735], ["Zehn", 14.735, 15.045], ["Tipps", 15.045, 15.41], ["für", 15.41, 15.665], ["empfindliche", 15.665, 16.415], ["Füße.", 16.415, 16.78], ["Und", 16.96, 17.215], ["kauft", 17.215, 17.58], ["Socken.", 17.58, 18.055]]}, {"id": "b3", "scene": 2, "text": "Sie humpelt. Alle sagen: Du bist so stark.", "start": 18.805000000000007, "end": 21.810000000000006, "words": [["Sie", 18.805, 19.06], ["humpelt.", 19.06, 19.59], ["Alle", 19.77, 20.08], ["sagen:", 20.08, 20.5], ["Du", 20.5, 20.7], ["bist", 20.7, 21.01], ["so", 21.01, 21.21], ["stark.", 21.21, 21.63]]}, {"id": "b4", "scene": 2, "text": "Ein Kind fragt: Warum ziehst du ihn nicht aus?", "start": 22.730000000000004, "end": 25.63, "words": [["Ein", 22.73, 22.985], ["Kind", 22.985, 23.295], ["fragt:", 23.295, 23.715], ["Warum", 23.715, 24.08], ["ziehst", 24.08, 24.5], ["du", 24.5, 24.7], ["ihn", 24.7, 24.955], ["nicht", 24.955, 25.32], ["aus?", 25.32, 25.63]]}, {"id": "d1", "scene": 3, "text": "Er hört dir nie zu. Und du hörst einen Podcast über Geduld.", "start": 26.75, "end": 30.82999999999999, "words": [["Er", 26.75, 26.95], ["hört", 26.95, 27.26], ["dir", 27.26, 27.515], ["nie", 27.515, 27.77], ["zu.", 27.77, 28.025], ["Und", 28.205, 28.46], ["du", 28.46, 28.66], ["hörst", 28.66, 29.025], ["einen", 29.025, 29.39], ["Podcast", 29.39, 29.865], ["über", 29.865, 30.175], ["Geduld.", 30.175, 30.65]]}, {"id": "d2", "scene": 3, "text": "Als Kind hast du gesagt, dass es weh tut. Beim dritten Mal nicht mehr.", "start": 31.39999999999999, "end": 36.155000000000015, "words": [["Als", 31.4, 31.655], ["Kind", 31.655, 31.965], ["hast", 31.965, 32.275], ["du", 32.275, 32.475], ["gesagt,", 32.475, 32.95], ["dass", 32.95, 33.26], ["es", 33.26, 33.46], ["weh", 33.46, 33.715], ["tut.", 33.715, 34.025], ["Beim", 34.205, 34.515], ["dritten", 34.515, 34.99], ["Mal", 34.99, 35.245], ["nicht", 35.245, 35.61], ["mehr.", 35.61, 35.975]]}, {"id": "g1", "scene": 4, "text": "Das ist Resignation. Du fragst nicht mehr, warum. Nur noch, wie lange.", "start": 36.725000000000016, "end": 41.59000000000004, "words": [["Das", 36.725, 36.98], ["ist", 36.98, 37.235], ["Resignation.", 37.235, 37.985], ["Du", 38.165, 38.365], ["fragst", 38.365, 38.785], ["nicht", 38.785, 39.15], ["mehr,", 39.15, 39.515], ["warum.", 39.515, 39.935], ["Nur", 40.115, 40.37], ["noch,", 40.37, 40.735], ["wie", 40.735, 40.99], ["lange.", 40.99, 41.41]]}, {"id": "e1", "scene": 5, "text": "Eigentlich hast du es nicht akzeptiert. Du hast nur aufgehört zu fragen.", "start": 42.31000000000004, "end": 47.10500000000006, "words": [["Eigentlich", 42.31, 42.95], ["hast", 42.95, 43.26], ["du", 43.26, 43.46], ["es", 43.46, 43.66], ["nicht", 43.66, 44.025], ["akzeptiert.", 44.025, 44.72], ["Du", 44.9, 45.1], ["hast", 45.1, 45.41], ["nur", 45.41, 45.665], ["aufgehört", 45.665, 46.25], ["zu", 46.25, 46.45], ["fragen.", 46.45, 46.925]]}, {"id": "k1", "scene": 6, "text": "Wie heißt der Stein in deinem Schuh?", "start": 47.92500000000006, "end": 50.20500000000008, "words": [["Wie", 47.925, 48.18], ["heißt", 48.18, 48.545], ["der", 48.545, 48.8], ["Stein", 48.8, 49.165], ["in", 49.165, 49.365], ["deinem", 49.365, 49.785], ["Schuh?", 49.785, 50.205]]}]};
+window.TIMING={
+ "total": 39.605,
+ "segments": [
+  {
+   "id": "h0",
+   "scene": 0,
+   "cap": "Das hast du nie gesagt.",
+   "say": "Das hast du nie gesagt.",
+   "score": 1.0,
+   "asr": "Das hast du nie gesagt.",
+   "emph": [],
+   "start": 0.12,
+   "end": 1.646,
+   "words": [
+    [
+     "Das",
+     0.12,
+     0.26
+    ],
+    [
+     "hast",
+     0.35,
+     0.67
+    ],
+    [
+     "du",
+     0.67,
+     0.86
+    ],
+    [
+     "nie",
+     0.91,
+     1.14
+    ],
+    [
+     "gesagt.",
+     1.15,
+     1.646
+    ]
+   ]
+  },
+  {
+   "id": "h1",
+   "scene": 0,
+   "cap": "Sie hat einen Stein im Schuh. Seit sechs Jahren kauft sie weichere Socken.",
+   "say": "Sie hat einen Stein im Schuh. Seit sechs Jahren kauft sie weichere Socken.",
+   "score": 1.0,
+   "asr": "Sie hat einen Stein im Schuh, seit sechs Jahren kauft sie weichere Socken.",
+   "emph": [],
+   "start": 2.096,
+   "end": 6.719,
+   "words": [
+    [
+     "Sie",
+     2.166,
+     2.449
+    ],
+    [
+     "hat",
+     2.486,
+     2.716
+    ],
+    [
+     "einen",
+     2.726,
+     2.966
+    ],
+    [
+     "Stein",
+     2.966,
+     3.396
+    ],
+    [
+     "im",
+     3.446,
+     3.596
+    ],
+    [
+     "Schuh.",
+     3.606,
+     3.916
+    ],
+    [
+     "Seit",
+     4.166,
+     4.476
+    ],
+    [
+     "sechs",
+     4.486,
+     4.796
+    ],
+    [
+     "Jahren",
+     4.886,
+     5.206
+    ],
+    [
+     "kauft",
+     5.206,
+     5.516
+    ],
+    [
+     "sie",
+     5.606,
+     5.766
+    ],
+    [
+     "weichere",
+     5.766,
+     6.316
+    ],
+    [
+     "Socken.",
+     6.326,
+     6.716
+    ]
+   ]
+  },
+  {
+   "id": "b1",
+   "scene": 1,
+   "cap": "Er sagt: Da ist nichts. Du hast nur empfindliche Füße.",
+   "say": "Er sagt: Da ist nichts. Du hast nur empfindliche Füße.",
+   "score": 1.0,
+   "asr": "Er sagt, da ist nichts, du hast nur empfindliche Füße.",
+   "emph": [],
+   "start": 7.519,
+   "end": 11.22,
+   "words": [
+    [
+     "Er",
+     7.519,
+     7.579
+    ],
+    [
+     "sagt:",
+     7.749,
+     8.139
+    ],
+    [
+     "Da",
+     8.389,
+     8.579
+    ],
+    [
+     "ist",
+     8.629,
+     8.789
+    ],
+    [
+     "nichts.",
+     8.789,
+     9.099
+    ],
+    [
+     "Du",
+     9.349,
+     9.499
+    ],
+    [
+     "hast",
+     9.509,
+     9.749
+    ],
+    [
+     "nur",
+     9.749,
+     9.979
+    ],
+    [
+     "empfindliche",
+     9.989,
+     10.709
+    ],
+    [
+     "Füße.",
+     10.709,
+     11.179
+    ]
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 1,
+   "cap": "Sie humpelt. Alle sagen: Du bist so stark.",
+   "say": "Sie humpelt. Alle sagen: Du bist so stark.",
+   "score": 1.0,
+   "asr": "Sie humpelt, alle sagen, du bist so stark.",
+   "emph": [],
+   "start": 11.67,
+   "end": 14.927,
+   "words": [
+    [
+     "Sie",
+     11.67,
+     11.89
+    ],
+    [
+     "humpelt.",
+     11.9,
+     12.583
+    ],
+    [
+     "Alle",
+     12.78,
+     13.02
+    ],
+    [
+     "sagen:",
+     13.02,
+     13.37
+    ],
+    [
+     "Du",
+     13.58,
+     13.77
+    ],
+    [
+     "bist",
+     13.82,
+     14.21
+    ],
+    [
+     "so",
+     14.22,
+     14.41
+    ],
+    [
+     "stark.",
+     14.46,
+     14.77
+    ]
+   ]
+  },
+  {
+   "id": "b4",
+   "scene": 1,
+   "cap": "Ein Kind fragt: Warum ziehst du ihn nicht aus?",
+   "say": "Ein Kind fragt: Warum ziehst du ihn nicht aus?",
+   "score": 1.0,
+   "asr": "Ein Kind fragt, warum ziehst du ihn nicht aus?",
+   "emph": [],
+   "start": 15.727,
+   "end": 18.489,
+   "words": [
+    [
+     "Ein",
+     15.727,
+     15.787
+    ],
+    [
+     "Kind",
+     15.797,
+     16.197
+    ],
+    [
+     "fragt:",
+     16.197,
+     16.547
+    ],
+    [
+     "Warum",
+     16.837,
+     17.147
+    ],
+    [
+     "ziehst",
+     17.157,
+     17.637
+    ],
+    [
+     "du",
+     17.637,
+     17.787
+    ],
+    [
+     "ihn",
+     17.797,
+     17.957
+    ],
+    [
+     "nicht",
+     17.957,
+     18.197
+    ],
+    [
+     "aus?",
+     18.197,
+     18.374
+    ]
+   ]
+  },
+  {
+   "id": "d1",
+   "scene": 2,
+   "cap": "Er hört dir nie zu. Und du hörst einen Podcast über Geduld.",
+   "say": "Er hört dir nie zu. Und du hörst einen Podcast über Geduld.",
+   "score": 1.0,
+   "asr": "Er hört dir nie zu und du hörst einen Podcast über Geduld.",
+   "emph": [],
+   "start": 19.689,
+   "end": 23.254,
+   "words": [
+    [
+     "Er",
+     19.689,
+     19.749
+    ],
+    [
+     "hört",
+     19.759,
+     20.149
+    ],
+    [
+     "dir",
+     20.159,
+     20.319
+    ],
+    [
+     "nie",
+     20.319,
+     20.549
+    ],
+    [
+     "zu.",
+     20.559,
+     20.749
+    ],
+    [
+     "Und",
+     20.799,
+     20.959
+    ],
+    [
+     "du",
+     20.959,
+     21.109
+    ],
+    [
+     "hörst",
+     21.119,
+     21.549
+    ],
+    [
+     "einen",
+     21.599,
+     21.759
+    ],
+    [
+     "Podcast",
+     21.759,
+     22.399
+    ],
+    [
+     "über",
+     22.399,
+     22.639
+    ],
+    [
+     "Geduld.",
+     22.639,
+     23.242
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 3,
+   "cap": "Eigentlich hast du es nicht akzeptiert. Du hast nur aufgehört zu fragen.",
+   "say": "Eigentlich hast du es nicht akzeptiert. Du hast nur aufgehört zu fragen.",
+   "score": 1.0,
+   "asr": "Eigentlich hast du es nicht akzeptiert, du hast nur aufgehört zu fragen.",
+   "emph": [],
+   "start": 23.904,
+   "end": 27.598,
+   "words": [
+    [
+     "Eigentlich",
+     23.904,
+     24.294
+    ],
+    [
+     "hast",
+     24.294,
+     24.534
+    ],
+    [
+     "du",
+     24.534,
+     24.724
+    ],
+    [
+     "es",
+     24.774,
+     24.854
+    ],
+    [
+     "nicht",
+     24.854,
+     25.014
+    ],
+    [
+     "akzeptiert.",
+     25.014,
+     25.671
+    ],
+    [
+     "Du",
+     25.814,
+     25.964
+    ],
+    [
+     "hast",
+     25.974,
+     26.294
+    ],
+    [
+     "nur",
+     26.294,
+     26.454
+    ],
+    [
+     "aufgehört",
+     26.454,
+     27.084
+    ],
+    [
+     "zu",
+     27.094,
+     27.244
+    ],
+    [
+     "fragen.",
+     27.254,
+     27.599
+    ]
+   ]
+  },
+  {
+   "id": "g1",
+   "scene": 4,
+   "cap": "Das ist Resignation. Du fragst nicht mehr, warum. Nur noch, wie lange.",
+   "say": "Das ist Resignation. Du fragst nicht mehr, warum. Nur noch, wie lange.",
+   "score": 1.0,
+   "asr": "Das ist Resignation. Du fragst nicht mehr warum, nur noch? Wie lange?",
+   "emph": [],
+   "start": 28.498,
+   "end": 33.552,
+   "words": [
+    [
+     "Das",
+     28.498,
+     28.771
+    ],
+    [
+     "ist",
+     28.808,
+     29.091
+    ],
+    [
+     "Resignation.",
+     29.128,
+     30.094
+    ],
+    [
+     "Du",
+     30.328,
+     30.478
+    ],
+    [
+     "fragst",
+     30.488,
+     30.958
+    ],
+    [
+     "nicht",
+     30.968,
+     31.128
+    ],
+    [
+     "mehr,",
+     31.128,
+     31.368
+    ],
+    [
+     "warum.",
+     31.368,
+     31.758
+    ],
+    [
+     "Nur",
+     31.928,
+     32.211
+    ],
+    [
+     "noch,",
+     32.248,
+     32.558
+    ],
+    [
+     "wie",
+     32.888,
+     33.171
+    ],
+    [
+     "lange.",
+     33.208,
+     33.552
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "scene": 5,
+   "cap": "Ziehst du den Schuh aus? Oder kaufst du neue Socken?",
+   "say": "Ziehst du den Schuh aus? Oder kaufst du neue Socken?",
+   "score": 1.0,
+   "asr": "Ziehst du den Schuh aus oder kaufst du neue Socken?",
+   "emph": [],
+   "start": 34.352,
+   "end": 37.005,
+   "words": [
+    [
+     "Ziehst",
+     34.352,
+     34.662
+    ],
+    [
+     "du",
+     34.662,
+     34.812
+    ],
+    [
+     "den",
+     34.822,
+     34.982
+    ],
+    [
+     "Schuh",
+     34.982,
+     35.292
+    ],
+    [
+     "aus?",
+     35.382,
+     35.612
+    ],
+    [
+     "Oder",
+     35.622,
+     35.782
+    ],
+    [
+     "kaufst",
+     35.782,
+     36.182
+    ],
+    [
+     "du",
+     36.182,
+     36.332
+    ],
+    [
+     "neue",
+     36.342,
+     36.572
+    ],
+    [
+     "Socken?",
+     36.582,
+     37.004
+    ]
+   ]
+  }
+ ]
+};

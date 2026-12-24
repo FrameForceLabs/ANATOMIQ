@@ -1,1 +1,612 @@
-window.TIMING={"total": 54.02000000000009, "segments": [{"id": "h1", "scene": 0, "text": "Sie küsst ihn jeden Morgen an der Tür. Heute war er schon weg.", "start": 0.1, "end": 4.380000000000001, "words": [["Sie", 0.1, 0.355], ["küsst", 0.355, 0.72], ["ihn", 0.72, 0.975], ["jeden", 0.975, 1.34], ["Morgen", 1.34, 1.76], ["an", 1.76, 1.96], ["der", 1.96, 2.215], ["Tür.", 2.215, 2.525], ["Heute", 2.705, 3.07], ["war", 3.07, 3.325], ["er", 3.325, 3.525], ["schon", 3.525, 3.89], ["weg.", 3.89, 4.2]]}, {"id": "a1", "scene": 1, "text": "Der erste Kuss dauerte so lang, dass sie den Zug verpasst haben.", "start": 5.200000000000001, "end": 9.375, "words": [["Der", 5.2, 5.455], ["erste", 5.455, 5.82], ["Kuss", 5.82, 6.13], ["dauerte", 6.13, 6.605], ["so", 6.605, 6.805], ["lang,", 6.805, 7.17], ["dass", 7.17, 7.48], ["sie", 7.48, 7.735], ["den", 7.735, 7.99], ["Zug", 7.99, 8.245], ["verpasst", 8.245, 8.775], ["haben.", 8.775, 9.195]]}, {"id": "b1", "scene": 2, "text": "Der hundertste ist noch richtig. Sie riecht sein Shampoo.", "start": 9.945, "end": 13.810000000000002, "words": [["Der", 9.945, 10.2], ["hundertste", 10.2, 10.84], ["ist", 10.84, 11.095], ["noch", 11.095, 11.405], ["richtig.", 11.405, 11.935], ["Sie", 12.115, 12.37], ["riecht", 12.37, 12.79], ["sein", 12.79, 13.1], ["Shampoo.", 13.1, 13.63]]}, {"id": "b2", "scene": 2, "text": "Beim tausendsten sucht sie nebenbei ihre Schlüssel.", "start": 14.380000000000003, "end": 17.665000000000003, "words": [["Beim", 14.38, 14.69], ["tausendsten", 14.69, 15.385], ["sucht", 15.385, 15.75], ["sie", 15.75, 16.005], ["nebenbei", 16.005, 16.535], ["ihre", 16.535, 16.845], ["Schlüssel.", 16.845, 17.485]]}, {"id": "b3", "scene": 2, "text": "Er hat sich den Bart abrasiert. Vor drei Wochen. Sie sagt nichts.", "start": 18.235000000000003, "end": 22.824999999999996, "words": [["Er", 18.235, 18.435], ["hat", 18.435, 18.69], ["sich", 18.69, 19.0], ["den", 19.0, 19.255], ["Bart", 19.255, 19.565], ["abrasiert.", 19.565, 20.205], ["Vor", 20.385, 20.64], ["drei", 20.64, 20.95], ["Wochen.", 20.95, 21.425], ["Sie", 21.605, 21.86], ["sagt", 21.86, 22.17], ["nichts.", 22.17, 22.645]]}, {"id": "b4", "scene": 2, "text": "Sie hat es nicht gesehen. Er hört auf zu warten und geht früher.", "start": 23.744999999999997, "end": 28.13499999999999, "words": [["Sie", 23.745, 24.0], ["hat", 24.0, 24.255], ["es", 24.255, 24.455], ["nicht", 24.455, 24.82], ["gesehen.", 24.82, 25.35], ["Er", 25.53, 25.73], ["hört", 25.73, 26.04], ["auf", 26.04, 26.295], ["zu", 26.295, 26.495], ["warten", 26.495, 26.915], ["und", 26.915, 27.17], ["geht", 27.17, 27.48], ["früher.", 27.48, 27.955]]}, {"id": "d1", "scene": 3, "text": "Dein Lieblingslied. Seit es dein Wecker ist, hasst du es.", "start": 29.15499999999999, "end": 33.05499999999999, "words": [["Dein", 29.155, 29.465], ["Lieblingslied.", 29.465, 30.325], ["Seit", 30.505, 30.815], ["es", 30.815, 31.015], ["dein", 31.015, 31.325], ["Wecker", 31.325, 31.745], ["ist,", 31.745, 32.055], ["hasst", 32.055, 32.42], ["du", 32.42, 32.62], ["es.", 32.62, 32.875]]}, {"id": "d2", "scene": 3, "text": "Als Kind war Schnee ein Wunder. Heute kratzt du ihn vom Auto.", "start": 33.62499999999999, "end": 37.81500000000002, "words": [["Als", 33.625, 33.88], ["Kind", 33.88, 34.19], ["war", 34.19, 34.445], ["Schnee", 34.445, 34.865], ["ein", 34.865, 35.12], ["Wunder.", 35.12, 35.595], ["Heute", 35.775, 36.14], ["kratzt", 36.14, 36.56], ["du", 36.56, 36.76], ["ihn", 36.76, 37.015], ["vom", 37.015, 37.27], ["Auto.", 37.27, 37.635]]}, {"id": "g1", "scene": 4, "text": "Das nennt man Habituation. Was immer da ist, sieht man nicht mehr.", "start": 38.38500000000002, "end": 42.850000000000044, "words": [["Das", 38.385, 38.64], ["nennt", 38.64, 39.005], ["man", 39.005, 39.26], ["Habituation.", 39.26, 40.01], ["Was", 40.19, 40.445], ["immer", 40.445, 40.81], ["da", 40.81, 41.01], ["ist,", 41.01, 41.32], ["sieht", 41.32, 41.685], ["man", 41.685, 41.94], ["nicht", 41.94, 42.305], ["mehr.", 42.305, 42.67]]}, {"id": "e1", "scene": 5, "text": "Eigentlich ist die Liebe nicht weg. Es hat nur keiner mehr hingeschaut.", "start": 43.57000000000004, "end": 48.310000000000066, "words": [["Eigentlich", 43.57, 44.21], ["ist", 44.21, 44.465], ["die", 44.465, 44.72], ["Liebe", 44.72, 45.085], ["nicht", 45.085, 45.45], ["weg.", 45.45, 45.76], ["Es", 45.94, 46.14], ["hat", 46.14, 46.395], ["nur", 46.395, 46.65], ["keiner", 46.65, 47.07], ["mehr", 47.07, 47.38], ["hingeschaut.", 47.38, 48.13]]}, {"id": "k1", "scene": 6, "text": "Welche Augenfarbe hat der Mensch, der heute neben dir aufwacht?", "start": 49.13000000000007, "end": 53.000000000000085, "words": [["Welche", 49.13, 49.55], ["Augenfarbe", 49.55, 50.19], ["hat", 50.19, 50.445], ["der", 50.445, 50.7], ["Mensch,", 50.7, 51.175], ["der", 51.175, 51.43], ["heute", 51.43, 51.795], ["neben", 51.795, 52.16], ["dir", 52.16, 52.415], ["aufwacht?", 52.415, 53.0]]}]};
+window.TIMING={
+ "total": 38.206,
+ "segments": [
+  {
+   "id": "h0",
+   "scene": 0,
+   "cap": "Das hast du nie gesagt.",
+   "say": "Das hast du nie gesagt.",
+   "score": 1.0,
+   "asr": "Das hast du nie gesagt.",
+   "emph": [],
+   "start": 0.12,
+   "end": 1.646,
+   "words": [
+    [
+     "Das",
+     0.12,
+     0.26
+    ],
+    [
+     "hast",
+     0.35,
+     0.67
+    ],
+    [
+     "du",
+     0.67,
+     0.86
+    ],
+    [
+     "nie",
+     0.91,
+     1.14
+    ],
+    [
+     "gesagt.",
+     1.15,
+     1.646
+    ]
+   ]
+  },
+  {
+   "id": "h1",
+   "scene": 0,
+   "cap": "Sie küsst ihn jeden Morgen an der Tür. Heute war er schon weg.",
+   "say": "Sie küsst ihn jeden Morgen an der Tür. Heute war er schon weg.",
+   "score": 1.0,
+   "asr": "Sie küsst ihn jeden Morgen an der Tür, heute war er schon weg.",
+   "emph": [],
+   "start": 2.096,
+   "end": 5.497,
+   "words": [
+    [
+     "Sie",
+     2.096,
+     2.156
+    ],
+    [
+     "küsst",
+     2.166,
+     2.596
+    ],
+    [
+     "ihn",
+     2.646,
+     2.806
+    ],
+    [
+     "jeden",
+     2.806,
+     3.046
+    ],
+    [
+     "Morgen",
+     3.046,
+     3.366
+    ],
+    [
+     "an",
+     3.366,
+     3.516
+    ],
+    [
+     "der",
+     3.526,
+     3.686
+    ],
+    [
+     "Tür.",
+     3.686,
+     3.956
+    ],
+    [
+     "Heute",
+     4.166,
+     4.556
+    ],
+    [
+     "war",
+     4.566,
+     4.796
+    ],
+    [
+     "er",
+     4.806,
+     4.956
+    ],
+    [
+     "schon",
+     4.966,
+     5.196
+    ],
+    [
+     "weg.",
+     5.206,
+     5.489
+    ]
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "cap": "Der erste Kuss dauerte so lang, dass sie den Zug verpasst haben.",
+   "say": "Der erste Kuss dauerte so lang, dass sie den Zug verpasst haben.",
+   "score": 0.99,
+   "asr": "Der erste Kuss dauerte so lange, dass sie den Zug verpasst haben.",
+   "emph": [],
+   "start": 6.397,
+   "end": 9.617,
+   "words": [
+    [
+     "Der",
+     6.397,
+     6.457
+    ],
+    [
+     "erste",
+     6.467,
+     6.857
+    ],
+    [
+     "Kuss",
+     6.867,
+     7.257
+    ],
+    [
+     "dauerte",
+     7.267,
+     7.737
+    ],
+    [
+     "so",
+     7.747,
+     7.827
+    ],
+    [
+     "lang,",
+     7.827,
+     7.977
+    ],
+    [
+     "dass",
+     8.067,
+     8.227
+    ],
+    [
+     "sie",
+     8.227,
+     8.387
+    ],
+    [
+     "den",
+     8.387,
+     8.547
+    ],
+    [
+     "Zug",
+     8.547,
+     8.857
+    ],
+    [
+     "verpasst",
+     8.867,
+     9.417
+    ],
+    [
+     "haben.",
+     9.427,
+     9.617
+    ]
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "cap": "Beim tausendsten sucht sie nebenbei ihre Schlüssel.",
+   "say": "Beim tausendsten sucht sie nebenbei ihre Schlüssel.",
+   "score": 1.0,
+   "asr": "Beim Tausendsten sucht sie nebenbei ihre Schlüssel.",
+   "emph": [],
+   "start": 10.267,
+   "end": 12.597,
+   "words": [
+    [
+     "Beim",
+     10.267,
+     10.327
+    ],
+    [
+     "tausendsten",
+     10.337,
+     11.057
+    ],
+    [
+     "sucht",
+     11.057,
+     11.297
+    ],
+    [
+     "sie",
+     11.297,
+     11.457
+    ],
+    [
+     "nebenbei",
+     11.457,
+     11.927
+    ],
+    [
+     "ihre",
+     11.937,
+     12.177
+    ],
+    [
+     "Schlüssel.",
+     12.177,
+     12.598
+    ]
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "cap": "Er hat sich den Bart abrasiert. Vor drei Wochen. Sie sagt nichts.",
+   "say": "Er hat sich den Bart abrasiert. Vor drei Wochen. Sie sagt nichts.",
+   "score": 1.0,
+   "asr": "Er hat sich den Bart abrasiert. Vor drei Wochen, sie sagt nichts.",
+   "emph": [],
+   "start": 13.047,
+   "end": 17.157,
+   "words": [
+    [
+     "Er",
+     13.047,
+     13.107
+    ],
+    [
+     "hat",
+     13.117,
+     13.277
+    ],
+    [
+     "sich",
+     13.277,
+     13.437
+    ],
+    [
+     "den",
+     13.437,
+     13.597
+    ],
+    [
+     "Bart",
+     13.597,
+     13.997
+    ],
+    [
+     "abrasiert.",
+     13.997,
+     14.727
+    ],
+    [
+     "Vor",
+     14.957,
+     15.187
+    ],
+    [
+     "drei",
+     15.197,
+     15.517
+    ],
+    [
+     "Wochen.",
+     15.517,
+     15.867
+    ],
+    [
+     "Sie",
+     16.157,
+     16.387
+    ],
+    [
+     "sagt",
+     16.397,
+     16.627
+    ],
+    [
+     "nichts.",
+     16.717,
+     17.027
+    ]
+   ]
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "cap": "Sie hat es nicht gesehen. Er hört auf zu warten und geht früher.",
+   "say": "Sie hat es nicht gesehen. Er hört auf zu warten und geht früher.",
+   "score": 1.0,
+   "asr": "Sie hat es nicht gesehen, er hört auf zu warten und geht früher.",
+   "emph": [],
+   "start": 17.957,
+   "end": 21.382,
+   "words": [
+    [
+     "Sie",
+     17.957,
+     18.097
+    ],
+    [
+     "hat",
+     18.187,
+     18.417
+    ],
+    [
+     "es",
+     18.427,
+     18.577
+    ],
+    [
+     "nicht",
+     18.587,
+     18.747
+    ],
+    [
+     "gesehen.",
+     18.747,
+     19.11
+    ],
+    [
+     "Er",
+     19.227,
+     19.377
+    ],
+    [
+     "hört",
+     19.387,
+     19.707
+    ],
+    [
+     "auf",
+     19.707,
+     19.937
+    ],
+    [
+     "zu",
+     19.947,
+     20.097
+    ],
+    [
+     "warten",
+     20.107,
+     20.507
+    ],
+    [
+     "und",
+     20.507,
+     20.667
+    ],
+    [
+     "geht",
+     20.667,
+     20.977
+    ],
+    [
+     "früher.",
+     20.987,
+     21.383
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 3,
+   "cap": "Eigentlich ist die Liebe nicht weg. Es hat nur keiner mehr hingeschaut.",
+   "say": "Eigentlich ist die Liebe nicht weg. Es hat nur keiner mehr hingeschaut.",
+   "score": 1.0,
+   "asr": "Eigentlich ist die Liebe nicht weg, es hat nur keiner mehr hingeschaut.",
+   "emph": [],
+   "start": 22.482,
+   "end": 26.018,
+   "words": [
+    [
+     "Eigentlich",
+     22.482,
+     22.952
+    ],
+    [
+     "ist",
+     22.952,
+     23.182
+    ],
+    [
+     "die",
+     23.192,
+     23.352
+    ],
+    [
+     "Liebe",
+     23.352,
+     23.742
+    ],
+    [
+     "nicht",
+     23.752,
+     23.992
+    ],
+    [
+     "weg.",
+     23.992,
+     24.222
+    ],
+    [
+     "Es",
+     24.392,
+     24.542
+    ],
+    [
+     "hat",
+     24.552,
+     24.712
+    ],
+    [
+     "nur",
+     24.712,
+     24.872
+    ],
+    [
+     "keiner",
+     24.872,
+     25.192
+    ],
+    [
+     "mehr",
+     25.192,
+     25.352
+    ],
+    [
+     "hingeschaut.",
+     25.352,
+     26.018
+    ]
+   ]
+  },
+  {
+   "id": "g1",
+   "scene": 4,
+   "cap": "Das nennt man Habituation. Was immer da ist, sieht man nicht mehr.",
+   "say": "Das nennt man Habituation. Was immer da ist, sieht man nicht mehr.",
+   "score": 1.0,
+   "asr": "Das nennt man Habituation. Was immer da ist, sieht man nicht mehr.",
+   "emph": [],
+   "start": 26.918,
+   "end": 31.172,
+   "words": [
+    [
+     "Das",
+     26.918,
+     27.058
+    ],
+    [
+     "nennt",
+     27.148,
+     27.458
+    ],
+    [
+     "man",
+     27.548,
+     27.778
+    ],
+    [
+     "Habituation.",
+     27.788,
+     28.674
+    ],
+    [
+     "Was",
+     28.908,
+     29.191
+    ],
+    [
+     "immer",
+     29.228,
+     29.468
+    ],
+    [
+     "da",
+     29.468,
+     29.658
+    ],
+    [
+     "ist,",
+     29.708,
+     29.938
+    ],
+    [
+     "sieht",
+     30.268,
+     30.578
+    ],
+    [
+     "man",
+     30.588,
+     30.818
+    ],
+    [
+     "nicht",
+     30.828,
+     30.988
+    ],
+    [
+     "mehr.",
+     30.988,
+     31.172
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "scene": 5,
+   "cap": "Würdest du den Bart bemerken? Oder wartest du, dass sie es merkt?",
+   "say": "Würdest du den Bart bemerken? Oder wartest du, dass sie es merkt?",
+   "score": 1.0,
+   "asr": "Würdest du den Bart bemerken oder wartest du, dass sie es merkt?",
+   "emph": [],
+   "start": 31.972,
+   "end": 35.606,
+   "words": [
+    [
+     "Würdest",
+     31.972,
+     32.282
+    ],
+    [
+     "du",
+     32.282,
+     32.432
+    ],
+    [
+     "den",
+     32.442,
+     32.672
+    ],
+    [
+     "Bart",
+     32.682,
+     33.082
+    ],
+    [
+     "bemerken?",
+     33.082,
+     33.685
+    ],
+    [
+     "Oder",
+     33.722,
+     33.962
+    ],
+    [
+     "wartest",
+     33.962,
+     34.442
+    ],
+    [
+     "du,",
+     34.442,
+     34.552
+    ],
+    [
+     "dass",
+     34.682,
+     34.842
+    ],
+    [
+     "sie",
+     34.842,
+     35.002
+    ],
+    [
+     "es",
+     35.002,
+     35.192
+    ],
+    [
+     "merkt?",
+     35.242,
+     35.592
+    ]
+   ]
+  }
+ ]
+};

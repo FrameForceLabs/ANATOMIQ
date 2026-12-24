@@ -1,1 +1,602 @@
-window.TIMING={"total": 52.25500000000008, "segments": [{"id": "h1", "scene": 0, "text": "Sie war eins achtzig. Neben ihm ist sie jedes Jahr ein Stück kleiner.", "start": 0.1, "end": 4.765, "words": [["Sie", 0.1, 0.355], ["war", 0.355, 0.61], ["eins", 0.61, 0.92], ["achtzig.", 0.92, 1.45], ["Neben", 1.63, 1.995], ["ihm", 1.995, 2.25], ["ist", 2.25, 2.505], ["sie", 2.505, 2.76], ["jedes", 2.76, 3.125], ["Jahr", 3.125, 3.435], ["ein", 3.435, 3.69], ["Stück", 3.69, 4.055], ["kleiner.", 4.055, 4.585]]}, {"id": "a1", "scene": 1, "text": "Im ersten Jahr mag er ihre hohen Schuhe nicht. Sie zieht flache an.", "start": 5.484999999999999, "end": 10.040000000000001, "words": [["Im", 5.485, 5.685], ["ersten", 5.685, 6.105], ["Jahr", 6.105, 6.415], ["mag", 6.415, 6.67], ["er", 6.67, 6.87], ["ihre", 6.87, 7.18], ["hohen", 7.18, 7.545], ["Schuhe", 7.545, 7.965], ["nicht.", 7.965, 8.385], ["Sie", 8.565, 8.82], ["zieht", 8.82, 9.185], ["flache", 9.185, 9.605], ["an.", 9.605, 9.86]]}, {"id": "b1", "scene": 2, "text": "Im zweiten Jahr lacht sie zu laut. Er schaut nur. Sie lacht leiser.", "start": 10.610000000000001, "end": 15.345, "words": [["Im", 10.61, 10.81], ["zweiten", 10.81, 11.285], ["Jahr", 11.285, 11.595], ["lacht", 11.595, 11.96], ["sie", 11.96, 12.215], ["zu", 12.215, 12.415], ["laut.", 12.415, 12.78], ["Er", 12.96, 13.16], ["schaut", 13.16, 13.58], ["nur.", 13.58, 13.89], ["Sie", 14.07, 14.325], ["lacht", 14.325, 14.69], ["leiser.", 14.69, 15.165]]}, {"id": "b2", "scene": 2, "text": "Im dritten Jahr verdient sie mehr als er. Sie sagt es ihm nicht.", "start": 15.915000000000001, "end": 20.304999999999996, "words": [["Im", 15.915, 16.115], ["dritten", 16.115, 16.59], ["Jahr", 16.59, 16.9], ["verdient", 16.9, 17.43], ["sie", 17.43, 17.685], ["mehr", 17.685, 17.995], ["als", 17.995, 18.25], ["er.", 18.25, 18.505], ["Sie", 18.685, 18.94], ["sagt", 18.94, 19.25], ["es", 19.25, 19.45], ["ihm", 19.45, 19.705], ["nicht.", 19.705, 20.125]]}, {"id": "b3", "scene": 2, "text": "Im fünften Jahr beantwortet er die Fragen, die man ihr stellt.", "start": 21.024999999999995, "end": 25.054999999999993, "words": [["Im", 21.025, 21.225], ["fünften", 21.225, 21.7], ["Jahr", 21.7, 22.01], ["beantwortet", 22.01, 22.705], ["er", 22.705, 22.905], ["die", 22.905, 23.16], ["Fragen,", 23.16, 23.635], ["die", 23.635, 23.89], ["man", 23.89, 24.145], ["ihr", 24.145, 24.4], ["stellt.", 24.4, 24.875]]}, {"id": "b4", "scene": 2, "text": "Und alle sagen: Ihr passt so gut zusammen.", "start": 25.874999999999993, "end": 28.69999999999999, "words": [["Und", 25.875, 26.13], ["alle", 26.13, 26.44], ["sagen:", 26.44, 26.86], ["Ihr", 26.86, 27.115], ["passt", 27.115, 27.48], ["so", 27.48, 27.68], ["gut", 27.68, 27.935], ["zusammen.", 27.935, 28.52]]}, {"id": "d1", "scene": 3, "text": "Als Kind hieß es: Lass deinen Bruder auch mal gewinnen.", "start": 29.61999999999999, "end": 33.22999999999999, "words": [["Als", 29.62, 29.875], ["Kind", 29.875, 30.185], ["hieß", 30.185, 30.495], ["es:", 30.495, 30.75], ["Lass", 30.75, 31.06], ["deinen", 31.06, 31.48], ["Bruder", 31.48, 31.9], ["auch", 31.9, 32.21], ["mal", 32.21, 32.465], ["gewinnen.", 32.465, 33.05]]}, {"id": "d2", "scene": 3, "text": "Im Meeting sagst du: Ist vielleicht eine dumme Idee. War sie nie.", "start": 33.79999999999999, "end": 38.210000000000015, "words": [["Im", 33.8, 34.0], ["Meeting", 34.0, 34.475], ["sagst", 34.475, 34.84], ["du:", 34.84, 35.095], ["Ist", 35.095, 35.35], ["vielleicht", 35.35, 35.99], ["eine", 35.99, 36.3], ["dumme", 36.3, 36.665], ["Idee.", 36.665, 37.03], ["War", 37.21, 37.465], ["sie", 37.465, 37.72], ["nie.", 37.72, 38.03]]}, {"id": "g1", "scene": 4, "text": "Das ist Entwertung. Er wächst nicht. Du machst nur Platz.", "start": 38.780000000000015, "end": 42.860000000000035, "words": [["Das", 38.78, 39.035], ["ist", 39.035, 39.29], ["Entwertung.", 39.29, 39.985], ["Er", 40.165, 40.365], ["wächst", 40.365, 40.785], ["nicht.", 40.785, 41.205], ["Du", 41.385, 41.585], ["machst", 41.585, 42.005], ["nur", 42.005, 42.26], ["Platz.", 42.26, 42.68]]}, {"id": "e1", "scene": 5, "text": "Eigentlich warst du nie zu viel. Er hatte nur zu wenig Platz.", "start": 43.580000000000034, "end": 47.77000000000006, "words": [["Eigentlich", 43.58, 44.22], ["warst", 44.22, 44.585], ["du", 44.585, 44.785], ["nie", 44.785, 45.04], ["zu", 45.04, 45.24], ["viel.", 45.24, 45.605], ["Er", 45.785, 45.985], ["hatte", 45.985, 46.35], ["nur", 46.35, 46.605], ["zu", 46.605, 46.805], ["wenig", 46.805, 47.17], ["Platz.", 47.17, 47.59]]}, {"id": "k1", "scene": 6, "text": "In welchem Raum machst du dich noch klein?", "start": 48.59000000000006, "end": 51.23500000000008, "words": [["In", 48.59, 48.79], ["welchem", 48.79, 49.265], ["Raum", 49.265, 49.575], ["machst", 49.575, 49.995], ["du", 49.995, 50.195], ["dich", 50.195, 50.505], ["noch", 50.505, 50.815], ["klein?", 50.815, 51.235]]}]};
+window.TIMING={
+ "total": 37.44,
+ "segments": [
+  {
+   "id": "h0",
+   "scene": 0,
+   "cap": "Das hast du nie gesagt.",
+   "say": "Das hast du nie gesagt.",
+   "score": 1.0,
+   "asr": "Das hast du nie gesagt.",
+   "emph": [],
+   "start": 0.12,
+   "end": 1.646,
+   "words": [
+    [
+     "Das",
+     0.12,
+     0.26
+    ],
+    [
+     "hast",
+     0.35,
+     0.67
+    ],
+    [
+     "du",
+     0.67,
+     0.86
+    ],
+    [
+     "nie",
+     0.91,
+     1.14
+    ],
+    [
+     "gesagt.",
+     1.15,
+     1.646
+    ]
+   ]
+  },
+  {
+   "id": "h1",
+   "scene": 0,
+   "cap": "Sie war eins achtzig. Neben ihm ist sie jedes Jahr ein Stück kleiner.",
+   "say": "Sie war eins achtzig. Neben ihm ist sie jedes Jahr ein Stück kleiner.",
+   "score": 1.0,
+   "asr": "Sie war 1,80. Neben ihm ist sie jedes Jahr ein Stück kleiner.",
+   "emph": [],
+   "start": 2.096,
+   "end": 6.718,
+   "words": [
+    [
+     "Sie",
+     2.096,
+     2.369
+    ],
+    [
+     "war",
+     2.406,
+     2.636
+    ],
+    [
+     "eins",
+     2.806,
+     2.996
+    ],
+    [
+     "achtzig.",
+     3.046,
+     3.356
+    ],
+    [
+     "Neben",
+     3.926,
+     4.396
+    ],
+    [
+     "ihm",
+     4.406,
+     4.636
+    ],
+    [
+     "ist",
+     4.646,
+     4.876
+    ],
+    [
+     "sie",
+     4.886,
+     5.116
+    ],
+    [
+     "jedes",
+     5.126,
+     5.436
+    ],
+    [
+     "Jahr",
+     5.446,
+     5.716
+    ],
+    [
+     "ein",
+     5.766,
+     5.926
+    ],
+    [
+     "Stück",
+     5.926,
+     6.246
+    ],
+    [
+     "kleiner.",
+     6.246,
+     6.718
+    ]
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "cap": "Im ersten Jahr mag er ihre hohen Schuhe nicht. Sie zieht flache an.",
+   "say": "Im ersten Jahr mag er ihre hohen Schuhe nicht. Sie zieht flache an.",
+   "score": 1.0,
+   "asr": "Im ersten Jahr mag er ihre hohen Schuhe nicht, sie zieht Flache an.",
+   "emph": [],
+   "start": 7.518,
+   "end": 11.192,
+   "words": [
+    [
+     "Im",
+     7.518,
+     7.578
+    ],
+    [
+     "ersten",
+     7.588,
+     7.988
+    ],
+    [
+     "Jahr",
+     7.988,
+     8.258
+    ],
+    [
+     "mag",
+     8.308,
+     8.468
+    ],
+    [
+     "er",
+     8.468,
+     8.618
+    ],
+    [
+     "ihre",
+     8.628,
+     8.868
+    ],
+    [
+     "hohen",
+     8.868,
+     9.188
+    ],
+    [
+     "Schuhe",
+     9.188,
+     9.578
+    ],
+    [
+     "nicht.",
+     9.588,
+     9.85
+    ],
+    [
+     "Sie",
+     9.988,
+     10.218
+    ],
+    [
+     "zieht",
+     10.228,
+     10.538
+    ],
+    [
+     "flache",
+     10.548,
+     11.018
+    ],
+    [
+     "an.",
+     11.028,
+     11.191
+    ]
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "cap": "Im dritten Jahr verdient sie mehr als er. Sie sagt es ihm nicht.",
+   "say": "Im dritten Jahr verdient sie mehr als er. Sie sagt es ihm nicht.",
+   "score": 1.0,
+   "asr": "Im dritten Jahr verdient sie mehr als er, sie sagt es ihm nicht.",
+   "emph": [],
+   "start": 11.842,
+   "end": 15.322,
+   "words": [
+    [
+     "Im",
+     11.842,
+     11.902
+    ],
+    [
+     "dritten",
+     11.912,
+     12.392
+    ],
+    [
+     "Jahr",
+     12.392,
+     12.622
+    ],
+    [
+     "verdient",
+     12.632,
+     13.112
+    ],
+    [
+     "sie",
+     13.112,
+     13.272
+    ],
+    [
+     "mehr",
+     13.272,
+     13.512
+    ],
+    [
+     "als",
+     13.512,
+     13.742
+    ],
+    [
+     "er.",
+     13.752,
+     13.902
+    ],
+    [
+     "Sie",
+     14.152,
+     14.382
+    ],
+    [
+     "sagt",
+     14.392,
+     14.542
+    ],
+    [
+     "es",
+     14.632,
+     14.822
+    ],
+    [
+     "ihm",
+     14.872,
+     15.102
+    ],
+    [
+     "nicht.",
+     15.112,
+     15.322
+    ]
+   ]
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "cap": "Und alle sagen: Ihr passt so gut zusammen.",
+   "say": "Und alle sagen: Ihr passt so gut zusammen.",
+   "score": 1.0,
+   "asr": "Und alle sagen, ihr passt so gut zusammen.",
+   "emph": [],
+   "start": 15.922,
+   "end": 18.534,
+   "words": [
+    [
+     "Und",
+     15.922,
+     16.115
+    ],
+    [
+     "alle",
+     16.152,
+     16.392
+    ],
+    [
+     "sagen:",
+     16.392,
+     16.742
+    ],
+    [
+     "Ihr",
+     16.952,
+     17.235
+    ],
+    [
+     "passt",
+     17.272,
+     17.582
+    ],
+    [
+     "so",
+     17.592,
+     17.782
+    ],
+    [
+     "gut",
+     17.832,
+     18.062
+    ],
+    [
+     "zusammen.",
+     18.072,
+     18.534
+    ]
+   ]
+  },
+  {
+   "id": "d1",
+   "scene": 3,
+   "cap": "Als Kind hieß es: Lass deinen Bruder auch mal gewinnen.",
+   "say": "Als Kind hieß es: Lass deinen Bruder auch mal gewinnen.",
+   "score": 1.0,
+   "asr": "Als Kind hieß es, lass deinen Bruder auch mal gewinnen.",
+   "emph": [],
+   "start": 19.534,
+   "end": 22.653,
+   "words": [
+    [
+     "Als",
+     19.534,
+     19.621
+    ],
+    [
+     "Kind",
+     19.684,
+     19.994
+    ],
+    [
+     "hieß",
+     20.004,
+     20.234
+    ],
+    [
+     "es:",
+     20.324,
+     20.474
+    ],
+    [
+     "Lass",
+     20.644,
+     20.794
+    ],
+    [
+     "deinen",
+     20.964,
+     21.284
+    ],
+    [
+     "Bruder",
+     21.284,
+     21.674
+    ],
+    [
+     "auch",
+     21.684,
+     21.924
+    ],
+    [
+     "mal",
+     21.924,
+     22.084
+    ],
+    [
+     "gewinnen.",
+     22.084,
+     22.653
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 4,
+   "cap": "Eigentlich warst du nie zu viel. Er hatte nur zu wenig Platz.",
+   "say": "Eigentlich warst du nie zu viel. Er hatte nur zu wenig Platz.",
+   "score": 1.0,
+   "asr": "Eigentlich warst du nie zu viel, er hatte nur zu wenig Platz.",
+   "emph": [],
+   "start": 23.303,
+   "end": 26.436,
+   "words": [
+    [
+     "Eigentlich",
+     23.303,
+     23.773
+    ],
+    [
+     "warst",
+     23.773,
+     24.083
+    ],
+    [
+     "du",
+     24.093,
+     24.243
+    ],
+    [
+     "nie",
+     24.253,
+     24.413
+    ],
+    [
+     "zu",
+     24.413,
+     24.563
+    ],
+    [
+     "viel.",
+     24.573,
+     24.823
+    ],
+    [
+     "Er",
+     24.973,
+     25.123
+    ],
+    [
+     "hatte",
+     25.133,
+     25.373
+    ],
+    [
+     "nur",
+     25.373,
+     25.533
+    ],
+    [
+     "zu",
+     25.533,
+     25.683
+    ],
+    [
+     "wenig",
+     25.693,
+     26.083
+    ],
+    [
+     "Platz.",
+     26.093,
+     26.403
+    ]
+   ]
+  },
+  {
+   "id": "g1",
+   "scene": 5,
+   "cap": "Das ist Entwertung. Er wächst nicht. Du machst nur Platz.",
+   "say": "Das ist Entwertung. Er wächst nicht. Du machst nur Platz.",
+   "score": 1.0,
+   "asr": "Das ist Entwertung, er wächst nicht. Du machst nur Platz.",
+   "emph": [],
+   "start": 27.336,
+   "end": 31.479,
+   "words": [
+    [
+     "Das",
+     27.336,
+     27.529
+    ],
+    [
+     "ist",
+     27.646,
+     27.929
+    ],
+    [
+     "Entwertung.",
+     27.966,
+     28.703
+    ],
+    [
+     "Er",
+     28.846,
+     28.996
+    ],
+    [
+     "wächst",
+     29.006,
+     29.516
+    ],
+    [
+     "nicht.",
+     29.566,
+     29.828
+    ],
+    [
+     "Du",
+     30.126,
+     30.316
+    ],
+    [
+     "machst",
+     30.366,
+     30.766
+    ],
+    [
+     "nur",
+     30.766,
+     30.996
+    ],
+    [
+     "Platz.",
+     31.006,
+     31.396
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "scene": 6,
+   "cap": "Machst du dich kleiner? Oder magst du es, wenn sie kleiner ist?",
+   "say": "Machst du dich kleiner? Oder magst du es, wenn sie kleiner ist?",
+   "score": 1.0,
+   "asr": "Machst du dich kleiner oder magst du es, wenn sie kleiner ist?",
+   "emph": [],
+   "start": 32.279,
+   "end": 34.84,
+   "words": [
+    [
+     "Machst",
+     32.279,
+     32.429
+    ],
+    [
+     "du",
+     32.429,
+     32.579
+    ],
+    [
+     "dich",
+     32.589,
+     32.749
+    ],
+    [
+     "kleiner?",
+     32.749,
+     33.149
+    ],
+    [
+     "Oder",
+     33.149,
+     33.389
+    ],
+    [
+     "magst",
+     33.389,
+     33.629
+    ],
+    [
+     "du",
+     33.629,
+     33.709
+    ],
+    [
+     "es,",
+     33.709,
+     33.819
+    ],
+    [
+     "wenn",
+     33.869,
+     34.029
+    ],
+    [
+     "sie",
+     34.029,
+     34.189
+    ],
+    [
+     "kleiner",
+     34.189,
+     34.669
+    ],
+    [
+     "ist?",
+     34.669,
+     34.84
+    ]
+   ]
+  }
+ ]
+};
