@@ -1,1 +1,706 @@
-window.TIMING={"total": 52.48000000000007, "segments": [{"id": "h1", "scene": 0, "text": "Zwölfmal hat er gesagt: Ich komme. Zwölfmal hat sie aufgeräumt.", "start": 0.1, "end": 4.33, "words": [["Zwölfmal", 0.1, 0.63], ["hat", 0.63, 0.885], ["er", 0.885, 1.085], ["gesagt:", 1.085, 1.56], ["Ich", 1.56, 1.815], ["komme.", 1.815, 2.235], ["Zwölfmal", 2.415, 2.945], ["hat", 2.945, 3.2], ["sie", 3.2, 3.455], ["aufgeräumt.", 3.455, 4.15]]}, {"id": "a1", "scene": 1, "text": "Das erste Mal. Sie kauft Blumen. Er schreibt: Mir ist was dazwischengekommen.", "start": 4.95, "end": 10.200000000000003, "words": [["Das", 4.95, 5.205], ["erste", 5.205, 5.57], ["Mal.", 5.57, 5.88], ["Sie", 6.06, 6.315], ["kauft", 6.315, 6.68], ["Blumen.", 6.68, 7.155], ["Er", 7.335, 7.535], ["schreibt:", 7.535, 8.12], ["Mir", 8.12, 8.375], ["ist", 8.375, 8.63], ["was", 8.63, 8.885], ["dazwischengekommen.", 8.885, 10.02]]}, {"id": "b1", "scene": 2, "text": "Das vierte Mal. Sie kauft Kuchen. Er meldet sich gar nicht.", "start": 10.770000000000003, "end": 14.995000000000005, "words": [["Das", 10.77, 11.025], ["vierte", 11.025, 11.445], ["Mal.", 11.445, 11.755], ["Sie", 11.935, 12.19], ["kauft", 12.19, 12.555], ["Kuchen.", 12.555, 13.03], ["Er", 13.21, 13.41], ["meldet", 13.41, 13.83], ["sich", 13.83, 14.14], ["gar", 14.14, 14.395], ["nicht.", 14.395, 14.815]]}, {"id": "b2", "scene": 2, "text": "Das achte Mal. Ihr Geburtstag. Die Tür steht offen.", "start": 15.565000000000005, "end": 19.28, "words": [["Das", 15.565, 15.82], ["achte", 15.82, 16.185], ["Mal.", 16.185, 16.495], ["Ihr", 16.675, 16.93], ["Geburtstag.", 16.93, 17.625], ["Die", 17.805, 18.06], ["Tür", 18.06, 18.315], ["steht", 18.315, 18.68], ["offen.", 18.68, 19.1]]}, {"id": "b3", "scene": 2, "text": "Sie prüft sogar die Klingel. Sie funktioniert.", "start": 20.1, "end": 23.289999999999996, "words": [["Sie", 20.1, 20.355], ["prüft", 20.355, 20.72], ["sogar", 20.72, 21.085], ["die", 21.085, 21.34], ["Klingel.", 21.34, 21.87], ["Sie", 22.05, 22.305], ["funktioniert.", 22.305, 23.11]]}, {"id": "b4", "scene": 2, "text": "Um Mitternacht schreibt er: Bald. Versprochen.", "start": 24.109999999999996, "end": 27.264999999999993, "words": [["Um", 24.11, 24.31], ["Mitternacht", 24.31, 25.005], ["schreibt", 25.005, 25.535], ["er:", 25.535, 25.79], ["Bald.", 25.79, 26.155], ["Versprochen.", 26.335, 27.085]]}, {"id": "b5", "scene": 2, "text": "Und sie räumt wieder auf.", "start": 27.834999999999994, "end": 29.61999999999999, "words": [["Und", 27.835, 28.09], ["sie", 28.09, 28.345], ["räumt", 28.345, 28.71], ["wieder", 28.71, 29.13], ["auf.", 29.13, 29.44]]}, {"id": "d1", "scene": 3, "text": "Papa hat dir auch den Zoo versprochen. Jeden Sommer.", "start": 30.18999999999999, "end": 33.77999999999999, "words": [["Papa", 30.19, 30.5], ["hat", 30.5, 30.755], ["dir", 30.755, 31.01], ["auch", 31.01, 31.32], ["den", 31.32, 31.575], ["Zoo", 31.575, 31.83], ["versprochen.", 31.83, 32.58], ["Jeden", 32.76, 33.125], ["Sommer.", 33.125, 33.6]]}, {"id": "d2", "scene": 3, "text": "Und wie oft schreibst du selbst: Wir müssen uns mal wieder sehen?", "start": 34.34999999999999, "end": 38.40000000000001, "words": [["Und", 34.35, 34.605], ["wie", 34.605, 34.86], ["oft", 34.86, 35.115], ["schreibst", 35.115, 35.7], ["du", 35.7, 35.9], ["selbst:", 35.9, 36.375], ["Wir", 36.375, 36.63], ["müssen", 36.63, 37.05], ["uns", 37.05, 37.305], ["mal", 37.305, 37.56], ["wieder", 37.56, 37.98], ["sehen?", 37.98, 38.4]]}, {"id": "g1", "scene": 4, "text": "Leere Versprechen. Worte, die nie losgehen.", "start": 38.97000000000001, "end": 41.96000000000002, "words": [["Leere", 38.97, 39.335], ["Versprechen.", 39.335, 40.085], ["Worte,", 40.265, 40.685], ["die", 40.685, 40.94], ["nie", 40.94, 41.195], ["losgehen.", 41.195, 41.78]]}, {"id": "e1", "scene": 5, "text": "Eigentlich war es kein Versprechen. Er wollte nur kein Nein sagen.", "start": 42.68000000000002, "end": 47.11000000000004, "words": [["Eigentlich", 42.68, 43.32], ["war", 43.32, 43.575], ["es", 43.575, 43.775], ["kein", 43.775, 44.085], ["Versprechen.", 44.085, 44.835], ["Er", 45.015, 45.215], ["wollte", 45.215, 45.635], ["nur", 45.635, 45.89], ["kein", 45.89, 46.2], ["Nein", 46.2, 46.51], ["sagen.", 46.51, 46.93]]}, {"id": "k1", "scene": 6, "text": "Für wen steht deine Tür offen, durch die nie jemand kommt?", "start": 47.83000000000004, "end": 51.460000000000065, "words": [["Für", 47.83, 48.085], ["wen", 48.085, 48.34], ["steht", 48.34, 48.705], ["deine", 48.705, 49.07], ["Tür", 49.07, 49.325], ["offen,", 49.325, 49.745], ["durch", 49.745, 50.11], ["die", 50.11, 50.365], ["nie", 50.365, 50.62], ["jemand", 50.62, 51.04], ["kommt?", 51.04, 51.46]]}]};
+window.TIMING={
+ "total": 48.684,
+ "segments": [
+  {
+   "id": "h1",
+   "scene": 0,
+   "cap": "Zwölfmal hat er gesagt: Ich komme. Zwölfmal hat sie aufgeräumt.",
+   "say": "Zwölfmal hat er gesagt: Ich komme. Zwölfmal hat sie aufgeräumt.",
+   "score": 1.0,
+   "asr": "Zwölfmal hat er gesagt, ich komme, zwölfmal hat sie aufgeräumt.",
+   "emph": [],
+   "start": 0.12,
+   "end": 3.776,
+   "words": [
+    [
+     "Zwölfmal",
+     0.12,
+     0.74
+    ],
+    [
+     "hat",
+     0.75,
+     0.91
+    ],
+    [
+     "er",
+     0.91,
+     0.99
+    ],
+    [
+     "gesagt:",
+     0.99,
+     1.38
+    ],
+    [
+     "Ich",
+     1.47,
+     1.7
+    ],
+    [
+     "komme.",
+     1.71,
+     2.02
+    ],
+    [
+     "Zwölfmal",
+     2.19,
+     2.75
+    ],
+    [
+     "hat",
+     2.75,
+     2.91
+    ],
+    [
+     "sie",
+     2.91,
+     3.07
+    ],
+    [
+     "aufgeräumt.",
+     3.07,
+     3.776
+    ]
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "cap": "Das erste Mal. Sie kauft Blumen. Er schreibt: Mir ist was dazwischengekommen.",
+   "say": "Das erste Mal. Sie kauft Blumen. Er schreibt: Mir ist was dazwischengekommen.",
+   "score": 1.0,
+   "asr": "Das erste Mal, sie kauft Blumen, er schreibt, mir ist was dazwischen gekommen.",
+   "emph": [],
+   "start": 4.476,
+   "end": 9.267,
+   "words": [
+    [
+     "Das",
+     4.546,
+     4.829
+    ],
+    [
+     "erste",
+     4.866,
+     5.256
+    ],
+    [
+     "Mal.",
+     5.266,
+     5.443
+    ],
+    [
+     "Sie",
+     5.666,
+     5.826
+    ],
+    [
+     "kauft",
+     5.826,
+     6.216
+    ],
+    [
+     "Blumen.",
+     6.226,
+     6.616
+    ],
+    [
+     "Er",
+     6.786,
+     6.976
+    ],
+    [
+     "schreibt:",
+     7.026,
+     7.443
+    ],
+    [
+     "Mir",
+     7.666,
+     7.896
+    ],
+    [
+     "ist",
+     7.906,
+     8.136
+    ],
+    [
+     "was",
+     8.146,
+     8.306
+    ],
+    [
+     "dazwischengekommen.",
+     8.306,
+     9.267
+    ]
+   ]
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "cap": "Das vierte Mal. Sie kauft Kuchen. Er meldet sich gar nicht.",
+   "say": "Das vierte Mal. Sie kauft Kuchen. Er meldet sich gar nicht.",
+   "score": 1.0,
+   "asr": "Das vierte Mal, sie kauft Kuchen, er meldet sich gar nicht.",
+   "emph": [],
+   "start": 9.917,
+   "end": 13.557,
+   "words": [
+    [
+     "Das",
+     9.917,
+     10.137
+    ],
+    [
+     "vierte",
+     10.147,
+     10.617
+    ],
+    [
+     "Mal.",
+     10.627,
+     10.857
+    ],
+    [
+     "Sie",
+     11.027,
+     11.187
+    ],
+    [
+     "kauft",
+     11.187,
+     11.577
+    ],
+    [
+     "Kuchen.",
+     11.667,
+     12.097
+    ],
+    [
+     "Er",
+     12.227,
+     12.377
+    ],
+    [
+     "meldet",
+     12.387,
+     12.857
+    ],
+    [
+     "sich",
+     12.867,
+     13.027
+    ],
+    [
+     "gar",
+     13.027,
+     13.257
+    ],
+    [
+     "nicht.",
+     13.267,
+     13.558
+    ]
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "cap": "Das achte Mal. Ihr Geburtstag. Die Tür steht offen.",
+   "say": "Das achte Mal. Ihr Geburtstag. Die Tür steht offen.",
+   "score": 1.0,
+   "asr": "Das achte Mal, Ihr Geburtstag. Die Tür steht offen.",
+   "emph": [],
+   "start": 14.007,
+   "end": 17.887,
+   "words": [
+    [
+     "Das",
+     14.007,
+     14.28
+    ],
+    [
+     "achte",
+     14.317,
+     14.847
+    ],
+    [
+     "Mal.",
+     14.877,
+     15.054
+    ],
+    [
+     "Ihr",
+     15.277,
+     15.587
+    ],
+    [
+     "Geburtstag.",
+     15.597,
+     16.36
+    ],
+    [
+     "Die",
+     16.557,
+     16.787
+    ],
+    [
+     "Tür",
+     16.797,
+     17.107
+    ],
+    [
+     "steht",
+     17.117,
+     17.507
+    ],
+    [
+     "offen.",
+     17.517,
+     17.887
+    ]
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "cap": "Sie prüft sogar die Klingel. Sie funktioniert.",
+   "say": "Sie prüft sogar die Klingel. Sie funktioniert.",
+   "score": 0.987,
+   "asr": "Sie prüft sogar die Klinge. Sie funktioniert.",
+   "emph": [],
+   "start": 18.587,
+   "end": 21.407,
+   "words": [
+    [
+     "Sie",
+     18.587,
+     18.674
+    ],
+    [
+     "prüft",
+     18.737,
+     19.287
+    ],
+    [
+     "sogar",
+     19.297,
+     19.537
+    ],
+    [
+     "die",
+     19.537,
+     19.697
+    ],
+    [
+     "Klingel.",
+     19.697,
+     20.087
+    ],
+    [
+     "Sie",
+     20.417,
+     20.647
+    ],
+    [
+     "funktioniert.",
+     20.657,
+     21.407
+    ]
+   ]
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "cap": "Um Mitternacht schreibt er: Bald. Versprochen.",
+   "say": "Um Mitternacht schreibt er: Bald. Versprochen.",
+   "score": 1.0,
+   "asr": "Um Mitternacht schreibt er, bald, versprochen.",
+   "emph": [],
+   "start": 22.107,
+   "end": 25.014,
+   "words": [
+    [
+     "Um",
+     22.107,
+     22.167
+    ],
+    [
+     "Mitternacht",
+     22.177,
+     22.897
+    ],
+    [
+     "schreibt",
+     22.897,
+     23.297
+    ],
+    [
+     "er:",
+     23.297,
+     23.447
+    ],
+    [
+     "Bald.",
+     23.697,
+     24.114
+    ],
+    [
+     "Versprochen.",
+     24.337,
+     25.014
+    ]
+   ]
+  },
+  {
+   "id": "b5",
+   "scene": 2,
+   "cap": "Und sie räumt wieder auf.",
+   "say": "Und sie räumt wieder auf.",
+   "score": 1.0,
+   "asr": "Und sie räumt wieder auf.",
+   "emph": [],
+   "start": 25.464,
+   "end": 26.928,
+   "words": [
+    [
+     "Und",
+     25.464,
+     25.524
+    ],
+    [
+     "sie",
+     25.534,
+     25.764
+    ],
+    [
+     "räumt",
+     25.774,
+     26.244
+    ],
+    [
+     "wieder",
+     26.334,
+     26.654
+    ],
+    [
+     "auf.",
+     26.654,
+     26.928
+    ]
+   ]
+  },
+  {
+   "id": "d1",
+   "scene": 3,
+   "cap": "Papa hat dir auch den Zoo versprochen. Jeden Sommer.",
+   "say": "Papa hat dir auch den Zoo versprochen. Jeden Sommer.",
+   "score": 1.0,
+   "asr": "Papa hat dir auch den Zoo versprochen, jeden Sommer?",
+   "emph": [],
+   "start": 27.578,
+   "end": 30.404,
+   "words": [
+    [
+     "Papa",
+     27.578,
+     27.878
+    ],
+    [
+     "hat",
+     27.888,
+     28.118
+    ],
+    [
+     "dir",
+     28.128,
+     28.288
+    ],
+    [
+     "auch",
+     28.288,
+     28.448
+    ],
+    [
+     "den",
+     28.448,
+     28.608
+    ],
+    [
+     "Zoo",
+     28.608,
+     28.998
+    ],
+    [
+     "versprochen.",
+     29.008,
+     29.518
+    ],
+    [
+     "Jeden",
+     29.648,
+     29.968
+    ],
+    [
+     "Sommer.",
+     29.968,
+     30.358
+    ]
+   ]
+  },
+  {
+   "id": "d2",
+   "scene": 3,
+   "cap": "Und wie oft schreibst du selbst: Wir müssen uns mal wieder sehen?",
+   "say": "Und wie oft schreibst du selbst: Wir müssen uns mal wieder sehen?",
+   "score": 1.0,
+   "asr": "Und wie oft schreibst du selbst, wir müssen uns mal wieder sehen?",
+   "emph": [],
+   "start": 30.854,
+   "end": 34.093,
+   "words": [
+    [
+     "Und",
+     30.854,
+     30.914
+    ],
+    [
+     "wie",
+     30.924,
+     31.084
+    ],
+    [
+     "oft",
+     31.084,
+     31.314
+    ],
+    [
+     "schreibst",
+     31.404,
+     31.724
+    ],
+    [
+     "du",
+     31.724,
+     31.874
+    ],
+    [
+     "selbst:",
+     31.884,
+     32.274
+    ],
+    [
+     "Wir",
+     32.444,
+     32.727
+    ],
+    [
+     "müssen",
+     32.764,
+     33.084
+    ],
+    [
+     "uns",
+     33.084,
+     33.244
+    ],
+    [
+     "mal",
+     33.244,
+     33.404
+    ],
+    [
+     "wieder",
+     33.404,
+     33.794
+    ],
+    [
+     "sehen?",
+     33.804,
+     34.002
+    ]
+   ]
+  },
+  {
+   "id": "g1",
+   "scene": 4,
+   "cap": "Leere Versprechen. Worte, die nie losgehen.",
+   "say": "Leere Versprechen. Worte, die nie losgehen.",
+   "score": 1.0,
+   "asr": "Leere versprechen, Worte, die nie losgehen.",
+   "emph": [],
+   "start": 34.743,
+   "end": 37.732,
+   "words": [
+    [
+     "Leere",
+     34.743,
+     35.256
+    ],
+    [
+     "Versprechen.",
+     35.293,
+     35.943
+    ],
+    [
+     "Worte,",
+     36.093,
+     36.483
+    ],
+    [
+     "die",
+     36.653,
+     36.883
+    ],
+    [
+     "nie",
+     36.893,
+     37.123
+    ],
+    [
+     "losgehen.",
+     37.133,
+     37.732
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 5,
+   "cap": "Eigentlich war es kein Versprechen. Er wollte nur kein Nein sagen.",
+   "say": "Eigentlich war es kein Versprechen. Er wollte nur kein Nein sagen.",
+   "score": 1.0,
+   "asr": "Eigentlich war es kein Versprechen, er wollte nur kein Nein sagen.",
+   "emph": [],
+   "start": 38.532,
+   "end": 42.048,
+   "words": [
+    [
+     "Eigentlich",
+     38.532,
+     39.082
+    ],
+    [
+     "war",
+     39.082,
+     39.242
+    ],
+    [
+     "es",
+     39.242,
+     39.392
+    ],
+    [
+     "kein",
+     39.402,
+     39.632
+    ],
+    [
+     "Versprechen.",
+     39.642,
+     40.292
+    ],
+    [
+     "Er",
+     40.442,
+     40.592
+    ],
+    [
+     "wollte",
+     40.602,
+     40.912
+    ],
+    [
+     "nur",
+     40.922,
+     41.082
+    ],
+    [
+     "kein",
+     41.082,
+     41.352
+    ],
+    [
+     "Nein",
+     41.402,
+     41.752
+    ],
+    [
+     "sagen.",
+     41.802,
+     42.048
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "scene": 6,
+   "cap": "Für wen steht deine Tür offen, durch die nie jemand kommt?",
+   "say": "Für wen steht deine Tür offen, durch die nie jemand kommt?",
+   "score": 1.0,
+   "asr": "Für wen steht deine Tür offen, durch die nie jemand kommt?",
+   "emph": [],
+   "start": 42.848,
+   "end": 46.084,
+   "words": [
+    [
+     "Für",
+     42.848,
+     43.148
+    ],
+    [
+     "wen",
+     43.158,
+     43.468
+    ],
+    [
+     "steht",
+     43.478,
+     43.788
+    ],
+    [
+     "deine",
+     43.798,
+     44.118
+    ],
+    [
+     "Tür",
+     44.118,
+     44.348
+    ],
+    [
+     "offen,",
+     44.358,
+     44.668
+    ],
+    [
+     "durch",
+     44.758,
+     44.998
+    ],
+    [
+     "die",
+     44.998,
+     45.158
+    ],
+    [
+     "nie",
+     45.158,
+     45.388
+    ],
+    [
+     "jemand",
+     45.398,
+     45.798
+    ],
+    [
+     "kommt?",
+     45.798,
+     46.084
+    ]
+   ]
+  }
+ ]
+};
