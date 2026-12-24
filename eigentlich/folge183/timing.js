@@ -1,1 +1,592 @@
-window.TIMING={"total": 55.04500000000011, "segments": [{"id": "h1", "scene": 0, "text": "Auf der Beerdigung seines Vaters bringt er alle zum Lachen. Nur einer weint.", "start": 0.1, "end": 5.15, "words": [["Auf", 0.1, 0.355], ["der", 0.355, 0.61], ["Beerdigung", 0.61, 1.25], ["seines", 1.25, 1.67], ["Vaters", 1.67, 2.09], ["bringt", 2.09, 2.51], ["er", 2.51, 2.71], ["alle", 2.71, 3.02], ["zum", 3.02, 3.275], ["Lachen.", 3.275, 3.75], ["Nur", 3.93, 4.185], ["einer", 4.185, 4.55], ["weint.", 4.55, 4.97]]}, {"id": "a1", "scene": 1, "text": "Der erste Witz ist über Papas alte Mütze. Alle atmen auf.", "start": 5.970000000000001, "end": 9.905000000000001, "words": [["Der", 5.97, 6.225], ["erste", 6.225, 6.59], ["Witz", 6.59, 6.9], ["ist", 6.9, 7.155], ["über", 7.155, 7.465], ["Papas", 7.465, 7.83], ["alte", 7.83, 8.14], ["Mütze.", 8.14, 8.56], ["Alle", 8.74, 9.05], ["atmen", 9.05, 9.415], ["auf.", 9.415, 9.725]]}, {"id": "b1", "scene": 2, "text": "Der zweite über den Pfarrer. Eine Tante sagt: Der ist so stark.", "start": 10.475000000000001, "end": 14.775000000000006, "words": [["Der", 10.475, 10.73], ["zweite", 10.73, 11.15], ["über", 11.15, 11.46], ["den", 11.46, 11.715], ["Pfarrer.", 11.715, 12.245], ["Eine", 12.425, 12.735], ["Tante", 12.735, 13.1], ["sagt:", 13.1, 13.465], ["Der", 13.465, 13.72], ["ist", 13.72, 13.975], ["so", 13.975, 14.175], ["stark.", 14.175, 14.595]]}, {"id": "b2", "scene": 2, "text": "Der dritte über sich selbst. Seine Hand zittert dabei am Glas.", "start": 15.345000000000006, "end": 19.555, "words": [["Der", 15.345, 15.6], ["dritte", 15.6, 16.02], ["über", 16.02, 16.33], ["sich", 16.33, 16.64], ["selbst.", 16.64, 17.115], ["Seine", 17.295, 17.66], ["Hand", 17.66, 17.97], ["zittert", 17.97, 18.445], ["dabei", 18.445, 18.81], ["am", 18.81, 19.01], ["Glas.", 19.01, 19.375]]}, {"id": "b3", "scene": 2, "text": "Der vierte bleibt ihm im Hals. Alle warten auf die Pointe.", "start": 20.475, "end": 24.465, "words": [["Der", 20.475, 20.73], ["vierte", 20.73, 21.15], ["bleibt", 21.15, 21.57], ["ihm", 21.57, 21.825], ["im", 21.825, 22.025], ["Hals.", 22.025, 22.39], ["Alle", 22.57, 22.88], ["warten", 22.88, 23.3], ["auf", 23.3, 23.555], ["die", 23.555, 23.81], ["Pointe.", 23.81, 24.285]]}, {"id": "b4", "scene": 2, "text": "Nur seine kleine Nichte lacht nicht. Sie fragt: Weinst du?", "start": 25.685, "end": 29.46, "words": [["Nur", 25.685, 25.94], ["seine", 25.94, 26.305], ["kleine", 26.305, 26.725], ["Nichte", 26.725, 27.145], ["lacht", 27.145, 27.51], ["nicht.", 27.51, 27.93], ["Sie", 28.11, 28.365], ["fragt:", 28.365, 28.785], ["Weinst", 28.785, 29.205], ["du?", 29.205, 29.46]]}, {"id": "d1", "scene": 3, "text": "Nach der Trennung postet er: Endlich mehr Platz im Bett. Zweihundert lachen.", "start": 30.68, "end": 35.695000000000014, "words": [["Nach", 30.68, 30.99], ["der", 30.99, 31.245], ["Trennung", 31.245, 31.775], ["postet", 31.775, 32.195], ["er:", 32.195, 32.45], ["Endlich", 32.45, 32.925], ["mehr", 32.925, 33.235], ["Platz", 33.235, 33.6], ["im", 33.6, 33.8], ["Bett.", 33.8, 34.165], ["Zweihundert", 34.345, 35.04], ["lachen.", 35.04, 35.515]]}, {"id": "d2", "scene": 3, "text": "In der Schule war er der Clown. Zu Hause war der Kühlschrank leer.", "start": 36.265000000000015, "end": 40.76500000000004, "words": [["In", 36.265, 36.465], ["der", 36.465, 36.72], ["Schule", 36.72, 37.14], ["war", 37.14, 37.395], ["er", 37.395, 37.595], ["der", 37.595, 37.85], ["Clown.", 37.85, 38.27], ["Zu", 38.45, 38.65], ["Hause", 38.65, 39.015], ["war", 39.015, 39.27], ["der", 39.27, 39.525], ["Kühlschrank", 39.525, 40.22], ["leer.", 40.22, 40.585]]}, {"id": "g1", "scene": 4, "text": "Das ist Humor als Schild. Wer lacht, der fragt nicht.", "start": 41.48500000000004, "end": 45.16500000000006, "words": [["Das", 41.485, 41.74], ["ist", 41.74, 41.995], ["Humor", 41.995, 42.36], ["als", 42.36, 42.615], ["Schild.", 42.615, 43.09], ["Wer", 43.27, 43.525], ["lacht,", 43.525, 43.945], ["der", 43.945, 44.2], ["fragt", 44.2, 44.565], ["nicht.", 44.565, 44.985]]}, {"id": "e1", "scene": 5, "text": "Eigentlich war der Witz eine Tür. Und du hast gehofft, dass jemand klopft.", "start": 45.88500000000006, "end": 50.82500000000009, "words": [["Eigentlich", 45.885, 46.525], ["war", 46.525, 46.78], ["der", 46.78, 47.035], ["Witz", 47.035, 47.345], ["eine", 47.345, 47.655], ["Tür.", 47.655, 47.965], ["Und", 48.145, 48.4], ["du", 48.4, 48.6], ["hast", 48.6, 48.91], ["gehofft,", 48.91, 49.44], ["dass", 49.44, 49.75], ["jemand", 49.75, 50.17], ["klopft.", 50.17, 50.645]]}, {"id": "k1", "scene": 6, "text": "Welcher Witz von dir war gar keiner?", "start": 51.74500000000009, "end": 54.025000000000105, "words": [["Welcher", 51.745, 52.22], ["Witz", 52.22, 52.53], ["von", 52.53, 52.785], ["dir", 52.785, 53.04], ["war", 53.04, 53.295], ["gar", 53.295, 53.55], ["keiner?", 53.55, 54.025]]}]};
+window.TIMING={
+ "total": 41.601,
+ "segments": [
+  {
+   "id": "h0",
+   "scene": 0,
+   "cap": "Das hast du nie gesagt.",
+   "say": "Das hast du nie gesagt.",
+   "score": 1.0,
+   "asr": "Das hast du nie gesagt.",
+   "emph": [],
+   "start": 0.12,
+   "end": 1.646,
+   "words": [
+    [
+     "Das",
+     0.12,
+     0.26
+    ],
+    [
+     "hast",
+     0.35,
+     0.67
+    ],
+    [
+     "du",
+     0.67,
+     0.86
+    ],
+    [
+     "nie",
+     0.91,
+     1.14
+    ],
+    [
+     "gesagt.",
+     1.15,
+     1.646
+    ]
+   ]
+  },
+  {
+   "id": "h1",
+   "scene": 0,
+   "cap": "Auf der Beerdigung seines Vaters bringt er alle zum Lachen. Nur einer weint.",
+   "say": "Auf der Beerdigung seines Vaters bringt er alle zum Lachen. Nur einer weint.",
+   "score": 1.0,
+   "asr": "Auf der Beerdigung seines Vaters bringt er alle zum Lachen, nur einer weint.",
+   "emph": [],
+   "start": 2.096,
+   "end": 6.129,
+   "words": [
+    [
+     "Auf",
+     2.096,
+     2.156
+    ],
+    [
+     "der",
+     2.166,
+     2.396
+    ],
+    [
+     "Beerdigung",
+     2.406,
+     3.046
+    ],
+    [
+     "seines",
+     3.046,
+     3.356
+    ],
+    [
+     "Vaters",
+     3.366,
+     3.766
+    ],
+    [
+     "bringt",
+     3.766,
+     4.076
+    ],
+    [
+     "er",
+     4.086,
+     4.236
+    ],
+    [
+     "alle",
+     4.246,
+     4.486
+    ],
+    [
+     "zum",
+     4.486,
+     4.646
+    ],
+    [
+     "Lachen.",
+     4.646,
+     5.076
+    ],
+    [
+     "Nur",
+     5.206,
+     5.436
+    ],
+    [
+     "einer",
+     5.446,
+     5.686
+    ],
+    [
+     "weint.",
+     5.686,
+     6.128
+    ]
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "cap": "Der erste Witz ist über Papas alte Mütze. Alle atmen auf.",
+   "say": "Der erste Witz ist über Papas alte Mütze. Alle atmen auf.",
+   "score": 1.0,
+   "asr": "Der erste Witz ist über Papas alte Mütze, alle atmen auf.",
+   "emph": [],
+   "start": 7.029,
+   "end": 10.631,
+   "words": [
+    [
+     "Der",
+     7.029,
+     7.089
+    ],
+    [
+     "erste",
+     7.099,
+     7.419
+    ],
+    [
+     "Witz",
+     7.419,
+     7.809
+    ],
+    [
+     "ist",
+     7.899,
+     7.979
+    ],
+    [
+     "über",
+     7.979,
+     8.139
+    ],
+    [
+     "Papas",
+     8.139,
+     8.649
+    ],
+    [
+     "alte",
+     8.699,
+     9.009
+    ],
+    [
+     "Mütze.",
+     9.019,
+     9.409
+    ],
+    [
+     "Alle",
+     9.579,
+     9.819
+    ],
+    [
+     "atmen",
+     9.819,
+     10.342
+    ],
+    [
+     "auf.",
+     10.379,
+     10.632
+    ]
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 2,
+   "cap": "Der dritte über sich selbst. Seine Hand zittert dabei am Glas.",
+   "say": "Der dritte über sich selbst. Seine Hand zittert dabei am Glas.",
+   "score": 1.0,
+   "asr": "Der Dritte über sich selbst, seine Hand zittert dabei am Glas.",
+   "emph": [],
+   "start": 11.281,
+   "end": 14.893,
+   "words": [
+    [
+     "Der",
+     11.281,
+     11.351
+    ],
+    [
+     "dritte",
+     11.351,
+     11.821
+    ],
+    [
+     "über",
+     11.911,
+     12.221
+    ],
+    [
+     "sich",
+     12.231,
+     12.471
+    ],
+    [
+     "selbst.",
+     12.471,
+     12.781
+    ],
+    [
+     "Seine",
+     12.951,
+     13.271
+    ],
+    [
+     "Hand",
+     13.271,
+     13.511
+    ],
+    [
+     "zittert",
+     13.511,
+     13.981
+    ],
+    [
+     "dabei",
+     13.991,
+     14.301
+    ],
+    [
+     "am",
+     14.311,
+     14.461
+    ],
+    [
+     "Glas.",
+     14.471,
+     14.892
+    ]
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "cap": "Der vierte bleibt ihm im Hals. Alle warten auf die Pointe.",
+   "say": "Der vierte bleibt ihm im Hals. Alle warten auf die Pointe.",
+   "score": 1.0,
+   "asr": "Der vierte bleibt ihm im Hals, alle warten auf die Pointe.",
+   "emph": [],
+   "start": 15.693,
+   "end": 18.995,
+   "words": [
+    [
+     "Der",
+     15.693,
+     15.753
+    ],
+    [
+     "vierte",
+     15.763,
+     16.233
+    ],
+    [
+     "bleibt",
+     16.243,
+     16.643
+    ],
+    [
+     "ihm",
+     16.643,
+     16.803
+    ],
+    [
+     "im",
+     16.803,
+     16.953
+    ],
+    [
+     "Hals.",
+     16.963,
+     17.353
+    ],
+    [
+     "Alle",
+     17.603,
+     17.843
+    ],
+    [
+     "warten",
+     17.843,
+     18.243
+    ],
+    [
+     "auf",
+     18.243,
+     18.403
+    ],
+    [
+     "die",
+     18.403,
+     18.483
+    ],
+    [
+     "Pointe.",
+     18.483,
+     18.996
+    ]
+   ]
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "cap": "Nur seine kleine Nichte lacht nicht. Sie fragt: Weinst du?",
+   "say": "Nur seine kleine Nichte lacht nicht. Sie fragt: Weinst du?",
+   "score": 1.0,
+   "asr": "Nur seine kleine Nichte lacht nicht. Sie fragt Weinst du?",
+   "emph": [],
+   "start": 20.095,
+   "end": 24.424,
+   "words": [
+    [
+     "Nur",
+     20.095,
+     20.315
+    ],
+    [
+     "seine",
+     20.325,
+     20.645
+    ],
+    [
+     "kleine",
+     20.645,
+     21.035
+    ],
+    [
+     "Nichte",
+     21.045,
+     21.515
+    ],
+    [
+     "lacht",
+     21.525,
+     21.915
+    ],
+    [
+     "nicht.",
+     21.925,
+     22.187
+    ],
+    [
+     "Sie",
+     22.325,
+     22.555
+    ],
+    [
+     "fragt:",
+     22.565,
+     23.275
+    ],
+    [
+     "Weinst",
+     23.525,
+     24.135
+    ],
+    [
+     "du?",
+     24.165,
+     24.355
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 3,
+   "cap": "Eigentlich war der Witz eine Tür. Und du hast gehofft, dass jemand klopft.",
+   "say": "Eigentlich war der Witz eine Tür. Und du hast gehofft, dass jemand klopft.",
+   "score": 1.0,
+   "asr": "Eigentlich war der Witz eine Tür. Und du hast gehofft, dass jemand klopft.",
+   "emph": [],
+   "start": 25.724,
+   "end": 30.589,
+   "words": [
+    [
+     "Eigentlich",
+     25.724,
+     26.194
+    ],
+    [
+     "war",
+     26.194,
+     26.424
+    ],
+    [
+     "der",
+     26.434,
+     26.594
+    ],
+    [
+     "Witz",
+     26.594,
+     26.984
+    ],
+    [
+     "eine",
+     27.074,
+     27.314
+    ],
+    [
+     "Tür.",
+     27.314,
+     27.744
+    ],
+    [
+     "Und",
+     28.034,
+     28.317
+    ],
+    [
+     "du",
+     28.354,
+     28.544
+    ],
+    [
+     "hast",
+     28.594,
+     28.914
+    ],
+    [
+     "gehofft,",
+     28.914,
+     29.304
+    ],
+    [
+     "dass",
+     29.474,
+     29.634
+    ],
+    [
+     "jemand",
+     29.634,
+     29.954
+    ],
+    [
+     "klopft.",
+     29.954,
+     30.59
+    ]
+   ]
+  },
+  {
+   "id": "g1",
+   "scene": 4,
+   "cap": "Das ist Humor als Schild. Wer lacht, der fragt nicht.",
+   "say": "Das ist Humor als Schild. Wer lacht, der fragt nicht.",
+   "score": 1.0,
+   "asr": "Das ist Humor als Schild, wer lacht, der fragt nicht.",
+   "emph": [],
+   "start": 31.589,
+   "end": 35.52,
+   "words": [
+    [
+     "Das",
+     31.589,
+     31.782
+    ],
+    [
+     "ist",
+     31.899,
+     32.129
+    ],
+    [
+     "Humor",
+     32.139,
+     32.649
+    ],
+    [
+     "als",
+     32.699,
+     32.859
+    ],
+    [
+     "Schild.",
+     32.859,
+     33.382
+    ],
+    [
+     "Wer",
+     33.579,
+     33.809
+    ],
+    [
+     "lacht,",
+     33.819,
+     34.316
+    ],
+    [
+     "der",
+     34.539,
+     34.769
+    ],
+    [
+     "fragt",
+     34.779,
+     35.209
+    ],
+    [
+     "nicht.",
+     35.259,
+     35.52
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "scene": 5,
+   "cap": "Machst du den Witz? Oder bist du die, die nachfragt?",
+   "say": "Machst du den Witz? Oder bist du die, die nachfragt?",
+   "score": 1.0,
+   "asr": "Machst du den Witz oder bist du die, die nachfragt?",
+   "emph": [],
+   "start": 36.32,
+   "end": 39.001,
+   "words": [
+    [
+     "Machst",
+     36.32,
+     36.55
+    ],
+    [
+     "du",
+     36.55,
+     36.7
+    ],
+    [
+     "den",
+     36.71,
+     36.87
+    ],
+    [
+     "Witz?",
+     36.87,
+     37.26
+    ],
+    [
+     "Oder",
+     37.35,
+     37.51
+    ],
+    [
+     "bist",
+     37.51,
+     37.75
+    ],
+    [
+     "du",
+     37.75,
+     37.9
+    ],
+    [
+     "die,",
+     37.91,
+     38.087
+    ],
+    [
+     "die",
+     38.15,
+     38.31
+    ],
+    [
+     "nachfragt?",
+     38.31,
+     39.001
+    ]
+   ]
+  }
+ ]
+};

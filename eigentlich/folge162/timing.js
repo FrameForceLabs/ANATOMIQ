@@ -1,1 +1,597 @@
-window.TIMING={"total": 55.4700000000001, "segments": [{"id": "h1", "scene": 0, "text": "Sie hat ihn noch nie angeschrien. Nach drei Tagen hält er es nicht aus.", "start": 0.1, "end": 4.910000000000001, "words": [["Sie", 0.1, 0.355], ["hat", 0.355, 0.61], ["ihn", 0.61, 0.865], ["noch", 0.865, 1.175], ["nie", 1.175, 1.43], ["angeschrien.", 1.43, 2.18], ["Nach", 2.36, 2.67], ["drei", 2.67, 2.98], ["Tagen", 2.98, 3.345], ["hält", 3.345, 3.655], ["er", 3.655, 3.855], ["es", 3.855, 4.055], ["nicht", 4.055, 4.42], ["aus.", 4.42, 4.73]]}, {"id": "a1", "scene": 1, "text": "Tag eins. Er verschüttet Kaffee. Sie holt einen Lappen. Mehr nicht.", "start": 5.630000000000001, "end": 10.475000000000001, "words": [["Tag", 5.63, 5.885], ["eins.", 5.885, 6.25], ["Er", 6.43, 6.63], ["verschüttet", 6.63, 7.325], ["Kaffee.", 7.325, 7.8], ["Sie", 7.98, 8.235], ["holt", 8.235, 8.545], ["einen", 8.545, 8.91], ["Lappen.", 8.91, 9.385], ["Mehr", 9.565, 9.875], ["nicht.", 9.875, 10.295]]}, {"id": "b1", "scene": 2, "text": "Tag zwei. Er kommt zu spät. Sie sagt: Schön, dass du da bist.", "start": 11.045000000000002, "end": 15.450000000000001, "words": [["Tag", 11.045, 11.3], ["zwei.", 11.3, 11.665], ["Er", 11.845, 12.045], ["kommt", 12.045, 12.41], ["zu", 12.41, 12.61], ["spät.", 12.61, 12.975], ["Sie", 13.155, 13.41], ["sagt:", 13.41, 13.775], ["Schön,", 13.775, 14.195], ["dass", 14.195, 14.505], ["du", 14.505, 14.705], ["da", 14.705, 14.905], ["bist.", 14.905, 15.27]]}, {"id": "b2", "scene": 2, "text": "Tag drei. Es ist still. Er hört sein eigenes Herz.", "start": 16.02, "end": 19.714999999999996, "words": [["Tag", 16.02, 16.275], ["drei.", 16.275, 16.64], ["Es", 16.82, 17.02], ["ist", 17.02, 17.275], ["still.", 17.275, 17.695], ["Er", 17.875, 18.075], ["hört", 18.075, 18.385], ["sein", 18.385, 18.695], ["eigenes", 18.695, 19.17], ["Herz.", 19.17, 19.535]]}, {"id": "b3", "scene": 2, "text": "Er fragt: Wer war der Typ gestern? Welcher Typ, fragt sie.", "start": 20.734999999999996, "end": 24.54499999999999, "words": [["Er", 20.735, 20.935], ["fragt:", 20.935, 21.355], ["Wer", 21.355, 21.61], ["war", 21.61, 21.865], ["der", 21.865, 22.12], ["Typ", 22.12, 22.375], ["gestern?", 22.375, 22.905], ["Welcher", 22.905, 23.38], ["Typ,", 23.38, 23.69], ["fragt", 23.69, 24.055], ["sie.", 24.055, 24.365]]}, {"id": "b4", "scene": 2, "text": "Endlich streiten sie. Und er atmet zum ersten Mal wieder ruhig.", "start": 25.36499999999999, "end": 29.629999999999992, "words": [["Endlich", 25.365, 25.84], ["streiten", 25.84, 26.37], ["sie.", 26.37, 26.68], ["Und", 26.86, 27.115], ["er", 27.115, 27.315], ["atmet", 27.315, 27.68], ["zum", 27.68, 27.935], ["ersten", 27.935, 28.355], ["Mal", 28.355, 28.61], ["wieder", 28.61, 29.03], ["ruhig.", 29.03, 29.45]]}, {"id": "d1", "scene": 3, "text": "Kennst du Leute, die im Urlaub krank werden? Oder sofort Arbeit suchen?", "start": 30.749999999999993, "end": 35.13000000000001, "words": [["Kennst", 30.75, 31.17], ["du", 31.17, 31.37], ["Leute,", 31.37, 31.79], ["die", 31.79, 32.045], ["im", 32.045, 32.245], ["Urlaub", 32.245, 32.665], ["krank", 32.665, 33.03], ["werden?", 33.03, 33.505], ["Oder", 33.505, 33.815], ["sofort", 33.815, 34.235], ["Arbeit", 34.235, 34.655], ["suchen?", 34.655, 35.13]]}, {"id": "d2", "scene": 3, "text": "Als Kind war Stille zu Hause nie Ruhe. Stille hieß: Gleich kracht es.", "start": 35.70000000000001, "end": 40.36500000000004, "words": [["Als", 35.7, 35.955], ["Kind", 35.955, 36.265], ["war", 36.265, 36.52], ["Stille", 36.52, 36.94], ["zu", 36.94, 37.14], ["Hause", 37.14, 37.505], ["nie", 37.505, 37.76], ["Ruhe.", 37.76, 38.125], ["Stille", 38.305, 38.725], ["hieß:", 38.725, 39.09], ["Gleich", 39.09, 39.51], ["kracht", 39.51, 39.93], ["es.", 39.93, 40.185]]}, {"id": "g1", "scene": 4, "text": "Das ist Gewöhnung. Dein Körper verwechselt bekannt mit sicher.", "start": 41.085000000000036, "end": 45.22500000000005, "words": [["Das", 41.085, 41.34], ["ist", 41.34, 41.595], ["Gewöhnung.", 41.595, 42.235], ["Dein", 42.415, 42.725], ["Körper", 42.725, 43.145], ["verwechselt", 43.145, 43.84], ["bekannt", 43.84, 44.315], ["mit", 44.315, 44.57], ["sicher.", 44.57, 45.045]]}, {"id": "e1", "scene": 5, "text": "Dir fehlt nicht der Streit. Eigentlich fehlt dir nur, was du kennst.", "start": 46.04500000000005, "end": 50.620000000000076, "words": [["Dir", 46.045, 46.3], ["fehlt", 46.3, 46.665], ["nicht", 46.665, 47.03], ["der", 47.03, 47.285], ["Streit.", 47.285, 47.76], ["Eigentlich", 47.94, 48.58], ["fehlt", 48.58, 48.945], ["dir", 48.945, 49.2], ["nur,", 49.2, 49.51], ["was", 49.51, 49.765], ["du", 49.765, 49.965], ["kennst.", 49.965, 50.44]]}, {"id": "k1", "scene": 6, "text": "Welche Ruhe in deinem Leben hältst du nicht aus?", "start": 51.440000000000076, "end": 54.450000000000095, "words": [["Welche", 51.44, 51.86], ["Ruhe", 51.86, 52.17], ["in", 52.17, 52.37], ["deinem", 52.37, 52.79], ["Leben", 52.79, 53.155], ["hältst", 53.155, 53.575], ["du", 53.575, 53.775], ["nicht", 53.775, 54.14], ["aus?", 54.14, 54.45]]}]};
+window.TIMING={
+ "total": 43.012,
+ "segments": [
+  {
+   "id": "h0",
+   "scene": 0,
+   "cap": "Das hast du nie gesagt.",
+   "say": "Das hast du nie gesagt.",
+   "score": 1.0,
+   "asr": "Das hast du nie gesagt.",
+   "emph": [],
+   "start": 0.12,
+   "end": 1.646,
+   "words": [
+    [
+     "Das",
+     0.12,
+     0.26
+    ],
+    [
+     "hast",
+     0.35,
+     0.67
+    ],
+    [
+     "du",
+     0.67,
+     0.86
+    ],
+    [
+     "nie",
+     0.91,
+     1.14
+    ],
+    [
+     "gesagt.",
+     1.15,
+     1.646
+    ]
+   ]
+  },
+  {
+   "id": "h1",
+   "scene": 0,
+   "cap": "Sie hat ihn noch nie angeschrien. Nach drei Tagen hält er es nicht aus.",
+   "say": "Sie hat ihn noch nie angeschrien. Nach drei Tagen hält er es nicht aus.",
+   "score": 1.0,
+   "asr": "Sie hat ihn noch nie angeschrien. Nach drei Tagen hält er es nicht aus.",
+   "emph": [],
+   "start": 2.096,
+   "end": 6.338,
+   "words": [
+    [
+     "Sie",
+     2.096,
+     2.156
+    ],
+    [
+     "hat",
+     2.166,
+     2.449
+    ],
+    [
+     "ihn",
+     2.486,
+     2.716
+    ],
+    [
+     "noch",
+     2.726,
+     2.886
+    ],
+    [
+     "nie",
+     2.886,
+     3.116
+    ],
+    [
+     "angeschrien.",
+     3.126,
+     3.836
+    ],
+    [
+     "Nach",
+     4.086,
+     4.316
+    ],
+    [
+     "drei",
+     4.326,
+     4.646
+    ],
+    [
+     "Tagen",
+     4.646,
+     4.956
+    ],
+    [
+     "hält",
+     4.966,
+     5.356
+    ],
+    [
+     "er",
+     5.366,
+     5.516
+    ],
+    [
+     "es",
+     5.526,
+     5.716
+    ],
+    [
+     "nicht",
+     5.766,
+     6.086
+    ],
+    [
+     "aus.",
+     6.086,
+     6.337
+    ]
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 1,
+   "cap": "Tag drei. Es ist still. Er hört sein eigenes Herz.",
+   "say": "Tag drei. Es ist still. Er hört sein eigenes Herz.",
+   "score": 1.0,
+   "asr": "Tag 3. Es ist still, er hört sein eigenes Herz.",
+   "emph": [],
+   "start": 7.138,
+   "end": 11.419,
+   "words": [
+    [
+     "Tag",
+     7.138,
+     7.385
+    ],
+    [
+     "drei.",
+     7.608,
+     7.918
+    ],
+    [
+     "Es",
+     8.168,
+     8.398
+    ],
+    [
+     "ist",
+     8.488,
+     8.771
+    ],
+    [
+     "still.",
+     8.808,
+     9.358
+    ],
+    [
+     "Er",
+     9.688,
+     9.838
+    ],
+    [
+     "hört",
+     9.848,
+     10.248
+    ],
+    [
+     "sein",
+     10.248,
+     10.488
+    ],
+    [
+     "eigenes",
+     10.488,
+     10.958
+    ],
+    [
+     "Herz.",
+     10.968,
+     11.278
+    ]
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 1,
+   "cap": "Er fragt: Wer war der Typ gestern? Welcher Typ, fragt sie.",
+   "say": "Er fragt: Wer war der Typ gestern? Welcher Typ, fragt sie.",
+   "score": 1.0,
+   "asr": "Er fragt, wer war der Typ gestern? Welcher Typ? fragt sie.",
+   "emph": [],
+   "start": 12.319,
+   "end": 16.203,
+   "words": [
+    [
+     "Er",
+     12.319,
+     12.379
+    ],
+    [
+     "fragt:",
+     12.389,
+     12.779
+    ],
+    [
+     "Wer",
+     13.109,
+     13.392
+    ],
+    [
+     "war",
+     13.429,
+     13.589
+    ],
+    [
+     "der",
+     13.589,
+     13.749
+    ],
+    [
+     "Typ",
+     13.749,
+     13.979
+    ],
+    [
+     "gestern?",
+     14.069,
+     14.486
+    ],
+    [
+     "Welcher",
+     14.629,
+     15.109
+    ],
+    [
+     "Typ,",
+     15.109,
+     15.259
+    ],
+    [
+     "fragt",
+     15.589,
+     15.899
+    ],
+    [
+     "sie.",
+     15.909,
+     16.139
+    ]
+   ]
+  },
+  {
+   "id": "b4",
+   "scene": 1,
+   "cap": "Endlich streiten sie. Und er atmet zum ersten Mal wieder ruhig.",
+   "say": "Endlich streiten sie. Und er atmet zum ersten Mal wieder ruhig.",
+   "score": 1.0,
+   "asr": "Endlich streiten sie, und er atmet zum ersten Mal wieder ruhig.",
+   "emph": [],
+   "start": 16.903,
+   "end": 20.229,
+   "words": [
+    [
+     "Endlich",
+     16.903,
+     17.293
+    ],
+    [
+     "streiten",
+     17.293,
+     17.853
+    ],
+    [
+     "sie.",
+     17.853,
+     18.03
+    ],
+    [
+     "Und",
+     18.093,
+     18.253
+    ],
+    [
+     "er",
+     18.253,
+     18.443
+    ],
+    [
+     "atmet",
+     18.493,
+     18.963
+    ],
+    [
+     "zum",
+     18.973,
+     19.133
+    ],
+    [
+     "ersten",
+     19.133,
+     19.373
+    ],
+    [
+     "Mal",
+     19.373,
+     19.603
+    ],
+    [
+     "wieder",
+     19.613,
+     19.853
+    ],
+    [
+     "ruhig.",
+     19.853,
+     20.229
+    ]
+   ]
+  },
+  {
+   "id": "d2",
+   "scene": 2,
+   "cap": "Als Kind war Stille zu Hause nie Ruhe. Stille hieß: Gleich kracht es.",
+   "say": "Als Kind war Stille zu Hause nie Ruhe. Stille hieß: Gleich kracht es.",
+   "score": 1.0,
+   "asr": "Als Kind war stille zu Hause nie Ruhe, Stille hieß, gleich krachtes.",
+   "emph": [],
+   "start": 21.429,
+   "end": 26.392,
+   "words": [
+    [
+     "Als",
+     21.429,
+     21.516
+    ],
+    [
+     "Kind",
+     21.579,
+     21.969
+    ],
+    [
+     "war",
+     21.979,
+     22.209
+    ],
+    [
+     "Stille",
+     22.219,
+     22.699
+    ],
+    [
+     "zu",
+     22.699,
+     22.849
+    ],
+    [
+     "Hause",
+     22.859,
+     23.249
+    ],
+    [
+     "nie",
+     23.259,
+     23.542
+    ],
+    [
+     "Ruhe.",
+     23.579,
+     23.969
+    ],
+    [
+     "Stille",
+     24.139,
+     24.619
+    ],
+    [
+     "hieß:",
+     24.619,
+     24.929
+    ],
+    [
+     "Gleich",
+     25.179,
+     25.659
+    ],
+    [
+     "kracht",
+     25.659,
+     26.139
+    ],
+    [
+     "es.",
+     26.139,
+     26.289
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 3,
+   "cap": "Dir fehlt nicht der Streit. Eigentlich fehlt dir nur, was du kennst.",
+   "say": "Dir fehlt nicht der Streit. Eigentlich fehlt dir nur, was du kennst.",
+   "score": 1.0,
+   "asr": "Dir fehlt nicht der Streit. Eigentlich fehlt dir nur, was du kennst.",
+   "emph": [],
+   "start": 27.192,
+   "end": 31.353,
+   "words": [
+    [
+     "Dir",
+     27.192,
+     27.372
+    ],
+    [
+     "fehlt",
+     27.422,
+     27.732
+    ],
+    [
+     "nicht",
+     27.822,
+     28.062
+    ],
+    [
+     "der",
+     28.062,
+     28.222
+    ],
+    [
+     "Streit.",
+     28.222,
+     28.692
+    ],
+    [
+     "Eigentlich",
+     28.942,
+     29.422
+    ],
+    [
+     "fehlt",
+     29.422,
+     29.812
+    ],
+    [
+     "dir",
+     29.902,
+     30.062
+    ],
+    [
+     "nur,",
+     30.062,
+     30.292
+    ],
+    [
+     "was",
+     30.462,
+     30.692
+    ],
+    [
+     "du",
+     30.702,
+     30.852
+    ],
+    [
+     "kennst.",
+     30.862,
+     31.353
+    ]
+   ]
+  },
+  {
+   "id": "g1",
+   "scene": 4,
+   "cap": "Das ist Gewöhnung. Dein Körper verwechselt bekannt mit sicher.",
+   "say": "Das ist Gewöhnung. Dein Körper verwechselt bekannt mit sicher.",
+   "score": 1.0,
+   "asr": "Das ist Gewöhnung. Dein Körper verwechselt bekannt mit sicher.",
+   "emph": [],
+   "start": 32.253,
+   "end": 36.312,
+   "words": [
+    [
+     "Das",
+     32.253,
+     32.446
+    ],
+    [
+     "ist",
+     32.563,
+     32.793
+    ],
+    [
+     "Gewöhnung.",
+     32.803,
+     33.62
+    ],
+    [
+     "Dein",
+     33.843,
+     34.153
+    ],
+    [
+     "Körper",
+     34.163,
+     34.563
+    ],
+    [
+     "verwechselt",
+     34.563,
+     35.283
+    ],
+    [
+     "bekannt",
+     35.283,
+     35.673
+    ],
+    [
+     "mit",
+     35.683,
+     35.913
+    ],
+    [
+     "sicher.",
+     35.923,
+     36.273
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "scene": 5,
+   "cap": "Kannst du Ruhe aushalten? Oder fängst du dann Streit an?",
+   "say": "Kannst du Ruhe aushalten? Oder fängst du dann Streit an?",
+   "score": 1.0,
+   "asr": "Kannst du Ruhe aushalten oder fängst du dann Streit an?",
+   "emph": [],
+   "start": 37.212,
+   "end": 40.412,
+   "words": [
+    [
+     "Kannst",
+     37.212,
+     37.442
+    ],
+    [
+     "du",
+     37.442,
+     37.632
+    ],
+    [
+     "Ruhe",
+     37.682,
+     38.072
+    ],
+    [
+     "aushalten?",
+     38.082,
+     38.792
+    ],
+    [
+     "Oder",
+     38.802,
+     39.042
+    ],
+    [
+     "fängst",
+     39.042,
+     39.442
+    ],
+    [
+     "du",
+     39.442,
+     39.592
+    ],
+    [
+     "dann",
+     39.602,
+     39.762
+    ],
+    [
+     "Streit",
+     39.762,
+     40.152
+    ],
+    [
+     "an?",
+     40.242,
+     40.411
+    ]
+   ]
+  }
+ ]
+};

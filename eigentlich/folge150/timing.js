@@ -1,1 +1,625 @@
-window.TIMING={"total": 53.61500000000009, "segments": [{"id": "h1", "scene": 0, "text": "Ohne mich bist du nichts. Er sagt es so oft, bis sie nickt.", "start": 0.1, "end": 4.215, "words": [["Ohne", 0.1, 0.41], ["mich", 0.41, 0.72], ["bist", 0.72, 1.03], ["du", 1.03, 1.23], ["nichts.", 1.23, 1.705], ["Er", 1.885, 2.085], ["sagt", 2.085, 2.395], ["es", 2.395, 2.595], ["so", 2.595, 2.795], ["oft,", 2.795, 3.105], ["bis", 3.105, 3.36], ["sie", 3.36, 3.615], ["nickt.", 3.615, 4.035]]}, {"id": "a1", "scene": 1, "text": "Vorher hat sie allein in Lissabon gelebt. Zwei Sprachen. Ein roter Koffer.", "start": 5.035, "end": 10.120000000000001, "words": [["Vorher", 5.035, 5.455], ["hat", 5.455, 5.71], ["sie", 5.71, 5.965], ["allein", 5.965, 6.385], ["in", 6.385, 6.585], ["Lissabon", 6.585, 7.115], ["gelebt.", 7.115, 7.59], ["Zwei", 7.77, 8.08], ["Sprachen.", 8.08, 8.665], ["Ein", 8.845, 9.1], ["roter", 9.1, 9.465], ["Koffer.", 9.465, 9.94]]}, {"id": "b1", "scene": 2, "text": "Zehnmal: Lass mal, ich fahr. Du kannst das nicht so gut.", "start": 10.690000000000001, "end": 14.570000000000002, "words": [["Zehnmal:", 10.69, 11.22], ["Lass", 11.22, 11.53], ["mal,", 11.53, 11.84], ["ich", 11.84, 12.095], ["fahr.", 12.095, 12.46], ["Du", 12.64, 12.84], ["kannst", 12.84, 13.26], ["das", 13.26, 13.515], ["nicht", 13.515, 13.88], ["so", 13.88, 14.08], ["gut.", 14.08, 14.39]]}, {"id": "b2", "scene": 2, "text": "Hundertmal: Zeig mal die Rechnung. Du verstehst das eh nicht.", "start": 15.140000000000002, "end": 19.26, "words": [["Hundertmal:", 15.14, 15.835], ["Zeig", 15.835, 16.145], ["mal", 16.145, 16.4], ["die", 16.4, 16.655], ["Rechnung.", 16.655, 17.24], ["Du", 17.42, 17.62], ["verstehst", 17.62, 18.205], ["das", 18.205, 18.46], ["eh", 18.46, 18.66], ["nicht.", 18.66, 19.08]]}, {"id": "b3", "scene": 2, "text": "Dreihundertmal. Jetzt fragt sie ihn, welcher Bus wohin fährt.", "start": 19.830000000000002, "end": 23.914999999999996, "words": [["Dreihundertmal.", 19.83, 20.745], ["Jetzt", 20.925, 21.29], ["fragt", 21.29, 21.655], ["sie", 21.655, 21.91], ["ihn,", 21.91, 22.22], ["welcher", 22.22, 22.695], ["Bus", 22.695, 22.95], ["wohin", 22.95, 23.315], ["fährt.", 23.315, 23.735]]}, {"id": "b4", "scene": 2, "text": "Im Keller findet sie einen Koffer. Mit einem Aufkleber: Lisboa.", "start": 24.834999999999994, "end": 29.064999999999994, "words": [["Im", 24.835, 25.035], ["Keller", 25.035, 25.455], ["findet", 25.455, 25.875], ["sie", 25.875, 26.13], ["einen", 26.13, 26.495], ["Koffer.", 26.495, 26.97], ["Mit", 27.15, 27.405], ["einem", 27.405, 27.77], ["Aufkleber:", 27.77, 28.41], ["Lisboa.", 28.41, 28.885]]}, {"id": "d1", "scene": 3, "text": "Der Lehrer sagte mal: Aus dir wird nichts. Du weißt noch, welcher Tag das war.", "start": 30.084999999999994, "end": 35.315000000000005, "words": [["Der", 30.085, 30.34], ["Lehrer", 30.34, 30.76], ["sagte", 30.76, 31.125], ["mal:", 31.125, 31.435], ["Aus", 31.435, 31.69], ["dir", 31.69, 31.945], ["wird", 31.945, 32.255], ["nichts.", 32.255, 32.73], ["Du", 32.91, 33.11], ["weißt", 33.11, 33.475], ["noch,", 33.475, 33.84], ["welcher", 33.84, 34.315], ["Tag", 34.315, 34.57], ["das", 34.57, 34.825], ["war.", 34.825, 35.135]]}, {"id": "d2", "scene": 3, "text": "Und du? Was traust du dich nicht mehr, seit jemand gelacht hat?", "start": 35.885000000000005, "end": 39.82500000000003, "words": [["Und", 35.885, 36.14], ["du?", 36.14, 36.395], ["Was", 36.395, 36.65], ["traust", 36.65, 37.07], ["du", 37.07, 37.27], ["dich", 37.27, 37.58], ["nicht", 37.58, 37.945], ["mehr,", 37.945, 38.31], ["seit", 38.31, 38.62], ["jemand", 38.62, 39.04], ["gelacht", 39.04, 39.515], ["hat?", 39.515, 39.825]]}, {"id": "g1", "scene": 4, "text": "Das ist Abhängigkeit. Gebaut aus lauter kleinen Sätzen.", "start": 40.39500000000003, "end": 44.115000000000045, "words": [["Das", 40.395, 40.65], ["ist", 40.65, 40.905], ["Abhängigkeit.", 40.905, 41.71], ["Gebaut", 41.89, 42.31], ["aus", 42.31, 42.565], ["lauter", 42.565, 42.985], ["kleinen", 42.985, 43.46], ["Sätzen.", 43.46, 43.935]]}, {"id": "e1", "scene": 5, "text": "Eigentlich warst du schon jemand, bevor er kam.", "start": 44.83500000000004, "end": 47.93500000000006, "words": [["Eigentlich", 44.835, 45.475], ["warst", 45.475, 45.84], ["du", 45.84, 46.04], ["schon", 46.04, 46.405], ["jemand,", 46.405, 46.88], ["bevor", 46.88, 47.245], ["er", 47.245, 47.445], ["kam.", 47.445, 47.755]]}, {"id": "k1", "scene": 6, "text": "Was konntest du, bevor dir jemand sagte, du kannst es nicht?", "start": 48.85500000000006, "end": 52.595000000000084, "words": [["Was", 48.855, 49.11], ["konntest", 49.11, 49.64], ["du,", 49.64, 49.895], ["bevor", 49.895, 50.26], ["dir", 50.26, 50.515], ["jemand", 50.515, 50.935], ["sagte,", 50.935, 51.355], ["du", 51.355, 51.555], ["kannst", 51.555, 51.975], ["es", 51.975, 52.175], ["nicht?", 52.175, 52.595]]}]};
+window.TIMING={
+ "total": 46.166,
+ "segments": [
+  {
+   "id": "h0",
+   "scene": 0,
+   "cap": "Das hast du nie gesagt.",
+   "say": "Das hast du nie gesagt.",
+   "score": 1.0,
+   "asr": "Das hast du nie gesagt.",
+   "emph": [],
+   "start": 0.12,
+   "end": 1.646,
+   "words": [
+    [
+     "Das",
+     0.12,
+     0.26
+    ],
+    [
+     "hast",
+     0.35,
+     0.67
+    ],
+    [
+     "du",
+     0.67,
+     0.86
+    ],
+    [
+     "nie",
+     0.91,
+     1.14
+    ],
+    [
+     "gesagt.",
+     1.15,
+     1.646
+    ]
+   ]
+  },
+  {
+   "id": "h1",
+   "scene": 0,
+   "cap": "Ohne mich bist du nichts. Er sagt es so oft, bis sie nickt.",
+   "say": "Ohne mich bist du nichts. Er sagt es so oft, bis sie nickt.",
+   "score": 1.0,
+   "asr": "Ohne mich bist du nichts. Er sagt es so oft, bis sie nickt.",
+   "emph": [],
+   "start": 2.096,
+   "end": 5.855,
+   "words": [
+    [
+     "Ohne",
+     2.096,
+     2.316
+    ],
+    [
+     "mich",
+     2.326,
+     2.566
+    ],
+    [
+     "bist",
+     2.566,
+     2.886
+    ],
+    [
+     "du",
+     2.886,
+     3.036
+    ],
+    [
+     "nichts.",
+     3.046,
+     3.276
+    ],
+    [
+     "Er",
+     3.606,
+     3.796
+    ],
+    [
+     "sagt",
+     3.846,
+     4.076
+    ],
+    [
+     "es",
+     4.086,
+     4.276
+    ],
+    [
+     "so",
+     4.326,
+     4.476
+    ],
+    [
+     "oft,",
+     4.486,
+     4.636
+    ],
+    [
+     "bis",
+     4.966,
+     5.196
+    ],
+    [
+     "sie",
+     5.206,
+     5.366
+    ],
+    [
+     "nickt.",
+     5.366,
+     5.855
+    ]
+   ]
+  },
+  {
+   "id": "a1",
+   "scene": 1,
+   "cap": "Vorher hat sie allein in Lissabon gelebt. Zwei Sprachen. Ein roter Koffer.",
+   "say": "Vorher hat sie allein in Lissabon gelebt. Zwei Sprachen. Ein roter Koffer.",
+   "score": 1.0,
+   "asr": "Vorher hat sie allein in Lissabon gelebt. Zwei Sprachen. Ein roter Koffer.",
+   "emph": [],
+   "start": 6.755,
+   "end": 11.975,
+   "words": [
+    [
+     "Vorher",
+     6.755,
+     7.108
+    ],
+    [
+     "hat",
+     7.145,
+     7.305
+    ],
+    [
+     "sie",
+     7.305,
+     7.465
+    ],
+    [
+     "allein",
+     7.465,
+     7.785
+    ],
+    [
+     "in",
+     7.785,
+     7.935
+    ],
+    [
+     "Lissabon",
+     7.945,
+     8.575
+    ],
+    [
+     "gelebt.",
+     8.585,
+     9.015
+    ],
+    [
+     "Zwei",
+     9.305,
+     9.615
+    ],
+    [
+     "Sprachen.",
+     9.705,
+     10.395
+    ],
+    [
+     "Ein",
+     10.745,
+     11.028
+    ],
+    [
+     "roter",
+     11.065,
+     11.465
+    ],
+    [
+     "Koffer.",
+     11.465,
+     11.935
+    ]
+   ]
+  },
+  {
+   "id": "b1",
+   "scene": 2,
+   "cap": "Zehnmal: Lass mal, ich fahr. Du kannst das nicht so gut.",
+   "say": "Zehnmal: Lass mal, ich fahr. Du kannst das nicht so gut.",
+   "score": 1.0,
+   "asr": "Zehnmal. Lass mal ich fahr. Du kannst das nicht so gut.",
+   "emph": [],
+   "start": 12.625,
+   "end": 17.04,
+   "words": [
+    [
+     "Zehnmal:",
+     12.625,
+     13.592
+    ],
+    [
+     "Lass",
+     14.055,
+     14.498
+    ],
+    [
+     "mal,",
+     14.535,
+     14.765
+    ],
+    [
+     "ich",
+     14.775,
+     15.005
+    ],
+    [
+     "fahr.",
+     15.015,
+     15.365
+    ],
+    [
+     "Du",
+     15.735,
+     15.925
+    ],
+    [
+     "kannst",
+     15.975,
+     16.285
+    ],
+    [
+     "das",
+     16.295,
+     16.455
+    ],
+    [
+     "nicht",
+     16.455,
+     16.615
+    ],
+    [
+     "so",
+     16.615,
+     16.805
+    ],
+    [
+     "gut.",
+     16.855,
+     17.04
+    ]
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 2,
+   "cap": "Dreihundertmal. Jetzt fragt sie ihn, welcher Bus wohin fährt.",
+   "say": "Dreihundertmal. Jetzt fragt sie ihn, welcher Bus wohin fährt.",
+   "score": 1.0,
+   "asr": "300 mal. Jetzt fragt sie ihn, welcher Bus wohin fährt.",
+   "emph": [],
+   "start": 17.49,
+   "end": 21.67,
+   "words": [
+    [
+     "Dreihundertmal.",
+     17.72,
+     18.483
+    ],
+    [
+     "Jetzt",
+     18.76,
+     19.0
+    ],
+    [
+     "fragt",
+     19.0,
+     19.39
+    ],
+    [
+     "sie",
+     19.48,
+     19.64
+    ],
+    [
+     "ihn,",
+     19.64,
+     19.817
+    ],
+    [
+     "welcher",
+     19.96,
+     20.36
+    ],
+    [
+     "Bus",
+     20.36,
+     20.71
+    ],
+    [
+     "wohin",
+     20.76,
+     21.23
+    ],
+    [
+     "fährt.",
+     21.24,
+     21.55
+    ]
+   ]
+  },
+  {
+   "id": "b4",
+   "scene": 2,
+   "cap": "Im Keller findet sie einen Koffer. Mit einem Aufkleber: Lisboa.",
+   "say": "Im Keller findet sie einen Koffer. Mit einem Aufkleber: Lisboa.",
+   "score": 1.0,
+   "asr": "Im Keller findet sie einen Koffer mit einem Aufkleber Lis Boa.",
+   "emph": [],
+   "start": 22.47,
+   "end": 26.548,
+   "words": [
+    [
+     "Im",
+     22.47,
+     22.53
+    ],
+    [
+     "Keller",
+     22.54,
+     23.1
+    ],
+    [
+     "findet",
+     23.1,
+     23.42
+    ],
+    [
+     "sie",
+     23.42,
+     23.58
+    ],
+    [
+     "einen",
+     23.58,
+     23.82
+    ],
+    [
+     "Koffer.",
+     23.82,
+     24.33
+    ],
+    [
+     "Mit",
+     24.38,
+     24.61
+    ],
+    [
+     "einem",
+     24.62,
+     24.78
+    ],
+    [
+     "Aufkleber:",
+     24.78,
+     25.623
+    ],
+    [
+     "Lisboa.",
+     25.66,
+     26.45
+    ]
+   ]
+  },
+  {
+   "id": "d2",
+   "scene": 3,
+   "cap": "Und du? Was traust du dich nicht mehr, seit jemand gelacht hat?",
+   "say": "Und du? Was traust du dich nicht mehr, seit jemand gelacht hat?",
+   "score": 1.0,
+   "asr": "Und du? Was traust du dich nicht mehr, seit jemand gelacht hat?",
+   "emph": [],
+   "start": 27.648,
+   "end": 31.424,
+   "words": [
+    [
+     "Und",
+     27.648,
+     27.841
+    ],
+    [
+     "du?",
+     27.958,
+     28.188
+    ],
+    [
+     "Was",
+     28.598,
+     28.881
+    ],
+    [
+     "traust",
+     28.918,
+     29.318
+    ],
+    [
+     "du",
+     29.318,
+     29.468
+    ],
+    [
+     "dich",
+     29.478,
+     29.718
+    ],
+    [
+     "nicht",
+     29.718,
+     29.878
+    ],
+    [
+     "mehr,",
+     29.878,
+     30.068
+    ],
+    [
+     "seit",
+     30.118,
+     30.428
+    ],
+    [
+     "jemand",
+     30.438,
+     30.758
+    ],
+    [
+     "gelacht",
+     30.758,
+     31.238
+    ],
+    [
+     "hat?",
+     31.238,
+     31.425
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 4,
+   "cap": "Eigentlich warst du schon jemand, bevor er kam.",
+   "say": "Eigentlich warst du schon jemand, bevor er kam.",
+   "score": 1.0,
+   "asr": "Eigentlich warst du schon jemand, bevor er kam.",
+   "emph": [],
+   "start": 32.074,
+   "end": 34.561,
+   "words": [
+    [
+     "Eigentlich",
+     32.074,
+     32.544
+    ],
+    [
+     "warst",
+     32.544,
+     32.934
+    ],
+    [
+     "du",
+     32.944,
+     33.094
+    ],
+    [
+     "schon",
+     33.104,
+     33.334
+    ],
+    [
+     "jemand,",
+     33.344,
+     33.707
+    ],
+    [
+     "bevor",
+     33.744,
+     34.064
+    ],
+    [
+     "er",
+     34.064,
+     34.254
+    ],
+    [
+     "kam.",
+     34.304,
+     34.561
+    ]
+   ]
+  },
+  {
+   "id": "g1",
+   "scene": 5,
+   "cap": "Das ist Abhängigkeit. Gebaut aus lauter kleinen Sätzen.",
+   "say": "Das ist Abhängigkeit. Gebaut aus lauter kleinen Sätzen.",
+   "score": 1.0,
+   "asr": "Das ist Abhängigkeit, gebaut aus lauter kleinen Sätzen.",
+   "emph": [],
+   "start": 35.561,
+   "end": 39.625,
+   "words": [
+    [
+     "Das",
+     35.561,
+     35.754
+    ],
+    [
+     "ist",
+     35.871,
+     36.154
+    ],
+    [
+     "Abhängigkeit.",
+     36.191,
+     37.161
+    ],
+    [
+     "Gebaut",
+     37.391,
+     37.914
+    ],
+    [
+     "aus",
+     37.951,
+     38.181
+    ],
+    [
+     "lauter",
+     38.191,
+     38.661
+    ],
+    [
+     "kleinen",
+     38.671,
+     39.151
+    ],
+    [
+     "Sätzen.",
+     39.151,
+     39.621
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "scene": 6,
+   "cap": "Glaubst du seinem Satz? Oder holst du den Koffer hoch?",
+   "say": "Glaubst du seinem Satz? Oder holst du den Koffer hoch?",
+   "score": 1.0,
+   "asr": "Glaubst du seinem Satz, oder holst du den Koffer hoch?",
+   "emph": [],
+   "start": 40.425,
+   "end": 43.566,
+   "words": [
+    [
+     "Glaubst",
+     40.425,
+     40.805
+    ],
+    [
+     "du",
+     40.815,
+     40.965
+    ],
+    [
+     "seinem",
+     40.975,
+     41.285
+    ],
+    [
+     "Satz?",
+     41.295,
+     41.605
+    ],
+    [
+     "Oder",
+     41.775,
+     42.015
+    ],
+    [
+     "holst",
+     42.015,
+     42.405
+    ],
+    [
+     "du",
+     42.415,
+     42.565
+    ],
+    [
+     "den",
+     42.575,
+     42.735
+    ],
+    [
+     "Koffer",
+     42.735,
+     43.205
+    ],
+    [
+     "hoch?",
+     43.215,
+     43.565
+    ]
+   ]
+  }
+ ]
+};

@@ -1,1 +1,592 @@
-window.TIMING={"total": 53.33000000000008, "segments": [{"id": "h1", "scene": 0, "text": "Sie nimmt nur kurz seine Tasche. Zehn Kilometer später trägt sie zwölf.", "start": 0.1, "end": 4.84, "words": [["Sie", 0.1, 0.355], ["nimmt", 0.355, 0.72], ["nur", 0.72, 0.975], ["kurz", 0.975, 1.285], ["seine", 1.285, 1.65], ["Tasche.", 1.65, 2.125], ["Zehn", 2.305, 2.615], ["Kilometer", 2.615, 3.2], ["später", 3.2, 3.62], ["trägt", 3.62, 3.985], ["sie", 3.985, 4.24], ["zwölf.", 4.24, 4.66]]}, {"id": "a1", "scene": 1, "text": "Am Start hat jeder seine eigene. Einer sagt: Nur ganz kurz, ja?", "start": 5.46, "end": 9.580000000000004, "words": [["Am", 5.46, 5.66], ["Start", 5.66, 6.025], ["hat", 6.025, 6.28], ["jeder", 6.28, 6.645], ["seine", 6.645, 7.01], ["eigene.", 7.01, 7.485], ["Einer", 7.665, 8.03], ["sagt:", 8.03, 8.395], ["Nur", 8.395, 8.65], ["ganz", 8.65, 8.96], ["kurz,", 8.96, 9.325], ["ja?", 9.325, 9.58]]}, {"id": "b1", "scene": 2, "text": "Kilometer zwei. Die Nächste stöhnt. Lea sagt: Gib her.", "start": 10.150000000000004, "end": 14.030000000000005, "words": [["Kilometer", 10.15, 10.735], ["zwei.", 10.735, 11.1], ["Die", 11.28, 11.535], ["Nächste", 11.535, 12.01], ["stöhnt.", 12.01, 12.485], ["Lea", 12.665, 12.92], ["sagt:", 12.92, 13.285], ["Gib", 13.285, 13.54], ["her.", 13.54, 13.85]]}, {"id": "b2", "scene": 2, "text": "Kilometer sechs. Alle lachen und gehen vor. Sie hält sieben Taschen.", "start": 14.600000000000005, "end": 19.320000000000004, "words": [["Kilometer", 14.6, 15.185], ["sechs.", 15.185, 15.605], ["Alle", 15.785, 16.095], ["lachen", 16.095, 16.515], ["und", 16.515, 16.77], ["gehen", 16.77, 17.135], ["vor.", 17.135, 17.445], ["Sie", 17.625, 17.88], ["hält", 17.88, 18.19], ["sieben", 18.19, 18.61], ["Taschen.", 18.61, 19.14]]}, {"id": "b3", "scene": 2, "text": "Kilometer zehn. Ihre Hände sind rot. Einer ruft: Wo bleibst du denn?", "start": 19.890000000000004, "end": 24.464999999999993, "words": [["Kilometer", 19.89, 20.475], ["zehn.", 20.475, 20.84], ["Ihre", 21.02, 21.33], ["Hände", 21.33, 21.695], ["sind", 21.695, 22.005], ["rot.", 22.005, 22.315], ["Einer", 22.495, 22.86], ["ruft:", 22.86, 23.225], ["Wo", 23.225, 23.425], ["bleibst", 23.425, 23.9], ["du", 23.9, 24.1], ["denn?", 24.1, 24.465]]}, {"id": "b4", "scene": 2, "text": "Und ihre eigene Tasche? Die steht noch am Start.", "start": 25.284999999999993, "end": 28.47499999999999, "words": [["Und", 25.285, 25.54], ["ihre", 25.54, 25.85], ["eigene", 25.85, 26.27], ["Tasche?", 26.27, 26.745], ["Die", 26.745, 27.0], ["steht", 27.0, 27.365], ["noch", 27.365, 27.675], ["am", 27.675, 27.875], ["Start.", 27.875, 28.295]]}, {"id": "d1", "scene": 3, "text": "Der Kollege hat um fünf noch eine Kleinigkeit. Und du sagst: Klar.", "start": 29.29499999999999, "end": 33.76, "words": [["Der", 29.295, 29.55], ["Kollege", 29.55, 30.025], ["hat", 30.025, 30.28], ["um", 30.28, 30.48], ["fünf", 30.48, 30.79], ["noch", 30.79, 31.1], ["eine", 31.1, 31.41], ["Kleinigkeit.", 31.41, 32.16], ["Und", 32.34, 32.595], ["du", 32.595, 32.795], ["sagst:", 32.795, 33.215], ["Klar.", 33.215, 33.58]]}, {"id": "d2", "scene": 3, "text": "Deine Schwester bringt dir jede Sorge. Und geht erleichtert heim.", "start": 34.33, "end": 38.670000000000016, "words": [["Deine", 34.33, 34.695], ["Schwester", 34.695, 35.28], ["bringt", 35.28, 35.7], ["dir", 35.7, 35.955], ["jede", 35.955, 36.265], ["Sorge.", 36.265, 36.685], ["Und", 36.865, 37.12], ["geht", 37.12, 37.43], ["erleichtert", 37.43, 38.125], ["heim.", 38.125, 38.49]]}, {"id": "g1", "scene": 4, "text": "So sieht Ausnutzen aus. Keiner klaut. Du gibst es ja her.", "start": 39.240000000000016, "end": 43.35500000000004, "words": [["So", 39.24, 39.44], ["sieht", 39.44, 39.805], ["Ausnutzen", 39.805, 40.39], ["aus.", 40.39, 40.7], ["Keiner", 40.88, 41.3], ["klaut.", 41.3, 41.72], ["Du", 41.9, 42.1], ["gibst", 42.1, 42.465], ["es", 42.465, 42.665], ["ja", 42.665, 42.865], ["her.", 42.865, 43.175]]}, {"id": "e1", "scene": 5, "text": "Eigentlich trägst du nicht ihre Taschen. Du trägst die Angst, sie zu enttäuschen.", "start": 44.07500000000004, "end": 49.40000000000006, "words": [["Eigentlich", 44.075, 44.715], ["trägst", 44.715, 45.135], ["du", 45.135, 45.335], ["nicht", 45.335, 45.7], ["ihre", 45.7, 46.01], ["Taschen.", 46.01, 46.54], ["Du", 46.72, 46.92], ["trägst", 46.92, 47.34], ["die", 47.34, 47.595], ["Angst,", 47.595, 48.015], ["sie", 48.015, 48.27], ["zu", 48.27, 48.47], ["enttäuschen.", 48.47, 49.22]]}, {"id": "k1", "scene": 6, "text": "Welche Tasche stellst du morgen ab?", "start": 50.12000000000006, "end": 52.31000000000007, "words": [["Welche", 50.12, 50.54], ["Tasche", 50.54, 50.96], ["stellst", 50.96, 51.435], ["du", 51.435, 51.635], ["morgen", 51.635, 52.055], ["ab?", 52.055, 52.31]]}]};
+window.TIMING={
+ "total": 41.448,
+ "segments": [
+  {
+   "id": "h0",
+   "scene": 0,
+   "cap": "Das hast du nie gesagt.",
+   "say": "Das hast du nie gesagt.",
+   "score": 1.0,
+   "asr": "Das hast du nie gesagt.",
+   "emph": [],
+   "start": 0.12,
+   "end": 1.646,
+   "words": [
+    [
+     "Das",
+     0.12,
+     0.26
+    ],
+    [
+     "hast",
+     0.35,
+     0.67
+    ],
+    [
+     "du",
+     0.67,
+     0.86
+    ],
+    [
+     "nie",
+     0.91,
+     1.14
+    ],
+    [
+     "gesagt.",
+     1.15,
+     1.646
+    ]
+   ]
+  },
+  {
+   "id": "h1",
+   "scene": 0,
+   "cap": "Sie nimmt nur kurz seine Tasche. Zehn Kilometer später trägt sie zwölf.",
+   "say": "Sie nimmt nur kurz seine Tasche. Zehn Kilometer später trägt sie zwölf.",
+   "score": 1.0,
+   "asr": "Sie nimmt nur kurz seine Tasche, zehn Kilometer später trägt sie zwölf.",
+   "emph": [],
+   "start": 2.096,
+   "end": 6.162,
+   "words": [
+    [
+     "Sie",
+     2.096,
+     2.156
+    ],
+    [
+     "nimmt",
+     2.166,
+     2.556
+    ],
+    [
+     "nur",
+     2.566,
+     2.726
+    ],
+    [
+     "kurz",
+     2.726,
+     2.956
+    ],
+    [
+     "seine",
+     3.046,
+     3.286
+    ],
+    [
+     "Tasche.",
+     3.286,
+     3.623
+    ],
+    [
+     "Zehn",
+     3.766,
+     4.076
+    ],
+    [
+     "Kilometer",
+     4.086,
+     4.646
+    ],
+    [
+     "später",
+     4.646,
+     5.046
+    ],
+    [
+     "trägt",
+     5.046,
+     5.446
+    ],
+    [
+     "sie",
+     5.446,
+     5.676
+    ],
+    [
+     "zwölf.",
+     5.686,
+     5.996
+    ]
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": 1,
+   "cap": "Kilometer sechs. Alle lachen und gehen vor. Sie hält sieben Taschen.",
+   "say": "Kilometer sechs. Alle lachen und gehen vor. Sie hält sieben Taschen.",
+   "score": 1.0,
+   "asr": "Kilometer 6. Alle lachen und gehen vor. Sie hält sieben Taschen.",
+   "emph": [],
+   "start": 6.862,
+   "end": 11.769,
+   "words": [
+    [
+     "Kilometer",
+     6.862,
+     7.582
+    ],
+    [
+     "sechs.",
+     7.652,
+     7.914
+    ],
+    [
+     "Alle",
+     8.132,
+     8.402
+    ],
+    [
+     "lachen",
+     8.452,
+     8.932
+    ],
+    [
+     "und",
+     8.932,
+     9.162
+    ],
+    [
+     "gehen",
+     9.172,
+     9.642
+    ],
+    [
+     "vor.",
+     9.652,
+     9.882
+    ],
+    [
+     "Sie",
+     10.052,
+     10.282
+    ],
+    [
+     "hält",
+     10.292,
+     10.682
+    ],
+    [
+     "sieben",
+     10.852,
+     11.242
+    ],
+    [
+     "Taschen.",
+     11.252,
+     11.769
+    ]
+   ]
+  },
+  {
+   "id": "b3",
+   "scene": 1,
+   "cap": "Kilometer zehn. Ihre Hände sind rot. Einer ruft: Wo bleibst du denn?",
+   "say": "Kilometer zehn. Ihre Hände sind rot. Einer ruft: Wo bleibst du denn?",
+   "score": 1.0,
+   "asr": "Kilometer zehn Ihre Hände sind rot. Einer ruft, Wo bleibst du denn?",
+   "emph": [],
+   "start": 12.219,
+   "end": 16.331,
+   "words": [
+    [
+     "Kilometer",
+     12.219,
+     12.769
+    ],
+    [
+     "zehn.",
+     12.769,
+     13.079
+    ],
+    [
+     "Ihre",
+     13.169,
+     13.479
+    ],
+    [
+     "Hände",
+     13.489,
+     13.799
+    ],
+    [
+     "sind",
+     13.809,
+     13.969
+    ],
+    [
+     "rot.",
+     13.969,
+     14.199
+    ],
+    [
+     "Einer",
+     14.449,
+     14.769
+    ],
+    [
+     "ruft:",
+     14.769,
+     15.079
+    ],
+    [
+     "Wo",
+     15.249,
+     15.439
+    ],
+    [
+     "bleibst",
+     15.489,
+     15.879
+    ],
+    [
+     "du",
+     15.889,
+     16.039
+    ],
+    [
+     "denn?",
+     16.049,
+     16.199
+    ]
+   ]
+  },
+  {
+   "id": "b4",
+   "scene": 1,
+   "cap": "Und ihre eigene Tasche? Die steht noch am Start.",
+   "say": "Und ihre eigene Tasche? Die steht noch am Start.",
+   "score": 1.0,
+   "asr": "Und ihre eigene Tasche? Die steht noch am Start.",
+   "emph": [],
+   "start": 17.031,
+   "end": 19.864,
+   "words": [
+    [
+     "Und",
+     17.031,
+     17.091
+    ],
+    [
+     "ihre",
+     17.101,
+     17.471
+    ],
+    [
+     "eigene",
+     17.501,
+     17.901
+    ],
+    [
+     "Tasche?",
+     17.901,
+     18.318
+    ],
+    [
+     "Die",
+     18.541,
+     18.701
+    ],
+    [
+     "steht",
+     18.701,
+     19.011
+    ],
+    [
+     "noch",
+     19.021,
+     19.261
+    ],
+    [
+     "am",
+     19.261,
+     19.411
+    ],
+    [
+     "Start.",
+     19.421,
+     19.864
+    ]
+   ]
+  },
+  {
+   "id": "d2",
+   "scene": 2,
+   "cap": "Deine Schwester bringt dir jede Sorge. Und geht erleichtert heim.",
+   "say": "Deine Schwester bringt dir jede Sorge. Und geht erleichtert heim.",
+   "score": 1.0,
+   "asr": "Deine Schwester bringt dir jede Sorge und geht erleichtert heim.",
+   "emph": [],
+   "start": 20.764,
+   "end": 24.375,
+   "words": [
+    [
+     "Deine",
+     20.764,
+     20.994
+    ],
+    [
+     "Schwester",
+     20.994,
+     21.474
+    ],
+    [
+     "bringt",
+     21.474,
+     21.784
+    ],
+    [
+     "dir",
+     21.874,
+     22.034
+    ],
+    [
+     "jede",
+     22.034,
+     22.354
+    ],
+    [
+     "Sorge.",
+     22.354,
+     22.784
+    ],
+    [
+     "Und",
+     22.834,
+     23.064
+    ],
+    [
+     "geht",
+     23.074,
+     23.384
+    ],
+    [
+     "erleichtert",
+     23.394,
+     24.024
+    ],
+    [
+     "heim.",
+     24.034,
+     24.375
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "scene": 3,
+   "cap": "Eigentlich trägst du nicht ihre Taschen. Du trägst die Angst, sie zu enttäuschen.",
+   "say": "Eigentlich trägst du nicht ihre Taschen. Du trägst die Angst, sie zu enttäuschen.",
+   "score": 1.0,
+   "asr": "Eigentlich trägst du nicht ihre Taschen, du trägst die Angst, sie zu enttäuschen.",
+   "emph": [],
+   "start": 25.025,
+   "end": 29.119,
+   "words": [
+    [
+     "Eigentlich",
+     25.025,
+     25.415
+    ],
+    [
+     "trägst",
+     25.415,
+     25.895
+    ],
+    [
+     "du",
+     25.895,
+     26.045
+    ],
+    [
+     "nicht",
+     26.055,
+     26.215
+    ],
+    [
+     "ihre",
+     26.215,
+     26.525
+    ],
+    [
+     "Taschen.",
+     26.535,
+     26.965
+    ],
+    [
+     "Du",
+     27.095,
+     27.245
+    ],
+    [
+     "trägst",
+     27.255,
+     27.655
+    ],
+    [
+     "die",
+     27.655,
+     27.815
+    ],
+    [
+     "Angst,",
+     27.815,
+     28.085
+    ],
+    [
+     "sie",
+     28.215,
+     28.375
+    ],
+    [
+     "zu",
+     28.375,
+     28.525
+    ],
+    [
+     "enttäuschen.",
+     28.535,
+     29.119
+    ]
+   ]
+  },
+  {
+   "id": "g1",
+   "scene": 4,
+   "cap": "So sieht Ausnutzen aus. Keiner klaut. Du gibst es ja her.",
+   "say": "So sieht Ausnutzen aus. Keiner klaut. Du gibst es ja her.",
+   "score": 1.0,
+   "asr": "So sieht Ausnutzen aus. Keiner klaut. Du gibst es ja her.",
+   "emph": [],
+   "start": 29.919,
+   "end": 34.493,
+   "words": [
+    [
+     "So",
+     29.919,
+     30.099
+    ],
+    [
+     "sieht",
+     30.149,
+     30.499
+    ],
+    [
+     "Ausnutzen",
+     30.549,
+     31.339
+    ],
+    [
+     "aus.",
+     31.349,
+     31.579
+    ],
+    [
+     "Keiner",
+     31.749,
+     32.149
+    ],
+    [
+     "klaut.",
+     32.149,
+     32.779
+    ],
+    [
+     "Du",
+     33.109,
+     33.339
+    ],
+    [
+     "gibst",
+     33.429,
+     33.819
+    ],
+    [
+     "es",
+     33.829,
+     33.979
+    ],
+    [
+     "ja",
+     33.989,
+     34.179
+    ],
+    [
+     "her.",
+     34.229,
+     34.493
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "scene": 5,
+   "cap": "Trägst du die Taschen? Oder fragst du: Wo bleibst du denn?",
+   "say": "Trägst du die Taschen? Oder fragst du: Wo bleibst du denn?",
+   "score": 1.0,
+   "asr": "Trägst du die Taschen oder fragst du, wo bleibst du denn?",
+   "emph": [],
+   "start": 35.293,
+   "end": 38.848,
+   "words": [
+    [
+     "Trägst",
+     35.293,
+     35.753
+    ],
+    [
+     "du",
+     35.763,
+     35.843
+    ],
+    [
+     "die",
+     35.843,
+     36.003
+    ],
+    [
+     "Taschen?",
+     36.003,
+     36.553
+    ],
+    [
+     "Oder",
+     36.563,
+     36.803
+    ],
+    [
+     "fragst",
+     36.803,
+     37.273
+    ],
+    [
+     "du:",
+     37.283,
+     37.433
+    ],
+    [
+     "Wo",
+     37.683,
+     37.873
+    ],
+    [
+     "bleibst",
+     37.923,
+     38.323
+    ],
+    [
+     "du",
+     38.323,
+     38.473
+    ],
+    [
+     "denn?",
+     38.483,
+     38.713
+    ]
+   ]
+  }
+ ]
+};
