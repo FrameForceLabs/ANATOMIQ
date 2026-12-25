@@ -55,19 +55,22 @@ a{color:var(--acc)}
 </main><script>
 (async()=>{
 const $=i=>document.getElementById(i), V=await (await fetch('videos.json')).json();
+// Serienvideos heißen „Teil NN Name“: angezeigt und gespeichert wird die Teilnummer, x.nr bleibt für die Markierungen
+const teil=x=>+(/^Teil (\d+) /.exec(x.titel)?.[1]||0), name=x=>teil(x)?'Teil '+teil(x)+' · '+x.titel.replace(/^Teil \d+ /,''):x.nr+' · '+x.titel;
+V.forEach(x=>{if(teil(x))x.datei=(x.titel+'.mp4').replaceAll('/','-')});
 let k=0; const dl=window.claude?.use?window.claude.use('downloads'):Promise.resolve(null);
-$('zahl').textContent='Videos ab 69 · '+V.length+' fertig';
+$('zahl').textContent=V.length+' fertig · erst Videos 69 bis 120, dann die Serie Teil 1 bis 40';
 V.forEach((x,i)=>{const b=document.createElement('button');if(x.bild)b.style.backgroundImage='url('+x.bild+')';
- const s=document.createElement('span');s.textContent=x.nr;b.append(s);
+ const s=document.createElement('span');s.textContent=teil(x)?'Teil '+teil(x):x.nr;b.append(s);
  if(!x.url){const t=document.createElement('i');t.textContent='kommt noch';b.append(t)}
- b.setAttribute('aria-label','Video '+x.nr+' '+x.titel);b.onclick=()=>{if(wahl){const n=V[i].nr;if(!V[i].url)return;A.has(n)?A.delete(n):A.add(n);return male()}zeig(i);scrollTo({top:0,behavior:'smooth'})};$('liste').append(b)});
+ b.setAttribute('aria-label','Video '+name(x));b.onclick=()=>{if(wahl){const n=V[i].nr;if(!V[i].url)return;A.has(n)?A.delete(n):A.add(n);return male()}zeig(i);scrollTo({top:0,behavior:'smooth'})};$('liste').append(b)});
 // Markierung „hochgeladen“: je Video ein Eintrag online/v<nr> im Speicher der Seite, gilt auf allen Geräten.
 // Die Auswahl (A) gilt nur, solange die Seite offen ist.
 const H=new Set(), laeuft=new Set(), A=new Set(); let db=null, bereit=false, weg=false, wahl=false, laedt=false, stopp=false;
 const FEHLT='Die Markierungen sind gerade nicht erreichbar. Öffne die Seite auf claude.ai.';
 function male(){V.forEach((x,i)=>{const b=$('liste').children[i],h=H.has(x.nr),g=wahl&&A.has(x.nr);b.classList.toggle('hoch',h);
   b.classList.toggle('wahl',g);b.classList.toggle('an',!wahl&&i===k);wahl?b.setAttribute('aria-pressed',g):b.removeAttribute('aria-pressed');
-  b.setAttribute('aria-label','Video '+x.nr+' '+x.titel+(h?', hochgeladen':''))});
+  b.setAttribute('aria-label','Video '+name(x)+(h?', hochgeladen':''))});
  const h=H.has(V[k].nr);$('hoch').textContent=h?'✓ Hochgeladen (zum Entfernen tippen)':'Als hochgeladen markieren';$('hoch').setAttribute('aria-pressed',h);
  $('hoch').disabled=!bereit;$('mehr').textContent=wahl?'Fertig':'Auswählen';$('mehr').setAttribute('aria-pressed',wahl);$('auswahl').hidden=!wahl;
  $('zip').textContent='Als ZIP laden ('+A.size+')';$('einzeln').textContent='Einzeln laden ('+A.size+')';
@@ -126,7 +129,7 @@ $('alle').onclick=()=>sammel(new Set(V.map(x=>x.nr)),true);$('stopp').onclick=()
 function zeig(i){k=Math.max(0,Math.min(V.length-1,i));const x=V[k],v=$('v');v.pause();
  v.style.display=x.url?'block':'none';$('leer').style.display=x.url?'none':'grid';
  if(x.url){v.poster=x.bild||'';v.src=x.url}else v.removeAttribute('src');
- $('titel').textContent=x.nr+' · '+x.titel;$('text').textContent=x.text;$('status').textContent='';
+ $('titel').textContent=name(x);$('text').textContent=x.text;$('status').textContent='';
  $('zur').disabled=k===0;$('vor').disabled=k===V.length-1;
  male();
  try{localStorage.setItem('nr2',x.nr)}catch{}}
