@@ -28,6 +28,17 @@ pre{white-space:pre-wrap;background:var(--card);border-radius:10px;padding:12px;
 #liste button.wahl::before{content:"✔";position:absolute;right:4px;top:4px;z-index:2;width:24px;height:24px;border-radius:50%;background:var(--acc);color:#1b1830;display:grid;place-content:center;font-size:14px}
 #mehr[aria-pressed=true]{background:var(--fg);color:var(--bg)}
 .oben{margin-top:22px}
+/* Warte-Anzeige beim Herunterladen: Rad, Balken mit echtem Fortschritt, darüber ein Lichtstreifen */
+#warte{display:grid;gap:8px;margin:10px 0;padding:12px;border-radius:10px;background:var(--card);font-weight:600}
+#warte[hidden]{display:none}
+#warte p{display:flex;align-items:center;gap:10px;margin:0}
+.rad{flex:none;width:22px;height:22px;border-radius:50%;border:3px solid #ffffff2e;border-top-color:var(--acc);animation:dreh .8s linear infinite}
+.balken{position:relative;height:10px;border-radius:5px;background:#ffffff1f;overflow:hidden}
+.balken i{display:block;height:100%;width:var(--p,0%);background:var(--acc);transition:width .25s}
+.balken::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent,#ffffff80,transparent);animation:glanz 1.2s linear infinite}
+@keyframes dreh{to{transform:rotate(1turn)}}
+@keyframes glanz{from{transform:translateX(-100%)}to{transform:translateX(100%)}}
+@media (prefers-reduced-motion:reduce){.rad{animation-duration:3s}.balken::after{display:none}}
 button:focus-visible{outline:3px solid var(--fg);outline-offset:2px}
 #liste i{display:block;color:var(--mut);font-style:normal;font-size:12px}
 a{color:var(--acc)}
@@ -38,6 +49,7 @@ a{color:var(--acc)}
 <h2 id="titel"></h2>
 <div class="row"><button id="zur">◀ Zurück</button><button id="vor">Weiter ▶</button></div>
 <div class="row"><button class="haupt" id="laden">Video herunterladen</button></div>
+<div id="warte" hidden><p><span class="rad" aria-hidden="true"></span><span id="wartetext" role="status"></span></p><div class="balken" id="balken" role="progressbar" aria-label="Fortschritt" aria-valuemin="0" aria-valuemax="100"><i></i></div></div>
 <div class="row"><button id="hoch" aria-pressed="false" disabled>Als hochgeladen markieren</button></div>
 <pre id="text"></pre>
 <div class="row"><button id="kopie">Bildunterschrift kopieren</button></div>
@@ -66,7 +78,7 @@ V.forEach((x,i)=>{const b=document.createElement('button');if(x.bild)b.style.bac
  b.setAttribute('aria-label','Video '+name(x));b.onclick=()=>{if(wahl){const n=V[i].nr;if(!V[i].url)return;A.has(n)?A.delete(n):A.add(n);return male()}zeig(i);scrollTo({top:0,behavior:'smooth'})};$('liste').append(b)});
 // Markierung „hochgeladen“: je Video ein Eintrag online/v<nr> im Speicher der Seite, gilt auf allen Geräten.
 // Die Auswahl (A) gilt nur, solange die Seite offen ist.
-const H=new Set(), laeuft=new Set(), A=new Set(); let db=null, bereit=false, weg=false, wahl=false, laedt=false, stopp=false;
+const H=new Set(), laeuft=new Set(), A=new Set(); let db=null, bereit=false, weg=false, wahl=false, laedt=false, einzel=false, stopp=false;
 const FEHLT='Die Markierungen sind gerade nicht erreichbar. Öffne die Seite auf claude.ai.';
 function male(){V.forEach((x,i)=>{const b=$('liste').children[i],h=H.has(x.nr),g=wahl&&A.has(x.nr);b.classList.toggle('hoch',h);
   b.classList.toggle('wahl',g);b.classList.toggle('an',!wahl&&i===k);wahl?b.setAttribute('aria-pressed',g):b.removeAttribute('aria-pressed');
@@ -74,8 +86,8 @@ function male(){V.forEach((x,i)=>{const b=$('liste').children[i],h=H.has(x.nr),g
  const h=H.has(V[k].nr);$('hoch').textContent=h?'✓ Hochgeladen (zum Entfernen tippen)':'Als hochgeladen markieren';$('hoch').setAttribute('aria-pressed',h);
  $('hoch').disabled=!bereit;$('mehr').textContent=wahl?'Fertig':'Auswählen';$('mehr').setAttribute('aria-pressed',wahl);$('auswahl').hidden=!wahl;
  $('zip').textContent='Als ZIP laden ('+A.size+')';$('einzeln').textContent='Einzeln laden ('+A.size+')';
- $('zip').disabled=$('einzeln').disabled=!A.size||laedt;$('an').disabled=$('ab').disabled=!A.size||!bereit;
- $('alle').disabled=laedt;$('laden').disabled=!V[k].url||laedt;$('stopp').hidden=!laedt;
+ $('zip').disabled=$('einzeln').disabled=!A.size||laedt||einzel;$('an').disabled=$('ab').disabled=!A.size||!bereit;
+ $('alle').disabled=laedt||einzel;$('laden').disabled=!V[k].url||laedt||einzel;$('stopp').hidden=!laedt;
  const n=V.filter(x=>H.has(x.nr)).length;$('hilfe').textContent=(wahl?'Tippe unten auf die Videos. '+A.size+' ausgewählt. ':'')+(bereit?n+' von '+V.length+' hochgeladen':weg?FEHLT:'')}
 async function markiere(x,an){if(!bereit||laeuft.has(x.nr)||H.has(x.nr)===an)return true;laeuft.add(x.nr);an?H.add(x.nr):H.delete(x.nr);male();
  try{const d=db.doc('online/v'+x.nr);an?await d.set({nr:x.nr,seit:Date.now()}):await d.delete();return true}
@@ -105,27 +117,37 @@ async function packe(dateien){const teile=[],verz=[];let pos=0,lang=0;const t=ne
   verz.push(felder([[4,0x02014b50],[2,20],...gleich,[2,0],[2,0],[2,0],[4,0],[4,pos]]),n);
   pos+=30+n.length+blob.size;lang+=46+n.length}
  return new Blob([...teile,...verz,felder([[4,0x06054b50],[2,0],[2,0],[2,dateien.length],[2,dateien.length],[4,lang],[4,pos],[2,0]])])}
-async function hole(x){const r=await fetch(x.url);if(!r.ok)throw new Error('Video '+x.nr+': Fehler '+r.status);return r.blob()}
+// Warte-Anzeige: steht unter dem angetippten Knopf, anteil 0 bis 1
+function warte(text,anteil){const p=Math.round(Math.min(1,anteil)*100),w=$('warte'),neu=w.hidden;w.hidden=false;$('wartetext').textContent=text;
+ $('balken').style.setProperty('--p',p+'%');$('balken').setAttribute('aria-valuenow',p);if(neu)w.scrollIntoView({block:'nearest',behavior:'smooth'})}
+// lädt ein Video und meldet den Fortschritt, soweit der Server die Größe nennt
+async function hole(x,melde){const r=await fetch(x.url);if(!r.ok)throw new Error('Video '+x.nr+': Fehler '+r.status);
+ const ganz=+r.headers.get('content-length');if(!ganz||!r.body)return r.blob();
+ const teile=[],l=r.body.getReader();for(let n=0;;){const{done,value}=await l.read();if(done)break;teile.push(value);n+=value.length;melde(Math.min(1,n/ganz))}
+ return new Blob(teile,{type:r.headers.get('content-type')||'video/mp4'})}
 async function sichere(d,filename,data){for(let v=0;;v++){try{return await d.save({filename,data})}
  catch(e){if(e?.code!=='rate_limited'||v>=5)throw e;await new Promise(f=>setTimeout(f,4000))}}}
-async function sammel(nummern,alsZip){const xs=V.filter(x=>x.url&&nummern.has(x.nr)),s=$('ladestand');if(!xs.length||laedt)return;
+async function sammel(nummern,alsZip,unter){const xs=V.filter(x=>x.url&&nummern.has(x.nr)),s=$('ladestand');if(!xs.length||laedt||einzel)return;
  const d=await dl;if(!d){s.textContent='Herunterladen geht hier nicht. Öffne die Seite auf claude.ai.';return}
  laedt=true;stopp=false;male();let fertig=0,i=0,paket=[],groesse=0,nr=1;
- const raus=async()=>{s.textContent='Packe Paket '+nr+' … Bitte das Speichern bestätigen.';
+ unter.after($('warte'));warte('Wird geladen … 0 %',0);
+ const raus=async()=>{s.textContent='Packe Paket '+nr+' … Bitte das Speichern bestätigen.';warte('Paket '+nr+' wird gepackt. Bitte warten …',i/xs.length);
   const texte=paket.map(p=>p.x.datei+'\n\n'+p.x.text).join('\n\n----------\n\n');
-  await sichere(d,'Eigentlich Paket '+nr+' ('+paket.length+' Videos).zip',await packe([...paket.map(p=>[p.x.datei,p.b]),['Bildunterschriften Paket '+nr+'.txt',new Blob([texte])]]));
+  const zip=await packe([...paket.map(p=>[p.x.datei,p.b]),['Bildunterschriften Paket '+nr+'.txt',new Blob([texte])]]);
+  warte('Bitte das Speichern bestätigen …',i/xs.length);await sichere(d,'Eigentlich Paket '+nr+' ('+paket.length+' Videos).zip',zip);
   fertig+=paket.length;paket=[];groesse=0;nr++};
  try{for(const x of xs){if(stopp)break;s.textContent='Lade Video '+(++i)+' von '+xs.length+(alsZip?' (Paket '+nr+')':'')+' …';
-   const b=await hole(x);if(stopp)break;
-   if(!alsZip){await sichere(d,x.datei,b);fertig++;continue}
+   const zeigen=f=>{const a=(i-1+f)/xs.length;warte('Video '+i+' von '+xs.length+' wird geladen … '+Math.round(a*100)+' %',a)};zeigen(0);
+   const b=await hole(x,zeigen);if(stopp)break;
+   if(!alsZip){warte('Bitte das Speichern bestätigen …',i/xs.length);await sichere(d,x.datei,b);fertig++;continue}
    if(paket.length&&groesse+b.size>GRENZE)await raus();
    paket.push({x,b});groesse+=b.size}
   if(paket.length&&!stopp)await raus();
   s.textContent=(stopp?'Abgebrochen. ':'')+fertig+' von '+xs.length+' Videos gespeichert.'}
  catch(e){s.textContent=(e?.code==='declined'?'Abgebrochen. ':'Nicht gespeichert: '+(e?.message||e?.code||e)+'. ')+fertig+' von '+xs.length+' gespeichert.'}
- finally{laedt=false;male()}}
-$('zip').onclick=()=>sammel(new Set(A),true);$('einzeln').onclick=()=>sammel(new Set(A),false);
-$('alle').onclick=()=>sammel(new Set(V.map(x=>x.nr)),true);$('stopp').onclick=()=>{stopp=true;$('ladestand').textContent='Wird abgebrochen …'};
+ finally{laedt=false;$('warte').hidden=true;male()}}
+$('zip').onclick=()=>sammel(new Set(A),true,$('auswahl'));$('einzeln').onclick=()=>sammel(new Set(A),false,$('auswahl'));
+$('alle').onclick=()=>sammel(new Set(V.map(x=>x.nr)),true,$('alle').parentNode);$('stopp').onclick=()=>{stopp=true;$('ladestand').textContent='Wird abgebrochen …'};
 function zeig(i){k=Math.max(0,Math.min(V.length-1,i));const x=V[k],v=$('v');v.pause();
  v.style.display=x.url?'block':'none';$('leer').style.display=x.url?'none':'grid';
  if(x.url){v.poster=x.bild||'';v.src=x.url}else v.removeAttribute('src');
@@ -137,11 +159,13 @@ $('zur').onclick=()=>zeig(k-1);$('vor').onclick=()=>zeig(k+1);
 addEventListener('keydown',e=>{if(e.target.tagName==='VIDEO')return;if(e.key==='ArrowLeft')zeig(k-1);if(e.key==='ArrowRight')zeig(k+1)});
 $('kopie').onclick=async()=>{try{await navigator.clipboard.writeText(V[k].text);$('status').textContent='Kopiert.'}
  catch{getSelection().selectAllChildren($('text'));$('status').textContent='Bitte den markierten Text von Hand kopieren.'}};
-$('laden').onclick=async()=>{const x=V[k],s=$('status');s.textContent='Wird geladen …';
+$('laden').onclick=async()=>{const x=V[k],s=$('status');if(laedt||einzel)return;einzel=true;male();s.textContent='';
+ $('laden').parentNode.after($('warte'));warte('Video wird geladen …',0);
  try{const d=await dl;if(!d){s.textContent='Herunterladen geht hier nicht. Öffne die Seite auf claude.ai.';return}
-  const r=await fetch(x.url);if(!r.ok)throw new Error('Fehler '+r.status);
-  await d.save({filename:x.datei,data:await r.blob()});s.textContent='Gespeichert.'}
- catch(e){s.textContent='Nicht gespeichert: '+(e?.message||e?.code||e)}};
+  const data=await hole(x,f=>warte('Video wird geladen … '+Math.round(f*100)+' %',f));
+  warte('Bitte das Speichern bestätigen …',1);await d.save({filename:x.datei,data});s.textContent='Gespeichert.'}
+ catch(e){s.textContent='Nicht gespeichert: '+(e?.message||e?.code||e)}
+ finally{einzel=false;$('warte').hidden=true;male()}};
 let start=0;try{const n=+localStorage.getItem('nr2');const i=V.findIndex(x=>x.nr===n);if(i>0)start=i}catch{}
 zeig(start);speicher();
 })();
