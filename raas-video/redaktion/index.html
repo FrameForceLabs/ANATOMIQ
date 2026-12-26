@@ -917,7 +917,17 @@ function zipBlob(D) {
   const v = new DataView(new ArrayBuffer(22)); v.setUint32(0, 0x06054b50, true); v.setUint16(8, D.length, true); v.setUint16(10, D.length, true); v.setUint32(12, el, true); v.setUint32(16, pos, true);
   return new Blob([...teile, ...ende, v.buffer], { type: 'application/zip' });
 }
-const dateiName = f => 'datenblatt-' + (f.nr ? 'folge' + String(f.nr).padStart(2, '0') + '-' : '') + (f.en ? 'en-' : '') + f.titel.toLowerCase().replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/ß/g, 'ss').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 40).replace(/-$/, '') + '.mp4';
+// Dateiname beim Speichern: Nummer-Thema, zum Beispiel 25-kreatin.mp4
+const KURZ = { 'p-raas': 'raas-blutdruck', 'p-anabolika': 'anabolika', 'p-mitochondrien': 'mitochondrien', 'p-blutwerte': 'blutwerte-fette', 'p-leber': 'blutwerte-leber', 'p-niere': 'blutwerte-niere', 'umxt82zpy': 'schilddruese',
+  'n20261218-0236-01': 'sarms-leber', 'n20261218-0110-02': 'testosteron-nach-anabolika', 'n20261218-0110-06': 'abnehmspritze-krafttraining', 'n20261219-0236-06': 'melatonin-herz', 'n20261218-0236-02': 'gynaekomastie', 'n20261218-0236-03': 'ck-wert',
+  'n20261218-0236-04': 'lipoprotein-a', 'n20261218-0236-05': 'muskelkater', 'n20261218-0236-09': 'ashwagandha', 'n20261218-0236-10': 'eisbad', 'n20261218-0110-01': 'anabolika-herz', 'n20261218-0110-04': 'abnehmspritze-sehverlust',
+  'n20261218-0110-07': 'alkohol-training', 'n20261218-0110-09': 'ferritin', 'n20261218-0236-07': 'ibuprofen', 'n20261218-0110-05': 'finasterid', 'n20261218-0110-10': 'immunsystem', 'n20261218-0110-08': 'kreatin' };
+const FUELL = /^(gegen|ueber|ohne|vor|als|hilft|against|der|die|das|den|dem|des|dein|deine|deinen|deiner|ein|eine|einen|und|oder|fuer|fuers|mit|im|in|am|an|auf|bei|beim|zu|zum|zur|von|vom|nach|wie|was|warum|the|a|an|your|and|or|for|with|to|of|on|how|why|what|is|does|do|it)$/;
+function dateiName(f) {
+  const basis = f.id.replace(/-en$/, ''), nr = f.nr || (S.vids.has(basis + '-en') ? film(basis + '-en').nr : 0);
+  const w = String(thema(basis).titel || f.titel).split(/[:?!–]/)[0].toLowerCase().replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/ß/g, 'ss').split(/[^a-z0-9]+/).filter(x => x && !FUELL.test(x));   // neue Videos: die ersten Wörter des Themas
+  return (nr ? String(nr).padStart(2, '0') + '-' : '') + (KURZ[basis] || w.slice(0, 2).join('-') || 'video') + (f.en ? '' : '-deutsch') + '.mp4';
+}
 const saveVideo = id => saveVideos([id], false);
 async function saveVideos(ids, alsZip) {
   if (S.dlBusy) { $('#lk').className = 'lk nein'; return; }           // es läuft schon ein Download: Karte wackelt kurz
