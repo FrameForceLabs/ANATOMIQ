@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Redaktion</title>
-<meta name="claude:search" content="Redaktionsseite des Videokanals Datenblatt Körper mit drei Bereichen: fertige Hochformat-Videos zum Durchscrollen wie in einer Kurzvideo-App, mit Herunterladen und Beschreibung; Themenliste zum Bestätigen; Ablauf, in dem man den Redakteur-Agenten startet und seine sieben Schritte verfolgt. Dunkle Seite mit einer Eule als Figur. Auch: Themen-Board, Content-Pipeline, Videoproduktion.">
+<meta name="claude:search" content="Redaktionsseite des Videokanals Datenblatt Körper mit drei Bereichen: fertige Hochformat-Videos zum Durchscrollen wie in einer Kurzvideo-App, mit Beschreibung und einer Übersicht, in der man mehrere auswählt, zusammen herunterlädt oder als hochgeladen markiert; Themenliste zum Bestätigen; Ablauf, in dem man den Redakteur-Agenten startet und seine sieben Schritte verfolgt. Dunkle Seite mit einer Eule als Figur. Auch: Themen-Board, Content-Pipeline, Videoproduktion.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&family=Nunito:wght@500;700;800;900&display=swap" rel="stylesheet">
@@ -94,7 +94,18 @@ h2.t{font:900 clamp(28px,3.6vw,38px)/1.08 var(--fn)}
 }
 .alle{position:absolute;right:max(14px,1.6vw);top:14px;z-index:4}
 .wand{height:100%;overflow-y:auto;padding:18px max(16px,3vw) 60px}
-.wand h2{margin:4px 170px 18px 0}
+.wk{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin:4px 170px 18px 0}
+.wk p{color:var(--mute);font-weight:700}
+#wkopf.fest{position:sticky;top:6px;z-index:3}
+.wbar{display:grid;gap:10px;margin:-6px -8px 16px;padding:12px;background:var(--pan);border:1px solid var(--line);border-radius:18px;box-shadow:0 10px 30px rgba(0,0,0,.45)}
+.wbar .row{align-items:center}.wbar b{font-size:18px;font-weight:900}.wbar .mbs{color:var(--mute);font-weight:700;margin-right:auto;font-variant-numeric:tabular-nums}
+.wg .im i{position:absolute;right:8px;top:8px;width:34px;height:34px;border-radius:50%;border:3px solid #fff;background:rgba(15,16,20,.55);display:none;place-items:center;color:transparent}
+.wg .im i svg{width:20px;height:20px}
+.wg.waehlt .im i{display:grid}
+.wg.waehlt button:not(.gew) img{opacity:.6}
+.wg button.gew .im{box-shadow:0 0 0 4px var(--gold)}.wg button.gew .im i{background:var(--gold);border-color:var(--gold);color:#1a1504}
+.wg .im em{position:absolute;left:8px;top:8px;display:none}.wg button.up .im em{display:inline-flex}
+.up-m{align-items:center;gap:4px;background:var(--green);color:#06150c;border-radius:9px;padding:2px 9px 2px 6px;font-size:13px;font-weight:800;font-style:normal;line-height:1.4;display:inline-flex}.up-m svg{width:14px;height:14px;flex:none}
 .wg{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(46%,176px),1fr));gap:18px 14px;max-width:1240px}
 .wg button{background:none;border:0;padding:0;text-align:left;font-weight:800;line-height:1.3;display:grid;gap:7px;align-content:start}
 .wg .im{position:relative;aspect-ratio:9/16;border-radius:14px;overflow:hidden;background:#2b303a}
@@ -219,9 +230,9 @@ textarea{min-height:76px;resize:vertical;line-height:1.4}
 .lkz{font:900 32px/1 var(--fn);font-variant-numeric:tabular-nums;color:var(--gold)}
 .lkl{height:10px;border-radius:5px;background:var(--pan2);overflow:hidden}
 .lkl span{display:block;height:100%;width:var(--p,0%);border-radius:5px;background:var(--gold);transition:width .3s linear}
-.lk[data-k=offen] .lkl span{width:35%;animation:lkhin 1.3s ease-in-out infinite alternate}@keyframes lkhin{to{transform:translateX(186%)}}
+.lk[data-k=offen] .lkl span,.lk[data-k=pause] .lkl span{width:35%;animation:lkhin 1.3s ease-in-out infinite alternate}@keyframes lkhin{to{transform:translateX(186%)}}
 .lkt .b{justify-self:start;margin-top:2px}
-.lk[data-k=frage] .lkb u,.lk[data-k=ok] .lkb u,.lk[data-k=frage] hr,.lk[data-k=ok] hr,.lk[data-k=frage] .lkl,.lk[data-k=ok] .lkl,.lk[data-k=frage] .b,.lk[data-k=ok] .b,.lk[data-k=ok] .lkz{display:none}
+.lk[data-k=frage] .lkb u,.lk[data-k=ok] .lkb u,.lk[data-k=frage] hr,.lk[data-k=ok] hr,.lk[data-k=frage] .lkl,.lk[data-k=ok] .lkl,.lk[data-k=frage] .b,.lk[data-k=ok] .b,.lk[data-k=ok] .lkz,.lk[data-k=frage] .lkz{display:none}
 .lk[data-k=frage] .lkb i,.lk[data-k=ok] .lkb i{display:grid}
 .lk[data-k=frage] .lkb i svg{background:var(--gold);color:#1a1504;animation:lkhopp .8s ease-in-out infinite alternate}@keyframes lkhopp{from{transform:translateY(-7px)}to{transform:translateY(7px)}}
 .lk[data-k=ok] .lkb i svg{background:var(--green);color:#06150c;animation:lkpop .45s cubic-bezier(.2,1.8,.4,1)}@keyframes lkpop{from{transform:scale(0)}}
@@ -259,7 +270,7 @@ nav button[aria-current=page]{background:none;color:var(--gold)}nav button[aria-
 .ac .b svg{width:22px;height:22px}.lg{display:none}
 .pos{display:none}
 .alle{top:10px;right:10px;background:rgba(15,16,20,.72);border:0}
-.wand h2{margin-right:140px;font-size:24px}
+.wk{margin-right:140px}.wk h2{font-size:24px}.wbar{padding:8px 10px;gap:8px}.wbar .row{flex-wrap:nowrap;gap:6px}.wbar .b{padding:0 11px;font-size:14px;gap:6px;white-space:nowrap}.wbar b{font-size:16px;margin-right:auto;white-space:nowrap}.wbar .mbs{display:none}.wbar .row+.row .b{flex:1 1 auto}
 .card{grid-template-columns:minmax(0,1fr)}.card .row .b:first-child{flex:1}
 .lauf{grid-template-columns:78px minmax(0,1fr)}.ag .fig{width:78px;height:86px}.sub,.lauf .row{grid-column:1/-1}
 .steps{grid-template-columns:minmax(0,1fr);gap:4px}.steps button{grid-template-columns:34px 1fr;justify-items:start;align-items:center;gap:12px;font-size:16px;padding:5px 0;text-align:left}.steps b{width:34px;height:34px;font-size:14px}
@@ -433,7 +444,8 @@ const stepNr = s => { const i = STEPS.findIndex(x => x.id === s); return i >= 0 
 
 // ---------- Zustand ----------
 const S = { db: null, dl: null, tA: new Map(), tB: new Map(), prod: new Map(), rec: new Map(), skr: new Map(), vids: new Map(), ag: null, ctl: new Map(), runs: [],
-  tab: '', q: '', view: '', pick: '', film: '', gewaehlt: false, wand: false, zieht: false, panel: null, live: 'verbinde', wunsch: {}, notiz: {}, neu: { titel: '', hook: '', kat: 'Eigenes Thema', notiz: '' }, dos: new Map(), txt: new Map(), pr: new Map(), busyFire: false, dlBusy: false };
+  tab: '', q: '', view: '', pick: '', film: '', gewaehlt: false, wand: false, zieht: false, panel: null, live: 'verbinde', wunsch: {}, notiz: {}, neu: { titel: '', hook: '', kat: 'Eigenes Thema', notiz: '' }, dos: new Map(), txt: new Map(), pr: new Map(), busyFire: false, dlBusy: false, wahl: null, up: new Map(), upNeu: new Map() };
+const hoch = id => S.upNeu.has(id) ? S.upNeu.get(id) : S.up.has(id);   // hochgeladen? upNeu: gerade geändert, noch nicht gespeichert
 const themen = () => { const m = new Map(S.tA); for (const [k, v] of S.tB) m.set(k, v); return m; };
 const thema = id => themen().get(id) || {};
 const prodOf = id => S.prod.get(id) || null;
@@ -551,10 +563,10 @@ function renderFeed() {
   if (key === feedKey || (feedKey && !V.paused)) return;         // laufendes Video nicht stören
   feedKey = key; FL = F; V.remove(); V.removeAttribute('src');
   $('#feed').innerHTML = F.map(f => `<article class="sl" data-id="${esc(f.id)}"><div class="bx">${bild(f)}<button type="button" class="tap" data-f="play" aria-label="Abspielen oder anhalten"><i>${ICON.play}</i></button><div class="ctl"><button type="button" data-f="ton" aria-label="Ton an oder aus"></button><input type="range" min="0" max="1000" value="0" aria-label="Stelle im Video"><span class="zt0">0:00 / ${zeit(f.dauer)}</span></div></div>
-<div class="inf"><p class="fo"><span class="nr">${esc(folge(f))}</span><span>${zeit(f.dauer)}</span>${f.kat ? `<span class="kt">${esc(txt(f.kat, 24))}</span>` : ''}${neuFilm(f) ? '<span class="nw">Neu</span>' : ''}</p><h2>${esc(f.titel)}</h2>${f.hook ? `<p class="hk">${esc(txt(f.hook, 200))}</p>` : ''}${f.desc ? `<p class="ds">${esc(txt(f.desc, 700))}</p>` : ''}
+<div class="inf"><p class="fo"><span class="nr">${esc(folge(f))}</span><span>${zeit(f.dauer)}</span>${f.kat ? `<span class="kt">${esc(txt(f.kat, 24))}</span>` : ''}${neuFilm(f) ? '<span class="nw">Neu</span>' : ''}<span class="up-m"${hoch(f.id) ? '' : ' hidden'}>${ICON.ok}Hochgeladen</span></p><h2>${esc(f.titel)}</h2>${f.hook ? `<p class="hk">${esc(txt(f.hook, 200))}</p>` : ''}${f.desc ? `<p class="ds">${esc(txt(f.desc, 700))}</p>` : ''}
 <div class="ac">${S.dl && f.voll ? `<button type="button" class="b gold" data-f="laden">${ICON.dl}<span class="lg">Herunterladen</span><span class="sh">Laden</span></button>` : ''}${f.desc ? `<button type="button" class="b" data-f="desc">${ICON.copy}<span class="lg">Text kopieren</span><span class="sh">Text</span></button>` : ''}<button type="button" class="b" data-f="mehr">${ICON.doc}<span>Details</span></button></div></div></article>`).join('');
   $('#rail').innerHTML = F.map(f => `<button type="button" data-id="${esc(f.id)}">${bild(f) || '<u></u>'}<span><small>${esc(folge(f))}</small><span>${esc(f.titel)}</span></span></button>`).join('');
-  $('#wand').innerHTML = `<h2 class="t">Alle Videos</h2><div class="wg">${F.map(f => `<button type="button" data-id="${esc(f.id)}"><span class="im">${bild(f)}<b>${zeit(f.dauer)}</b></span><span><small>${esc(folge(f))}${neuFilm(f) ? ' · Neu' : ''}</small>${esc(f.titel)}</span></button>`).join('')}</div>`;
+  wandKacheln(); wandStand();
   if (!S.gewaehlt || !F.some(f => f.id === S.film)) S.film = (F[0] || {}).id;
   sprung(S.film, true); zeigFilm(S.film);
   for (const x of $('#feed').children) sicht.observe(x);
@@ -586,7 +598,36 @@ V.addEventListener('waiting', () => vbx().classList.add('wait'));
 V.addEventListener('pause', () => { vbx().classList.remove('play', 'wait'); });
 V.addEventListener('timeupdate', () => { const b = V.parentNode, d = V.duration; if (!b || !(d > 0)) return; const r = $('input', b); if (!S.zieht) r.value = V.currentTime / d * 1000; $('.zt0', b).textContent = zeit(V.currentTime) + ' / ' + zeit(d); });
 function halt() { V.pause(); spielt = false; }
-function wand(an) { S.wand = an; $('#wand').hidden = !an; for (const x of ['#feed', '#pos', '#rail']) $(x).hidden = an; $('#v-videos').classList.toggle('feedan', !an); $('#alle').innerHTML = an ? ICON.play + 'Einzeln ansehen' : ICON.wand + 'Alle Videos'; if (an) halt(); else { sprung(S.film, true); renderFeed(); } }
+function wandKacheln() {
+  $('#wand').innerHTML = `<div id="wkopf"></div><div class="wg" id="wg">${FL.map(f => `<button type="button" data-id="${esc(f.id)}"><span class="im">${bild(f)}<b>${zeit(f.dauer)}</b><em class="up-m">${ICON.ok}Hochgeladen</em><i>${ICON.ok}</i></span><span><small>${esc(folge(f))}${neuFilm(f) ? ' · Neu' : ''}</small>${esc(f.titel)}</span></button>`).join('')}</div>`;
+}
+function wandStand() {                                             // nur Kopfzeile und Markierungen, die Kacheln bleiben stehen
+  const w = S.wahl, n = FL.filter(f => hoch(f.id)).length; if (!$('#wkopf')) return;
+  if (w) for (const id of [...w]) if (!FL.some(f => f.id === id)) w.delete(id);
+  const G = w ? FL.filter(f => w.has(f.id)) : [], alleUp = G.length > 0 && G.every(f => hoch(f.id)), mb = Math.round(G.reduce((x, f) => x + f.mb, 0)), aus = G.length ? '' : ' disabled';
+  const fok = document.activeElement && document.activeElement.closest('#wkopf') ? document.activeElement.dataset.w : '';
+  $('#wkopf').innerHTML = !w ? `<div class="wk"><h2 class="t">Alle Videos</h2><p>${n} von ${FL.length} hochgeladen</p><button type="button" class="b" data-w="an">${ICON.ok}Auswählen</button></div>`
+    : `<div class="wbar"><div class="row"><b role="status">${G.length}<span class="lg"> ausgewählt</span><span class="sh"> gewählt</span></b><span class="mbs">${mb ? mb + ' MB' : ''}</span><button type="button" class="b" data-w="alle">${G.length === FL.length ? 'Keine' : 'Alle'}</button><button type="button" class="b" data-w="offen"><span class="lg">Nicht hochgeladene</span><span class="sh">Offene</span></button><button type="button" class="b" data-w="aus">Fertig</button></div>
+<div class="row">${S.dl ? `<button type="button" class="b gold" data-w="zip"${aus}>${ICON.dl}<span class="lg">Herunterladen</span><span class="sh">Laden</span></button>${G.length > 1 ? `<button type="button" class="b" data-w="einzeln">Einzeln<span class="lg"> laden</span></button>` : ''}` : ''}${S.db ? `<button type="button" class="b${alleUp ? '' : ' ok'}" data-w="up"${aus}>${alleUp ? ICON.back + '<span class="lg">Markierung entfernen</span><span class="sh">Entfernen</span>' : ICON.ok + '<span class="lg">Als hochgeladen markieren</span><span class="sh">Hochgeladen</span>'}</button>` : ''}</div></div>`;
+  if (fok) { const b = $(`#wkopf [data-w="${fok}"]`); if (b) b.focus({ preventScroll: true }); }
+  $('#wg').classList.toggle('waehlt', !!w); $('#wkopf').classList.toggle('fest', !!w); $('#alle').hidden = !!w;
+  for (const b of $('#wg').children) { const g = !!w && w.has(b.dataset.id); b.classList.toggle('gew', g); b.classList.toggle('up', hoch(b.dataset.id)); if (w) b.setAttribute('aria-pressed', g); else b.removeAttribute('aria-pressed'); }
+  for (const x of $('#feed').children) { const u = x.querySelector('.up-m'); if (u) u.hidden = !hoch(x.dataset.id); }
+}
+function wahl(an) { S.wahl = an ? new Set() : null; wandStand(); snap(); }
+async function markiere(ids, an, still) {                         // „hochgeladen“ setzen oder entfernen, je Video ein Eintrag
+  const neu = ids.filter(id => hoch(id) !== an && !S.upNeu.has(id)); if (!neu.length || !S.db) return;
+  const zeig = () => { wandStand(); if (S.panel && S.panel.kind === 'film') drawPanel(); };
+  for (const id of neu) S.upNeu.set(id, an); zeig(); let gut = [], err = null;
+  for (const id of neu) {
+    if (!err) try { const d = S.db.doc('hochgeladen/' + id); if (an) { const x = { am: now() }; await d.set(x); S.up.set(id, x); } else { await d.delete(); S.up.delete(id); } gut.push(id); } catch (e) { err = e; }
+    S.upNeu.delete(id);
+  }
+  zeig(); const v = k => k === 1 ? '1 Video' : k + ' Videos';
+  if (err) toast(`Konnte nicht alles speichern (${fehlerText(err)}).`);
+  else if (!still) toast(an ? v(gut.length) + ' als hochgeladen markiert' : 'Markierung bei ' + v(gut.length) + ' entfernt', () => markiere(gut, !an, true));
+}
+function wand(an) { if (!an && S.wahl) wahl(false); S.wand = an; $('#wand').hidden = !an; for (const x of ['#feed', '#pos', '#rail']) $(x).hidden = an; $('#v-videos').classList.toggle('feedan', !an); $('#alle').innerHTML = an ? ICON.play + 'Einzeln ansehen' : ICON.wand + 'Alle Videos'; if (an) halt(); else { sprung(S.film, true); renderFeed(); } }
 
 // ---------- Themen ----------
 const TABS = { neu: 'Vorschläge', offen: 'Ausgewählt', weg: 'Verborgen' };
@@ -704,9 +745,9 @@ function filmHTML(id) {
   const f = film(id), z = f.pruef, ok = z && z.urteil === 'bestanden';
   const F = arr(z && z.fehlerliste, 12).map(x => ({ w: x.wo || x.bereich, x: x.was })), W = arr(z && z.hinweise, 10).filter(Boolean);
   const qs = f.quellen.map((s, j) => { const h = https(s.u); return `<li><span class="nr">${j + 1}</span><span>${h ? `<a href="${esc(h)}" target="_blank" rel="noopener">${esc(txt(s.t || h, 220))}</a>` : esc(txt(s.t, 220))}</span></li>`; }).join('');
-  const rows = [['Dauer', zeit(f.dauer) + ' min'], ['Größe', f.mb ? String(f.mb).replace('.', ',') + ' MB' : ''], ['Fertig', ARCH[id] ? f.datum.slice(0, 10).split('-').reverse().join('.') : when(f.datum)], ['Prüfung', z ? (ok ? 'bestanden' : 'mit offenen Punkten') : ''], ['Dein Song', f.musik && f.musik.titel ? `${txt(f.musik.titel, 80)}: ab ${songZeit(f.musik.start)} starten, genau mit dem Videobeginn. Er ist noch nicht im Video.` : '']].filter(r => r[1]);
+  const rows = [['Dauer', zeit(f.dauer) + ' min'], ['Größe', f.mb ? String(f.mb).replace('.', ',') + ' MB' : ''], ['Fertig', ARCH[id] ? f.datum.slice(0, 10).split('-').reverse().join('.') : when(f.datum)], ['Hochgeladen', hoch(id) ? 'ja' + ((S.up.get(id) || {}).am ? ', ' + when(S.up.get(id).am) : '') : 'noch nicht'], ['Prüfung', z ? (ok ? 'bestanden' : 'mit offenen Punkten') : ''], ['Dein Song', f.musik && f.musik.titel ? `${txt(f.musik.titel, 80)}: ab ${songZeit(f.musik.start)} starten, genau mit dem Videobeginn. Er ist noch nicht im Video.` : '']].filter(r => r[1]);
   return `<p class="fo"><span class="nr">${esc(folge(f))}</span></p><h2 id="pnH">${esc(f.titel)}</h2>
-<div class="row" style="margin-top:14px">${f.voll && S.dl ? `<button class="b gold" type="button" data-p="laden">${ICON.dl}Herunterladen</button>` : ''}${dosInfo(id) ? `<button class="b" type="button" data-p="dossier">${ICON.doc}Recherche</button>` : ''}${txtInfo(id) ? `<button class="b" type="button" data-p="text">${ICON.mic}Sprechertext</button>` : ''}${ARCH[id] ? '' : `<button class="b" type="button" data-p="machen">${ICON.redo}Neu machen</button>`}</div>
+<div class="row" style="margin-top:14px">${f.voll && S.dl ? `<button class="b gold" type="button" data-p="laden">${ICON.dl}Herunterladen</button>` : ''}${dosInfo(id) ? `<button class="b" type="button" data-p="dossier">${ICON.doc}Recherche</button>` : ''}${txtInfo(id) ? `<button class="b" type="button" data-p="text">${ICON.mic}Sprechertext</button>` : ''}${ARCH[id] ? '' : `<button class="b" type="button" data-p="machen">${ICON.redo}Neu machen</button>`}${S.db ? `<button class="b" type="button" data-p="up">${hoch(id) ? ICON.back + 'Markierung entfernen' : ICON.ok + 'Als hochgeladen markieren'}</button>` : ''}</div>
 <dl>${rows.map(([a, b]) => `<dt>${a}</dt><dd>${esc(b)}</dd>`).join('')}</dl>
 ${z && z.zusammenfassung ? `<p class="hint" style="margin-top:10px">${esc(txt(z.zusammenfassung, 500))}</p>` : ''}${F.length ? `<ul class="pl">${F.map(x => `<li>${x.w ? `<b>${esc(txt(x.w, 40))}</b> ` : ''}${esc(txt(x.x, 260))}</li>`).join('')}</ul>` : ''}${W.length ? `<details><summary>${W.length} ${W.length === 1 ? 'Hinweis' : 'Hinweise'}</summary><ul class="pl">${W.map(w => `<li>${esc(txt(w, 220))}</li>`).join('')}</ul></details>` : ''}
 ${f.desc ? `<h3>Text zum Hochladen</h3><p>${esc(txt(f.desc, 900))}</p><div class="tg">${f.tags.map(x => `<span>#${esc(String(x).replace(/^#/, ''))}</span>`).join('')}</div><div class="row" style="margin-top:12px"><button class="b" type="button" data-p="cp-kanal">${ICON.copy}Kopieren</button></div>` : ''}
@@ -837,10 +878,11 @@ async function videoMachen(id) {
 
 // Video speichern: nur über die Fähigkeit „downloads“ (ein normaler Download-Link tut im Artefakt nichts)
 const LK = { ab: null, t: 0,
-  auf(f) {
+  auf(f, i = 0, n = 1) {                                           // i/n: das wievielte von wie vielen
     clearTimeout(LK.t); clearTimeout(toastT); $('#toast').hidden = true; const k = $('#lk'), im = f.cover ? `<img src="${esc(f.cover)}" alt="">` : '';
-    $('#lkA').innerHTML = im; $('#lkB').innerHTML = im; $('#lkI').innerHTML = ''; k.style.setProperty('--p', '0%'); k.dataset.k = 'offen'; k.className = 'lk auf'; k.hidden = false;
-    $('#lkT').textContent = `${folge(f)} wird geladen`; $('#lkZ').textContent = ''; $('#lkP').textContent = 'Verbindung wird aufgebaut …'; $('#lkL').removeAttribute('aria-valuenow');
+    $('#lkA').innerHTML = im; $('#lkB').innerHTML = im; $('#lkI').innerHTML = '';
+    if (!i) { k.style.setProperty('--p', '0%'); k.dataset.k = 'offen'; k.className = 'lk auf'; k.hidden = false; $('#lkZ').textContent = ''; $('#lkP').textContent = 'Verbindung wird aufgebaut …'; $('#lkL').removeAttribute('aria-valuenow'); }
+    $('#lkT').textContent = n > 1 ? `Video ${i + 1} von ${n} wird geladen` : `${folge(f)} wird geladen`;
   },
   stand(got, ganz, sicher) {                                       // ganz = 0: Größe unbekannt, dann nur Megabyte zeigen
     const mb = n => (n / 1e6).toFixed(1).replace('.', ','), k = $('#lk');
@@ -848,40 +890,69 @@ const LK = { ab: null, t: 0,
     const p = Math.min(sicher ? 100 : 99, Math.round(got / ganz * 100)); k.dataset.k = 'laedt'; k.style.setProperty('--p', p + '%');
     $('#lkZ').textContent = p + ' %'; $('#lkP').textContent = `${mb(got)} von ${mb(Math.max(got, ganz))} MB`; $('#lkL').setAttribute('aria-valuenow', p);
   },
-  frage() {
+  pause() { $('#lk').dataset.k = 'pause'; $('#lkP').textContent = 'Kurze Pause, dann geht es weiter …'; },
+  frage(zusatz) {
     const k = $('#lk'); k.style.setProperty('--p', '100%'); k.dataset.k = 'frage'; $('#lkI').innerHTML = ICON.dl;
-    $('#lkT').textContent = 'Fertig geladen'; $('#lkZ').textContent = '100 %'; $('#lkP').textContent = 'Bestätige jetzt das Speichern.';
+    $('#lkT').textContent = 'Fertig geladen'; $('#lkP').textContent = 'Bestätige jetzt das Speichern.' + (zusatz ? ' ' + zusatz : '');
   },
-  ok() {
+  ok(n = 1, zip) {
     $('#lk').dataset.k = 'ok'; $('#lkI').innerHTML = '<svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
-    $('#lkT').textContent = 'Video gespeichert'; $('#lkP').textContent = 'Es liegt jetzt auf deinem Gerät.'; LK.t = setTimeout(LK.zu, 3500);
+    $('#lkT').textContent = n > 1 ? n + ' Videos gespeichert' : 'Video gespeichert'; $('#lkP').textContent = zip ? 'Tippe die ZIP-Datei in deinen Dateien an, dann entpackt sie sich.' : n > 1 ? 'Sie liegen jetzt auf deinem Gerät.' : 'Es liegt jetzt auf deinem Gerät.'; LK.t = setTimeout(LK.zu, zip ? 9000 : 3500);
   },
   zu() { clearTimeout(LK.t); $('#lk').hidden = true; }
 };
 $('#lkX').addEventListener('click', () => { if (LK.ab) LK.ab.abort(); });
 $('#lk').addEventListener('animationend', e => { if (e.target === e.currentTarget) e.currentTarget.className = 'lk'; });
-async function saveVideo(id) {
-  const f = film(id), u = f.voll;
+const CRC = new Uint32Array(256).map((_, i) => { for (let k = 0; k < 8; k++) i = i & 1 ? 0xEDB88320 ^ (i >>> 1) : i >>> 1; return i; });
+// ZIP ohne Kompression (Videos sind schon komprimiert): D = [{ name, blob, crc }]
+function zipBlob(D) {
+  const teile = [], ende = [], j = new Date(), dz = j.getHours() << 11 | j.getMinutes() << 5 | j.getSeconds() >> 1, dt = j.getFullYear() - 1980 << 9 | j.getMonth() + 1 << 5 | j.getDate(); let pos = 0, el = 0;
+  for (const d of D) {
+    const nm = new TextEncoder().encode(d.name), g = d.blob.size;
+    const kopf = (sig, mitte) => { const v = new DataView(new ArrayBuffer(mitte ? 46 : 30)); let o = 0; const w2 = x => { v.setUint16(o, x, true); o += 2; }, w4 = x => { v.setUint32(o, x, true); o += 4; };
+      w4(sig); if (mitte) w2(20); w2(20); w2(0x800); w2(0); w2(dz); w2(dt); w4(d.crc); w4(g); w4(g); w2(nm.length); w2(0); if (mitte) { w2(0); w2(0); w2(0); w4(0); w4(pos); } return v.buffer; };
+    ende.push(kopf(0x02014b50, true), nm); el += 46 + nm.length;
+    teile.push(kopf(0x04034b50, false), nm, d.blob); pos += 30 + nm.length + g;
+  }
+  const v = new DataView(new ArrayBuffer(22)); v.setUint32(0, 0x06054b50, true); v.setUint16(8, D.length, true); v.setUint16(10, D.length, true); v.setUint32(12, el, true); v.setUint32(16, pos, true);
+  return new Blob([...teile, ...ende, v.buffer], { type: 'application/zip' });
+}
+const dateiName = f => 'datenblatt-' + (f.nr ? 'folge' + String(f.nr).padStart(2, '0') + '-' : '') + (f.en ? 'en-' : '') + f.titel.toLowerCase().replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/ß/g, 'ss').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 40).replace(/-$/, '') + '.mp4';
+const saveVideo = id => saveVideos([id], false);
+async function saveVideos(ids, alsZip) {
   if (S.dlBusy) { $('#lk').className = 'lk nein'; return; }           // es läuft schon ein Download: Karte wackelt kurz
-  if (!S.dl || !u) return;
-  S.dlBusy = true; const ab = LK.ab = new AbortController();
+  const F = ids.map(film).filter(f => f.voll), n = F.length, zip = alsZip && n > 1, TEIL = 180e6; if (!S.dl || !n) return;
+  const G = []; let sum = 0;                                         // eine ZIP-Datei höchstens 180 MB, sonst wird es für Tablets zu viel
+  for (const f of F) { const g = f.mb * 1e6 || 25e6; if (!G.length || !zip || sum + g > TEIL) { G.push([]); sum = 0; } G[G.length - 1].push(f); sum += g; }
+  S.dlBusy = true; const ab = LK.ab = new AbortController(), stopp = () => { if (ab.signal.aborted) throw new DOMException('', 'AbortError'); };
+  let ganz = F.reduce((x, f) => x + (f.mb * 1e6 || (n > 1 ? 25e6 : 0)), 0), fertigB = 0, i = 0, gut = 0;
+  const lade = async f => {
+    const r = await fetch(f.voll, { signal: ab.signal }); if (!r.ok) throw new Error('http');
+    const len = +r.headers.get('Content-Length') || 0, plan = f.mb * 1e6 || (n > 1 ? 25e6 : 0), rd = r.body && r.body.getReader(); if (len) ganz += len - plan;
+    const parts = []; let got = 0, c = -1;
+    const nimm = x => { parts.push(x); got += x.length; if (zip) for (let k = 0; k < x.length; k++) c = CRC[(c ^ x[k]) & 255] ^ c >>> 8; LK.stand(fertigB + got, ganz, !!len && i === n - 1); };
+    if (rd) for (;;) { const { done, value } = await rd.read(); if (done) break; nimm(value); } else nimm(new Uint8Array(await r.arrayBuffer()));
+    if (!len) ganz += got - plan; fertigB += got; stopp();
+    return { name: dateiName(f), blob: new Blob(parts, { type: 'video/mp4' }), crc: ~c >>> 0 };
+  };
   try {
-    LK.auf(f);
-    const r = await fetch(u, { signal: ab.signal }); if (!r.ok) throw new Error('http');
-    const len = +r.headers.get('Content-Length') || 0, ganz = len || f.mb * 1e6, rd = r.body && r.body.getReader(); let blob;
-    if (rd) {
-      const parts = []; let got = 0;
-      for (;;) { const { done, value } = await rd.read(); if (done) break; parts.push(value); got += value.length; LK.stand(got, ganz, !!len); }
-      blob = new Blob(parts, { type: 'video/mp4' });
-    } else blob = await r.blob();
-    if (ab.signal.aborted) throw new DOMException('', 'AbortError');
-    LK.frage();
-    const name = 'datenblatt-' + (f.nr ? 'folge' + String(f.nr).padStart(2, '0') + '-' : '') + (f.en ? 'en-' : '') + f.titel.toLowerCase().replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/ß/g, 'ss').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 40) + '.mp4';
-    await S.dl.save({ filename: name, data: blob });
-    LK.ok();
+    for (let t = 0; t < G.length; t++) {
+      const D = []; for (const f of G[t]) { LK.auf(f, i, n); D.push(await lade(f)); i++; }
+      const nm = new Set(); for (const d of D) { let x = d.name, k = 2; while (nm.has(x)) x = d.name.replace(/\.mp4$/, `-${k++}.mp4`); nm.add(d.name = x); }
+      const datei = zip ? { filename: `datenblatt-${n}-videos${G.length > 1 ? `-teil-${t + 1}-von-${G.length}` : ''}.zip`, data: zipBlob(D) } : { filename: D[0].name, data: D[0].blob };
+      for (let v = 0; ; v++) {
+        LK.frage(G.length > 1 ? (zip ? `Teil ${t + 1} von ${G.length}.` : `Video ${t + 1} von ${G.length}.`) : '');
+        try { await S.dl.save(datei); break; } catch (e) {
+          if (!e || e.code !== 'rate_limited' || n < 2 || v > 11) throw e;    // zu viele Rückfragen in kurzer Zeit: warten, dann noch einmal
+          LK.pause(); await new Promise(r => { const w = setTimeout(r, 10000); ab.signal.addEventListener('abort', () => { clearTimeout(w); r(); }, { once: true }); }); stopp();
+        }
+      }
+      gut += D.length;
+    }
+    LK.ok(n, zip);
   } catch (e) {
-    const c = e && e.code; LK.zu();
-    toast(c === 'declined' || (e && e.name === 'AbortError') ? 'Download abgebrochen' : c === 'rate_limited' ? 'Es ist schon ein Download offen, bitte kurz warten.' : c === 'host_unavailable' ? 'Diese App kann keine Dateien speichern, bitte im Browser öffnen.' : 'Das Video konnte nicht geladen werden.');
+    const c = e && e.code, teil = gut ? ` ${gut} von ${n} Videos sind gespeichert.` : ''; LK.zu();
+    toast((c === 'declined' || (e && e.name === 'AbortError') ? 'Download abgebrochen.' : c === 'rate_limited' ? 'Es ist schon ein Download offen, bitte kurz warten.' : c === 'host_unavailable' ? 'Diese App kann keine Dateien speichern, bitte im Browser öffnen.' : c === 'too_large' ? 'Die Datei ist zu groß. Nimm „Einzeln laden“.' : n > 1 ? 'Ein Video konnte nicht geladen werden.' : 'Das Video konnte nicht geladen werden.') + teil);
   } finally { S.dlBusy = false; LK.ab = null; }
 }
 
@@ -932,7 +1003,21 @@ $('#feed').addEventListener('change', () => { S.zieht = false; });
 const blaettern = d => { const i = FL.findIndex(f => f.id === S.film) + d; if (FL[i]) sprung(FL[i].id); };
 $('#hoch').addEventListener('click', () => blaettern(-1)); $('#runter').addEventListener('click', () => blaettern(1));
 $('#rail').addEventListener('click', e => { const b = e.target.closest('[data-id]'); if (b) { sprung(b.dataset.id, true); zeigFilm(b.dataset.id); } });
-$('#wand').addEventListener('click', e => { const b = e.target.closest('[data-id]'); if (b) { S.film = b.dataset.id; S.gewaehlt = true; wand(false); zeigFilm(S.film); } });
+$('#wand').addEventListener('click', e => {
+  const k = e.target.closest('[data-w]'), w = S.wahl;
+  if (k) {
+    const a = k.dataset.w, ids = w ? FL.filter(f => w.has(f.id)).map(f => f.id) : [];
+    if (a === 'an') { wahl(true); $('#wkopf [data-w="alle"]').focus({ preventScroll: true }); }
+    else if (a === 'aus') { wahl(false); $('#wkopf [data-w="an"]').focus({ preventScroll: true }); }
+    else if (a === 'alle') { S.wahl = new Set(w.size === FL.length ? [] : FL.map(f => f.id)); wandStand(); snap(); }
+    else if (a === 'offen') { S.wahl = new Set(FL.filter(f => !hoch(f.id)).map(f => f.id)); wandStand(); snap(); }
+    else if (a === 'zip' || a === 'einzeln') saveVideos(ids, a === 'zip');
+    else if (a === 'up') markiere(ids, !ids.every(hoch));
+    return;
+  }
+  const b = e.target.closest('[data-id]');
+  if (b && w) { w.has(b.dataset.id) ? w.delete(b.dataset.id) : w.add(b.dataset.id); wandStand(); snap(); return; }
+  if (b) { S.film = b.dataset.id; S.gewaehlt = true; wand(false); zeigFilm(S.film); } });
 $('#alle').addEventListener('click', () => { wand(!S.wand); snap(); });
 document.addEventListener('keydown', e => {
   if (S.view !== 'videos' || S.wand || !$('#ov').hidden || e.ctrlKey || e.metaKey || e.altKey || /^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName)) return;
@@ -963,7 +1048,7 @@ document.addEventListener('input', e => {
   snap();
 });
 $('#ov').addEventListener('click', e => { if (e.target.id === 'ov') closePanel(); });
-document.addEventListener('keydown', e => { if (e.key === 'Escape' && !$('#ov').hidden) closePanel(); });
+document.addEventListener('keydown', e => { if (e.key !== 'Escape') return; if (!$('#ov').hidden) closePanel(); else if (S.wahl) wahl(false); });
 $('#pn').addEventListener('click', async e => {
   const b = e.target.closest('[data-p]'); if (!b) return;
   const p = b.dataset.p, id = S.panel && S.panel.id;
@@ -972,6 +1057,7 @@ $('#pn').addEventListener('click', async e => {
   if (p === 'reload') { const k = S.panel.kind; (k === 'dossier' ? S.dos : S.txt).delete(id); return drawPanel(); }
   if (p === 'dossier' || p === 'text') return openPanel(p, id);
   if (p === 'laden') return saveVideo(id);
+  if (p === 'up') return markiere([id], !hoch(id));
   if (p === 'machen') return zuStart(id);
   if (p === 'cp-hand') { const ok = await copyText(S.panel.id.text); return toast(ok ? 'Kopiert.' : 'Kopieren ging nicht. Markiere den Text von Hand.'); }
   if (p === 'cp-kanal') return kopiert(await copyText(kanalText(id)));
@@ -1013,7 +1099,7 @@ async function connect() {
   let db = null;
   try { db = await window.claude?.use?.('db'); } catch (e) { db = null; }
   if (!db) { setLive('offline'); $('#say').textContent = 'Die Daten sind in dieser Ansicht nicht erreichbar.'; $('#sub').textContent = 'Öffne die Seite angemeldet auf claude.ai.'; return; }
-  S.db = db; mcpReady();
+  S.db = db; mcpReady(); wandStand();
   const fresh = { ag: 0, t1: 0, t2: 0, pr: 0, rc: 0, sk: 0, st: 0, vi: 0, r: 0 };
   const timer = setTimeout(() => { if (S.live !== 'live') setLive('langsam'); }, 10000);
   let q = 0; const later = () => { if (!q) q = requestAnimationFrame(() => { q = 0; if (Object.values(fresh).every(Boolean)) renderAll(); }); };
@@ -1028,6 +1114,7 @@ async function connect() {
   db.collection('skripte').onSnapshot(s => { S.skr = map(s); done('sk', s); }, () => done('sk'));
   db.collection('steuerung').onSnapshot(s => { S.ctl = map(s); done('st', s); }, () => done('st'));
   db.collection('videos').onSnapshot(s => { S.vids = map(s); done('vi', s); }, () => done('vi'));
+  db.collection('hochgeladen').onSnapshot(s => { S.up = map(s); wandStand(); if (S.panel && S.panel.kind === 'film') drawPanel(); }, () => { });
   db.collection('laeufe').orderBy('start', 'desc').limit(20).onSnapshot(s => { S.runs = s.docs.map(d => ({ id: d.id, ...d.data() })); done('r', s); }, () => done('r'));
 }
 (async () => { try { S.dl = window.claude && window.claude.use ? await window.claude.use('downloads') : null; } catch (e) { S.dl = null; } renderFeed(); if (S.live === 'live') renderAll(); })();
@@ -1035,7 +1122,7 @@ setInterval(() => { if (S.live === 'live' || S.live === 'langsam') { renderHero(
 
 // ---------- Start + Zwischenstand bei neuer Version ----------
 const hot = window.claude?.hot;
-const getState = () => ({ view: S.view, pick: S.pick, film: S.film, gewaehlt: !!S.gewaehlt, wand: S.wand, tab: S.tab, q: S.q, wunsch: S.wunsch, notiz: S.notiz, neu: S.neu, panel: S.panel && S.panel.kind !== 'hand' ? S.panel : null });
+const getState = () => ({ view: S.view, pick: S.pick, film: S.film, gewaehlt: !!S.gewaehlt, wand: S.wand, wahl: S.wahl ? [...S.wahl] : null, tab: S.tab, q: S.q, wunsch: S.wunsch, notiz: S.notiz, neu: S.neu, panel: S.panel && S.panel.kind !== 'hand' ? S.panel : null });
 function snap() { try { hot?.snapshot?.(getState); } catch (e) { } }
 function start(d) {
   d = d || {};
@@ -1048,7 +1135,7 @@ function start(d) {
   if (d.notiz && typeof d.notiz === 'object') S.notiz = d.notiz;
   if (d.neu && typeof d.neu === 'object') Object.assign(S.neu, d.neu);
   $('#figBox').innerHTML = fig({ form: 'eule', farbe: '#f5b83d', accessoire: 'keins' }, 'bereit');
-  zeige(d.view || location.hash.slice(1), false); renderHero(); renderStart(); renderList(); if (d.wand) wand(true);
+  zeige(d.view || location.hash.slice(1), false); renderHero(); renderStart(); renderList(); if (d.wand) { wand(true); if (Array.isArray(d.wahl)) S.wahl = new Set(d.wahl.filter(x => typeof x === 'string')); wandStand(); }
   $('#say').textContent = 'Ich verbinde mich …'; $('#sub').textContent = ''; $('#goT').textContent = 'Verbinde …';
   if (d.panel && ['neu', 'agent'].includes(d.panel.kind)) openPanel(d.panel.kind, d.panel.id);
   else if (d.panel && ['film', 'step', 'notiz', 'dossier', 'text'].includes(d.panel.kind)) S.wiederPanel = d.panel;
