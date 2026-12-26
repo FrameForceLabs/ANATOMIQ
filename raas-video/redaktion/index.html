@@ -579,6 +579,7 @@ function zeigFilm(id) {
   $('#posT').textContent = `${i + 1} / ${FL.length}`; $('#hoch').disabled = i === 0; $('#runter').disabled = i === FL.length - 1;
   for (const b of $('#rail').children) { const on = b.dataset.id === id; b.setAttribute('aria-current', on); if (on && b.offsetParent) { const r = $('#rail'), y = b.offsetTop - r.offsetTop; if (y < r.scrollTop || y + b.offsetHeight > r.scrollTop + r.clientHeight) r.scrollTop = y - 60; } }
   if (anders) { S.gewaehlt = true; snap(); if (spielt) abspielen(id); else V.pause(); }
+  vorladen();
 }
 async function abspielen(id) {
   const f = FL.find(x => x.id === id), x = sl(id); if (!f || !f.src || !x) return;
@@ -612,9 +613,10 @@ function wandStand() {                                             // nur Kopfze
   if (fok) { const b = $(`#wkopf [data-w="${fok}"]`); if (b) b.focus({ preventScroll: true }); }
   $('#wg').classList.toggle('waehlt', !!w); $('#wkopf').classList.toggle('fest', !!w); $('#alle').hidden = !!w;
   for (const b of $('#wg').children) { const g = !!w && w.has(b.dataset.id); b.classList.toggle('gew', g); b.classList.toggle('up', hoch(b.dataset.id)); if (w) b.setAttribute('aria-pressed', g); else b.removeAttribute('aria-pressed'); }
+  if (w) vorladen();
   for (const x of $('#feed').children) { const u = x.querySelector('.up-m'); if (u) u.hidden = !hoch(x.dataset.id); }
 }
-function wahl(an) { S.wahl = an ? new Set() : null; wandStand(); snap(); }
+function wahl(an) { S.wahl = an ? new Set() : null; wandStand(); vorladen(); snap(); }
 async function markiere(ids, an, still) {                         // „hochgeladen“ setzen oder entfernen, je Video ein Eintrag
   const neu = ids.filter(id => hoch(id) !== an && !S.upNeu.has(id)); if (!neu.length || !S.db) return;
   const zeig = () => { wandStand(); if (S.panel && S.panel.kind === 'film') drawPanel(); };
@@ -627,7 +629,7 @@ async function markiere(ids, an, still) {                         // „hochgela
   if (err) toast(`Konnte nicht alles speichern (${fehlerText(err)}).`);
   else if (!still) toast(an ? v(gut.length) + ' als hochgeladen markiert' : 'Markierung bei ' + v(gut.length) + ' entfernt', () => markiere(gut, !an, true));
 }
-function wand(an) { if (!an && S.wahl) wahl(false); S.wand = an; $('#wand').hidden = !an; for (const x of ['#feed', '#pos', '#rail']) $(x).hidden = an; $('#v-videos').classList.toggle('feedan', !an); $('#alle').innerHTML = an ? ICON.play + 'Einzeln ansehen' : ICON.wand + 'Alle Videos'; if (an) halt(); else { sprung(S.film, true); renderFeed(); } }
+function wand(an) { if (!an && S.wahl) wahl(false); S.wand = an; $('#wand').hidden = !an; for (const x of ['#feed', '#pos', '#rail']) $(x).hidden = an; $('#v-videos').classList.toggle('feedan', !an); $('#alle').innerHTML = an ? ICON.play + 'Einzeln ansehen' : ICON.wand + 'Alle Videos'; if (an) halt(); else { sprung(S.film, true); renderFeed(); } vorladen(); }
 
 // ---------- Themen ----------
 const TABS = { neu: 'Vorschläge', offen: 'Ausgewählt', weg: 'Verborgen' };
@@ -928,26 +930,67 @@ function dateiName(f) {
   const w = String(thema(basis).titel || f.titel).split(/[:?!–]/)[0].toLowerCase().replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/ß/g, 'ss').split(/[^a-z0-9]+/).filter(x => x && !FUELL.test(x));   // neue Videos: die ersten Wörter des Themas
   return (nr ? String(nr).padStart(2, '0') + '-' : '') + (KURZ[basis] || w.slice(0, 2).join('-') || 'video') + (f.en ? '' : '-deutsch') + '.mp4';
 }
+// Laden: jedes Video hat höchstens einen Auftrag. Vorgeladenes (angesehen oder ausgewählt) ist beim Tippen schon ganz oder teilweise da.
+const LAD = new Map(), VORRAT = 150e6; let vorT = 0, brauch = new Set();
+const plan = f => f.mb * 1e6 || 25e6;
+function holen(f, stuecke = 1) {
+  const alt = LAD.get(f.id); if (alt && alt.u === f.voll) { alt.zeit = Date.now(); return alt; }
+  const j = { u: f.voll, got: 0, len: 0, plan: plan(f), fertig: false, zeit: Date.now(), ab: new AbortController(), hoer: null }, sig = j.ab.signal;
+  const lies = async (r, ziel) => {
+    const nimm = x => { ziel.push(x); j.got += x.length; if (j.hoer) j.hoer(); };
+    if (r.body && r.body.getReader) { const rd = r.body.getReader(); for (;;) { const { done, value } = await rd.read(); if (done) break; nimm(value); } } else nimm(new Uint8Array(await r.arrayBuffer()));
+  };
+  const ganzesVideo = async () => { j.got = 0; const r = await fetch(j.u, { signal: sig }), T = []; if (!r.ok) throw new Error('http'); j.len = +r.headers.get('Content-Length') || 0; await lies(r, T); return T; };
+  const inStuecken = async () => {                                  // erstes Viertel holen; liefert der Server Teile, die übrigen gleichzeitig dazu
+    const v = Math.ceil(j.plan / stuecke), r = await fetch(j.u, { signal: sig, headers: { Range: `bytes=0-${v - 1}` } }), T = [[]]; if (!r.ok) throw new Error('http');
+    const m = r.status === 206 && /\/(\d+)$/.exec(r.headers.get('Content-Range') || ''); if (r.status === 206 && !m) { if (r.body) r.body.cancel().catch(() => { }); return null; }
+    j.len = m ? +m[1] : +r.headers.get('Content-Length') || 0; const L = [lies(r, T[0])];
+    if (m && j.len > v) { const w = Math.ceil((j.len - v) / (stuecke - 1)); for (let a = v, k = 1; a < j.len; a += w, k++) { T[k] = []; L.push((async () => { const x = await fetch(j.u, { signal: sig, headers: { Range: `bytes=${a}-${Math.min(a + w, j.len) - 1}` } }); if (x.status !== 206) throw new Error('teil'); await lies(x, T[k]); })()); } }
+    await Promise.all(L); const alle = T.flat(); if (j.len && alle.reduce((x, y) => x + y.length, 0) !== j.len) throw new Error('teil'); return alle;
+  };
+  j.p = (async () => {
+    let T = null; if (stuecke > 1) try { T = await inStuecken(); } catch (e) { if (sig.aborted) throw e; }
+    if (!T) T = await ganzesVideo(); if (sig.aborted) throw new DOMException('', 'AbortError');
+    let c = -1; for (const x of T) for (let k = 0; k < x.length; k++) c = CRC[(c ^ x[k]) & 255] ^ c >>> 8;
+    j.blob = new Blob(T, { type: 'video/mp4' }); j.crc = ~c >>> 0; j.len = j.got = j.blob.size; j.fertig = true; if (j.hoer) j.hoer(); return j;
+  })();
+  j.p.catch(() => { if (LAD.get(f.id) === j) LAD.delete(f.id); j.ab.abort(); }); LAD.set(f.id, j); return j;
+}
+function raus(id) { const j = LAD.get(id); if (j) { LAD.delete(id); if (!j.fertig) j.ab.abort(); } }
+function platz() {                                                 // Ältestes zuerst vergessen, damit der Speicher nicht vollläuft
+  const A = [...LAD].filter(([id, j]) => j.fertig && !brauch.has(id)).sort((a, b) => a[1].zeit - b[1].zeit); let g = [...LAD.values()].reduce((x, j) => x + (j.len || j.plan), 0);
+  for (const [id, j] of A) { if (g <= VORRAT) break; g -= j.len; LAD.delete(id); }
+}
+function vorladen() {                                              // ausgewählte Videos sofort, das angesehene nach 3 Sekunden
+  clearTimeout(vorT); const net = navigator.connection || {}; if (!S.dl || S.dlBusy || net.saveData || net.type === 'cellular') return;
+  const ruhig = document.hidden || S.view !== 'videos'; let W = [];
+  if (!ruhig && S.wahl) { let g = 0; for (const f of FL) if (S.wahl.has(f.id) && f.voll) { g += plan(f); if (g > VORRAT) break; W.push(f); } }
+  else if (!ruhig && !S.wand) W = FL.filter(f => f.id === S.film && f.voll);
+  brauch = new Set(W.map(f => f.id)); for (const [id, j] of [...LAD]) if (!j.fertig && !brauch.has(id)) raus(id);
+  const los = () => { platz(); let k = [...LAD.values()].filter(j => !j.fertig).length; for (const f of W) if (k < 3 && !LAD.has(f.id)) { k++; holen(f).p.then(vorladen, () => { }); } };
+  if (S.wahl) los(); else vorT = setTimeout(los, 3000);
+}
+document.addEventListener('visibilitychange', vorladen);
 const saveVideo = id => saveVideos([id], false);
 async function saveVideos(ids, alsZip) {
   if (S.dlBusy) { $('#lk').className = 'lk nein'; return; }           // es läuft schon ein Download: Karte wackelt kurz
   const F = ids.map(film).filter(f => f.voll), n = F.length, zip = alsZip && n > 1, TEIL = 180e6; if (!S.dl || !n) return;
   const G = []; let sum = 0;                                         // eine ZIP-Datei höchstens 180 MB, sonst wird es für Tablets zu viel
-  for (const f of F) { const g = f.mb * 1e6 || 25e6; if (!G.length || !zip || sum + g > TEIL) { G.push([]); sum = 0; } G[G.length - 1].push(f); sum += g; }
-  S.dlBusy = true; const ab = LK.ab = new AbortController(), stopp = () => { if (ab.signal.aborted) throw new DOMException('', 'AbortError'); };
-  let ganz = F.reduce((x, f) => x + (f.mb * 1e6 || (n > 1 ? 25e6 : 0)), 0), fertigB = 0, i = 0, gut = 0;
-  const lade = async f => {
-    const r = await fetch(f.voll, { signal: ab.signal }); if (!r.ok) throw new Error('http');
-    const len = +r.headers.get('Content-Length') || 0, plan = f.mb * 1e6 || (n > 1 ? 25e6 : 0), rd = r.body && r.body.getReader(); if (len) ganz += len - plan;
-    const parts = []; let got = 0, c = -1;
-    const nimm = x => { parts.push(x); got += x.length; if (zip) for (let k = 0; k < x.length; k++) c = CRC[(c ^ x[k]) & 255] ^ c >>> 8; LK.stand(fertigB + got, ganz, !!len && i === n - 1); };
-    if (rd) for (;;) { const { done, value } = await rd.read(); if (done) break; nimm(value); } else nimm(new Uint8Array(await r.arrayBuffer()));
-    if (!len) ganz += got - plan; fertigB += got; stopp();
-    return { name: dateiName(f), blob: new Blob(parts, { type: 'video/mp4' }), crc: ~c >>> 0 };
-  };
+  for (const f of F) { if (!G.length || !zip || sum + plan(f) > TEIL) { G.push([]); sum = 0; } G[G.length - 1].push(f); sum += plan(f); }
+  clearTimeout(vorT); S.dlBusy = true; brauch = new Set(F.map(f => f.id)); for (const [id, j] of [...LAD]) if (!j.fertig && !brauch.has(id)) raus(id);
+  const ab = LK.ab = new AbortController(), stopp = () => { if (ab.signal.aborted) throw new DOMException('', 'AbortError'); };
+  const Z = new Map(F.map(f => [f.id, { got: 0, ganz: f.mb * 1e6 || (n > 1 ? 25e6 : 0), sicher: false }])); let laden = true, da = 0, gut = 0;
+  const zeig = () => { if (laden) { const A = [...Z.values()]; LK.stand(A.reduce((x, y) => x + y.got, 0), A.reduce((x, y) => x + y.ganz, 0), A.every(y => y.sicher)); } };
+  const hol = f => { const j = holen(f, n === 1 ? 4 : 1), y = Z.get(f.id), neu = () => { y.got = j.got; if (j.len) { y.ganz = j.len; y.sicher = true; } zeig(); }; j.hoer = neu; neu(); return j.p; };
+  ab.signal.addEventListener('abort', () => { for (const f of F) { const j = LAD.get(f.id); if (j && !j.fertig) raus(f.id); } });
   try {
+    LK.auf(F[0], 0, n); let nr = 0;
     for (let t = 0; t < G.length; t++) {
-      const D = []; for (const f of G[t]) { LK.auf(f, i, n); D.push(await lade(f)); i++; }
+      laden = true; const g = G[t], D = []; let i = 0;
+      if (t) LK.auf(g[0], da, n); zeig();
+      const arbeiter = async () => { while (i < g.length) { const k = i++, j = await hol(g[k]); stopp(); D[k] = { name: dateiName(g[k]), blob: j.blob, crc: j.crc }; da++; if (da < n && da < nr + g.length) LK.auf(g[Math.min(i, g.length - 1)], da, n); } };
+      await Promise.all([arbeiter(), arbeiter(), arbeiter()]); stopp(); laden = false; nr += g.length;
+      for (const f of F.slice(nr, nr + 3)) hol(f).catch(() => { });      // während du bestätigst, laden schon die nächsten
       const nm = new Set(); for (const d of D) { let x = d.name, k = 2; while (nm.has(x)) x = d.name.replace(/\.mp4$/, `-${k++}.mp4`); nm.add(d.name = x); }
       const datei = zip ? { filename: `datenblatt-${n}-videos${G.length > 1 ? `-teil-${t + 1}-von-${G.length}` : ''}.zip`, data: zipBlob(D) } : { filename: D[0].name, data: D[0].blob };
       for (let v = 0; ; v++) {
@@ -957,13 +1000,14 @@ async function saveVideos(ids, alsZip) {
           LK.pause(); await new Promise(r => { const w = setTimeout(r, 10000); ab.signal.addEventListener('abort', () => { clearTimeout(w); r(); }, { once: true }); }); stopp();
         }
       }
-      gut += D.length;
+      gut += D.length; if (n > 1) for (const f of g) raus(f.id);
     }
     LK.ok(n, zip);
   } catch (e) {
-    const c = e && e.code, teil = gut ? ` ${gut} von ${n} Videos sind gespeichert.` : ''; LK.zu();
-    toast((c === 'declined' || (e && e.name === 'AbortError') ? 'Download abgebrochen.' : c === 'rate_limited' ? 'Es ist schon ein Download offen, bitte kurz warten.' : c === 'host_unavailable' ? 'Diese App kann keine Dateien speichern, bitte im Browser öffnen.' : c === 'too_large' ? 'Die Datei ist zu groß. Nimm „Einzeln laden“.' : n > 1 ? 'Ein Video konnte nicht geladen werden.' : 'Das Video konnte nicht geladen werden.') + teil);
-  } finally { S.dlBusy = false; LK.ab = null; }
+    const c = e && e.code, teil = gut ? ` ${gut} von ${n} Videos sind gespeichert.` : '', abg = ab.signal.aborted || c === 'declined' || (e && e.name === 'AbortError'); laden = false; LK.zu();
+    for (const f of F) { const j = LAD.get(f.id); if (j && !j.fertig) raus(f.id); }
+    toast((abg ? 'Download abgebrochen.' : c === 'rate_limited' ? 'Es ist schon ein Download offen, bitte kurz warten.' : c === 'host_unavailable' ? 'Diese App kann keine Dateien speichern, bitte im Browser öffnen.' : c === 'too_large' ? 'Die Datei ist zu groß. Nimm „Einzeln laden“.' : n > 1 ? 'Ein Video konnte nicht geladen werden.' : 'Das Video konnte nicht geladen werden.') + teil);
+  } finally { laden = false; for (const j of LAD.values()) j.hoer = null; S.dlBusy = false; LK.ab = null; brauch = new Set(); platz(); vorladen(); }
 }
 
 // ---------- Bedienung ----------
@@ -976,7 +1020,7 @@ function zeige(v, hash) {
   if (v !== 'videos') { if (!V.paused) halt(); }
   else if (alt !== v) { renderFeed(); sprung(S.film, true); }
   if (hash !== false && location.hash !== '#' + v) try { history.replaceState(null, '', '#' + v); } catch (e) { }
-  snap();
+  vorladen(); snap();
 }
 function zuStart(id) { closePanel(); if (id) S.pick = id; renderStart(); zeige('ablauf'); $('#los').scrollIntoView({ block: 'center' }); $('#los').focus({ preventScroll: true }); }
 function zuFilm(id) { closePanel(); zeige('videos'); if (S.wand) wand(false); feedKey = V.paused ? '' : feedKey; S.film = id; S.gewaehlt = true; renderFeed(); sprung(id, true); zeigFilm(id); }
