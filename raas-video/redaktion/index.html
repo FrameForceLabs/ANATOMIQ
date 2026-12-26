@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Redaktion Datenblatt Körper</title>
+<title>Redaktion</title>
 <meta name="claude:search" content="Redaktionsseite des Videokanals Datenblatt Körper mit drei Bereichen: fertige Hochformat-Videos zum Durchscrollen wie in einer Kurzvideo-App, mit Herunterladen und Beschreibung; Themenliste zum Bestätigen; Ablauf, in dem man den Redakteur-Agenten startet und seine sieben Schritte verfolgt. Dunkle Seite mit einer Eule als Figur. Auch: Themen-Board, Content-Pipeline, Videoproduktion.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -198,6 +198,33 @@ textarea{min-height:76px;resize:vertical;line-height:1.4}
 .acts{margin-top:24px;display:flex;flex-wrap:wrap;gap:8px}
 .toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);display:flex;align-items:center;gap:12px;background:var(--ink);color:#15171c;font-weight:800;border-radius:26px;padding:8px 10px 8px 20px;min-height:48px;max-width:calc(100% - 28px);width:max-content;z-index:60;box-shadow:0 10px 34px rgba(0,0,0,.5)}
 .toast .b{background:#15171c;color:var(--ink)}
+/* Ladekarte: Titelbild füllt sich beim Herunterladen */
+.lk{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);z-index:59;width:min(430px,calc(100% - 20px));display:grid;grid-template-columns:84px minmax(0,1fr);gap:4px 16px;align-items:center;background:var(--pan);border:1px solid var(--line);border-radius:20px;padding:12px 16px 12px 12px;box-shadow:0 14px 44px rgba(0,0,0,.6)}
+.lk.auf{animation:lkauf .35s cubic-bezier(.2,1.3,.5,1)}
+@keyframes lkauf{from{transform:translate(-50%,40px);opacity:0}}
+.lk.nein{animation:lknein .3s}@keyframes lknein{25%{transform:translateX(calc(-50% - 7px))}75%{transform:translateX(calc(-50% + 7px))}}
+.lkb{position:relative;width:84px;height:149px;border-radius:12px;overflow:hidden;background:#2b303a}
+.lkb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;opacity:.22}
+.lkb .voll{position:absolute;inset:0;background:var(--gold);clip-path:inset(calc(100% - var(--p,0%)) 0 0);transition:clip-path .3s linear}
+.lkb .voll img{opacity:1}
+.lkb hr{position:absolute;left:0;right:0;bottom:var(--p,0%);height:4px;margin:0;border:0;background:var(--gold);transition:bottom .3s linear}
+.lkb u{position:absolute;top:-12px;width:10px;height:10px;background:var(--gold);animation:lkfall 1.2s linear infinite}
+.lkb u:nth-of-type(1){left:16px}.lkb u:nth-of-type(2){left:38px;animation-delay:-.75s}.lkb u:nth-of-type(3){left:60px;animation-delay:-.4s}
+@keyframes lkfall{to{transform:translateY(165px)}}
+.lkb i{position:absolute;inset:0;display:none;place-items:center;background:rgba(15,16,20,.5)}
+.lkb i svg{width:46px;height:46px;border-radius:50%;padding:10px}
+.lkt{display:grid;gap:6px}
+.lkt b{font-weight:900;font-size:17px;line-height:1.25}
+.lkt p{color:var(--mute);font-size:14px;font-weight:700;line-height:1.35;font-variant-numeric:tabular-nums}
+.lkz{font:900 32px/1 var(--fn);font-variant-numeric:tabular-nums;color:var(--gold)}
+.lkl{height:10px;border-radius:5px;background:var(--pan2);overflow:hidden}
+.lkl span{display:block;height:100%;width:var(--p,0%);border-radius:5px;background:var(--gold);transition:width .3s linear}
+.lk[data-k=offen] .lkl span{width:35%;animation:lkhin 1.3s ease-in-out infinite alternate}@keyframes lkhin{to{transform:translateX(186%)}}
+.lkt .b{justify-self:start;margin-top:2px}
+.lk[data-k=frage] .lkb u,.lk[data-k=ok] .lkb u,.lk[data-k=frage] hr,.lk[data-k=ok] hr,.lk[data-k=frage] .lkl,.lk[data-k=ok] .lkl,.lk[data-k=frage] .b,.lk[data-k=ok] .b,.lk[data-k=ok] .lkz{display:none}
+.lk[data-k=frage] .lkb i,.lk[data-k=ok] .lkb i{display:grid}
+.lk[data-k=frage] .lkb i svg{background:var(--gold);color:#1a1504;animation:lkhopp .8s ease-in-out infinite alternate}@keyframes lkhopp{from{transform:translateY(-7px)}to{transform:translateY(7px)}}
+.lk[data-k=ok] .lkb i svg{background:var(--green);color:#06150c;animation:lkpop .45s cubic-bezier(.2,1.8,.4,1)}@keyframes lkpop{from{transform:scale(0)}}
 /* Eule */
 .fig{overflow:visible}
 .bd{animation:bob 2.8s ease-in-out infinite;transform-origin:60px 120px}@keyframes bob{50%{transform:translateY(-5px) scale(.985,1.025)}}
@@ -215,7 +242,7 @@ nav button{padding:0 11px}nav button svg{display:none}
 @media(max-width:620px){
 body{padding-bottom:58px}
 .top{padding:6px 12px;gap:10px}
-.logo{width:34px;height:30px}.kopf{display:flex;flex:1;align-items:center;justify-content:space-between;gap:10px}.toast{bottom:70px}.go{min-height:40px;font-size:14.5px;padding:0 13px}
+.logo{width:34px;height:30px}.kopf{display:flex;flex:1;align-items:center;justify-content:space-between;gap:10px}.toast,.lk{bottom:70px}.go{min-height:40px;font-size:14.5px;padding:0 13px}
 nav{position:fixed;z-index:6;left:0;right:0;bottom:0;height:58px;margin:0;border-top:1px solid var(--line);padding:4px 6px 4px;background:var(--bg)}
 nav button{flex:1;min-height:50px;flex-direction:column;justify-content:center;gap:1px;font-size:13px;border-radius:12px;position:relative;padding:0}
 nav button svg{display:block}nav button b{position:absolute;left:calc(50% + 10px);top:1px;padding:0 6px}
@@ -296,6 +323,8 @@ nav button[aria-current=page]{background:none;color:var(--gold)}nav button[aria-
 </div></section>
 </main>
 <div class="ov" id="ov" hidden><div class="pn" id="pn" role="dialog" aria-modal="true" aria-labelledby="pnH"></div></div>
+<div class="lk" id="lk" hidden><div class="lkb" aria-hidden="true"><span id="lkA"></span><div class="voll" id="lkB"></div><hr><u></u><u></u><u></u><i id="lkI"></i></div>
+<div class="lkt"><b id="lkT" role="status"></b><span class="lkz" id="lkZ"></span><div class="lkl" id="lkL" role="progressbar" aria-label="Ladefortschritt" aria-valuemin="0" aria-valuemax="100"><span></span></div><p id="lkP"></p><button type="button" class="b" id="lkX">Abbrechen</button></div></div>
 <div class="toast" id="toast" hidden role="status"><span id="toastT"></span><button class="b" type="button" id="toastU" hidden>Rückgängig</button></div>
 <script>
 {
@@ -807,28 +836,53 @@ async function videoMachen(id) {
 }
 
 // Video speichern: nur über die Fähigkeit „downloads“ (ein normaler Download-Link tut im Artefakt nichts)
+const LK = { ab: null, t: 0,
+  auf(f) {
+    clearTimeout(LK.t); clearTimeout(toastT); $('#toast').hidden = true; const k = $('#lk'), im = f.cover ? `<img src="${esc(f.cover)}" alt="">` : '';
+    $('#lkA').innerHTML = im; $('#lkB').innerHTML = im; $('#lkI').innerHTML = ''; k.style.setProperty('--p', '0%'); k.dataset.k = 'offen'; k.className = 'lk auf'; k.hidden = false;
+    $('#lkT').textContent = `${folge(f)} wird geladen`; $('#lkZ').textContent = ''; $('#lkP').textContent = 'Verbindung wird aufgebaut …'; $('#lkL').removeAttribute('aria-valuenow');
+  },
+  stand(got, ganz, sicher) {                                       // ganz = 0: Größe unbekannt, dann nur Megabyte zeigen
+    const mb = n => (n / 1e6).toFixed(1).replace('.', ','), k = $('#lk');
+    if (!ganz) { $('#lkP').textContent = mb(got) + ' MB geladen'; return; }
+    const p = Math.min(sicher ? 100 : 99, Math.round(got / ganz * 100)); k.dataset.k = 'laedt'; k.style.setProperty('--p', p + '%');
+    $('#lkZ').textContent = p + ' %'; $('#lkP').textContent = `${mb(got)} von ${mb(Math.max(got, ganz))} MB`; $('#lkL').setAttribute('aria-valuenow', p);
+  },
+  frage() {
+    const k = $('#lk'); k.style.setProperty('--p', '100%'); k.dataset.k = 'frage'; $('#lkI').innerHTML = ICON.dl;
+    $('#lkT').textContent = 'Fertig geladen'; $('#lkZ').textContent = '100 %'; $('#lkP').textContent = 'Bestätige jetzt das Speichern.';
+  },
+  ok() {
+    $('#lk').dataset.k = 'ok'; $('#lkI').innerHTML = '<svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+    $('#lkT').textContent = 'Video gespeichert'; $('#lkP').textContent = 'Es liegt jetzt auf deinem Gerät.'; LK.t = setTimeout(LK.zu, 3500);
+  },
+  zu() { clearTimeout(LK.t); $('#lk').hidden = true; }
+};
+$('#lkX').addEventListener('click', () => { if (LK.ab) LK.ab.abort(); });
+$('#lk').addEventListener('animationend', e => { if (e.target === e.currentTarget) e.currentTarget.className = 'lk'; });
 async function saveVideo(id) {
   const f = film(id), u = f.voll;
-  if (!S.dl || S.dlBusy || !u) return;
-  S.dlBusy = true;
-  const meldung = m => { $('#toastT').textContent = m; $('#toastU').hidden = true; $('#toast').hidden = false; clearTimeout(toastT); };
+  if (S.dlBusy) { $('#lk').className = 'lk nein'; return; }           // es läuft schon ein Download: Karte wackelt kurz
+  if (!S.dl || !u) return;
+  S.dlBusy = true; const ab = LK.ab = new AbortController();
   try {
-    meldung('Video wird geladen …');
-    const r = await fetch(u); if (!r.ok) throw new Error('http');
-    const len = +r.headers.get('Content-Length') || 0, rd = r.body && r.body.getReader(); let blob;
+    LK.auf(f);
+    const r = await fetch(u, { signal: ab.signal }); if (!r.ok) throw new Error('http');
+    const len = +r.headers.get('Content-Length') || 0, ganz = len || f.mb * 1e6, rd = r.body && r.body.getReader(); let blob;
     if (rd) {
       const parts = []; let got = 0;
-      for (;;) { const { done, value } = await rd.read(); if (done) break; parts.push(value); got += value.length; meldung(len ? `Video wird geladen … ${Math.round(got / len * 100)} %` : `Video wird geladen … ${(got / 1048576).toFixed(1)} MB`); }
+      for (;;) { const { done, value } = await rd.read(); if (done) break; parts.push(value); got += value.length; LK.stand(got, ganz, !!len); }
       blob = new Blob(parts, { type: 'video/mp4' });
     } else blob = await r.blob();
-    meldung('Bitte das Speichern bestätigen');
+    if (ab.signal.aborted) throw new DOMException('', 'AbortError');
+    LK.frage();
     const name = 'datenblatt-' + (f.nr ? 'folge' + String(f.nr).padStart(2, '0') + '-' : '') + (f.en ? 'en-' : '') + f.titel.toLowerCase().replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/ß/g, 'ss').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 40) + '.mp4';
     await S.dl.save({ filename: name, data: blob });
-    toast('Video gespeichert');
+    LK.ok();
   } catch (e) {
-    const c = e && e.code;
-    toast(c === 'declined' ? 'Download abgebrochen' : c === 'rate_limited' ? 'Es ist schon ein Download offen, bitte kurz warten.' : c === 'host_unavailable' ? 'Diese App kann keine Dateien speichern, bitte im Browser öffnen.' : 'Das Video konnte nicht geladen werden.');
-  } finally { S.dlBusy = false; }
+    const c = e && e.code; LK.zu();
+    toast(c === 'declined' || (e && e.name === 'AbortError') ? 'Download abgebrochen' : c === 'rate_limited' ? 'Es ist schon ein Download offen, bitte kurz warten.' : c === 'host_unavailable' ? 'Diese App kann keine Dateien speichern, bitte im Browser öffnen.' : 'Das Video konnte nicht geladen werden.');
+  } finally { S.dlBusy = false; LK.ab = null; }
 }
 
 // ---------- Bedienung ----------
