@@ -1,7 +1,6 @@
 # Videoseite „Eigentlich Videos“
 
 Alle Videos auf einer privaten Seite: https://claude.ai/artifact/MGG8GfQ9Sa43bhHMjFPbmk. Neue Videos kommen dort hinein, nicht mehr in Google Drive.
-Die frühere erste Seite (https://claude.ai/artifact/Nu3UmyT1w5nbc9db5CXrKo) verweist nur noch dorthin.
 
 | Datei | Zweck |
 |---|---|
@@ -18,3 +17,5 @@ Je neuem Video: kleine Fassung rechnen (rund 5 MB), als Asset hochladen, `python
 **Hochgeladen markieren:** gespeichert im Speicher der Seite (`db`, Sammlung `online`, ein Eintrag `v<nr>` je Video), gilt auf allen Geräten. Nicht überschreiben, das sind Angaben des Nutzers.
 
 **Mehrere laden:** „Alle herunterladen“ nimmt, was gerade angezeigt wird; „Auswählen“ nur die angetippten. ZIP-Pakete bleiben unter 180 MB und enthalten die Bildunterschriften als Textdatei.
+
+**Schnelles Laden:** Die Seite lädt Videos im Voraus, damit das Speichern sofort beginnt: beim Start die nächsten drei nicht hochgeladenen, beim Öffnen das offene und danach das folgende, beim Auswählen bis zu 18 (höchstens sechs gleichzeitig). Höchstens 20 fertige bleiben im Speicher. Wer sofort nach dem Öffnen eines anderen Videos tippt, wartet so lange, wie seine Leitung für rund 5 bis 7 MB braucht.
