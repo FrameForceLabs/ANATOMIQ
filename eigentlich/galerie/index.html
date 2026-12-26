@@ -35,7 +35,13 @@ h1{margin:0;font-size:32px;line-height:1.05;font-weight:800}
 h2{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 12px;margin:26px 0 12px;font-size:20px;line-height:1.2}
 h2 small{font-size:14px;font-weight:400;color:var(--mut)}
 .raster{display:grid;grid-template-columns:repeat(auto-fill,minmax(100px,1fr));gap:16px 10px;align-items:start}
-.karte{display:block;min-height:0;padding:0;background:none;border-radius:12px;text-align:left;font-weight:400}
+.zelle{position:relative}
+.direkt{position:absolute;right:0;top:0;width:48px;min-height:48px;padding:0;background:none;display:grid;place-content:center}
+.direkt span{display:grid;place-content:center;width:34px;height:34px;border-radius:50%;background:#000a;box-shadow:0 0 0 1px #fff5}
+.direkt:hover span{background:var(--acc);color:var(--auf)}
+.direkt svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.waehlt .direkt{display:none}
+.karte{display:block;width:100%;min-height:0;padding:0;background:none;border-radius:12px;text-align:left;font-weight:400}
 .bild{display:block;position:relative;aspect-ratio:9/16;border-radius:12px;overflow:hidden;background:var(--flaeche)}
 .bild img{display:block;width:100%;height:100%;object-fit:cover}
 .karte b{display:block;margin-top:7px;font-size:13px;font-weight:600;color:var(--mut)}
@@ -127,20 +133,22 @@ let V;try{V=await(await fetch('videos.json')).json()}catch{$('zahl').textContent
 V.sort((a,b)=>!!b.teil-!!a.teil||(a.teil||a.nr)-(b.teil||b.nr));
 const kurz=x=>x.teil?'Teil '+x.teil:'Video '+x.nr, dl=window.claude?.use?window.claude.use('downloads'):Promise.resolve(null);
 let D=null;dl.then(d=>D=d);
-const H=new Set(), laeuft=new Set(), A=new Set(), K=new Map();
-let k=null, tab='alle', db=null, bereit=false, weg=false, wahl=false, laedt=false, einzel=false, stopp=false;
+const H=new Set(), laeuft=new Set(), A=new Set(), K=new Map(), Z=new Map();
+let k=null, tab='alle', db=null, bereit=false, weg=false, wahl=false, laedt=false, einzel=false, stopp=false, zeiger=null, melder;
 try{const t=localStorage.getItem('tab');if(['serie','einzel'].includes(t))tab=t;$('offen').checked=localStorage.getItem('offen')==='1'}catch{}
 
 // Raster
 for(const x of V){const b=mk('button','karte'),i=mk('span','bild'),g=new Image();g.loading='lazy';g.alt='';g.src=x.bild;i.append(g);b.append(i,mk('b','',kurz(x)),mk('em','',x.titel));
- b.onclick=()=>{if(!wahl)return oeffne(x);A.has(x.nr)?A.delete(x.nr):A.add(x.nr);male();voraus()};K.set(x,b)}
+ b.onclick=()=>{if(!wahl)return oeffne(x);A.has(x.nr)?A.delete(x.nr):A.add(x.nr);male();voraus()};K.set(x,b);
+ const z=mk('div','zelle'),d=mk('button','direkt');d.innerHTML='<span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg></span>';d.setAttribute('aria-label',kurz(x)+' herunterladen');d.title='Herunterladen';
+ d.onclick=()=>direkt(x);let uhr;z.onpointerenter=e=>{if(e.pointerType==='mouse')uhr=setTimeout(()=>{zeiger=x;voraus()},100)};z.onpointerleave=()=>{clearTimeout(uhr);if(zeiger===x)zeiger=null};z.append(b,d);Z.set(x,z)}
 const gruppen=[['Sätze, die du nie gesagt hast',V.filter(x=>x.teil)],['Einzelvideos',V.filter(x=>!x.teil)]].map(([name,xs])=>{
- const s=mk('section'),h=mk('h2','',name),z=mk('small'),r=mk('div','raster');h.append(z);r.append(...xs.map(x=>K.get(x)));s.append(h,r);$('liste').append(s);return{s,z,xs}});
+ const s=mk('section'),h=mk('h2','',name),z=mk('small'),r=mk('div','raster');h.append(z);r.append(...xs.map(x=>Z.get(x)));s.append(h,r);$('liste').append(s);return{s,z,xs}});
 const leer=mk('div','','Keine Videos gefunden.');leer.id='leer';$('liste').append(leer);
 let sicht=V;
 function filtere(){const q=$('suche').value.trim().toLowerCase(),n=/^(?:teil|video)?\s*(\d+)$/.exec(q)?.[1];
  sicht=V.filter(x=>(tab==='alle'||(tab==='serie')===!!x.teil)&&(!$('offen').checked||!H.has(x.nr))&&(!q||(n?(/^teil/.test(q)?x.teil:/^video/.test(q)?!x.teil&&x.nr:x.teil||x.nr)===+n:x.titel.toLowerCase().includes(q)||x.text.toLowerCase().includes(q))));
- const S=new Set(sicht);for(const[x,b]of K)b.hidden=!S.has(x);for(const g of gruppen)g.s.hidden=!g.xs.some(x=>S.has(x));leer.hidden=!!sicht.length;male()}
+ const S=new Set(sicht);for(const[x,z]of Z)z.hidden=!S.has(x);for(const g of gruppen)g.s.hidden=!g.xs.some(x=>S.has(x));leer.hidden=!!sicht.length;male()}
 document.querySelectorAll('#tabs button').forEach(b=>b.onclick=()=>{tab=b.dataset.t;merke();filtere()});
 const merke=()=>{try{localStorage.setItem('tab',tab);localStorage.setItem('offen',$('offen').checked?'1':'0')}catch{}};
 $('offen').onchange=()=>{merke();filtere()};$('suche').oninput=filtere;
@@ -157,10 +165,10 @@ function male(){const hoch=xs=>xs.filter(x=>H.has(x.nr)).length, sperre=laedt||e
  $('anzahl').textContent=A.size?A.size+' ausgewählt':'Tippe auf die Videos';
  $('zip').disabled=$('einzeln').disabled=!A.size||sperre;$('markieren').disabled=!A.size||!bereit;
  $('markieren').textContent=A.size&&[...A].every(n=>H.has(n))?'Markierung „hochgeladen“ entfernen':'Als hochgeladen markieren';
- $('stopp').hidden=!laedt;$('leiste').hidden=!wahl&&!laedt&&$('meldung').hidden;
+ $('stopp').hidden=!laedt;$('leiste').hidden=!wahl&&!laedt&&$('warte2').hidden&&$('meldung').hidden;
  if(!k)return;const h=H.has(k.nr),i=sicht.indexOf(k);$('hoch').textContent=h?'✓ Hochgeladen (zum Entfernen tippen)':weg&&!bereit?'Markieren geht gerade nicht':'Als hochgeladen markieren';
  $('hoch').setAttribute('aria-pressed',h);$('hoch').disabled=!bereit;$('laden').disabled=sperre;$('zur').disabled=!nachbar(-1);$('vor').disabled=!nachbar(1)}
-function melde(t){$('meldetext').textContent=t;$('meldung').hidden=!t;male()}
+function melde(t){clearTimeout(melder);$('meldetext').textContent=t;$('meldung').hidden=!t;male()}
 $('ok').onclick=()=>melde('');
 
 // Ein Video öffnen; der Anker #v12 macht die Zurück-Taste am Handy nutzbar
@@ -168,12 +176,12 @@ const breit=matchMedia('(min-width:820px)');
 function nachbar(d){const i=sicht.indexOf(k);if(i>=0)return sicht[i+d];const j=V.indexOf(k);return d>0?sicht.find(x=>V.indexOf(x)>j):sicht.findLast(x=>V.indexOf(x)<j)}
 function zeig(x){const v=$('v');v.pause();k=x;$('video').hidden=!x;$('seite').classList.toggle('ohne',!x);document.body.style.overflow=x&&!breit.matches?'hidden':'';
  if(!x){v.removeAttribute('src');v.load();return male()}
- v.poster=x.bild;v.src=x.url;$('titel').textContent=x.titel;$('unter').textContent=x.teil?'Serie, Teil '+x.teil:'Video '+x.nr;$('text').textContent=x.text;$('status').textContent='';$('video').scrollTop=0;male();vorab()}
+ v.poster=x.bild;v.src=x.url;$('titel').textContent=x.titel;$('unter').textContent=x.teil?'Serie, Teil '+x.teil:'Video '+x.nr;$('text').textContent=x.text;$('status').textContent='';$('video').scrollTop=0;male();voraus()}
 breit.onchange=()=>{document.body.style.overflow=k&&!breit.matches?'hidden':''};
 const ausAnker=()=>{const n=+/^#v(\d+)$/.exec(location.hash)?.[1];return V.find(x=>x.nr===n)||null};
 function oeffne(x){if(k)return springe(x);zeig(x);try{location.hash='v'+x.nr}catch{}if(!breit.matches)$('zu').focus({preventScroll:true})}
 function springe(x){if(!x)return;zeig(x);try{history.replaceState(null,'','#v'+x.nr)}catch{}}
-$('zu').onclick=()=>{const b=K.get(k);zeig(null);voraus();try{location.hash='galerie'}catch{}if(b&&!b.hidden)b.focus({preventScroll:false})};
+$('zu').onclick=()=>{const alt=k,b=K.get(k);zeig(null);voraus();try{location.hash='galerie'}catch{}if(b&&!Z.get(alt).hidden)b.focus({preventScroll:false})};
 addEventListener('hashchange',()=>{const x=ausAnker();if(x!==k)zeig(x)});
 $('zur').onclick=()=>springe(nachbar(-1));$('vor').onclick=()=>springe(nachbar(1));
 addEventListener('keydown',e=>{if(!k||/^(VIDEO|INPUT)$/.test(e.target.tagName))return;if(e.key==='ArrowLeft')springe(nachbar(-1));if(e.key==='ArrowRight')springe(nachbar(1));if(e.key==='Escape')$('zu').click()});
@@ -216,36 +224,46 @@ async function packe(dateien){const teile=[],verz=[];let pos=0,lang=0;const t=ne
 const KEIN='Herunterladen geht hier nicht. Öffne die Seite auf claude.ai.', JETZT='Bitte das Speichern bestätigen …';
 function warte(w,text,anteil){const p=Math.round(Math.min(1,anteil)*100),b=w.querySelector('.balken'),neu=w.hidden;w.hidden=false;w.querySelector('[role=status]').textContent=text;
  b.style.setProperty('--p',p+'%');b.setAttribute('aria-valuenow',p);if(neu)w.scrollIntoView({block:'nearest',behavior:'smooth'})}
-async function hole(x,melden,signal){const r=await fetch(x.url,{signal});if(!r.ok)throw new Error(kurz(x)+': Fehler '+r.status);
+async function hole(x,melden,signal){const r=await fetch(x.url,{signal,cache:'force-cache',priority:x===k||x===zeiger||einzel?'high':'low'});if(!r.ok)throw new Error(kurz(x)+': Fehler '+r.status);
  const ganz=+r.headers.get('content-length');if(!ganz||!r.body)return r.blob();
  const teile=[],l=r.body.getReader();let c=-1;for(let n=0;;){const{done,value}=await l.read();if(done)break;teile.push(value);c=crc(value,c);n+=value.length;melden(Math.min(1,n/ganz))}
  const b=new Blob(teile,{type:r.headers.get('content-type')||'video/mp4'});SUMME.set(b,c);return b}
-// Vorrat: Videos laden schon beim Öffnen oder Auswählen, damit das Speichern sofort beginnt. Höchstens 20 fertige (rund 120 MB) bleiben im Speicher.
-const C=new Map(), offene=()=>[...C.values()].filter(e=>!e.blob);
+// Vorrat: Videos laden schon vor dem Tippen, damit das Speichern sofort beginnt. plan() sagt, welche und in welcher Reihenfolge.
+const MAUS=matchMedia('(pointer:fine)').matches, PLATZ=MAUS?48:20, C=new Map(), zuSehen=new Set(), offene=()=>[...C.values()].filter(e=>!e.blob);
+let gewollt=new Set();
+function plan(){if(wahl&&A.size)return gewaehlt().slice(0,PLATZ-2);
+ const l=zeiger?[zeiger]:[],spar=navigator.connection?.saveData,mobil=navigator.connection?.type==='cellular';
+ if(k){l.unshift(k);const i=sicht.indexOf(k);if(!spar&&i>=0)l.push(...sicht.slice(i+1,i+3))}
+ if(spar||k&&!breit.matches||!(bereit||weg))return l;
+ l.push(...sicht.filter(x=>!H.has(x.nr)).slice(0,3));if(mobil)return l;
+ const da=sicht.filter(x=>zuSehen.has(x));l.push(...da.filter(x=>!H.has(x.nr)),...(MAUS?da.filter(x=>H.has(x.nr)):[]));return[...new Set(l)].slice(0,MAUS?PLATZ-4:9)}
 function lade(x){let e=C.get(x.nr);if(e)return e;e={x,f:0,blob:null,ab:new AbortController()};C.set(x.nr,e);
- e.p=hole(x,f=>{e.f=f;e.melde?.()},e.ab.signal).then(b=>{e.blob=b;e.f=1;e.melde?.();const alt=[...C].filter(([,y])=>y.blob&&y.x!==k);while(alt.length>20)C.delete(alt.shift()[0]);return b});
- e.p.then(()=>{if(!laedt)k?vorab():voraus()},()=>{if(C.get(x.nr)===e)C.delete(x.nr)});return e}
+ e.p=hole(x,f=>{e.f=f;e.melde?.()},e.ab.signal).then(b=>{e.blob=b;e.f=1;e.melde?.();
+  const alle=[...C].filter(([,y])=>y.blob);let zuviel=alle.length-PLATZ;for(const[nr,y]of alle)if(zuviel>0&&!gewollt.has(y.x)&&y!==e){C.delete(nr);zuviel--}return b});
+ e.p.then(()=>voraus(),()=>{if(C.get(x.nr)===e)C.delete(x.nr)});return e}
 function abbruch(f){for(const e of offene())if(f(e)){C.delete(e.x.nr);e.ab.abort()}}
-function gleichzeitig(xs){let n=offene().length;for(const x of xs){if(n>=6)return;if(!C.has(x.nr)){lade(x);n++}}}
-// Offenes Video zuerst und allein, danach das nächste
-function vorab(){if(!k||laedt)return;const n=nachbar(1);if(!einzel)abbruch(e=>e.x!==k&&!(C.get(k.nr)?.blob&&e.x===n));if(lade(k).blob&&n)lade(n)}
-function voraus(){if(laedt||k)return;if(wahl){if(A.size)abbruch(e=>!A.has(e.x.nr));return gleichzeitig(gewaehlt().slice(0,18))}
- // Übersicht: die nächsten drei noch nicht hochgeladenen bereithalten, außer bei eingeschaltetem Datensparen
- if((bereit||weg)&&!navigator.connection?.saveData)gleichzeitig(sicht.filter(x=>!H.has(x.nr)).slice(0,3))}
+function gleichzeitig(xs,zahl){let n=offene().length;for(const x of xs){if(n>=zahl)return;if(!C.has(x.nr)){lade(x);n++}}}
+function voraus(){if(laedt||einzel)return;const l=plan();gewollt=new Set(l);
+ const zuerst=wahl?null:[k,zeiger].find(x=>x&&!C.get(x.nr)?.blob); // offenes Video oder das unter der Maus bekommt die ganze Leitung
+ if(zuerst){abbruch(e=>e.x!==zuerst&&e.f<.7);lade(zuerst);return}
+ abbruch(e=>!gewollt.has(e.x)&&e.f<.7);gleichzeitig(l,wahl?6:4)}
+let ruhe;const blick=new IntersectionObserver(es=>{for(const e of es){const x=e.target.x;e.isIntersecting?zuSehen.add(x):zuSehen.delete(x)}clearTimeout(ruhe);ruhe=setTimeout(voraus,250)},{root:document,rootMargin:'0px 0px 40% 0px'});
+for(const[x,z]of Z){z.x=x;blick.observe(z)}
 const holeSicher=x=>lade(x).p.catch(e=>{if(stopp)throw e;return lade(x).p});
 async function sichere(d,filename,data){for(let v=0;;v++){try{return await d.save({filename,data})}
  catch(e){if(e?.code!=='rate_limited'||v>=5)throw e;await new Promise(f=>setTimeout(f,4000))}}}
 const grund=e=>e?.code==='declined'?'Speichern abgebrochen.':'Nicht gespeichert: '+(e?.message||e?.code||e)+'.';
-$('laden').onclick=async()=>{const x=k,s=$('status'),w=$('warte1');if(laedt||einzel)return;einzel=true;stopp=false;s.textContent='';
+async function ladeEins(x,w,sag){if(laedt||einzel)return;einzel=true;stopp=false;sag('');
  try{let gespeichert;const e=lade(x);
   if(D&&e.blob)gespeichert=sichere(D,x.datei,e.blob); // ohne Umweg im Tippen selbst: dann darf der Browser die Rückfrage weglassen
-  male();
-  if(!gespeichert){const zeigen=()=>{const f=C.get(x.nr)?.f||0;warte(w,'Video wird geladen … '+Math.round(f*100)+' %',f)};e.melde=zeigen;zeigen();
-   const d=await dl;if(!d){s.textContent=KEIN;return}
+  if(!gespeichert){abbruch(y=>y!==e);const zeigen=()=>{const f=C.get(x.nr)?.f||0;warte(w,'Video wird geladen … '+Math.round(f*100)+' %',f)};e.melde=zeigen;zeigen();male();
+   const d=await dl;if(!d)return sag(KEIN);
    gespeichert=sichere(d,x.datei,await holeSicher(x))}
-  C.has(x.nr)&&(C.get(x.nr).melde=null);warte(w,JETZT,1);await gespeichert;s.textContent='Gespeichert.'}
- catch(e){s.textContent=grund(e)}
- finally{einzel=false;w.hidden=true;male()}};
+  if(C.has(x.nr))C.get(x.nr).melde=null;warte(w,JETZT,1);male();await gespeichert;sag('Gespeichert.',true)}
+ catch(e){sag(grund(e))}
+ finally{einzel=false;w.hidden=true;male();voraus()}}
+$('laden').onclick=()=>ladeEins(k,$('warte1'),t=>$('status').textContent=t);
+const direkt=x=>ladeEins(x,$('warte2'),(t,gut)=>{melde(t&&kurz(x)+': '+t);if(gut)melder=setTimeout(()=>melde(''),3000)});
 async function sammel(xs,alsZip){if(!xs.length||laedt||einzel)return;const w=$('warte2'),d=await dl;if(!d)return melde(KEIN);
  laedt=true;stopp=false;melde('');abbruch(e=>!xs.includes(e.x));$('stopp').disabled=false;let fertig=0,i=0,paket=[],groesse=0,nr=1,ende='';warte(w,'Wird geladen … 0 %',0);
  const raus=async()=>{warte(w,'Paket '+nr+' wird gepackt …',i/xs.length);
@@ -254,14 +272,16 @@ async function sammel(xs,alsZip){if(!xs.length||laedt||einzel)return;const w=$('
   warte(w,JETZT,i/xs.length);await sichere(d,'Eigentlich Paket '+nr+' ('+paket.length+' Videos).zip',zip);
   fertig+=paket.length;paket=[];groesse=0;nr++};
  const da=new Set(),zeigen=()=>{if(stopp)return;const a=xs.reduce((n,x)=>n+(da.has(x)?1:C.get(x.nr)?.f||0),0)/xs.length;warte(w,'Video '+Math.min(xs.length,da.size+1)+' von '+xs.length+' … '+Math.floor(a*100)+' %',a)};
- try{for(const x of xs){if(stopp)break;const reihe=xs.slice(i,i+8);gleichzeitig(reihe);for(const y of reihe)if(C.has(y.nr))C.get(y.nr).melde=zeigen;zeigen();i++;
+ // hält immer die nächsten acht am Laufen, auch während ein Paket auf das Speichern wartet
+ let ab=0;const nach=()=>{if(stopp||!laedt)return;const reihe=xs.slice(ab,ab+8);gewollt=new Set(reihe);gleichzeitig(reihe,6);for(const y of reihe)if(C.has(y.nr))C.get(y.nr).melde=()=>{zeigen();setTimeout(nach)}};
+ try{for(const x of xs){if(stopp)break;ab=i;nach();zeigen();i++;
    const b=await holeSicher(x);da.add(x);if(stopp)break;
    if(!alsZip){warte(w,JETZT,i/xs.length);await sichere(d,x.datei,b);fertig++;continue}
    if(paket.length&&groesse+b.size>GRENZE)await raus();
    paket.push({x,b});groesse+=b.size}
   if(paket.length&&!stopp)await raus();if(stopp)ende='Abgebrochen. '}
  catch(e){ende=stopp?'Abgebrochen. ':grund(e)+' '}
- finally{for(const e of C.values())e.melde=null;abbruch(()=>true);laedt=false;w.hidden=true;melde(ende+fertig+' von '+xs.length+' Videos gespeichert.')}}
+ finally{for(const e of C.values())e.melde=null;abbruch(()=>true);laedt=false;w.hidden=true;voraus();melde(ende+fertig+' von '+xs.length+' Videos gespeichert.')}}
 const gewaehlt=()=>V.filter(x=>A.has(x.nr));
 $('zip').onclick=()=>sammel(gewaehlt(),true);$('einzeln').onclick=()=>sammel(gewaehlt(),false);$('alle').onclick=()=>sammel([...sicht],true);
 $('stopp').onclick=()=>{stopp=true;$('stopp').disabled=true;abbruch(()=>true)};

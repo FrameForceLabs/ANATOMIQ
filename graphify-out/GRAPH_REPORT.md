@@ -1,17 +1,17 @@
 # Graph Report - ANATOMIQ  (2026-12-26)
 
 ## Corpus Check
-- 875 files · ~882,749 words
+- 876 files · ~890,987 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 4 file(s) not represented in the graph (top: (none) 2, .otf 2)
 
 ## Summary
-- 4259 nodes · 5435 edges · 684 communities (192 shown, 492 thin omitted)
-- Extraction: 98% EXTRACTED · 2% INFERRED · 0% AMBIGUOUS · INFERRED: 87 edges (avg confidence: 0.85)
+- 4259 nodes · 5436 edges · 683 communities (192 shown, 491 thin omitted)
+- Extraction: 98% EXTRACTED · 2% INFERRED · 0% AMBIGUOUS · INFERRED: 88 edges (avg confidence: 0.85)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `a23b34f1`
+- Built from commit: `0f5d378b`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -240,7 +240,6 @@
 - folge29/schnitt.js
 - folge31/schnitt.js
 - folge32/schnitt.js
-- galerie/README.md
 - folge33/szenen.js
 - Bildunterschriften
 - folge34/schnitt.js
@@ -695,6 +694,8 @@
 10. `el()` - 14 edges
 
 ## Surprising Connections (you probably didn't know these)
+- `Videoseite „Eigentlich Videos“` --references--> `plan()`  [INFERRED]
+  eigentlich/galerie/README.md → eigentlich/folge29/szenen.js
 - `Ablauf für „Eigentlich“` --references--> `beben()`  [INFERRED]
   eigentlich/README.md → eigentlich/web/film.js
 - `build()` --indirect_call--> `iconBone()`  [INFERRED]
@@ -703,13 +704,11 @@
   raas-video/anabolika/web/cells_b.js → raas-video/anabolika/web/kit.js
 - `build()` --indirect_call--> `iconBreast()`  [INFERRED]
   raas-video/anabolika/web/cells_b.js → raas-video/anabolika/web/kit.js
-- `build()` --indirect_call--> `iconFollicle()`  [INFERRED]
-  raas-video/anabolika/web/cells_b.js → raas-video/anabolika/web/kit.js
 
 ## Import Cycles
 - None detected.
 
-## Communities (684 total, 492 thin omitted)
+## Communities (683 total, 491 thin omitted)
 
 ### Community 0 - "main.mjs"
 Cohesion: 0.11
@@ -1348,8 +1347,8 @@ Cohesion: 0.40
 Nodes (5): Bildunterschrift, Folge 28: Zwei Teller, Hooks, Skript mit Satzprüfung, Themenprüfung
 
 ### Community 228 - "folge29/szenen.js"
-Cohesion: 0.25
-Nodes (3): DU, KOLL, SZENEN
+Cohesion: 0.20
+Nodes (5): DU, KOLL, plan(), SZENEN, Videoseite „Eigentlich Videos“
 
 ### Community 229 - "folge31/szenen.js"
 Cohesion: 0.25
@@ -1481,20 +1480,20 @@ Nodes (10): Ablauf, Benutzen, Dauerhaft laufen lassen, Einrichten, Kosten und Gr
 
 ## Knowledge Gaps
 - **9 isolated node(s):** `HF_HOME`, `OMNIVOICE_ANALYTICS_DISABLED`, `OMNIVOICE_DATA_DIR`, `OMNIVOICE_DEVICE`, `OMNIVOICE_DIAGNOSTICS_DISABLED` (+4 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 2726 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **492 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 2724 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **491 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `Ablauf` connect `Ablauf` to `test_pipeline.py`?**
+- **Why does `Geschichten 65 bis 100 (gebaut nach den Zahlen der ersten Videos)` connect `Geschichten 65 bis 100 (gebaut nach den Zahlen der ersten Videos)` to `65 Das gefrorene Herz`, `66 Der Vater im Eis`, `67 Der Sprung, den es nie gab`, `68 Das falsche Licht`, `69 Der Kreis der Ameisen`, `70 Die dritte Nacht`, `71 Was die Eidechse zurücklässt`, `72 Der Vogel und die Wunde`, `73 Der Hund und der Postbote`, `74 Der Baum und der Draht`, `75 Dreizehntausend Kilometer`, `76 Die auf dem Hügel`, `77 Der letzte Halm`, `78 Es stellt sich nicht tot`, `79 Das Licht im Gesicht`, `80 Dreißig Männer an Deck`, `81 Der Baum in der Schale`, `84 Das Chamäleon versteckt sich nicht`, `85 Die vergessene Nuss`, `86 Das Telefon ohne Kabel`, `87 Der Vogel, der schrie`, `88 Der Käfer und die Sterne`, `89 Der Igel, der nur schlief`, `90 Neun Tage im Wasser`, `91 Der Hund ohne Aufgabe`, `92 Zehn Jahre rudern`, `93 Die Gans und der Gummistiefel`, `94 Die große Schere`, `95 Der Kopf im Sand`, `96 Der Biber und das Rauschen`, `97 Alle wussten es`, `98 Das rote Kleid`, `99 Ich halte dich fest`?**
   _High betweenness centrality (0.001) - this node is a cross-community bridge._
 - **What connects `HF_HOME`, `OMNIVOICE_ANALYTICS_DISABLED`, `OMNIVOICE_DATA_DIR` to the rest of the system?**
   _9 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `main.mjs` be split into smaller, more focused modules?**
   _Cohesion score 0.1054421768707483 - nodes in this community are weakly interconnected._
-- **Why does `Geschichten 65 bis 100 (gebaut nach den Zahlen der ersten Videos)` connect `Geschichten 65 bis 100 (gebaut nach den Zahlen der ersten Videos)` to `65 Das gefrorene Herz`, `66 Der Vater im Eis`, `67 Der Sprung, den es nie gab`, `68 Das falsche Licht`, `69 Der Kreis der Ameisen`, `70 Die dritte Nacht`, `71 Was die Eidechse zurücklässt`, `72 Der Vogel und die Wunde`, `73 Der Hund und der Postbote`, `74 Der Baum und der Draht`, `75 Dreizehntausend Kilometer`, `76 Die auf dem Hügel`, `77 Der letzte Halm`, `78 Es stellt sich nicht tot`, `79 Das Licht im Gesicht`, `80 Dreißig Männer an Deck`, `81 Der Baum in der Schale`, `84 Das Chamäleon versteckt sich nicht`, `85 Die vergessene Nuss`, `86 Das Telefon ohne Kabel`, `87 Der Vogel, der schrie`, `88 Der Käfer und die Sterne`, `89 Der Igel, der nur schlief`, `90 Neun Tage im Wasser`, `91 Der Hund ohne Aufgabe`, `92 Zehn Jahre rudern`, `93 Die Gans und der Gummistiefel`, `94 Die große Schere`, `95 Der Kopf im Sand`, `96 Der Biber und das Rauschen`, `97 Alle wussten es`, `98 Das rote Kleid`, `99 Ich halte dich fest`?**
-  _High betweenness centrality (0.001) - this node is a cross-community bridge._
+- **Why does `Geschichten ab 101 (nach den 100 Ideen des Nutzers)` connect `Geschichten ab 101 (nach den 100 Ideen des Nutzers)` to `110 Die Entschuldigung`, `102 Die Lampe`, `103 Die tote Pflanze`, `104 Zwei Teller`, `105 Fast frei`, `106 Sein Name mit Herz`, `107 Die offene Tür`, `108 Zuletzt online`, `109 Der Schlüssel`, `112 Lob nur beim Gewinnen`, `111 Leerer Stuhl`, `114 Papa nickt`, `118 Das stille Haus`, `116 Der Satz am Tisch`, `117 Sorry für die Tränen`, `121 Hundertmal Ja`, `122 Fremde Taschen`, `124 Das kleinere Stück`, `125 Die Tankstelle`, `126 Es ist okay`, `127 Sein Platz`, `119 Das brave Kind`, `129 Gekaufte Ruhe`, `130 Nett zu allen`, `131 Gelesen`, `120 Das Erbe`, `123 Gelöscht`, `137 Das Nein, das nie kam`, `139 Der Anruf`, `141 Feuer und Wasser`, `142 Der Schlüssel fehlt`, `143 Zu empfindlich`, `145 Beweise`, `146 Du darfst alles`, `148 Zwei Gesichter`, `149 Die Zeuginnen`, `150 Ohne mich`, `154 Das späte Lächeln`, `158 Neunzehn Versuche`, `160 Zwei Leitern`, `162 Drei ruhige Tage`, `163 Der Kuss an der Tür`, `166 Der Stein im Schuh`, `169 Tausend Tage Frieden`, `171 Der Zeitladen`, `178 Betreff Dringend`, `183 Der Witz am Grab`, `184 Alles gut`, `186 Der leise Teller`, `188 Sorry fürs Weinen`, `189 Der stärkste Mann`, `192 Hundert Entwürfe`, `194 Mama ruft an`?**
+  _High betweenness centrality (0.000) - this node is a cross-community bridge._
 - **Should `main_check.mjs` be split into smaller, more focused modules?**
   _Cohesion score 0.1054421768707483 - nodes in this community are weakly interconnected._
 - **Should `anabolika/web/kit.js` be split into smaller, more focused modules?**
